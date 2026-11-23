@@ -1,6 +1,6 @@
 # 🔥 GitHub 热门项目精选
 
-> 最后更新：2026-11-16 20:03
+> 最后更新：2026-11-23 22:20
 
 ## 📊 数据概览
 
@@ -60,9 +60,8 @@
 
 ### 按活跃
 
-- [🔥 最近7天活跃](by-activity/daily.md) (11)
-- [📅 最近30天活跃](by-activity/weekly.md) (19)
-- [📆 最近90天活跃](by-activity/monthly.md) (51)
+- [📅 最近30天活跃](by-activity/weekly.md) (29)
+- [📆 最近90天活跃](by-activity/monthly.md) (39)
 
 
 ### 按趋势

@@ -1,9 +1,9 @@
 # 📅 最近30天活跃
 
 > 📅 最近30天活跃 项目列表
-> 最后更新：2026-11-16 20:03
+> 最后更新：2026-11-23 22:20
 
-共收录 **19** 个项目
+共收录 **29** 个项目
 
 
 ## 项目列表
@@ -62,33 +62,7 @@ DeepInfer: High-performance, large-scale inference framework for DeepSeek models
 
 ---
 
-### 3. withmarbleapp/os-taxonomy
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/withmarbleapp/os-taxonomy](https://github.com/withmarbleapp/os-taxonomy) |
-| ⭐ Stars | 7367 |
-| 🍴 Forks | 1192 |
-| 👀 Watchers | 7367 |
-| 📝 Open Issues | 11 |
-| 💻 主语言 | JavaScript |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-07-08 |
-| 🔄 最后更新 | 2026-10-26 |
-| 📜 License | ODbL-1.0 |
-
-**简介**：
-暂无描述
-
-
-
-**Topics**：-
-
-
-
----
-
-### 4. ly05010419/MacNativeGames
+### 3. ly05010419/MacNativeGames
 
 | 属性 | 信息 |
 |---|---|
@@ -115,7 +89,7 @@ Play your own Tears of the Kingdom and Breath of the Wild natively on Apple sili
 
 ---
 
-### 5. pengchujin/aerial-tv
+### 4. pengchujin/aerial-tv
 
 | 属性 | 信息 |
 |---|---|
@@ -141,7 +115,7 @@ Play your own Tears of the Kingdom and Breath of the Wild natively on Apple sili
 
 ---
 
-### 6. simbasjungles/free-my-tv
+### 5. simbasjungles/free-my-tv
 
 | 属性 | 信息 |
 |---|---|
@@ -168,7 +142,7 @@ A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One butto
 
 ---
 
-### 7. HeyPuter/everything
+### 6. HeyPuter/everything
 
 | 属性 | 信息 |
 |---|---|
@@ -195,7 +169,7 @@ We're rebuilding and open-sourcing the world’s software from scratch.
 
 ---
 
-### 8. rlaope/oh-my-hermes
+### 7. rlaope/oh-my-hermes
 
 | 属性 | 信息 |
 |---|---|
@@ -222,7 +196,7 @@ The coding intelligence and skills for Hermes Agent ⚚ just install once. then 
 
 ---
 
-### 9. xiaoyang111222/cn-math-taxonomy
+### 8. xiaoyang111222/cn-math-taxonomy
 
 | 属性 | 信息 |
 |---|---|
@@ -248,7 +222,7 @@ The coding intelligence and skills for Hermes Agent ⚚ just install once. then 
 
 ---
 
-### 10. JustAResearcher/gpu-unlock-ada
+### 9. JustAResearcher/gpu-unlock-ada
 
 | 属性 | 信息 |
 |---|---|
@@ -274,7 +248,7 @@ GPU tensor unlock source for RTX 4090 and experimental RTX 4070 Ti SUPER; firmwa
 
 ---
 
-### 11. JoasASantos/REA-Prompts
+### 10. JoasASantos/REA-Prompts
 
 | 属性 | 信息 |
 |---|---|
@@ -301,7 +275,7 @@ REAP - Prompts for you to use REA (Reverse Engineer Anything), get the most out 
 
 ---
 
-### 12. CopilotKit/OpenBot
+### 11. CopilotKit/OpenBot
 
 | 属性 | 信息 |
 |---|---|
@@ -328,7 +302,7 @@ Open-source AI coworkers that each get a computer of their own: a browser, files
 
 ---
 
-### 13. unclebob/ub-mode
+### 12. unclebob/ub-mode
 
 | 属性 | 信息 |
 |---|---|
@@ -354,7 +328,7 @@ Open-source AI coworkers that each get a computer of their own: a browser, files
 
 ---
 
-### 14. rddmwmddr/android-ad-cleaner
+### 13. rddmwmddr/android-ad-cleaner
 
 | 属性 | 信息 |
 |---|---|
@@ -380,7 +354,7 @@ Open-source AI coworkers that each get a computer of their own: a browser, files
 
 ---
 
-### 15. QingYunA/answer-me-with-html
+### 14. QingYunA/answer-me-with-html
 
 | 属性 | 信息 |
 |---|---|
@@ -407,7 +381,7 @@ Answer me with HTML — an agent skill that answers hard questions with a one-pa
 
 ---
 
-### 16. anhao/ai-pose-gallery-zh
+### 15. anhao/ai-pose-gallery-zh
 
 | 属性 | 信息 |
 |---|---|
@@ -433,7 +407,7 @@ Answer me with HTML — an agent skill that answers hard questions with a one-pa
 
 ---
 
-### 17. interplains/Zero-Breach-Toolkit
+### 16. interplains/Zero-Breach-Toolkit
 
 | 属性 | 信息 |
 |---|---|
@@ -450,6 +424,32 @@ Answer me with HTML — an agent skill that answers hard questions with a one-pa
 
 **简介**：
 Free, open-source, offline checks for traces of known mercenary spyware. Works on Windows, macOS and Linux, Android phones and iPhone backups.
+
+
+
+**Topics**：-
+
+
+
+---
+
+### 17. storytold/craft-anything
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/storytold/craft-anything](https://github.com/storytold/craft-anything) |
+| ⭐ Stars | 34338 |
+| 🍴 Forks | 6935 |
+| 👀 Watchers | 34338 |
+| 📝 Open Issues | 376 |
+| 💻 主语言 | Rust |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-10-31 |
+| 🔄 最后更新 | 2026-11-16 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+Craft Anything: understand how any software works, and craft your own.
 
 
 
@@ -485,7 +485,271 @@ Towards a More Autonomous Agent System
 
 ---
 
-### 19. JenkinWoo/sheeridVerify
+### 19. ccch1mneyyy/dsh-Go
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) |
+| ⭐ Stars | 24398 |
+| 🍴 Forks | 1153 |
+| 👀 Watchers | 24398 |
+| 📝 Open Issues | 646 |
+| 💻 主语言 | Dart |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-10-25 |
+| 🔄 最后更新 | 2026-11-16 |
+| 📜 License | AGPL-3.0 |
+
+**简介**：
+dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
+
+
+
+**Topics**：ai-agent, android, android-app, coding-agent, deepseek, deepseek-harness, dsh, dsh-plugin, dsh-tui, flutter, llm
+
+
+
+---
+
+### 20. heydamir/unslop
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/heydamir/unslop](https://github.com/heydamir/unslop) |
+| ⭐ Stars | 17018 |
+| 🍴 Forks | 983 |
+| 👀 Watchers | 17018 |
+| 📝 Open Issues | 4 |
+| 💻 主语言 | JavaScript |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-10-29 |
+| 🔄 最后更新 | 2026-11-16 |
+| 📜 License | CC-BY-4.0 |
+
+**简介**：
+A Claude skill that turns vibecoded, AI-looking UI into a designed interface
+
+
+
+**Topics**：-
+
+
+
+---
+
+### 21. zortos293/Lichii
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/zortos293/Lichii](https://github.com/zortos293/Lichii) |
+| ⭐ Stars | 9447 |
+| 🍴 Forks | 1514 |
+| 👀 Watchers | 9447 |
+| 📝 Open Issues | 516 |
+| 💻 主语言 | C++ |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-10-31 |
+| 🔄 最后更新 | 2026-11-16 |
+| 📜 License | GPL-3.0 |
+
+**简介**：
+VERY experimental Nintendo Switch 2 emulator
+
+
+
+**Topics**：-
+
+
+
+---
+
+### 22. Minireel/HGhub
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/Minireel/HGhub](https://github.com/Minireel/HGhub) |
+| ⭐ Stars | 9348 |
+| 🍴 Forks | 7695 |
+| 👀 Watchers | 9348 |
+| 📝 Open Issues | 7 |
+| 💻 主语言 | Rust |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-11-03 |
+| 🔄 最后更新 | 2026-11-16 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+Plug-in media player
+
+
+
+**Topics**：android, drama, free, movie-web-app, reels, windows
+
+**中文Topics**：android, drama, free, movie-web-app, reels, windows
+
+
+---
+
+### 23. wangzan101/Mika
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/wangzan101/Mika](https://github.com/wangzan101/Mika) |
+| ⭐ Stars | 8811 |
+| 🍴 Forks | 2006 |
+| 👀 Watchers | 8811 |
+| 📝 Open Issues | 127 |
+| 💻 主语言 | Kotlin |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-10-29 |
+| 🔄 最后更新 | 2026-11-16 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+An on-device AI agent for Android that operates apps and the web to get things done for you.
+
+
+
+**Topics**：accessibility, ai-agent, android, automation, jetpack-compose, kotlin, llm, mobile-agent
+
+**中文Topics**：accessibility, ai-agent, android, automation, jetpack-compose, kotlin, llm, mobile-agent
+
+
+---
+
+### 24. huamidev/GestaltX
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/huamidev/GestaltX](https://github.com/huamidev/GestaltX) |
+| ⭐ Stars | 7816 |
+| 🍴 Forks | 2676 |
+| 👀 Watchers | 7816 |
+| 📝 Open Issues | 88 |
+| 💻 主语言 | Swift |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-11-09 |
+| 🔄 最后更新 | 2026-11-16 |
+| 📜 License | GPL-3.0 |
+
+**简介**：
+An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.
+
+
+
+**Topics**：-
+
+
+
+---
+
+### 25. patch-gg/pixelfx
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) |
+| ⭐ Stars | 7671 |
+| 🍴 Forks | 1003 |
+| 👀 Watchers | 7671 |
+| 📝 Open Issues | 13 |
+| 💻 主语言 | JavaScript |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-10-30 |
+| 🔄 最后更新 | 2026-11-16 |
+| 📜 License | MIT |
+
+**简介**：
+244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.
+
+
+
+**Topics**：agent-skills, animation, canvas, claude-code-plugin, gamedev, pixel-art, sprite-sheet, vfx
+
+**中文Topics**：agent-skills, animation, canvas, claude-code-plugin, gamedev, pixel-art, sprite-sheet, vfx
+
+
+---
+
+### 26. valentderah/totk-pc-recomp
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/valentderah/totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) |
+| ⭐ Stars | 7455 |
+| 🍴 Forks | 598 |
+| 👀 Watchers | 7455 |
+| 📝 Open Issues | 376 |
+| 💻 主语言 | C |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-10-29 |
+| 🔄 最后更新 | 2026-11-16 |
+| 📜 License | MIT |
+
+**简介**：
+Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.
+
+
+
+**Topics**：game, linux, port, recompilation, windows
+
+**中文Topics**：game, linux, port, recompilation, windows
+
+
+---
+
+### 27. KKKKhazix/agent-autoloop
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) |
+| ⭐ Stars | 5631 |
+| 🍴 Forks | 1043 |
+| 👀 Watchers | 5631 |
+| 📝 Open Issues | 6 |
+| 💻 主语言 | TypeScript |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-11-03 |
+| 🔄 最后更新 | 2026-11-16 |
+| 📜 License | MIT |
+
+**简介**：
+让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。
+
+
+
+**Topics**：ai-agents, automation, claude-code, cli, codex, event-driven, mcp, nodejs, self-hosted, typescript, workflow
+
+
+
+---
+
+### 28. tangerineturtle1/NX2navi
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/tangerineturtle1/NX2navi](https://github.com/tangerineturtle1/NX2navi) |
+| ⭐ Stars | 4256 |
+| 🍴 Forks | 338 |
+| 👀 Watchers | 4256 |
+| 📝 Open Issues | 784 |
+| 💻 主语言 | C |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-11-07 |
+| 🔄 最后更新 | 2026-11-16 |
+| 📜 License | MIT |
+
+**简介**：
+暂无描述
+
+
+
+**Topics**：-
+
+
+
+---
+
+### 29. JenkinWoo/sheeridVerify
 
 | 属性 | 信息 |
 |---|---|
