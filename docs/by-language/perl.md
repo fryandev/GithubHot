@@ -1,7 +1,7 @@
 # 💻 Perl 热门项目
 
 > 使用 Perl 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **10** 个项目
 
@@ -33,8 +33,6 @@ cloc 对许多编程语言中的空白行、注释行和源代码的物理行进
 
 **Topics**：cloc, count-lines, programming-language
 
-
-
 ---
 
 ### 2. brendangregg/FlameGraph
@@ -60,8 +58,6 @@ Stack trace visualizer
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Make your diffs human readable for improved code quality and faster defect detec
 
 **Topics**：diff, diff-highlight, diffs, fancy, git, hacktoberfest
 
-
-
 ---
 
 ### 4. sullo/nikto
@@ -116,8 +110,6 @@ Nikto 网络服务器扫描仪
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -145,8 +137,6 @@ MySQLTuner 是一个用 Perl 编写的脚本，可帮助您进行 MySQL 配置�
 
 **Topics**：-
 
-
-
 ---
 
 ### 6. sitaramc/gitolite
@@ -172,8 +162,6 @@ Hosting git repositories -- Gitolite allows you to setup git hosting on a centra
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Hosting git repositories -- Gitolite allows you to setup git hosting on a centra
 
 **Topics**：-
 
-
-
 ---
 
 ### 8. exiftool/exiftool
@@ -228,8 +214,6 @@ ExifTool元信息读取器/写入器
 
 
 **Topics**：api, cli, exif, image-metadata, iptc, metadata, perl, xmp
-
-
 
 ---
 
@@ -257,8 +241,6 @@ SICP PDF 与 Texinfo 和 LaTeX 源
 
 **Topics**：-
 
-
-
 ---
 
 ### 10. Jack000/Expose
@@ -284,8 +266,6 @@ A simple static site generator for photoessays
 
 
 **Topics**：-
-
-
 
 ---
 

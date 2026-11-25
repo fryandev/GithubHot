@@ -1,7 +1,7 @@
 # 💻 Objective-C 热门项目 - 第 2 页
 
 > 使用 Objective-C 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **160** 个项目
 （第 2/2 页）
@@ -33,8 +33,6 @@ ResearchKit 是一个开源软件框架，可以轻松创建用于医学研究�
 
 **Topics**：-
 
-
-
 ---
 
 ### 102. johnno1962/injectionforxcode
@@ -61,8 +59,6 @@ Objective-C 和 Swift 的运行时代码注入
 
 **Topics**：xcode-plugin, xcodebuild
 
-
-
 ---
 
 ### 103. Tencent/lemon-cleaner
@@ -86,8 +82,6 @@ Objective-C 和 Swift 的运行时代码注入
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -115,8 +109,6 @@ A simple keyframe-based animation framework for UIKit. Perfect for scrolling app
 
 **Topics**：-
 
-
-
 ---
 
 ### 105. noodlewerk/NWPusher
@@ -142,8 +134,6 @@ OS X and iOS application and framework to play with the Apple Push Notification 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -171,8 +161,6 @@ A drop-in universal solution for moving text fields out of the way of the keyboa
 
 **Topics**：-
 
-
-
 ---
 
 ### 107. xmartlabs/XLForm
@@ -198,8 +186,6 @@ XLForm 是创建动态表视图表单的最灵活、最强大的 iOS 库。与 S
 
 
 **Topics**：dynamic-forms, forms, objective-c, swift, xlform
-
-
 
 ---
 
@@ -227,8 +213,6 @@ Prevents your Mac from going to sleep.
 
 **Topics**：caffeine, macos, menubar, objective-c, utility
 
-
-
 ---
 
 ### 109. Tencent/MLeaksFinder
@@ -254,8 +238,6 @@ Find memory leaks in your iOS app at develop time.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -283,8 +265,6 @@ Find memory leaks in your iOS app at develop time.
 
 **Topics**：automation, earlgrey, ios, ios-automation, ios-development, ios-device, ios-test, test-framework, testing-tools, ui-automated-tests
 
-
-
 ---
 
 ### 111. soffes/SAMKeychain
@@ -310,8 +290,6 @@ Simple Objective-C wrapper for the keychain that works on Mac and iOS
 
 
 **Topics**：ios, macos, objective-c, tvos, watchos
-
-
 
 ---
 
@@ -339,8 +317,6 @@ Remote network and data debugging for your native iOS app using Chrome Developer
 
 **Topics**：-
 
-
-
 ---
 
 ### 113. joeldev/JLRoutes
@@ -366,8 +342,6 @@ URL routing library for iOS with a simple block-based API
 
 
 **Topics**：applink, carthage, cocoapods, deep-linking, deep-links, deeplink, ios, ios-lib, objective-c, routing, routing-engine
-
-
 
 ---
 
@@ -395,8 +369,6 @@ An implementation of the sliding menu found in various iOS apps.
 
 **Topics**：-
 
-
-
 ---
 
 ### 115. HexFiend/HexFiend
@@ -422,8 +394,6 @@ A fast and clever hex editor for macOS
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -451,8 +421,6 @@ Bolts 是一组低级库，旨在使移动应用程序的开发变得更加容�
 
 **Topics**：-
 
-
-
 ---
 
 ### 117. schneiderandre/popping
@@ -478,8 +446,6 @@ iOS 应用程序的动画示例集合。
 
 
 **Topics**：animation, objective-c, pop, transition-animation
-
-
 
 ---
 
@@ -507,8 +473,6 @@ A WebDriver server for iOS that runs inside the Simulator.
 
 **Topics**：-
 
-
-
 ---
 
 ### 119. skyming/iOS-Performance-Optimization
@@ -532,8 +496,6 @@ A WebDriver server for iOS that runs inside the Simulator.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -561,8 +523,6 @@ iOS 的视图控制器，允许用户裁剪 UIImage 对象的一部分
 
 **Topics**：cocoapods, crop, crop-image, cropper, cropping, image, image-processing, ios, podfile, swift, uiimage, view, viewcontroller
 
-
-
 ---
 
 ### 121. tonsky/AnyBar
@@ -588,8 +548,6 @@ OS X 菜单栏状态指示器
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -617,8 +575,6 @@ Give pull-to-refresh & infinite scrolling to any UIScrollView with 1 line of cod
 
 **Topics**：-
 
-
-
 ---
 
 ### 123. Naituw/IPAPatch
@@ -645,8 +601,6 @@ Patch iOS Apps, The Easy Way, Without Jailbreak.
 
 **Topics**：hacking, hacking-tool, ios, ipa, patching, reverse-engineering, xcode
 
-
-
 ---
 
 ### 124. iodefog/VipVideo
@@ -670,8 +624,6 @@ Patch iOS Apps, The Easy Way, Without Jailbreak.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -699,8 +651,6 @@ Display and interact with SVG Images on iOS / OS X, using native rendering (Core
 
 **Topics**：-
 
-
-
 ---
 
 ### 126. coolnameismy/BabyBluetooth
@@ -726,8 +676,6 @@ Display and interact with SVG Images on iOS / OS X, using native rendering (Core
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -755,8 +703,6 @@ An iOS and macOS audio visualization framework built upon Core Audio useful for 
 
 **Topics**：-
 
-
-
 ---
 
 ### 128. material-components/material-components-ios
@@ -782,8 +728,6 @@ An iOS and macOS audio visualization framework built upon Core Audio useful for 
 
 
 **Topics**：ios, material, material-components, material-design, objective-c, swift
-
-
 
 ---
 
@@ -811,8 +755,6 @@ Managing windows size and position in OSX
 
 **Topics**：-
 
-
-
 ---
 
 ### 130. levey/AwesomeMenu
@@ -838,8 +780,6 @@ Path 2.0 menu using CoreAnimation :)
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -867,8 +807,6 @@ Animate in Xcode without code
 
 **Topics**：-
 
-
-
 ---
 
 ### 132. XVimProject/XVim
@@ -894,8 +832,6 @@ Xcode plugin for Vim keybindings
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -923,8 +859,6 @@ LaiFeng IOS Live Kit,H264 and AAC Hard coding，support GPUImage Beauty， rtmp 
 
 **Topics**：-
 
-
-
 ---
 
 ### 134. nicklockwood/FXBlurView
@@ -950,8 +884,6 @@ LaiFeng IOS Live Kit,H264 and AAC Hard coding，support GPUImage Beauty， rtmp 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -979,8 +911,6 @@ Stub your network requests easily! Test your apps with fake network data and cus
 
 **Topics**：ios, mock, mock-server, mocking, network, objective-c, ohhttpstubs, stub, stubbing, swift
 
-
-
 ---
 
 ### 136. CSStickyHeaderFlowLayout/CSStickyHeaderFlowLayout
@@ -1006,8 +936,6 @@ UICollectionView 替换 UITableView。甚至可以做更多类似视差标题、
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1035,8 +963,6 @@ Apple 推送通知服务 (APN) 的调试应用程序。
 
 **Topics**：-
 
-
-
 ---
 
 ### 138. John-Lluch/SWRevealViewController
@@ -1062,8 +988,6 @@ A UIViewController subclass for presenting side view controllers inspired on the
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1091,8 +1015,6 @@ A UIViewController subclass for presenting side view controllers inspired on the
 
 **Topics**：cocoapods, ios, library, notifications, objective-c, tsmessages
 
-
-
 ---
 
 ### 140. AAChartModel/AAChartKit
@@ -1118,8 +1040,6 @@ A UIViewController subclass for presenting side view controllers inspired on the
 
 
 **Topics**：area-chart, bubble-chart, chart, chart-types, charting-library, column-chart, draw, dynamic, graphics, highcharts, hybrid, ios-charts, line-charts, pie-chart, polar-chart, radar-chart, stacked-chart, support-graphics, visualization, webview
-
-
 
 ---
 
@@ -1147,8 +1067,6 @@ iOS9改装系列教程（iOS开发学习交流群：https://github.com/ChenYilon
 
 **Topics**：-
 
-
-
 ---
 
 ### 142. vfr/Reader
@@ -1174,8 +1092,6 @@ PDF Reader Core for iOS
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1203,8 +1119,6 @@ A modern, flexible logging tool
 
 **Topics**：-
 
-
-
 ---
 
 ### 144. arashpayan/appirater
@@ -1230,8 +1144,6 @@ A utility that reminds your iPhone app's users to review the app.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1259,8 +1171,6 @@ MyLayout是一个由Objective-C实现的强大的iOS UI框架。它集成了Andr
 
 **Topics**：android, autolayout, cocoapods, constraints, css3, flexbox-layout, grid-layout, ios, layout, layoutsubviews, rtl, sizeclasses, storyboard, ui, uicollectionview, uiscrollview, uitableview, view, xcode, xib
 
-
-
 ---
 
 ### 146. ibireme/YYModel
@@ -1286,8 +1196,6 @@ iOS/OSX 的高性能模型框架。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1315,8 +1223,6 @@ UICollectionView 的瀑布式（即类似 Pinterest 的）布局。
 
 **Topics**：pinterest, uicollectionview, uicollectionviewlayout, waterfall-layout
 
-
-
 ---
 
 ### 148. kstenerud/KSCrash
@@ -1342,8 +1248,6 @@ The Ultimate iOS Crash Reporter
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1371,8 +1275,6 @@ The Ultimate iOS Crash Reporter
 
 **Topics**：beehive, ios, lifecycle, lifecycle-events, modular, module, plugin, registered-services, service, service-discovery, service-registration
 
-
-
 ---
 
 ### 150. ECSlidingViewController/ECSlidingViewController
@@ -1398,8 +1300,6 @@ Customizable sliding view controller container.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1427,8 +1327,6 @@ Manage your Homebrew formulas with style using Cakebrew.
 
 **Topics**：-
 
-
-
 ---
 
 ### 152. ColinEberhardt/VCTransitionsLibrary
@@ -1454,8 +1352,6 @@ iOS7动画控制器和交互控制器的集合，提供翻转、折叠等各种�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1483,8 +1379,6 @@ UINavigationBar 类别允许您动态更改其外观
 
 **Topics**：-
 
-
-
 ---
 
 ### 154. facebookarchive/Tweaks
@@ -1510,8 +1404,6 @@ An easy way to fine-tune, and adjust parameters for iOS apps in development.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1539,8 +1431,6 @@ An easy way to fine-tune, and adjust parameters for iOS apps in development.
 
 **Topics**：-
 
-
-
 ---
 
 ### 156. jspahrsummers/libextobjc
@@ -1566,8 +1456,6 @@ A Cocoa library to extend the Objective-C programming language.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1595,8 +1483,6 @@ macOS 的简单快捷菜单
 
 **Topics**：-
 
-
-
 ---
 
 ### 158. johnno1962/InjectionIII
@@ -1622,8 +1508,6 @@ Re-write of Injection for Xcode in (mostly) Swift
 
 
 **Topics**：eval, hot-reload, injection, ios-simulator, macos, remote-control, reverse-engineering, storyboard-injection, swift, xcode
-
-
 
 ---
 
@@ -1651,8 +1535,6 @@ Re-write of Injection for Xcode in (mostly) Swift
 
 **Topics**：-
 
-
-
 ---
 
 ### 160. kasper/phoenix
@@ -1678,8 +1560,6 @@ A lightweight macOS window and app manager scriptable with JavaScript
 
 
 **Topics**：-
-
-
 
 ---
 

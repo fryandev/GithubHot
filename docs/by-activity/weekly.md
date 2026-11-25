@@ -1,9 +1,9 @@
 # 📅 最近30天活跃
 
 > 📅 最近30天活跃 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
-共收录 **29** 个项目
+共收录 **28** 个项目
 
 
 ## 项目列表
@@ -31,9 +31,6 @@ Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
 
 **Topics**：adb, adblock, android-tv, android-tv-launcher, apple-tv, bloatware-removal, claude-code, debloat, fire-tv, google-tv, launcher, privacy, smart-tv, sony-bravia, tcl, vibe-coding, xiaomi
 
-**中文Topics**：adb, adblock, android-tv, android-tv-launcher, apple-tv, bloatware-removal, claude-code, debloat, fire-tv, google-tv, launcher, privacy, smart-tv, sony-bravia, tcl, vibe-coding, xiaomi
-
-
 ---
 
 ### 2. deepseek-ai/DeepInfer
@@ -57,8 +54,6 @@ DeepInfer: High-performance, large-scale inference framework for DeepSeek models
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -84,9 +79,6 @@ Play your own Tears of the Kingdom and Breath of the Wild natively on Apple sili
 
 **Topics**：apple-silicon, arm64, breath-of-the-wild, game-port, ios, ipados, macos, metal, native-port, tears-of-the-kingdom, ultrawide, zelda
 
-**中文Topics**：apple-silicon, arm64, breath-of-the-wild, game-port, ios, ipados, macos, metal, native-port, tears-of-the-kingdom, ultrawide, zelda
-
-
 ---
 
 ### 4. pengchujin/aerial-tv
@@ -110,8 +102,6 @@ Play your own Tears of the Kingdom and Breath of the Wild natively on Apple sili
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -137,9 +127,6 @@ A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One butto
 
 **Topics**：android-tv, claude-code, google-tv, home-screen, launcher, no-ads, open-source, samsung-tizen, tizen, tmdb, webos
 
-**中文Topics**：android-tv, claude-code, google-tv, home-screen, launcher, no-ads, open-source, samsung-tizen, tizen, tmdb, webos
-
-
 ---
 
 ### 6. HeyPuter/everything
@@ -163,9 +150,6 @@ We're rebuilding and open-sourcing the world’s software from scratch.
 
 
 **Topics**：adobe, cad, microsoft, office, photoshop, saas, spreadsheet
-
-**中文Topics**：adobe, cad, microsoft, office, photoshop, saas, spreadsheet
-
 
 ---
 
@@ -191,9 +175,6 @@ The coding intelligence and skills for Hermes Agent ⚚ just install once. then 
 
 **Topics**：agent, ai, ai-agent, ai-tools, claude-code, codex, hermes-agent, hermes-skill, skills
 
-**中文Topics**：agent, ai, ai-agent, ai-tools, claude-code, codex, hermes-agent, hermes-skill, skills
-
-
 ---
 
 ### 8. xiaoyang111222/cn-math-taxonomy
@@ -217,8 +198,6 @@ The coding intelligence and skills for Hermes Agent ⚚ just install once. then 
 
 
 **Topics**：chinese, curriculum, diagnostic, edtech, education, elementary-school, english, high-school, junior-high-school, k12, knowledge-graph, math, mathematics, middle-school, open-data, primary-school
-
-
 
 ---
 
@@ -244,8 +223,6 @@ GPU tensor unlock source for RTX 4090 and experimental RTX 4070 Ti SUPER; firmwa
 
 **Topics**：-
 
-
-
 ---
 
 ### 10. JoasASantos/REA-Prompts
@@ -269,9 +246,6 @@ REAP - Prompts for you to use REA (Reverse Engineer Anything), get the most out 
 
 
 **Topics**：prompt-engineering, rea, reverse-enginnering
-
-**中文Topics**：prompt-engineering, rea, reverse-enginnering
-
 
 ---
 
@@ -297,38 +271,9 @@ Open-source AI coworkers that each get a computer of their own: a browser, files
 
 **Topics**：ag-ui, agent-governance, ai-agents, browser-automation, copilotkit, generative-ui, mcp
 
-**中文Topics**：ag-ui, agent-governance, ai-agents, browser-automation, copilotkit, generative-ui, mcp
-
-
 ---
 
-### 12. unclebob/ub-mode
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/unclebob/ub-mode](https://github.com/unclebob/ub-mode) |
-| ⭐ Stars | 5482 |
-| 🍴 Forks | 301 |
-| 👀 Watchers | 5482 |
-| 📝 Open Issues | 8 |
-| 💻 主语言 | 未知 |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-10-25 |
-| 🔄 最后更新 | 2026-10-31 |
-| 📜 License | 未知 |
-
-**简介**：
-暂无描述
-
-
-
-**Topics**：-
-
-
-
----
-
-### 13. rddmwmddr/android-ad-cleaner
+### 12. rddmwmddr/android-ad-cleaner
 
 | 属性 | 信息 |
 |---|---|
@@ -350,11 +295,9 @@ Open-source AI coworkers that each get a computer of their own: a browser, files
 
 **Topics**：adb, ai-agent, android, coloros, debloat, hyperos, magicos, originos
 
-
-
 ---
 
-### 14. QingYunA/answer-me-with-html
+### 13. QingYunA/answer-me-with-html
 
 | 属性 | 信息 |
 |---|---|
@@ -376,12 +319,9 @@ Answer me with HTML — an agent skill that answers hard questions with a one-pa
 
 **Topics**：agent-skill, ai-agent, claude-code, claude-code-skill, claude-skill, claude-skills, cli, diagram, dsh-plugin, explainer, html, llm, ste100
 
-**中文Topics**：agent-skill, ai-agent, claude-code, claude-code-skill, claude-skill, claude-skills, cli, diagram, dsh-plugin, explainer, html, llm, ste100
-
-
 ---
 
-### 15. anhao/ai-pose-gallery-zh
+### 14. anhao/ai-pose-gallery-zh
 
 | 属性 | 信息 |
 |---|---|
@@ -403,11 +343,9 @@ Answer me with HTML — an agent skill that answers hard questions with a one-pa
 
 **Topics**：ai-art, chinese, cloudflare-pages, gallery, i18n, pose, reference-images, static-site
 
-
-
 ---
 
-### 16. interplains/Zero-Breach-Toolkit
+### 15. interplains/Zero-Breach-Toolkit
 
 | 属性 | 信息 |
 |---|---|
@@ -429,11 +367,9 @@ Free, open-source, offline checks for traces of known mercenary spyware. Works o
 
 **Topics**：-
 
-
-
 ---
 
-### 17. storytold/craft-anything
+### 16. storytold/craft-anything
 
 | 属性 | 信息 |
 |---|---|
@@ -455,11 +391,9 @@ Craft Anything: understand how any software works, and craft your own.
 
 **Topics**：-
 
-
-
 ---
 
-### 18. deepseek-ai/dsh-superagent-prototype
+### 17. deepseek-ai/dsh-superagent-prototype
 
 | 属性 | 信息 |
 |---|---|
@@ -481,11 +415,9 @@ Towards a More Autonomous Agent System
 
 **Topics**：-
 
-
-
 ---
 
-### 19. ccch1mneyyy/dsh-Go
+### 18. ccch1mneyyy/dsh-Go
 
 | 属性 | 信息 |
 |---|---|
@@ -507,11 +439,9 @@ dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你�
 
 **Topics**：ai-agent, android, android-app, coding-agent, deepseek, deepseek-harness, dsh, dsh-plugin, dsh-tui, flutter, llm
 
-
-
 ---
 
-### 20. heydamir/unslop
+### 19. heydamir/unslop
 
 | 属性 | 信息 |
 |---|---|
@@ -533,11 +463,9 @@ A Claude skill that turns vibecoded, AI-looking UI into a designed interface
 
 **Topics**：-
 
-
-
 ---
 
-### 21. zortos293/Lichii
+### 20. zortos293/Lichii
 
 | 属性 | 信息 |
 |---|---|
@@ -559,11 +487,9 @@ VERY experimental Nintendo Switch 2 emulator
 
 **Topics**：-
 
-
-
 ---
 
-### 22. Minireel/HGhub
+### 21. Minireel/HGhub
 
 | 属性 | 信息 |
 |---|---|
@@ -585,12 +511,9 @@ Plug-in media player
 
 **Topics**：android, drama, free, movie-web-app, reels, windows
 
-**中文Topics**：android, drama, free, movie-web-app, reels, windows
-
-
 ---
 
-### 23. wangzan101/Mika
+### 22. wangzan101/Mika
 
 | 属性 | 信息 |
 |---|---|
@@ -612,12 +535,9 @@ An on-device AI agent for Android that operates apps and the web to get things d
 
 **Topics**：accessibility, ai-agent, android, automation, jetpack-compose, kotlin, llm, mobile-agent
 
-**中文Topics**：accessibility, ai-agent, android, automation, jetpack-compose, kotlin, llm, mobile-agent
-
-
 ---
 
-### 24. huamidev/GestaltX
+### 23. huamidev/GestaltX
 
 | 属性 | 信息 |
 |---|---|
@@ -639,11 +559,9 @@ An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device prese
 
 **Topics**：-
 
-
-
 ---
 
-### 25. patch-gg/pixelfx
+### 24. patch-gg/pixelfx
 
 | 属性 | 信息 |
 |---|---|
@@ -665,12 +583,9 @@ An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device prese
 
 **Topics**：agent-skills, animation, canvas, claude-code-plugin, gamedev, pixel-art, sprite-sheet, vfx
 
-**中文Topics**：agent-skills, animation, canvas, claude-code-plugin, gamedev, pixel-art, sprite-sheet, vfx
-
-
 ---
 
-### 26. valentderah/totk-pc-recomp
+### 25. valentderah/totk-pc-recomp
 
 | 属性 | 信息 |
 |---|---|
@@ -692,12 +607,9 @@ Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Wind
 
 **Topics**：game, linux, port, recompilation, windows
 
-**中文Topics**：game, linux, port, recompilation, windows
-
-
 ---
 
-### 27. KKKKhazix/agent-autoloop
+### 26. KKKKhazix/agent-autoloop
 
 | 属性 | 信息 |
 |---|---|
@@ -719,11 +631,9 @@ Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Wind
 
 **Topics**：ai-agents, automation, claude-code, cli, codex, event-driven, mcp, nodejs, self-hosted, typescript, workflow
 
-
-
 ---
 
-### 28. tangerineturtle1/NX2navi
+### 27. tangerineturtle1/NX2navi
 
 | 属性 | 信息 |
 |---|---|
@@ -745,11 +655,9 @@ Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Wind
 
 **Topics**：-
 
-
-
 ---
 
-### 29. JenkinWoo/sheeridVerify
+### 28. JenkinWoo/sheeridVerify
 
 | 属性 | 信息 |
 |---|---|
@@ -770,8 +678,6 @@ Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Wind
 
 
 **Topics**：-
-
-
 
 ---
 

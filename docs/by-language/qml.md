@@ -1,7 +1,7 @@
 # 💻 QML 热门项目
 
 > 使用 QML 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **7** 个项目
 
@@ -33,8 +33,6 @@ A good looking terminal emulator which mimics the old cathode display...
 
 **Topics**：linux, macos, qml, qt, retro, terminal
 
-
-
 ---
 
 ### 2. end-4/dots-hyprland
@@ -60,8 +58,6 @@ Usability-first dotfiles
 
 
 **Topics**：dotfiles, hyprland, linux, material-design, quickshell, rice, ricing, unixporn, wayland
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Usability-first dotfiles
 
 **Topics**：caelestia, dotfiles, hyprland, hyprland-rice, linux, qt6, quickshell, rice, wayland
 
-
-
 ---
 
 ### 4. noctalia-dev/noctalia-shell
@@ -116,8 +110,6 @@ A sleek and minimal desktop shell thoughtfully crafted for Wayland.
 
 
 **Topics**：dotfiles, hyprland, linux, niri, noctalia, quickshell, rice
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Desktop shell for wayland compositors built with Quickshell & GO, optimized for 
 
 **Topics**：dwl, go, hyprland, labwc, mangowc, niri, quickshell, sway, theme, tiling-window-manager, wayland
 
-
-
 ---
 
 ### 6. ilyamiro/nixos-configuration
@@ -173,8 +163,6 @@ Configuration for my NixOS setup
 
 **Topics**：-
 
-
-
 ---
 
 ### 7. mylinuxforwork/dotfiles
@@ -200,8 +188,6 @@ ML4W 操作系统 - Dotfiles for Hyprland - 动态平铺窗口管理器 Hyprland
 
 
 **Topics**：arch, configuration, fedora, hyprland, linux, opensuse-tumbleweed
-
-
 
 ---
 

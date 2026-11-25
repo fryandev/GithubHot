@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 91 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 91/123 页）
@@ -33,8 +33,6 @@ magic-trace 收集并显示进程正在执行的操作的高分辨率跟踪
 
 **Topics**：intel, introspection, performance-tools, profile, tracing, visualizer, x86
 
-
-
 ---
 
 ### 9002. sbt/sbt
@@ -60,8 +58,6 @@ sbt，交互式构建工具
 
 
 **Topics**：build-tool, sbt, scala, zinc
-
-
 
 ---
 
@@ -89,8 +85,6 @@ sbt，交互式构建工具
 
 **Topics**：automation, bitbucket, ci, circle, code-review, danger, github, gitlab, travis
 
-
-
 ---
 
 ### 9004. laruence/yaf
@@ -116,8 +110,6 @@ Fast php framework written in c, built in php extension
 
 
 **Topics**：c, php, php-framework, yaf
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Selenium/WebDriver 协议的 PHP 客户端。以前的 facebook/php-webdriver
 
 **Topics**：php-webdriver, selenium, selenium-php, selenium-webdriver, w3c-webdriver, webdriver
 
-
-
 ---
 
 ### 9006. lambci/docker-lambda
@@ -173,8 +163,6 @@ Docker images and test runners that replicate the live AWS Lambda environment
 
 **Topics**：-
 
-
-
 ---
 
 ### 9007. microsoft/typespec
@@ -198,8 +186,6 @@ Docker images and test runners that replicate the live AWS Lambda environment
 
 
 **Topics**：json-schema, openapi3, protobuf, typespec
-
-
 
 ---
 
@@ -227,8 +213,6 @@ Framework agnostic sliced/tiled inference + interactive ui + error analysis plot
 
 **Topics**：coco, computer-vision, deep-learning, explainable-ai, fiftyone, hacktoberfest, huggingface, instance-segmentation, large-image, machine-learning, object-detection, open-vocabulary-detection, oriented-object-detection, python, pytorch, remote-sensing, satellite, small-object-detection, tiling, yolo26
 
-
-
 ---
 
 ### 9009. TheoKanning/openai-java
@@ -255,8 +239,6 @@ Java 中的 OpenAI Api 客户端
 
 **Topics**：gpt3, java, openai
 
-
-
 ---
 
 ### 9010. Louiszhai/tool
@@ -281,9 +263,6 @@ Java 中的 OpenAI Api 客户端
 
 **Topics**：mac, tool
 
-**中文Topics**：苹果, 工具
-
-
 ---
 
 ### 9011. dotnetcore/Util
@@ -307,9 +286,6 @@ Util是一个.Net平台下的应用框架，旨在提升中小团队的开发能
 
 
 **Topics**：angular, aspnetcore, dotnetcore, efcore, framework, ng-zorro, taghelper
-
-**中文Topics**：angular, ASPNET核心, 点网核心, 埃弗科雷, 框架, 奥夫佐罗, 标签助手
-
 
 ---
 
@@ -337,8 +313,6 @@ Calibre-Web 但自动化且具有大量新功能！完全自动化并简化您�
 
 **Topics**：automation, calibre, calibre-web, conversion, docker, ebook, ebooks, epub, import, kepub, kindle, kobo, self-hosted
 
-
-
 ---
 
 ### 9013. dotnet/winforms
@@ -364,8 +338,6 @@ Windows Forms 是一个用于构建 Windows 桌面应用程序的 .NET UI 框架
 
 
 **Topics**：desktop, hacktoberfest, help-wanted, windows-forms, winforms
-
-
 
 ---
 
@@ -393,8 +365,6 @@ A Reliable, Flexible, Fast and Powerful download engine.
 
 **Topics**：fast, filedownloader, flexible, powerful, reliable
 
-
-
 ---
 
 ### 9015. HKUDS/AI-Researcher
@@ -420,8 +390,6 @@ A Reliable, Flexible, Fast and Powerful download engine.
 
 
 **Topics**：ai-researcher
-
-
 
 ---
 
@@ -449,8 +417,6 @@ An application observability facade for the most popular observability tools. Th
 
 **Topics**：cloud-native, java, metrics, microservices, monitoring, observability
 
-
-
 ---
 
 ### 9017. draftdev/startup-marketing-checklist
@@ -476,8 +442,6 @@ A checklist of tactics for marketing your startup.
 
 
 **Topics**：automation, marketing, startups, tools
-
-
 
 ---
 
@@ -505,8 +469,6 @@ Beautiful animated Alert View. Written in Swift
 
 **Topics**：-
 
-
-
 ---
 
 ### 9019. baichuan-inc/Baichuan-7B
@@ -532,8 +494,6 @@ A large-scale 7B pretraining language model developed by BaiChuan-Inc.
 
 
 **Topics**：artificial-intelligence, ceval, chatgpt, chinese, gpt-4, huggingface, large-language-models, llama, mmlu, natural-language-processing
-
-
 
 ---
 
@@ -561,8 +521,6 @@ Free Security and Hacking eBooks
 
 **Topics**：cloud-security, cyber-security, ebooks, forensics, hackers-handbook, hacking, hacking-ebooks, kali-linux, penetration-testing, security
 
-
-
 ---
 
 ### 9021. zplug/zplug
@@ -588,8 +546,6 @@ zsh 的下一代插件管理器 — 通过并行安装和延迟加载来管理�
 
 
 **Topics**：zplug, zsh
-
-
 
 ---
 
@@ -617,8 +573,6 @@ Powerful, mature open-source cross-platform game engine for Python and C++, deve
 
 **Topics**：c-plus-plus, cross-platform, game-development, game-engine, gamedev, multi-platform, open-source, opengl, panda3d, panda3d-game-engine, python
 
-
-
 ---
 
 ### 9023. wang-bin/QtAV
@@ -644,8 +598,6 @@ A cross-platform multimedia framework based on Qt and FFmpeg. 基于Qt和FFmpeg�
 
 
 **Topics**：c-plus-plus, ffmpeg, multimedia, player, qtav, video
-
-
 
 ---
 
@@ -673,8 +625,6 @@ Create WordPress themes with beautiful OOP code and the Twig Template Engine
 
 **Topics**：hactoberfest, php, timber, twig, upstatement, wordpress
 
-
-
 ---
 
 ### 9025. nerfstudio-project/gsplat
@@ -700,8 +650,6 @@ CUDA 加速高斯泼溅光栅化
 
 
 **Topics**：gaussian-splatting
-
-
 
 ---
 
@@ -729,8 +677,6 @@ Like Underscore, but lazier
 
 **Topics**：-
 
-
-
 ---
 
 ### 9027. toolgood/ToolGood.Words
@@ -755,9 +701,6 @@ Like Underscore, but lazier
 
 **Topics**：aho-corasick, dotnet, filter, golang, java, javascript, pinyin, python, sensitive-word-filter, string-matching, stringsearch, text-filter, text-matching, text-search, textfilter, textsearch, trietree, word-filter, wordfilter, wordssearch
 
-**中文Topics**：阿霍科拉西克, 点网, 筛选, 戈兰, java, javascript, 拼音, python, 敏感词过滤器, 字符串匹配, 字符串搜索, 文本过滤器, 文本匹配, 文本搜索, 文本过滤器, 文本搜索, 特里树, 词过滤器, 词过滤器, 词搜索
-
-
 ---
 
 ### 9028. skyming/iOS-Performance-Optimization
@@ -781,8 +724,6 @@ Like Underscore, but lazier
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -810,8 +751,6 @@ Automate the creation of a lab environment complete with security tooling and lo
 
 **Topics**：ansible, detection, detectionlab, dfir, dfir-automation, information-security, lab-environment, osquery, packer, powershell, sysmon, terraform, vagrant, vagrantfile
 
-
-
 ---
 
 ### 9030. adamchainz/django-cors-headers
@@ -837,8 +776,6 @@ Django app for handling the server headers required for Cross-Origin Resource Sh
 
 
 **Topics**：cors, django
-
-
 
 ---
 
@@ -866,8 +803,6 @@ A lightweight, easy to use Javascript <span> injector for radical Web Typography
 
 **Topics**：-
 
-
-
 ---
 
 ### 9032. chaiNNer-org/chaiNNer
@@ -893,8 +828,6 @@ A node-based image processing GUI aimed at making chaining image processing task
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -922,8 +855,6 @@ A personal experimental C++ Syntax 2 -> Syntax 1 compiler
 
 **Topics**：-
 
-
-
 ---
 
 ### 9034. mono/SkiaSharp
@@ -949,8 +880,6 @@ SkiaSharp 是基于 Google 的 Skia 图形库的 .NET 平台跨平台 2D 图形 
 
 
 **Topics**：android, cross-platform, dot-net, dotnet, graphics, hacktoberfest, ios, macos, skia, skiasharp, windows, xamarin
-
-
 
 ---
 
@@ -978,8 +907,6 @@ webpack 的力量，为我们其他人提炼出来。
 
 **Topics**：laravel, webpack
 
-
-
 ---
 
 ### 9036. assaf/zombie
@@ -1005,8 +932,6 @@ Insanely fast, full-stack, headless browser testing using node.js
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1034,8 +959,6 @@ A typescript interactive engine, support 2D, 3D, animation, physics, built on We
 
 **Topics**：2d, 3d, animation, graphics, html5, input, javascript, physics, typescript, web3d, webgl, webgl2
 
-
-
 ---
 
 ### 9038. mcxiaoke/android-volley
@@ -1061,8 +984,6 @@ DEPRECATED
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1090,8 +1011,6 @@ Stellar.js - 视差滚动变得简单
 
 **Topics**：-
 
-
-
 ---
 
 ### 9040. traex/RippleEffect
@@ -1118,8 +1037,6 @@ Android API 9+ 的 Material Design 波纹效果实现
 
 **Topics**：-
 
-
-
 ---
 
 ### 9041. HaujetZhao/CapsWriter-Offline
@@ -1143,8 +1060,6 @@ PC 端语音输入工具，离线识别，高准确率、低延迟，支持热�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1172,8 +1087,6 @@ Automatically generates Rust FFI bindings to C (and some C++) libraries.
 
 **Topics**：bindings, codegen, ffi
 
-
-
 ---
 
 ### 9043. lidangzzz/How-to-run
@@ -1197,9 +1110,6 @@ Automatically generates Rust FFI bindings to C (and some C++) libraries.
 
 
 **Topics**：computer-science, python
-
-**中文Topics**：计算机科学, python
-
 
 ---
 
@@ -1227,8 +1137,6 @@ Lossy PNG compressor — pngquant command based on libimagequant library
 
 **Topics**：c, conversion, image-optimization, palette, png, png-compression, pngquant, quality, quantization, smaller, stdin
 
-
-
 ---
 
 ### 9045. alda-lang/alda
@@ -1254,8 +1162,6 @@ A music programming language for musicians. :notes:
 
 
 **Topics**：alda, hacktoberfest, music, music-composition, music-programming, music-programming-language, programming-language
-
-
 
 ---
 
@@ -1283,8 +1189,6 @@ Text editor - Notes & ToDo (for Android) - Markdown, todo.txt, plaintext, math, 
 
 **Topics**：android-app, asciidoc, class, clipboard, editor, education, hacktoberfest, markdown, markdown-editor, org-mode, orgmode, plaintext, school, syncthing, task-list, todo, todolist, todotxt, university, zim-wiki
 
-
-
 ---
 
 ### 9047. pagekit/pagekit
@@ -1310,8 +1214,6 @@ Pagekit CMS
 
 
 **Topics**：cms, content, content-management, pagekit, php, symfony, vue, website
-
-
 
 ---
 
@@ -1339,8 +1241,6 @@ RxJava 2 Android 示例 - 如何在 Android 中使用 RxJava 2
 
 **Topics**：android, example, examples, migrations, rxandroid, rxjava, rxjava2, sample, samples, tutorial, tutorials
 
-
-
 ---
 
 ### 9049. awslabs/gluonts
@@ -1366,8 +1266,6 @@ Python 中的概率时间序列建模
 
 
 **Topics**：artificial-intelligence, aws, data-science, deep-learning, forecasting, machine-learning, mxnet, neural-networks, pytorch, sagemaker, time-series, time-series-forecasting, time-series-prediction, timeseries, torch
-
-
 
 ---
 
@@ -1395,8 +1293,6 @@ Python 中的概率时间序列建模
 
 **Topics**：-
 
-
-
 ---
 
 ### 9051. redecentralize/alternative-internet
@@ -1422,8 +1318,6 @@ A collection of interesting new networks and tech aiming at decentralisation (in
 
 
 **Topics**：decentralization, decentralized-applications
-
-
 
 ---
 
@@ -1451,8 +1345,6 @@ The easiest, full-featured wireless router setup for Debian-based devices. Perio
 
 **Topics**：armbian, debian, dnsmasq, hostapd, iot, kali-linux, lighttpd, networking, orangepi, raspap, raspberry-pi, raspberrypi, router, rpi, wi-fi, wifi, wireless
 
-
-
 ---
 
 ### 9053. kizitonwose/Calendar
@@ -1478,8 +1370,6 @@ A highly customizable calendar view and compose library for Android and Kotlin M
 
 
 **Topics**：android, calendar, calendar-library, calendarview, compose, compose-calendar, compose-calendar-library, compose-multiplatform, date, date-range, date-range-picker, datepicker, heatmap-calendar, kmp, kmp-library, kotlin, kotlin-multiplatform, month-calendar, week-calendar, year-calendar
-
-
 
 ---
 
@@ -1507,8 +1397,6 @@ A lightweight, fast and extensible game server for Minecraft
 
 **Topics**：android, c-plus-plus, cuberite, linux, lua, minecraft, plugins, raspberry-pi, server, windows
 
-
-
 ---
 
 ### 9055. bendc/animateplus
@@ -1534,8 +1422,6 @@ A+ animation module for the modern web
 
 
 **Topics**：animation, css, design, javascript, motion, svg
-
-
 
 ---
 
@@ -1563,8 +1449,6 @@ An open-source authorization as a service inspired by Google Zanzibar, designed 
 
 **Topics**：abac, access-control, acl, authorization, ciam, cloud-native, distributed, fga, fine-grained-access-control, golang, grpc, kubernetes, least-privilege, permission, permissions, rbac, rebac, security, zanzibar
 
-
-
 ---
 
 ### 9057. mdbloice/Augmentor
@@ -1590,8 +1474,6 @@ Image augmentation library in Python for machine learning.
 
 
 **Topics**：augmentation, deep-learning, machine-learning, neural-networks
-
-
 
 ---
 
@@ -1619,8 +1501,6 @@ lumberjack 是 Go 的日志滚动包
 
 **Topics**：-
 
-
-
 ---
 
 ### 9059. devtron-labs/devtron
@@ -1647,8 +1527,6 @@ The only Kubernetes dashboard you need
 
 **Topics**：aks, appops, argocd, continuous-deployment, dashboard, deployment, deployment-automation, deployment-pipeline, deployment-strategy, devtron, eks, gitops, gke, hacktoberfest, kubectl, kubernetes, kubernetes-dashboard, kubernetes-deployment, release-automation, workflow-engine
 
-
-
 ---
 
 ### 9060. dnoegel/php-xdg-base-dir
@@ -1672,8 +1550,6 @@ The only Kubernetes dashboard you need
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1701,8 +1577,6 @@ AI 原生开源 Next.js 商务。由条纹提供支持。使用类型安全的 C
 
 **Topics**：ai-friendly, ai-native, bun, commerce, nextjs, reactjs, stripe, tailwindcss, typescript
 
-
-
 ---
 
 ### 9062. drawrowfly/tiktok-scraper
@@ -1729,8 +1603,6 @@ TikTok 刮刀。下载视频帖子、收集用户/趋势/主题标签/音乐提�
 
 **Topics**：-
 
-
-
 ---
 
 ### 9063. xhongc/music-tag-web
@@ -1754,9 +1626,6 @@ TikTok 刮刀。下载视频帖子、收集用户/趋势/主题标签/音乐提�
 
 
 **Topics**：docker, mp3tag, music, music-tag, musictag, nas, navidrome, tag
-
-**中文Topics**：docker, mp3标签, 音乐, 音乐标签, 音乐标签, 纳斯, 导航场, 标签
-
 
 ---
 
@@ -1784,8 +1653,6 @@ Windows、MacOS 和 Linux 上的 Flutter - 基于 Flutter Embedding、Go 和 GLF
 
 **Topics**：cross-platform, desktop, flutter, glfw, go, golang, hover, linux, macos, ui, windows
 
-
-
 ---
 
 ### 9065. rainyear/python3-in-one-pic
@@ -1811,8 +1678,6 @@ Learn python3 in one picture.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1840,8 +1705,6 @@ Learn python3 in one picture.
 
 **Topics**：-
 
-
-
 ---
 
 ### 9067. lewislulu/html-ppt-skill
@@ -1867,8 +1730,6 @@ HTML PPT Studio — AgentSkill 具有 24 个主题、31 种布局、20 多个动
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1896,8 +1757,6 @@ Android万能的Adapter for ListView,RecyclerView,GridView等，支持多种Item
 
 **Topics**：-
 
-
-
 ---
 
 ### 9069. jondot/hygen
@@ -1923,8 +1782,6 @@ The simple, fast, and scalable code generator that lives in your project.
 
 
 **Topics**：cli, generator, nodejs, tools
-
-
 
 ---
 
@@ -1952,8 +1809,6 @@ Kotlin 的模拟库
 
 **Topics**：argument-matchers, chain-calls, hacktoberfest, kotlin, matcher, mock, mocking-framework, tdd, testing, verification
 
-
-
 ---
 
 ### 9071. google/tf-quant-finance
@@ -1979,8 +1834,6 @@ High-performance TensorFlow library for quantitative finance.
 
 
 **Topics**：finance, gpu, gpu-computing, high-performance, high-performance-computing, numerical-integration, numerical-methods, numerical-optimization, python, quantitative-finance, quantlib, tensorflow
-
-
 
 ---
 
@@ -2008,8 +1861,6 @@ Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much bet
 
 **Topics**：ajaxterm, anyterm, hacktoberfest, hacktoberfest-accepted, terminal, wetty, xterm, xterm-js, xtermjs
 
-
-
 ---
 
 ### 9073. ConfettiFX/The-Forge
@@ -2035,8 +1886,6 @@ The Forge 跨平台框架 PC Windows、Steamdeck（原生）、光线追踪、ma
 
 
 **Topics**：android, directx, directx12, ios, linux, linux-ubuntu, macos, metal, multi-gpu, multi-threading, ps4, ps5, ray-tracing, shader-translator, shaders, visibility-buffer, vulkan, vulkan-api, vulkan-sdk, xbox
-
-
 
 ---
 
@@ -2064,8 +1913,6 @@ dperf：基于DPDK的高性能网络负载测试工具
 
 **Topics**：benchmark, dpdk, l4lb, linux-networking, load-testing, network-benchmarking, packet-generator, performance, performance-testing, tcp, user-space-networking, user-space-tcp
 
-
-
 ---
 
 ### 9075. wangyu-/UDPspeeder
@@ -2091,8 +1938,6 @@ A Tunnel which Improves your Network Quality on a High-latency Lossy Link by usi
 
 
 **Topics**：ecc, fec, proxy, reed-solomon, tunnel, udp, udp-tunnel
-
-
 
 ---
 
@@ -2120,8 +1965,6 @@ Contains latest company wise questions of LeetCode as of May 2026.
 
 **Topics**：amazon-interview, apple-interview, facebook-interview, google-interview, interview, interview-questions, leetcode, leetcode-companies, leetcode-company-questions, leetcode-company-wise-questions, leetcode-java, leetcode-premium, leetcode-questions, linkedin-interview, meta-interview, microsoft-interview, premium
 
-
-
 ---
 
 ### 9077. hanmin0822/MisakaTranslator
@@ -2145,9 +1988,6 @@ Contains latest company wise questions of LeetCode as of May 2026.
 
 
 **Topics**：comic, csharp, galgame, manga, manga-reader, translate, translator, visual-novel
-
-**中文Topics**：漫画, 夏普, 加尔游戏, 漫画, 漫画阅读器, 翻译, 翻译者, 视觉小说
-
 
 ---
 
@@ -2175,8 +2015,6 @@ Decompilation of The Legend of Zelda: Ocarina of Time
 
 **Topics**：-
 
-
-
 ---
 
 ### 9079. tastejs/awesome-app-ideas
@@ -2202,8 +2040,6 @@ List of awesome app ideas
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2231,8 +2067,6 @@ iOS 的视图控制器，允许用户裁剪 UIImage 对象的一部分
 
 **Topics**：cocoapods, crop, crop-image, cropper, cropping, image, image-processing, ios, podfile, swift, uiimage, view, viewcontroller
 
-
-
 ---
 
 ### 9081. notwaldorf/tiny-care-terminal
@@ -2258,8 +2092,6 @@ iOS 的视图控制器，允许用户裁剪 UIImage 对象的一部分
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2287,8 +2119,6 @@ DMCA 之前的原始 nirholas/claude 代码并已删除。一旦一切清除，�
 
 **Topics**：-
 
-
-
 ---
 
 ### 9083. PySpur-Dev/pyspur
@@ -2314,8 +2144,6 @@ A visual playground for agentic workflows: Iterate over your agents 10x faster
 
 
 **Topics**：agent, agents, ai, builder, deepseek, framework, gemini, graph, human-in-the-loop, llm, llms, loops, multimodal, ollama, python, rag, reasoning, tool, trace, workflow
-
-
 
 ---
 
@@ -2343,8 +2171,6 @@ A visual playground for agentic workflows: Iterate over your agents 10x faster
 
 **Topics**：analytics, angular, api, bootstrap, html, javascript, json, json-api, laravel, lumen-framework, modern, php, url-shortener
 
-
-
 ---
 
 ### 9085. guanpengchn/awesome-books
@@ -2368,9 +2194,6 @@ A visual playground for agentic workflows: Iterate over your agents 10x faster
 
 
 **Topics**：books, chinese, pdf
-
-**中文Topics**：图书, 中国人, pdf
-
 
 ---
 
@@ -2398,8 +2221,6 @@ An easy, flexible way to add a shimmering effect to any view in an Android app.
 
 **Topics**：-
 
-
-
 ---
 
 ### 9087. jamesstringer90/Easy-GPU-PV
@@ -2425,8 +2246,6 @@ A Project dedicated to making GPU Partitioning on Windows easier!
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2454,8 +2273,6 @@ A Project dedicated to making GPU Partitioning on Windows easier!
 
 **Topics**：astro, astro-theme, blog, blog-template, dark-theme, minimalist, static, static-site, tailwind, tailwindcss
 
-
-
 ---
 
 ### 9089. google/closure-library
@@ -2481,8 +2298,6 @@ Google 的通用 JavaScript 库
 
 
 **Topics**：closure, closure-library, goog, google, javascript
-
-
 
 ---
 
@@ -2510,8 +2325,6 @@ The ultimate WinRM shell for hacking/pentesting
 
 **Topics**：docker, evil-winrm, hacking, kerberos, pass-the-hash, pentest, pentesting, pentesting-windows, powershell, psrp, remote-management, ruby, shell, win-rm, winrm
 
-
-
 ---
 
 ### 9091. hacdias/webdav
@@ -2537,8 +2350,6 @@ A simple and standalone WebDAV server.
 
 
 **Topics**：filesystem, go, http, server, webdav
-
-
 
 ---
 
@@ -2566,8 +2377,6 @@ Xteink X3 和 X4 电子纸显示屏阅读器的固件
 
 **Topics**：-
 
-
-
 ---
 
 ### 9093. LWJGL/lwjgl3
@@ -2593,8 +2402,6 @@ LWJGL 是一个 Java 库，支持跨平台访问流行的本机 API，可用于�
 
 
 **Topics**：bindings, fmod, freetype, glfw, harfbuzz, java, kotlin, lwjgl, openal, opencl, opengl, opengl-es, openxr, vr, vulkan
-
-
 
 ---
 
@@ -2622,8 +2429,6 @@ A web component for visual art and creative coding
 
 **Topics**：creative-coding, css, css-doodle, generative, generative-art, patterns, visual-art, web-component
 
-
-
 ---
 
 ### 9095. chatopera/Synonyms
@@ -2647,9 +2452,6 @@ A web component for visual art and creative coding
 
 
 **Topics**：ai, chatbot, nlp, synonyms
-
-**中文Topics**：ai, 聊天机器人, nlp, 同义词
-
 
 ---
 
@@ -2677,8 +2479,6 @@ A curated list of awesome things related to Nuxt.js
 
 **Topics**：awesome, awesome-list, nuxt, nuxtjs, tutorial, vue, welcome-pr
 
-
-
 ---
 
 ### 9097. ashleve/lightning-hydra-template
@@ -2705,8 +2505,6 @@ PyTorch 闪电 + Hydra。一个非常用户友好的 ML 实验模板。  ⚡🔥
 
 **Topics**：best-practices, config, deep-learning, hydra, mlops, project-structure, pytorch, pytorch-lightning, reproducibility, template
 
-
-
 ---
 
 ### 9098. itheima1/BlockChain
@@ -2730,9 +2528,6 @@ PyTorch 闪电 + Hydra。一个非常用户友好的 ML 实验模板。  ⚡🔥
 
 
 **Topics**：bitcion, blockchain, cryptocurrency, hyperledger, itheima
-
-**中文Topics**：比特西翁, blockchain, 加密货币, 超级账本, 伊泰马
-
 
 ---
 
@@ -2760,8 +2555,6 @@ Fast and accurate React renderer for Notion. TS batteries included. ⚡️
 
 **Topics**：nextjs, notion, notion-api, react, react-notion, typescript
 
-
-
 ---
 
 ### 9100. system-ui/theme-ui
@@ -2787,8 +2580,6 @@ Build consistent, themeable React apps based on constraint-based design principl
 
 
 **Topics**：color, design, design-system, design-tokens, emotion, layout, mdx, react, style, theme, typography, ui
-
-
 
 ---
 

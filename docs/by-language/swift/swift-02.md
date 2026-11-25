@@ -1,7 +1,7 @@
 # 💻 Swift 热门项目 - 第 2 页
 
 > 使用 Swift 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **269** 个项目
 （第 2/3 页）
@@ -33,8 +33,6 @@ A curated list of awesome ARKit projects and resources. Feel free to contribute!
 
 **Topics**：arkit, augmented-reality, ios, objective-c, swift
 
-
-
 ---
 
 ### 102. lexrus/LTMorphingLabel
@@ -60,8 +58,6 @@ A curated list of awesome ARKit projects and resources. Feel free to contribute!
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Hide menu bar icons on macOS
 
 **Topics**：macos, minimalistic, statusbar, utility
 
-
-
 ---
 
 ### 104. tw93/MiaoYan
@@ -116,8 +110,6 @@ Hide menu bar icons on macOS
 
 
 **Topics**：editor, local-first, macos, markdown, markdown-editor, notes-app, swift
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Bark 是一款 iOS 应用程序，可让您将自定义通知推送到您的 iPh
 
 **Topics**：ios, ios-app, ios-swift, mvvm, mvvm-architecture, push-notifications, rxcocoa, rxdatasources, rxswift
 
-
-
 ---
 
 ### 106. lihaoyun6/QuickRecorder
@@ -172,8 +162,6 @@ A lightweight screen recorder based on ScreenCapture Kit for macOS / 基于 Scre
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Containerization 是一个用于在 macOS 上运行 Linux 容器的 Swift 软件
 
 **Topics**：-
 
-
-
 ---
 
 ### 108. ChenYilong/CYLTabBarController
@@ -228,8 +214,6 @@ Containerization 是一个用于在 macOS 上运行 Linux 容器的 Swift 软件
 
 
 **Topics**：animation, cocoapods, darkmode, estabbar, estabbarcontroller, estabbarcontroller-swift, ios, ios26-liquid-glass, lottie, lottie-ios, objc, objective-c, swift, tabbar, tabbarcontroller, ui, uikit, view, xcode
-
-
 
 ---
 
@@ -257,8 +241,6 @@ The easiest way to install and switch between multiple versions of Xcode - with 
 
 **Topics**：combine, hacktoberfest, macos, swift, swiftui, xcode, xcode-releases
 
-
-
 ---
 
 ### 110. maxgoedjen/secretive
@@ -284,8 +266,6 @@ Protect your SSH keys with your Mac's Secure Enclave
 
 
 **Topics**：mac, secure-enclave, security, ssh
-
-
 
 ---
 
@@ -313,8 +293,6 @@ Swift 元编程，停止编写样板代码。
 
 **Topics**：code-generation, codegen, codegenerator, ios, metaprogramming, swift, templates
 
-
-
 ---
 
 ### 112. sindresorhus/Gifski
@@ -340,8 +318,6 @@ Swift 元编程，停止编写样板代码。
 
 
 **Topics**：app, convert-videos, converter, gif, gif-animation, gifski, macos, macos-app, swift, swiftui, video
-
-
 
 ---
 
@@ -369,8 +345,6 @@ The first GitHub Copilot, Codeium and ChatGPT Xcode Source Editor Extension
 
 **Topics**：chat, chatgpt, code-completion, code-generation, codeium, copilot, github-copilot, githubcopilot, macos, openai, tabby, xcode, xcode-extension, xcode-extensions
 
-
-
 ---
 
 ### 114. coteditor/CotEditor
@@ -396,8 +370,6 @@ Lightweight Plain Text Editor for macOS
 
 
 **Topics**：cocoa, coteditor, editor, mac-app, macos, macos-app, swift, texteditor
-
-
 
 ---
 
@@ -425,8 +397,6 @@ FSPagerView 是一个优雅的屏幕幻灯片库。对于制作Banner View、产
 
 **Topics**：banner, banner-slider, banner-view, infinite-scroll, ios, objective-c, pages, swift, uicollectionview, uicollectionviewlayout
 
-
-
 ---
 
 ### 116. xmartlabs/XLPagerTabStrip
@@ -452,8 +422,6 @@ Android PagerTabStrip for iOS.
 
 
 **Topics**：carthage, cocoapods, ios-libraries, ios-ui, pager-controller, swift, swift-library
-
-
 
 ---
 
@@ -481,8 +449,6 @@ Android PagerTabStrip for iOS.
 
 **Topics**：date, date-formatting, date-time, nsdate, nsdate-category, swift, swiftdate, timezone
 
-
-
 ---
 
 ### 118. patchthecode/JTAppleCalendar
@@ -508,8 +474,6 @@ The Unofficial Apple iOS Swift Calendar View. Swift calendar Library. iOS calend
 
 
 **Topics**：calendar, ios, jtapplecalendar, swift, weekview, year-calendar, year-view
-
-
 
 ---
 
@@ -537,8 +501,6 @@ An exhaustive expansion of the standard SwiftUI library.
 
 **Topics**：attributedstring, backwards-compatibility, collection-view, framework, ios, library, macos, performance, scroll, swift, swift-package-manager, swiftui, textview, visionos
 
-
-
 ---
 
 ### 120. github/CopilotForXcode
@@ -564,8 +526,6 @@ Xcode 的 AI 编码助手
 
 
 **Topics**：ai-assistant, github-copilot, intelligence, ios, macos, objective-c, swift, swiftui, xcode
-
-
 
 ---
 
@@ -593,8 +553,6 @@ A very flexible message bar for UIKit and SwiftUI.
 
 **Topics**：alerts, banner, ios, ios11, iphone-x, nib, nib-files, snackbar, swift, swift4, swiftui, ui, ui-components
 
-
-
 ---
 
 ### 122. MochiDiffusion/MochiDiffusion
@@ -620,8 +578,6 @@ Run Stable Diffusion on Mac natively
 
 
 **Topics**：ane, apple, apple-silicon, coreml, macos, neural-engine, stable-diffusion, swift, swiftui
-
-
 
 ---
 
@@ -649,8 +605,6 @@ Virtualize macOS 12 and later on Apple Silicon, VirtualBuddy is a virtual machin
 
 **Topics**：macos, virtual-machine
 
-
-
 ---
 
 ### 124. ReSwift/ReSwift
@@ -676,8 +630,6 @@ Swift 中的单向数据流 - 受 Redux 启发
 
 
 **Topics**：redux, reswift, swift, unidirectional-data-flow
-
-
 
 ---
 
@@ -705,8 +657,6 @@ Swift Web 框架和 HTTP 服务器。
 
 **Topics**：kitura, routing, server, server-side-swift, ssl, swift, web
 
-
-
 ---
 
 ### 126. BohdanOrlov/iOS-Developer-Roadmap
@@ -733,8 +683,6 @@ Roadmap to becoming an iOS developer in 2018.
 
 **Topics**：architecture, interview, ios, materials, objective-c, problem-solving, roadmap, swift, system-design
 
-
-
 ---
 
 ### 127. farzaa/clicky
@@ -758,8 +706,6 @@ Roadmap to becoming an iOS developer in 2018.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -787,8 +733,6 @@ Notes manager for macOS/iOS
 
 **Topics**：ios, macos, note-taking, notebook, notes-app, swift
 
-
-
 ---
 
 ### 129. Lakr233/vphone-cli
@@ -812,8 +756,6 @@ Notes manager for macOS/iOS
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -841,8 +783,6 @@ A declarative Auto Layout DSL for Swift :iphone::triangular_ruler:
 
 **Topics**：-
 
-
-
 ---
 
 ### 131. Juanpe/About-SwiftUI
@@ -868,8 +808,6 @@ Gathering all info published, both by Apple and by others, about new framework S
 
 
 **Topics**：apple, articles, docs, hacktoberfest, learning, list, swift, swiftui, swiftui-tutorials, uikit, videos, wwdc
-
-
 
 ---
 
@@ -897,8 +835,6 @@ SwiftUI Mastodon 客户端
 
 **Topics**：ios, mastodon, swift, swiftui
 
-
-
 ---
 
 ### 133. Cocoanetics/DTCoreText
@@ -924,8 +860,6 @@ Methods to allow using HTML code with CoreText
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -953,8 +887,6 @@ ViewAnimator 只需一行即可让您的 UI 变得栩栩如生
 
 **Topics**：animations, ios, swift, ui, uicollectionview, uikit, uistackview, uitableview, uiview
 
-
-
 ---
 
 ### 135. Stengo/DeskPad
@@ -980,8 +912,6 @@ A virtual monitor for screen sharing
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1009,8 +939,6 @@ A tool for defining design systems and using them to generate cross-platform UI 
 
 **Topics**：-
 
-
-
 ---
 
 ### 137. MessageKit/MessageKit
@@ -1036,8 +964,6 @@ A community-driven replacement for JSQMessagesViewController
 
 
 **Topics**：chat, hacktoberfest, ios, jsqmessagesviewcontroller, message, messaging, messenger, swift, viewcontroller
-
-
 
 ---
 
@@ -1065,8 +991,6 @@ FineTune，一个 macOS 菜单栏应用程序，用于每个应用程序的音�
 
 **Topics**：audio, audio-control, audio-utility, autoeq, equalizer, macos, macos-app, menu-bar, menubar, menubar-app, swift, swiftui, utility, volume-control, volume-mixer
 
-
-
 ---
 
 ### 139. bizz84/SwiftyStoreKit
@@ -1092,8 +1016,6 @@ Lightweight In App 购买了适用于 iOS 8.0+、tvOS 9.0+ 和 macOS 10.10+ 的 
 
 
 **Topics**：apple, iap, in-app-purchase, in-app-receipt, ios, macos, swift-3, swift-language, tvos
-
-
 
 ---
 
@@ -1121,8 +1043,6 @@ Blink Mobile Shell for iOS (Mosh based)
 
 **Topics**：ios, ipad, ipados, mobile, mosh, scp, sftp-client, shell, swift, terminal, vscode
 
-
-
 ---
 
 ### 141. nalexn/clean-architecture-swiftui
@@ -1148,8 +1068,6 @@ SwiftUI sample app using Clean Architecture. Examples of working with SwiftData 
 
 
 **Topics**：architecture, clean-architecture, cleanarchitecture, demo, example-project, interactor, mvvm, sample, swift, swift-data, swift-testing, swiftdata, swiftui, swiftui-example, viewinspector
-
-
 
 ---
 
@@ -1177,8 +1095,6 @@ Color schemes for default macOS Terminal.app
 
 **Topics**：color-schemes, macos, terminal, terminal-themes
 
-
-
 ---
 
 ### 143. huri000/SwiftEntryKit
@@ -1204,8 +1120,6 @@ SwiftEntryKit 是一个 iOS 演示库。它可用于在 iOS 应用程序中轻�
 
 
 **Topics**：actionsheet, alert, alertviewcontroller, banner, dark-modes, entry, messages, modalview, notification, popup, swift, swift4, swiftentrykit, uialertcontroller, uiwindow
-
-
 
 ---
 
@@ -1233,8 +1147,6 @@ Apple 平台的网络记录器
 
 **Topics**：ios, logger, logging, macos, networking, swift
 
-
-
 ---
 
 ### 145. CatchChat/Yep
@@ -1260,8 +1172,6 @@ Meet Genius
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1289,8 +1199,6 @@ Dependency injection framework for Swift with iOS/macOS/Linux
 
 **Topics**：dependency-injection, di-container, inversion-of-control, ioc-container, ios, swift
 
-
-
 ---
 
 ### 147. Dimillian/MovieSwiftUI
@@ -1316,8 +1224,6 @@ SwiftUI 和使用 MovieDB API 组合应用程序。使用自定义 Flux (Redux) 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1345,8 +1251,6 @@ Swipeable UITableViewCell/UICollectionViewCell based on the stock Mail.app, impl
 
 **Topics**：drag, ios, swift, swipe, tableview, uikit, uitableview, uitableviewcell
 
-
-
 ---
 
 ### 149. qvacua/vimr
@@ -1372,8 +1276,6 @@ VimR — Swift 中适用于 macOS 的 Neovim GUI
 
 
 **Topics**：cocoa, macos, neovim, neovim-clients, neovim-experience, neovim-guis, objective-c, swift, vim
-
-
 
 ---
 
@@ -1401,8 +1303,6 @@ VimR — Swift 中适用于 macOS 的 Neovim GUI
 
 **Topics**：-
 
-
-
 ---
 
 ### 151. bitgapp/eqMac
@@ -1428,8 +1328,6 @@ macOS 系统范围的音频均衡器和音量混合器🎧
 
 
 **Topics**：angular, audio, audio-applications, audio-effect, audio-processing, avaudioengine, coreaudio, eq, equalizer, hal, macos, osx, swift, volume-control, volume-mixer
-
-
 
 ---
 
@@ -1457,8 +1355,6 @@ Swift 5.0 上 Mac 版 Telegram 的源代码
 
 **Topics**：-
 
-
-
 ---
 
 ### 153. siteline/swiftui-introspect
@@ -1484,8 +1380,6 @@ Introspect underlying UIKit/AppKit components from SwiftUI
 
 
 **Topics**：appkit, inspect, inspection, introspection, nsview, nsviewcontroller, swiftui, uikit, uiview, uiviewcontroller
-
-
 
 ---
 
@@ -1513,8 +1407,6 @@ User-friendly GUI macOS application for Homebrew Casks
 
 **Topics**：homebrew, homebrew-cask, macos, macos-app, swift, swiftui
 
-
-
 ---
 
 ### 155. apple/swift-algorithms
@@ -1540,8 +1432,6 @@ Swift 常用的序列和集合算法
 
 
 **Topics**：algorithm, iterator, itertools
-
-
 
 ---
 
@@ -1569,8 +1459,6 @@ On-device Speech AI for Apple Silicon
 
 **Topics**：inference, ios, macos, pyannote, qwen3-tts, speaker-diarization, speakerkit, speech-recognition, speech-to-text, swift, text-to-speech, transformers, ttskit, whisper, whisperkit
 
-
-
 ---
 
 ### 157. stonerl/Thaw
@@ -1596,8 +1484,6 @@ macOS 26 的菜单栏管理器
 
 
 **Topics**：macos, macos-app, menu-bar, menubar, menubar-app, status-bar, statusbar, swift, swiftui, utility
-
-
 
 ---
 
@@ -1625,8 +1511,6 @@ Swift Language Weather 是一款使用 Swift 4 开发的 iOS 天气应用程序�
 
 **Topics**：design, interface-builder, ios-weather, swift-language, swift-weather, swift4
 
-
-
 ---
 
 ### 159. andreamazz/AMScrollingNavbar
@@ -1652,8 +1536,6 @@ Scrollable UINavigationBar that follows the scrolling of a UIScrollView
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1681,8 +1563,6 @@ Powerful and easy-to-use vector graphics Swift library with SVG support
 
 **Topics**：animation, drawing, graphics, ios, ios-animation, svg, swift, transition, ui
 
-
-
 ---
 
 ### 161. raulriera/TextFieldEffects
@@ -1708,8 +1588,6 @@ Custom UITextFields effects inspired by Codrops, built using Swift
 
 
 **Topics**：animation, effects, swift, textfield
-
-
 
 ---
 
@@ -1737,8 +1615,6 @@ Swift 机器学习库。
 
 **Topics**：artificial-intelligence, deep-learning, ios, machine-learning, macos, ocr, swift
 
-
-
 ---
 
 ### 163. jonkykong/SideMenu
@@ -1764,8 +1640,6 @@ Simple side/slide menu control for iOS, no code necessary! Lots of customization
 
 
 **Topics**：carthage, cocoapods, menu, menus, sidemenu, slidemenu, storyboard, swift, xcode
-
-
 
 ---
 
@@ -1793,8 +1667,6 @@ Simple side/slide menu control for iOS, no code necessary! Lots of customization
 
 **Topics**：-
 
-
-
 ---
 
 ### 165. SwiftyBeaver/SwiftyBeaver
@@ -1820,8 +1692,6 @@ Convenient & secure logging during development & release in Swift 4 & 5
 
 
 **Topics**：apple-tv, ios, logging, macos, server-side-swift, swift, swift-framework, swift4, swift5, swiftybeaver-platform, vapor
-
-
 
 ---
 
@@ -1849,8 +1719,6 @@ UIAlertController 和基于它的选择器的高级用法：电报、联系人�
 
 **Topics**：alert, color-picker, contacts, country-picker, currency-picker, datepicker, image-picker, location, login, map, phonecode, picker, pickerview, signin, swift, telegram, telegram-picker, textfield, uialertcontroller, uitextfield
 
-
-
 ---
 
 ### 167. tuist/tuist
@@ -1876,8 +1744,6 @@ Your platform team, as a service
 
 
 **Topics**：gradle, ios, objective-c, productivity, scalability, swift, xcode
-
-
 
 ---
 
@@ -1905,8 +1771,6 @@ Delta 是一款适用于非越狱 iOS 设备的一体化经典视频游戏模拟
 
 **Topics**：-
 
-
-
 ---
 
 ### 169. scenee/FloatingPanel
@@ -1932,8 +1796,6 @@ A clean and easy-to-use floating panel UI component for iOS
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1961,8 +1823,6 @@ Enchanted 是一款 iOS 和 macOS 应用程序，用于使用 Ollama 与私有�
 
 **Topics**：ios, large-language-model, llama, llama2, llm, mistral, ollama, ollama-app, swift
 
-
-
 ---
 
 ### 171. marmelroy/PhoneNumberKit
@@ -1988,8 +1848,6 @@ A Swift framework for parsing, formatting and validating international phone num
 
 
 **Topics**：contacts, formatting, google-libphonenumber, parsing, phone-number, swift, validation
-
-
 
 ---
 
@@ -2017,8 +1875,6 @@ The automatic work journal. Privately turns your screen into a timeline of what 
 
 **Topics**：ai, chatgpt, claude, gemini, llm, lmstudio, ollama, productivity, productivity-tools, swift, time, timeline
 
-
-
 ---
 
 ### 173. twostraws/ControlRoom
@@ -2044,8 +1900,6 @@ A macOS app to control the Xcode Simulator.
 
 
 **Topics**：macos, simctl, simulator, swift, swiftui, xcode
-
-
 
 ---
 
@@ -2073,8 +1927,6 @@ Combines the high accuracy of AR with the scale of GPS data.
 
 **Topics**：arkit, augmented-reality, corelocation, gps-data, north-calibration
 
-
-
 ---
 
 ### 175. AppPear/ChartView
@@ -2100,8 +1952,6 @@ ChartView made in SwiftUI
 
 
 **Topics**：chart, charts, ios, swift, swiftui
-
-
 
 ---
 
@@ -2129,8 +1979,6 @@ KolodaView 是一个类，旨在简化 iOS 上类似 Tinder 的卡片的实现�
 
 **Topics**：animation, cards, cocoapods, collectionview, custom-layout, ios, koloda, kolodaview, swift, yalantis
 
-
-
 ---
 
 ### 177. socketio/socket.io-client-swift
@@ -2154,8 +2002,6 @@ KolodaView 是一个类，旨在简化 iOS 上类似 Tinder 的卡片的实现�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2183,8 +2029,6 @@ The mouse and trackpad utility for Mac.
 
 **Topics**：acceleration, cursor, mac, macos, mouse, productivity, scrolling, sensitivity, utility
 
-
-
 ---
 
 ### 179. sparrowcode/PermissionsKit
@@ -2210,8 +2054,6 @@ Universal API for request permission and get its statuses.
 
 
 **Topics**：calendar, camera, dialog, interface, ios, location, notification, permission, permissionkit, permissions, photo-gallery, reminder, request, scope, sparrow, sppermissions, ui, wizard, xcode
-
-
 
 ---
 
@@ -2239,8 +2081,6 @@ An unofficial Google Nearby Share/Quick Share app for macOS
 
 **Topics**：-
 
-
-
 ---
 
 ### 181. peripheryapp/periphery
@@ -2266,8 +2106,6 @@ A tool to identify unused code in Swift projects.
 
 
 **Topics**：apple, ios, macos, swift, xcode
-
-
 
 ---
 
@@ -2295,8 +2133,6 @@ A paging menu controller built from other view controllers placed inside a scrol
 
 **Topics**：-
 
-
-
 ---
 
 ### 183. ivanvorobei/SwiftUI
@@ -2322,8 +2158,6 @@ Examples projects using SwiftUI released by WWDC2019. Include Layout, UI, Animat
 
 
 **Topics**：animate, composing-complex-interfaces, interface, swiftui, swiftui-animations, swiftui-controls, swiftui-sidemenu
-
-
 
 ---
 
@@ -2351,8 +2185,6 @@ Wechat-like image picker. Support select photos, videos, gif and livePhoto. Supp
 
 **Topics**：editimage, editvideo, gallery, gif, imagepicker, ios, livephoto, photolibrary, photos, picker, swift
 
-
-
 ---
 
 ### 185. vikmeup/SCLAlertView-Swift
@@ -2378,8 +2210,6 @@ Beautiful animated Alert View. Written in Swift
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2407,8 +2237,6 @@ Beautiful animated Alert View. Written in Swift
 
 **Topics**：animation, component, library, material-design, swift, ui
 
-
-
 ---
 
 ### 187. cgoldsby/LoginCritter
@@ -2434,8 +2262,6 @@ An animated avatar that responds to text field interactions
 
 
 **Topics**：animation, swift, uipropertyanimator
-
-
 
 ---
 
@@ -2463,8 +2289,6 @@ Apple Silicon 上的 macOS 和 Linux 虚拟机可用于 CI 和其他自动化
 
 **Topics**：apple-silicon, automation, ci, fair-source, macos, tart, virtualization, virtualization-framework
 
-
-
 ---
 
 ### 189. Beingpax/VoiceInk
@@ -2490,8 +2314,6 @@ Superwhisper 和 Wispr Flow 的最佳开源替代品。适用于 macOS 的语音
 
 
 **Topics**：macos, macos-app, swift
-
-
 
 ---
 
@@ -2519,8 +2341,6 @@ Swift 的 LeetCode 解决方案
 
 **Topics**：algorithm, data-structures, interview, leetcode, swift
 
-
-
 ---
 
 ### 191. Jinxiansen/SwiftUI
@@ -2546,8 +2366,6 @@ Swift 的 LeetCode 解决方案
 
 
 **Topics**：articles, swiftui, swiftui-example, wwdc, wwdc2019
-
-
 
 ---
 
@@ -2575,8 +2393,6 @@ Free Weather Forecast API for non-commercial use
 
 **Topics**：weather, weather-api, weather-forecast
 
-
-
 ---
 
 ### 193. eggswift/ESTabBarController
@@ -2602,8 +2418,6 @@ Free Weather Forecast API for non-commercial use
 
 
 **Topics**：animation, ios, objective-c, swift, tabbar, tabbarcontroller
-
-
 
 ---
 
@@ -2631,8 +2445,6 @@ Free Weather Forecast API for non-commercial use
 
 **Topics**：ai, ai-agents, audioplayer, clamshell, composable-architecture, dark-mode, macos, menubar-app, notch, pomodoro-timer, shortcuts, stagemanager, statusbar, swiftui, wallpaper, widgetkit, widgets
 
-
-
 ---
 
 ### 195. osaurus-ai/osaurus
@@ -2658,8 +2470,6 @@ Own your AI. The native macOS harness for AI agents -- any model, persistent mem
 
 
 **Topics**：anthropic, apple-foundation-models, apple-intelligence, apple-neural-engine, llm, mcp, mcp-server, mlx, openai, swift
-
-
 
 ---
 
@@ -2687,8 +2497,6 @@ Own your AI. The native macOS harness for AI agents -- any model, persistent mem
 
 **Topics**：apple, macos, screensaver
 
-
-
 ---
 
 ### 197. Jounce/Surge
@@ -2714,8 +2522,6 @@ A Swift library that uses the Accelerate framework to provide high-performance f
 
 
 **Topics**：accelerate, arithmetic, convolution, dsp, fft, math, matrix, swift, trigonometry
-
-
 
 ---
 
@@ -2743,8 +2549,6 @@ A lightweight generic cache for iOS written in Swift with extra love for images.
 
 **Topics**：-
 
-
-
 ---
 
 ### 199. philackm/ScrollableGraphView
@@ -2771,8 +2575,6 @@ An adaptive scrollable graph view for iOS to visualise simple discrete datasets.
 
 **Topics**：-
 
-
-
 ---
 
 ### 200. tombonez/noTunes
@@ -2798,8 +2600,6 @@ A simple macOS application that will prevent iTunes or Apple Music from launchin
 
 
 **Topics**：itunes, macos, swift
-
-
 
 ---
 

@@ -1,7 +1,7 @@
 # 💻 PHP 热门项目 - 第 1 页
 
 > 使用 PHP 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **322** 个项目
 （第 1/4 页）
@@ -33,8 +33,6 @@ SecLists 是安全测试人员的得力助手，汇集了安全评估中常用�
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. coollabsio/coolify
@@ -60,9 +58,6 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 
 
 **Topics**：coolify, databases, deployment, docker, docker-compose, inertiajs, laravel, mariadb, mysql, nextjs, nodejs, php, postgres, redis, self-hosted, self-hosting, server, static-site, svelte, svelte5
-
-**中文Topics**：coolify, 数据库, 部署, docker, docker-compose, inertiajs, laravel, mariadb, mysql, nextjs, nodejs, php, postgres, redis, 自托管, 自托管, 服务器, 静态站点, svelte, svelte5
-
 
 ---
 
@@ -90,9 +85,6 @@ Laravel 是一个具有表达力、优雅语法的 Web 应用框架
 
 **Topics**：framework, laravel, php
 
-**中文Topics**：框架, laravel, php
-
-
 ---
 
 ### 4. symfony/symfony
@@ -118,8 +110,6 @@ Symfony PHP 框架
 
 
 **Topics**：bundle, framework, hacktoberfest, php, php-framework, symfony, symfony-bundle
-
-
 
 ---
 
@@ -147,9 +137,6 @@ Symfony PHP 框架
 
 **Topics**：cloud, collaboration, decentralized, design, distributed, enterprise, federation, file-sharing, free-software, hacktoberfest, javascript, nextcloud, open-source, opensource, owncloud, php, self-hosting, sharing, usability, ux
 
-**中文Topics**：cloud, collaboration, decentralized, design, distributed, enterprise, federation, file-sharing, free-software, hacktoberfest, javascript, nextcloud, open-source, opensource, owncloud, php, self-hosting, sharing, usability, ux
-
-
 ---
 
 ### 6. blueimp/jQuery-File-Upload
@@ -175,8 +162,6 @@ File Upload widget with multiple file selection, drag&drop support, progress bar
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -204,8 +189,6 @@ WordPress，Git 化。该存储库只是 WordPress subversion 存储库的镜像
 
 **Topics**：-
 
-
-
 ---
 
 ### 8. filamentphp/filament
@@ -231,8 +214,6 @@ A powerful open-source UI framework for Laravel • Build and ship apps & admin 
 
 
 **Topics**：admin, alpine-js, builder, cms, filament, forms, laravel, laravel-admin-panel, livewire, tables, tailwind-css, tall-stack
-
-
 
 ---
 
@@ -260,9 +241,6 @@ PHP 的依赖管理器
 
 **Topics**：composer, dependency-manager, package-manager, packages, php
 
-**中文Topics**：composer, dependency-manager, 包管理器, 包, php
-
-
 ---
 
 ### 10. PHPMailer/PHPMailer
@@ -288,8 +266,6 @@ PHP 的经典电子邮件发送库
 
 
 **Topics**：attachment, email, hacktoberfest, php, php-library, phpmailer, smtp, tls-support, xoauth2
-
-
 
 ---
 
@@ -317,9 +293,6 @@ Faker 是一个为你生成假数据的 PHP 库
 
 **Topics**：-
 
-**中文Topics**：[]
-
-
 ---
 
 ### 12. bagisto/bagisto
@@ -345,9 +318,6 @@ Free and open source laravel eCommerce platform
 
 
 **Topics**：b2b-ecommerce, blockchain-ecommerce, ecommerce, ecommerce-framework, ecommerce-platform, hacktoberfest, headless-commerce, laravel, laravel-application, laravel-ecommerce, laravel-package, multi-tenancy-plugin, multi-tenant, multi-vendor-ecommerce, multivendor-ecommerce, nft-marketplace, open-source, opensource-ecommerce, php, php-ecommerce
-
-**中文Topics**：["b2b-ecommerce", "blockchain-ecommerce", "ecommerce", "ecommerce-framework", "ecommerce-platform", "hacktoberfest", "headless-commerce", "laravel", "laravel-application", "laravel-ecommerce", "laravel-package", "multi-tenancy-plugin", "multi-tenant", "multi-vendor-ecommerce", "multivendor-ecommerce", "nft-marketplace", "open-source", "opensource-ecommerce", "php", "php-ecommerce"]
-
 
 ---
 
@@ -375,8 +345,6 @@ Open Source PHP Framework (originally from EllisLab)
 
 **Topics**：php, php-framework, php7, php8
 
-
-
 ---
 
 ### 14. DesignPatternsPHP/DesignPatternsPHP
@@ -402,8 +370,6 @@ PHP 8.x 中几种设计模式的示例代码
 
 
 **Topics**：code-examples, design-pattern, design-patterns, designpatternsphp, modern-php, oop, php, php8, phpunit
-
-
 
 ---
 
@@ -431,8 +397,6 @@ Personal CRM. Remember everything about your friends, family and business relati
 
 **Topics**：crm, family, friends, hacktoberfest, laravel, php, prm, social
 
-
-
 ---
 
 ### 16. guzzle/guzzle
@@ -458,8 +422,6 @@ Guzzle，可扩展的 PHP HTTP 客户端
 
 
 **Topics**：curl, guzzle, http-client, httpclient, php, psr-7, requests, webservices
-
-
 
 ---
 
@@ -487,8 +449,6 @@ Firefly III：个人财务管家
 
 **Topics**：accounting, budget, budgeting, budgets, cash-flow, cashflow, credit-card, docker, expenses, finance, finances, financial, linux, money, paycheck, personal-finance, php, php7
 
-
-
 ---
 
 ### 18. livewire/livewire
@@ -514,8 +474,6 @@ Laravel 的全栈框架，可以消除构建动态 UI 的痛苦。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -543,8 +501,6 @@ Empowering People Ethically 🚀 — Matomo is hiring! Join us → https://matom
 
 **Topics**：analytics, growth, hacktoberfest, intranet, log, marketing, matomo, mobile, mysql, php, piwik, privacy, security, web-analytics, website
 
-
-
 ---
 
 ### 20. woocommerce/woocommerce
@@ -570,8 +526,6 @@ A customizable, open-source ecommerce platform built on WordPress. Build any com
 
 
 **Topics**：automattic, ecommerce, ecommerce-platform, hacktoberfest, php, reactjs, woocommerce, wordpress
-
-
 
 ---
 
@@ -599,8 +553,6 @@ Prior to making any Submission(s), you must sign an Adobe Contributor License Ag
 
 **Topics**：ecommerce, ecommerce-platform, hacktoberfest, magento, magento2, php
 
-
-
 ---
 
 ### 22. Seldaek/monolog
@@ -626,8 +578,6 @@ Sends your logs to files, sockets, inboxes, databases and various web services
 
 
 **Topics**：hacktoberfest, logger, logging, php, psr-3
-
-
 
 ---
 
@@ -655,8 +605,6 @@ Yii 2：快速、安全且专业的 PHP 框架
 
 **Topics**：framework, hacktoberfest, php, php-framework, yii, yii2
 
-
-
 ---
 
 ### 24. sebastianbergmann/phpunit
@@ -682,8 +630,6 @@ PHP 单元测试框架。
 
 
 **Topics**：php, phpunit, testing-tools
-
-
 
 ---
 
@@ -711,8 +657,6 @@ NOW MANAGED ON CODEBERG
 
 **Topics**：bookstack, documentation, laravel, php, selfhosted, wiki
 
-
-
 ---
 
 ### 26. fruitcake/laravel-debugbar
@@ -738,8 +682,6 @@ Laravel 调试栏（集成 PHP 调试栏）
 
 
 **Topics**：debugbar, developer-tool, laravel, profiler, toolbar
-
-
 
 ---
 
@@ -767,8 +709,6 @@ Laravel 调试栏（集成 PHP 调试栏）
 
 **Topics**：-
 
-
-
 ---
 
 ### 28. koel/koel
@@ -794,8 +734,6 @@ Music streaming solution that works.
 
 
 **Topics**：audio, hacktoberfest, laravel, music, music-player, streaming, vue
-
-
 
 ---
 
@@ -823,8 +761,6 @@ Damn Vulnerable Web Application (DVWA)
 
 **Topics**：dvwa, hacking, infosec, php, security, sql-injection, training
 
-
-
 ---
 
 ### 30. grokability/snipe-it
@@ -850,8 +786,6 @@ A free open source IT asset/license management system
 
 
 **Topics**：asset-management, asset-manager, assets-management, itam, license-management
-
-
 
 ---
 
@@ -879,8 +813,6 @@ A PHP parser written in PHP
 
 **Topics**：ast, parser, php, static-analysis
 
-
-
 ---
 
 ### 32. docker-archive-public/docker.labs
@@ -906,8 +838,6 @@ This is a collection of tutorials for learning how to use Docker with various to
 
 
 **Topics**：containers, docker, docker-compose, docker-tutorial, dotnet, java, lab, orchestration, security, swarm, swarm-mode, windows
-
-
 
 ---
 
@@ -935,8 +865,6 @@ A pure PHP library for reading and writing spreadsheet files
 
 **Topics**：excel, gnumeric, hacktoberfest, libreoffice, msexcel, ods, office, php, phpexcel, spreadsheet, sylk, xls, xlsx
 
-
-
 ---
 
 ### 34. flarum/flarum
@@ -963,8 +891,6 @@ Simple forum software for building great communities.
 
 **Topics**：flarum, forum, laravel, php
 
-
-
 ---
 
 ### 35. easychen/opc-methodology
@@ -988,8 +914,6 @@ Simple forum software for building great communities.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1017,8 +941,6 @@ A simple PHP API extension for DateTime.
 
 **Topics**：-
 
-
-
 ---
 
 ### 37. tennc/webshell
@@ -1044,8 +966,6 @@ This is a webshell open source project
 
 
 **Topics**：asp, aspx, jsp, jspx, php, pl, python, webshell, webshell-sniper
-
-
 
 ---
 
@@ -1073,8 +993,6 @@ Modern, Crazy Fast, Ridiculously Easy and Amazingly Powerful Flat-File CMS power
 
 **Topics**：cms, content, content-management, doctrine, flat-file, grav, markdown, php, php7, symfony, twig, website, website-builder, website-generation, yaml
 
-
-
 ---
 
 ### 39. cachethq/cachet
@@ -1100,8 +1018,6 @@ Modern, Crazy Fast, Ridiculously Easy and Amazingly Powerful Flat-File CMS power
 
 
 **Topics**：cachet, laravel, php, self-hosted, selfhosted, status-page, statuspages
-
-
 
 ---
 
@@ -1129,8 +1045,6 @@ WordPress 入门主题，包含 Laravel Blade 组件和模板、Tailwind CSS 和
 
 **Topics**：acorn, blade, laravel, php, sage, tailwindcss, wordpress, wordpress-laravel, wordpress-starter-theme, wordpress-theme
 
-
-
 ---
 
 ### 41. moodle/moodle
@@ -1156,8 +1070,6 @@ Moodle——世界开源学习平台
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1185,8 +1097,6 @@ ARCHIVED
 
 **Topics**：-
 
-
-
 ---
 
 ### 43. FreshRSS/FreshRSS
@@ -1212,8 +1122,6 @@ A free, self-hostable news aggregator…
 
 
 **Topics**：feed, freshrss, news-aggregator, php, rss, rss-aggregator, rss-reader, self-hosted, websub
-
-
 
 ---
 
@@ -1241,8 +1149,6 @@ PHP 中更好的 Markdown 解析器
 
 **Topics**：markdown, markdown-parser, parser, php
 
-
-
 ---
 
 ### 45. barryvdh/laravel-ide-helper
@@ -1268,8 +1174,6 @@ Laravel 的 IDE 助手
 
 
 **Topics**：autocompletion, hacktoberfest, laravel
-
-
 
 ---
 
@@ -1297,8 +1201,6 @@ PHP图像处理
 
 **Topics**：gd, image, imagick, intervention, php
 
-
-
 ---
 
 ### 47. PrestaShop/PrestaShop
@@ -1324,8 +1226,6 @@ PrestaShop 是用于构建电子商务解决方案的通用开源软件平台。
 
 
 **Topics**：cms, ecommerce, ecommerce-framework, ecommerce-platform, hacktoberfest, php, php-framework, prestashop
-
-
 
 ---
 
@@ -1353,8 +1253,6 @@ ShowDoc是一款非常适合IT团队在线共享文档的工具一个非常适�
 
 **Topics**：api, document, documentation-tool, showdoc
 
-
-
 ---
 
 ### 49. assimon/dujiaoka
@@ -1378,9 +1276,6 @@ ShowDoc是一款非常适合IT团队在线共享文档的工具一个非常适�
 
 
 **Topics**：dujiaofaka, dujiaoka, faka
-
-**中文Topics**：dujiaofaka, dujiaoka, 进入
-
 
 ---
 
@@ -1408,8 +1303,6 @@ A tool to automatically fix PHP Coding Standards issues
 
 **Topics**：code-standards, code-style, php, static-analysis
 
-
-
 ---
 
 ### 51. piotrplenik/clean-code-php
@@ -1435,8 +1328,6 @@ A tool to automatically fix PHP Coding Standards issues
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1464,8 +1355,6 @@ Voyager - 缺失的 Laravel 管理员
 
 **Topics**：laravel, laravel-admin, voyager
 
-
-
 ---
 
 ### 53. spatie/laravel-permission
@@ -1491,8 +1380,6 @@ Associate users with roles and permissions
 
 
 **Topics**：laravel, permission, php, secure
-
-
 
 ---
 
@@ -1520,9 +1407,6 @@ PHP 静态分析工具 - 无需运行即可发现代码中的错误！
 
 **Topics**：php, php7, phpstan, static-analysis, static-analyzer, static-code-analysis, testing
 
-**中文Topics**：php, php7, php斯坦, 静态分析, 静态分析仪, 静态代码分析, 测试
-
-
 ---
 
 ### 55. SpartnerNL/Laravel-Excel
@@ -1548,8 +1432,6 @@ PHP 静态分析工具 - 无需运行即可发现代码中的错误！
 
 
 **Topics**：csv, laravel, laravel-5-package, laravel-package, php, phpexcel, phpoffice
-
-
 
 ---
 
@@ -1577,8 +1459,6 @@ PHP 博客平台。简单而强大。
 
 **Topics**：blog, markdown, php, typecho
 
-
-
 ---
 
 ### 57. z-song/laravel-admin
@@ -1604,8 +1484,6 @@ Build a full-featured administrative interface in ten minutes
 
 
 **Topics**：laravel-admin, model-form, model-grid, model-show, model-tree
-
-
 
 ---
 
@@ -1633,8 +1511,6 @@ Multi-purpose proxy service management system
 
 **Topics**：-
 
-
-
 ---
 
 ### 59. slimphp/Slim
@@ -1660,8 +1536,6 @@ Slim 是一个 PHP 微型框架，可帮助您快速编写简单但功能强大�
 
 
 **Topics**：framework, micro-framework, php, php-micro-framework, psr-15, psr-3, psr-7, slim, slim-framework
-
-
 
 ---
 
@@ -1689,8 +1563,6 @@ A free shopping cart system. OpenCart is an open source PHP-based online e-comme
 
 **Topics**：cart, ecommerce-framework, html5, javascript, js, open-source, opencart, php, shopping, shopping-cart
 
-
-
 ---
 
 ### 61. YOURLS/YOURLS
@@ -1716,8 +1588,6 @@ A free shopping cart system. OpenCart is an open source PHP-based online e-comme
 
 
 **Topics**：hacktoberfest, link-shortener, php, short-url, shorten-urls, shortener, url-shortener, urlshortener, yourls
-
-
 
 ---
 
@@ -1745,8 +1615,6 @@ Abstraction for local and remote filesystems
 
 **Topics**：filesystem, filesystem-library, php, thephpleague
 
-
-
 ---
 
 ### 63. walkor/workerman
@@ -1772,8 +1640,6 @@ An asynchronous event driven PHP socket framework. Supports HTTP, Websocket, SSL
 
 
 **Topics**：asynchronous, event-driven, high-performance, php, socket, socket-server, tcp, timer, websocket, ws, wss
-
-
 
 ---
 
@@ -1801,8 +1667,6 @@ A PHP client library for accessing Google APIs
 
 **Topics**：-
 
-
-
 ---
 
 ### 65. phacility/phabricator
@@ -1828,8 +1692,6 @@ Effective June 1, 2021: Phabricator is no longer actively maintained.
 
 
 **Topics**：git, hg, phabricator, php, svn
-
-
 
 ---
 
@@ -1857,8 +1719,6 @@ Loads environment variables from `.env` to `getenv()`, `$_ENV` and `$_SERVER` au
 
 **Topics**：configuration, dotenv, environment, environment-variables, hacktoberfest, php
 
-
-
 ---
 
 ### 67. Qloapps/QloApps
@@ -1884,8 +1744,6 @@ QloApps 是一个免费、开源的酒店管理和预订系统，用于在线开
 
 
 **Topics**：booking-engine, booking-website, central-management, central-reservation-system, cms, desk-booking, hotel-booking-app, hotel-booking-website, hotel-management-system, hotel-reservation-system, hotel-website, hotelcommerce, online-booking-management, pms, property-management, property-management-software, property-management-system, qloapps, software, staff-management
-
-
 
 ---
 
@@ -1913,9 +1771,6 @@ Mautic：开源营销自动化软件。
 
 **Topics**：digital-experience-platform, digitalexperienceplatform, dxp, email-marketing, email-marketing-automation, email-marketing-software, hacktoberfest, marketing-automation, marketing-tools, mautic, open-source, php
 
-**中文Topics**：数字体验平台, 数字化体验平台, dxp, 电子邮件营销, 电子邮件营销自动化, 电子邮件营销软件, 黑客啤酒节, 营销自动化, 营销工具, 莫蒂奇, open-source, php
-
-
 ---
 
 ### 69. serbanghita/Mobile-Detect
@@ -1941,8 +1796,6 @@ Mobile_Detect 是一个轻量级 PHP 类，用于检测移动设备（包括平�
 
 
 **Topics**：device-detection, mobile-detect, mobile-redirects, php, user-agents
-
-
 
 ---
 
@@ -1970,8 +1823,6 @@ Self-hosted CMS platform based on the Laravel PHP Framework.
 
 **Topics**：backend, cmf, cms, cms-platform, framework, laravel, octobercms, php, platform
 
-
-
 ---
 
 ### 71. filp/whoops
@@ -1997,8 +1848,6 @@ PHP errors for cool kids
 
 
 **Topics**：error-handling, errors, php, php-errors, ui, whoops
-
-
 
 ---
 
@@ -2026,9 +1875,6 @@ wallabag 是一个用于保存网页的自托管应用程序：保存和分类�
 
 **Topics**：hacktoberfest, php, read-it-later, self-hosted, symfony, symfony-application, wallabag
 
-**中文Topics**：黑客啤酒节, php, 稍后阅读, 自托管, 交响乐团, symfony 应用程序, 瓦拉巴格
-
-
 ---
 
 ### 73. akaunting/akaunting
@@ -2054,8 +1900,6 @@ Online Accounting Software
 
 
 **Topics**：accounting, akaunting, balance, billing, bookkeeping, budget, crm, erp, expenses, finance, fintech, invoices, invoicing, laravel, laravel-application, money, payments, payroll, php
-
-
 
 ---
 
@@ -2083,8 +1927,6 @@ Doctrine 对象关系映射器 (ORM)
 
 **Topics**：hacktoberfest
 
-
-
 ---
 
 ### 75. dompdf/dompdf
@@ -2110,8 +1952,6 @@ PHP 的 HTML 到 PDF 转换器
 
 
 **Topics**：css, dompdf, font, html, html-to-pdf, pdf-generation, php
-
-
 
 ---
 
@@ -2139,8 +1979,6 @@ PHP 的 HTML 到 PDF 转换器
 
 **Topics**：authentication, jwt, laravel, php
 
-
-
 ---
 
 ### 77. w7corp/easywechat
@@ -2166,8 +2004,6 @@ PHP 的 HTML 到 PDF 转换器
 
 
 **Topics**：easywechat, php, sdk, wechat
-
-
 
 ---
 
@@ -2195,8 +2031,6 @@ High performance, full-stack PHP framework delivered as a C extension.
 
 **Topics**：ext-phalcon, extension, framework, hacktoberfest, phalcon, phalcon-extension, phalcon-framework, php, php-extension
 
-
-
 ---
 
 ### 79. invoiceninja/invoiceninja
@@ -2222,8 +2056,6 @@ A source-available invoice, quote, project and time-tracking app built with Lara
 
 
 **Topics**：einvoicing, expenses, flutter, hacktoberfest, invoice, invoiceninja, invoices, javascript, kanban, laravel, payments, php, projects, quotes, tasks, time-tracker
-
-
 
 ---
 
@@ -2251,9 +2083,6 @@ A source-available invoice, quote, project and time-tracking app built with Lara
 
 **Topics**：guid, identifiers, php, php8, uid, uuid
 
-**中文Topics**：指导, 标识符, php, php8, uid, uuid
-
-
 ---
 
 ### 81. cakephp/cakephp
@@ -2279,8 +2108,6 @@ CakePHP：PHP 快速开发框架 - 官方存储库
 
 
 **Topics**：cakephp, form-builder, hacktoberfest, mvc, mvc-framework, orm, php, psr-7, rapid-development, rest-api, validation, web, web-framework
-
-
 
 ---
 
@@ -2308,8 +2135,6 @@ PHP 部署工具，支持开箱即用的流行框架
 
 **Topics**：deploy, deployment, php, provision, tool
 
-
-
 ---
 
 ### 83. squizlabs/PHP_CodeSniffer
@@ -2335,8 +2160,6 @@ PHP_CodeSniffer 对 PHP 文件进行标记并检测是否违反一组已定义�
 
 
 **Topics**：automation, cli, coding-standards, php, qa, static-analysis
-
-
 
 ---
 
@@ -2364,8 +2187,6 @@ MySQL 和 MariaDB 的 Web 界面
 
 **Topics**：hacktoberfest, mariadb, mysql, php, phpmyadmin, web-app
 
-
-
 ---
 
 ### 85. guyueyingmu/avbook
@@ -2392,8 +2213,6 @@ AV电影管理系统， avmoo , javbus , javlibrary 爬虫，线上AV影片库�
 
 **Topics**：adult, adult-video, avmoo, crawler, database, guzzlehttp, javbus, javlibrary, laravel, magnet, magnet-link, scraper, spider
 
-
-
 ---
 
 ### 86. helloqingfeng/Awsome-Front-End-learning-resource
@@ -2417,9 +2236,6 @@ AV电影管理系统， avmoo , javbus , javlibrary 爬虫，线上AV影片库�
 
 
 **Topics**：book, frontend, interview, javascript, resume
-
-**中文Topics**：书, 前端, 面试, javascript, 恢复
-
 
 ---
 
@@ -2447,8 +2263,6 @@ Pterodactyl® 是一个免费的开源游戏服务器管理面板，使用 PHP�
 
 **Topics**：docker, free, games, golang, laravel, management-system, mit, opensource, php, react, tailwindcss, typescript
 
-
-
 ---
 
 ### 88. kanboard/kanboard
@@ -2474,8 +2288,6 @@ Kanban project management software
 
 
 **Topics**：agile, kanban, kanboard, project-management, self-hosted
-
-
 
 ---
 
@@ -2503,8 +2315,6 @@ Pest 是一个优雅的 PHP 测试框架，注重简单性，经过精心设计�
 
 **Topics**：framework, pest, php, testing
 
-
-
 ---
 
 ### 90. egulias/EmailValidator
@@ -2530,8 +2340,6 @@ PHP 电子邮件地址验证器
 
 
 **Topics**：email, emailvalidator, php, validator
-
-
 
 ---
 
@@ -2559,8 +2367,6 @@ Dolibarr ERP CRM 是一个现代软件包，用于管理您的公司或基金会
 
 **Topics**：accounting, agenda, crm, erp, hacktoberfest, human-resource-managment, invoice, invoices, invoicing, mysql, orders, php, postgresql, proposal, purchase, quotations, sales, stock, stocks, suppliers
 
-
-
 ---
 
 ### 92. Laravel-Lang/lang
@@ -2586,8 +2392,6 @@ Laravel Framework、Laravel Jetstream、Laravel Fortify、Laravel Breeze、Larav
 
 
 **Topics**：i18n, language, laravel, laravel-application, laravel-breeze, laravel-cashier, laravel-fortify, laravel-jetstream, laravel-nova, laravel-spark, localization, mollie-payments-api, translation
-
-
 
 ---
 
@@ -2615,8 +2419,6 @@ Dictionary of attack patterns and primitives for black-box application fault inj
 
 **Topics**：-
 
-
-
 ---
 
 ### 94. owncloud/core
@@ -2642,8 +2444,6 @@ Dictionary of attack patterns and primitives for black-box application fault inj
 
 
 **Topics**：enterprise, federated, file-sharing, file-sync, javascript, owncloud, php, platform, self-hosting, sharing
-
-
 
 ---
 
@@ -2671,8 +2471,6 @@ Doctrine数据库抽象层
 
 **Topics**：database, ibm-db2, mariadb, mysql, oracle, postgresql, sql-server, sqlite
 
-
-
 ---
 
 ### 96. doctrine/inflector
@@ -2698,8 +2496,6 @@ Doctrine Inflector 是一个小型库，可以对单词的大写/小写和单数
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2727,8 +2523,6 @@ Free and Open Source ERP platform
 
 **Topics**：accounting, erp, filamentphp, hrm, inventory-management, invoice, laravel, pms, purchase-order, recruitment, sales, warehouse-management
 
-
-
 ---
 
 ### 98. Sylius/Sylius
@@ -2754,8 +2548,6 @@ Headless open-source eCommerce platform on top of PHP/Symfony/API Platform
 
 
 **Topics**：api, api-ecommerce, ecommerce, ecommerce-platform, framework, hacktoberfest, headless, headless-ecommerce, php, rest-api, restful-api, shop, shopping-cart, sylius, symfony, symfony-bundle
-
-
 
 ---
 
@@ -2783,8 +2575,6 @@ Mockery 是一个简单而灵活的 PHP 模拟对象框架，可用于 PHPUnit�
 
 **Topics**：mock, mockery, mocking, php, phpunit, stub, test-doubles
 
-
-
 ---
 
 ### 100. Leantime/leantime
@@ -2810,8 +2600,6 @@ Leantime 是一个面向非项目经理的以目标为中心的项目管理系�
 
 
 **Topics**：agile, asana, calendar, clickup, gantt, hacktoberfest, jira, kanban, lean, leantime, notion, php, project-management, projects, retrospective, scrum, sql, strategy, timesheets, trello
-
-
 
 ---
 

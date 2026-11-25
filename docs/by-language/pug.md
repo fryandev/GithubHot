@@ -1,7 +1,7 @@
 # 💻 Pug 热门项目
 
 > 使用 Pug 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2** 个项目
 
@@ -33,8 +33,6 @@ A web-based demonstration of blockchain concepts.
 
 **Topics**：bitcoin, blockchain, blockchain-technology
 
-
-
 ---
 
 ### 2. Bttstrp/bootstrap-switch
@@ -60,8 +58,6 @@ Turn checkboxes and radio buttons in toggle switches.
 
 
 **Topics**：bootstrap, bootstrap-switch, checkbox, radio, switch, toggle-switches, toggles
-
-
 
 ---
 

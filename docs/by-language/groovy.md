@@ -1,7 +1,7 @@
 # 💻 Groovy 热门项目
 
 > 使用 Groovy 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **4** 个项目
 
@@ -33,8 +33,6 @@ Adaptable, fast automation for all
 
 **Topics**：build-tool, good-first-issue, gradle, gradle-bt, groovy, java, kotlin
 
-
-
 ---
 
 ### 2. bregman-arie/devops-resources
@@ -60,8 +58,6 @@ DevOps 资源 - Linux、Jenkins、AWS、SRE、Prometheus、Docker、Python、Ans
 
 
 **Topics**：aws, bash, checklists, containers, devops, docker, go, interview, jenkins, linux, mongo, python, questions, security, sql
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Jenkins Pipeline 插件的示例、提示和技巧以及脚本片段的集合
 
 **Topics**：-
 
-
-
 ---
 
 ### 4. rundeck/rundeck
@@ -116,8 +110,6 @@ Enable Self-Service Operations: Give specific users access to your existing tool
 
 
 **Topics**：ansible, audit, automation, category-distributed, deployment, devops, devops-team, devops-tools, hacktoberfest, java, operations, ops, orchestration, runbook, rundeck, scheduler, sre
-
-
 
 ---
 

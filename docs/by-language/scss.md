@@ -1,7 +1,7 @@
 # 💻 SCSS 热门项目
 
 > 使用 SCSS 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **32** 个项目
 
@@ -33,9 +33,6 @@ CSS3 驱动的悬停效果集合，可应用于链接、按钮、徽标、SVG、
 
 **Topics**：css, css-effects, sass
 
-**中文Topics**：css, CSS 效果, sass
-
-
 ---
 
 ### 2. mdbootstrap/mdb-ui-kit
@@ -61,8 +58,6 @@ Bootstrap 5 和 Material Design UI 套件
 
 
 **Topics**：bootstrap, bootstrap-material, bootstrap-template, bootstrap-theme, bootstrap-themes, bootstrap-ui-kit, bootstrap5, css, framework, html, javascript, material, material-design, uikit
-
-
 
 ---
 
@@ -90,8 +85,6 @@ Github Pages template based upon HTML and Markdown for personal, portfolio-based
 
 **Topics**：academic-website, github-pages, jekyll, jekyll-theme, markdown, personal-website, portfolio-website
 
-
-
 ---
 
 ### 4. nostalgic-css/NES.css
@@ -117,8 +110,6 @@ NES 风格的 CSS 框架 | 流行CSSfureームワーク
 
 
 **Topics**：8bit, css, css-framework, nes, scss
-
-
 
 ---
 
@@ -146,8 +137,6 @@ NES 风格的 CSS 框架 | 流行CSSfureームワーク
 
 **Topics**：css, css3, html, html5, javascript, minimal-portfolio-template, parcel, parcel-bundler, portfolio, scss, simplefolio, template
 
-
-
 ---
 
 ### 6. rstacruz/cheatsheets
@@ -173,8 +162,6 @@ Web 开发备忘单 - devhints.io
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -202,8 +189,6 @@ The largest curated collection of markdown badges for your personal developer br
 
 **Topics**：badges-markdown, branding, developer-portfolio, github-profile, github-profile-readme, hacktoberfest, markdown
 
-
-
 ---
 
 ### 8. Hacker0x01/hacker101
@@ -229,8 +214,6 @@ Hacker101.com 的源代码 - 免费的在线网络和移动安全课程。
 
 
 **Topics**：clickjacking, csrf, education, hacker101, hackerone, hacking, mobile-security, security, session-fixation, sql-injection, unchecked-redirects, vulnerability, web-security, xss
-
-
 
 ---
 
@@ -258,8 +241,6 @@ Selectize 是文本框和 <select> 框的混合体。它基于 jQuery，并且�
 
 **Topics**：bootstrap, css, hacktoberfest, input, javascript, jquery, jquery-plugin, select, tagging
 
-
-
 ---
 
 ### 10. twbs/bootstrap-sass
@@ -285,8 +266,6 @@ Bootstrap 2 和 3 的官方 Sass 移植。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -314,8 +293,6 @@ Primer 是 GitHub 的设计系统。这是CSS的实现
 
 **Topics**：css, design-system, design-systems, framework, meta, primer, primer-css, sass, styleguide, ui-components
 
-
-
 ---
 
 ### 12. just-the-docs/just-the-docs
@@ -341,8 +318,6 @@ A modern, high customizable, responsive Jekyll theme for documentation with buil
 
 
 **Topics**：documentation, github-pages, jekyll, jekyll-theme
-
-
 
 ---
 
@@ -370,8 +345,6 @@ A modern, high customizable, responsive Jekyll theme for documentation with buil
 
 **Topics**：coffeescript, credit-card, css, javascript, jquery, payments
 
-
-
 ---
 
 ### 14. material-components/material-web
@@ -397,8 +370,6 @@ Material Design Web Components
 
 
 **Topics**：component-, design-system, lit, lit-element, lit-html, material, material-design, material-you, material3, web, web-components
-
-
 
 ---
 
@@ -426,8 +397,6 @@ CSS3 Animations with special effects
 
 **Topics**：animation, css, css3, css3-animations, gulp, magic, npm, yarn
 
-
-
 ---
 
 ### 16. mdo/code-guide
@@ -453,8 +422,6 @@ Standards for developing consistent, flexible, and sustainable HTML and CSS.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -482,8 +449,6 @@ The conventional commits specification
 
 **Topics**：commit, convention, conventional-changelog, conventional-commits, git, specification, standard
 
-
-
 ---
 
 ### 18. bencodezen/vue-enterprise-boilerplate
@@ -509,8 +474,6 @@ An ever-evolving, very opinionated architecture and dev environment for new Vue 
 
 
 **Topics**：boilerplate, frontend, javascript, vue
-
-
 
 ---
 
@@ -538,8 +501,6 @@ Tasty CSS-animated Hamburgers
 
 **Topics**：animation, css, hamburger, menu, sass
 
-
-
 ---
 
 ### 20. prakhar1989/docker-curriculum
@@ -565,8 +526,6 @@ Tasty CSS-animated Hamburgers
 
 
 **Topics**：aws, cloud-computing, containers, docker, microservices, tutorials
-
-
 
 ---
 
@@ -594,8 +553,6 @@ The U.S. Web Design System helps the federal government build fast, accessible, 
 
 **Topics**：design, design-systems, government, uswds
 
-
-
 ---
 
 ### 22. keyvanakbary/learning-notes
@@ -622,8 +579,6 @@ Notes on books I read, talks I watch, articles I study, and papers I love
 
 **Topics**：book-notes
 
-
-
 ---
 
 ### 23. sivan/heti
@@ -647,9 +602,6 @@ Notes on books I read, talks I watch, articles I study, and papers I love
 
 
 **Topics**：clreq, css, scss, typography
-
-**中文Topics**：clreq, css, scss, typography
-
 
 ---
 
@@ -677,8 +629,6 @@ An arctic, north-bluish color palette.
 
 **Topics**：color-palette, color-scheme, color-theme, colors, colorscheme, palette, syntax, syntax-highlighting, syntax-theme, theme, ui, ui-design, ui-theme
 
-
-
 ---
 
 ### 25. maildev/maildev
@@ -704,8 +654,6 @@ An arctic, north-bluish color palette.
 
 
 **Topics**：developer-tools, development, docker, mailcatcher, maildev, nodejs, nodemailer, smtp, smtp-server, testing
-
-
 
 ---
 
@@ -733,8 +681,6 @@ mqtt.org 网站
 
 **Topics**：jekyll, scss, website
 
-
-
 ---
 
 ### 27. chaselambda/makefiletutorial
@@ -760,8 +706,6 @@ Learn make by example
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -789,8 +733,6 @@ Learn make by example
 
 **Topics**：latex, typora, typora-theme, typora-themes
 
-
-
 ---
 
 ### 29. AboutRSS/ALL-about-RSS
@@ -816,8 +758,6 @@ RSS 相关内容的列表：工具、服务、社区和教程等。
 
 
 **Topics**：all-in-one, apps, atom-feed, atomfeed, community, curation, feed43, json-feed, jsonfeed, list, really-simple-sydication, rich-site-summary, rss, rss-aggregator, rss-feed, rss-reader, rssfeed, stuffs, telegram, telegram-channel
-
-
 
 ---
 
@@ -845,8 +785,6 @@ RSS 相关内容的列表：工具、服务、社区和教程等。
 
 **Topics**：firefox, firefox-css, firefox-customization, firefox-theme, firefox-tweaks, hacktoberfest, theme, unixporn, user-interface, userchrome, userchrome-styles, userchromecss, userstyles
 
-
-
 ---
 
 ### 31. elrumordelaluz/csshake
@@ -873,8 +811,6 @@ CSS 类来移动你的 DOM！
 
 **Topics**：animation, css, csshake, dom, keyframe-animation, mixins, sass, shaking-animations
 
-
-
 ---
 
 ### 32. BafS/Gutenberg
@@ -900,8 +836,6 @@ Modern framework to print the web correctly.            
 
 
 **Topics**：css, css-framework, framework, print, print-framework, printer, printing, scss, scss-framework
-
-
 
 ---
 

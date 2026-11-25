@@ -1,7 +1,7 @@
 # 💻 Dockerfile 热门项目
 
 > 使用 Dockerfile 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **14** 个项目
 
@@ -33,9 +33,6 @@
 
 **Topics**：best-practices, es6, eslint, express, expressjs, javascript, jest, microservices, mocha, node-js, nodejs, nodejs-development, npm, rest, style-guide, styleguide, testing, types
 
-**中文Topics**：最佳实践, es6, eslint, express, expressjs, javascript, jest, 微服务, mocha, node-js, nodejs, nodejs开发, npm, rest, 风格指南, 风格指南, 测试, 类型
-
-
 ---
 
 ### 2. kelseyhightower/nocode
@@ -61,8 +58,6 @@ The best way to write secure and reliable applications. Write nothing; deploy no
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -90,8 +85,6 @@ The tool can install v2ray on the Doprax, including VMess and VLess protocols, i
 
 **Topics**：docker, doprax, v2ray, vless, vmess
 
-
-
 ---
 
 ### 4. vulhub/vulhub
@@ -118,8 +111,6 @@ Pre-Built Vulnerable Environments Based on Docker-Compose
 
 **Topics**：docker, docker-compose, dockerfile, vulhub, vulnerability-environment
 
-
-
 ---
 
 ### 5. Gar-b-age/CookLikeHOC
@@ -143,8 +134,6 @@ Pre-Built Vulnerable Environments Based on Docker-Compose
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -172,8 +161,6 @@ Self-Hosting Guide. Learn all about  locally hosting (on premises & private web 
 
 **Topics**：authentication, awesome, awesome-list, decentralized, docker-compose, home-assistant, home-automation, linux, oauth, observability, open-source, privacy, raspberry-pi, reverse-proxy, search, self-hosted, self-hosting, selfhosted, ssh, wireguard
 
-
-
 ---
 
 ### 7. laradock/laradock
@@ -200,8 +187,6 @@ Full PHP development environment for Docker.
 
 **Topics**：docker, docker-compose, docker-compose-template, docker-container, docker-drupal, docker-environment, docker-laravel, docker-nginx-php, docker-symfony, docker-wordpress, hacktoberfest, laradock, laravel-docker, laravel-docker-compose, php, php-container, php-docker, php-docker-image, php-docker-images, php-environment
 
-
-
 ---
 
 ### 8. jaywcjlove/reference
@@ -225,9 +210,6 @@ Full PHP development environment for Docker.
 
 
 **Topics**：cheatsheet, docker, javascript, npm, npm-package, react, reactjs, references, semver, toml, typescript, vue3, vuejs
-
-**中文Topics**：备忘单, docker, javascript, 新项目管理, npm 包, react, 反应js, 参考, 塞姆弗, toml, typescript, 视图3, vuejs
-
 
 ---
 
@@ -255,8 +237,6 @@ Various Dockerfiles I use on the desktop and on servers.
 
 **Topics**：bash, containers, docker, dockerfile, dockerfiles, linux, shell
 
-
-
 ---
 
 ### 10. iggredible/Learn-Vim
@@ -282,8 +262,6 @@ Learning Vim and Vimscript doesn't have to be hard. This is the guide that you'r
 
 
 **Topics**：advanced, beginner, book, book-series, code-editor, editor, education, intermediate, learning, learning-to-code, linux, programming, training-materials, training-providers, tutorial, unix, vim
-
-
 
 ---
 
@@ -311,8 +289,6 @@ Autoware——全球领先的自动驾驶开源软件项目
 
 **Topics**：autonomous-driving, autonomous-vehicles, autoware, ros, ros2
 
-
-
 ---
 
 ### 12. nodejs/docker-node
@@ -338,8 +314,6 @@ Node.js 的官方 Docker 镜像 :whale: :turtle: :rocket:
 
 
 **Topics**：docker, docker-image, docker-node, dockerfile, node, nodejs
-
-
 
 ---
 
@@ -367,8 +341,6 @@ Official container images for .NET
 
 **Topics**：-
 
-
-
 ---
 
 ### 14. datawhalechina/vibe-vibe
@@ -394,8 +366,6 @@ AI for All: The First Systematic Vibe Coding Tutorial | From Zero to Full-Stack,
 
 
 **Topics**：agent, agentic-ai, ai, coding-assistant, programming, vibe-coding, vibecoding
-
-
 
 ---
 

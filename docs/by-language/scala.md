@@ -1,7 +1,7 @@
 # 💻 Scala 热门项目
 
 > 使用 Scala 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **33** 个项目
 
@@ -33,8 +33,6 @@ X 推荐算法源代码。
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. apache/spark
@@ -60,9 +58,6 @@ Apache Spark —— 用于大规模数据处理的统一分析引擎。
 
 
 **Topics**：big-data, java, jdbc, python, r, scala, spark, sql
-
-**中文Topics**：大数据, java, jdbc, python, r, scala, spark, sql
-
 
 ---
 
@@ -90,8 +85,6 @@ Apache Spark —— 用于大规模数据处理的统一分析引擎。
 
 **Topics**：chess, free-software, functional-programming, game, lichess, non-profit, play-framework, scala, type-safe, typescript
 
-
-
 ---
 
 ### 4. scala/scala
@@ -117,8 +110,6 @@ Scala 2 编译器和标准库。 Scala 2 错误位于 https://github.com/scala/b
 
 
 **Topics**：functional-programming, jvm-languages, object-oriented-programming, scala, scala-compiler, scala-library, scala-programming-language
-
-
 
 ---
 
@@ -146,9 +137,6 @@ A platform to build and run apps that are elastic, agile, and resilient. SDK, li
 
 **Topics**：actor-model, akka, cloud-native, concurrency, distributed-actors, distributed-systems, high-performance, reactive, streaming
 
-**中文Topics**：演员模型, 作为, 云原生, 并发性, 分布式参与者, 分布式系统, 高性能, 反应性的, 流媒体
-
-
 ---
 
 ### 6. playframework/playframework
@@ -174,8 +162,6 @@ The Community Maintained High Velocity Web Framework For Java and Scala.
 
 
 **Topics**：framework, hacktoberfest, java, jvm, play, playframework, reactive, restful, scala, web-framework, webapps
-
-
 
 ---
 
@@ -203,8 +189,6 @@ The Community Maintained High Velocity Web Framework For Java and Scala.
 
 **Topics**：dao, database, datamapper, graphql, orm, prisma1, serverless
 
-
-
 ---
 
 ### 8. yahoo/CMAK
@@ -230,8 +214,6 @@ CMAK是管理Apache Kafka集群的工具
 
 
 **Topics**：big-data, cluster-management, kafka, scala
-
-
 
 ---
 
@@ -259,8 +241,6 @@ PredictionIO，面向开发人员和 ML 工程师的机器学习服务器。
 
 **Topics**：big-data, predictionio, scala
 
-
-
 ---
 
 ### 10. rtyley/bfg-repo-cleaner
@@ -286,8 +266,6 @@ Removes large or troublesome blobs like git-filter-branch does, but faster. And 
 
 
 **Topics**：git
-
-
 
 ---
 
@@ -315,8 +293,6 @@ An open-source storage framework that enables building a Lakehouse architecture 
 
 **Topics**：acid, analytics, big-data, delta-lake, spark
 
-
-
 ---
 
 ### 12. gitbucket/gitbucket
@@ -342,8 +318,6 @@ A Git platform powered by Scala with easy installation, high extensibility & Git
 
 
 **Topics**：git, gitbucket, scala, scalatra
-
-
 
 ---
 
@@ -371,8 +345,6 @@ A fault tolerant, protocol-agnostic RPC system
 
 **Topics**：distributed-systems, finagle, http, http2, java, memcached, mysql, redis, rpc, scala, thrift, zipkin
 
-
-
 ---
 
 ### 14. fpinscala/fpinscala
@@ -398,8 +370,6 @@ Code, exercises, answers, and hints to go along with the book "Functional Progra
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -427,8 +397,6 @@ Snowflake 是一种网络服务，用于通过一些简单的保证大规模生�
 
 **Topics**：-
 
-
-
 ---
 
 ### 16. snowplow/snowplow
@@ -454,8 +422,6 @@ The leader in Customer Data Infrastructure
 
 
 **Topics**：analytics, data, data-collection, data-pipeline, marketing-analytics, product-analytics, snowplow, snowplow-events, snowplow-pipeline
-
-
 
 ---
 
@@ -483,8 +449,6 @@ Modern Load Testing as Code
 
 **Topics**：automation, cicd, gatling, java, javascript, kotlin, load-test, load-testing, load-tests, loadtest, loadtesting, loadtests, netty, performance-test, performance-test-gatling, performance-testing, performance-tests, scala, typescript
 
-
-
 ---
 
 ### 18. apache/openwhisk
@@ -510,8 +474,6 @@ Apache OpenWhisk 是一个开源无服务器云平台
 
 
 **Topics**：apache, cloud, docker, faas, functions, functions-as-a-service, kubernetes, openwhisk, serverless, serverless-architectures, serverless-functions
-
-
 
 ---
 
@@ -539,8 +501,6 @@ Open-source high-performance RISC-V processor
 
 **Topics**：chisel, microarchitecture, risc-v
 
-
-
 ---
 
 ### 20. scala/scala3
@@ -566,8 +526,6 @@ Scala 3 编译器，也称为 Dotty。
 
 
 **Topics**：compiler, dotty, epfl, scala, scala3
-
-
 
 ---
 
@@ -595,8 +553,6 @@ Arnold Schwarzenegger based programming language
 
 **Topics**：-
 
-
-
 ---
 
 ### 22. typelevel/cats
@@ -622,8 +578,6 @@ Lightweight, modular, and extensible library for functional programming.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -651,8 +605,6 @@ The Guardian DotCom.
 
 **Topics**：production
 
-
-
 ---
 
 ### 24. zio/zio
@@ -678,8 +630,6 @@ ZIO——一个类型安全、可组合的库，用于 Scala 中的异步和并�
 
 
 **Topics**：asynchronicity, asynchronous, asynchronous-programming, concurrency, concurrent, concurrent-data-structure, concurrent-programming, effects, functional-programming, promises, queues, scala, stm, streams, zio
-
-
 
 ---
 
@@ -707,8 +657,6 @@ Simple and Distributed Machine Learning
 
 **Topics**：ai, apache-spark, azure, big-data, cognitive-services, data-science, databricks, deep-learning, http, lightgbm, machine-learning, microsoft, ml, model-deployment, onnx, opencv, pyspark, scala, spark, synapse
 
-
-
 ---
 
 ### 26. sbt/sbt
@@ -734,8 +682,6 @@ sbt，交互式构建工具
 
 
 **Topics**：build-tool, sbt, scala, zinc
-
-
 
 ---
 
@@ -763,8 +709,6 @@ Linkerd 1.x 的旧存储库。请参阅 Linkerd 2.x 的 linkerd2 存储库。
 
 **Topics**：cloud-native, linkerd, service-discovery, service-mesh
 
-
-
 ---
 
 ### 28. scalaz/scalaz
@@ -790,8 +734,6 @@ Scala 中的原则性函数式编程
 
 
 **Topics**：functional-programming, scala, scala-native, scalajs, scalaz
-
-
 
 ---
 
@@ -819,8 +761,6 @@ Chisel：现代硬件设计语言
 
 **Topics**：chip-generator, chisel, chisel3, firrtl, rtl, scala, verilog
 
-
-
 ---
 
 ### 30. airbnb/aerosolve
@@ -846,8 +786,6 @@ A machine learning package built for humans.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -875,8 +813,6 @@ Scala.js，Scala 到 JavaScript 编译器
 
 **Topics**：compiler, javascript-compiler, language, scala
 
-
-
 ---
 
 ### 32. scala-native/scala-native
@@ -903,8 +839,6 @@ Your favorite language gets closer to bare metal.
 
 **Topics**：aot, compiler, llvm, native, scala, scala-native
 
-
-
 ---
 
 ### 33. mesos/chronos
@@ -930,8 +864,6 @@ Mesos 的容错作业调度程序，可处理依赖项和基于 ISO8601 的调�
 
 
 **Topics**：chronos, chronos-scheduler, cron, cron-jobs, crontab, fault-tolerance, job-scheduler, mesos, mesos-framework, mesosphere, scheduled-jobs
-
-
 
 ---
 

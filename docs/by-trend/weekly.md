@@ -1,7 +1,7 @@
 # 📊 周飙升榜
 
 > 📊 周飙升榜 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **20** 个项目
 
@@ -31,8 +31,6 @@ Craft Anything: understand how any software works, and craft your own.
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. deepseek-ai/dsh-superagent-prototype
@@ -57,8 +55,6 @@ Towards a More Autonomous Agent System
 
 **Topics**：-
 
-
-
 ---
 
 ### 3. ccch1mneyyy/dsh-Go
@@ -82,8 +78,6 @@ dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你�
 
 
 **Topics**：ai-agent, android, android-app, coding-agent, deepseek, deepseek-harness, dsh, dsh-plugin, dsh-tui, flutter, llm
-
-
 
 ---
 
@@ -111,8 +105,6 @@ An open source design system that's fully customizable and agent ready
 
 **Topics**：-
 
-
-
 ---
 
 ### 5. heydamir/unslop
@@ -136,8 +128,6 @@ A Claude skill that turns vibecoded, AI-looking UI into a designed interface
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -165,8 +155,6 @@ Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skill
 
 **Topics**：ai-agents, ai-assisted-development, anthropic, claude, claude-code, game-design, game-development, gamedev, godot, indie-game-dev, unity, unreal-engine
 
-
-
 ---
 
 ### 7. zortos293/Lichii
@@ -190,8 +178,6 @@ VERY experimental Nintendo Switch 2 emulator
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -217,9 +203,6 @@ Plug-in media player
 
 **Topics**：android, drama, free, movie-web-app, reels, windows
 
-**中文Topics**：android, drama, free, movie-web-app, reels, windows
-
-
 ---
 
 ### 9. wangzan101/Mika
@@ -243,9 +226,6 @@ An on-device AI agent for Android that operates apps and the web to get things d
 
 
 **Topics**：accessibility, ai-agent, android, automation, jetpack-compose, kotlin, llm, mobile-agent
-
-**中文Topics**：accessibility, ai-agent, android, automation, jetpack-compose, kotlin, llm, mobile-agent
-
 
 ---
 
@@ -271,9 +251,6 @@ An agent skill for creating detailed, interactive isometric illustrations of rea
 
 **Topics**：agent-skill, open-source, svg, vizualization
 
-**中文Topics**：agent-skill, open-source, svg, vizualization
-
-
 ---
 
 ### 11. patch-gg/pixelfx
@@ -297,9 +274,6 @@ An agent skill for creating detailed, interactive isometric illustrations of rea
 
 
 **Topics**：agent-skills, animation, canvas, claude-code-plugin, gamedev, pixel-art, sprite-sheet, vfx
-
-**中文Topics**：agent-skills, animation, canvas, claude-code-plugin, gamedev, pixel-art, sprite-sheet, vfx
-
 
 ---
 
@@ -325,9 +299,6 @@ Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Wind
 
 **Topics**：game, linux, port, recompilation, windows
 
-**中文Topics**：game, linux, port, recompilation, windows
-
-
 ---
 
 ### 13. CopilotKit/OpenBot
@@ -351,9 +322,6 @@ Open-source AI coworkers that each get a computer of their own: a browser, files
 
 
 **Topics**：ag-ui, agent-governance, ai-agents, browser-automation, copilotkit, generative-ui, mcp
-
-**中文Topics**：ag-ui, agent-governance, ai-agents, browser-automation, copilotkit, generative-ui, mcp
-
 
 ---
 
@@ -379,8 +347,6 @@ Open-source AI coworkers that each get a computer of their own: a browser, files
 
 **Topics**：-
 
-
-
 ---
 
 ### 15. DuarteSantos8/openGym
@@ -404,9 +370,6 @@ Self-hosted gym & body-weight tracker — plan routines, log workouts (supersets
 
 
 **Topics**：bodyweight, docker, fitness, fitness-tracker, gym, health, mcp, nodejs, passkeys, progressive-web-applications, pwa, react, self-hosted, self-hosting, vite, webauthn, weightlifting, workout-tracker
-
-**中文Topics**：bodyweight, docker, fitness, fitness-tracker, gym, health, mcp, nodejs, passkeys, progressive-web-applications, pwa, react, self-hosted, self-hosting, vite, webauthn, weightlifting, workout-tracker
-
 
 ---
 
@@ -432,8 +395,6 @@ Self-hosted gym & body-weight tracker — plan routines, log workouts (supersets
 
 **Topics**：-
 
-
-
 ---
 
 ### 17. vorssaint/vorssaint-utils
@@ -457,9 +418,6 @@ Free and open-source macOS menu bar toolkit.
 
 
 **Topics**：alt-tab, app-uninstaller, appkit, finder, free, keep-awake, mac-os, menu-bar, menubar, open-source, swift, swift-ui, system-monitor, uninstaller, volume-mixer, window-switcher
-
-**中文Topics**：alt-tab, app-uninstaller, appkit, finder, free, keep-awake, mac-os, menu-bar, menubar, open-source, swift, swift-ui, system-monitor, uninstaller, volume-mixer, window-switcher
-
 
 ---
 
@@ -485,8 +443,6 @@ Free and open-source macOS menu bar toolkit.
 
 **Topics**：ai-art, chinese, cloudflare-pages, gallery, i18n, pose, reference-images, static-site
 
-
-
 ---
 
 ### 19. rddmwmddr/android-ad-cleaner
@@ -511,8 +467,6 @@ Free and open-source macOS menu bar toolkit.
 
 **Topics**：adb, ai-agent, android, coloros, debloat, hyperos, magicos, originos
 
-
-
 ---
 
 ### 20. hypit-ai/hypit
@@ -536,9 +490,6 @@ Clone any viral video with AI agents. Not just a script, the whole workflow: swa
 
 
 **Topics**：agentic-ai, ai, ai-agents, ai-video, compiler, dsl, ffmpeg, generative-ai, llm, markup-language, monorepo, plugin-system, programming-language, text-to-video, typescript, video, video-automation, video-clone, video-editing, video-generation
-
-**中文Topics**：agentic-ai, ai, ai-agents, ai-video, compiler, dsl, ffmpeg, generative-ai, llm, markup-language, monorepo, plugin-system, programming-language, text-to-video, typescript, video, video-automation, video-clone, video-editing, video-generation
-
 
 ---
 

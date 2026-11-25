@@ -1,7 +1,7 @@
 # 数据科学 - 第 1 页
 
 > 数据科学 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **185** 个项目
 （第 1/2 页）
@@ -33,9 +33,6 @@ Apache Superset 是一个数据可视化和数据探索平台
 
 **Topics**：analytics, apache, apache-superset, asf, bi, business-analytics, business-intelligence, data-analysis, data-analytics, data-engineering, data-science, data-visualization, data-viz, flask, python, react, sql-editor, superset
 
-**中文Topics**：analytics, apache, apache-superset, asf, bi, 商业分析, 商业智能, 数据分析, 数据 分析, 数据工程, 数据科学, 数据可视化, data-viz, flask, python, react, sql-editor, superset
-
-
 ---
 
 ### 2. grafana/grafana
@@ -61,9 +58,6 @@ The open and composable observability and data visualization platform. Visualize
 
 
 **Topics**：alerting, analytics, business-intelligence, dashboard, data-visualization, elasticsearch, go, grafana, hacktoberfest, influxdb, metrics, monitoring, mysql, postgres, prometheus
-
-**中文Topics**：告警, 分析, 商业智能, 仪表盘, 数据可视化, elasticsearch, go, grafana, hacktoberfest, influxdb, 指标, 监控, mysql, postgres, prometheus
-
 
 ---
 
@@ -91,9 +85,6 @@ Apache ECharts 是一个强大、可交互的浏览器图表和数据可视化�
 
 **Topics**：apache, canvas, charting-library, charts, data-visualization, data-viz, echarts, svg, visualization
 
-**中文Topics**：apache, canvas, charting-library, charts, 数据可视化, data-viz, echarts, svg, 可视化
-
-
 ---
 
 ### 4. pandas-dev/pandas
@@ -119,9 +110,6 @@ Flexible and powerful data analysis / manipulation library for Python, providing
 
 
 **Topics**：alignment, data-analysis, data-science, flexible, pandas, python
-
-**中文Topics**：对齐, 数据分析, 数据科学, 灵活, pandas, python
-
 
 ---
 
@@ -149,9 +137,6 @@ Python数据科学手册：Jupyter Notebook完整文本。
 
 **Topics**：jupyter-notebook, matplotlib, numpy, pandas, python, scikit-learn
 
-**中文Topics**：jupyter-notebook, matplotlib, numpy, pandas, python, scikit-learn
-
-
 ---
 
 ### 6. apachecn/ailearning
@@ -175,9 +160,6 @@ AiLearning：数据分析+机器学习实战+线性代数+PyTorch+NLTK+TF2
 
 
 **Topics**：adaboost, apriori, deeplearning, dnn, fp-growth, kmeans, logistic, lstm, mahchine-leaning, naivebayes, nlp, pca, python, recommendedsystem, regression, rnn, scikit-learn, sklearn, svd, svm
-
-**中文Topics**：阿达助推, 先验, 深度学习, dnn, fp 增长, 公里意味着, 物流, lstm, 机器倾斜, 朴素贝叶斯, nlp, 主成分分析, python, 推荐系统, 回归, RN, scikit 学习, sklearn, svd, 支持向量机
-
 
 ---
 
@@ -205,9 +187,6 @@ Summer 2026 software engineering, data science, AI, quant, product management, a
 
 **Topics**：data-science, fall-2026, github, internship, internships, interview-preparation, jobs, software-engineering, university
 
-**中文Topics**：数据科学, fall-2026, github, 实习, 实习, 面试准备, 工作, 软件工程, 大学
-
-
 ---
 
 ### 8. numpy/numpy
@@ -233,9 +212,6 @@ Python 科学计算的基础包。
 
 
 **Topics**：numpy, python
-
-**中文Topics**：numpy, python
-
 
 ---
 
@@ -263,9 +239,6 @@ Python 科学计算的基础包。
 
 **Topics**：csv, diagrams, graph, json, nextjs, react, tool, visualization, yaml
 
-**中文Topics**：csv, 图表, 图, json, nextjs, react, 工具, 可视化, yaml
-
-
 ---
 
 ### 10. wesm/pydata-book
@@ -291,8 +264,6 @@ Wes McKinney 所著的“Python for Data Analysis”的材料和 IPython 笔记�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -320,9 +291,6 @@ Wes McKinney 所著的“Python for Data Analysis”的材料和 IPython 笔记�
 
 **Topics**：data-analysis, data-science, data-visualization, microsoft-for-beginners, pandas, python
 
-**中文Topics**：数据分析, 数据科学, 数据可视化, microsoft-for-beginners, pandas, python
-
-
 ---
 
 ### 12. pcottle/learnGitBranching
@@ -348,8 +316,6 @@ An interactive git visualization and tutorial. Aspiring students of git can use 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -377,9 +343,6 @@ Python+NumPy 程序的可组合变换：微分、向量化、JIT 编译到 GPU/T
 
 **Topics**：jax
 
-**中文Topics**：jax
-
-
 ---
 
 ### 14. gchq/CyberChef
@@ -405,9 +368,6 @@ The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and
 
 
 **Topics**：compression, data-analysis, data-manipulation, encoding, encryption, hashing, parsing
-
-**中文Topics**：压缩, 数据分析, 数据操作, 编码, 加密, 哈希, 解析
-
 
 ---
 
@@ -435,9 +395,6 @@ A Python library for extracting structured information from unstructured text us
 
 **Topics**：gemini, gemini-ai, gemini-api, gemini-flash, gemini-pro, information-extration, large-language-models, llm, nlp, python, structured-data
 
-**中文Topics**：gemini, gemini-ai, gemini-api, gemini-flash, gemini-pro, information-extration, large-language-models, llm, nlp, python, structured-data
-
-
 ---
 
 ### 16. donnemartin/data-science-ipython-notebooks
@@ -463,8 +420,6 @@ Data science Python notebooks: Deep learning (TensorFlow, Theano, Caffe, Keras),
 
 
 **Topics**：aws, big-data, caffe, data-science, deep-learning, hadoop, kaggle, keras, machine-learning, mapreduce, matplotlib, numpy, pandas, python, scikit-learn, scipy, spark, tensorflow, theano
-
-
 
 ---
 
@@ -492,9 +447,6 @@ Machine Learning From Scratch. Bare bones NumPy implementations of machine learn
 
 **Topics**：data-mining, data-science, deep-learning, deep-reinforcement-learning, genetic-algorithm, machine-learning, machine-learning-from-scratch
 
-**中文Topics**：数据挖掘, 数据科学, 深度学习, 深度强化学习, 遗传算法, 机器学习, 从零开始机器学习
-
-
 ---
 
 ### 18. academic/awesome-datascience
@@ -520,9 +472,6 @@ Machine Learning From Scratch. Bare bones NumPy implementations of machine learn
 
 
 **Topics**：analytics, awesome-list, data-mining, data-science, data-scientists, data-visualization, deep-learning, hacktoberfest, machine-learning, science
-
-**中文Topics**：分析, 很棒的列表, 数据挖掘, 数据科学, 数据科学家, 数据可视化, 深度学习, 黑客啤酒节, 机器学习, 科学
-
 
 ---
 
@@ -550,8 +499,6 @@ fastai 书，作为 Jupyter Notebooks 出版
 
 **Topics**：book, data-science, deep-learning, fastai, machine-learning, notebooks, python
 
-
-
 ---
 
 ### 20. DayuanJiang/next-ai-draw-io
@@ -577,8 +524,6 @@ next.js Web 应用程序将 AI 功能与 draw.io 图表集成在一起。该应�
 
 
 **Topics**：ai, diagrams, productivity
-
-
 
 ---
 
@@ -606,9 +551,6 @@ next.js Web 应用程序将 AI 功能与 draw.io 图表集成在一起。该应�
 
 **Topics**：applied-data-science, applied-machine-learning, computer-vision, data-discovery, data-engineering, data-quality, data-science, deep-learning, machine-learning, natural-language-processing, production, recsys, reinforcement-learning, search
 
-**中文Topics**：应用数据科学, 应用机器学习, 计算机视觉, 数据发现, data-engineering, data-quality, 数据科学, 深度学习, 机器学习, 自然语言处理, 生产, 记录系统, 强化学习, 搜索
-
-
 ---
 
 ### 22. datasciencemasters/go
@@ -634,9 +576,6 @@ The Open Source Data Science Masters
 
 
 **Topics**：-
-
-**中文Topics**：[]
-
 
 ---
 
@@ -664,8 +603,6 @@ matplotlib：使用 Python 绘图
 
 **Topics**：data-science, data-visualization, gtk, matplotlib, plotting, python, qt, tk, wx
 
-
-
 ---
 
 ### 24. fchollet/deep-learning-with-python-notebooks
@@ -691,8 +628,6 @@ Jupyter notebooks for the code samples of the book "Deep Learning with Python"
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -720,8 +655,6 @@ Open-source IoT Platform - Device management, data collection, processing and vi
 
 **Topics**：big-data, cloud, coap-server, dashboards, http, iiot, iot, iot-analytics, iot-framework, iot-platform, iot-solutions, lwm2m-server, microservices, middleware, mqtt, snmp, thingsboard, visualization
 
-
-
 ---
 
 ### 26. trekhleb/homemade-machine-learning
@@ -747,8 +680,6 @@ Open-source IoT Platform - Device management, data collection, processing and vi
 
 
 **Topics**：algorithm, jupyter, jupyter-notebook, machine-learning, machine-learning-algorithms, machinelearning, python
-
-
 
 ---
 
@@ -776,8 +707,6 @@ Open-source IoT Platform - Device management, data collection, processing and vi
 
 **Topics**：-
 
-
-
 ---
 
 ### 28. sinaptik-ai/pandas-ai
@@ -803,8 +732,6 @@ Chat with your database or your datalake (SQL, CSV, parquet). PandasAI makes dat
 
 
 **Topics**：ai, csv, data, data-analysis, data-science, data-visualization, database, datalake, gpt-4, llm, pandas, sql, text-to-sql
-
-
 
 ---
 
@@ -832,8 +759,6 @@ Interactive Data Visualization in the browser, from  Python
 
 **Topics**：bokeh, data-visualisation, interactive-plots, javascript, jupyter, notebooks, numfocus, plots, plotting, python, visualisation, visualization
 
-
-
 ---
 
 ### 30. rlabbe/Kalman-and-Bayesian-Filters-in-Python
@@ -859,8 +784,6 @@ Kalman Filter book using Jupyter Notebook. Focuses on building intuition and exp
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -888,8 +811,6 @@ Practice your pandas skills!
 
 **Topics**：jupyter-notebooks, pandas, pandas-tutorial, python-pandas
 
-
-
 ---
 
 ### 32. rougier/numpy-100
@@ -916,8 +837,6 @@ Practice your pandas skills!
 
 **Topics**：binder, exercises, notebook, numpy, python
 
-
-
 ---
 
 ### 33. Dujltqzv/Some-Many-Books
@@ -941,8 +860,6 @@ Practice your pandas skills!
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -970,8 +887,6 @@ Luigi 是一个 Python 模块，可帮助您构建复杂的批处理作业管道
 
 **Topics**：hadoop, luigi, orchestration-framework, python, scheduling
 
-
-
 ---
 
 ### 35. airbnb/visx
@@ -997,8 +912,6 @@ Luigi 是一个 Python 模块，可帮助您构建复杂的批处理作业管道
 
 
 **Topics**：chart, d3, data-visualization, react, svg, visualization, visx, vx
-
-
 
 ---
 
@@ -1026,8 +939,6 @@ List of Data Science Cheatsheets to rule the world
 
 **Topics**：cheatsheet, datascience, jupyter, programming, python, r, spark
 
-
-
 ---
 
 ### 37. ddbourgin/numpy-ml
@@ -1053,8 +964,6 @@ Machine learning, in numpy
 
 
 **Topics**：attention, bayesian-inference, gaussian-mixture-models, gaussian-processes, good-turing-smoothing, gradient-boosting, hidden-markov-models, knn, lstm, machine-learning, mfcc, neural-networks, reinforcement-learning, resnet, topic-modeling, vae, wavenet, wgan-gp, word2vec
-
-
 
 ---
 
@@ -1082,8 +991,6 @@ Jupyter metapackage for installation and documentation
 
 **Topics**：-
 
-
-
 ---
 
 ### 39. jupyter/notebook
@@ -1109,8 +1016,6 @@ Jupyter 交互式笔记本
 
 
 **Topics**：closember, jupyter, jupyter-notebook, notebook
-
-
 
 ---
 
@@ -1138,8 +1043,6 @@ JupyterLab 计算环境。
 
 **Topics**：jupyter, jupyterlab
 
-
-
 ---
 
 ### 41. aws/amazon-sagemaker-examples
@@ -1165,8 +1068,6 @@ Example 📓 Jupyter notebooks that demonstrate how to build, train, and deploy 
 
 
 **Topics**：aws, data-science, deep-learning, examples, inference, jupyter-notebook, machine-learning, mlops, reinforcement-learning, sagemaker, training
-
-
 
 ---
 
@@ -1194,8 +1095,6 @@ A series of Jupyter notebooks that walk you through the fundamentals of Machine 
 
 **Topics**：-
 
-
-
 ---
 
 ### 43. davisking/dlib
@@ -1221,8 +1120,6 @@ A toolkit for making real world machine learning and data analysis applications 
 
 
 **Topics**：c-plus-plus, computer-vision, deep-learning, dlib, machine-learning, machine-learning-library, python
-
-
 
 ---
 
@@ -1250,8 +1147,6 @@ Your new Mentor for Data Science E-Learning.
 
 **Topics**：business-intelligence, computer-vision, data-science, datascience, guide, guidelines, hacktoberfest, learning, learning-python, machine-learning, machine-vision, nlp, path, python, scikit-learn, statistics, study, studypath, tensorflow, virgilio
 
-
-
 ---
 
 ### 45. microsoft/data-formulator
@@ -1277,8 +1172,6 @@ Your new Mentor for Data Science E-Learning.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1306,8 +1199,6 @@ A high-performance, zero-overhead, extensible Python compiler with built-in NumP
 
 **Topics**：compiler, gpu-programming, high-performance, llvm, numpy, parallel-programming, python
 
-
-
 ---
 
 ### 47. visgl/deck.gl
@@ -1333,8 +1224,6 @@ WebGL2 支持的可视化框架
 
 
 **Topics**：data-visualization, geospatial-analysis, javascript, maps, python, visualization, webgl
-
-
 
 ---
 
@@ -1362,8 +1251,6 @@ Python中的统计数据可视化
 
 **Topics**：data-science, data-visualization, matplotlib, pandas, python
 
-
-
 ---
 
 ### 49. tangyudi/Ai-Learn
@@ -1389,8 +1276,6 @@ Python中的统计数据可视化
 
 
 **Topics**：algorithm, artificial-intelligence, caffe, cv, data-analysis, data-mining, data-science, deep-learning, keras, machine-learning, mathematics, matplotlib, nlp, numpy, pandas, python, pytorch, seaborn, tensorflow, tensorflow2
-
-
 
 ---
 
@@ -1418,8 +1303,6 @@ Creative Coding: Generative Art, Data visualization, Interaction Design, Resourc
 
 **Topics**：3d-graphics, art, awesome, awesome-list, computer-graphics, creative-coding, data-visualization, design, generative-art, graphics-programming, information-visualization, interaction-design, list, programming-graphics, resources, shaders, webgl
 
-
-
 ---
 
 ### 51. Data-Centric-AI-Community/fg-data-profiling
@@ -1445,8 +1328,6 @@ Pandas 和 Spark DataFrames 的 1 行代码数据质量分析和探索性数据�
 
 
 **Topics**：big-data-analytics, data-analysis, data-exploration, data-profiling, data-quality, data-science, deep-learning, eda, exploration, exploratory-data-analysis, hacktoberfest, html-report, jupyter, jupyter-notebook, machine-learning, pandas, pandas-dataframe, pandas-profiling, python, statistics
-
-
 
 ---
 
@@ -1474,8 +1355,6 @@ code for Data Science From Scratch book
 
 **Topics**：-
 
-
-
 ---
 
 ### 53. sqshq/sampler
@@ -1501,8 +1380,6 @@ Tool for shell commands execution, visualization and alerting. Configured with a
 
 
 **Topics**：alerting, charts, cmd, command-line, command-line-tool, dashbord, golang, monitoring, sampler, shell, terminal, visualization
-
-
 
 ---
 
@@ -1530,8 +1407,6 @@ Nightingale 之于监控和警报，就像 Grafana 之于可视化一样。
 
 **Topics**：alerting, ccf, metrics, monitoring, nightingale, observability, open-falcon, time-series, tsdb
 
-
-
 ---
 
 ### 55. antvis/G2
@@ -1557,8 +1432,6 @@ Nightingale 之于监控和警报，就像 Grafana 之于可视化一样。
 
 
 **Topics**：animation, canvas, chart, grammar, graphics, hacktoberfest, interaction, svg, visualization, webgl
-
-
 
 ---
 
@@ -1586,8 +1459,6 @@ fast.ai 计算线性代数课程的免费 Jupyter 笔记本在线教科书
 
 **Topics**：algorithms, data-science, deep-learning, linear-algebra, machine-learning, numpy, python
 
-
-
 ---
 
 ### 57. antvis/G6
@@ -1613,8 +1484,6 @@ fast.ai 计算线性代数课程的免费 Jupyter 笔记本在线教科书
 
 
 **Topics**：data-visualization, graph, graph-analytics, graph-drawing, graph-visualization, hacktoberfest, network, tree, visual-analytics, visualization
-
-
 
 ---
 
@@ -1642,8 +1511,6 @@ software version control visualization
 
 **Topics**：-
 
-
-
 ---
 
 ### 59. vega/vega
@@ -1669,8 +1536,6 @@ A visualization grammar.
 
 
 **Topics**：canvas, d3, svg, vega, visualization, visualization-grammar
-
-
 
 ---
 
@@ -1698,8 +1563,6 @@ Free ways to dive into machine learning with Python and Jupyter Notebook. Notebo
 
 **Topics**：-
 
-
-
 ---
 
 ### 61. HugoBlox/hugo-theme-academic-cv
@@ -1725,8 +1588,6 @@ Free ways to dive into machine learning with Python and Jupyter Notebook. Notebo
 
 
 **Topics**：academic, academic-website, blog-engine, blogdown, digital-garden, hugo, hugo-academic, hugo-site, hugo-theme, netlify, obsidian, personal-website, portfolio-template, portfolio-website, resume-builder, resume-template, rmarkdown, roamresearch, rstudio, website-generation
-
-
 
 ---
 
@@ -1754,8 +1615,6 @@ A logical, reasonably standardized, but flexible project structure for doing and
 
 **Topics**：ai, cookiecutter, cookiecutter-data-science, cookiecutter-template, data-science, machine-learning
 
-
-
 ---
 
 ### 63. marceloprates/prettymaps
@@ -1781,8 +1640,6 @@ Draw pretty maps from OpenStreetMap data! Built with osmnx +matplotlib + shapely
 
 
 **Topics**：cartography, generative-art, jupyter-notebook, maps, matplotlib, openstreetmap, python
-
-
 
 ---
 
@@ -1810,8 +1667,6 @@ Data science interview questions and answers
 
 **Topics**：data-science, data-science-interviews, interview-questions, machine-learning
 
-
-
 ---
 
 ### 65. numba/numba
@@ -1837,8 +1692,6 @@ NumPy aware dynamic Python compiler using LLVM
 
 
 **Topics**：compiler, cuda, llvm, numba, numpy, parallel, python
-
-
 
 ---
 
@@ -1866,8 +1719,6 @@ A data visualization and analytics component, especially well-suited for large a
 
 **Topics**：analytics, bi, data-visualization, javascript, jupyter, python, real-time, webassembly
 
-
-
 ---
 
 ### 67. rougier/scientific-visualization-book
@@ -1894,8 +1745,6 @@ An open access book on scientific visualization using python and matplotlib
 
 **Topics**：book, dataviz, matplotlib, numpy, open-access, plotting, python, scientific-publications
 
-
-
 ---
 
 ### 68. iamseancheney/python_for_data_analysis_2nd_chinese_version
@@ -1919,9 +1768,6 @@ An open access book on scientific visualization using python and matplotlib
 
 
 **Topics**：matplotlib, numpy, pandas
-
-**中文Topics**：绘图库, numpy, pandas
-
 
 ---
 
@@ -1949,8 +1795,6 @@ Perform data science on data that remains in someone else's server
 
 **Topics**：cryptography, deep-learning, federated-learning, hacktoberfest, privacy, python, pytorch, secure-computation, syft
 
-
-
 ---
 
 ### 70. jupyter/docker-stacks
@@ -1976,8 +1820,6 @@ Ready-to-run Docker images containing Jupyter applications
 
 
 **Topics**：docker, ipython, ipython-notebook, jupyter, jupyter-notebook, jupyter-notebooks, jupyterhub, jupyterlab, notebook, python
-
-
 
 ---
 
@@ -2005,8 +1847,6 @@ NumPy & SciPy for GPU
 
 **Topics**：cublas, cuda, cudnn, cupy, curand, cusolver, cusparse, cusparselt, cutensor, gpu, nccl, numpy, nvrtc, nvtx, python, rocm, scipy, tensor
 
-
-
 ---
 
 ### 72. kedro-org/kedro
@@ -2032,8 +1872,6 @@ Kedro 是一个用于生产就绪数据科学的工具箱。它使用软件工�
 
 
 **Topics**：agentic-ai, agentic-workflow, data-pipelines, hacktoberfest, kedro, machine-learning, machine-learning-engineering, mlops, python
-
-
 
 ---
 
@@ -2061,8 +1899,6 @@ Supercharge Git inside VS Code and unlock untapped knowledge within each reposit
 
 **Topics**：git, github, vscode, vscode-extension
 
-
-
 ---
 
 ### 74. FormidableLabs/victory
@@ -2088,8 +1924,6 @@ A collection of composable React components for building interactive data visual
 
 
 **Topics**：charts, d3, data-visualization, react
-
-
 
 ---
 
@@ -2117,8 +1951,6 @@ A flexible tool for creating, organizing, and sharing visualizations of live, ri
 
 **Topics**：-
 
-
-
 ---
 
 ### 76. vega/altair
@@ -2144,8 +1976,6 @@ Python 的声明式可视化库
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2173,8 +2003,6 @@ A web interface to create custom vector-based visualizations on top of RAWGraphs
 
 **Topics**：d3js, data, data-visualization, ddj, design, rawgraphs, svg, vector-graphics, visualization
 
-
-
 ---
 
 ### 78. bluewave-labs/Checkmate
@@ -2200,8 +2028,6 @@ Checkmate 是一款开源、自托管工具，旨在通过精美的可视化效�
 
 
 **Topics**：good-first-contribution, good-first-issue, good-first-project, hacktoberfest, help-wanted, incident, infrastructure, infrastructure-monitoring, mui, mui-material, server-monitor, server-monitoring, server-monitoring-tools, statuspage, uptime, uptime-checker, uptime-monitor, uptime-monitoring, uptime-status, uptimerobot
-
-
 
 ---
 
@@ -2229,8 +2055,6 @@ Modin：通过更改一行代码来扩展 Pandas 工作流程
 
 **Topics**：analytics, data-science, dataframe, datascience, distributed, modin, pandas, python, sql
 
-
-
 ---
 
 ### 80. dunovank/jupyter-themes
@@ -2256,9 +2080,6 @@ Custom Jupyter Notebook Themes
 
 
 **Topics**：css, jupyter, jupyter-notebook, jupyter-themes, syntax-highlighting, theme
-
-**中文Topics**：css, 木星, jupyter笔记本, jupyter主题, 语法高亮, 主题
-
 
 ---
 
@@ -2286,8 +2107,6 @@ Multi-user server for Jupyter notebooks
 
 **Topics**：ipython, jupyter-notebook, jupyterhub, multi-user, python
 
-
-
 ---
 
 ### 82. hadley/r4ds
@@ -2313,8 +2132,6 @@ R 数据科学：一本书
 
 
 **Topics**：book, bookdown, data-science, r
-
-
 
 ---
 
@@ -2342,8 +2159,6 @@ Python 的 Web 挖掘模块，带有抓取、自然语言处理、机器学习�
 
 **Topics**：machine-learning, natural-language-processing, network-analysis, python, sentiment-analysis, web-mining, wordnet
 
-
-
 ---
 
 ### 84. GoAdminGroup/go-admin
@@ -2369,8 +2184,6 @@ golang框架帮助gopher在十分钟内构建数据可视化和管理面板
 
 
 **Topics**：admin, adminlte, beego, datavisualization, dataviz, gin, golang
-
-
 
 ---
 
@@ -2398,8 +2211,6 @@ Grid studio 是一个基于网络的数据科学应用程序，完全集成了�
 
 **Topics**：-
 
-
-
 ---
 
 ### 86. breezy-weather/breezy-weather
@@ -2425,8 +2236,6 @@ A feature-rich weather app with good visualizations and more than 50 sources.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2454,8 +2263,6 @@ A persistent service that generates mock data quickly and provids visualization 
 
 **Topics**：data-generator, easy-mock, javascript, mock, swagger, vue
 
-
-
 ---
 
 ### 88. poloclub/cnn-explainer
@@ -2481,8 +2288,6 @@ Learning Convolutional Neural Networks with Interactive Visualization.
 
 
 **Topics**：deep-learning, interactive-visualizations, machine-learning, visual-learning, visualization
-
-
 
 ---
 
@@ -2510,8 +2315,6 @@ All course materials for the Zero to Mastery Machine Learning and Data Science c
 
 **Topics**：data-science, deep-learning, machine-learning
 
-
-
 ---
 
 ### 90. jackzhenguo/python-small-examples
@@ -2535,9 +2338,6 @@ All course materials for the Zero to Mastery Machine Learning and Data Science c
 
 
 **Topics**：data-science, machine-learning, python, python-gui, python-web, pytorch, tensorflow
-
-**中文Topics**：数据科学, 机器学习, python, python 图形用户界面, 蟒蛇网络, pytorch, tensorflow
-
 
 ---
 
@@ -2565,8 +2365,6 @@ Data Science Using Python
 
 **Topics**：-
 
-
-
 ---
 
 ### 92. anvaka/city-roads
@@ -2592,8 +2390,6 @@ Visualization of all roads within any city
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2621,8 +2417,6 @@ Pytorch implementation of convolutional neural network visualization techniques
 
 **Topics**：cam, cnn-visualization, deep-dream, grad-cam, gradient, gradient-visualization, guided-backpropagation, guided-grad-cam, pytorch, saliency, segmentation, smooth-grad
 
-
-
 ---
 
 ### 94. jvns/pandas-cookbook
@@ -2648,8 +2442,6 @@ Recipes for using Python's pandas library
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2677,8 +2469,6 @@ pprof 是一个用于可视化和分析分析数据的工具
 
 **Topics**：performance, performance-analysis, pprof, profiler
 
-
-
 ---
 
 ### 96. garrettj403/SciencePlots
@@ -2704,8 +2494,6 @@ Matplotlib styles for scientific plotting
 
 
 **Topics**：cjk-fonts, ieee-paper, latex, matplotlib-figures, matplotlib-style-sheets, matplotlib-styles, python, scientific-papers, thesis-template
-
-
 
 ---
 
@@ -2733,8 +2521,6 @@ Data Visualization Components
 
 **Topics**：chart, charting-library, data-visualization, react, uber, visualization
 
-
-
 ---
 
 ### 98. MrMimic/data-scientist-roadmap
@@ -2760,8 +2546,6 @@ Toturials coming with the "data science roadmap" picture.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2789,8 +2573,6 @@ TensorFlow 的可视化工具包
 
 **Topics**：-
 
-
-
 ---
 
 ### 100. rhiever/Data-Analysis-and-Machine-Learning-Projects
@@ -2816,8 +2598,6 @@ Repository of teaching materials, code, and data for my data analysis and machin
 
 
 **Topics**：data-analysis, data-science, evolutionary-algorithm, ipython-notebook, machine-learning, python
-
-
 
 ---
 

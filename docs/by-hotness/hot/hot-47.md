@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 47 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 47/123 页）
@@ -33,8 +33,6 @@ HospitalRun 前端
 
 **Topics**：couchdb, emr, frontend, hacktoberfest, hospitalrun, hospitalrun-frontend, javascript, open-healthcare, pouchdb, react, redux
 
-
-
 ---
 
 ### 4602. nextcloud/docker
@@ -60,8 +58,6 @@ A community maintained docker micro-image for deploying Nextcloud on container p
 
 
 **Topics**：docker, docker-image, nextcloud, open-source
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Free open-source non-linear video editor
 
 **Topics**：cpp, cross-platform, glsl, hardware-acceleration, linux, macos, opengl, qt, video-editor, vst, windows
 
-
-
 ---
 
 ### 4604. yarnpkg/berry
@@ -116,8 +110,6 @@ Free open-source non-linear video editor
 
 
 **Topics**：javascript, nodejs, package-manager, yarn
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Simulates Gemini CLI, Antigravity, Codex, Grok, and Kiro client requests, compat
 
 **Topics**：aicoding, free
 
-
-
 ---
 
 ### 4606. smallnest/rpcx
@@ -172,8 +162,6 @@ Go 中最好的微服务框架，例如阿里巴巴 Dubbo，但具有更多功�
 
 
 **Topics**：dubbo, grpc, microservice, microservices, rpc, service-discovery
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Desktop application of new Bing's AI-powered chat (Windows, macOS and Linux)
 
 **Topics**：ai, app, bing, binggpt, chatgpt, copilot, desktop-app, edge, electron, gpt, gpt-4, linux, macos, microsoft, new-bing, windows
 
-
-
 ---
 
 ### 4608. Tencent/Hippy
@@ -228,8 +214,6 @@ Hippy 旨在轻松构建跨平台动态应用程序。 👏
 
 
 **Topics**：android, cross-platform, frontend, hippy, ios, mobile, react, vue, web
-
-
 
 ---
 
@@ -257,8 +241,6 @@ A powerful templating engine with inheritance, asynchronous control, and more (j
 
 **Topics**：-
 
-
-
 ---
 
 ### 4610. berty/berty
@@ -284,8 +266,6 @@ Berty 是一款安全的点对点消息传递应用程序，无论是否有互�
 
 
 **Topics**：android, berty, censorship, crdt, cybersecurity, encryption, gomobile, ios, ipfs, libp2p, messaging, mobile-app, monorepo, offline-first, orbitdb, p2p, privacy, react-native, surveillance
-
-
 
 ---
 
@@ -313,8 +293,6 @@ Machine Learning Yearning 中文版 - 《机器学习训练秘籍》 - Andrew Ng
 
 **Topics**：book, deep-learning, machine-learning
 
-
-
 ---
 
 ### 4612. klaudiosinani/taskbook
@@ -340,8 +318,6 @@ Tasks, boards & notes for the command-line habitat
 
 
 **Topics**：board, cli, note, task, todo
-
-
 
 ---
 
@@ -369,8 +345,6 @@ Python library for audio and music analysis
 
 **Topics**：audio, dsp, librosa, music, python, scipy
 
-
-
 ---
 
 ### 4614. wxWidgets/wxWidgets
@@ -396,8 +370,6 @@ Cross-Platform C++ GUI Library
 
 
 **Topics**：c-plus-plus, cocoa, cross-platform, cross-platform-desktop, desktop, gtk, gui, gui-framework, linux, macos, portable, win32, windows, wxwidgets, x11
-
-
 
 ---
 
@@ -425,8 +397,6 @@ Approaching (Almost) Any Machine Learning Problem
 
 **Topics**：-
 
-
-
 ---
 
 ### 4616. Morizeyao/GPT2-Chinese
@@ -452,8 +422,6 @@ Chinese version of GPT2 training code, using BERT tokenizer.
 
 
 **Topics**：chinese, gpt-2, nlp, text-generation, transformer
-
-
 
 ---
 
@@ -481,8 +449,6 @@ Democratizing Deep-Learning for Drug Discovery, Quantum Chemistry, Materials Sci
 
 **Topics**：biology, deep-learning, drug-discovery, hacktoberfest, materials-science, quantum-chemistry
 
-
-
 ---
 
 ### 4618. ustbhuangyi/vue-analysis
@@ -506,8 +472,6 @@ Democratizing Deep-Learning for Drug Discovery, Quantum Chemistry, Materials Sci
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -535,8 +499,6 @@ Mumble 是一款开源、低延迟、高质量的语音聊天软件。
 
 **Topics**：audio, client, cmake, cross-platform, gaming, hacktoberfest, linux, macos, open-source, quality-voice-chat, server, voicechat, voip, windows
 
-
-
 ---
 
 ### 4620. conventional-commits/conventionalcommits.org
@@ -562,8 +524,6 @@ The conventional commits specification
 
 
 **Topics**：commit, convention, conventional-changelog, conventional-commits, git, specification, standard
-
-
 
 ---
 
@@ -591,8 +551,6 @@ Bazzite 使台式电脑、手持设备、平板电脑和家庭影院电脑上的
 
 **Topics**：desktop, fedora-kinoite, fedora-linux, fedora-silverblue, gaming, htpc, legiongo, oci-image, operating-system, ostree, rog-ally, steam, steam-deck, valve
 
-
-
 ---
 
 ### 4622. xiaoyaDev/xiaoya-alist
@@ -616,8 +574,6 @@ Bazzite 使台式电脑、手持设备、平板电脑和家庭影院电脑上的
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -645,8 +601,6 @@ GDAL 是一个开源的 MIT 许可的栅格和矢量地理空间数据格式转�
 
 **Topics**：geospatial-data, raster, remote-sensing, vector
 
-
-
 ---
 
 ### 4624. webpack/webpack-dev-server
@@ -672,8 +626,6 @@ Serves a webpack app. Updates the browser on changes. Documentation https://webp
 
 
 **Topics**：hot-reload, server, webpack
-
-
 
 ---
 
@@ -701,8 +653,6 @@ A library for debugging android databases and shared preferences - Make Debuggin
 
 **Topics**：android, android-debug-database, awesome, database, database-values, debug, debugging, emulator, room, room-database, room-persistence-library, sharedpreferences, sqlite
 
-
-
 ---
 
 ### 4626. google-deepmind/pysc2
@@ -728,8 +678,6 @@ StarCraft II Learning Environment
 
 
 **Topics**：blizzard-api, deepmind, machine-learning, reinforcement-learning, starcraft-ii, starcraft-ii-replays
-
-
 
 ---
 
@@ -757,8 +705,6 @@ Checks whether Kubernetes is deployed according to security best practices as de
 
 **Topics**：cis-benchmark, cis-kubernetes-benchmark, cis-security, hacktoberfest, kube-bench, kubernetes, kubernetes-security, openshift
 
-
-
 ---
 
 ### 4628. javan/whenever
@@ -784,8 +730,6 @@ Ruby 中的 Cron 职位
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -813,8 +757,6 @@ A template for PostgreSQL High Availability with Etcd, Consul, ZooKeeper, or Kub
 
 **Topics**：consul, etcd, failover, haproxy, high-availability, kubernetes, postgresql, raft, zookeeper
 
-
-
 ---
 
 ### 4630. graphql/graphql-playground
@@ -840,8 +782,6 @@ A template for PostgreSQL High Availability with Etcd, Consul, ZooKeeper, or Kub
 
 
 **Topics**：graphiql, graphql, graphql-playground, ide, prisma
-
-
 
 ---
 
@@ -869,8 +809,6 @@ Learn You The Node.js For Much Win! An intro to Node.js via a set of self-guided
 
 **Topics**：learn-to-code, learning-by-doing, nodejs, nodeschool, workshopper
 
-
-
 ---
 
 ### 4632. django-commons/django-debug-toolbar
@@ -896,8 +834,6 @@ A configurable set of panels that display various debug information about the cu
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -925,8 +861,6 @@ BullMQ - 基于 Redis 的 NodeJS、Python、Elixir 和 PHP 的消息队列和批
 
 **Topics**：background-jobs, elixir, nodejs, php, python, queue, redis, typescript
 
-
-
 ---
 
 ### 4634. facebook/stylex
@@ -952,8 +886,6 @@ StyleX 是用于雄心勃勃的用户界面的样式系统。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -981,8 +913,6 @@ A skill file for removing AI tells from prose
 
 **Topics**：-
 
-
-
 ---
 
 ### 4636. dc-js/dc.js
@@ -1008,8 +938,6 @@ Multi-Dimensional charting built to work natively with crossfilter rendered with
 
 
 **Topics**：charting, crossfilter, visualization
-
-
 
 ---
 
@@ -1037,8 +965,6 @@ fast-stable-diffusion + DreamBooth
 
 **Topics**：a1111, ai, colab, comfyui, dreambooth, flux, notebook, sd, sd15, sdxl, stable-diffusion
 
-
-
 ---
 
 ### 4638. Pikaday/Pikaday
@@ -1064,8 +990,6 @@ A refreshing JavaScript Datepicker — lightweight, no dependencies, modular CSS
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1093,8 +1017,6 @@ Demonstrates the features of the Spring MVC web framework
 
 **Topics**：-
 
-
-
 ---
 
 ### 4640. elsa-workflows/elsa-core
@@ -1120,8 +1042,6 @@ The Workflow Engine for .NET
 
 
 **Topics**：csharp, dotnet, elsa, workflows
-
-
 
 ---
 
@@ -1149,8 +1069,6 @@ Cloud replacement for vacuum robots enabling local-only operation
 
 **Topics**：cloud-free, dreame, roborock, robot-vacuum, smarthome, valetudo, xiaomi
 
-
-
 ---
 
 ### 4642. volatilityfoundation/volatility
@@ -1176,8 +1094,6 @@ An advanced memory forensics framework
 
 
 **Topics**：malware, memory, python, ram, volatility-framework
-
-
 
 ---
 
@@ -1205,8 +1121,6 @@ High accuracy RAG for answering questions from scientific documents with citatio
 
 **Topics**：ai, rag, science, search
 
-
-
 ---
 
 ### 4644. mulaRahul/keyviz
@@ -1232,8 +1146,6 @@ Keyviz 是一款免费的开源工具，可实时可视化您的击键 ⌨️ �
 
 
 **Topics**：keypress, keystroke, tauri-rust
-
-
 
 ---
 
@@ -1261,8 +1173,6 @@ Keyviz 是一款免费的开源工具，可实时可视化您的击键 ⌨️ �
 
 **Topics**：acoustic, eavesdrop, microphone-audio-capture
 
-
-
 ---
 
 ### 4646. certimate-go/certimate
@@ -1288,8 +1198,6 @@ An open-source and free self-hosted SSL certificates ACME tool, automates the fu
 
 
 **Topics**：acme, acme-client, automation, certbot, certificate, certificate-management, certificate-manager, certificates, devops, https, https-certificate, lego, letsencrypt, self-hosted, ssl, ssl-cert, ssl-certificate, ssl-certificates
-
-
 
 ---
 
@@ -1317,8 +1225,6 @@ Ultra-high-performance, secure, all-in-one acceleration engine for developer res
 
 **Topics**：agent-skills, xget
 
-
-
 ---
 
 ### 4648. andeya/pholcus
@@ -1344,8 +1250,6 @@ Pholcus是一款纯golang编写的分布式高并发爬虫软件
 
 
 **Topics**：crowler, spider
-
-
 
 ---
 
@@ -1373,8 +1277,6 @@ Pholcus是一款纯golang编写的分布式高并发爬虫软件
 
 **Topics**：draft-js, drag-and-drop, html-builder, page-builder, react, site-builder, web-builder, wysiwyg
 
-
-
 ---
 
 ### 4650. google/tsunami-security-scanner
@@ -1400,8 +1302,6 @@ Tsunami 是一款通用网络安全扫描器，具有可扩展的插件系统，
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1429,8 +1329,6 @@ The last Markdown editor, ever.
 
 **Topics**：blog, blogging, editor, ide, javascript, markdown, md, node, nodejs, writing
 
-
-
 ---
 
 ### 4652. jzhang38/TinyLlama
@@ -1456,8 +1354,6 @@ TinyLlama 项目是一项开放项目，旨在在 3 万亿代币上预训练 1.1
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1485,8 +1381,6 @@ A scalable set of icons handcrafted with ❤️ by GitHub
 
 **Topics**：gem, icons, jekyll, nodejs, octicons, octicons-helper, primer, rails, svg
 
-
-
 ---
 
 ### 4654. visjs/vis
@@ -1512,8 +1406,6 @@ A scalable set of icons handcrafted with ❤️ by GitHub
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1541,8 +1433,6 @@ Terminal file manager
 
 **Topics**：file-manager, terminal
 
-
-
 ---
 
 ### 4656. skydoves/Pokedex
@@ -1568,8 +1458,6 @@ Terminal file manager
 
 
 **Topics**：android, coroutines, hilt, jetpack-android, kotlin, motion, mvvm, mvvm-architecture, pokedex, pokemon, skydoves
-
-
 
 ---
 
@@ -1597,8 +1485,6 @@ AlphaFold 3 推理管道。
 
 **Topics**：-
 
-
-
 ---
 
 ### 4658. purcell/emacs.d
@@ -1624,8 +1510,6 @@ An Emacs configuration bundle with batteries included
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1653,8 +1537,6 @@ An Emacs configuration bundle with batteries included
 
 **Topics**：awesome, cheatsheet
 
-
-
 ---
 
 ### 4660. iGhibli/iOS-DeviceSupport
@@ -1680,8 +1562,6 @@ This repository holds the device support files for the iOS, and I will update it
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1709,8 +1589,6 @@ This repository holds the device support files for the iOS, and I will update it
 
 **Topics**：fill, icon, icon-components, icons, multiple-themes, stroke, svg, svg-icon, vue-component, vue-next, vue3
 
-
-
 ---
 
 ### 4662. tidyverse/ggplot2
@@ -1736,8 +1614,6 @@ An implementation of the Grammar of Graphics in R
 
 
 **Topics**：data-visualisation, r, visualisation
-
-
 
 ---
 
@@ -1765,8 +1641,6 @@ Classical equations and diagrams in machine learning
 
 **Topics**：-
 
-
-
 ---
 
 ### 4664. ygs-code/vue
@@ -1792,8 +1666,6 @@ vue逐行注释分析+40多m的vue源码程序流程图思维导图(vue源码逐
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1821,8 +1693,6 @@ NodeJS 的 Cron。
 
 **Topics**：hacktoberfest
 
-
-
 ---
 
 ### 4666. Atcold/NYU-DLSP20
@@ -1848,8 +1718,6 @@ NYU Deep Learning Spring 2020
 
 
 **Topics**：deep-learning, jupyter-notebook, neural-nets, pytorch
-
-
 
 ---
 
@@ -1877,8 +1745,6 @@ Leetcode solutions
 
 **Topics**：-
 
-
-
 ---
 
 ### 4668. oapi-codegen/oapi-codegen
@@ -1904,8 +1770,6 @@ Generate Go client and server boilerplate from OpenAPI 3 specifications
 
 
 **Topics**：go, golang, openapi, openapi-codegen, openapi-generator, openapi3, rest-api, rest-api-client, swagger
-
-
 
 ---
 
@@ -1933,8 +1797,6 @@ Go security checker
 
 **Topics**：golang, security, security-automation, security-tools, static-analysis, static-code-analysis
 
-
-
 ---
 
 ### 4670. pixel-agents-hq/pixel-agents
@@ -1960,8 +1822,6 @@ Pixel office.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1989,8 +1849,6 @@ SweetAlert for Android，一个美丽而聪明的警报对话框
 
 **Topics**：-
 
-
-
 ---
 
 ### 4672. aritraroy/UltimateAndroidReference
@@ -2016,8 +1874,6 @@ SweetAlert for Android，一个美丽而聪明的警报对话框
 
 
 **Topics**：android, android-apps, android-book, android-developers, android-development, android-game, android-library, android-open-source, android-studio, android-tests, kotlin-android, sample-android, twitter, websites
-
-
 
 ---
 
@@ -2045,8 +1901,6 @@ Responsive Admin Panel or Dashboard using Flutter
 
 **Topics**：app, dashboard, dashboard-templates, flutter, web
 
-
-
 ---
 
 ### 4674. blacksmithgu/obsidian-dataview
@@ -2072,8 +1926,6 @@ Markdown 文件上的数据索引和查询语言，适用于 https://obsidian.md
 
 
 **Topics**：obsidian-md, obsidian-plugin, query-language, typescript
-
-
 
 ---
 
@@ -2101,9 +1953,6 @@ PyQt示例（PyQt各种测试和例子） PyQt4 PyQt5
 
 **Topics**：pyqt4, pyqt5, pyqt5-tutorial, pyside, python, qss, qwidget, qwidget-qss
 
-**中文Topics**：pyqt4, pyqt5, pyqt5教程, pyside, python, qss, qwidget, qwidget-qss
-
-
 ---
 
 ### 4676. H-M-H/Weylus
@@ -2129,8 +1978,6 @@ Use your tablet as graphic tablet/touch screen on your computer.
 
 
 **Topics**：android, android-application, app, browser, ffmpeg, hardware-acceleration, ipados, linux, multi-touch, remote-desktop, rust, screen-mirroring, stylus, tablet, touch-screen, uinput, wayland, webapp, x11, xdg-desktop-portal
-
-
 
 ---
 
@@ -2158,8 +2005,6 @@ goim
 
 **Topics**：-
 
-
-
 ---
 
 ### 4678. EasyDarwin/EasyDarwin
@@ -2185,8 +2030,6 @@ open source、high performance、industrial rtsp streaming server,a lot of optim
 
 
 **Topics**：easydarwin, flv, rtsp, rtsp-server, webrtc
-
-
 
 ---
 
@@ -2214,8 +2057,6 @@ chai aur code youtube 频道上的视频系列
 
 **Topics**：-
 
-
-
 ---
 
 ### 4680. apache/hudi
@@ -2241,8 +2082,6 @@ Upserts, Deletes And Incremental Processing on Big Data.
 
 
 **Topics**：apacheflink, apachehudi, apachespark, bigdata, data-integration, datalake, hudi, incremental-processing, stream-processing
-
-
 
 ---
 
@@ -2270,8 +2109,6 @@ Upserts, Deletes And Incremental Processing on Big Data.
 
 **Topics**：ai, ai-tools, chatgpt, chatgpt-prompts, gpt, llm, openai, productivity, prompt, prompt-engineering, prompts
 
-
-
 ---
 
 ### 4682. insidegui/WWDC
@@ -2298,9 +2135,6 @@ The unofficial WWDC app for macOS
 
 **Topics**：apple, developer-experience, developer-tools, macos, osx, swift, video, wwdc
 
-**中文Topics**：苹果, 开发者体验, 开发者工具, macos, 操作系统, swift, 视频, wwdc
-
-
 ---
 
 ### 4683. shaxiu/XianyuAutoAgent
@@ -2324,9 +2158,6 @@ The unofficial WWDC app for macOS
 
 
 **Topics**：agent, chatbot, llm
-
-**中文Topics**：代理人, 聊天机器人, llm
-
 
 ---
 
@@ -2354,8 +2185,6 @@ Fast and multi-platform Spotify client with native GUI
 
 **Topics**：-
 
-
-
 ---
 
 ### 4685. grommet/grommet
@@ -2381,8 +2210,6 @@ a react-based framework that provides accessibility, modularity, responsiveness,
 
 
 **Topics**：a11y, babel, design-system, grommet, hacktoberfest, javascript, react, ux-framework
-
-
 
 ---
 
@@ -2410,8 +2237,6 @@ Python 备忘单
 
 **Topics**：cheatsheet, python, python-2, python-3
 
-
-
 ---
 
 ### 4687. vahidk/EffectiveTensorflow
@@ -2437,8 +2262,6 @@ TensorFlow 教程和最佳实践。
 
 
 **Topics**：deep-learning, ebook, machine-learning, neural-network, tensorflow
-
-
 
 ---
 
@@ -2466,8 +2289,6 @@ Community maintained packages for OpenWrt. Documentation for submitting pull req
 
 **Topics**：hacktoberfest
 
-
-
 ---
 
 ### 4689. NotHarshhaa/DevOps-Projects
@@ -2493,8 +2314,6 @@ Community maintained packages for OpenWrt. Documentation for submitting pull req
 
 
 **Topics**：aws, beginner-friendly, devops, devops-learning, devops-poc, devops-project, devops-realtime, devops-tools, docker, hands-on-learning, jenkins, kubernetes, learning, linux, practical-devops, projects-list, realtime-devops-projects, realtimeprojects, terraform
-
-
 
 ---
 
@@ -2522,8 +2341,6 @@ MySQL client library for Python
 
 **Topics**：mysql, python
 
-
-
 ---
 
 ### 4691. nicklockwood/SwiftFormat
@@ -2549,8 +2366,6 @@ A command-line tool and Xcode Extension for formatting Swift code
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2578,8 +2393,6 @@ The complete load testing platform. Everything you need for production-grade loa
 
 **Topics**：api, automation, aws, browser, fargate, grpc, javascript, lambda, load, load-testing, opentelemetry, otel, performance, playwright, serverless, socketio, stress, testing, typescript, websocket
 
-
-
 ---
 
 ### 4693. ThePrimeagen/harpoon
@@ -2603,8 +2416,6 @@ The complete load testing platform. Everything you need for production-grade loa
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2632,8 +2443,6 @@ MongoDB 的官方 Golang 驱动程序
 
 **Topics**：database, driver, go, golang, golang-library, mongodb
 
-
-
 ---
 
 ### 4695. scikit-image/scikit-image
@@ -2659,8 +2468,6 @@ Python 中的图像处理
 
 
 **Topics**：computer-vision, image-processing, python
-
-
 
 ---
 
@@ -2688,8 +2495,6 @@ The FastLED library for colored LED animation on Arduino.  Please direct questio
 
 **Topics**：-
 
-
-
 ---
 
 ### 4697. yanirs/established-remote
@@ -2715,8 +2520,6 @@ A list of established remote companies
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2744,8 +2547,6 @@ Terratest 是一个 Go 库，可以更轻松地为基础设施代码编写自动
 
 **Topics**：aws, devops, docker, golang, packer, terraform, testing, testing-library
 
-
-
 ---
 
 ### 4699. metafizzy/infinite-scroll
@@ -2772,8 +2573,6 @@ Terratest 是一个 Go 库，可以更轻松地为基础设施代码编写自动
 
 **Topics**：ajax, javascript-plugin, jquery-plugin, ui
 
-
-
 ---
 
 ### 4700. zyronon/TypeWords
@@ -2799,8 +2598,6 @@ Practice English, one strike, one step forward; 练习英语，一次敲击，�
 
 
 **Topics**：english-learn, learn-english, memorizing-words, type-words, typing-practice, typingspeedtest
-
-
 
 ---
 

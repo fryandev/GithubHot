@@ -1,7 +1,7 @@
 # 💻 Visual Basic .NET 热门项目
 
 > 使用 Visual Basic .NET 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **4** 个项目
 
@@ -33,8 +33,6 @@ Center Windows taskbar icons with a variety of animations and options.
 
 **Topics**：animations, automation, center-taskbar-icons, center-taskbar-windows, taskbar, taskbar-application, vbnet, windows, windows-10, windows-taskbar
 
-
-
 ---
 
 ### 2. IridiumIO/CompactGUI
@@ -61,8 +59,6 @@ Reduce the space taken up by games and programs on disk by using native Windows 
 
 **Topics**：compressing-folders, compression, csharp, dotnet, dotnet9, game, standalone, vbnet, windows, windows-10, windows11, wpf
 
-
-
 ---
 
 ### 3. Lake1059/FFmpegFreeUI
@@ -86,9 +82,6 @@ Reduce the space taken up by games and programs on disk by using native Windows 
 
 
 **Topics**：ffmpeg, ffmpeg-gui, ffmpeg-windows
-
-**中文Topics**：ffmpeg, ffmpeg 图形用户界面, ffmpeg 窗口
-
 
 ---
 
@@ -115,9 +108,6 @@ Minecraft启动器 Plain Craft Launcher（PCL）。
 
 
 **Topics**：launcher, minecraft, minecraft-launcher
-
-**中文Topics**：启动器, 我的世界, 我的世界启动器
-
 
 ---
 

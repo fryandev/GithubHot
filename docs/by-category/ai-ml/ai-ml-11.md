@@ -1,7 +1,7 @@
 # AI / 机器学习 - 第 11 页
 
 > AI / 机器学习 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1051** 个项目
 （第 11/11 页）
@@ -33,8 +33,6 @@ AITemplate 是一个 Python 框架，它将神经网络渲染为高性能 CUDA/H
 
 **Topics**：-
 
-
-
 ---
 
 ### 1002. sanchit-gandhi/whisper-jax
@@ -60,8 +58,6 @@ OpenAI 的 Whisper 模型的 JAX 实现可在 TPU 上实现高达 70 倍的加�
 
 
 **Topics**：deep-learning, jax, speech-recognition, speech-to-text, whisper
-
-
 
 ---
 
@@ -89,9 +85,6 @@ This list of writing prompts covers a range of topics and tasks, including brain
 
 **Topics**：academic-writing, ai-writing, chatgpt, chatgpt-prompts, customgpt, gpt3, gpt35, gpt4, literature-review, prompt, writing
 
-**中文Topics**：学术写作, 人工智能写作, 聊天室, chatgpt 提示符, customgpt, gpt3, GP35, 组蛋白4, 文献综述, 迅速的, 写作
-
-
 ---
 
 ### 1004. mangiucugna/json_repair
@@ -117,9 +110,6 @@ Repair malformed JSON from LLMs, APIs, logs, and user input in Python.
 
 
 **Topics**：cli, json, json-repair, json-schema, llm, llm-output, malformed-json, parser, pydantic, python, streaming, structured-output
-
-**中文Topics**：cli, json, json 修复, json 模式, llm, lm-输出, 格式错误的 json, 解析器, 迂腐的, python, 流媒体, structured-output
-
 
 ---
 
@@ -147,8 +137,6 @@ Transformers for Information Retrieval, Text Classification, NER, QA, Language M
 
 **Topics**：conversational-ai, information-retrival, named-entity-recognition, question-answering, text-classification, transformers
 
-
-
 ---
 
 ### 1006. Blealtan/efficient-kan
@@ -174,8 +162,6 @@ Kolmogorov-Arnold 网络 (KAN) 的高效纯 PyTorch 实现。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -203,8 +189,6 @@ Databricks 基础模型的 LLM 培训代码
 
 **Topics**：deep-learning, llm, neural-networks, nlp, pytorch
 
-
-
 ---
 
 ### 1008. MLNLP-World/Paper-Writing-Tips
@@ -229,9 +213,6 @@ MLNLP社区用来帮助大家避免论文投稿小错误的整理仓库。 Paper
 
 **Topics**：mlnlp
 
-**中文Topics**：百万LP
-
-
 ---
 
 ### 1009. TingsongYu/PyTorch-Tutorial-2nd
@@ -255,9 +236,6 @@ MLNLP社区用来帮助大家避免论文投稿小错误的整理仓库。 Paper
 
 
 **Topics**：computer-vision, deepsort, diffusion-models, llm, onnx, pytorch, pytorch-tutorial, qwen, tensorrt, yolov5
-
-**中文Topics**：计算机视觉, 深度排序, 扩散模型, llm, 奥恩克斯, pytorch, pytorch 教程, qwen, 张量, 约洛夫5
-
 
 ---
 
@@ -285,8 +263,6 @@ Transformer 模型的快速推理引擎
 
 **Topics**：avx, avx2, cpp, cuda, deep-learning, deep-neural-networks, gemm, inference, intrinsics, machine-translation, mkl, neon, neural-machine-translation, onednn, openmp, opennmt, parallel-computing, quantization, thrust, transformer-models
 
-
-
 ---
 
 ### 1011. DistrictDataLabs/yellowbrick
@@ -312,8 +288,6 @@ Visual analysis and diagnostic tools to facilitate machine learning model select
 
 
 **Topics**：anaconda, estimator, machine-learning, matplotlib, model-selection, python, scikit-learn, visual-analysis, visualization, visualizer
-
-
 
 ---
 
@@ -341,8 +315,6 @@ Curated list of datasets and tools for post-training.
 
 **Topics**：data, dataset, llm
 
-
-
 ---
 
 ### 1013. chatpire/chatgpt-web-share
@@ -368,8 +340,6 @@ ChatGPT Plus 共享方案。ChatGPT Plus / OpenAI API 共享方案。
 
 
 **Topics**：chatgpt, chatgpt-api, chatgpt-app, fastapi, gpt-4, vue
-
-
 
 ---
 
@@ -397,8 +367,6 @@ Meta Lingua：​​一个精益、高效且易于破解的代码库，用于研
 
 **Topics**：-
 
-
-
 ---
 
 ### 1015. plaidml/plaidml
@@ -424,8 +392,6 @@ PlaidML 是一个让深度学习无处不在的框架。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -453,8 +419,6 @@ The AI-native database built for LLM applications, providing incredibly fast hyb
 
 **Topics**：ai-native, approximate-nearest-neighbor-search, bm25, cpp20, cpp20-modules, embedding, full-text-search, hnsw, hybrid-search, information-retrival, multi-vector, nearest-neighbor-search, rag, search-engine, tensor-database, vector, vector-database, vector-search, vectordatabase
 
-
-
 ---
 
 ### 1017. rust-ml/linfa
@@ -480,8 +444,6 @@ Rust 机器学习框架。
 
 
 **Topics**：algorithms, machine-learning, rust, scientific-computing
-
-
 
 ---
 
@@ -509,8 +471,6 @@ A straightforward method for training your LLM, from downloading data to generat
 
 **Topics**：gemini, large-language-models, llm, openai, training, transformers
 
-
-
 ---
 
 ### 1019. promptslab/Promptify
@@ -536,8 +496,6 @@ Prompt Engineering | Prompt Versioning | Use GPT or other prompt based models to
 
 
 **Topics**：chatgpt, chatgpt-api, chatgpt-python, gpt-3, gpt-3-prompts, gpt-4, gpt-4-api, gpt3-library, large-language-models, machine-learning, nlp, openai, prompt-engineering, prompt-toolkit, prompt-tuning, prompt-versioning, prompting, prompts, promptversioning, transformers
-
-
 
 ---
 
@@ -565,8 +523,6 @@ Prompt Engineering | Prompt Versioning | Use GPT or other prompt based models to
 
 **Topics**：mllm, point-clouds, scene-understanding, spatial-intelligence
 
-
-
 ---
 
 ### 1021. microsoft/malmo
@@ -592,8 +548,6 @@ Project Malmo 是一个建立在 Minecraft 之上的人工智能实验和研究�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -621,8 +575,6 @@ A super fast Graph Database uses GraphBLAS under the hood for its sparse adjacen
 
 **Topics**：cloud-database, database, database-as-a-service, developer-tools, devtools, graph-database, graphrag, knowledge-graph, realtime-database
 
-
-
 ---
 
 ### 1023. anc95/ChatGPT-CodeReview
@@ -648,8 +600,6 @@ A super fast Graph Database uses GraphBLAS under the hood for its sparse adjacen
 
 
 **Topics**：chatgpt, codereview, probot
-
-
 
 ---
 
@@ -677,8 +627,6 @@ ChatGPT 完全开放的替代品列表
 
 **Topics**：alternative, awesome, awesome-list, awesome-lists, chatgpt, open-source
 
-
-
 ---
 
 ### 1025. astorfi/TensorFlow-World
@@ -704,8 +652,6 @@ ChatGPT 完全开放的替代品列表
 
 
 **Topics**：computer-vision, deep-learning, machine-learning, neural-network, python, tensorflow
-
-
 
 ---
 
@@ -733,8 +679,6 @@ ChatGPT 完全开放的替代品列表
 
 **Topics**：ai, algorithm, deep-learning, llm, machine-learning, natural-language-processing, nlp-machine-learning, reinforcement-learning, transformers, vlm
 
-
-
 ---
 
 ### 1027. genesislab-io/beatai
@@ -758,9 +702,6 @@ ChatGPT 完全开放的替代品列表
 
 
 **Topics**：ai, ai-learning, engineering, llm, neural-network, transformer
-
-**中文Topics**：ai, 人工智能学习, 工程, llm, 神经网络, 变压器
-
 
 ---
 
@@ -788,8 +729,6 @@ A community-driven way to read and chat with AI bots - powered by chatGPT.
 
 **Topics**：ai, chatgpt, crawler, daily-news, embedding, gpt-35-turbo, hot-news, openai, prompt, reader, scraper, slack-bot
 
-
-
 ---
 
 ### 1029. turboderp-org/exllamav2
@@ -815,8 +754,6 @@ A fast inference library for running LLMs locally on modern consumer-class GPUs
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -844,8 +781,6 @@ A PyTorch library for implementing flow matching algorithms, featuring continuou
 
 **Topics**：-
 
-
-
 ---
 
 ### 1031. salesforce/Merlion
@@ -871,8 +806,6 @@ Merlion：时间序列智能的机器学习框架
 
 
 **Topics**：anomaly-detection, automl, benchmarking, ensemble-learning, forecasting, machine-learning, time-series
-
-
 
 ---
 
@@ -900,8 +833,6 @@ A fast multimodal LLM for real-time voice
 
 **Topics**：ai, llm, slm, speech
 
-
-
 ---
 
 ### 1033. LLMBook-zh/LLMBook-zh.github.io
@@ -925,9 +856,6 @@ A fast multimodal LLM for real-time voice
 
 
 **Topics**：artificial-intelligence, deep-learning, deep-neural-networks, deep-reinforcement-learning, fine-tuning, language-model, large-language-models, natural-language-processing, nlp, pretrained-models
-
-**中文Topics**：人工智能, 深度学习, 深度神经网络, 深度强化学习, 微调, 语言模型, 大语言模型, 自然语言处理, nlp, 预训练模型
-
 
 ---
 
@@ -955,8 +883,6 @@ General technology for enabling AI capabilities w/ LLMs and MLLMs
 
 **Topics**：agi, gpt, language-model, llm, lm, lmops, nlp, pretraining, prompt, promptist, x-prompt
 
-
-
 ---
 
 ### 1035. JetBrains/koog
@@ -982,8 +908,6 @@ Koog 是一个 JVM（Java 和 Kotlin）框架，用于跨所有平台构建可�
 
 
 **Topics**：agentframework, agentic-ai, agents, ai, ai-agents-framework, aiagentframework, android-ai, anthropic, genai, generative-ai, java, jvm, kotlin, ktor, llm, mcp, multi-agent-systems, ollama, openai, spring
-
-
 
 ---
 
@@ -1011,8 +935,6 @@ Reliable model swapping for any local OpenAI/Anthropic compatible server - llama
 
 **Topics**：golang, llama, llamacpp, localllama, localllm, openai, openai-api, vllm
 
-
-
 ---
 
 ### 1037. janhuenermann/neurojs
@@ -1038,8 +960,6 @@ JavaScript 深度学习和强化学习库。
 
 
 **Topics**：deep-learning, javascript, machine-learning, neural-network, reinforcement-learning, self-driving-car
-
-
 
 ---
 
@@ -1067,8 +987,6 @@ Stop juggling AI accounts. Quotio is a beautiful native macOS menu bar app that 
 
 **Topics**：ai-tools, developer-tools, proxy, quota-monitor
 
-
-
 ---
 
 ### 1039. GT-RIPL/Awesome-LLM-Robotics
@@ -1094,8 +1012,6 @@ A comprehensive list of papers using large language/multi-modal models for Robot
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1123,8 +1039,6 @@ A comprehensive list of papers using large language/multi-modal models for Robot
 
 **Topics**：browserchannel, framework, http, javascript, node, nodejs, polling, real-time, sockjs, websocket
 
-
-
 ---
 
 ### 1041. whoiskatrin/sql-translator
@@ -1150,8 +1064,6 @@ SQL Translator 是一个使用人工智能将自然语言查询转换为 SQL 代
 
 
 **Topics**：data-analysis, data-engineering, dataquery, datascience, dataset, openai, postgresql, query, sql
-
-
 
 ---
 
@@ -1179,8 +1091,6 @@ Hunyuan-DiT：一个强大的多分辨率扩散变压器，具有细粒度的中
 
 **Topics**：-
 
-
-
 ---
 
 ### 1043. SakuraLLM/SakuraLLM
@@ -1204,8 +1114,6 @@ Hunyuan-DiT：一个强大的多分辨率扩散变压器，具有细粒度的中
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1233,8 +1141,6 @@ Instruction Tuning with GPT-4
 
 **Topics**：alpaca, chatgpt, gpt-4, instruction-tuning, llama
 
-
-
 ---
 
 ### 1045. lucidrains/deep-daze
@@ -1260,8 +1166,6 @@ Simple command line tool for text to image generation using OpenAI's CLIP and Si
 
 
 **Topics**：artificial-intelligence, deep-learning, implicit-neural-representation, multi-modality, siren, text-to-image, transformers
-
-
 
 ---
 
@@ -1289,8 +1193,6 @@ A course of learning LLM inference serving on Apple Silicon for systems engineer
 
 **Topics**：course, large-language-model, llm, python, qwen, qwen2, serving, vllm
 
-
-
 ---
 
 ### 1047. pydantic/logfire
@@ -1316,8 +1218,6 @@ AI observability platform for production LLM and agent systems.
 
 
 **Topics**：agent-observability, ai, ai-observability, ai-tools, evals, fastapi, llm-observability, logging, metrics, observability, openai, opentelemetry, pydantic, pydantic-ai, python, trace
-
-
 
 ---
 
@@ -1345,8 +1245,6 @@ Numbers every LLM developer should know
 
 **Topics**：-
 
-
-
 ---
 
 ### 1049. Nutlope/hallmark
@@ -1372,8 +1270,6 @@ Claude Code、Cursor、Codex 的防 AI 设计技巧。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1401,9 +1297,6 @@ Fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code revi
 
 **Topics**：agent, agent-skills, code-review, code-review-assistant, harness, repository-level-context
 
-**中文Topics**：代理, 代理技能, 代码审查, 代码审查助理, 安全带, 存储库级别上下文
-
-
 ---
 
 ### 1051. Tencent/AI-Infra-Guard
@@ -1429,9 +1322,6 @@ A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skil
 
 
 **Topics**：agent, agent-security, ai-infra, ai-red-teaming, ai-security, llm, llm-evaluation, llm-jailbreak, llm-security, mcp-scan, openclaw-security, prompt-injection, prompt-security, scanner, security, security-tools, skill-scanner, skills-security, vulnerability
-
-**中文Topics**：代理, 代理安全, 人工智能基础设施, ai-红队, 人工智能安全, llm, llm-评估, llm-越狱, LLM-安全, mcp 扫描, openclaw-安全, 提示注入, 提示安全, 扫描仪, 安全, 安全工具, 技能扫描仪, 技能安全, 脆弱性
-
 
 ---
 

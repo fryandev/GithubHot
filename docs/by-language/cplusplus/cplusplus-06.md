@@ -1,7 +1,7 @@
 # 💻 C++ 热门项目 - 第 6 页
 
 > 使用 C++ 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **721** 个项目
 （第 6/8 页）
@@ -33,8 +33,6 @@ Production-grade client-side tracing, profiling, and analysis for complex softwa
 
 **Topics**：-
 
-
-
 ---
 
 ### 502. cyberbotics/webots
@@ -60,8 +58,6 @@ Webots 机器人模拟器
 
 
 **Topics**：3d-engine, ai, autonomous-vehicles, computer-vision, fluid-dynamics, multi-platform, open-source, physics-engine, robot, robot-simulation, robot-simulator, robotics, robotics-simulation, robots, ros, ros2, simulated-robots, simulation, simulator, webots
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Cross-Platform SDR Software
 
 **Topics**：cross-platform, sdr
 
-
-
 ---
 
 ### 504. anyrtcIO-Community/anyRTC-RTMP-OpenSource
@@ -114,9 +108,6 @@ RTMP 推流器，RTMP(HLS)秒开播放器，直播点播，跨平台（Win,IOS,A
 
 
 **Topics**：android, ffmpeg, hls, ios, low-latency, rtmp, webrtc, windows
-
-**中文Topics**：安卓, ffmpeg, 高斯, ios, 低延迟, rtmp, 网络RTC, windows
-
 
 ---
 
@@ -144,8 +135,6 @@ Diffusion model(SD,Flux,Wan,Qwen Image,Z-Image,...) inference in pure C/C++
 
 **Topics**：ai, cplusplus, diffusion, flux, flux-dev, ggml, image-generation, image2image, img2img, latent-diffusion, ltx-video, qwen-image, stable-diffusion, text2image, txt2img, videogeneration, wan, z-image, z-image-turbo
 
-
-
 ---
 
 ### 506. valhalla/valhalla
@@ -171,8 +160,6 @@ OpenStreetMap 的开源路由引擎
 
 
 **Topics**：astar, dijkstra, directions, isochrones, multi-modal, openstreetmap, routing, routing-engine, tiled, traveling-salesman
-
-
 
 ---
 
@@ -200,8 +187,6 @@ Noise suppression plugin based on Xiph's RNNoise
 
 **Topics**：au-plugin, auv3-plugin, ladspa, lv2-plugin, noise-cancellation, voice, vst-plugin, vst2, vst3-plugin
 
-
-
 ---
 
 ### 508. epezent/implot
@@ -227,8 +212,6 @@ Immediate Mode Plotting
 
 
 **Topics**：gui, imgui, implot, plot, plotting, plotting-library, ui
-
-
 
 ---
 
@@ -256,8 +239,6 @@ The Time Series Visualization Tool that you deserve.
 
 **Topics**：chart, csv, labstreaminglayer, lua, mqtt, plot, px4, qt5, ros, rosbag, time-series, ulog, visualize-data
 
-
-
 ---
 
 ### 510. alibaba/AliSQL
@@ -283,8 +264,6 @@ AliSQL是源自阿里巴巴集团的MySQL分支。从底部的发行说明中获
 
 
 **Topics**：alisql, database, duckdb, mysql, vector
-
-
 
 ---
 
@@ -312,8 +291,6 @@ Interactive field-aligned mesh generator
 
 **Topics**：-
 
-
-
 ---
 
 ### 512. seetaface/SeetaFaceEngine
@@ -337,8 +314,6 @@ Interactive field-aligned mesh generator
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -366,8 +341,6 @@ Interactive field-aligned mesh generator
 
 **Topics**：audacity, audio, audio-applications, audio-processing, floss, hacktoberfest, libre, privacy-friendly, privacy-preserving, recorder, recording-app
 
-
-
 ---
 
 ### 514. moudey/Shell
@@ -393,8 +366,6 @@ Powerful context menu manager for Windows File Explorer
 
 
 **Topics**：context-menu, file-explorer, nilesoft-shell, right-click, shell-extension
-
-
 
 ---
 
@@ -422,8 +393,6 @@ Go engine with no human-provided knowledge, modeled after the AlphaGo Zero paper
 
 **Topics**：-
 
-
-
 ---
 
 ### 516. TTimo/doom3.gpl
@@ -449,8 +418,6 @@ Doom 3 GPL source release
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -478,8 +445,6 @@ ARCore SDK for Android Studio
 
 **Topics**：-
 
-
-
 ---
 
 ### 518. cnr-isti-vclab/meshlab
@@ -505,8 +470,6 @@ The open source mesh processing system
 
 
 **Topics**：3d, 3d-models, 3d-printing, 3d-reconstruction, 3d-scanning, mesh, mesh-editing, mesh-generation, mesh-processing, mesh-simplification, point-cloud, triangle-mesh
-
-
 
 ---
 
@@ -534,8 +497,6 @@ Magisk 的 Google SafetyNet 认证解决方法
 
 **Topics**：android, hacktoberfest, magisk, safetynet
 
-
-
 ---
 
 ### 520. hedge-dev/XenonRecomp
@@ -561,8 +522,6 @@ A tool for recompiling Xbox 360 games to native executables.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -590,8 +549,6 @@ Command and Conquer: Generals - Zero Hour
 
 **Topics**：command-and-conquer, open-source, real-time-strategy, rts
 
-
-
 ---
 
 ### 522. supertuxkart/stk-code
@@ -617,8 +574,6 @@ SuperTuxKart 的代码库
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -646,8 +601,6 @@ Static reflection for enums (to string, from string, iteration) for modern C++, 
 
 **Topics**：c-plus-plus, c-plus-plus-17, cplusplus, cplusplus-17, cpp, cpp17, enum, enum-to-string, header-only, metaprogramming, no-dependencies, reflection, serialization, single-file, string-to-enum
 
-
-
 ---
 
 ### 524. hku-mars/FAST_LIO
@@ -673,8 +626,6 @@ A computationally efficient and robust LiDAR-inertial odometry (LIO) package
 
 
 **Topics**：lidar-odometry, livox-avia-lidar
-
-
 
 ---
 
@@ -702,8 +653,6 @@ Cinder 是一个社区开发的免费开源库，用于使用 C++ 进行专业�
 
 **Topics**：-
 
-
-
 ---
 
 ### 526. ros-navigation/navigation2
@@ -729,8 +678,6 @@ ROS 2导航框架和系统
 
 
 **Topics**：navigation, robotics, ros2
-
-
 
 ---
 
@@ -758,8 +705,6 @@ LIO-SAM：通过平滑和映射的紧耦合激光雷达惯性里程计
 
 **Topics**：3d-mapping, lidar-inertial, lidar-odometry, lidar-slam, loam-velodyne, ouster, ouster-slam, slam, velodyne, velodyne-slam
 
-
-
 ---
 
 ### 528. google-deepmind/open_spiel
@@ -785,8 +730,6 @@ OpenSpiel 是用于研究一般强化学习和游戏中搜索/规划的环境和
 
 
 **Topics**：cpp, games, multiagent, python, reinforcement-learning
-
-
 
 ---
 
@@ -814,8 +757,6 @@ No!! MeiryoUI is Windows system font setting tool on Windows 8.1/10/11.
 
 **Topics**：-
 
-
-
 ---
 
 ### 530. mhammond/pywin32
@@ -841,8 +782,6 @@ Windows 版 Python (pywin32) 扩展
 
 
 **Topics**：python, windows
-
-
 
 ---
 
@@ -870,8 +809,6 @@ Defold 是一款完全免费的游戏引擎，用于开发桌面、移动和网�
 
 **Topics**：c-plus-plus, clojure, defold, game-development, game-engine, gamedev, hacktoberfest, lua, multi-platform
 
-
-
 ---
 
 ### 532. begeekmyfriend/yasea
@@ -897,8 +834,6 @@ RTMP live streaming client for Android
 
 
 **Topics**：android, android-development, android-library, android-sdk, camera, gles, glsl, live-streaming, media, opengles, rtmp, rtmp-stream, shader
-
-
 
 ---
 
@@ -926,8 +861,6 @@ An optimization-based multi-sensor state estimator
 
 **Topics**：-
 
-
-
 ---
 
 ### 534. mmp/pbrt-v3
@@ -953,8 +886,6 @@ pbrt 的源代码，该渲染器在 Matt Pharr、Wenzel Jakob 和 Greg Humphreys
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -982,8 +913,6 @@ HarfBuzz 文本整形引擎
 
 **Topics**：aat, c, c-plus-plus, fonts, gpu, opentype, text-rendering, text-shaping, typography, unicode, variable-fonts
 
-
-
 ---
 
 ### 536. ledger/ledger
@@ -1009,8 +938,6 @@ Double-entry accounting system with a command-line reporting interface
 
 
 **Topics**：accounting, command-line-tool, ledger, plaintext-accounting
-
-
 
 ---
 
@@ -1038,8 +965,6 @@ Mooncake是Moonshot AI提供的领先LLM服务Kimi的服务平台。
 
 **Topics**：disaggregation, inference, kvcache, llm, rdma, reinforcement-learning, sglang, tokenspeed, vllm
 
-
-
 ---
 
 ### 538. libigl/libigl
@@ -1065,8 +990,6 @@ Simple MPL-2.0-licensed C++ geometry processing library.
 
 
 **Topics**：geometry-processing
-
-
 
 ---
 
@@ -1094,8 +1017,6 @@ Optimized implementation for color-icon-matrix barcodes
 
 **Topics**：barcode, cpp17, fountain-codes, image-hash, opencv, proof-of-concept
 
-
-
 ---
 
 ### 540. 0xZ0F/Z0FCourse_ReverseEngineering
@@ -1121,8 +1042,6 @@ Reverse engineering focusing on x64 Windows.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1150,8 +1069,6 @@ Open-source, cross-platform, C++ game engine for creating 2D/3D games.
 
 **Topics**：c-plus-plus, cross-platform, engine, open-source, vulkan
 
-
-
 ---
 
 ### 542. NVIDIA/DALI
@@ -1177,8 +1094,6 @@ GPU 加速库包含高度优化的构建块和用于数据处理的执行引擎�
 
 
 **Topics**：audio-processing, data-augmentation, data-processing, deep-learning, fast-data-pipeline, gpu, gpu-tensorflow, image-augmentation, image-processing, machine-learning, mxnet, neural-network, paddle, python, pytorch
-
-
 
 ---
 
@@ -1206,8 +1121,6 @@ GPU 加速库包含高度优化的构建块和用于数据处理的执行引擎�
 
 **Topics**：audio, audio-processing, audio-production, audio-research, audio-unit, augmentation, juce, machine-learning, pybind11, python, vst3, vst3-host
 
-
-
 ---
 
 ### 544. amhndu/SimpleNES
@@ -1234,8 +1147,6 @@ C++ 的 NES 模拟器
 
 **Topics**：c-plus-plus, emulator, nes-emulator, sfml
 
-
-
 ---
 
 ### 545. CodePanda66/CSPostgraduate-408
@@ -1259,9 +1170,6 @@ C++ 的 NES 模拟器
 
 
 **Topics**：408, computernetwork, computerorganization, cspostgraduate, datastructure, kaoyan, operatingsystem
-
-**中文Topics**：第408章, 计算机网络, 计算机组织, cs研究生, 数据结构, kaoyan, 操作系统
-
 
 ---
 
@@ -1289,8 +1197,6 @@ Open-source engine for Heroes of Might and Magic III
 
 **Topics**：android, c-plus-plus, cmake, cpp, game, ios, linux, macos, sdl2, windows
 
-
-
 ---
 
 ### 547. oceanbase/miniob
@@ -1316,8 +1222,6 @@ MiniOB 是一个紧凑的数据库，可帮助开发人员了解数据库的基�
 
 
 **Topics**：classroom, cplusplus, database, education, hackertoberfest, learn-to-database, mini-database, training
-
-
 
 ---
 
@@ -1345,8 +1249,6 @@ Optimized primitives for collective multi-GPU communication
 
 **Topics**：communications, cpp, cuda, deep-learning, gpu, nvidia
 
-
-
 ---
 
 ### 549. intel/hyperscan
@@ -1372,8 +1274,6 @@ High-performance regular expression matching library
 
 
 **Topics**：regex
-
-
 
 ---
 
@@ -1401,8 +1301,6 @@ Drop any files to any devices on your LAN.
 
 **Topics**：-
 
-
-
 ---
 
 ### 551. qTox/qTox
@@ -1428,8 +1326,6 @@ qTox 是一个使用加密的点对点 Tox 协议的聊天、语音、视频和�
 
 
 **Topics**：audio, c-plus-plus, communication, distributed, encryption, messaging, p2p, privacy, qt, qtox, tox, video, voip
-
-
 
 ---
 
@@ -1457,8 +1353,6 @@ QOwnNotes 是一个纯文本文件记事本和待办事项列表管理器，具�
 
 **Topics**：bookmark, c-plus-plus, caldav, chrome-extension, dropbox, firefox-extension, llm, local-first, markdown, nextcloud, nextcloud-notes, note-taking, notebook, notes, owncloud, pim, pkm, qownnotes, qt, second-brain
 
-
-
 ---
 
 ### 553. Lymphatus/caesium-image-compressor
@@ -1484,8 +1378,6 @@ Cesium是一款图像压缩软件，可帮助您存储、发送和共享数字�
 
 
 **Topics**：caesium, compression, cross-platform, image-compression, libcaesium, linux, macos, windows
-
-
 
 ---
 
@@ -1513,8 +1405,6 @@ Native filesystem access for react-native
 
 **Topics**：download, filesystem, react-native
 
-
-
 ---
 
 ### 555. yedf2/handy
@@ -1540,8 +1430,6 @@ Native filesystem access for react-native
 
 
 **Topics**：c, c-plus-plus, concurrent-programming, cpp11, epoll, networking
-
-
 
 ---
 
@@ -1569,8 +1457,6 @@ Taskwarrior - 命令行任务管理
 
 **Topics**：gtd, task-manager, taskwarrior, to-do-list, todo
 
-
-
 ---
 
 ### 557. throneproj/Throne
@@ -1596,8 +1482,6 @@ Cross-platform GUI proxy utility (Empowered by sing-box)
 
 
 **Topics**：anytls, clash, linux, macos, nekobox, nekoray, proxy, reality, sing-box, v2ray, vless, vpn, windows, xhttp
-
-
 
 ---
 
@@ -1625,8 +1509,6 @@ LIEF - 检测可执行格式的库（C++、Python、Rust）
 
 **Topics**：android, art, binary-analysis, dex, elf, executable-formats, lief, macho, malware-analysis, modification, oat, parser, parsing, pe, python, reverse-engineering, rust, sdk, vdex
 
-
-
 ---
 
 ### 559. Tencent/libpag
@@ -1652,8 +1534,6 @@ PAG（便携式动画图形）文件的官方渲染库，可跨多个平台本�
 
 
 **Topics**：after-effects, animation, keyframes, libpag, pag
-
-
 
 ---
 
@@ -1681,8 +1561,6 @@ A small, fast, and embeddable programming language based on Lua with a gradual t
 
 **Topics**：lua, programming-language, scripting-language
 
-
-
 ---
 
 ### 561. KhronosGroup/Vulkan-Samples
@@ -1708,8 +1586,6 @@ One stop solution for all Vulkan samples
 
 
 **Topics**：best-practices, cpp, graphics, graphics-programming, khronos, tutorials, vulkan, vulkan-api, vulkan-samples
-
-
 
 ---
 
@@ -1737,8 +1613,6 @@ Header-only C++/python library for fast approximate nearest neighbors
 
 **Topics**：-
 
-
-
 ---
 
 ### 563. flutter-webrtc/flutter-webrtc
@@ -1764,8 +1638,6 @@ WebRTC plugin for Flutter Mobile/Desktop/Web
 
 
 **Topics**：android, desktop, flutter, ios, sip, voip, web, webrtc, webrtc-plugin
-
-
 
 ---
 
@@ -1793,8 +1665,6 @@ Extremely simple yet powerful header-only C++ plotting library built on the popu
 
 **Topics**：-
 
-
-
 ---
 
 ### 565. gatieme/CodingInterviews
@@ -1818,8 +1688,6 @@ Extremely simple yet powerful header-only C++ plotting library built on the popu
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1847,8 +1715,6 @@ Powerful, mature open-source cross-platform game engine for Python and C++, deve
 
 **Topics**：c-plus-plus, cross-platform, game-development, game-engine, gamedev, multi-platform, open-source, opengl, panda3d, panda3d-game-engine, python
 
-
-
 ---
 
 ### 567. wang-bin/QtAV
@@ -1874,8 +1740,6 @@ A cross-platform multimedia framework based on Qt and FFmpeg. 基于Qt和FFmpeg�
 
 
 **Topics**：c-plus-plus, ffmpeg, multimedia, player, qtav, video
-
-
 
 ---
 
@@ -1903,8 +1767,6 @@ A personal experimental C++ Syntax 2 -> Syntax 1 compiler
 
 **Topics**：-
 
-
-
 ---
 
 ### 569. cuberite/cuberite
@@ -1930,8 +1792,6 @@ A lightweight, fast and extensible game server for Minecraft
 
 
 **Topics**：android, c-plus-plus, cuberite, linux, lua, minecraft, plugins, raspberry-pi, server, windows
-
-
 
 ---
 
@@ -1959,8 +1819,6 @@ The Forge 跨平台框架 PC Windows、Steamdeck（原生）、光线追踪、ma
 
 **Topics**：android, directx, directx12, ios, linux, linux-ubuntu, macos, metal, multi-gpu, multi-threading, ps4, ps5, ray-tracing, shader-translator, shaders, visibility-buffer, vulkan, vulkan-api, vulkan-sdk, xbox
 
-
-
 ---
 
 ### 571. wangyu-/UDPspeeder
@@ -1986,8 +1844,6 @@ A Tunnel which Improves your Network Quality on a High-latency Lossy Link by usi
 
 
 **Topics**：ecc, fec, proxy, reed-solomon, tunnel, udp, udp-tunnel
-
-
 
 ---
 
@@ -2015,8 +1871,6 @@ Run .NET and Node.js code in-process on Windows, MacOS, and Linux
 
 **Topics**：-
 
-
-
 ---
 
 ### 573. The-Powder-Toy/The-Powder-Toy
@@ -2042,8 +1896,6 @@ The Powder Toy 用 C++ 编写并使用 SDL，是经典“落沙”物理沙箱�
 
 
 **Topics**：cellular-automata, game, powder, powder-toy, sandbox, simulation
-
-
 
 ---
 
@@ -2071,8 +1923,6 @@ Redot Engine – 多平台 2D 和 3D 游戏引擎
 
 **Topics**：game-development, game-engine, gamedev, godot, godotengine, multi-platform, open-source, redot, redotengine
 
-
-
 ---
 
 ### 575. nghttp2/nghttp2
@@ -2098,8 +1948,6 @@ nghttp2 - HTTP/2 C 库和工具
 
 
 **Topics**：c, cpp20, http2, http3, quic
-
-
 
 ---
 
@@ -2127,8 +1975,6 @@ Interactive, thoroughly customizable maps in native Android, iOS, macOS, Node.js
 
 **Topics**：android, c-plus-plus, geojson, ios, java, macos, map, mapbox, mapbox-gl, maps, monorepo, nodejs, objective-c, objective-c-plus-plus, opengl, opengl-es, openstreetmap, qt, swift, vector-tiles
 
-
-
 ---
 
 ### 577. Ardour/ardour
@@ -2154,8 +2000,6 @@ Mirror of Ardour Source Code
 
 
 **Topics**：audio, c-plus-plus, daw, jack, lv2, midi, vst
-
-
 
 ---
 
@@ -2183,8 +2027,6 @@ LiteRT-LM 是 Google 的生产就绪、高性能、开源推理框架，用于�
 
 **Topics**：edge-ai, on-device-ai, on-device-llm
 
-
-
 ---
 
 ### 579. google/highway
@@ -2210,8 +2052,6 @@ Performance-portable, length-agnostic SIMD with runtime dispatch
 
 
 **Topics**：avx, avx-512, avx-instructions, avx2, avx512, intrinsics, neon, simd, simd-instructions, simd-intrinsics, simd-library, simd-parallelism, simd-programming, sse42, wasm
-
-
 
 ---
 
@@ -2239,8 +2079,6 @@ PC Software for BambuLab and other 3D printers
 
 **Topics**：-
 
-
-
 ---
 
 ### 581. mapsme/omim
@@ -2266,8 +2104,6 @@ PC Software for BambuLab and other 3D printers
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2295,8 +2131,6 @@ Jellyfin 桌面客户端
 
 **Topics**：jellyfin, jellyfin-client
 
-
-
 ---
 
 ### 583. justadudewhohacks/opencv4nodejs
@@ -2322,8 +2156,6 @@ Nodejs 与 OpenCV 3 和 OpenCV 4 的绑定
 
 
 **Topics**：async, cv, face-detection, javascript, node, nodejs, opencv, typescript
-
-
 
 ---
 
@@ -2351,8 +2183,6 @@ a lightweight, multi-platform, multi-architecture hook framework.
 
 **Topics**：hook, hook-framework
 
-
-
 ---
 
 ### 585. CloudCompare/CloudCompare
@@ -2378,8 +2208,6 @@ CloudCompare主存储库
 
 
 **Topics**：3d-point-clouds, point-cloud
-
-
 
 ---
 
@@ -2407,8 +2235,6 @@ MACE是一个针对移动异构计算平台优化的深度学习推理框架。
 
 **Topics**：deep-learning, hvx, machine-learning, neon, neural-network, opencl
 
-
-
 ---
 
 ### 587. flashlight/flashlight
@@ -2434,8 +2260,6 @@ A C++ standalone library for machine learning
 
 
 **Topics**：autograd, cpp, deep-learning, flashlight, machine-learning, ml, neural-network
-
-
 
 ---
 
@@ -2463,8 +2287,6 @@ YDB 是一个开源分布式 SQL 数据库，它将高可用性和可扩展性�
 
 **Topics**：cloud-native, cpp, database, dbms, distributed, distributed-database, distributed-sql, distributed-sql-database, sql
 
-
-
 ---
 
 ### 589. crosire/reshade
@@ -2490,8 +2312,6 @@ A generic post-processing injector for games and video software.
 
 
 **Topics**：compiler, d3d11, d3d12, d3d9, glsl, hlsl, hook, injector, opengl, post-processing, preprocessor, shaders, spir-v, vulkan
-
-
 
 ---
 
@@ -2519,9 +2339,6 @@ Game engine
 
 **Topics**：2d, 3d, 3d-graphics, angelscript, cpp, cpp17, cross-platform, engine, game, game-development, game-engine, gamedev, open-source, urho3d
 
-**中文Topics**：2d, 3d, 3D图形, 天使脚本, 程序文件, 程序17, 跨平台, 引擎, 游戏, 游戏开发, 游戏引擎, gamedev, open-source, 乌尔霍3d
-
-
 ---
 
 ### 591. hzeller/rpi-rgb-led-matrix
@@ -2547,8 +2364,6 @@ Controlling up to three chains of 64x64, 32x32, 16x32 or similar RGB LED display
 
 
 **Topics**：gpio, led-panels, multiplexing, raspberry-pi, rgb-panels
-
-
 
 ---
 
@@ -2576,8 +2391,6 @@ Experimental PlayStation Vita emulator
 
 **Topics**：cpp, emulation, emulator, hacktoberfest, playstation, ps-vita, psvita, vita
 
-
-
 ---
 
 ### 593. sylar-yin/sylar
@@ -2601,9 +2414,6 @@ C++高性能分布式服务器框架,webserver,websocket server,自定义tcp_ser
 
 
 **Topics**：coroutine, cpp, distribution, fiber, framework, high-performance, http-client, http-server, network, orm, sqlite3, websocket-client, websocket-server
-
-**中文Topics**：协程, 程序文件, 分配, 纤维, 框架, 高性能, http客户端, http服务器, 网络, orm, sqlite3, websocket 客户端, websocket 服务器
-
 
 ---
 
@@ -2631,8 +2441,6 @@ C++高性能分布式服务器框架,webserver,websocket server,自定义tcp_ser
 
 **Topics**：bash, cli, clipboard, clipboard-manager, cmd, collaborate, command-line, console, cpp, cross-platform, hacktoberfest, learn, library, linux, macos, productivity, shell, terminal, windows
 
-
-
 ---
 
 ### 595. R3nzTheCodeGOD/R3nzSkin
@@ -2658,8 +2466,6 @@ Skin changer for League of Legends (LOL)
 
 
 **Topics**：cheat, cheating, cpp, cpp17, cpp20, dll, dll-injection, game-hacking, imgui, internal, json, league-of-legends, league-of-legends-cheat, lol, r3nzskin, reverse-engineering, skinchanger, windows
-
-
 
 ---
 
@@ -2687,8 +2493,6 @@ Making it easier to work with shaders
 
 **Topics**：cuda, d3d12, glsl, hlsl, shaders, vulkan
 
-
-
 ---
 
 ### 597. NVIDIA/thrust
@@ -2714,8 +2518,6 @@ Making it easier to work with shaders
 
 
 **Topics**：algorithms, cpp, cpp11, cpp14, cpp17, cpp20, cuda, cxx, cxx11, cxx14, cxx17, cxx20, gpu, gpu-computing, nvidia, nvidia-hpc-sdk, thrust
-
-
 
 ---
 
@@ -2743,8 +2545,6 @@ A cross-platform file change monitor with multiple backends: Apple macOS File Sy
 
 **Topics**：c, c-plus-plus, change-monitor, event-notifications, fswatch, inotify, kqueue, solaris, windows
 
-
-
 ---
 
 ### 599. MultiMC/Launcher
@@ -2771,8 +2571,6 @@ Minecraft 的自定义启动器，可让您轻松管理 Minecraft 的多个安�
 
 **Topics**：c-plus-plus, launcher, minecraft, multimc
 
-
-
 ---
 
 ### 600. YosysHQ/yosys
@@ -2798,8 +2596,6 @@ Yosys 开放合成套件
 
 
 **Topics**：-
-
-
 
 ---
 

@@ -1,7 +1,7 @@
 # 💻 HTML 热门项目 - 第 4 页
 
 > 使用 HTML 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **328** 个项目
 （第 4/4 页）
@@ -31,8 +31,6 @@
 
 **Topics**：-
 
-
-
 ---
 
 ### 302. nibzard/awesome-agentic-patterns
@@ -58,8 +56,6 @@ A curated catalogue of awesome agentic AI patterns
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -87,8 +83,6 @@ A curated catalogue of awesome agentic AI patterns
 
 **Topics**：-
 
-
-
 ---
 
 ### 304. munificent/game-programming-patterns
@@ -114,8 +108,6 @@ Source repo for the book
 
 
 **Topics**：architecture, book, c-plus-plus, design-patterns, game-development, markdown, optimization
-
-
 
 ---
 
@@ -143,8 +135,6 @@ Check if people follows you back on Instagram.
 
 **Topics**：instagram, instagram-follower, instagram-followers, instagram-following, instagram-unfollowers, unfollow
 
-
-
 ---
 
 ### 306. kay-is/react-from-zero
@@ -170,8 +160,6 @@ A simple (99% ES2015 less) tutorial for React
 
 
 **Topics**：example, learning, lesson, react, tutorial
-
-
 
 ---
 
@@ -199,8 +187,6 @@ A curated list of awesome Webpack resources, libraries and tools
 
 **Topics**：awesome, awesome-list, documentation, list, webpack
 
-
-
 ---
 
 ### 308. TransparentLC/WechatMomentScreenshot
@@ -224,8 +210,6 @@ A curated list of awesome Webpack resources, libraries and tools
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -253,8 +237,6 @@ Atom 编辑器的“最佳”Markdown 预览扩展之一！
 
 **Topics**：atom, atom-package, katex, markdown, markdown-editor, mathjax, mermaid, pandoc, plantuml, toc
 
-
-
 ---
 
 ### 310. Doragd/Algorithm-Practice-in-Industry
@@ -278,8 +260,6 @@ Atom 编辑器的“最佳”Markdown 预览扩展之一！
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -307,8 +287,6 @@ Making AJAX as easy as anchor tags
 
 **Topics**：front-end, html, javascript, jquery, web-app
 
-
-
 ---
 
 ### 312. mark-when/markwhen
@@ -334,8 +312,6 @@ Make a cascading timeline from markdown-like text. Supports simple American/Euro
 
 
 **Topics**：calendar, editor, events, gantt, gantt-chart, gantt-diagram, maps, markdown, markwhen, project, project-management, timeline, visualization, vscode, vscode-extension
-
-
 
 ---
 
@@ -363,9 +339,6 @@ Collection of China illegal cases about web crawler 本项目用来整理所有�
 
 **Topics**：china, crawler, law
 
-**中文Topics**：中国, 爬行器, 法律
-
-
 ---
 
 ### 314. WICG/webcomponents
@@ -391,8 +364,6 @@ Web 组件规范
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -420,8 +391,6 @@ Curso para aprender desarrollo frontend Web con Python to desde cero. MoureDev �
 
 **Topics**：api-rest, chackra-ui, css, docker, frontend, github-actions, postgresql, pynecone, python, python3, radix-ui, railway, react, reflex, supabase, tailwindcss, tutorial, vercel, web, website
 
-
-
 ---
 
 ### 316. tc39/proposal-optional-chaining
@@ -445,8 +414,6 @@ Curso para aprender desarrollo frontend Web con Python to desde cero. MoureDev �
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -474,8 +441,6 @@ Learn the basics of web design in 4 minutes
 
 **Topics**：html, tutorial
 
-
-
 ---
 
 ### 318. uswds/public-sans
@@ -501,8 +466,6 @@ A strong, neutral, principles-driven, open source typeface for text or display
 
 
 **Topics**：font, geometric, ofl, sans-serif, sil, typeface
-
-
 
 ---
 
@@ -530,8 +493,6 @@ NOVA 开源视频播放器：构建它们的主要存储库
 
 **Topics**：android, archos, nova, open-source, player, video
 
-
-
 ---
 
 ### 320. tailwindlabs/tailwindcss-forms
@@ -557,8 +518,6 @@ A plugin that provides a basic reset for form styles that makes form elements ea
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -586,8 +545,6 @@ Open source emojis for designers, developers and everyone else!
 
 **Topics**：colorfont, emoji, openmoji, styleguide, svg
 
-
-
 ---
 
 ### 322. Instruction-Tuning-with-GPT-4/GPT-4-LLM
@@ -613,8 +570,6 @@ Instruction Tuning with GPT-4
 
 
 **Topics**：alpaca, chatgpt, gpt-4, instruction-tuning, llama
-
-
 
 ---
 
@@ -642,8 +597,6 @@ Instruction Tuning with GPT-4
 
 **Topics**：classless, classless-theme, css, css-framework, design, sakura, theme, web
 
-
-
 ---
 
 ### 324. TakWolf/ark-pixel-font
@@ -667,9 +620,6 @@ Instruction Tuning with GPT-4
 
 
 **Topics**：bitmap, bitmap-font, bitmap-fonts, chinese, chinese-simplified, chinese-traditional, cjk, cjk-font, cjk-fonts, font, fonts, japanese, korean, pixel, pixel-font, pixel-fonts
-
-**中文Topics**：位图, 位图字体, 位图字体, 中国人, 简体中文, 中国传统, cjk, 中日韩字体, CJK 字体, 字体, 字体, 日本人, 韩国人, 像素, 像素字体, 像素字体
-
 
 ---
 
@@ -697,8 +647,6 @@ Development and deployment made easy.
 
 **Topics**：-
 
-
-
 ---
 
 ### 326. hasaneyldrm/exercises-dataset
@@ -725,9 +673,6 @@ Development and deployment made easy.
 
 **Topics**：dataset, exercise-database, exercises, fitness, fitness-app, gym, json, logpress, react-native, workout
 
-**中文Topics**：数据集, 练习数据库, 练习, 健身, 健身应用程序, 健身房, json, 日志新闻, 反应本机, 锻炼
-
-
 ---
 
 ### 327. cathrynlavery/diagram-design
@@ -749,12 +694,10 @@ Development and deployment made easy.
 27 editorial diagram types for Claude Code. Self-contained HTML + SVG. No shadows, no Mermaid-slop.
 
 **中文简介**：
-Claude Code 的 27 种编辑图表类型。独立的 HTML + SVG。没有阴影，没有美人鱼的污迹。
+Claude Code 用的 27 种编辑级图表类型。独立的 HTML 与 SVG，没有阴影，也没有 Mermaid 那种千篇一律的观感。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -777,13 +720,10 @@ Claude Code 的 27 种编辑图表类型。独立的 HTML + SVG。没有阴影�
 Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle diagrams—self-contained HTML with motion and crisp export.
 
 **中文简介**：
-具有漂亮、可验证的架构、工作流程、序列、数据流和生命周期图的代理技能——具有动态和清晰导出功能的独立 HTML。
+用于绘制架构图、流程图、时序图、数据流图和生命周期图的 agent skill，输出带动态效果的独立 HTML，可清晰导出。
 
 
 **Topics**：agent-skills, architecture-as-code, architecture-diagram, claude-skill, code-visualization, codex, coding-agents, data-flow-diagram, deepseek-harness, developer-tools, diagram-as-code, diagrams, diagrams-as-code, dsh-plugin, mermaid-alternative, opencode, sequence-diagram, software-architecture, system-design, text-to-diagram
-
-**中文Topics**：代理技能, 架构即代码, 架构图, 克劳德技能, 代码可视化, codex, 编码剂, 数据流图, Deepseek 线束, 开发人员工具, 图表即代码, 图表, 图表即代码, dsh 插件, 美人鱼-替代品, 开放代码, 序列图, 软件架构, 系统设计, 文本到图表
-
 
 ---
 

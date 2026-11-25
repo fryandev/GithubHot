@@ -1,7 +1,7 @@
 # 📉 月飙升榜
 
 > 📉 月飙升榜 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **28** 个项目
 
@@ -31,9 +31,6 @@ Tool for automatic PS5 executables porting to Linux and Windows
 
 **Topics**：anyps5, dynamic-library, game-porting, ps5, ps5-tools, spir-v, vulkan
 
-**中文Topics**：anyps5, dynamic-library, game-porting, ps5, ps5-tools, spir-v, vulkan
-
-
 ---
 
 ### 2. Gathin23/cleanyourtv
@@ -57,9 +54,6 @@ Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
 
 
 **Topics**：adb, adblock, android-tv, android-tv-launcher, apple-tv, bloatware-removal, claude-code, debloat, fire-tv, google-tv, launcher, privacy, smart-tv, sony-bravia, tcl, vibe-coding, xiaomi
-
-**中文Topics**：adb, adblock, android-tv, android-tv-launcher, apple-tv, bloatware-removal, claude-code, debloat, fire-tv, google-tv, launcher, privacy, smart-tv, sony-bravia, tcl, vibe-coding, xiaomi
-
 
 ---
 
@@ -85,8 +79,6 @@ A coding-agent skill for multi-phase security audits with independently verified
 
 **Topics**：-
 
-
-
 ---
 
 ### 4. storytold/artcraft
@@ -110,9 +102,6 @@ ArtCraft is an intentional crafting engine for artists, designers, and filmmaker
 
 
 **Topics**：3d-graphics, ai, aivideo, filmmaking, imagegeneration
-
-**中文Topics**：3d-graphics, ai, aivideo, filmmaking, imagegeneration
-
 
 ---
 
@@ -140,8 +129,6 @@ The design language that makes your AI harness better at design.
 
 **Topics**：-
 
-
-
 ---
 
 ### 6. heygen-com/hyperframes
@@ -163,12 +150,10 @@ The design language that makes your AI harness better at design.
 Write HTML. Render video. Built for agents.
 
 **中文简介**：
-编写 HTML。渲染视频。专为代理商打造。
+编写 HTML，渲染视频。为 agent 而建。
 
 
 **Topics**：ai, animation, ffmpeg, framework, gsap, html, mcp, puppeteer, rendering, typescript, video
-
-
 
 ---
 
@@ -191,12 +176,10 @@ Write HTML. Render video. Built for agents.
 27 editorial diagram types for Claude Code. Self-contained HTML + SVG. No shadows, no Mermaid-slop.
 
 **中文简介**：
-Claude Code 的 27 种编辑图表类型。独立的 HTML + SVG。没有阴影，没有美人鱼的污迹。
+Claude Code 用的 27 种编辑级图表类型。独立的 HTML 与 SVG，没有阴影，也没有 Mermaid 那种千篇一律的观感。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -219,13 +202,10 @@ Claude Code 的 27 种编辑图表类型。独立的 HTML + SVG。没有阴影�
 Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle diagrams—self-contained HTML with motion and crisp export.
 
 **中文简介**：
-具有漂亮、可验证的架构、工作流程、序列、数据流和生命周期图的代理技能——具有动态和清晰导出功能的独立 HTML。
+用于绘制架构图、流程图、时序图、数据流图和生命周期图的 agent skill，输出带动态效果的独立 HTML，可清晰导出。
 
 
 **Topics**：agent-skills, architecture-as-code, architecture-diagram, claude-skill, code-visualization, codex, coding-agents, data-flow-diagram, deepseek-harness, developer-tools, diagram-as-code, diagrams, diagrams-as-code, dsh-plugin, mermaid-alternative, opencode, sequence-diagram, software-architecture, system-design, text-to-diagram
-
-**中文Topics**：代理技能, 架构即代码, 架构图, 克劳德技能, 代码可视化, codex, 编码剂, 数据流图, Deepseek 线束, 开发人员工具, 图表即代码, 图表, 图表即代码, dsh 插件, 美人鱼-替代品, 开放代码, 序列图, 软件架构, 系统设计, 文本到图表
-
 
 ---
 
@@ -251,9 +231,6 @@ An agent skill for creating detailed, interactive isometric illustrations of rea
 
 **Topics**：agent-skill, open-source, svg, vizualization
 
-**中文Topics**：agent-skill, open-source, svg, vizualization
-
-
 ---
 
 ### 10. bilawalsidhu/gods-eye-view
@@ -277,9 +254,6 @@ A spy satellite simulator in your browser, except the data is real. Live open so
 
 
 **Topics**：3d-globe, cesium, flight-tracking, geospatial, geospatial-intelligence, gis, osint, photogrammetry, satellite-tracking, spatial-intelligence, webgl, worldview
-
-**中文Topics**：3d-globe, cesium, flight-tracking, geospatial, geospatial-intelligence, gis, osint, photogrammetry, satellite-tracking, spatial-intelligence, webgl, worldview
-
 
 ---
 
@@ -307,9 +281,6 @@ Ghidra 是一款软件逆向工程（SRE）框架
 
 **Topics**：disassembler, reverse-engineering, software-analysis
 
-**中文Topics**：disassembler, 逆向工程, software-analysis
-
-
 ---
 
 ### 12. hugohe3/ppt-master
@@ -335,8 +306,6 @@ AI 从任何文档生成真实的、可编辑的 PowerPoint — 原生形状和�
 
 
 **Topics**：ai-agent, aippt, office, powerpoint, powerpoint-generation, ppt, pptx, presentation, slide, slides
-
-
 
 ---
 
@@ -364,8 +333,6 @@ OpenAI 兼容代理，将 16 个 LLM 提供商的免费层（约 1.7B 代币/月
 
 **Topics**：-
 
-
-
 ---
 
 ### 14. storytold/wordcraft
@@ -389,8 +356,6 @@ An open-source, clean-room reimplementation of Microsoft Word in pure Rust
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -416,9 +381,6 @@ Self-hosted gym & body-weight tracker — plan routines, log workouts (supersets
 
 **Topics**：bodyweight, docker, fitness, fitness-tracker, gym, health, mcp, nodejs, passkeys, progressive-web-applications, pwa, react, self-hosted, self-hosting, vite, webauthn, weightlifting, workout-tracker
 
-**中文Topics**：bodyweight, docker, fitness, fitness-tracker, gym, health, mcp, nodejs, passkeys, progressive-web-applications, pwa, react, self-hosted, self-hosting, vite, webauthn, weightlifting, workout-tracker
-
-
 ---
 
 ### 16. deepseek-ai/DeepInfer
@@ -442,8 +404,6 @@ DeepInfer: High-performance, large-scale inference framework for DeepSeek models
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -471,8 +431,6 @@ Never stop coding. Free AI gateway: one endpoint, 160+ providers (50+ free), con
 
 **Topics**：a2a, ai-agents, ai-gateway, anthropic, claude, claude-code, cline, codex, copilot, cursor, deepseek, free-ai, gemini, gemini-cli, llm-gateway, mcp, openai, openai-proxy, qwen, token-saver
 
-
-
 ---
 
 ### 18. calesthio/OpenMontage
@@ -494,12 +452,10 @@ Never stop coding. Free AI gateway: one endpoint, 160+ providers (50+ free), con
 World's first open-source, agentic video production system. 12 pipelines, 52 tools, 500+ agent skills. Turn your AI coding assistant into a full video production studio.
 
 **中文简介**：
-世界上第一个开源的代理视频制作系统。 12条管道、52种工具、500+座席技能。将您的人工智能编码助手变成一个完整的视频制作工作室。
+世界上第一个开源的、由 agent 驱动的视频制作系统。12 条流水线、52 个工具、500 多个 agent skill，把 AI 编码助手变成完整的视频制作工作室。
 
 
 **Topics**：agent, agentic-ai, ai, claude, copilot, cursor, elevenlabs, ffmpeg, flux, image-generation, open-source, openai, python, remotion, stable-diffusion, text-to-speech, text-to-video, video-generation, video-production
-
-
 
 ---
 
@@ -527,8 +483,6 @@ DeepTutor：代理原生、开源的个性化辅导。 https://deeptutor.info/�
 
 **Topics**：ai-agents, ai-tutor, clawdbot, cli-tool, deepresearch, interactive-learning, large-language-models, multi-agent-systems, rag
 
-
-
 ---
 
 ### 20. rohitg00/ai-engineering-from-scratch
@@ -550,12 +504,10 @@ DeepTutor：代理原生、开源的个性化辅导。 https://deeptutor.info/�
 Learn it. Build it. Ship it for others.
 
 **中文简介**：
-学习它。建造它。寄给别人。
+学习它，构建它，再交付给别人。
 
 
 **Topics**：agents, ai, ai-agents, ai-engineering, computer-vision, course, deep-learning, from-scratch, generative-ai, llm, machine-learning, mcp, nlp, python, reinforcement-learning, rust, swarm-intelligence, transformers, tutorial, typescript
-
-
 
 ---
 
@@ -583,8 +535,6 @@ Skills for Designers and Engineers.
 
 **Topics**：-
 
-
-
 ---
 
 ### 22. blader/humanizer
@@ -606,12 +556,10 @@ Skills for Designers and Engineers.
 Claude Code skill that removes signs of AI-generated writing from text
 
 **中文简介**：
-克劳德代码技能可从文本中消除人工智能生成的书写痕迹
+Claude Code技能可从文本中消除人工智能生成的书写痕迹
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -636,9 +584,6 @@ Clone any viral video with AI agents. Not just a script, the whole workflow: swa
 
 
 **Topics**：agentic-ai, ai, ai-agents, ai-video, compiler, dsl, ffmpeg, generative-ai, llm, markup-language, monorepo, plugin-system, programming-language, text-to-video, typescript, video, video-automation, video-clone, video-editing, video-generation
-
-**中文Topics**：agentic-ai, ai, ai-agents, ai-video, compiler, dsl, ffmpeg, generative-ai, llm, markup-language, monorepo, plugin-system, programming-language, text-to-video, typescript, video, video-automation, video-clone, video-editing, video-generation
-
 
 ---
 
@@ -666,8 +611,6 @@ OpenShell 是自主 AI 代理的安全、私有运行时。
 
 **Topics**：-
 
-
-
 ---
 
 ### 25. NandhaKishorM/laya
@@ -691,9 +634,6 @@ Non-autoregressive System 1 decision engine. Typed choice, score and yes/no deci
 
 
 **Topics**：calibration, classification, decision-model, huggingface, jev, modernbert, multilingual, nlp, python, pytorch, routing, typed-decisions, zero-shot
-
-**中文Topics**：calibration, classification, decision-model, huggingface, jev, modernbert, multilingual, nlp, python, pytorch, routing, typed-decisions, zero-shot
-
 
 ---
 
@@ -719,9 +659,6 @@ Free and open-source macOS menu bar toolkit.
 
 **Topics**：alt-tab, app-uninstaller, appkit, finder, free, keep-awake, mac-os, menu-bar, menubar, open-source, swift, swift-ui, system-monitor, uninstaller, volume-mixer, window-switcher
 
-**中文Topics**：alt-tab, app-uninstaller, appkit, finder, free, keep-awake, mac-os, menu-bar, menubar, open-source, swift, swift-ui, system-monitor, uninstaller, volume-mixer, window-switcher
-
-
 ---
 
 ### 27. tester-army/e2e
@@ -745,9 +682,6 @@ Next generation e2e testing framework for web and mobile apps.
 
 
 **Topics**：e2e, e2e-testing, end-to-end-testing, mobile, mobile-testing, playwright, web
-
-**中文Topics**：e2e, e2e-testing, end-to-end-testing, mobile, mobile-testing, playwright, web
-
 
 ---
 
@@ -774,8 +708,6 @@ Use claude-code for free in the terminal, VSCode extension or discord like OpenC
 
 
 **Topics**：-
-
-
 
 ---
 

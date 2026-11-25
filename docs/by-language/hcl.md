@@ -1,7 +1,7 @@
 # 💻 HCL 热门项目
 
 > 使用 HCL 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **4** 个项目
 
@@ -33,8 +33,6 @@ Repository to learn Azure from Zero. This repository covers the complete Azure f
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. terraform-aws-modules/terraform-aws-eks
@@ -60,8 +58,6 @@ Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦
 
 
 **Topics**：aws, aws-eks, aws-eks-cluster, eks, elastic-kubernetes-service, kubernetes, terraform, terraform-module
-
-
 
 ---
 
@@ -89,8 +85,6 @@ DevOps Tutorials
 
 **Topics**：ansible, aws, devops, gcp, kubernetes, packer, serverless, sre, terraform
 
-
-
 ---
 
 ### 4. chef/bento
@@ -116,8 +110,6 @@ Packer templates for building minimal Vagrant baseboxes for multiple platforms
 
 
 **Topics**：amazon, centos, freebsd, linux, macos, oracle, packer, packer-templates, parallels, redhat, rhel, ubuntu, vagrant, virtualbox, vmware, vmware-fusion, vmware-workstation, windows
-
-
 
 ---
 

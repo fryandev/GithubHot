@@ -1,7 +1,7 @@
 # 💻 XML 热门项目
 
 > 使用 XML 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1** 个项目
 
@@ -30,9 +30,6 @@
 
 
 **Topics**：bibliography, bibliography-style, chinese, citation-style-language, citation-styles, csl, gbt-7714, gbt-7714-2015
-
-**中文Topics**：参考书目, 参考书目风格, 中国人, 引文风格语言, 引文风格, 中超, gbt-7714, gbt-7714-2015
-
 
 ---
 

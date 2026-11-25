@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 54 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 54/123 页）
@@ -33,8 +33,6 @@ TensorFlow 神经机器翻译教程
 
 **Topics**：-
 
-
-
 ---
 
 ### 5302. rootphantomer/Blasting_dictionary
@@ -58,8 +56,6 @@ TensorFlow 神经机器翻译教程
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -87,8 +83,6 @@ Everything about Web Application Firewalls (WAFs) from Security Standpoint! 🔥
 
 **Topics**：awesome, awesome-list, bypass-waf, firewall, infosec, security, waf, waf-bypass, waf-detection, waf-fingerprints, waf-test, waf-testing, web-application-firewall
 
-
-
 ---
 
 ### 5304. kubernetes/kube-state-metrics
@@ -114,8 +108,6 @@ Add-on agent to generate and expose cluster-level metrics.
 
 
 **Topics**：kubernetes, kubernetes-exporter, kubernetes-monitoring, metrics, monitoring, observability, prometheus, prometheus-exporter
-
-
 
 ---
 
@@ -143,8 +135,6 @@ An annotation processor for generating type-safe bean mappers
 
 **Topics**：annotation-processor, bean-mapping, java, javabeans, mapping, mapstruct, no-reflection, records
 
-
-
 ---
 
 ### 5306. jenkinsci/pipeline-examples
@@ -170,8 +160,6 @@ Jenkins Pipeline 插件的示例、提示和技巧以及脚本片段的集合
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -199,8 +187,6 @@ Multi-Platform Package Manager for Stable Diffusion
 
 **Topics**：ai, automatic1111, avalonia, comfyui, dotnet, python, sd-webui, stable-diffusion, text2image
 
-
-
 ---
 
 ### 5308. ufrisk/pcileech
@@ -226,8 +212,6 @@ Direct Memory Access (DMA) Attack Software
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -255,8 +239,6 @@ PRML一书中机器学习算法的Matlab代码
 
 **Topics**：algorithms, machine-learning, machine-learning-algorithms, matlab, prml
 
-
-
 ---
 
 ### 5310. Workiva/go-datastructures
@@ -282,8 +264,6 @@ A collection of useful, performant, and threadsafe Go datastructures.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -311,9 +291,6 @@ PT助手Plus，是适用于Microsoft Edge、Google Chrome、Firefox浏览器的�
 
 **Topics**：chrome-extension, edge-extension, firefox-addon, web-extension
 
-**中文Topics**：Chrome扩展, Edge扩展, Firefox插件, 网页扩展
-
-
 ---
 
 ### 5312. jetlinks/jetlinks-community
@@ -338,9 +315,6 @@ JetLinks  基于Java,Spring Boot ,WebFlux,Netty,Vert.x,Reactor等开发, 是一�
 
 **Topics**：iot, iot-platform, java, jetlinks, mqtt, netty, r2dbc, reactive-streams, reactor, rule-engine, spring-boot, tcp, webflux, websocket
 
-**中文Topics**：物联网, 物联网平台, java, 捷联航空, mqtt, 网蒂, r2dbc, 反应流, 反应堆, 规则引擎, 弹簧靴, TCP协议, 网络流量, websocket
-
-
 ---
 
 ### 5313. 7kms/react-illustration-series
@@ -364,9 +338,6 @@ JetLinks  基于Java,Spring Boot ,WebFlux,Netty,Vert.x,Reactor等开发, 是一�
 
 
 **Topics**：fiber, hook, react, synthetic-events
-
-**中文Topics**：纤维, 钩, react, 合成事件
-
 
 ---
 
@@ -394,8 +365,6 @@ Featuring powerful AI capabilities and supporting various e-book formats, it mak
 
 **Topics**：dart, ebook-reader, flutter
 
-
-
 ---
 
 ### 5315. getanteon/anteon
@@ -421,8 +390,6 @@ Anteon（以前称为 Ddosify）：基于 eBPF 的 Kubernetes 监控和性能测
 
 
 **Topics**：ddosify, docker, go, golang, hacktoberfest, k8s, kubernetes, load-generator, load-testing, loadtesting, performance-testing
-
-
 
 ---
 
@@ -450,8 +417,6 @@ An open-source, code-first Go toolkit for building, evaluating, and deploying so
 
 **Topics**：a2a, agents, agents-sdk, ai, aiagentframework, gemini, genai, go, llm, mcp, multi-agent-collaboration, multi-agent-systems, sdk, vertex-ai
 
-
-
 ---
 
 ### 5317. ahmedbahaaeldin/From-0-to-Research-Scientist-resources-guide
@@ -477,8 +442,6 @@ Detailed and tailored guide for undergraduate students or anybody want to dig de
 
 
 **Topics**：books, calculus, deep-learning, lectures, linear-algebra, machine-learning, probability
-
-
 
 ---
 
@@ -506,8 +469,6 @@ Lightweight, low-ceremony, framework for building HTTP based services on .Net an
 
 **Topics**：c-sharp, dotnet, dotnet-core, framework, mit, mono, nancy, nancy-application, nancyfx, web, web-application-framework
 
-
-
 ---
 
 ### 5319. symfony/http-foundation
@@ -533,8 +494,6 @@ Defines an object-oriented layer for the HTTP specification
 
 
 **Topics**：component, php, symfony, symfony-component
-
-
 
 ---
 
@@ -562,8 +521,6 @@ Exemplary real world application built with React + Redux
 
 **Topics**：-
 
-
-
 ---
 
 ### 5321. kamens/jQuery-menu-aim
@@ -589,8 +546,6 @@ jQuery plugin to fire events when user's cursor aims at particular dropdown menu
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -618,8 +573,6 @@ Docker image to run an IPsec VPN server, with IPsec/L2TP, Cisco IPsec and IKEv2.
 
 **Topics**：cisco-ipsec, docker, docker-compose, docker-image, encryption, ikev2, ipsec, l2tp, libreswan, linux, network, raspberry-pi, security, self-hosted, strongswan, vpn, vpn-client, vpn-server
 
-
-
 ---
 
 ### 5323. Sygil-Dev/sygil-webui
@@ -645,8 +598,6 @@ Stable Diffusion web UI
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -674,8 +625,6 @@ Create deep copies (clones) of your objects
 
 **Topics**：clone, clone-deep
 
-
-
 ---
 
 ### 5325. coells/100days
@@ -701,8 +650,6 @@ Create deep copies (clones) of your objects
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -730,8 +677,6 @@ Create deep copies (clones) of your objects
 
 **Topics**：application-server, golang, hacktoberfest, http, php, psr-7, roadrunner, rpc, supervisor, workers
 
-
-
 ---
 
 ### 5327. openapi-ts/openapi-typescript
@@ -757,8 +702,6 @@ Generate TypeScript types from OpenAPI 3 specs
 
 
 **Topics**：openapi, openapi3, openapi3-1, swagger, typescript
-
-
 
 ---
 
@@ -786,8 +729,6 @@ A huge list of alternatives to Google products. Privacy tips, tricks, and links.
 
 **Topics**：advice, degoogle, google, privacy, self-hosted
 
-
-
 ---
 
 ### 5329. xanderfrangos/twinkle-tray
@@ -813,8 +754,6 @@ Easily manage the brightness of your monitors in Windows from the system tray
 
 
 **Topics**：backlight, backlight-brightness, brightness, brightness-control, brightness-level, brightness-levels, brightness-slider, ddc-ic, electron-app, monitors, multiple-monitors, nodejs, react, reactjs, windows, windows-10, windows-11
-
-
 
 ---
 
@@ -842,8 +781,6 @@ Build and deploy Go applications
 
 **Topics**：container, containers, deploy, docker, go, golang, kubernetes
 
-
-
 ---
 
 ### 5331. CaiJimmy/hugo-theme-stack
@@ -869,8 +806,6 @@ Card-style Hugo theme designed for bloggers
 
 
 **Topics**：bloggers, hugo, hugo-theme, theme
-
-
 
 ---
 
@@ -898,8 +833,6 @@ An interesting open source chat application. Developed with node.js, mongoDB, so
 
 **Topics**：chat, chatroom, fiora, mongodb, react, socket
 
-
-
 ---
 
 ### 5333. aircrack-ng/aircrack-ng
@@ -926,8 +859,6 @@ WiFi安全审计工具套件
 
 **Topics**：audit, freeradius, hostapd, security, suite, wifi, wifi-security
 
-
-
 ---
 
 ### 5334. WeiYe-Jing/datax-web
@@ -951,8 +882,6 @@ DataX集成可视化页面，选择数据源即可一键生成数据同步任务
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -980,8 +909,6 @@ DataX集成可视化页面，选择数据源即可一键生成数据同步任务
 
 **Topics**：automated-market-maker, core, ethereum, smart-contracts
 
-
-
 ---
 
 ### 5336. concourse/concourse
@@ -1007,8 +934,6 @@ Concourse 是一个用 Go 编写的基于容器的自动化系统。它主要用
 
 
 **Topics**：ci, ci-cd, concourse, containerd, containers, continuous-delivery, continuous-integration, elm, go, pipelines, runc
-
-
 
 ---
 
@@ -1036,8 +961,6 @@ A real-time approach for mapping all human pixels of 2D RGB images to a 3D surfa
 
 **Topics**：-
 
-
-
 ---
 
 ### 5338. fool2fish/dragon-book-exercise-answers
@@ -1063,8 +986,6 @@ Compilers Principles, Techniques, & Tools (purple dragon book) second edition ex
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1092,8 +1013,6 @@ OptiScaler 在 GPU 之间架起了升级/帧生成的桥梁。支持 DLSS2+/XeSS
 
 **Topics**：amd, dlss, framegeneration, fsr2, fsr3, fsr4, intel, ml-fg, nvidia, redstone, tweak, upscaler, xefg, xell, xess, xess-fg, xess-sr
 
-
-
 ---
 
 ### 5340. prakhar1989/docker-curriculum
@@ -1119,8 +1038,6 @@ OptiScaler 在 GPU 之间架起了升级/帧生成的桥梁。支持 DLSS2+/XeSS
 
 
 **Topics**：aws, cloud-computing, containers, docker, microservices, tutorials
-
-
 
 ---
 
@@ -1148,8 +1065,6 @@ Reverse engineered API of Microsoft's Bing Chat AI
 
 **Topics**：bing-ai, binggpt, chatgpt, edge, edgegpt, gpt, reverse-engineering
 
-
-
 ---
 
 ### 5342. up-for-grabs/up-for-grabs.net
@@ -1175,8 +1090,6 @@ This is a list of projects which have curated tasks specifically for new contrib
 
 
 **Topics**：good-first-issue, help-wanted, javascript, ruby, up-for-grabs
-
-
 
 ---
 
@@ -1204,8 +1117,6 @@ qr code generator
 
 **Topics**：-
 
-
-
 ---
 
 ### 5344. teaxyz/white-paper
@@ -1231,8 +1142,6 @@ how will the protocol work?
 
 
 **Topics**：white-paper
-
-
 
 ---
 
@@ -1260,8 +1169,6 @@ SQLCipher 是 SQLite 的独立分支，添加了数据库文件的 256 位 AES �
 
 **Topics**：-
 
-
-
 ---
 
 ### 5346. SkyworkAI/SkyReels-V2
@@ -1287,8 +1194,6 @@ SkyReels-V2：无限长度胶片生成模型
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1316,8 +1221,6 @@ JavaScript 中的 IPFS 实现
 
 **Topics**：decentralized, distributed, immutable, ipfs, ipld, javascript, js-ipfs, libp2p, p2p, peer-to-peer
 
-
-
 ---
 
 ### 5348. litestar-org/litestar
@@ -1343,8 +1246,6 @@ Light, flexible and extensible ASGI framework | Built to scale
 
 
 **Topics**：api, asgi, asyncio, litestar, litestar-api, litestar-framework, msgspec, openapi, pydantic, python, rapidoc, redoc, rest, starlite, swagger
-
-
 
 ---
 
@@ -1372,9 +1273,6 @@ Docker汉化版 Docker中文界面 Docker汉化包 DockerDesktop汉化版 Docker
 
 **Topics**：chinese-translation, dockerdesktop, sinicization
 
-**中文Topics**：中文翻译, Docker Desktop, 翻译成中文
-
-
 ---
 
 ### 5350. devias-io/material-kit-react
@@ -1400,8 +1298,6 @@ React Dashboard made with Material UI’s components. Our pro template contains 
 
 
 **Topics**：admin, admin-dashboard, admin-template, auth0, authentication, dark-theme, dashboard, devias, firebase, firebase-auth, material-dashboard, material-theme, mui, nextjs, nodejs, react, reactjs, tailwind, typescript
-
-
 
 ---
 
@@ -1429,8 +1325,6 @@ React Dashboard made with Material UI’s components. Our pro template contains 
 
 **Topics**：changelog, cli, git, hacktoberfest, history, release, semantic, standard, tag, tags, version, versioning
 
-
-
 ---
 
 ### 5352. NVlabs/SPADE
@@ -1456,8 +1350,6 @@ Semantic Image Synthesis with SPADE
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1485,8 +1377,6 @@ Python 中的分布式异步超参数优化
 
 **Topics**：hacktoberfest
 
-
-
 ---
 
 ### 5354. pickle-com/glass
@@ -1512,8 +1402,6 @@ Digital Mind Extension
 
 
 **Topics**：electron, local-first, nextjs, open-source, tailwindcss
-
-
 
 ---
 
@@ -1541,8 +1429,6 @@ An AI-powered next-generation open source real-time observability system.
 
 **Topics**：agent, ai, alerting, database, grafana, linux, llm, logs, metrics, monitor, monitoring, notifications, observability, prometheus, self-hosted, server, status, status-page, uptime, zabbix
 
-
-
 ---
 
 ### 5356. akavel/up
@@ -1569,8 +1455,6 @@ Ultimate Plumber 是一款用于编写具有即时实时预览功能的 Linux �
 
 **Topics**：instant-preview, linux, live-programming, pipes, tui, up
 
-
-
 ---
 
 ### 5357. wzpan/wukong-robot
@@ -1594,9 +1478,6 @@ Ultimate Plumber 是一款用于编写具有即时实时预览功能的 Linux �
 
 
 **Topics**：ai, alexa, amazon-echo, anyq, asr, bci, chatgpt, google-home, gpt3, homeassistant, muse, openai, raspeberry-pi, snowboy, speaker, tts, unit
-
-**中文Topics**：ai, 亚历克斯, 亚马逊回声, 任何q, 阿斯鲁, 脑机接口, 聊天室, 谷歌主页, gpt3, 家庭助理, muse, openai, raspeberry-pi, snowboy, 扬声器, 语音合成, 单元
-
 
 ---
 
@@ -1624,8 +1505,6 @@ A MongoDB based Eloquent model and Query builder for Laravel (Moloquent)
 
 **Topics**：eloquent, laravel, laravel-framework, moloquent, mongo, mongodb, orm, php
 
-
-
 ---
 
 ### 5359. NVlabs/Sana
@@ -1651,8 +1530,6 @@ SANA：使用线性扩散变压器进行高效高分辨率图像合成
 
 
 **Topics**：diffusion, dit, linear-transformer, nvfp4, pytorch, reinforcement-learning, sana, system-algorithm-deisgn, text-to-image-generation, text-to-video, transformers, video-generation, world-models
-
-
 
 ---
 
@@ -1680,8 +1557,6 @@ Go library for decoding generic map values into native Go structures and vice ve
 
 **Topics**：-
 
-
-
 ---
 
 ### 5361. FaisalUmair/udemy-downloader-gui
@@ -1707,8 +1582,6 @@ A desktop application for downloading Udemy Courses
 
 
 **Topics**：downloader, electron, linux, mac, macos, nodejs, udemy, udemy-dl, udemy-downloader-gui, windows
-
-
 
 ---
 
@@ -1736,8 +1609,6 @@ Pornhub 风味标志生成器
 
 **Topics**：generator, hacktoberfest, logo, pornhub, vue
 
-
-
 ---
 
 ### 5363. amsul/pickadate.js
@@ -1764,8 +1635,6 @@ The mobile-friendly, responsive, and lightweight jQuery date & time input picker
 
 **Topics**：calendar, date, picker, time
 
-
-
 ---
 
 ### 5364. DevCaress/guia-entrevistas-de-programacion
@@ -1789,8 +1658,6 @@ The mobile-friendly, responsive, and lightweight jQuery date & time input picker
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1818,8 +1685,6 @@ Use your locally running AI models to assist you in your web browsing
 
 **Topics**：chat-application, chrome-extension, localllm, ollama, open-source
 
-
-
 ---
 
 ### 5366. bitcoinjs/bitcoinjs-lib
@@ -1845,8 +1710,6 @@ A javascript Bitcoin library for node.js and browsers.
 
 
 **Topics**：bitcoin, bitcoinjs, bitcoinjs-lib, browserify, javascript, nodejs
-
-
 
 ---
 
@@ -1874,8 +1737,6 @@ Easy Docker setup for Stable Diffusion with user-friendly UI
 
 **Topics**：docker, docker-compse, gradio, pytorch, stable-diffusion
 
-
-
 ---
 
 ### 5368. amejiarosario/dsa.js-data-structures-algorithms-javascript
@@ -1901,8 +1762,6 @@ Easy Docker setup for Stable Diffusion with user-friendly UI
 
 
 **Topics**：algorithm, algorithms, book, coding-interviews, computer-science, data-structures, graph, heap, javascript, javascript-algorithms, search, tree
-
-
 
 ---
 
@@ -1930,8 +1789,6 @@ GNU Radio – 自由开放的软件无线电生态系统
 
 **Topics**：c-plus-plus, cybersecurity, dsp, gnu, gnuradio, hacktoberfest, python, radio, sdr, wireless
 
-
-
 ---
 
 ### 5370. inventree/InvenTree
@@ -1957,8 +1814,6 @@ Open Source Inventory Management System
 
 
 **Topics**：django, hacktoberfest, python
-
-
 
 ---
 
@@ -1986,8 +1841,6 @@ Data-oriented and data-driven game engine written in Rust
 
 **Topics**：engine, game-engine, gamedev, hacktoberfest, rust
 
-
-
 ---
 
 ### 5372. MichalLytek/type-graphql
@@ -2013,8 +1866,6 @@ Create GraphQL schema and resolvers with TypeScript, using classes and decorator
 
 
 **Topics**：api, controllers, decorators, gql, graphql, graphql-js, graphql-schema, hacktoberfest, resolvers, schema, typescript
-
-
 
 ---
 
@@ -2042,8 +1893,6 @@ xrdp：开源 RDP 服务器
 
 **Topics**：c, linux, remote-desktop
 
-
-
 ---
 
 ### 5374. PrismLibrary/Prism
@@ -2070,8 +1919,6 @@ Prism 是一个框架，用于在 WPF、Xamarin Forms 和 Uno / Win UI 应用程
 
 **Topics**：c-sharp, hacktoberfest, mvvm, prism, visual-studio, wpf, xamarin-forms, xamarin-studio
 
-
-
 ---
 
 ### 5375. companion-inc/feynman
@@ -2095,8 +1942,6 @@ Prism 是一个框架，用于在 WPF、Xamarin Forms 和 Uno / Win UI 应用程
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2124,8 +1969,6 @@ Deprecated: Use the official Elasticsearch client for Go at https://github.com/e
 
 **Topics**：elasticsearch, go
 
-
-
 ---
 
 ### 5377. apache/maven
@@ -2151,8 +1994,6 @@ Apache Maven 核心
 
 
 **Topics**：apache-maven, build-management, hacktoberfest, java, maven
-
-
 
 ---
 
@@ -2180,8 +2021,6 @@ Lighter web automation with Python
 
 **Topics**：chrome, firefox, helium, python, python3, selenium, selenium-python, web-automation, web-scraping, webdriver
 
-
-
 ---
 
 ### 5379. firebase/firebase-ios-sdk
@@ -2207,8 +2046,6 @@ Firebase SDK for Apple App Development
 
 
 **Topics**：ai, analytics, authentication, crash-reporting, database, database-as-a-service, firebase, firebase-auth, firebase-authentication, firebase-database, firebase-messaging, firebase-storage, gemini, ios-sdk, objective-c, push-notifications, storage-service
-
-
 
 ---
 
@@ -2236,8 +2073,6 @@ PyTorch code for Vision Transformers training with the Self-Supervised learning 
 
 **Topics**：-
 
-
-
 ---
 
 ### 5381. Grouper/FlatUIKit
@@ -2263,8 +2098,6 @@ A collection of awesome flat UI components for iOS.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2292,8 +2125,6 @@ Microsoft VALL-E X 零样本 TTS 模型的开源实现。演示位于 https://pl
 
 **Topics**：emotional-speech, gpt, text-to-speech, transformer-architecture, tts, vall-e, voice-clone
 
-
-
 ---
 
 ### 5383. vrana/adminer
@@ -2319,8 +2150,6 @@ Database management in a single PHP file
 
 
 **Topics**：database, mssql, mysql, php, postgresql, sqlite
-
-
 
 ---
 
@@ -2348,8 +2177,6 @@ WebSocket 的命令行客户端，例如 ws:// 的 netcat（或curl），具有�
 
 **Topics**：cli, command-line, command-line-tool, curl, netcat, proxy, rfc-6455, socat, websocket-client, websocket-server, websockets
 
-
-
 ---
 
 ### 5385. tw93/MiaoYan
@@ -2376,8 +2203,6 @@ WebSocket 的命令行客户端，例如 ws:// 的 netcat（或curl），具有�
 
 **Topics**：editor, local-first, macos, markdown, markdown-editor, notes-app, swift
 
-
-
 ---
 
 ### 5386. istoreos/istoreos
@@ -2401,9 +2226,6 @@ WebSocket 的命令行客户端，例如 ws:// 的 netcat（或curl），具有�
 
 
 **Topics**：istore, istoreos, koolcenter, linkease, nas, openwrt, router
-
-**中文Topics**：伊斯托雷, 伊斯托罗斯, 酷中心, 链接, 纳斯, 开放式网络, router
-
 
 ---
 
@@ -2431,8 +2253,6 @@ Bark 是一款 iOS 应用程序，可让您将自定义通知推送到您的 iPh
 
 **Topics**：ios, ios-app, ios-swift, mvvm, mvvm-architecture, push-notifications, rxcocoa, rxdatasources, rxswift
 
-
-
 ---
 
 ### 5388. wesbos/beginner-javascript
@@ -2458,8 +2278,6 @@ Slam Dunk JavaScript
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2487,8 +2305,6 @@ Web 应用程序 ASP.NET 9 使用清洁架构、DDD、CQRS、事件源和许多�
 
 **Topics**：architecture, asp-net-core, asp-net-core-mvc, asp-net-identity, aspnet-core, aspnetcore, automapper, clean-code, cqrs, ddd, ef-core, equinox, event-sourcing, eventstore, fluentvalidation, jwt, mediatr, onion-architecture, swagger, visual-studio
 
-
-
 ---
 
 ### 5390. humhub/humhub
@@ -2514,8 +2330,6 @@ HumHub 是一个开源企业社交网络。易于安装、使用直观，并且�
 
 
 **Topics**：awesome, enterprise-social-networks, humhub, ldap, php, social-network, social-networking, social-networks, yii2
-
-
 
 ---
 
@@ -2543,8 +2357,6 @@ Redux 框架
 
 **Topics**：angular, hacktoberfest, immer, javascript, react, react-native, react-redux, redux, redux-best-practices, redux-made-easy, rematch, state-management, typescript, vue
 
-
-
 ---
 
 ### 5392. bottlesdevs/Bottles
@@ -2570,8 +2382,6 @@ Run Windows software and games on Linux
 
 
 **Topics**：bottles, bottles-versioning, dxvk, games, gaming, gtk4, libadwaita, linux, msi, proton, python, wine, wine-prefixes, wineprefix, wineprefix-manager
-
-
 
 ---
 
@@ -2599,8 +2409,6 @@ Run Windows software and games on Linux
 
 **Topics**：api, api-design, chinese-translation, concurrency, consensus, design, design-principle, distributed-systems, elixir, erlang, experiment, functional-programming, git, lisp, paxos, python, reactive, simplified-chinese, translation, translations
 
-
-
 ---
 
 ### 5394. moonshine-ai/moonshine
@@ -2626,8 +2434,6 @@ Very low latency speech to text, intent recognition, and text to speech, for bui
 
 
 **Topics**：intent-recognition, stt, tts, voice, voice-recognition
-
-
 
 ---
 
@@ -2655,8 +2461,6 @@ A lightweight screen recorder based on ScreenCapture Kit for macOS / 基于 Scre
 
 **Topics**：-
 
-
-
 ---
 
 ### 5396. boson-ai/higgs-audio
@@ -2682,8 +2486,6 @@ Boson AI 的文本音频基础模型
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2711,8 +2513,6 @@ Ethereum miner with OpenCL, CUDA and stratum support
 
 **Topics**：-
 
-
-
 ---
 
 ### 5398. szad670401/HyperLPR
@@ -2738,8 +2538,6 @@ High Performance Chinese License Plate Recognition Framework.
 
 
 **Topics**：android, cpp, deep-learning, plate-recognition, tensorflow
-
-
 
 ---
 
@@ -2767,8 +2565,6 @@ A fluent design widgets library based on C++ Qt/PyQt/PySide. Make Qt Great Again
 
 **Topics**：custom, fluent, fluent-design, fluentui, gui, modern, pyqt5, pyqt6, pyside2, pyside6, python, qt, qt5, qt6, software, ui, widgets, win11, winui, winui3
 
-
-
 ---
 
 ### 5400. btw-so/open-source-alternatives
@@ -2794,8 +2590,6 @@ List of open-source alternatives to everyday SaaS products.
 
 
 **Topics**：-
-
-
 
 ---
 

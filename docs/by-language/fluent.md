@@ -1,7 +1,7 @@
 # 💻 Fluent 热门项目
 
 > 使用 Fluent 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2** 个项目
 
@@ -33,8 +33,6 @@ Multi functional app to find duplicates, empty folders, similar images etc.
 
 **Topics**：cleaner, duplicates, multiplatform, optimization, optimizer, rust, similar-images, similar-music, similar-videos
 
-
-
 ---
 
 ### 2. janeczku/calibre-web
@@ -60,8 +58,6 @@ Multi functional app to find duplicates, empty folders, similar images etc.
 
 
 **Topics**：calibre, ebook, ebook-manager, epub, mobi
-
-
 
 ---
 

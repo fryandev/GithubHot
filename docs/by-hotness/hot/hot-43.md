@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 43 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 43/123 页）
@@ -33,8 +33,6 @@
 
 **Topics**：acknowledgements, all-contributors, contributors, open-source-tooling, opensource, opensource-management, recognition
 
-
-
 ---
 
 ### 4202. replicate/cog
@@ -60,8 +58,6 @@ Containers for machine learning
 
 
 **Topics**：ai, containers, cuda, docker, machine-learning, pytorch, tensorflow
-
-
 
 ---
 
@@ -89,8 +85,6 @@ System monitoring dashboard for terminal
 
 **Topics**：command-line, monitoring, nodejs, system-monitoring, top, tui
 
-
-
 ---
 
 ### 4204. Kozea/WeasyPrint
@@ -116,8 +110,6 @@ The awesome document factory
 
 
 **Topics**：converter, css, html, pdf, python, weasyprint
-
-
 
 ---
 
@@ -145,8 +137,6 @@ The awesome document factory
 
 **Topics**：debug, debugging, debugging-tool, inspects, library, print, python, python3
 
-
-
 ---
 
 ### 4206. desandro/imagesloaded
@@ -172,8 +162,6 @@ The awesome document factory
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -201,8 +189,6 @@ AZ-104 Microsoft Azure 管理员
 
 **Topics**：-
 
-
-
 ---
 
 ### 4208. Orama-Interactive/Pixelorama
@@ -228,8 +214,6 @@ Unleash your creativity with Pixelorama, a powerful and accessible open-source p
 
 
 **Topics**：animation, art, draw, game-development, gamedev, gdscript, godot, godot-engine, godotengine, graphics, paint, pixel, pixel-art, pixel-art-maker, pixel-editor, pixelart, pixelorama, sprite-animation, sprites, spritesheet
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Data Science Using Python
 
 **Topics**：-
 
-
-
 ---
 
 ### 4210. offensive-security/exploitdb
@@ -285,8 +267,6 @@ The legacy Exploit Database repository - New repo located at https://gitlab.com/
 
 **Topics**：-
 
-
-
 ---
 
 ### 4211. adobe-fonts/source-han-serif
@@ -310,9 +290,6 @@ Source Han Serif | 思源宋体 | 思源宋體 | 思源宋體 香港 | 源ノ明
 
 
 **Topics**：cff, cff2, cjk, font, opentype, otc, otf, source-han, variable-fonts
-
-**中文Topics**：cf, cff2, cjk, 字体, opentype, 场外交易, 奥特夫, 源汉, 可变字体
-
 
 ---
 
@@ -340,8 +317,6 @@ Create amazing 360 and VR content using React
 
 **Topics**：-
 
-
-
 ---
 
 ### 4213. async-profiler/async-profiler
@@ -368,8 +343,6 @@ Sampling CPU and HEAP profiler for Java featuring AsyncGetCallTrace + perf_event
 
 **Topics**：-
 
-
-
 ---
 
 ### 4214. TingsongYu/PyTorch_Tutorial
@@ -393,8 +366,6 @@ Sampling CPU and HEAP profiler for Java featuring AsyncGetCallTrace + perf_event
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -422,8 +393,6 @@ Modern protocol-side framework based on NTQQ
 
 **Topics**：napcat, ncqq, ntqq, onebot, onebot11
 
-
-
 ---
 
 ### 4216. hiddify/Hiddify-Manager
@@ -449,8 +418,6 @@ Multi-user anti-filtering panel, with an effortless installation and supporting 
 
 
 **Topics**：clash, clashforwindows, clashmeta, ech, hiddify, hysteria, hysteria2, reality, shadowsocks, shadowtls, sing-box, ssh, telegram-proxy, trojan, tuic, v2ray, vless, vmess, x-ui, xray
-
-
 
 ---
 
@@ -478,8 +445,6 @@ Multi-user anti-filtering panel, with an effortless installation and supporting 
 
 **Topics**：graphql, hacktoberfest, meteor, react, server-rendering, toolkit
 
-
-
 ---
 
 ### 4218. godotengine/godot-docs
@@ -505,8 +470,6 @@ Godot引擎官方文档
 
 
 **Topics**：docs, documentation, game-development, game-engine, gamedev, godot, godotengine, multi-platform, open-source
-
-
 
 ---
 
@@ -534,8 +497,6 @@ Easy & Flexible Alerting With ElasticSearch
 
 **Topics**：-
 
-
-
 ---
 
 ### 4220. tianocore/edk2
@@ -560,9 +521,6 @@ EDK II
 
 **Topics**：c, firmware, python, uefi
 
-**中文Topics**：c, firmware, python, uefi
-
-
 ---
 
 ### 4221. bailicangdu/react-pxq
@@ -586,9 +544,6 @@ EDK II
 
 
 **Topics**：react
-
-**中文Topics**：react
-
 
 ---
 
@@ -616,8 +571,6 @@ Easily fine-tune, evaluate and deploy Gemma 4, Qwen3.5, Qwen3.6, gpt-oss, DeepSe
 
 **Topics**：dpo, evaluation, fine-tuning, gpt-oss, gpt-oss-120b, gpt-oss-20b, inference, llama, llms, sft, slms, vlms
 
-
-
 ---
 
 ### 4223. roughike/BottomBar
@@ -643,8 +596,6 @@ Easily fine-tune, evaluate and deploy Gemma 4, Qwen3.5, Qwen3.6, gpt-oss, DeepSe
 
 
 **Topics**：android, bottom-navigation, java, library, material-design
-
-
 
 ---
 
@@ -672,8 +623,6 @@ Vim 个人 Wiki
 
 **Topics**：hacktoberfest, personal-organizer, vim, vim-plugin, vimwiki, wiki
 
-
-
 ---
 
 ### 4225. sequelpro/sequelpro
@@ -699,8 +648,6 @@ MySQL/MariaDB database management for macOS
 
 
 **Topics**：macos, mysql, objective-c, sequelpro
-
-
 
 ---
 
@@ -728,8 +675,6 @@ This repo is meant to serve as a guide for Machine Learning/AI technical intervi
 
 **Topics**：agentic, ai, ai-agents, ai-engineering, deep-learning, interview, interview-practice, interview-preparation, interviews, machine-learning, machine-learning-algorithms, scalable-applications, system-design
 
-
-
 ---
 
 ### 4227. nbedos/termtosvg
@@ -755,8 +700,6 @@ Record terminal sessions as SVG animations
 
 
 **Topics**：animation, cli, recorder, recording, shell, svg, svg-animations, terminal
-
-
 
 ---
 
@@ -784,8 +727,6 @@ Websockets in swift for iOS and OSX
 
 **Topics**：osx, protocol, starscream, swift, websocket, websocket-client, websockets
 
-
-
 ---
 
 ### 4229. nidhinjs/prompt-master
@@ -807,12 +748,10 @@ Websockets in swift for iOS and OSX
 A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention
 
 **中文简介**：
-克劳德的一项技能，可以为任何人工智能工具编写准确的提示。零代币或积分浪费。完整的上下文和记忆保留
+Claude的一项技能，可以为任何人工智能工具编写准确的提示。零代币或积分浪费。完整的上下文和记忆保留
 
 
 **Topics**：claude-ai, claude-skills, llm, prompt-engineering
-
-
 
 ---
 
@@ -840,8 +779,6 @@ A tutorial and implement of disease centered Medical knowledge graph and qa syst
 
 **Topics**：-
 
-
-
 ---
 
 ### 4231. TiddlyWiki/TiddlyWiki5
@@ -867,8 +804,6 @@ A self-contained JavaScript wiki for the browser, Node.js, AWS Lambda etc.
 
 
 **Topics**：hacktoberfest, html, javascript, linux, notepad, notes, tiddlywiki, wiki, windows
-
-
 
 ---
 
@@ -896,8 +831,6 @@ Angular 驱动的 Bootstrap
 
 **Topics**：accordion, alert, angular, bootstrap, buttons, carousel, collapse, datepicker, dropdown, modal, ng-bootstrap, pagination, popover, progress-bar, rating, tabs, timepicker, tooltip, typeahead, widgets
 
-
-
 ---
 
 ### 4233. intel/intel-one-mono
@@ -924,8 +857,6 @@ Intel One Mono 字体库
 
 **Topics**：-
 
-
-
 ---
 
 ### 4234. op7418/Humanizer-zh
@@ -949,8 +880,6 @@ Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -978,8 +907,6 @@ Lightweight real-time memory management application to monitor and clean system 
 
 **Topics**：cleaner, foss, mem-reduct, memory, memory-management, memory-monitoring, monitor, windows
 
-
-
 ---
 
 ### 4236. togethercomputer/OpenChatKit
@@ -1003,8 +930,6 @@ Lightweight real-time memory management application to monitor and clean system 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1030,9 +955,6 @@ Lightweight real-time memory management application to monitor and clean system 
 
 **Topics**：wechat, wechatapi, wechatrobot, wxhook
 
-**中文Topics**：微信, 微信API, 微信机器人, 钩子
-
-
 ---
 
 ### 4238. lining0806/PythonSpiderNotes
@@ -1056,9 +978,6 @@ Python入门网络爬虫之精华版
 
 
 **Topics**：captcha, cookie, python, scrapy, selenium, wechat, zhihu
-
-**中文Topics**：验证码, cookie, python, 刮毛, 硒, 微信, 知乎
-
 
 ---
 
@@ -1086,8 +1005,6 @@ The top Internet companies android interview questions and answers.
 
 **Topics**：android, interview, interview-questions
 
-
-
 ---
 
 ### 4240. NVIDIA/vid2vid
@@ -1113,8 +1030,6 @@ Pytorch implementation of our method for high-resolution (e.g. 2048x1024) photor
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1142,8 +1057,6 @@ Comprehensive open-source library of AI research and engineering skills for any 
 
 **Topics**：ai, ai-research, claude, claude-code, claude-skills, codex, gemini, gpt-5, grpo, huggingface, machine-leanring, megatron, skills, vllm
 
-
-
 ---
 
 ### 4242. mbasso/awesome-wasm
@@ -1169,8 +1082,6 @@ Comprehensive open-source library of AI research and engineering skills for any 
 
 
 **Topics**：awesome, awesome-list, awesome-wasm, awesome-webassembly, list, lists, resources, wasm, webassembly
-
-
 
 ---
 
@@ -1198,8 +1109,6 @@ Define your dev environment as code. For microservice apps on Kubernetes.
 
 **Topics**：development-environment, kubernetes
 
-
-
 ---
 
 ### 4244. docker-library/official-images
@@ -1225,8 +1134,6 @@ Docker“官方镜像”计划的主要真相来源
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1254,8 +1161,6 @@ High-speed Large Language Model Serving for Local Deployment
 
 **Topics**：large-language-models, llama, llm, llm-inference, local-inference
 
-
-
 ---
 
 ### 4246. BloopAI/bloop
@@ -1281,8 +1186,6 @@ bloop 是一个用 Rust 编写的快速代码搜索引擎。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1310,8 +1213,6 @@ bloop 是一个用 Rust 编写的快速代码搜索引擎。
 
 **Topics**：bash, cli, looking-for-maintainer, mac, macos, sh
 
-
-
 ---
 
 ### 4248. git-bug/git-bug
@@ -1337,8 +1238,6 @@ Distributed, offline-first bug tracker embedded in git
 
 
 **Topics**：bugtracker, decentralized-application, distributed-systems, git, gitdb
-
-
 
 ---
 
@@ -1366,8 +1265,6 @@ android上的插件框架，无需安装、修改或重新打包即可运行任�
 
 **Topics**：android, droid-plugin, hook, plugin, pluginframework, virtualization
 
-
-
 ---
 
 ### 4250. marcelscruz/public-apis
@@ -1393,8 +1290,6 @@ A collaborative list of public APIs for developers
 
 
 **Topics**：apis, awesome, awesome-list, hacktoberfest, lists, open-source, public-api, public-apis, resources
-
-
 
 ---
 
@@ -1422,8 +1317,6 @@ Kotlin SQL 框架
 
 **Topics**：dao, kotlin, orm, sql
 
-
-
 ---
 
 ### 4252. adrai/flowchart.js
@@ -1449,8 +1342,6 @@ Draws simple SVG flow chart diagrams from textual representation of the diagram
 
 
 **Topics**：diagram, flowchart, javascript, svg
-
-
 
 ---
 
@@ -1478,8 +1369,6 @@ CTFs as you need them
 
 **Topics**：ctf, ctfd, education, flask, security
 
-
-
 ---
 
 ### 4254. matheusfelipeog/beautiful-docs
@@ -1505,9 +1394,6 @@ Pointers to useful, well-written, and otherwise beautiful documentation.
 
 
 **Topics**：beautiful, beautiful-docs, dev, developer, doc, docs, documentation, documentations, list
-
-**中文Topics**：美丽的, 美丽的文档, 开发者, 开发商, 文档, 文档, 文档, 文档, list
-
 
 ---
 
@@ -1535,8 +1421,6 @@ iOS 版 Kickstarter。随时随地将新创意带入生活。
 
 **Topics**：frp, functional-programming, functional-reactive-programming, ios, ios-app, reactivecocoa, reactiveswift, swift, swift-language
 
-
-
 ---
 
 ### 4256. Project-MONAI/MONAI
@@ -1562,8 +1446,6 @@ AI Toolkit for Healthcare Imaging
 
 
 **Topics**：deep-learning, healthcare-imaging, medical-image-computing, medical-image-processing, monai, python3, pytorch
-
-
 
 ---
 
@@ -1591,8 +1473,6 @@ Modern authentication, on your terms. Open source alternative to Auth0, Clerk, W
 
 **Topics**：2fa, authentication, ciam, fido2, iam, jwt, mfa, oauth, passkeys, passwordless, saml, sso, user-management, webauthn
 
-
-
 ---
 
 ### 4258. firebase/quickstart-js
@@ -1618,8 +1498,6 @@ Firebase Quickstart Samples for Web
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1647,8 +1525,6 @@ Silero VAD：预先训练的企业级语音活动检测器
 
 **Topics**：onnx, onnx-runtime, onnxruntime, pytorch, speech, speech-processing, vad, voice-activity-detection, voice-commands, voice-control, voice-detection, voice-recognition
 
-
-
 ---
 
 ### 4260. ai-collection/ai-collection
@@ -1674,8 +1550,6 @@ The Generative AI Landscape - A Collection of Awesome Generative AI Applications
 
 
 **Topics**：ai, artificial-intelligence, assistant-chat-bots, assistive-technology, awesome, awesome-list, collections, generative-art, generative-design, generative-music, generative-testing, generative-text, software-development
-
-
 
 ---
 
@@ -1703,8 +1577,6 @@ The Generative AI Landscape - A Collection of Awesome Generative AI Applications
 
 **Topics**：in-view, javascript, parallax, smooth-scrolling
 
-
-
 ---
 
 ### 4262. grpc/grpc-web
@@ -1730,8 +1602,6 @@ gRPC for Web Clients
 
 
 **Topics**：grpc, javascript, web
-
-
 
 ---
 
@@ -1759,8 +1629,6 @@ Manage local application configuration files using templates and data from etcd 
 
 **Topics**：-
 
-
-
 ---
 
 ### 4264. joomla/joomla-cms
@@ -1786,8 +1654,6 @@ Joomla! 之家！内容管理系统
 
 
 **Topics**：cms, content-management, hacktoberfest, joomla, multilingual-websites, php, php-cms, website-builder
-
-
 
 ---
 
@@ -1815,8 +1681,6 @@ Go 中的 DNS 库
 
 **Topics**：dns, dns-library, dnssec, go
 
-
-
 ---
 
 ### 4266. a8m/golang-cheat-sheet
@@ -1842,9 +1706,6 @@ Go 语法和功能的概述。
 
 
 **Topics**：cheat-sheets, cheatsheet, go, golang
-
-**中文Topics**：备忘单, 备忘单, go, 戈兰
-
 
 ---
 
@@ -1872,9 +1733,6 @@ Top JavaScript interview questions and answers for Frontend Engineers (updated f
 
 **Topics**：front-end-development, interviews, javascript, javascript-interview-questions, react, reactjs, web-development
 
-**中文Topics**：前端开发, 采访, javascript, javascript 面试问题, react, 反应js, 网络开发
-
-
 ---
 
 ### 4268. lukemelas/EfficientNet-PyTorch
@@ -1900,8 +1758,6 @@ EfficientNet 的 PyTorch 实现
 
 
 **Topics**：efficientnet-pytorch, feature-extraction, imagenet, pretrained-models
-
-
 
 ---
 
@@ -1929,9 +1785,6 @@ Bitwarden mobile apps (Password Manager and Authenticator) for Android.
 
 **Topics**：android, bitwarden, compose, jetpack, kotlin
 
-**中文Topics**：安卓, 比特沃登, 撰写, 喷气背包, kotlin
-
-
 ---
 
 ### 4270. node-fetch/node-fetch
@@ -1957,8 +1810,6 @@ A light-weight module that brings the Fetch API to Node.js
 
 
 **Topics**：fetch, fetch-api, hacktoberfest, http, http-client, node-fetch, promise, spec-compliant, stream, whatwg, whatwg-fetch
-
-
 
 ---
 
@@ -1986,8 +1837,6 @@ Based on The Minimalist Entrepreneur by Sahil Lavingia
 
 **Topics**：-
 
-
-
 ---
 
 ### 4272. wang-xinyu/tensorrtx
@@ -2013,8 +1862,6 @@ Implementation of popular deep learning networks with TensorRT network definitio
 
 
 **Topics**：arcface, crnn, detr, mnasnet, mobilenetv2, mobilenetv3, resnet, retinaface, squeezenet, swin-transformer, tensorrt, yolo11, yolov3, yolov3-spp, yolov4, yolov5, yolov7, yolov8, yolov9
-
-
 
 ---
 
@@ -2042,8 +1889,6 @@ Xcode 插件，可帮助您更轻松地为 Objective-C 和 Swift 编写文档注
 
 **Topics**：-
 
-
-
 ---
 
 ### 4274. smogon/pokemon-showdown
@@ -2069,8 +1914,6 @@ Pokémon battle simulator.
 
 
 **Topics**：hacktoberfest
-
-
 
 ---
 
@@ -2098,8 +1941,6 @@ UFO³：编织数字特工银河
 
 **Topics**：agent, automation, copilot, gui, llm, windows
 
-
-
 ---
 
 ### 4276. Laverna/laverna
@@ -2125,8 +1966,6 @@ Laverna 是一款 JavaScript 笔记应用程序，具有 Markdown 编辑器和�
 
 
 **Topics**：laverna, note-taking, peer-to-peer, socket-io, webrtc, websocket
-
-
 
 ---
 
@@ -2154,8 +1993,6 @@ CLI tool and library for generating a Software Bill of Materials from container 
 
 **Topics**：containers, cyclonedx, docker, go, golang, hacktoberfest, oci, sbom, spdx, static-analysis, tool
 
-
-
 ---
 
 ### 4278. ityouknow/spring-cloud-examples
@@ -2179,9 +2016,6 @@ Spring Cloud 学习案例，服务发现、服务治理、链路追踪、服务�
 
 
 **Topics**：eureka, hystrix, hystrix-dashboard-turbine, refresh, spring-boot, spring-cloud, spring-cloud-demo, spring-cloud-examples, springboot, springclond, springcloud, turbine, zuul
-
-**中文Topics**：尤里卡, hystrix, hystrix-仪表板-涡轮机, 刷新, 弹簧靴, 春云, spring-cloud-演示, spring-cloud-示例, 弹簧靴, 斯普林克朗, 春云, 涡轮, 祖尔
-
 
 ---
 
@@ -2209,8 +2043,6 @@ _The Busy Coder's Guide to Android Development_ 综合版源代码
 
 **Topics**：android, android-book
 
-
-
 ---
 
 ### 4280. Stability-AI/StableStudio
@@ -2236,9 +2068,6 @@ Community interface for generative AI
 
 
 **Topics**：frontend, ml, stability-ai, stable-diffusion
-
-**中文Topics**：前端, ml, 稳定性-ai, 稳定扩散
-
 
 ---
 
@@ -2266,8 +2095,6 @@ A sound cloning tool with a web interface, using your voice or any sound to reco
 
 **Topics**：clonevoice, speech-analysis, sts, tts, voice-assistant
 
-
-
 ---
 
 ### 4282. visgl/react-map-gl
@@ -2293,8 +2120,6 @@ MapboxGL JS 周围的 React 友好 API 包装器
 
 
 **Topics**：data-visualization, map, mapbox-gl, mapbox-gl-js, react, uber, webgl
-
-
 
 ---
 
@@ -2322,8 +2147,6 @@ Chromium 操作系统通用 Chroot 环境 (EOL)
 
 **Topics**：chromeos, chroot, crouton, debian, kali, linux, minecraft, shell, ubuntu
 
-
-
 ---
 
 ### 4284. bytedance/monolith
@@ -2349,8 +2172,6 @@ A Lightweight Recommendation System
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2378,8 +2199,6 @@ Bringing Characters to Life with Computer Brains in Unity
 
 **Topics**：-
 
-
-
 ---
 
 ### 4286. gorhom/react-native-bottom-sheet
@@ -2405,8 +2224,6 @@ A performant interactive bottom sheet with fully configurable options 🚀
 
 
 **Topics**：bottom-sheet, bottomsheet, modal, react-native, reanimated, sheet
-
-
 
 ---
 
@@ -2434,8 +2251,6 @@ Typed interactions with the GitHub API v3
 
 **Topics**：github, github-api, pygithub, python
 
-
-
 ---
 
 ### 4288. anvaka/city-roads
@@ -2461,8 +2276,6 @@ Visualization of all roads within any city
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2490,8 +2303,6 @@ Flutter 团队维护的有用包的集合
 
 **Topics**：-
 
-
-
 ---
 
 ### 4290. ml-explore/mlx-examples
@@ -2517,8 +2328,6 @@ MLX 框架中的示例
 
 
 **Topics**：mlx
-
-
 
 ---
 
@@ -2546,8 +2355,6 @@ A multi-module course teaching everything you need to know about using GitHub Co
 
 **Topics**：copilot, csharp, dotnet, github, github-copilot, github-copilot-chat, github-copilot-for-azure, github-copilot-free, github-copilot-training, javascript, lab, labs, microsoft, python, sql, tutorial, tutorial-code, tutorial-exercises, visual-studio-code, vscode
 
-
-
 ---
 
 ### 4292. yeyintminthuhtut/Awesome-Red-Teaming
@@ -2573,8 +2380,6 @@ List of Awesome Red Teaming Resources
 
 
 **Topics**：cobalt-strike, empire, phishing, redteam, redteaming, uac
-
-
 
 ---
 
@@ -2602,8 +2407,6 @@ Compile a Node.js project into a single file. Supports TypeScript, binary addons
 
 **Topics**：-
 
-
-
 ---
 
 ### 4294. bobthecow/psysh
@@ -2630,8 +2433,6 @@ PHP 的 REPL
 
 **Topics**：cli, php, psysh, repl, shell
 
-
-
 ---
 
 ### 4295. Vay-keen/Machine-learning-learning-notes
@@ -2655,8 +2456,6 @@ PHP 的 REPL
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2684,8 +2483,6 @@ A text editor in less than 1000 LOC with syntax highlight and search.
 
 **Topics**：-
 
-
-
 ---
 
 ### 4297. BuilderIO/builder
@@ -2711,8 +2508,6 @@ React、Vue、Svelte、Qwik 等的可视化开发
 
 
 **Topics**：angular, builder, cms, drag-drop, frontend, gatsby, headless, headless-cms, landing-pages, next-js, nocode, page-builder, pwa, qwik, react, react-native, shopify, vue, webcomponents, wysiwyg
-
-
 
 ---
 
@@ -2740,9 +2535,6 @@ A curated list of awesome embedded programming.
 
 **Topics**：ai, autosar, awesome, beaglebone, bootloader, embedded, embedded-ai, embedded-gui, freertos, linux-programming, machine-learning, microcontroller, msp430, operating-systems, raspberry-pi, rtos, stm32, tiva-c-series, tm4c123
 
-**中文Topics**：ai, 奥托萨, 惊人的, 比格尔骨, 引导装载程序, 嵌入式, 嵌入式人工智能, 嵌入式GUI, 自由者, Linux编程, 机器学习, 微控制器, msp430, 操作系统, 树莓派, 实时操作系统, stm32, Tiva-C 系列, tm4c123
-
-
 ---
 
 ### 4299. HalseySpicy/Geeker-Admin
@@ -2769,8 +2561,6 @@ A curated list of awesome embedded programming.
 
 **Topics**：admin, axios, element-plus, element-ui, pinia, typescript, vue, vue-admin, vue-router, vue3, vue3-admin, vue3x
 
-
-
 ---
 
 ### 4300. ChristianLempa/boilerplates
@@ -2796,8 +2586,6 @@ Create reusable templates and turn them into configurable workloads for homelabs
 
 
 **Topics**：ansible, bash, docker, docker-compose, docker-swarm, kubernetes, packer, python, terraform
-
-
 
 ---
 

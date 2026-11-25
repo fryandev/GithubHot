@@ -1,7 +1,7 @@
 # 💻 LLVM 热门项目
 
 > 使用 LLVM 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2** 个项目
 
@@ -33,8 +33,6 @@ LLVM 项目是一组模块化且可复用的编译器与工具链技术集合。
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. llvm-mirror/llvm
@@ -60,8 +58,6 @@ Project moved to: https://github.com/llvm/llvm-project
 
 
 **Topics**：code-generation, intermediate-representation, llvm, optimization, virtual-machine
-
-
 
 ---
 

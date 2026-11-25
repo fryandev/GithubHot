@@ -1,7 +1,7 @@
 # 嵌入式 / IoT - 第 1 页
 
 > 嵌入式 / IoT 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **125** 个项目
 （第 1/2 页）
@@ -33,9 +33,6 @@ The easy-to-use open source Business Intelligence and Embedded Analytics tool th
 
 **Topics**：analytics, bi, business-intelligence, businessintelligence, clojure, dashboard, data, data-analysis, data-visualization, database, metabase, mysql, postgres, postgresql, reporting, slack, sql-editor, visualization
 
-**中文Topics**：分析, bi, 商业智能, businessintelligence, clojure, 仪表板, 数据, 数据分析, 数据可视化, 数据库, metabase, mysql, postgres, postgresql, 报表, slack, sql编辑器, 可视化
-
-
 ---
 
 ### 2. YunaiV/ruoyi-vue-pro
@@ -61,9 +58,6 @@ The easy-to-use open source Business Intelligence and Embedded Analytics tool th
 
 
 **Topics**：flowable, mybatis-plus, mysql, redis, redisson, spring-security, springboot, vue
-
-**中文Topics**：flowable, mybatis-plus, mysql, redis, redisson, spring-security, springboot, vue
-
 
 ---
 
@@ -91,8 +85,6 @@ Set up your own IPsec VPN server in just a few minutes, with IPsec/L2TP, Cisco I
 
 **Topics**：alpine-linux, bash, cisco-ipsec, debian, encryption, ikev2, ipsec, l2tp, libreswan, linux, network, raspberry-pi, security, self-hosted, shell, strongswan, ubuntu, vpn, vpn-client, vpn-server
 
-
-
 ---
 
 ### 4. 78/xiaozhi-esp32
@@ -118,9 +110,6 @@ An MCP-based chatbot | 一个基于MCP的聊天机器人
 
 
 **Topics**：chatbot, esp32, mcp
-
-**中文Topics**：["chatbot", "esp32", "mcp"]
-
 
 ---
 
@@ -148,8 +137,6 @@ Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The fut
 
 **Topics**：android, app-framework, avalonia, avaloniaui, browser, c-sharp, cross-platform, csharp, desktop, dotnet, gui, ios, linux, macos, mobile, mvvm, wasm, windows, xamarin, xaml
 
-
-
 ---
 
 ### 6. esp8266/Arduino
@@ -175,8 +162,6 @@ Arduino 的 ESP8266 核心
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -204,9 +189,6 @@ DeepSpeech 是一款开源嵌入式（离线、设备端）语音转文字引擎
 
 **Topics**：deep-learning, deepspeech, embedded, machine-learning, neural-networks, offline, on-device, speech-recognition, speech-to-text, tensorflow
 
-**中文Topics**：["deep-learning", "deepspeech", "embedded", "machine-learning", "neural-networks", "offline", "on-device", "speech-recognition", "speech-to-text", "tensorflow"]
-
-
 ---
 
 ### 8. taosdata/TDengine
@@ -232,8 +214,6 @@ High-performance, scalable time-series database designed for Industrial IoT (IIo
 
 
 **Topics**：bigdata, cloud-native, cluster, connected-vehicles, database, distributed, financial-analysis, industrial-iot, iot, metrics, monitoring, scalability, sql, tdengine, time-series, time-series-database, tsdb
-
-
 
 ---
 
@@ -261,8 +241,6 @@ Alternative firmware for ESP8266 and ESP32 based devices with easy configuration
 
 **Topics**：arduino, automation, esp32, esp8266, firmware, iot, knx, mqtt, ota, smart-home, sonoff, tasmota, tuya
 
-
-
 ---
 
 ### 10. thingsboard/thingsboard
@@ -288,8 +266,6 @@ Open-source IoT Platform - Device management, data collection, processing and vi
 
 
 **Topics**：big-data, cloud, coap-server, dashboards, http, iiot, iot, iot-analytics, iot-framework, iot-platform, iot-solutions, lwm2m-server, microservices, middleware, mqtt, snmp, thingsboard, visualization
-
-
 
 ---
 
@@ -317,8 +293,6 @@ Espressif IoT Development Framework. Official development framework for Espressi
 
 **Topics**：-
 
-
-
 ---
 
 ### 12. lvgl/lvgl
@@ -344,8 +318,6 @@ Embedded graphics library to create beautiful UIs for any MCU, MPU and display t
 
 
 **Topics**：c, embedded, graphics, gui, mcu, microcontroller, tft
-
-
 
 ---
 
@@ -373,8 +345,6 @@ Arduino core for the ESP32 family of SoCs
 
 **Topics**：arduino, esp-idf, esp32
 
-
-
 ---
 
 ### 14. dotnet/runtime
@@ -401,8 +371,6 @@ Arduino core for the ESP32 family of SoCs
 
 **Topics**：dotnet, hacktoberfest, help-wanted
 
-
-
 ---
 
 ### 15. YunaiV/yudao-cloud
@@ -426,9 +394,6 @@ ruoyi-vue-pro 全新 Cloud 版本，优化重构所有功能。基于 Spring Clo
 
 
 **Topics**：dubbo, elasticsearch, mall, mysql, nacos, redis, rocketmq, seata, sharding-sphere, skywalking, spring-cloud, spring-cloud-alibaba, springboot, springcloud, xxl-job, zookeeper
-
-**中文Topics**：达博, elasticsearch, 商场, mysql, 纳科斯, redis, 火箭MQ, 西塔, 分片领域, 空中漫步, 春云, spring-cloud-阿里巴巴, 弹簧靴, 春云, xxl-工作, 动物园管理员
-
 
 ---
 
@@ -456,8 +421,6 @@ Arduino 集成开发环境 1.x
 
 **Topics**：arduino, ide
 
-
-
 ---
 
 ### 17. wled/WLED
@@ -483,8 +446,6 @@ Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi!
 
 
 **Topics**：esp32, esp8266, hacktoberfest, led, light
-
-
 
 ---
 
@@ -512,8 +473,6 @@ Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi!
 
 **Topics**：agentic-analytics, agents, ai, analytics, bi, bigquery, business-intelligence, businessintelligence, conversational-analytics, cube, databricks, embedded-analytics, headless-bi, mysql, postgresql, rust, semantic-layer, snowflake, sql
 
-
-
 ---
 
 ### 19. Dujltqzv/Some-Many-Books
@@ -537,8 +496,6 @@ Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi!
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -566,8 +523,6 @@ Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi!
 
 **Topics**：cpp, hacktoberfest, iot, iot-device, iot-edge, microcontroller, microsoft-for-beginners, python, raspberry-pi, rpi
 
-
-
 ---
 
 ### 21. raspberrypi/linux
@@ -593,8 +548,6 @@ Raspberry Pi 提供的内核构建的内核源代码树。与 Linux 内核无关
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -622,8 +575,6 @@ The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehic
 
 **Topics**：aiot, broker, coap, emqx, erlang, iiot, industry-40, iot, iot-middleware, lorawan, lwm2m, m2m, manufacturing, message-queue, messaging, mqtt, mqtt-broker, mqtt-protocol, mqtt-server, pubsub
 
-
-
 ---
 
 ### 23. RT-Thread/rt-thread
@@ -649,8 +600,6 @@ RT-Thread 是一个开源物联网实时操作系统 (RTOS)。                  
 
 
 **Topics**：aiot, arm, cortex-a, cortex-m, embedded-systems, iot, kernel, microcontroller, microkernel, mips, real-time, risc-v, rtos
-
-
 
 ---
 
@@ -678,8 +627,6 @@ ESPHome 是一个通过简单而强大的配置文件控制 ESP32、ESP8266、BK
 
 **Topics**：esp32, esp8266, hacktoberfest, home-assistant, home-automation, iot, mqtt, platformio, python, yaml
 
-
-
 ---
 
 ### 25. thibmaek/awesome-raspberry-pi
@@ -705,8 +652,6 @@ ESPHome 是一个通过简单而强大的配置文件控制 ESP32、ESP8266、BK
 
 
 **Topics**：awesome, awesome-list, list, raspberry-pi, resources, rpi
-
-
 
 ---
 
@@ -734,9 +679,6 @@ Offline speech recognition API for Android, iOS, Raspberry Pi and servers with P
 
 **Topics**：android, asr, deep-learning, deep-neural-networks, deepspeech, google-speech-to-text, ios, kaldi, offline, privacy, python, raspberry-pi, speaker-identification, speaker-verification, speech-recognition, speech-to-text, speech-to-text-android, stt, voice-recognition, vosk
 
-**中文Topics**：安卓, 阿斯鲁, 深度学习, 深度神经网络, 深度语音, 谷歌语音转文本, ios, 留下来, 离线, 隐私, python, 树莓派, 说话人识别, 说话人验证, 语音识别, 语音转文本, 语音转文本 android, 时间, 语音识别, 蜡
-
-
 ---
 
 ### 27. cesanta/mongoose
@@ -762,8 +704,6 @@ Embedded web server, with TCP/IP network stack, MQTT and Websocket
 
 
 **Topics**：embedded, http, iot, mqtt, tcp, tcpip, tls13, udp, web-server, webserver, websocket
-
-
 
 ---
 
@@ -791,8 +731,6 @@ Go 的嵌入式键/值数据库。
 
 **Topics**：database, go, key-value
 
-
-
 ---
 
 ### 29. threat9/routersploit
@@ -818,8 +756,6 @@ Exploitation Framework for Embedded Devices
 
 
 **Topics**：bruteforce, creds, dictionary-attack, embedded, exploits, infosec, python, router, router-exploitation-framework, routersploit, routersploit-framework, scanner, security
-
-
 
 ---
 
@@ -847,8 +783,6 @@ Exploitation Framework for Embedded Devices
 
 **Topics**：biblioteca-do-desenvolvedor, english, leitura, livro, livros-desenvolvedor, pdf, portuguese
 
-
-
 ---
 
 ### 31. riot/riot
@@ -874,8 +808,6 @@ Simple and elegant component-based UI library
 
 
 **Topics**：client-side, customelement, customelements, customtags, elegant, framework, javascript, lite, minimal, simple, view, webcomponents
-
-
 
 ---
 
@@ -903,8 +835,6 @@ Simple and elegant component-based UI library
 
 **Topics**：aarch64, arm64, armv8, bare-metal, embedded-rust, kernel, operating-system, os, raspberry, raspberry-pi, raspberry-pi-3, raspberry-pi-4, rpi3, rpi4, rust, tutorial
 
-
-
 ---
 
 ### 33. rwaldron/johnny-five
@@ -930,8 +860,6 @@ JavaScript 机器人和物联网编程框架，由 Bocoup 开发。
 
 
 **Topics**：1-wire, adc, arduino, beaglebone-black, bluetooth, chip, dac, gpio, i2c, intel, iot, javascript, pcduino, photon, pwm, raspberry-pi, robotics, serial, spi, tessel
-
-
 
 ---
 
@@ -959,8 +887,6 @@ Learning operating system development using Linux kernel and Raspberry Pi
 
 **Topics**：arm, armv8, assembler, c, education, kernel, learn, linux-kernel, operating-system, osdev, raspberry-pi, raspberry-pi-3, raspberry-pi-os, resource, tutorial
 
-
-
 ---
 
 ### 35. k2-fsa/sherpa-onnx
@@ -986,8 +912,6 @@ Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source 
 
 
 **Topics**：aarch64, android, arm32, asr, cpp, csharp, dotnet, ios, lazarus, linux, macos, mfc, object-pascal, onnx, raspberry-pi, risc-v, speech-to-text, text-to-speech, vits, windows
-
-
 
 ---
 
@@ -1015,8 +939,6 @@ Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source 
 
 **Topics**：dify, esp32, mcp-server, xiaozhi, xiaozhi-ai, xiaozhi-esp32, xiaozhi-server
 
-
-
 ---
 
 ### 37. jrowberg/i2cdevlib
@@ -1042,8 +964,6 @@ I2C device library collection for AVR/Arduino or other C++-based MCUs
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1071,8 +991,6 @@ Chromium 嵌入式框架的 .NET（WPF 和 Windows 窗体）绑定
 
 **Topics**：browser, c-plus-plus, c-sharp, cefsharp, framework, winforms, wpf
 
-
-
 ---
 
 ### 39. m3y54m/Embedded-Engineering-Roadmap
@@ -1098,8 +1016,6 @@ Comprehensive roadmap for aspiring Embedded Systems Engineers, featuring a curat
 
 
 **Topics**：electronics, electronics-engineering, embedded, embedded-developer, embedded-engineer, embedded-software, embedded-systems, firmware, firmware-engineer, hardware, roadmap, software-engineer
-
-
 
 ---
 
@@ -1127,8 +1043,6 @@ F´ - 飞行软件和嵌入式系统框架
 
 **Topics**：components, cpp, embedded, embedded-systems, flight, flight-software, fprime, framework, nasa, object-oriented-programming, raspberry-pi, real-time, spaceflight
 
-
-
 ---
 
 ### 41. justcallmekoko/ESP32Marauder
@@ -1154,8 +1068,6 @@ A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32
 
 
 **Topics**：arduino, beacon, bluetooth, command-line, deauth, deauthentication, deauthentication-attack, defensive, esp32, esp32-s2, esp8266, espressif, firmware, flipper-zero, flipperzero, iot, offensive, scanner, spammer, wifi
-
-
 
 ---
 
@@ -1183,8 +1095,6 @@ POCO C++ 库是功能强大的跨平台 C++ 库，用于构建在桌面、服务
 
 **Topics**：c-plus-plus, configuration, cross-platform, database-access, http-client, http-server, json, logging, mongodb-client, networking, poco, redis-client, sql, xml
 
-
-
 ---
 
 ### 43. RetroPie/RetroPie-Setup
@@ -1210,8 +1120,6 @@ Shell script to set up a Raspberry Pi/Odroid/PC with RetroArch emulator and vari
 
 
 **Topics**：emulation, pi, raspberry-pi, retrogaming
-
-
 
 ---
 
@@ -1239,8 +1147,6 @@ Lua based interactive firmware for ESP8266, ESP8285 and ESP32
 
 **Topics**：esp32, esp8266, esp8285, espressif, firmware, lua, nodemcu, spiffs
 
-
-
 ---
 
 ### 45. WasmEdge/WasmEdge
@@ -1266,8 +1172,6 @@ WasmEdge 是一个轻量级、高性能且可扩展的 WebAssembly 运行时，�
 
 
 **Topics**：artificial-intelligence, cloud, cloud-native, cncf, container, docker, edge-computing, ewasm, hacktoberfest, hacktoberfest2023, kubernetes, rust-lang, serverless, wasm, webassembly
-
-
 
 ---
 
@@ -1295,8 +1199,6 @@ Qt 绑定 Go (Golang)，支持 Windows / macOS / Linux / FreeBSD / Android / iOS
 
 **Topics**：android, asteroidos, cross-platform-gui, felgo, freebsd, go, golang, gui-framework, ios, javascript, linux, macos, qt, raspberry-pi, sailfish-os, ubuntu-touch, webassembly, windows
 
-
-
 ---
 
 ### 47. lancedb/lancedb
@@ -1322,8 +1224,6 @@ Developer-friendly OSS embedded retrieval library for multimodal AI. Search More
 
 
 **Topics**：approximate-nearest-neighbor-search, image-search, nearest-neighbor-search, recommender-system, search-engine, semantic-search, similarity-search, vector-database
-
-
 
 ---
 
@@ -1351,8 +1251,6 @@ Modern embedded framework, using Rust and async.
 
 **Topics**：async, drivers, embedded, executor, hal, rust
 
-
-
 ---
 
 ### 49. unoplatform/uno
@@ -1378,8 +1276,6 @@ Open-source platform for building cross-platform native Mobile, Web, Desktop and
 
 
 **Topics**：android, c-sharp, cross-platform, csharp, dotnet, hacktoberfest, linux, macos, mono, mvvm, roslyn, uno, uno-platform, uwp, wasm, webassembly, windows, winui, xamarin, xaml
-
-
 
 ---
 
@@ -1407,8 +1303,6 @@ Golang framework for robotics, drones, and the Internet of Things (IoT)
 
 **Topics**：arduino, beaglebone, beaglebone-black, bluetooth, bluetooth-le, drone, go, gpio, hardware, i2c, intel-edison, intel-joule, internet-of-things, iot, mqtt, raspberry-pi, robot, robotics, sphero, uav
 
-
-
 ---
 
 ### 51. pikvm/pikvm
@@ -1434,8 +1328,6 @@ Open and inexpensive DIY IP-KVM based on Raspberry Pi
 
 
 **Topics**：atx, hardware, hdmi, ip-kvm, ipkvm, ipmi, kvm, mass-storage-device, pi-kvm, pikvm, raspberry-pi, raspberrypi, vga, video-capture-device, vnc
-
-
 
 ---
 
@@ -1463,8 +1355,6 @@ An open source, embedded, high performance g-code-parser and CNC milling control
 
 **Topics**：-
 
-
-
 ---
 
 ### 53. etcd-io/bbolt
@@ -1490,8 +1380,6 @@ Go 的嵌入式键/值数据库。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1519,8 +1407,6 @@ Your Gateway to Embedded Software Development Excellence :alien:
 
 **Topics**：arduino, arm, avr, build-system, cmsis, debugging, embedded, esp32, esp8266, firmware, ide, iot, libraries, microcontroller, package-manager, platformio, risc-v, rtos, unit-testing, zephyr-rtos
 
-
-
 ---
 
 ### 55. git-bug/git-bug
@@ -1546,8 +1432,6 @@ Distributed, offline-first bug tracker embedded in git
 
 
 **Topics**：bugtracker, decentralized-application, distributed-systems, git, gitdb
-
-
 
 ---
 
@@ -1575,9 +1459,6 @@ A curated list of awesome embedded programming.
 
 **Topics**：ai, autosar, awesome, beaglebone, bootloader, embedded, embedded-ai, embedded-gui, freertos, linux-programming, machine-learning, microcontroller, msp430, operating-systems, raspberry-pi, rtos, stm32, tiva-c-series, tm4c123
 
-**中文Topics**：ai, 奥托萨, 惊人的, 比格尔骨, 引导装载程序, 嵌入式, 嵌入式人工智能, 嵌入式GUI, 自由者, Linux编程, 机器学习, 微控制器, msp430, 操作系统, 树莓派, 实时操作系统, stm32, Tiva-C 系列, tm4c123
-
-
 ---
 
 ### 57. tsparticles/tsparticles
@@ -1603,8 +1484,6 @@ tsParticles - 轻松创建高度可定制的 JavaScript 粒子效果、五彩纸
 
 
 **Topics**：2d, angular, animations, bg, canvas, confetti, fireworks, hacktoberfest, html, javascript, js, npm, particles, react, svelte, ts, tsparticles, typescript, vue, web
-
-
 
 ---
 
@@ -1632,8 +1511,6 @@ The FastLED library for colored LED animation on Arduino.  Please direct questio
 
 **Topics**：-
 
-
-
 ---
 
 ### 59. spacejam/sled
@@ -1659,8 +1536,6 @@ Beta 版嵌入式数据库的香槟
 
 
 **Topics**：b-plus-tree, b-tree, concurrent, crash-testing, database, embedded-kv, formal-methods, fuzzing, high-performance, incredibly-spicy, kv, lock-free, log-structured, orm, persistence, rust, sled, tree
-
-
 
 ---
 
@@ -1688,8 +1563,6 @@ Run frontier LLMs and VLMs with day-0 model support across GPU, NPU, and CPU, wi
 
 **Topics**：gemma3, go, gpt-oss, granite4, llama, llama3, llm, on-device-ai, phi3, qwen3, qwen3vl, sdk, stable-diffusion, vlm
 
-
-
 ---
 
 ### 61. mde/ejs
@@ -1716,8 +1589,6 @@ Embedded JavaScript templates -- http://ejs.co
 
 **Topics**：-
 
-
-
 ---
 
 ### 62. jetlinks/jetlinks-community
@@ -1741,9 +1612,6 @@ JetLinks  基于Java,Spring Boot ,WebFlux,Netty,Vert.x,Reactor等开发, 是一�
 
 
 **Topics**：iot, iot-platform, java, jetlinks, mqtt, netty, r2dbc, reactive-streams, reactor, rule-engine, spring-boot, tcp, webflux, websocket
-
-**中文Topics**：物联网, 物联网平台, java, 捷联航空, mqtt, 网蒂, r2dbc, 反应流, 反应堆, 规则引擎, 弹簧靴, TCP协议, 网络流量, websocket
-
 
 ---
 
@@ -1771,8 +1639,6 @@ The Simplest VPN installer, designed for Raspberry Pi
 
 **Topics**：openvpn, openvpn-installer, pivpn, raspberry-pi, vpn-server, wireguard
 
-
-
 ---
 
 ### 64. hathach/tinyusb
@@ -1798,8 +1664,6 @@ An open source  cross-platform USB stack for embedded system
 
 
 **Topics**：embedded, midi, msc, tinyusb, usb, usb-cdc, usb-devices, usb-drive, usb-hid, usb-host, webusb
-
-
 
 ---
 
@@ -1827,8 +1691,6 @@ An open source  cross-platform USB stack for embedded system
 
 **Topics**：arduino, arduino-library, c-plus-plus, embedded, esp32, esp8266, iot, json
 
-
-
 ---
 
 ### 66. RIOT-OS/RIOT
@@ -1854,8 +1716,6 @@ RIOT - 适用于物联网的友好操作系统
 
 
 **Topics**：c, hacktoberfest, internet, internet-of-things, internetofthings, iot, microcontrollers, os, riot-os, riotos, rtos
-
-
 
 ---
 
@@ -1883,8 +1743,6 @@ Curated list of resources for Embedded and Low-level development in the Rust pro
 
 **Topics**：awesome, awesome-list, embedded, embedded-systems, libraries, rust
 
-
-
 ---
 
 ### 68. BruceDevices/firmware
@@ -1910,8 +1768,6 @@ Predatory ESP32 Firmware
 
 
 **Topics**：bruce, cardputer, embedded-systems, esp32-c5, esp32-s3, flipperzero, hardware, iot, lilygo, m5stack, m5stack-cardputer, m5stack-stickc, nfc, offsec, open-hardware, pcbway, radio, rf
-
-
 
 ---
 
@@ -1939,8 +1795,6 @@ Raspberry Pi 计算机和微控制器的官方文档
 
 **Topics**：asciidoc, documentation, raspberry-pi, raspberry-pi-camera, raspberry-pi-pico
 
-
-
 ---
 
 ### 70. xiaobaiTech/golangFamily
@@ -1964,8 +1818,6 @@ Raspberry Pi 计算机和微控制器的官方文档
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1993,8 +1845,6 @@ A damn-sexy, open source real-time dashboard builder for IOT and other web mashu
 
 **Topics**：-
 
-
-
 ---
 
 ### 72. OpenAtomFoundation/TobudOS
@@ -2018,8 +1868,6 @@ A damn-sexy, open source real-time dashboard builder for IOT and other web mashu
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2047,8 +1895,6 @@ Raspberry Pi & NanoPi R2S/R4S & G-Dock & x86 OpenWrt 编译项目。 （基于 G
 
 **Topics**：g-dock, github-actions, nanopi-r2s, nanopi-r4s, openwrt, raspberry-pi, x86
 
-
-
 ---
 
 ### 74. apache/iotdb
@@ -2074,8 +1920,6 @@ Apache物联网数据库
 
 
 **Topics**：big-data, database, iot, java, nosql, timeseries, tsdb
-
-
 
 ---
 
@@ -2103,8 +1947,6 @@ Android USB host serial driver library for CDC, FTDI, Arduino and other devices.
 
 **Topics**：-
 
-
-
 ---
 
 ### 76. cvxpy/cvxpy
@@ -2130,9 +1972,6 @@ A Python-embedded modeling language for convex optimization problems.
 
 
 **Topics**：convex-optimization, cvxpy, mathematical-optimization, modeling-language, numerical-optimization, optimization, optimization-modeling, python
-
-**中文Topics**：凸优化, cvxpy, 数学优化, 建模语言, 数值优化, 优化, 优化建模, python
-
 
 ---
 
@@ -2160,8 +1999,6 @@ This repository contains pre-compiled binaries of the current Raspberry Pi  kern
 
 **Topics**：-
 
-
-
 ---
 
 ### 78. samyk/poisontap
@@ -2187,8 +2024,6 @@ Exploits locked/password protected computers over USB, drops persistent WebSocke
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2216,8 +2051,6 @@ Barcode scanner library for Android, based on the ZXing decoder
 
 **Topics**：android-library, barcode-scanning, zxing-android
 
-
-
 ---
 
 ### 80. tock/tock
@@ -2243,8 +2076,6 @@ A secure embedded operating system for microcontrollers
 
 
 **Topics**：arm, cortex-m, embedded, iot, kernel, mcu, microcontroller, operating-system, risc-v, rust, secure-operating-system, tock
-
-
 
 ---
 
@@ -2272,8 +2103,6 @@ Arduino 红外遥控库：使用多种协议发送和接收红外信号
 
 **Topics**：arduino, arduino-library, infrared, library, remote
 
-
-
 ---
 
 ### 82. signalwire/freeswitch
@@ -2299,8 +2128,6 @@ FreeSWITCH 是一个软件定义的电信堆栈，可实现从专有电信交换
 
 
 **Topics**：freeswitch, iot, open-source, signalwire, sip, source-code, telephony, voip, webrtc
-
-
 
 ---
 
@@ -2328,8 +2155,6 @@ ESP32-BlueJammer（蓝牙干扰器、BLE 干扰器、WiFi 干扰器、RC 干扰�
 
 **Topics**：bluetooth, bt, coding, cybersecurity, diy, electronics, esp32, flashing, hacker, hacking, jammer, nrf24, programming
 
-
-
 ---
 
 ### 84. Countly/countly-server
@@ -2355,8 +2180,6 @@ Countly 是一个隐私优先、人工智能驱动的分析和参与平台，用
 
 
 **Topics**：ai, analytics, coppa, crash-analytics, customer-engagement, dashboard, data-ownership, data-privacy, digital-analytics, feature-flags, gdpr, hipaa, insights, mobile-analytics, push-notifications, remote-configuration, tracking, user-feedback, user-journeys, web-analytics
-
-
 
 ---
 
@@ -2384,8 +2207,6 @@ Automatic integrate all Xiaomi devices to HomeAssistant via miot-spec, support W
 
 **Topics**：custom-component, hass, home-assistant, home-assistant-integration, homeassistant, iot, miio, miot, miot-spec, smart-home, xiaoai, xiaomi, xiaomi-miot
 
-
-
 ---
 
 ### 86. mcxiaoke/mqtt
@@ -2409,9 +2230,6 @@ MQTT协议3.1.1中文翻译版，IoT，物联网
 
 
 **Topics**：mqtt
-
-**中文Topics**：mqtt
-
 
 ---
 
@@ -2439,8 +2257,6 @@ Open source STM32 MCU programming toolset
 
 **Topics**：arm, board, chip, cortex-m, embedded, gdb, linux, nucleo, nucleo-boards, programmer-boards, stlink, stlinkv2, stm32, toolset
 
-
-
 ---
 
 ### 88. gnea/grbl
@@ -2466,8 +2282,6 @@ An open source, embedded, high performance g-code-parser and CNC milling control
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2495,8 +2309,6 @@ A low-power E-Paper weather display powered by an ESP32 microcontroller. Utilize
 
 **Topics**：display, eink, embedded, epaper, esp32, weather
 
-
-
 ---
 
 ### 90. aidlearning/AidLearning-FrameWork
@@ -2522,8 +2334,6 @@ A low-power E-Paper weather display powered by an ESP32 microcontroller. Utilize
 
 
 **Topics**：aios, aiot, android, android-hacking, android-linux, android-linux-ai, android-opencl, jupyter, linux, linux-android, linux-on-android, macos-on-android, opencl, py2apk, python, python-for-android, terminal, tflite, vscode
-
-
 
 ---
 
@@ -2551,8 +2361,6 @@ Go Open Source, Distributed, Simple and efficient Search Engine; Warning: This i
 
 **Topics**：go, golang, gwk, index, riot, search, search-engine
 
-
-
 ---
 
 ### 92. Bodmer/TFT_eSPI
@@ -2578,8 +2386,6 @@ Arduino 和 PlatformIO IDE 兼容 TFT 库，针对 Raspberry Pi Pico (RP2040)、
 
 
 **Topics**：arduino, arduino-library, esp32, esp8266, raspberry-pico, rp2040, spi, stm32, tft, tft-displays, ttgo
-
-
 
 ---
 
@@ -2607,8 +2413,6 @@ MimiClaw：在 5 美元的芯片上运行 OpenClaw。无操作系统（Linux）�
 
 **Topics**：ai, assistant, clawdbot, edge-ai-agents, memory, openclaw
 
-
-
 ---
 
 ### 94. infinition/Bjorn
@@ -2635,8 +2439,6 @@ Bjorn 是一款功能强大的网络扫描和攻击性安全工具，适用于�
 
 **Topics**：-
 
-
-
 ---
 
 ### 95. zhengnianli/EmbedSummary
@@ -2660,8 +2462,6 @@ Bjorn 是一款功能强大的网络扫描和攻击性安全工具，适用于�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2689,8 +2489,6 @@ MapDB 提供由磁盘存储或堆外内存支持的并发映射、集合和队�
 
 **Topics**：-
 
-
-
 ---
 
 ### 97. omriharel/deej
@@ -2717,8 +2515,6 @@ Set app volumes with real sliders! deej is an Arduino & Go project to let you bu
 
 **Topics**：arduino, audio, diy, gaming, go, golang, volume-control
 
-
-
 ---
 
 ### 98. alibaba/AliOS-Things
@@ -2742,9 +2538,6 @@ Set app volumes with real sliders! deej is an Arduino & Go project to let you bu
 
 
 **Topics**：embedded, haas, haas-python, iot, microcontroller, os, risc-v, rtos
-
-**中文Topics**：嵌入式, 哈斯, 哈斯蟒蛇, 物联网, 微控制器, 操作系统, risc-v, 实时操作系统
-
 
 ---
 
@@ -2772,8 +2565,6 @@ On-device AI across mobile, embedded and edge for PyTorch
 
 **Topics**：deep-learning, embedded, gpu, machine-learning, mobile, neural-network, tensor
 
-
-
 ---
 
 ### 100. alphaSeclab/awesome-reverse-engineering
@@ -2799,8 +2590,6 @@ Reverse Engineering Resources About All Platforms(Windows/Linux/macOS/Android/iO
 
 
 **Topics**：android-security, angr, apk-analysis, binaryninja, binnavi, cuckoo, dynamorio, frida, gdb, ghidra, ida-plugin, idapro, idapython, intelpt, radare2, reverse-engineering, windbg, x64dbg
-
-
 
 ---
 

@@ -1,7 +1,7 @@
 # 💻 Kotlin 热门项目 - 第 2 页
 
 > 使用 Kotlin 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **191** 个项目
 （第 2/2 页）
@@ -33,8 +33,6 @@ A Collection on all Jetpack compose UI elements, Layouts, Widgets and Demo scree
 
 **Topics**：android, android-ui, compose, declarative-ui, jetpack, jetpack-compose, jetpackcompose, kotlin, kotlin-android
 
-
-
 ---
 
 ### 102. d4rken-org/sdmaid-se
@@ -60,8 +58,6 @@ SD Maid 2/SE是Android最彻底的清理工具。
 
 
 **Topics**：android, cleaner, cleaner-app, filemanager, sdmaid, system-cleaner
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Tivi 是一款电视节目跟踪 Android 应用程序，可连接到 trakt.tv
 
 **Topics**：android-application, jetpack-compose, kotlin, kotlin-coroutines, kotlin-multiplatform-mobile, trakt
 
-
-
 ---
 
 ### 104. androidx/androidx
@@ -116,8 +110,6 @@ androidx 命名空间下的 Android Jetpack 扩展库的开发环境。与 AOSP 
 
 
 **Topics**：android, jetpack, library
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Kotlin/Native 基础设施
 
 **Topics**：c, compiler, kotlin, llvm, objective-c
 
-
-
 ---
 
 ### 106. ReactiveX/RxKotlin
@@ -172,8 +162,6 @@ Kotlin 的 RxJava 绑定
 
 
 **Topics**：kotlin, rxjava
-
-
 
 ---
 
@@ -201,8 +189,6 @@ An Android RSS reader presented in Material You style.
 
 **Topics**：android, compose, f-droid, kotlin, material-design, material-design-3, material-ui, material-you, rss-reader
 
-
-
 ---
 
 ### 108. sqldelight/sqldelight
@@ -228,8 +214,6 @@ SQLDelight - 从 SQL 生成类型安全的 Kotlin API
 
 
 **Topics**：kotlin-multiplatform, sql, sqldelight
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Aprende a PROGRAMAR aplicaciones ANDROID en KOTLIN sin conocimientos previos
 
 **Topics**：android, curso, curso-android, kotlin, kotlin-android
 
-
-
 ---
 
 ### 110. CeuiLiSA/Pixiv-Shaft
@@ -282,9 +264,6 @@ Pixiv第三方Android客户端
 
 
 **Topics**：android-app, google-play, material-ui, pixiv
-
-**中文Topics**：android 应用程序, 谷歌播放, 材料用户界面, pixiv
-
 
 ---
 
@@ -312,8 +291,6 @@ An app to view libraries used in apps in your device.
 
 **Topics**：android, f-droid, fdroid, kotlin
 
-
-
 ---
 
 ### 112. ktlint/ktlint
@@ -339,8 +316,6 @@ An anti-bikeshedding Kotlin linter with built-in formatter
 
 
 **Topics**：kotlin, lint, linter
-
-
 
 ---
 
@@ -368,8 +343,6 @@ Lightweight vault and password manager for Android, KeePassDX allows editing enc
 
 **Topics**：android, android-application, fingerprint, keepass, keepass-dx, keepassdx, material, material-design, password-manager, vault
 
-
-
 ---
 
 ### 114. firebase/FirebaseUI-Android
@@ -395,8 +368,6 @@ Optimized UI components for Firebase
 
 
 **Topics**：android, firebase, ui
-
-
 
 ---
 
@@ -424,8 +395,6 @@ Clutterfree F-Droid client
 
 **Topics**：android, android-application, fdroid, kotlin, kotlin-android, kotlin-flow
 
-
-
 ---
 
 ### 116. arrow-kt/arrow
@@ -451,8 +420,6 @@ The perfect companion for your Kotlin journey - Inspired by functional, data-ori
 
 
 **Topics**：arrow, continuations, coroutines, delimited-continuations, for-comprehension, fp-types, functional-data-structure, functional-programming, hacktoberfest, kotlin, kotlin-dsl, kotlin-libraries, kotlin-library, monads, optics, polymorphism, typeclasses, typed-lambda-calculus
-
-
 
 ---
 
@@ -480,8 +447,6 @@ DataBackup for Android 7.0+
 
 **Topics**：android, backup, compose, root, zstd
 
-
-
 ---
 
 ### 118. SukiSU-Ultra/SukiSU-Ultra
@@ -507,8 +472,6 @@ Kernel-based Android Root Solution & KPM
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -536,8 +499,6 @@ The universal proxy toolchain for Android
 
 **Topics**：android, anti-censorship
 
-
-
 ---
 
 ### 120. sourcerer-io/sourcerer-app
@@ -563,8 +524,6 @@ The universal proxy toolchain for Android
 
 
 **Topics**：analytics, curriculum-vitae, cv, data-visualization, engineer, engineering, freelance, freelancer, git, kotlin, portfolio, portfolio-page, professional-growth, profile, programmer, resume, skills, skills-assessment, social-networks, sourcerer
-
-
 
 ---
 
@@ -592,8 +551,6 @@ Android 版 Kickstarter。随时随地将新创意带入生活。
 
 **Topics**：android, android-development, frp, functional-programming, functional-reactive-programming, kotlin-android, rxjava
 
-
-
 ---
 
 ### 122. dbacinski/Design-Patterns-In-Kotlin
@@ -619,8 +576,6 @@ Design Patterns implemented in Kotlin
 
 
 **Topics**：design, design-patterns, kotlin, kotlin-android
-
-
 
 ---
 
@@ -648,8 +603,6 @@ Multiple samples showing the best practices in the user interface on Android.
 
 **Topics**：-
 
-
-
 ---
 
 ### 124. Kotlin/kotlinx.serialization
@@ -675,8 +628,6 @@ Kotlin 多平台/多格式序列化
 
 
 **Topics**：cbor, json, kotlin, protobuf, serialization
-
-
 
 ---
 
@@ -704,8 +655,6 @@ Media server for comics/mangas/BDs/magazines/eBooks with API, OPDS, Kobo Sync an
 
 **Topics**：api, comics, ddd, docker, domain-driven-design, kobo, koreader-sync, kotlin, manga, opds, opds-feed, spring-boot
 
-
-
 ---
 
 ### 126. drakeet/MultiType
@@ -731,8 +680,6 @@ Android RecyclerView 灵活多种类型。
 
 
 **Topics**：android-library, multitype, one-to-many, one2many, recyclerview, recyclerview-multi-type
-
-
 
 ---
 
@@ -760,8 +707,6 @@ Mavericks: Android on Autopilot
 
 **Topics**：-
 
-
-
 ---
 
 ### 128. Mygod/VPNHotspot
@@ -787,8 +732,6 @@ Share your VPN connection over hotspot or repeater! (root required)
 
 
 **Topics**：android, hotspot, tethering, vpn, wifi-direct
-
-
 
 ---
 
@@ -816,8 +759,6 @@ bluetooth mesh chat, IRC vibes
 
 **Topics**：-
 
-
-
 ---
 
 ### 130. android/topeka
@@ -843,8 +784,6 @@ A fun to play quiz that showcases material design on Android
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -872,8 +811,6 @@ A Material 3 YouTube Music client for Android
 
 **Topics**：android, innertube, material-design, materialyou, music, music-player, youtube, youtube-music
 
-
-
 ---
 
 ### 132. duckduckgo/Android
@@ -899,8 +836,6 @@ DuckDuckGo Android 应用程序
 
 
 **Topics**：android, duckduckgo, duckduckgo-android, hacktoberfest, translations
-
-
 
 ---
 
@@ -928,8 +863,6 @@ Best Material You Design music player for Android
 
 **Topics**：android, android-music-player, gssoc22, hacktoberfest, koin-android, material-design, material-you, music, music-player, mvvm-architecture
 
-
-
 ---
 
 ### 134. Tapadoo/Alerter
@@ -955,8 +888,6 @@ Android 警报库
 
 
 **Topics**：alerting, android, android-app, android-development, android-library, android-ui, app, customisation, google, java, material-design, material-ui, ui
-
-
 
 ---
 
@@ -984,8 +915,6 @@ A highly customizable calendar view and compose library for Android and Kotlin M
 
 **Topics**：android, calendar, calendar-library, calendarview, compose, compose-calendar, compose-calendar-library, compose-multiplatform, date, date-range, date-range-picker, datepicker, heatmap-calendar, kmp, kmp-library, kotlin, kotlin-multiplatform, month-calendar, week-calendar, year-calendar
 
-
-
 ---
 
 ### 136. mockk/mockk
@@ -1011,8 +940,6 @@ Kotlin 的模拟库
 
 
 **Topics**：argument-matchers, chain-calls, hacktoberfest, kotlin, matcher, mock, mocking-framework, tdd, testing, verification
-
-
 
 ---
 
@@ -1040,8 +967,6 @@ Disable / Hide / Suspend / Uninstall Android apps without root.
 
 **Topics**：android, android-application, debloat, non-root, privacy, root, shizuku
 
-
-
 ---
 
 ### 138. romanvht/ByeByeDPI
@@ -1067,8 +992,6 @@ Disable / Hide / Suspend / Uninstall Android apps without root.
 
 
 **Topics**：android, byedpi
-
-
 
 ---
 
@@ -1096,8 +1019,6 @@ Bringing Astrid Tasks back from the dead
 
 **Topics**：android, productivity
 
-
-
 ---
 
 ### 140. muzei/muzei
@@ -1123,8 +1044,6 @@ Android 版 Muzei 动态壁纸
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1152,8 +1071,6 @@ Android 库可在 Android 应用程序中快速开发有吸引力且富有洞察
 
 **Topics**：android, android-library, charts, java, williamchart
 
-
-
 ---
 
 ### 142. mikepenz/Android-Iconics
@@ -1179,8 +1096,6 @@ Android-Iconics - 在应用程序中使用任何图标字体或矢量 (.svg) 作
 
 
 **Topics**：android, android-compose, android-development, android-icon, android-library, compose, fontawesome, foundation-icons, google-material, google-material-icons, icon-font, java, material, material-components, material-design, material-icons, material-ui, meteocons, mikepenz, weather-icons
-
-
 
 ---
 
@@ -1208,8 +1123,6 @@ This is a movies sample app in Kotlin, which is part of a serie of blog posts I 
 
 **Topics**：android, android-cleanarchitecture-kotlin, android-development, architectural, architectural-patterns, clean-architecture, functional-programming, kotlin, kotlin-android, lessons-learned, mobile-development
 
-
-
 ---
 
 ### 144. moezbhatti/qksms
@@ -1235,8 +1148,6 @@ Android 上最漂亮的短信使者
 
 
 **Topics**：android, dagger2, kotlin, material-design, messaging, mvi, mvvm, qksms, rxjava2, sms
-
-
 
 ---
 
@@ -1264,8 +1175,6 @@ An Xposed module to intercept applist detections
 
 **Topics**：android, xposed
 
-
-
 ---
 
 ### 146. burhanrashid52/PhotoEditor
@@ -1291,8 +1200,6 @@ A Photo Editor library with simple, easy support for image editing using paints,
 
 
 **Topics**：android, canvas, emoji, facebook, filters, image-processing, instagram, paint, photo-editor, stickers, stories, text-editor
-
-
 
 ---
 
@@ -1320,8 +1227,6 @@ A Photo Editor library with simple, easy support for image editing using paints,
 
 **Topics**：android, bytecode-manipulation, gradle-plugin, optimizer, static-analysis
 
-
-
 ---
 
 ### 148. fcitx5-android/fcitx5-android
@@ -1347,8 +1252,6 @@ Fcitx5输入法框架和引擎移植到Android
 
 
 **Topics**：android, android-ime, android-keyboard, fcitx, fcitx5, ime, input-method, keyboard
-
-
 
 ---
 
@@ -1376,8 +1279,6 @@ Java / JavaFX / Kotlin 游戏库（引擎）
 
 **Topics**：2d, 2d-framework, 2d-game-engine, 2d-game-framework, 3d, 3d-game-engine, android, framework, fxgl, game, game-development, game-engine, gamedev, ios, java, javafx, jvm, kotlin, mobile, web
 
-
-
 ---
 
 ### 150. dovecoteescapee/ByeDPIAndroid
@@ -1403,8 +1304,6 @@ Android 上绕过审查的应用程序
 
 
 **Topics**：anticensorship, censorship-circumvention, deep-packet-inspection, dpi
-
-
 
 ---
 
@@ -1432,8 +1331,6 @@ Android application to analyze Wi-Fi signals.
 
 **Topics**：android, gplv3, wifi-analyzer, wifi-network
 
-
-
 ---
 
 ### 152. MorpheApp/morphe-manager
@@ -1459,8 +1356,6 @@ Morphe app patcher for Android
 
 
 **Topics**：android, apk, app, morphe, patcher, patches, youtube
-
-
 
 ---
 
@@ -1488,8 +1383,6 @@ React Native 的异步、持久、键值存储系统。
 
 **Topics**：-
 
-
-
 ---
 
 ### 154. kotest/kotest
@@ -1515,8 +1408,6 @@ Powerful, elegant and flexible test framework for Kotlin with assertions, proper
 
 
 **Topics**：assertions, kotlin, kotlin-js, kotlin-multiplatform, matchers, multiplatform, property-testing, test, testing, testing-tools
-
-
 
 ---
 
@@ -1544,8 +1435,6 @@ A blazing fast, powerful, and very simple ORM android database library that writ
 
 **Topics**：-
 
-
-
 ---
 
 ### 156. OuterTune/OuterTune
@@ -1571,8 +1460,6 @@ A Material 3 Music Player for Android with local file & YouTube Music support. F
 
 
 **Topics**：android, jetpack-compose, material-ui, music-player
-
-
 
 ---
 
@@ -1600,8 +1487,6 @@ A Material 3 Music Player for Android with local file & YouTube Music support. F
 
 **Topics**：android, android-app, compose, compose-ui, f-droid, fdroid, filemanager, graphql, jetpack-compose, ktor, learning, material-you, music-player, note-taking, privacy-protection, productivity, rss, rss-reader, screen-mirroring, web
 
-
-
 ---
 
 ### 158. rikkahub/rikkahub
@@ -1627,8 +1512,6 @@ RikkaHub是一款支持多个LLM提供商的Android应用程序。
 
 
 **Topics**：android, app, chatbot-ui, chatbox, chatgpt, deepseek, gemini, jetpack-compose, llm-ui, mcp, openrouter, web-ui
-
-
 
 ---
 
@@ -1656,8 +1539,6 @@ Android/Operit上最强大的AI代理和AI聊天软件是一款Android上能力�
 
 **Topics**：agent, ai, android, compose, kotlin, llama, llm, mnn, terminal
 
-
-
 ---
 
 ### 160. hxh19950701/WebViewTvLive
@@ -1681,9 +1562,6 @@ Android/Operit上最强大的AI代理和AI聊天软件是一款Android上能力�
 
 
 **Topics**：android, javascript, kotlin, tv
-
-**中文Topics**：安卓, javascript, kotlin, 电视
-
 
 ---
 
@@ -1711,8 +1589,6 @@ SMS Gateway for Android™ 应用程序可以通过 API 发送和接收 SMS 消�
 
 **Topics**：android, api, encryption, gateway, httpsms, sim, simcard, sms, sms-gateway, smsgate, textbee, ttl
 
-
-
 ---
 
 ### 162. lizongying/my-tv-0
@@ -1736,9 +1612,6 @@ SMS Gateway for Android™ 应用程序可以通过 API 发送和接收 SMS 消�
 
 
 **Topics**：iptv, my-tv, mytv, tv, tvbox
-
-**中文Topics**：网络电视, 我的电视, 我的电视台, 电视, 电视盒
-
 
 ---
 
@@ -1766,8 +1639,6 @@ Android TV Client for Jellyfin
 
 **Topics**：android, android-tv, java, jellyfin, kotlin
 
-
-
 ---
 
 ### 164. celzero/rethink-app
@@ -1793,8 +1664,6 @@ DNS over HTTPS / DNS over Tor / DNSCrypt 客户端、WireGuard 代理、防火�
 
 
 **Topics**：android, android-app, android-application, android-firewall, anti-censorship, anti-surveillance, censorship-circumvention, censorship-resistance, dns, dns-over-https, dnscrypt, firewall, internet-freedom, open-source, privacy-enhancing-technologies, wireguard
-
-
 
 ---
 
@@ -1822,8 +1691,6 @@ More Expressive InstallerX !
 
 **Topics**：android, apk, apks, dhizuku, installer, md3, miuix, root, shizuku
 
-
-
 ---
 
 ### 166. simondankelmann/Bluetooth-LE-Spam
@@ -1847,8 +1714,6 @@ More Expressive InstallerX !
 
 
 **Topics**：android, bluetooth-low-energy, f-droid, fdroid
-
-
 
 ---
 
@@ -1876,8 +1741,6 @@ privacy-first Android music player built with Material 3 Expressive. Play offlin
 
 **Topics**：-
 
-
-
 ---
 
 ### 168. ReVanced/revanced-patches-template
@@ -1903,8 +1766,6 @@ privacy-first Android music player built with Material 3 Expressive. Play offlin
 
 
 **Topics**：android, dalvik, kotlin, patches, revanced, reverse-engineering
-
-
 
 ---
 
@@ -1932,8 +1793,6 @@ gRPC and protocol buffers for Android, Kotlin, Swift and Java.
 
 **Topics**：-
 
-
-
 ---
 
 ### 170. kittinunf/fuel
@@ -1959,8 +1818,6 @@ The easiest HTTP networking library for Kotlin/Android
 
 
 **Topics**：android, http-client, kotlin, networking, rest, rxjava
-
-
 
 ---
 
@@ -1988,8 +1845,6 @@ IntelliJ 平台的 Rust 插件
 
 **Topics**：clion, hacktoberfest, intellij, rust
 
-
-
 ---
 
 ### 172. phodal/auto-dev
@@ -2015,8 +1870,6 @@ IntelliJ 平台的 Rust 插件
 
 
 **Topics**：aigc, genai, genaistack, ide, intellij
-
-
 
 ---
 
@@ -2044,8 +1897,6 @@ Easy to use OpenStreetMap editor for Android
 
 **Topics**：android, editor, mapping, openstreetmap, osm, survey
 
-
-
 ---
 
 ### 174. ChuckerTeam/chucker
@@ -2071,8 +1922,6 @@ Easy to use OpenStreetMap editor for Android
 
 
 **Topics**：android, android-library, android-sdk, hacktoberfest, http-requests, interceptor, kotlin, kotlin-library, library, network-analysis, network-monitoring, okhttp, okhttp-client, okhttp-interceptor, okhttp3, okhttp3-integration, okhttp3-util, okhttpclient, okhttputils, proxy
-
-
 
 ---
 
@@ -2100,8 +1949,6 @@ A search-focused Android launcher
 
 **Topics**：android, jetpack-compose, kotlin, launcher
 
-
-
 ---
 
 ### 176. samolego/Canta
@@ -2127,8 +1974,6 @@ Uninstall any Android app without root (with power of Shizuku). Debloat your dev
 
 
 **Topics**：android, app-manager, debloater, no-root, shizuku
-
-
 
 ---
 
@@ -2156,8 +2001,6 @@ AboutLibraries 自动收集任何 gradle 项目（Kotlin MultiPlatform）的所�
 
 **Topics**：aboutlibraries, android, android-development, android-library, android-ui, cmp, compose, compose-multiplatform, fragments, kmp, kmp-library, kotlin, kotlin-multiplatform, kotlin-multiplatform-library, libraries, mikepenz, multiplatform, wasm
 
-
-
 ---
 
 ### 178. Aliucord/Aliucord
@@ -2183,8 +2026,6 @@ Discord Android 应用程序的模组
 
 
 **Topics**：android, discord, java, kotlin
-
-
 
 ---
 
@@ -2212,8 +2053,6 @@ Discord Android 应用程序的模组
 
 **Topics**：android, chinese, ime, jni, opencc, rime
 
-
-
 ---
 
 ### 180. airbnb/DeepLinkDispatch
@@ -2239,8 +2078,6 @@ A simple, annotation-based library for making deep link handling better on Andro
 
 
 **Topics**：android, annotation-processor, deep-links
-
-
 
 ---
 
@@ -2268,8 +2105,6 @@ A simple, annotation-based library for making deep link handling better on Andro
 
 **Topics**：android-studio, clojure, fleet, intellij, intellij-plugin, java, kotlin, rainbow, rainbow-brackets, rainbow-parentheses, rainbowify, scala
 
-
-
 ---
 
 ### 182. jing332/tts-server-android
@@ -2293,9 +2128,6 @@ A simple, annotation-based library for making deep link handling better on Andro
 
 
 **Topics**：android, compose-ui, golang, jetpack-compose, kotlin, legado, microsoft, tts
-
-**中文Topics**：安卓, 撰写用户界面, 戈兰, Jetpack 组合, kotlin, 遗产, 微软, 语音合成
-
 
 ---
 
@@ -2323,8 +2155,6 @@ An F-Droid client with modern UI and an arsenal of extra features.
 
 **Topics**：android, f-droid, foss, hacktoberfest
 
-
-
 ---
 
 ### 184. JetBrains/koog
@@ -2350,8 +2180,6 @@ Koog 是一个 JVM（Java 和 Kotlin）框架，用于跨所有平台构建可�
 
 
 **Topics**：agentframework, agentic-ai, agents, ai, ai-agents-framework, aiagentframework, android-ai, anthropic, genai, generative-ai, java, jvm, kotlin, ktor, llm, mcp, multi-agent-systems, ollama, openai, spring
-
-
 
 ---
 
@@ -2379,8 +2207,6 @@ Koog 是一个 JVM（Java 和 Kotlin）框架，用于跨所有平台构建可�
 
 **Topics**：-
 
-
-
 ---
 
 ### 186. Triple-T/gradle-play-publisher
@@ -2406,8 +2232,6 @@ GPP 是 Android 的非官方发布自动化 Gradle 插件。它可以执行任�
 
 
 **Topics**：android, android-development, apps, automation, deployment, gpp, gradle-play-publisher, gradle-plugin, mobile, play-store, publishing
-
-
 
 ---
 
@@ -2435,8 +2259,6 @@ EhViewer 使用 Material Design 3 等进行了大修，源自 https://github.com
 
 **Topics**：android, app, e-hentai, ehviewer, jetpack-compose, kotlin, material-design
 
-
-
 ---
 
 ### 188. misaka10032w/Han1meViewer
@@ -2460,8 +2282,6 @@ hanime1的三方客户端，提高了一些播放体验
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2489,8 +2309,6 @@ Visualize your year in travel using your Google Location History (Timeline) data
 
 **Topics**：-
 
-
-
 ---
 
 ### 190. pengchujin/aerial-tv
@@ -2515,8 +2333,6 @@ Visualize your year in travel using your Google Location History (Timeline) data
 
 **Topics**：-
 
-
-
 ---
 
 ### 191. wangzan101/Mika
@@ -2540,9 +2356,6 @@ An on-device AI agent for Android that operates apps and the web to get things d
 
 
 **Topics**：accessibility, ai-agent, android, automation, jetpack-compose, kotlin, llm, mobile-agent
-
-**中文Topics**：accessibility, ai-agent, android, automation, jetpack-compose, kotlin, llm, mobile-agent
-
 
 ---
 

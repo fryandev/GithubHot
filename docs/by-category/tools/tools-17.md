@@ -1,7 +1,7 @@
 # 工具 - 第 17 页
 
 > 工具 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2143** 个项目
 （第 17/22 页）
@@ -33,8 +33,6 @@ Bit 是一个现代的 Git CLI
 
 **Topics**：autocomplete, bit, cli, git, golang, hacktoberfest, hacktoberfest2021, interactive, prompt
 
-
-
 ---
 
 ### 1602. nghttp2/nghttp2
@@ -60,8 +58,6 @@ nghttp2 - HTTP/2 C 库和工具
 
 
 **Topics**：c, cpp20, http2, http3, quic
-
-
 
 ---
 
@@ -89,8 +85,6 @@ nghttp2 - HTTP/2 C 库和工具
 
 **Topics**：electron, kugou, linux, macos, moekoe, music, vue3, windows
 
-
-
 ---
 
 ### 1604. prettier/eslint-config-prettier
@@ -116,8 +110,6 @@ Turns off all rules that are unnecessary or might conflict with Prettier.
 
 
 **Topics**：eslint, eslint-config, prettier, react
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Command-line productivity booster, offers quick access to files and directories,
 
 **Topics**：-
 
-
-
 ---
 
 ### 1606. executeautomation/mcp-playwright
@@ -172,8 +162,6 @@ Playwright Model Context Protocol Server - 在 Claude Desktop、Cline、Cursor I
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -201,8 +189,6 @@ A Model Context Protocol (MCP) server and CLI that provides tools for agent use 
 
 **Topics**：mcp, mcp-server, model-context-protocol, model-context-protocol-servers, tag-production, xcode, xcodebuild
 
-
-
 ---
 
 ### 1608. ashishpatel26/Tools-to-Design-or-Visualize-Architecture-of-Neural-Network
@@ -228,8 +214,6 @@ Tools to Design or Visualize Architecture of Neural Network
 
 
 **Topics**：alexnet, cnn, deeplearning, keras, machinelearning, resnet, resnet-50, semantic-segmentation, tensorflow, tensorflow2, tools, visu, visualization-neural-network, visualize, visualize-data, visualize-networks
-
-
 
 ---
 
@@ -257,8 +241,6 @@ A suite of tools to develop RAG, semantic search, and other AI applications more
 
 **Topics**：ai, llm, postgresql, rag
 
-
-
 ---
 
 ### 1610. ankitpokhrel/jira-cli
@@ -284,8 +266,6 @@ A suite of tools to develop RAG, semantic search, and other AI applications more
 
 
 **Topics**：atlassian, cli, cli-app, command-line, command-line-tool, console, go, golang, golang-cli, jira, jira-cli, made-in-nepal, productivity, productivity-tools, terminal, terminal-app, tui
-
-
 
 ---
 
@@ -313,8 +293,6 @@ A light-weight, customizable lightbox plugin for jQuery
 
 **Topics**：-
 
-
-
 ---
 
 ### 1612. orestbida/cookieconsent
@@ -340,8 +318,6 @@ A light-weight, customizable lightbox plugin for jQuery
 
 
 **Topics**：cookie-consent, cookie-policy, cookie-settings, cookieconsent, gdpr, javascript-plugin
-
-
 
 ---
 
@@ -369,8 +345,6 @@ Fawkes，针对面部识别系统的隐私保护工具。更多信息请访问 h
 
 **Topics**：adversarial-machine-learning, face-recognition, privacy-enhancing-technologies, privacy-protection
 
-
-
 ---
 
 ### 1614. unlayer/react-email-editor
@@ -396,8 +370,6 @@ React.js 的拖放电子邮件编辑器组件
 
 
 **Topics**：builder, drag-and-drop, email, email-builder, email-editor, email-marketing, email-template, html-email, html-emails, react-component, template
-
-
 
 ---
 
@@ -425,8 +397,6 @@ Parse Redis dump.rdb files, Analyze Memory, and Export Data to JSON
 
 **Topics**：-
 
-
-
 ---
 
 ### 1616. prettier/prettier-vscode
@@ -452,8 +422,6 @@ Prettier 的 Visual Studio Code 扩展
 
 
 **Topics**：formatter, typescript, visual-studio-code, visual-studio-code-extension
-
-
 
 ---
 
@@ -481,8 +449,6 @@ CSS 工作组编辑草稿
 
 **Topics**：css
 
-
-
 ---
 
 ### 1618. greatsuspender/thegreatsuspender
@@ -508,8 +474,6 @@ A chrome extension for suspending all tabs to free up memory
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -537,8 +501,6 @@ A chrome extension for suspending all tabs to free up memory
 
 **Topics**：cli, cli-app, cli-application, cli-command, cli-tool, cli-utilities, cli-utility, command-line, node, nodejs
 
-
-
 ---
 
 ### 1620. you-dont-need/You-Dont-Need-GUI
@@ -564,8 +526,6 @@ Stop relying on GUI; CLI **ROCKS**
 
 
 **Topics**：cli, command, command-line, command-line-tool, commandline, commands, gui, hacktoberfest, linux, lists, mac, macos, resources
-
-
 
 ---
 
@@ -593,8 +553,6 @@ Blockbench - 低多边形 3D 模型编辑器
 
 **Topics**：3d, blockbench, electron, hytale, low-poly, minecraft, pixel-art
 
-
-
 ---
 
 ### 1622. petervanderdoes/gitflow-avh
@@ -620,8 +578,6 @@ AVH 版本的 git 扩展为 Vincent Driessen 的分支模型提供高级存储�
 
 
 **Topics**：git, git-flow, shell, workflow
-
-
 
 ---
 
@@ -649,8 +605,6 @@ Jellyfin 桌面客户端
 
 **Topics**：jellyfin, jellyfin-client
 
-
-
 ---
 
 ### 1624. justinfrankel/licecap
@@ -676,8 +630,6 @@ LICEcap simple animated screen capture tool for Windows and OS X
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -705,8 +657,6 @@ Adds file type icons to Vim plugins such as: NERDTree, vim-airline, CtrlP, unite
 
 **Topics**：eye-candy, filetype, glyph-icons, hacktoberfest, icons, nerd-fonts, nerdtree, powerline, statusline, theme, vim, vim-airline, vim-plugins, vim-scripts, viml, visualisation, visualization
 
-
-
 ---
 
 ### 1626. mysticatea/npm-run-all
@@ -732,8 +682,6 @@ A CLI tool to run multiple npm-scripts in parallel or sequential.
 
 
 **Topics**：cli, cli-command, cli-commands, javascript, multi-platform, npm, npm-module, npm-package, npm-scripts, parallel, series
-
-
 
 ---
 
@@ -761,8 +709,6 @@ A curated list of awesome Monorepo tools, software and architectures.
 
 **Topics**：awesome, awesome-list, monorepo
 
-
-
 ---
 
 ### 1628. dlt-hub/dlt
@@ -788,8 +734,6 @@ data load tool (dlt) is an open source Python library that makes data loading ea
 
 
 **Topics**：data, data-engineering, data-lake, data-loading, data-warehouse, elt, extract, load, python, transform
-
-
 
 ---
 
@@ -817,8 +761,6 @@ A full open source 3D graphics editor in the browser, with scene editor, coding 
 
 **Topics**：3d, editor, graph-editor, rendering, scene-graph, shaders, webapp, webgl, webtool
 
-
-
 ---
 
 ### 1630. kelvins/awesome-mlops
@@ -844,8 +786,6 @@ A full open source 3D graphics editor in the browser, with scene editor, coding 
 
 
 **Topics**：ai, awesome, data-science, machine-learning, machine-learning-engineering, ml, mle, mlops
-
-
 
 ---
 
@@ -873,8 +813,6 @@ Reverse Engineering Resources About All Platforms(Windows/Linux/macOS/Android/iO
 
 **Topics**：android-security, angr, apk-analysis, binaryninja, binnavi, cuckoo, dynamorio, frida, gdb, ghidra, ida-plugin, idapro, idapython, intelpt, radare2, reverse-engineering, windbg, x64dbg
 
-
-
 ---
 
 ### 1632. windtf/wireproxy
@@ -900,8 +838,6 @@ Wireguard 客户端将自身暴露为socks5 代理
 
 
 **Topics**：golang, network, proxy, socks5, socks5-proxy, vpn, wireguard, wireguard-tunnel
-
-
 
 ---
 
@@ -929,8 +865,6 @@ Backlog.md - 用于管理 git 生态系统中人类和 AI 代理之间的项目�
 
 **Topics**：agent, agentic-ai, management, markdown, project, task-manager, tasks
 
-
-
 ---
 
 ### 1634. gilbertchen/duplicacy
@@ -956,8 +890,6 @@ A new generation cloud backup tool
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -985,8 +917,6 @@ RSS 相关内容的列表：工具、服务、社区和教程等。
 
 **Topics**：all-in-one, apps, atom-feed, atomfeed, community, curation, feed43, json-feed, jsonfeed, list, really-simple-sydication, rich-site-summary, rss, rss-aggregator, rss-feed, rss-reader, rssfeed, stuffs, telegram, telegram-channel
 
-
-
 ---
 
 ### 1636. shareAI-lab/Kode-CLI
@@ -1012,8 +942,6 @@ Kode CLI — 为后人类工作流程而设计。每项人类和计算机任务�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1041,8 +969,6 @@ Clinic.js 诊断您的 Node.js 性能问题
 
 **Topics**：nodejs
 
-
-
 ---
 
 ### 1638. haugene/docker-transmission-openvpn
@@ -1068,8 +994,6 @@ Docker 容器通过 OpenVPN 隧道运行带有 WebUI 的 Transmission torrent �
 
 
 **Topics**：docker, openvpn, torrent, transmission
-
-
 
 ---
 
@@ -1097,8 +1021,6 @@ A Soundcloud client built with React / Redux
 
 **Topics**：music, react, redux, soundcloud
 
-
-
 ---
 
 ### 1640. Creators-of-Create/Create
@@ -1124,8 +1046,6 @@ A Soundcloud client built with React / Redux
 
 
 **Topics**：hacktoberfest, minecraft, neoforge
-
-
 
 ---
 
@@ -1153,8 +1073,6 @@ Official s3cmd repo -- Command line tool for managing S3 compatible storage serv
 
 **Topics**：backup, cli, hacktoberfest, python, s3, s3cmd, storage-service
 
-
-
 ---
 
 ### 1642. sferik/x-cli
@@ -1180,8 +1098,6 @@ Twitter 的命令行强大工具。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1209,8 +1125,6 @@ Qodo-Cover：一款人工智能驱动的工具，用于自动测试生成和代�
 
 **Topics**：agents, ai, test-automation, testing
 
-
-
 ---
 
 ### 1644. tools/godep
@@ -1236,8 +1150,6 @@ go的依赖工具
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1265,8 +1177,6 @@ View disk space usage and delete unwanted data, fast.
 
 **Topics**：cleaner, disk, efficient, fast, space-use, terminal-based
 
-
-
 ---
 
 ### 1646. firebase/firebase-tools
@@ -1292,8 +1202,6 @@ Firebase 命令行工具
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1321,8 +1229,6 @@ AI 原生设计编辑器。开源 Figma 替代品。
 
 **Topics**：ai, collaboration, design-editor, figma-alternative, open-source, skia, tauri, vue, webgpu
 
-
-
 ---
 
 ### 1648. confluentinc/confluent-kafka-go
@@ -1348,8 +1254,6 @@ Confluence 的 Apache Kafka Golang 客户端
 
 
 **Topics**：confluent, consumer, golang, golang-bindings, golang-library, kafka-client, librdkafka, producer
-
-
 
 ---
 
@@ -1377,8 +1281,6 @@ Web API 工具包。 🛠
 
 **Topics**：api, python, rest
 
-
-
 ---
 
 ### 1650. landing-ai/vision-agent
@@ -1404,8 +1306,6 @@ This tool has been deprecated. Use Agentic Document Extraction instead.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1433,8 +1333,6 @@ proxmox ve 工具脚本（debian9+ 可以使用）。包括电子邮件、samba�
 
 **Topics**：proxmox, proxmox-ve, samba, zfs
 
-
-
 ---
 
 ### 1652. kwsch/PKHeX
@@ -1460,8 +1358,6 @@ Pokémon Save File Editor
 
 
 **Topics**：class-library, converter, csharp, database, nintendo-hacking, pkhex, pokemon, save-editor, validator, winforms
-
-
 
 ---
 
@@ -1489,8 +1385,6 @@ easy-rsa - 基于简单 shell 的 CA 实用程序
 
 **Topics**：-
 
-
-
 ---
 
 ### 1654. hickory-dns/hickory-dns
@@ -1516,8 +1410,6 @@ A Rust based DNS client, server, and resolver
 
 
 **Topics**：dns, dns-client, dns-server, dnssec, dynamic-dns, hickory-dns, rust, rust-lang, trust-dns
-
-
 
 ---
 
@@ -1545,8 +1437,6 @@ Collection of utility types, complementing TypeScript built-in mapped types and 
 
 **Topics**：mapped-types, static-typing, typescript, utilities, utility-types
 
-
-
 ---
 
 ### 1656. manojVivek/medium-unlimited
@@ -1572,8 +1462,6 @@ A browser extension to read medium.com articles for free without membership.
 
 
 **Topics**：chrome-extension, firefox-addon, javascript, medium
-
-
 
 ---
 
@@ -1601,8 +1489,6 @@ A remote debugging platform you'll definitely find useful. Lightweight, cross-pl
 
 **Topics**：console, debugger, devtools, remote-control
 
-
-
 ---
 
 ### 1658. cugu/awesome-forensics
@@ -1628,9 +1514,6 @@ A remote debugging platform you'll definitely find useful. Lightweight, cross-pl
 
 
 **Topics**：computer-forensics, dfir, digital-forensics, forensic-analysis, free, open-source
-
-**中文Topics**：计算机取证, 冷杉, 数字取证, 取证分析, 自由的, open-source
-
 
 ---
 
@@ -1658,8 +1541,6 @@ Amundsen 是一款元数据驱动的应用程序，用于提高数据分析师�
 
 **Topics**：amundsen, data-catalog, data-discovery, linuxfoundation, metadata
 
-
-
 ---
 
 ### 1660. authlib/authlib
@@ -1685,8 +1566,6 @@ The ultimate Python library in building OAuth, OpenID Connect clients and server
 
 
 **Topics**：django, flask, jose, jwe, jwk, jws, jwt, oauth, oauth2, oauth2-provider, oauth2-server, oidc, openid-connect
-
-
 
 ---
 
@@ -1714,8 +1593,6 @@ A Canvas/SVG-based rich text editor
 
 **Topics**：ai, browser, canvas, canvas-editor, control, date-picker, editor, emr, latex, pdf, pdf-generation, rich-text, svg, typescript, vite, word, wysiwyg
 
-
-
 ---
 
 ### 1662. mycolorway/simditor
@@ -1741,8 +1618,6 @@ An Easy and Fast WYSIWYG Editor
 
 
 **Topics**：coffeescript, javascript, rich-text-editor, wysiwyg, wysiwyg-editor
-
-
 
 ---
 
@@ -1770,8 +1645,6 @@ An Easy and Fast WYSIWYG Editor
 
 **Topics**：desktop-app, inaotu, mind, mindmap, naotu
 
-
-
 ---
 
 ### 1664. formtastic/formtastic
@@ -1797,8 +1670,6 @@ A Rails form builder plugin with semantically rich and accessible markup.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1826,8 +1697,6 @@ Long list of geospatial tools and resources
 
 **Topics**：awesome, awesome-list, data-analysis, deep-learning, earth-observation, geoprocessing, geospatial, geospatial-analysis, geotools, gis, machine-learning, map, remote-sensing, spatial-analysis, spatial-data
 
-
-
 ---
 
 ### 1666. session-replay-tools/tcpcopy
@@ -1853,8 +1722,6 @@ An online request replication and TCP stream replay tool, ideal for real testing
 
 
 **Topics**：apache, load-testing, mysql, nginx, performance, performance-improvements, performance-testing, real-testing, redis, replay, replay-http-traffic, replay-mysql-traffic, simulation, smoke-testing, stability, stress-testing, tcp, tcp-server, testing, testing-tools
-
-
 
 ---
 
@@ -1882,8 +1749,6 @@ Open-source desktop app for downloading, organizing and studying media. Native c
 
 **Topics**：bilibili-downloader, course-downloader, desktop-app, download-manager, downloader, hotmart-downloader, instagram-downloader, media-downloader, open-source, reddit-downloader, rust, svelte, tauri, tiktok-downloader, twitter-downloader, udemy, udemy-downloader, video-downloader, youtube-downloader, yt-dlp
 
-
-
 ---
 
 ### 1668. dmunozv04/iSponsorBlockTV
@@ -1909,8 +1774,6 @@ SponsorBlock client for all YouTube TV clients.
 
 
 **Topics**：androidtv, appletv, chromecast, python, roku, samsungtv, sponsorblock, tizen-tv, youtube
-
-
 
 ---
 
@@ -1938,8 +1801,6 @@ A simple, high-throughput file client for mounting an Amazon S3 bucket as a loca
 
 **Topics**：aws, filesystem, fuse, object-storage, s3
 
-
-
 ---
 
 ### 1670. shakacode/react_on_rails
@@ -1965,8 +1826,6 @@ React + Webpack + Rails 的集成，包括 React 的服务器端渲染，可实�
 
 
 **Topics**：heroku-deployment, javascript-api, npm-module, rails-development, rails-views, react, react-components, react-rails, redux, redux-saga, redux-store, ruby-gem, ruby-on-rails, shakacode, webpack
-
-
 
 ---
 
@@ -1994,8 +1853,6 @@ React + Webpack + Rails 的集成，包括 React 的服务器端渲染，可实�
 
 **Topics**：bash, cli, clipboard, clipboard-manager, cmd, collaborate, command-line, console, cpp, cross-platform, hacktoberfest, learn, library, linux, macos, productivity, shell, terminal, windows
 
-
-
 ---
 
 ### 1672. Docile-Alligator/Infinity-For-Reddit
@@ -2021,8 +1878,6 @@ A Reddit client for Android
 
 
 **Topics**：android, java, reddit, reddit-client
-
-
 
 ---
 
@@ -2050,8 +1905,6 @@ Auto-generated Google APIs for Go.
 
 **Topics**：go
 
-
-
 ---
 
 ### 1674. dthree/vorpal
@@ -2077,8 +1930,6 @@ Node 的交互式 CLI 框架
 
 
 **Topics**：cli, interactive, node, shell
-
-
 
 ---
 
@@ -2106,8 +1957,6 @@ Picocli 是一个现代框架，用于轻松构建功能强大、用户友好、
 
 **Topics**：annotations, ansi, ansi-colors, argument-parsing, autocomplete, bash-completion, cli, cli-framework, command-line, command-line-parser, commandline, completion, executable, git, graalvm, java, native-image, options-parsing, parser, subcommands
 
-
-
 ---
 
 ### 1676. mjswensen/themer
@@ -2133,8 +1982,6 @@ Picocli 是一个现代框架，用于轻松构建功能强大、用户友好、
 
 
 **Topics**：alfred, chrome, cmd, conemu, hacktoberfest, hyper, iterm, lightline, sketch, slack, sublime-text, terminal, theme, themer, vim, vscode, wallpapers, xcode
-
-
 
 ---
 
@@ -2162,8 +2009,6 @@ Picocli 是一个现代框架，用于轻松构建功能强大、用户友好、
 
 **Topics**：gamepad, gaming, keyboard, keyboard-shortcuts, linux, mouse
 
-
-
 ---
 
 ### 1678. GameServerManagers/LinuxGSM
@@ -2189,8 +2034,6 @@ The command-line tool for quick, simple deployment and management of Linux dedic
 
 
 **Topics**：bash, dedicated-game-servers, game, game-server, game-servers, gameserver, gaming, linux, linuxgsm, multiplayer-game-server, server, shell
-
-
 
 ---
 
@@ -2218,8 +2061,6 @@ Thor 是一个用于构建强大的命令行界面的工具包。
 
 **Topics**：-
 
-
-
 ---
 
 ### 1680. filamentgroup/tablesaw
@@ -2245,8 +2086,6 @@ A group of plugins for responsive tables.
 
 
 **Topics**：datatables, html, npm-package, responsive, rwd, table
-
-
 
 ---
 
@@ -2274,8 +2113,6 @@ A procedural textures authoring and 3D model painting tool based on the Godot ga
 
 **Topics**：glsl, godot-engine, godotengine, material-maker, painting, procedural-generation, texture-synthesis, textures
 
-
-
 ---
 
 ### 1682. davatron5000/FitVids.js
@@ -2302,8 +2139,6 @@ A lightweight, easy-to-use jQuery plugin for fluid width video embeds.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1683. nextai-translator/bob-plugin-openai-translator
@@ -2327,9 +2162,6 @@ A lightweight, easy-to-use jQuery plugin for fluid width video embeds.
 
 
 **Topics**：bobplugin, chatgpt, gpt, openai, translator
-
-**中文Topics**：鲍勃插件, 聊天室, gpt, openai, 翻译者
-
 
 ---
 
@@ -2357,8 +2189,6 @@ Elasticsearch 的官方 Python 客户端
 
 **Topics**：client, elasticsearch, python, search
 
-
-
 ---
 
 ### 1685. c-bata/go-prompt
@@ -2385,8 +2215,6 @@ Building powerful interactive prompts in Go, inspired by python-prompt-toolkit.
 
 **Topics**：cli, command-line, interactive, prompt, terminal, vt100
 
-
-
 ---
 
 ### 1686. Tencent/tmagic-editor
@@ -2410,8 +2238,6 @@ Building powerful interactive prompts in Go, inspired by python-prompt-toolkit.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2439,8 +2265,6 @@ Building powerful interactive prompts in Go, inspired by python-prompt-toolkit.
 
 **Topics**：neovim, neovim-lua-plugin, neovim-plugin, neovim-ui
 
-
-
 ---
 
 ### 1688. santinic/how2
@@ -2466,8 +2290,6 @@ AI for the Command Line
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2495,8 +2317,6 @@ A toolkit for React, Preact, Inferno & vanilla JS apps, React libraries and othe
 
 **Topics**：babel, inferno, javascript, karma, npm-module, preact, react, react-component, toolkit, webpack
 
-
-
 ---
 
 ### 1690. silverbulletmd/silverbullet
@@ -2522,8 +2342,6 @@ An open source personal productivity platform built on Markdown, turbo charged w
 
 
 **Topics**：end-user-programming, knowledge-management, lua, markdown, note-taking, personal-knowledge-management
-
-
 
 ---
 
@@ -2551,8 +2369,6 @@ The most widely used PHP client for RabbitMQ
 
 **Topics**：amqp, hacktoberfest, messaging, php, php-amqplib, rabbitmq
 
-
-
 ---
 
 ### 1692. vercel/ms
@@ -2578,8 +2394,6 @@ Tiny millisecond conversion utility
 
 
 **Topics**：conversion, milliseconds, utility
-
-
 
 ---
 
@@ -2607,8 +2421,6 @@ Agent-ready RPA suite with out-of-the-box automation tools. Built for individual
 
 **Topics**：agent, ai, astron, automation, enterprise, iflytek-astron, llm, low-code, mcp, no-code, python, rpa
 
-
-
 ---
 
 ### 1694. rcmaehl/MSEdgeRedirect
@@ -2634,8 +2446,6 @@ A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Brows
 
 
 **Topics**：edge, image-file-execution-options, msedge, uri, uri-manipulations, uri-parser, uri-solutions, windows, windows10, windows11
-
-
 
 ---
 
@@ -2663,8 +2473,6 @@ A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Brows
 
 **Topics**：go, golang, golint, hacktoberfest, linter, static-analysis, static-code-analysis
 
-
-
 ---
 
 ### 1696. altair-graphql/altair
@@ -2690,8 +2498,6 @@ A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Brows
 
 
 **Topics**：altair, angular, chrome-extension, desktop-apps, electron, express-middleware, fragments, graphiql, graphql, graphql-client, graphql-editor, graphql-ide, graphql-server, graphql-subscriptions, hacktoberfest, ngrx, opensource
-
-
 
 ---
 
@@ -2719,8 +2525,6 @@ Browser extension to add git graph to GitHub website.
 
 **Topics**：chrome-extension, collaborate, git-graph, github, hacktoberfest
 
-
-
 ---
 
 ### 1698. mcxiaoke/packer-ng-plugin
@@ -2744,9 +2548,6 @@ Browser extension to add git graph to GitHub website.
 
 
 **Topics**：android, apk, gradle, java
-
-**中文Topics**：安卓, 应用程序, 梯度, java
-
 
 ---
 
@@ -2774,8 +2575,6 @@ Chat first code editor. To download the packaged app:
 
 **Topics**：-
 
-
-
 ---
 
 ### 1700. mentebinaria/retoolkit
@@ -2801,8 +2600,6 @@ Reverse Engineer's Toolkit
 
 
 **Topics**：inno-setup, malware-analysis, reverse-engineering, windows
-
-
 
 ---
 

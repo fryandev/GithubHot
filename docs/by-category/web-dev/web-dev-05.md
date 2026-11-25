@@ -1,7 +1,7 @@
 # Web 开发 - 第 5 页
 
 > Web 开发 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1214** 个项目
 （第 5/13 页）
@@ -33,8 +33,6 @@ HackerNews 克隆使用 Vue 2.0、vue-router 和 vuex 构建，具有服务器�
 
 **Topics**：-
 
-
-
 ---
 
 ### 402. react-icons/react-icons
@@ -60,8 +58,6 @@ svg react icons of popular icon packs
 
 
 **Topics**：icons, react, svg-icons
-
-
 
 ---
 
@@ -89,8 +85,6 @@ React Native 的最佳 Swiper 组件。
 
 **Topics**：react, react-native, swipe
 
-
-
 ---
 
 ### 404. meliorence/react-native-snap-carousel
@@ -116,8 +110,6 @@ React Native 的 Swiper/carousel 组件具有预览、多种布局、视差图�
 
 
 **Topics**：advanced-effects, carousel, flatlist-based, infinite-scroll, parallax-effect, swiper
-
-
 
 ---
 
@@ -145,8 +137,6 @@ React Native 的 Swiper/carousel 组件具有预览、多种布局、视差图�
 
 **Topics**：mini-vue, vue3-source
 
-
-
 ---
 
 ### 406. casesandberg/react-color
@@ -172,8 +162,6 @@ React Native 的 Swiper/carousel 组件具有预览、多种布局、视差图�
 
 
 **Topics**：chrome, color-picker, inline-styles, photoshop, react, react-component, sketch
-
-
 
 ---
 
@@ -201,8 +189,6 @@ React Native 的 Swiper/carousel 组件具有预览、多种布局、视差图�
 
 **Topics**：accessible, autocomplete, autosuggest, combobox, dropdown, multiselect, react, select, taggroup, tags, wai-aria
 
-
-
 ---
 
 ### 408. jmcunningham/AngularJS-Learning
@@ -228,8 +214,6 @@ A bunch of links to blog posts, articles, videos, etc for learning AngularJS
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -257,8 +241,6 @@ A bunch of links to blog posts, articles, videos, etc for learning AngularJS
 
 **Topics**：component-library, design-systems, evergreen, react, segment, ui, ui-components
 
-
-
 ---
 
 ### 410. coryhouse/react-slingshot
@@ -284,9 +266,6 @@ React + Redux 入门套件/样板，带有 Babel、热重载、测试、linting 
 
 
 **Topics**：boilerplate, react, redux, starter-kit
-
-**中文Topics**：样板文件, react, 还原, 入门套件
-
 
 ---
 
@@ -314,8 +293,6 @@ Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codes
 
 **Topics**：feedback, github, github-actions, github-codespaces, github-discussions, github-enterprise, github-issues, github-mobile, github-packages, github-releases, github-sponsors
 
-
-
 ---
 
 ### 412. phalcon/cphalcon
@@ -341,8 +318,6 @@ High performance, full-stack PHP framework delivered as a C extension.
 
 
 **Topics**：ext-phalcon, extension, framework, hacktoberfest, phalcon, phalcon-extension, phalcon-framework, php, php-extension
-
-
 
 ---
 
@@ -370,8 +345,6 @@ Vuestic Admin 是一款开源、即用型管理模板套件，专为快速开发
 
 **Topics**：admin-dashboard, admin-dashboard-ui, admin-panel, admin-template, admin-tools, admin-ui, dashboard, es6, ui-components, ui-kit, ui-kit-, vue, vue-components, vue-router, vue2, vuejs, vuex
 
-
-
 ---
 
 ### 414. facebook/react-devtools
@@ -397,8 +370,6 @@ An extension that allows inspection of React component hierarchy in the Chrome a
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -426,8 +397,6 @@ Theano 是一个 Python 库，可让您有效地定义、优化和评估涉及�
 
 **Topics**：-
 
-
-
 ---
 
 ### 416. gaearon/react-hot-loader
@@ -453,8 +422,6 @@ Tweak React components in real time. (Deprecated: use Fast Refresh instead.)
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -482,8 +449,6 @@ Fast, unstyled command menu React component.
 
 **Topics**：combobox, command-menu, command-palette, radix-ui, react
 
-
-
 ---
 
 ### 418. permissions-dispatcher/PermissionsDispatcher
@@ -509,8 +474,6 @@ A declarative API to handle Android runtime permissions.
 
 
 **Topics**：android, java, kotlin, permission, permission-android, permissions, permissions-android
-
-
 
 ---
 
@@ -538,8 +501,6 @@ Get started with React, Redux, and React-Router.
 
 **Topics**：-
 
-
-
 ---
 
 ### 420. wsvincent/awesome-django
@@ -565,8 +526,6 @@ A curated list of awesome things related to Django
 
 
 **Topics**：awesome, awesome-list, django
-
-
 
 ---
 
@@ -594,8 +553,6 @@ Classy web framework for Go
 
 **Topics**：-
 
-
-
 ---
 
 ### 422. Project-OSRM/osrm-backend
@@ -621,8 +578,6 @@ Open Source Routing Machine - C++ backend
 
 
 **Topics**：c-plus-plus, cpp, cpp17, isochrones, map-matching, openstreetmap, osm, osrm, routing, routing-engine, traveling-salesman
-
-
 
 ---
 
@@ -650,8 +605,6 @@ React 的固执己见的 Toast 组件。
 
 **Topics**：notifications, react, toast
 
-
-
 ---
 
 ### 424. fuma-nama/fumadocs
@@ -677,8 +630,6 @@ The beautiful & flexible React.js docs framework.
 
 
 **Topics**：app-router, content-collections, contentlayer, docs, fumadocs, mdx, next, nextjs, react-router, tailwindcss, tanstack-router, typescript
-
-
 
 ---
 
@@ -706,8 +657,6 @@ The beautiful & flexible React.js docs framework.
 
 **Topics**：form, form-validation, forms, hacktoberfest, validate, validation, validation-library, validations, validator, vee-validate, vue, vue2, vue3, vue3-composition-api, vuejs
 
-
-
 ---
 
 ### 426. styleguidist/react-styleguidist
@@ -733,8 +682,6 @@ Isolated React component development environment with a living style guide
 
 
 **Topics**：documentation, hacktoberfest, react, styleguide
-
-
 
 ---
 
@@ -762,8 +709,6 @@ ESLint 的 React 特定 linting 规则
 
 **Topics**：development, ecmascript, eslint, javascript, lint, react
 
-
-
 ---
 
 ### 428. libre-tube/LibreTube
@@ -789,8 +734,6 @@ An alternative frontend for YouTube, for Android.
 
 
 **Topics**：android, kotlin, material-design-3-expressive, privacy, youtube
-
-
 
 ---
 
@@ -818,8 +761,6 @@ React Native 的动画库重新实现
 
 **Topics**：animation, gesture, javascript, multithreading, react-native, react-native-reanimated, react-native-worklets, worklets
 
-
-
 ---
 
 ### 430. stylus/stylus
@@ -845,8 +786,6 @@ Expressive, robust, feature-rich CSS language built for nodejs
 
 
 **Topics**：css, preprocessor, styl, stylus
-
-
 
 ---
 
@@ -874,8 +813,6 @@ The open-source reactive database for app developers
 
 **Topics**：backend, convex, database, rust, typescript
 
-
-
 ---
 
 ### 432. kornia/kornia
@@ -901,8 +838,6 @@ The open-source reactive database for app developers
 
 
 **Topics**：artificial-intelligence, computer-vision, deep-learning, hacktoberfest, image-processing, machine-learning, neural-network, python, pytorch, robotics, spatial-ai
-
-
 
 ---
 
@@ -930,8 +865,6 @@ JavaScript 正则表达式变得简单
 
 **Topics**：javascript-regular-expressions, verbalexpressions
 
-
-
 ---
 
 ### 434. welldone-software/why-did-you-render
@@ -957,8 +890,6 @@ Why-Did-you-render 由 Welldone Software 猴子补丁 React 以通知您可能�
 
 
 **Topics**：component, hooks-tracking, performance, pure, purecomponent, react, react-native, render, tool, update
-
-
 
 ---
 
@@ -986,8 +917,6 @@ Your agent writes bad React. This catches it
 
 **Topics**：agents, code-review, doctor, react, skill
 
-
-
 ---
 
 ### 436. ecomfe/vue-echarts
@@ -1013,8 +942,6 @@ Apache ECharts™ 的 Vue.js 组件。
 
 
 **Topics**：echarts, vue, vue-echarts
-
-
 
 ---
 
@@ -1042,8 +969,6 @@ TypeScript 和 React 的入门模板，带有详细的自述文件，描述如�
 
 **Topics**：-
 
-
-
 ---
 
 ### 438. Nozbe/WatermelonDB
@@ -1069,8 +994,6 @@ TypeScript 和 React 的入门模板，带有详细的自述文件，描述如�
 
 
 **Topics**：database, hacktoberfest, persistence, react, react-native, reactive, rxjs
-
-
 
 ---
 
@@ -1098,8 +1021,6 @@ TypeScript 和 React 的入门模板，带有详细的自述文件，描述如�
 
 **Topics**：awesome-list, framework, isomorphic, javascript, nextjs, reactjs, routing, server-side-rendering, tutorials, universal
 
-
-
 ---
 
 ### 440. petehunt/react-howto
@@ -1125,8 +1046,6 @@ React 生态系统（有时令人难以抗拒！）的指南。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1154,8 +1073,6 @@ Spark-TTS推理代码
 
 **Topics**：-
 
-
-
 ---
 
 ### 442. salahlalami/idurar-erp-crm
@@ -1181,8 +1098,6 @@ Free Open Source ERP CRM Software Accounting Invoicing | Node.Js React
 
 
 **Topics**：accounting, accounting-software, crm, crm-platform, crm-system, e-commerce, ecommerce, erp, erp-application, erp-software, invoice, invoice-software, invoicing, invoicing-application, invoicing-software, mern-project, mern-stack, mongoose, open-source-crm, open-source-erp
-
-
 
 ---
 
@@ -1210,8 +1125,6 @@ Display PDFs in your React app as easily as if they were images.
 
 **Topics**：pdf, pdf-viewer, react
 
-
-
 ---
 
 ### 444. microsoft/frontend-bootcamp
@@ -1237,8 +1150,6 @@ Frontend Workshop from HTML/CSS/JS to TypeScript/React/Redux
 
 
 **Topics**：css, css-in-js, html, javascript, microsoft, office-ui-fabric-react, react, redux, redux-thunk, typescript
-
-
 
 ---
 
@@ -1266,8 +1177,6 @@ Pterodactyl® 是一个免费的开源游戏服务器管理面板，使用 PHP�
 
 **Topics**：docker, free, games, golang, laravel, management-system, mit, opensource, php, react, tailwindcss, typescript
 
-
-
 ---
 
 ### 446. InsForge/InsForge
@@ -1293,8 +1202,6 @@ The all-in-one, open-source backend platform for agentic coding. InsForge gives 
 
 
 **Topics**：ai, ai-agents, coding, deno, embeddings, insforge, nextjs, oauth2, pgvector, postgresql, realtime, vectors, websockets
-
-
 
 ---
 
@@ -1322,8 +1229,6 @@ The all-in-one, open-source backend platform for agentic coding. InsForge gives 
 
 **Topics**：browser-sync, connect, express, fastify, http-proxy, javascript, middleware, nextjs, node, nodejs, polka, proxy, proxy-middleware, websocket
 
-
-
 ---
 
 ### 448. jxnblk/mdx-deck
@@ -1349,8 +1254,6 @@ The all-in-one, open-source backend platform for agentic coding. InsForge gives 
 
 
 **Topics**：deck, gatsby, gatsby-theme, gatsbyjs, keynote, markdown, mdx, mdx-deck, presentation, presentation-deck, react, reactjs, slides, theme-ui, zero-config
-
-
 
 ---
 
@@ -1378,8 +1281,6 @@ Open-source, low-code AutoML platform for Python. PyCaret 4.0: sklearn-native en
 
 **Topics**：anomaly-detection, automl, classification, clustering, data-science, fastapi, machine-learning, ml, mlops, open-source, pycaret, python, react, regression, scikit-learn
 
-
-
 ---
 
 ### 450. uidotdev/usehooks
@@ -1405,8 +1306,6 @@ A collection of modern, server-safe React hooks – from the ui.dev team
 
 
 **Topics**：astro, blog, hooks, react, react-hooks, vercel
-
-
 
 ---
 
@@ -1434,8 +1333,6 @@ Simple React Bootstrap 5 components
 
 **Topics**：bootstrap, components, hacktoberfest, javascript, react, reactstrap, ui
 
-
-
 ---
 
 ### 452. ReactNativeNews/React-Native-Apps
@@ -1462,8 +1359,6 @@ Curated List of Open Source React Native Apps.  Curation curtesy of
 
 **Topics**：-
 
-
-
 ---
 
 ### 453. JakHuang/form-generator
@@ -1487,9 +1382,6 @@ Curated List of Open Source React Native Apps.  Curation curtesy of
 
 
 **Topics**：element-ui, form-designer, monaco-editor, vue, vue-jsx, vue-multipage, vue-render, vuejs
-
-**中文Topics**：元素UI, 表单设计器, 摩纳哥编辑, vue, vue-jsx, 多页视图, 视图渲染, vuejs
-
 
 ---
 
@@ -1517,8 +1409,6 @@ A JavaScript engine optimized for running React Native.
 
 **Topics**：-
 
-
-
 ---
 
 ### 455. clauderic/react-sortable-hoc
@@ -1544,8 +1434,6 @@ A set of higher-order components to turn any list into an animated, accessible a
 
 
 **Topics**：drag-and-drop, dragging, front-end, grid, higher-order-component, javascript, react, sortable, sorting
-
-
 
 ---
 
@@ -1573,8 +1461,6 @@ A set of higher-order components to turn any list into an animated, accessible a
 
 **Topics**：api, capsule, docker, koa, launchpad, nasa, nodejs, rest-api, restful-api, rocket, space, space-program, spacex, spacex-api, starlink
 
-
-
 ---
 
 ### 457. DataV-Team/DataV
@@ -1598,9 +1484,6 @@ Vue数据可视化组件库（类似阿里DataV，大屏数据展示），提供
 
 
 **Topics**：bi, datav, svg, vue
-
-**中文Topics**：双, 数据电视, svg, vue
-
 
 ---
 
@@ -1628,8 +1511,6 @@ Vue.js 的 HTTP 客户端
 
 **Topics**：http-client, javascript, vue, vue-resource
 
-
-
 ---
 
 ### 459. Akryum/vue-virtual-scroller
@@ -1655,8 +1536,6 @@ Vue.js 的 HTTP 客户端
 
 
 **Topics**：scroller, virtual-scroller, vuejs, vuejs-components, vuejs2
-
-
 
 ---
 
@@ -1684,8 +1563,6 @@ Simple HTML5 drag-drop zone with React.js.
 
 **Topics**：drag-and-drop, file, file-upload, react
 
-
-
 ---
 
 ### 461. emdash-cms/emdash
@@ -1711,8 +1588,6 @@ EmDash 是一个基于 Astro 的全栈 TypeScript CMS； WordPress 的精神继�
 
 
 **Topics**：astro, cms, emdash, typescript
-
-
 
 ---
 
@@ -1740,8 +1615,6 @@ A modern text/numeric/geo-spatial/vector indexing library for go
 
 **Topics**：-
 
-
-
 ---
 
 ### 463. akveo/react-native-ui-kitten
@@ -1767,8 +1640,6 @@ A modern text/numeric/geo-spatial/vector indexing library for go
 
 
 **Topics**：react, react-native, ui-kit
-
-
 
 ---
 
@@ -1796,8 +1667,6 @@ A collection of composable React components for building interactive data visual
 
 **Topics**：charts, d3, data-visualization, react
 
-
-
 ---
 
 ### 465. loft-sh/vcluster
@@ -1823,8 +1692,6 @@ vCluster - 创建功能齐全的虚拟 Kubernetes 集群 - 每个 vcluster 都�
 
 
 **Topics**：cloud-native, helm, k3s, k8s, kubectl, kubernetes, multi-tenancy, platform-engineering, vcluster, virtual-clusters
-
-
 
 ---
 
@@ -1852,8 +1719,6 @@ Generative UI SDK for React
 
 **Topics**：agent, agents, ai, assistant, assistant-chat-bots, generative-ui, js, react, reactjs, ui, ui-components
 
-
-
 ---
 
 ### 467. PatrickJS/awesome-angular
@@ -1879,8 +1744,6 @@ Generative UI SDK for React
 
 
 **Topics**：angular, angular-components, angular10, angular11, angular2, angular4, angular9, awesome, awesome-list
-
-
 
 ---
 
@@ -1908,8 +1771,6 @@ Typescript/React Library for AI Chat💬🚀
 
 **Topics**：ai-chatbot, chatbot, conversational-ai, copilot, radix-ui, react-chatbot, shadcn, ui-components, vercel-ai-sdk
 
-
-
 ---
 
 ### 469. cookpete/react-player
@@ -1935,8 +1796,6 @@ A React component for playing a variety of URLs, including file paths, YouTube, 
 
 
 **Topics**：audio, dailymotion, dash, facebook, hls, media, player, react, soundcloud, streamable, twitch, video, vimeo, wistia, youtube
-
-
 
 ---
 
@@ -1964,8 +1823,6 @@ gcal/outlook 之类的日历组件
 
 **Topics**：-
 
-
-
 ---
 
 ### 471. perwendel/spark
@@ -1991,8 +1848,6 @@ A simple expressive web framework for java. Spark has a kotlin DSL https://githu
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2020,8 +1875,6 @@ A simple expressive web framework for java. Spark has a kotlin DSL https://githu
 
 **Topics**：-
 
-
-
 ---
 
 ### 473. chvin/react-tetris
@@ -2047,8 +1900,6 @@ Use React, Redux, Immutable to code Tetris. 🎮
 
 
 **Topics**：immutable, react, redux, tetris
-
-
 
 ---
 
@@ -2076,8 +1927,6 @@ Nuxt 3 框架的旧存储库，现在位于 nuxt/nuxt
 
 **Topics**：csr, full-stack, hybrid, node, nuxt, server-rendering, ssg, ssr, static-site-generator, universal, vue
 
-
-
 ---
 
 ### 475. TheWidlarzGroup/react-native-video
@@ -2103,8 +1952,6 @@ A <Video /> component for react-native
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2132,8 +1979,6 @@ An open-source storage framework that enables building a Lakehouse architecture 
 
 **Topics**：acid, analytics, big-data, delta-lake, spark
 
-
-
 ---
 
 ### 477. Turfjs/turf
@@ -2159,8 +2004,6 @@ A modular geospatial engine written in JavaScript and TypeScript
 
 
 **Topics**：algorithm, computational-geometry, geojson, geospatial, gis, javascript, mapping, turf, typescript
-
-
 
 ---
 
@@ -2188,9 +2031,6 @@ Angular 应用程序的 E2E 测试框架
 
 **Topics**：angular, end-to-end, javascript, node, protractor, selenium, test, webdriver
 
-**中文Topics**：angular, 端到端, javascript, node, 量角器, 硒, 测试, 网络驱动程序
-
-
 ---
 
 ### 479. aksonov/react-native-router-flux
@@ -2216,8 +2056,6 @@ The first declarative React Native router
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2245,8 +2083,6 @@ RegExr 是一个基于 HTML/JS 的工具，用于创建、测试和学习正则�
 
 **Topics**：-
 
-
-
 ---
 
 ### 481. qqwweee/keras-yolo3
@@ -2272,8 +2108,6 @@ YOLOv3（Tensorflow 后端）的 Keras 实现
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2301,8 +2135,6 @@ Transform SVGs into React components 🦁
 
 **Topics**：inline-svg, loader, react, react-native, react-svg, react-svg-creator, react-svg-loader, svg, svg-react, svg-to-react, svg2react, svgo, webpack, webpack-loader
 
-
-
 ---
 
 ### 483. keystonejs/keystone
@@ -2328,8 +2160,6 @@ The superpowered headless CMS for Node.js — built with GraphQL and React
 
 
 **Topics**：cms, cms-framework, graphql, keystonejs, nodejs, react
-
-
 
 ---
 
@@ -2357,8 +2187,6 @@ The standalone app based on official debugger of React Native, and includes Reac
 
 **Topics**：debugger, electron, react-devtools, react-native, redux-devtools-extension
 
-
-
 ---
 
 ### 485. vue-bulma/vue-admin
@@ -2384,8 +2212,6 @@ We are refactoring it, using the latest Vue and Bulma. WIP
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2413,8 +2239,6 @@ Smoking Hot React Notifications 🔥
 
 **Topics**：notifications, react, snackbar, toast-notifications
 
-
-
 ---
 
 ### 487. react-native-image-picker/react-native-image-picker
@@ -2440,8 +2264,6 @@ Smoking Hot React Notifications 🔥
 
 
 **Topics**：image-picker, picker, react-native
-
-
 
 ---
 
@@ -2469,8 +2291,6 @@ React 的国际化做得很好。使用 i18next i18n 生态系统。
 
 **Topics**：i18n, i18next, internationalization, react, react-native, ssr, translation
 
-
-
 ---
 
 ### 489. Hacker0x01/react-datepicker
@@ -2496,8 +2316,6 @@ A simple and reusable datepicker component for React
 
 
 **Topics**：date-fns, datepicker-component, hacktoberfest, javascript, moment, picker, react
-
-
 
 ---
 
@@ -2525,8 +2343,6 @@ React Native 跨平台 WebView
 
 **Topics**：-
 
-
-
 ---
 
 ### 491. healthchecks/healthchecks
@@ -2552,8 +2368,6 @@ Open-source cron job and background task monitoring service, written in Python &
 
 
 **Topics**：cron, cron-jobs, devops, django, monitoring, ops
-
-
 
 ---
 
@@ -2581,8 +2395,6 @@ A React environment for cross platform desktop apps
 
 **Topics**：cross-platform, desktop, js, native, react
 
-
-
 ---
 
 ### 493. reactide/reactide
@@ -2608,8 +2420,6 @@ Reactide 是第一个用于 React Web 应用程序开发的专用 IDE。
 
 
 **Topics**：desktop-app, devtools, electron, javascript, node, nodejs, react, reactide, redux
-
-
 
 ---
 
@@ -2637,8 +2447,6 @@ Your own API Hub to learn and master API interaction. Ideal for frontend, mobile
 
 **Topics**：api, backend, backend-api, frontend, mobile-development
 
-
-
 ---
 
 ### 495. vuematerial/vue-material
@@ -2664,8 +2472,6 @@ Vue.js 框架 - 采用 Material Design 的即用型 Vue 组件，永久免费。
 
 
 **Topics**：hacktoberfest, hacktoberfest2021, javascript, material, material-design, vue, vue-material
-
-
 
 ---
 
@@ -2693,8 +2499,6 @@ Vue.js 框架 - 采用 Material Design 的即用型 Vue 组件，永久免费。
 
 **Topics**：marketing, react, react-static, static, static-site, static-site-generator
 
-
-
 ---
 
 ### 497. google/re2
@@ -2720,8 +2524,6 @@ RE2 是一种快速、安全、线程友好的替代方案，可替代 PCRE、Pe
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2749,8 +2551,6 @@ React 中的 Windows 11 💻🌈⚡
 
 **Topics**：css, hacktoberfest, hacktoberfest2022, javascript, react, reactjs, redux, website, windows, windows-11
 
-
-
 ---
 
 ### 499. lenve/VBlog
@@ -2774,8 +2574,6 @@ V部落，Vue+SpringBoot实现的多用户博客管理平台!
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2802,8 +2600,6 @@ V部落，Vue+SpringBoot实现的多用户博客管理平台!
 
 
 **Topics**：android, barcode, camera, instagram, ios, javascript, jsi, library, ml, native, qr, qrcode, react, react-native, react-native-camera, scanner, snapchat, typescript, vision, worklet
-
-
 
 ---
 

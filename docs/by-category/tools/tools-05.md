@@ -1,7 +1,7 @@
 # 工具 - 第 5 页
 
 > 工具 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2143** 个项目
 （第 5/22 页）
@@ -33,8 +33,6 @@ List of useful Quick Look plugins for developers
 
 **Topics**：-
 
-
-
 ---
 
 ### 402. pascalorg/editor
@@ -60,8 +58,6 @@ Create and share 3D architectural projects.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ AssetStudio 是一个用于探索、提取和导出资产和资产包的工具�
 
 **Topics**：unity, unity3d
 
-
-
 ---
 
 ### 404. graphql/graphiql
@@ -116,8 +110,6 @@ GraphiQL & the GraphQL LSP Reference Ecosystem for building browser & IDE tools.
 
 
 **Topics**：codemirror, graphiql, graphql, lsp-mode, lsp-server, monaco-editor, vscode
-
-
 
 ---
 
@@ -145,8 +137,6 @@ GraphiQL & the GraphQL LSP Reference Ecosystem for building browser & IDE tools.
 
 **Topics**：async, await, mariadb, mysql, postgres, postgresql, rust, sql, sqlite
 
-
-
 ---
 
 ### 406. kubeflow/kubeflow
@@ -172,8 +162,6 @@ Kubernetes 机器学习工具包
 
 
 **Topics**：google-kubernetes-engine, jupyter, kubeflow, kubernetes, machine-learning, minikube, ml, notebook, tensorflow
-
-
 
 ---
 
@@ -201,8 +189,6 @@ LLM 数据集/训练的 PDF 线性化工具包
 
 **Topics**：-
 
-
-
 ---
 
 ### 408. abpframework/abp
@@ -228,8 +214,6 @@ ASP.NET Core 的开源 Web 应用程序框架！提供固执己见的架构，�
 
 
 **Topics**：abp, angular, architecture, aspnet, aspnet-core, aspnetcore, blazor, c-sharp, csharp, domain-driven-design, dotnet-core, framework, modular-monolith, multi-tenancy, saas
-
-
 
 ---
 
@@ -257,9 +241,6 @@ ASP.NET Core 的开源 Web 应用程序框架！提供固执己见的架构，�
 
 **Topics**：chrome-extension, safari-extension, translation, userscript
 
-**中文Topics**：chrome 扩展, Safari 扩展, 翻译, 用户脚本
-
-
 ---
 
 ### 410. jmoiron/sqlx
@@ -285,8 +266,6 @@ golang 数据库/sql 的通用扩展
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -314,8 +293,6 @@ Open source RabbitMQ: core server and tier 1 (built-in) plugins
 
 **Topics**：amqp, amqp-0-9-1, amqp1-0, message-broker, messaging, mqtt, rabbitmq, stomp, streaming, streams
 
-
-
 ---
 
 ### 412. nilaoda/N_m3u8DL-CLI
@@ -339,9 +316,6 @@ Open source RabbitMQ: core server and tier 1 (built-in) plugins
 
 
 **Topics**：command-line, downloader, m3u8, m3u8-downloader, m3u8-parser, m3u8dl-cli, windows
-
-**中文Topics**：命令行, 下载器, m3u8, m3u8-下载器, m3u8 解析器, m3u8dl-cli, windows
-
 
 ---
 
@@ -369,8 +343,6 @@ A toolkit for making real world machine learning and data analysis applications 
 
 **Topics**：c-plus-plus, computer-vision, deep-learning, dlib, machine-learning, machine-learning-library, python
 
-
-
 ---
 
 ### 414. moonlight-stream/moonlight-qt
@@ -396,8 +368,6 @@ GameStream client for PCs (Windows, Mac, Linux, and Steam Link)
 
 
 **Topics**：gamestream, linux-app, macos-app, moonlight, nvidia, qt, sdl2, steam-link, windows-app
-
-
 
 ---
 
@@ -425,8 +395,6 @@ Go编译器适合小地方。微控制器、WebAssembly (WASM/WASI) 和命令行
 
 **Topics**：adafruit, arduino, arm, avr, esp32, gpio, i2c, llvm, microbit, microcontroller, nrf51, nrf52, samd21, spi, stm32, tinygo, wasi, wasm, webassembly
 
-
-
 ---
 
 ### 416. Foundry376/Mailspring
@@ -452,8 +420,6 @@ Go编译器适合小地方。微控制器、WebAssembly (WASM/WASI) 和命令行
 
 
 **Topics**：electron, electron-app, email, imap, linux, mail, osx, windows
-
-
 
 ---
 
@@ -481,8 +447,6 @@ A scalable overlay networking tool with a focus on performance, simplicity and s
 
 **Topics**：-
 
-
-
 ---
 
 ### 418. teng-lin/notebooklm-py
@@ -504,12 +468,10 @@ A scalable overlay networking tool with a focus on performance, simplicity and s
 Unofficial Python API and agentic skill for Google NotebookLM. Full programmatic access to NotebookLM's features—including capabilities the web UI doesn't expose—via Python, CLI, and AI agents like Claude Code, Codex, and OpenClaw.
 
 **中文简介**：
-Google NotebookLM 的非官方 Python API 和代理技能。通过 Python、CLI 和 AI 代理（如 Claude Code、Codex 和 OpenClaw）以完全编程方式访问 NotebookLM 的功能（包括 Web UI 未公开的功能）。
+Google NotebookLM 的非官方 Python API 和agent skill。通过 Python、CLI 和 AI 代理（如 Claude Code、Codex 和 OpenClaw）以完全编程方式访问 NotebookLM 的功能（包括 Web UI 未公开的功能）。
 
 
 **Topics**：agentic-skill, api, claude, claude-skills, google-notebooklm, notebooklm, notebooklm-api, notebooklm-skill, openclaw-skills, podcast-generator, python, python-api, sdk, skills
-
-
 
 ---
 
@@ -537,8 +499,6 @@ APM，（应用程序性能管理）大规模分布式系统的工具。
 
 **Topics**：agent, apm, distributed-tracing, monitoring, performance, tracing
 
-
-
 ---
 
 ### 420. docker-archive-public/docker.labs
@@ -564,8 +524,6 @@ This is a collection of tutorials for learning how to use Docker with various to
 
 
 **Topics**：containers, docker, docker-compose, docker-tutorial, dotnet, java, lab, orchestration, security, swarm, swarm-mode, windows
-
-
 
 ---
 
@@ -593,8 +551,6 @@ Tools of The Trade, from Hacker News.
 
 **Topics**：-
 
-
-
 ---
 
 ### 422. ImageMagick/ImageMagick
@@ -620,8 +576,6 @@ ImageMagick 是一个免费的开源软件套件，用于创建、编辑、转�
 
 
 **Topics**：command-line-image-tool, digital-image-editing, image-conversion, image-manipulation, image-processing, imagemagick, mastering-digital-image-alchemy, open-source-software
-
-
 
 ---
 
@@ -649,8 +603,6 @@ A curated list of awesome Hacking tutorials, tools and resources
 
 **Topics**：awesome, hacking
 
-
-
 ---
 
 ### 424. QwenLM/Qwen-Agent
@@ -676,8 +628,6 @@ Agent framework and applications built upon Qwen>=3.0, featuring Function Callin
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -705,8 +655,6 @@ Chaos Monkey 是一种弹性工具，可帮助应用程序容忍随机实例故�
 
 **Topics**：-
 
-
-
 ---
 
 ### 426. WordPress/gutenberg
@@ -732,8 +680,6 @@ The Block Editor project for WordPress and beyond. Plugin is available from the 
 
 
 **Topics**：gutenberg, wordpress, wordpress-plugin
-
-
 
 ---
 
@@ -761,8 +707,6 @@ The web-based visual programming editor.
 
 **Topics**：-
 
-
-
 ---
 
 ### 428. yabwe/medium-editor
@@ -788,8 +732,6 @@ Medium.com 所见即所得编辑器克隆。使用 contenteditable API 实现富
 
 
 **Topics**：contenteditable, editor, javascript, medium-editor, rich-text-editor, wysiwyg
-
-
 
 ---
 
@@ -817,8 +759,6 @@ ZSH 框架、插件、主题和教程的集合。
 
 **Topics**：awesome, awesome-list, collection, hacktoberfest, list, oh-my-zsh, zgenom, zsh-completions, zsh-configuration, zsh-framework, zsh-plugin, zsh-prompt, zsh-theme
 
-
-
 ---
 
 ### 430. JedWatson/classnames
@@ -844,8 +784,6 @@ A simple javascript utility for conditionally joining classNames together
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -873,8 +811,6 @@ Ajax for Node.js and browsers (JS HTTP client). Maintained for @forwardemail, @l
 
 **Topics**：-
 
-
-
 ---
 
 ### 432. clauderic/dnd-kit
@@ -900,8 +836,6 @@ The modern toolkit for building drag and drop interfaces
 
 
 **Topics**：drag, drag-and-drop, draggable, droppable, react, sortable
-
-
 
 ---
 
@@ -929,8 +863,6 @@ The modern toolkit for building drag and drop interfaces
 
 **Topics**：art, awesome, awesome-list, board-games, curated, design, frameworks, game-design, game-development, game-engine, game-jam, game-programming, gamedev, games, hacktoberfest, list
 
-
-
 ---
 
 ### 434. creativetimofficial/ui
@@ -956,8 +888,6 @@ Open-source components, blocks, and AI agents designed to speed up your workflow
 
 
 **Topics**：admin, blocks, creative-tim, creative-tim-blocks, creative-tim-ui, eleven-labs, shadcn, shadcn-ui, ui-blocks, vercel-deployment
-
-
 
 ---
 
@@ -985,8 +915,6 @@ A simple PHP API extension for DateTime.
 
 **Topics**：-
 
-
-
 ---
 
 ### 436. PaddlePaddle/PaddleDetection
@@ -1012,8 +940,6 @@ Object Detection toolkit based on PaddlePaddle. It supports object detection, in
 
 
 **Topics**：blazeface, deepsort, detr, face-detection, fairmot, faster-rcnn, fcos, human-activity-recognition, human-pose-estimation, instance-segmentation, mask-rcnn, multi-object-tracking, object-detection, picodet, pp-yolo, rt-detr, yolov3, yolov5, yolov7, yolox
-
-
 
 ---
 
@@ -1041,8 +967,6 @@ A cross-platform programmable network tool
 
 **Topics**：android, cross-platform, decryption, encryption, ios, linux, macos, mitm, network-analysis, network-monitoring, network-programming, network-security, openwrt, packet-capture, proxy, socks5, tls, vpn, windows, zero-configuration
 
-
-
 ---
 
 ### 438. commitizen/cz-cli
@@ -1068,8 +992,6 @@ commitizen 命令行实用程序。 ＃黑人的命也是命
 
 
 **Topics**：command-line, commit-hooks, commitizen, commitizen-adapter, git, javascript, node, semantic-release, semantic-versioning, utilities
-
-
 
 ---
 
@@ -1097,8 +1019,6 @@ commitizen 命令行实用程序。 ＃黑人的命也是命
 
 **Topics**：android, apk, bilibili, bilibili-client, bilibili-tv, tv
 
-
-
 ---
 
 ### 440. steven-tey/novel
@@ -1124,8 +1044,6 @@ Notion-style WYSIWYG editor with AI-powered autocompletion.
 
 
 **Topics**：ai-sdk, chatgpt, nextjs, notion, openai, prosemirror, tiptap, vercel
-
-
 
 ---
 
@@ -1153,8 +1071,6 @@ Vim 的 Go 开发插件
 
 **Topics**：go, golang, gopls, hacktoberfest, lps, vim, vim-go, vim-plugins, viml
 
-
-
 ---
 
 ### 442. mksglu/context-mode
@@ -1180,8 +1096,6 @@ AI 编码代理的上下文窗口优化。沙盒工具输出，减少 98%。 15�
 
 
 **Topics**：antigravity, claude, claude-code, claude-code-hooks, claude-code-plugins, claude-code-skill, codex, codex-cli, context-mode, copilot, cursor-plugin, kiro, mcp, mcp-server, mcp-tools, openclaw, opencode, pi-agent, skills, zed-extension
-
-
 
 ---
 
@@ -1209,8 +1123,6 @@ A full featured, fast Command Line Argument Parser for Rust
 
 **Topics**：argument-parser, argument-parsing, command-line, command-line-parser, parsed-arguments, positional-arguments, rust, subcommands
 
-
-
 ---
 
 ### 444. windmill-labs/windmill
@@ -1236,8 +1148,6 @@ Open-source developer platform to power your entire infra and turn scripts into 
 
 
 **Topics**：low-code, open-source, platform, postgresql, python, self-hostable, typescript
-
-
 
 ---
 
@@ -1265,9 +1175,6 @@ Video, Image and GIF upscale/enlarge(Super-Resolution) and Video frame interpola
 
 **Topics**：anime, anime4k, esrgan, frame-interpolation, image-enlarger, ncnn, noise-reduction, rtx-video-super-resolution, rtx-vsr, super-resolution, upscaling, video, video-enlarger, video-frame-interpolation, video-interpolation, video-processing, video-super-resolution, vulkan, waifu2x, waifu2x-ncnn-vulkan
 
-**中文Topics**：日本动画片, 动漫4k, 埃斯尔甘, 帧插值, 图像放大器, 数控网络, 降噪, rtx 视频超分辨率, rtx-vsr, 超分辨率, 升级, 视频, 视频放大器, 视频帧插值, 视频插值, 视频处理, 视频超分辨率, 沃尔坎, waifu2x, waifu2x-ncnn-vulkan
-
-
 ---
 
 ### 446. Comfy-Org/ComfyUI-Manager
@@ -1293,8 +1200,6 @@ ComfyUI-Manager 是一个旨在增强 ComfyUI 可用性的扩展。它提供了�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1322,8 +1227,6 @@ ComfyUI-Manager 是一个旨在增强 ComfyUI 可用性的扩展。它提供了�
 
 **Topics**：awesome, awesome-list, list, raspberry-pi, resources, rpi
 
-
-
 ---
 
 ### 448. denisidoro/navi
@@ -1349,8 +1252,6 @@ An interactive cheatsheet tool for the command-line
 
 
 **Topics**：bash, cheatsheets, cli, command-line, rust, shell, snippet, snippets, terminal
-
-
 
 ---
 
@@ -1378,8 +1279,6 @@ fancyss 是一个项目，提供在基于 asuswrt/merlin 的路由器上跨 GFW 
 
 **Topics**：arm, koolgame, merlin, naiveproxy, shadowsocks, shadowsocks-rust, ss, ssr, trojan, v2ray, x64, xray
 
-
-
 ---
 
 ### 450. wting/autojump
@@ -1405,8 +1304,6 @@ A cd command that learns - easily navigate directories from the command line
 
 
 **Topics**：autojump, command-line-tool, filesystem, python
-
-
 
 ---
 
@@ -1434,8 +1331,6 @@ Lynis - 适用于 Linux、macOS 和基于 UNIX 的系统的安全审核工具。
 
 **Topics**：auditing, compliance, devops, devops-tools, gdpr, hardening, hipaa, linux, pci-dss, security-audit, security-hardening, security-scanner, security-tools, security-vulnerability, shell, system-hardening, unix, vulnerability-assessment, vulnerability-detection, vulnerability-scanners
 
-
-
 ---
 
 ### 452. gophish/gophish
@@ -1461,8 +1356,6 @@ Open-Source Phishing Toolkit
 
 
 **Topics**：golang, gophish, phishing, security
-
-
 
 ---
 
@@ -1490,8 +1383,6 @@ A collection of hacking tools, resources and references to practice ethical hack
 
 **Topics**：exploitation, frameworks, hacking, hacking-tool, hacktools, information-gathering, penetration-testing, pentest, pentesting, post-exploitation, roadmap, security, web-hacking
 
-
-
 ---
 
 ### 454. udecode/plate
@@ -1517,8 +1408,6 @@ Rich-text editor with AI and shadcn/ui
 
 
 **Topics**：ai, mcp, react, shadcn-ui, slate, typescript, wysiwyg
-
-
 
 ---
 
@@ -1546,8 +1435,6 @@ MCP Toolbox for Databases 是用于数据库的开源 MCP 服务器。
 
 **Topics**：agent, agents, ai, bigquery, clickhouse, cockroachdb, database, elasticsearch, firestore, genai, llm, mcp, mongodb, mysql, oracle, postgresql, redis, server, spanner, tidb
 
-
-
 ---
 
 ### 456. pandao/editor.md
@@ -1574,8 +1461,6 @@ The open source embeddable online markdown editor (component).
 
 **Topics**：codemirror, commonmark, documentation, editor, flowchart, gfm, javascript, jquery, katex, markdown, markdown-editor, markdown-writer, marked, sequence-diagram, toc
 
-
-
 ---
 
 ### 457. TKkk-iOSer/WeChatPlugin-MacOS
@@ -1599,9 +1484,6 @@ The open source embeddable online markdown editor (component).
 
 
 **Topics**：alfred-workflow, macos, plugin, tweak, wechat, weixin
-
-**中文Topics**：阿尔弗雷德工作流程, macos, 插件, 调整, 微信, 微信
-
 
 ---
 
@@ -1629,8 +1511,6 @@ Redis Java 客户端
 
 **Topics**：java, jedis, redis, redis-client, redis-cluster
 
-
-
 ---
 
 ### 459. sindresorhus/ky
@@ -1656,8 +1536,6 @@ Redis Java 客户端
 
 
 **Topics**：fetch, http-client, http-request, javascript, js, json, npm-package, request, rest, tiny, whatwg-fetch
-
-
 
 ---
 
@@ -1685,8 +1563,6 @@ Redis Java 客户端
 
 **Topics**：dao, database, datamapper, graphql, orm, prisma1, serverless
 
-
-
 ---
 
 ### 461. eclipse-vertx/vert.x
@@ -1712,8 +1588,6 @@ Vert.x 是一个用于在 JVM 上构建反应式应用程序的工具包
 
 
 **Topics**：concurrency, event-loop, high-performance, http2, java, jvm, netty, nio, non-blocking, reactive, vertx
-
-
 
 ---
 
@@ -1741,8 +1615,6 @@ Electron 和 Vue.js 快速启动样板，包含 vue-cli 脚手架、常见 Vue �
 
 **Topics**：babel, boilerplate, documentation, electron, electron-builder, electron-packager, end-to-end-testing, es6, unit-testing, vue, vue-cli, webpack
 
-
-
 ---
 
 ### 463. apprenticeharper/DeDRM_tools
@@ -1768,8 +1640,6 @@ DeDRM tools for ebooks
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1797,8 +1667,6 @@ Mail-in-a-Box 通过定义一键式、易于部署的 SMTP+其他所有服务器
 
 **Topics**：email, mail, server, smtp
 
-
-
 ---
 
 ### 465. coredns/coredns
@@ -1824,8 +1692,6 @@ CoreDNS 是一个链接插件的 DNS 服务器
 
 
 **Topics**：cncf, coredns, dns-server, go, plugin, service-discovery
-
-
 
 ---
 
@@ -1853,8 +1719,6 @@ A handy collection of more than 500 native Swift extensions to boost your produc
 
 **Topics**：awesome, carthage, cocoapods, extensions, foundation, ios, macos, mit, open-source, productivity-booster, swift, swift-extensions, swift-library, swift-package-manager, swifterswift, tvos, uikit, unit-testing, watchos, xcode
 
-
-
 ---
 
 ### 467. git-lfs/git-lfs
@@ -1880,8 +1744,6 @@ Git extension for versioning large files
 
 
 **Topics**：git, git-lfs, go
-
-
 
 ---
 
@@ -1909,8 +1771,6 @@ A collection of libraries and tools that help you build adaptive, accessible, an
 
 **Topics**：accessibility, design-systems, react, react-components, ui-components, wai-aria
 
-
-
 ---
 
 ### 469. novnc/noVNC
@@ -1936,8 +1796,6 @@ VNC 客户端 Web 应用程序
 
 
 **Topics**：arraybuffer, html, html-canvas, html5, javascript, modern-browsers, novnc, vnc-client, websockets, websockify, wss
-
-
 
 ---
 
@@ -1965,8 +1823,6 @@ WordPress 入门主题，包含 Laravel Blade 组件和模板、Tailwind CSS 和
 
 **Topics**：acorn, blade, laravel, php, sage, tailwindcss, wordpress, wordpress-laravel, wordpress-starter-theme, wordpress-theme
 
-
-
 ---
 
 ### 471. v2rayA/v2rayA
@@ -1992,8 +1848,6 @@ Project V 的 Web GUI 客户端，支持 VMess、VLESS、SS、SSR、Trojan、Tui
 
 
 **Topics**：gfw, gui, juicity, linux, shadowsocks, shadowsocksr, ssr, trojan, tuic, v2ray
-
-
 
 ---
 
@@ -2021,8 +1875,6 @@ Java 8+ Jar 和 Android APK 逆向工程套件（反编译器、编辑器、调�
 
 **Topics**：android, apk, baksmali, bytecode, bytecode-viewer, cfr, compiler, decompiler, dex2jar, fernflower, hacktoberfest, java, java-decompiler, jsp, krakatau, procyon, recompiler, smali, static-analysis, war
 
-
-
 ---
 
 ### 473. winsiderss/systeminformer
@@ -2048,9 +1900,6 @@ A free, powerful, multi-purpose tool that helps you monitor system resources, de
 
 
 **Topics**：administrator, benchmarking, debugger, monitor, monitor-performance, monitoring, performance, performance-monitoring, performance-tuning, process-manager, process-monitor, processhacker, profiling, realtime, security, system-monitor, systeminformer, task-manager, windows
-
-**中文Topics**：行政人员, 标杆管理, 调试器, 监视器, 监控性能, 监控, 表现, 绩效监控, 性能调优, 流程管理器, 过程监控器, 流程黑客, 剖析, 即时的, 安全, 系统监视器, 系统信息员, 任务管理器, windows
-
 
 ---
 
@@ -2078,9 +1927,6 @@ Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 60
 
 **Topics**：agent, ai, anthropic, claude-code, compression, context-engineering, context-window, cursor, fastapi, langchain, llm, mcp, openai, prompt-engineering, proxy, python, rag, token-optimization, tokens, typescript
 
-**中文Topics**：代理人, ai, anthropic, 克劳德代码, 压缩, 情境工程, 上下文窗口, cursor, 快速API, 朗查恩, llm, mcp, openai, 即时工程, 代理人, python, rag, 代币优化, 代币, typescript
-
-
 ---
 
 ### 475. redis/redis-py
@@ -2106,8 +1952,6 @@ Redis Python 客户端
 
 
 **Topics**：python, redis, redis-client, redis-cluster, redis-py
-
-
 
 ---
 
@@ -2135,9 +1979,6 @@ A lightweight, cryptography-powered, open-source toolkit built to enforce Zero T
 
 **Topics**：cybersecurity, zero-trust, zero-trust-network-access, zero-trust-security
 
-**中文Topics**：网络安全, 零信任, 零信任网络访问, 零信任安全
-
-
 ---
 
 ### 477. FLEXTool/FLEX
@@ -2163,8 +2004,6 @@ An in-app debugging and exploration tool for iOS
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2192,8 +2031,6 @@ CLI 工具，用于从现有基础设施生成 terraform 文件（反向 Terrafo
 
 **Topics**：aws, cloud, gcp, golang, google-cloud, hcl, infrastructure-as-code, kubernetes, terraform, terraform-configurations
 
-
-
 ---
 
 ### 479. kleampa/not-paid
@@ -2219,8 +2056,6 @@ Client did not pay? Add opacity to the body tag and decrease it every day until 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2248,8 +2083,6 @@ Osintgram 是 Instagram 上的 OSINT 工具。它提供了一个交互式 shell�
 
 **Topics**：analysis, hacking, information-gathering, instagram, instagram-account, instagram-api, nickname, osint, osint-python, penetration-testing, python, python3, tool
 
-
-
 ---
 
 ### 481. wasp-lang/open-saas
@@ -2275,8 +2108,6 @@ A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: A
 
 
 **Topics**：ai, authentication, aws-s3, boilerplate, chatgpt, full-stack, google-auth, hacktoberfest, nodejs, open-source, openai-api, postgresql, prisma, react, saas, saas-boilerplate, saas-starter, saas-template, typesafe, typescript
-
-
 
 ---
 
@@ -2304,8 +2135,6 @@ Cryptomator for Windows, macOS, and Linux: Secure client-side encryption for you
 
 **Topics**：cloud-storage, crypto, cryptography, cryptomator, encryption, java, privacy, security
 
-
-
 ---
 
 ### 483. element-hq/element-web
@@ -2331,8 +2160,6 @@ A glossy Matrix collaboration client for the web.
 
 
 **Topics**：hacktoberfest, matrix
-
-
 
 ---
 
@@ -2360,8 +2187,6 @@ AI 代理 用于生成精美 HTML 幻灯片的技能：社论杂志和瑞士布�
 
 **Topics**：ai-agent, claude-code, codex, html-deck, image-generation, ppt, presentation, skill, skills, swiss-design, web-ppt
 
-
-
 ---
 
 ### 485. redis/ioredis
@@ -2387,8 +2212,6 @@ AI 代理 用于生成精美 HTML 幻灯片的技能：社论杂志和瑞士布�
 
 
 **Topics**：nodejs, redis, redis-client, redis-cluster, redis-module, redis-sentinel, typescript
-
-
 
 ---
 
@@ -2416,8 +2239,6 @@ TextMate 是适用于 macOS 10.12 或更高版本的图形文本编辑器
 
 **Topics**：c-plus-plus, cocoa, macos, objective-c-plus-plus, texteditor, textmate
 
-
-
 ---
 
 ### 487. codesandbox/codesandbox-client
@@ -2443,8 +2264,6 @@ An online IDE for rapid web development
 
 
 **Topics**：angular, codesandbox, javascript, preact, react, svelte, vue
-
-
 
 ---
 
@@ -2472,8 +2291,6 @@ An online IDE for rapid web development
 
 **Topics**：framework, fullstack, javascript, react, route, router, routing, rpc, search, searchparams, server-functions, ssr, state-management, typesafe, typescript, url
 
-
-
 ---
 
 ### 489. microsoft/nni
@@ -2499,8 +2316,6 @@ An open source AutoML toolkit for automate machine learning lifecycle, including
 
 
 **Topics**：automated-machine-learning, automl, bayesian-optimization, data-science, deep-learning, deep-neural-network, distributed, feature-engineering, hyperparameter-optimization, hyperparameter-tuning, machine-learning, machine-learning-algorithms, mlops, model-compression, nas, neural-architecture-search, neural-network, python, pytorch, tensorflow
-
-
 
 ---
 
@@ -2528,8 +2343,6 @@ AI 代理的 754 项结构化网络安全技能 · 映射到 5 个框架：MITRE
 
 **Topics**：ai-agents, claude-code, cloud-security, cybersecurity, devsecops, ethical-hacking, incident-response, infosec, llm, malware-analysis, mcp, mitre-attack, nist-csf, osint, penetration-testing, red-team, security, security-automation, threat-hunting, threat-intelligence
 
-
-
 ---
 
 ### 491. encode/httpx
@@ -2555,8 +2368,6 @@ Python 的下一代 HTTP 客户端。 🦋
 
 
 **Topics**：asyncio, http, python, trio
-
-
 
 ---
 
@@ -2584,8 +2395,6 @@ A fast, cross-platform build tool inspired by Make, designed for modern workflow
 
 **Topics**：build-tool, devops, go, make, makefile, task, task-runner, taskfile
 
-
-
 ---
 
 ### 493. google/or-tools
@@ -2611,8 +2420,6 @@ Google's Operations Research tools:
 
 
 **Topics**：combinatorial-optimization, linear-programming, operations-research, optimization, or-tools
-
-
 
 ---
 
@@ -2640,8 +2447,6 @@ Style and Grammar Checker for 25+ Languages
 
 **Topics**：grammar, natural-language, natural-language-processing, proofreading, spellcheck, style-checker
 
-
-
 ---
 
 ### 495. transmission/transmission
@@ -2667,8 +2472,6 @@ Official Transmission BitTorrent client repository
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2696,8 +2499,6 @@ Mono 开源 ECMA CLI、C# 和 .NET 实现。
 
 **Topics**：android, csharp, dotnet, garbage-collector, ios, jit, runtime, xamarin
 
-
-
 ---
 
 ### 497. limetext/lime
@@ -2723,8 +2524,6 @@ Open source API-compatible alternative to the text editor Sublime Text
 
 
 **Topics**：editor, golang, text-editor
-
-
 
 ---
 
@@ -2752,8 +2551,6 @@ Command line interface for testing internet bandwidth using speedtest.net
 
 **Topics**：python, python-library, python-script, speedtest
 
-
-
 ---
 
 ### 499. analysis-tools-dev/static-analysis
@@ -2780,8 +2577,6 @@ Command line interface for testing internet bandwidth using speedtest.net
 
 **Topics**：analysis, awesome-list, code-quality, hacktoberfest, linter, sast, static-analysis, static-analyzers, static-code-analysis
 
-
-
 ---
 
 ### 500. WEIFENG2333/VideoCaptioner
@@ -2807,9 +2602,6 @@ Command line interface for testing internet bandwidth using speedtest.net
 
 
 **Topics**：ai, subtitle, translate, video-subtile
-
-**中文Topics**：ai, 字幕, 翻译, 视频字幕
-
 
 ---
 

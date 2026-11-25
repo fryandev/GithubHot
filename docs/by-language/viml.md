@@ -1,7 +1,7 @@
 # 💻 VimL 热门项目
 
 > 使用 VimL 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **4** 个项目
 
@@ -33,8 +33,6 @@ The ultimate vim distribution
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. yangyangwithgnu/use_vim_as_ide
@@ -60,8 +58,6 @@ use vim as IDE
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ vim 文本编辑器的精确配色方案
 
 **Topics**：-
 
-
-
 ---
 
 ### 4. kien/ctrlp.vim
@@ -116,8 +110,6 @@ Fuzzy file, buffer, mru, tag, etc finder.
 
 
 **Topics**：-
-
-
 
 ---
 

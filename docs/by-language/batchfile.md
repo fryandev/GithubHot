@@ -1,7 +1,7 @@
 # 💻 Batchfile 热门项目
 
 > 使用 Batchfile 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **14** 个项目
 
@@ -33,9 +33,6 @@ Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Onl
 
 **Topics**：activator, hwid, kms, kms38, massgrave, massgravel, microsoft, microsoft365, office, office365, ohook, powershell, tsforge, windows, windows-10, windows-11
 
-**中文Topics**：激活工具, hwid, kms, kms38, massgrave, massgravel, microsoft, microsoft365, office, office365, ohook, powershell, tsforge, windows, windows-10, windows-11
-
-
 ---
 
 ### 2. realpython/python-guide
@@ -62,9 +59,6 @@ Python 最佳实践指南，为人类编写。
 
 **Topics**：book, guide, python
 
-**中文Topics**：书, 指导, python
-
-
 ---
 
 ### 3. Flowseal/zapret-discord-youtube
@@ -88,8 +82,6 @@ Python 最佳实践指南，为人类编写。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -117,8 +109,6 @@ Python 最佳实践指南，为人类编写。
 
 **Topics**：ame-wizard, atlas, atlasos, debloat, fps, gaming, latency, open-source, opensource, performance, privacy, security, tweaks, windows
 
-
-
 ---
 
 ### 5. AveYo/MediaCreationTool.bat
@@ -144,8 +134,6 @@ Universal MCT wrapper script for all Windows 10/11 versions from 1507 to 21H2!
 
 
 **Topics**：iso, tpm-bypass, windows, windows10, windows11
-
-
 
 ---
 
@@ -173,9 +161,6 @@ Java 开发人员面试问题与解答
 
 **Topics**：interview, interview-questions, java
 
-**中文Topics**：面试, 面试问题, java
-
-
 ---
 
 ### 7. WindowsAddict/IDM-Activation-Script
@@ -201,8 +186,6 @@ An open source tool to activate and reset trial of Internet Download Manager
 
 
 **Topics**：ias, idm, idm-activation-script, idm-crack, idm-trial-reset, internet-download-manager
-
-
 
 ---
 
@@ -230,8 +213,6 @@ A tool which is uses to remove Windows Defender in Windows 8.x, Windows 10 (ever
 
 **Topics**：defender, defender-disabler, defender-remover, security, tweaking, windows, windows-defender
 
-
-
 ---
 
 ### 9. FongMi/Release
@@ -255,8 +236,6 @@ A tool which is uses to remove Windows Defender in Windows 8.x, Windows 10 (ever
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -284,8 +263,6 @@ Tron
 
 **Topics**：-
 
-
-
 ---
 
 ### 11. Prodesire/Python-Guide-CN
@@ -311,8 +288,6 @@ Python最佳实践指南。《Hitchhiker's Guide to Python》的中文翻译。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -340,8 +315,6 @@ Uninstall Microsoft Edge with an executable or batch script.
 
 **Topics**：batch, edge, exe, microsoft, python, removal, remove, remover, script, uninstall, uninstaller, windows
 
-
-
 ---
 
 ### 13. DiligentGraphics/DiligentEngine
@@ -368,8 +341,6 @@ A modern cross-platform low-level graphics library and rendering framework
 
 **Topics**：3d-engine, d3d11, d3d12, directx, directx11, directx12, gamedev, graphics-engine, graphics-library, graphics-programming, ibl, opengl, opengl-es, pbr, ray-tracing, raytracing, renderer, rendering, vulkan, vulkan-game-engine
 
-
-
 ---
 
 ### 14. JoasASantos/REA-Prompts
@@ -393,9 +364,6 @@ REAP - Prompts for you to use REA (Reverse Engineer Anything), get the most out 
 
 
 **Topics**：prompt-engineering, rea, reverse-enginnering
-
-**中文Topics**：prompt-engineering, rea, reverse-enginnering
-
 
 ---
 

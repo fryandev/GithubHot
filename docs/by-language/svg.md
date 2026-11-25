@@ -1,7 +1,7 @@
 # 💻 SVG 热门项目
 
 > 使用 SVG 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **3** 个项目
 
@@ -33,8 +33,6 @@ Showcase your skills on your Github readme or resumé with ease ✨
 
 **Topics**：github-profile, github-readme, icons, readme-stats
 
-
-
 ---
 
 ### 2. n3r4zzurr0/svg-spinners
@@ -61,8 +59,6 @@ A collection of 24 x 24 dp SVG spinners! (CSS & SMIL)
 
 **Topics**：svg-animated-icons
 
-
-
 ---
 
 ### 3. gilbarbara/logos
@@ -88,8 +84,6 @@ A huge collection of SVG logos
 
 
 **Topics**：logos, svg
-
-
 
 ---
 

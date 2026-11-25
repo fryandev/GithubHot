@@ -1,7 +1,7 @@
 # 💻 Cuda 热门项目
 
 > 使用 Cuda 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **8** 个项目
 
@@ -33,8 +33,6 @@ LLM training in simple, raw C/CUDA
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. NVlabs/instant-ngp
@@ -60,8 +58,6 @@ Instant neural graphics primitives: lightning fast NeRF and more
 
 
 **Topics**：3d-reconstruction, computer-graphics, computer-vision, cuda, function-approximation, machine-learning, nerf, neural-network, real-time, real-time-rendering, realtime, signed-distance-functions
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Instant neural graphics primitives: lightning fast NeRF and more
 
 **Topics**：cuda, cuda-12, cuda-cpp, cuda-demo, cuda-kernel, cuda-kernels, cuda-library, cuda-toolkit, flash-attention, hgemm, learn-cuda, leet-cuda
 
-
-
 ---
 
 ### 4. HigherOrderCO/HVM2
@@ -116,8 +110,6 @@ Rust 中的大规模并行、最佳函数运行时
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -145,8 +137,6 @@ DeepEP：高效的专家并行通信库
 
 **Topics**：-
 
-
-
 ---
 
 ### 6. deepseek-ai/DeepGEMM
@@ -172,8 +162,6 @@ DeepGEMM：干净高效的 FP8 GEMM 内核，具有细粒度的缩放功能
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Code and data for paper "Deep Painterly Harmonization": https://arxiv.org/abs/18
 
 **Topics**：-
 
-
-
 ---
 
 ### 8. leoxiaobin/deep-high-resolution-net.pytorch
@@ -228,8 +214,6 @@ The project is an official implementation of our CVPR2019 paper "Deep High-Resol
 
 
 **Topics**：coco-keypoints-detection, deep-high-resolution-net, deep-learning, high-resolution-net, human-pose-estimation, mpii, mpii-dataset, mscoco-keypoint
-
-
 
 ---
 

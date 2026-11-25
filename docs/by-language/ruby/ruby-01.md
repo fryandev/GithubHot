@@ -1,7 +1,7 @@
 # 💻 Ruby 热门项目 - 第 1 页
 
 > 使用 Ruby 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **174** 个项目
 （第 1/2 页）
@@ -33,9 +33,6 @@ Ruby on Rails
 
 **Topics**：activejob, activerecord, framework, html, mvc, rails, ruby
 
-**中文Topics**：活跃的工作, 活动记录, 框架, html, mvc, 导轨, ruby
-
-
 ---
 
 ### 2. jekyll/jekyll
@@ -61,9 +58,6 @@ Ruby on Rails
 
 
 **Topics**：blog-engine, jekyll, liquid, markdown, ruby, static-site-generator
-
-**中文Topics**：博客引擎, jekyll, liquid, markdown, ruby, 静态网站生成器
-
 
 ---
 
@@ -91,9 +85,6 @@ Ruby on Rails
 
 **Topics**：brew, homebrew, macos, package-manager, ruby
 
-**中文Topics**：brew, homebrew, macos, 包管理器, ruby
-
-
 ---
 
 ### 4. maybe-finance/maybe
@@ -119,9 +110,6 @@ The personal finance app for everyone
 
 
 **Topics**：finance, hotwire, personal-finance, postgresql, ruby, ruby-on-rails, stimulusjs, turbo
-
-**中文Topics**：金融, hotwire, 个人理财, postgresql, ruby, ruby-on-rails, stimulusjs, turbo
-
 
 ---
 
@@ -149,9 +137,6 @@ Your self-hosted, globally interconnected microblogging community
 
 **Topics**：activity-stream, activitypub, docker, fediverse, mastodon, microblog, social-network, social-web, webfinger
 
-**中文Topics**：activity-stream, activitypub, docker, 联邦宇宙, mastodon, 微博客, 社交网络, 社交web, webfinger
-
-
 ---
 
 ### 6. discourse/discourse
@@ -177,9 +162,6 @@ A platform for community discussion. Free, open, simple.
 
 
 **Topics**：discourse, ember, forum, javascript, postgresql, rails, ruby
-
-**中文Topics**：discourse, ember, 论坛, javascript, postgresql, rails, ruby
-
 
 ---
 
@@ -207,9 +189,6 @@ Metasploit渗透测试框架
 
 **Topics**：hacktoberfest
 
-**中文Topics**：hacktoberfest
-
-
 ---
 
 ### 8. huginn/huginn
@@ -235,9 +214,6 @@ Create agents that monitor and act on your behalf.  Your agents are standing by!
 
 
 **Topics**：agent, automation, feed, feedgenerator, huginn, monitoring, notifications, rss, scraper, twitter, twitter-streaming, webscraping
-
-**中文Topics**：代理, 自动化, 订阅源, feed生成器, huginn, 监控, 通知, rss, 爬虫, twitter, twitter流, 网页爬取
-
 
 ---
 
@@ -265,9 +241,6 @@ Create agents that monitor and act on your behalf.  Your agents are standing by!
 
 **Topics**：android, apps, automation, deployment, fastlane, hacktoberfest, ios, mobile, ruby, screenshots
 
-**中文Topics**：android, 应用, 自动化, 部署, fastlane, hacktoberfest, ios, 移动端, ruby, 截图
-
-
 ---
 
 ### 10. freeCodeCamp/devdocs
@@ -293,9 +266,6 @@ API文档浏览器
 
 
 **Topics**：api-documentation, app, devdocs, developer-tools, docs, documentation, documentation-tool, offline, pwa
-
-**中文Topics**：api文档, 应用, devdocs, 开发者工具, 文档, 文档, 文档工具, 离线, pwa
-
 
 ---
 
@@ -323,9 +293,6 @@ A curated list of engineering blogs
 
 **Topics**：engineering-blogs, lists, programming-blogs, software-development, tech
 
-**中文Topics**：技术博客, 列表, 编程博客, 软件开发, 技术
-
-
 ---
 
 ### 12. chatwoot/chatwoot
@@ -351,8 +318,6 @@ Open-source live-chat, email support, omni-channel desk. An alternative to Inter
 
 
 **Topics**：actioncable, chat-widget, conversation, customer-support, dashboard, design, docker, docker-image, heroku, intercom, javascript, livechat, opensource, rails, ruby, sass, vuejs, whatsapp, zendesk
-
-
 
 ---
 
@@ -380,8 +345,6 @@ A curated list of awesome awesomeness
 
 **Topics**：-
 
-
-
 ---
 
 ### 14. Homebrew/homebrew-cask
@@ -407,8 +370,6 @@ A curated list of awesome awesomeness
 
 
 **Topics**：cask, hacktoberfest, homebrew
-
-
 
 ---
 
@@ -436,8 +397,6 @@ A curated list of awesome awesomeness
 
 **Topics**：core, formulae, hacktoberfest, homebrew, ruby, tap
 
-
-
 ---
 
 ### 16. hashicorp/vagrant
@@ -463,8 +422,6 @@ Vagrant 是一个用于构建和分发开发环境的工具。
 
 
 **Topics**：automation, ruby, vagrant, virtualization
-
-
 
 ---
 
@@ -492,8 +449,6 @@ GitLab CE Mirror | Please open new issues in our issue tracker on GitLab.com
 
 **Topics**：gitlab, rails, ruby
 
-
-
 ---
 
 ### 18. heartcombo/devise
@@ -519,8 +474,6 @@ Flexible authentication solution for Rails with Warden.
 
 
 **Topics**：authentication, devise, rails, ruby
-
-
 
 ---
 
@@ -548,8 +501,6 @@ Ruby 编程语言
 
 **Topics**：c, jit, language, object-oriented, programming-language, ruby, ruby-language, rust
 
-
-
 ---
 
 ### 20. matteocrippa/awesome-swift
@@ -575,8 +526,6 @@ A collaborative list of awesome Swift libraries and resources. Feel free to cont
 
 
 **Topics**：awesome, awesome-list, awesome-lists, awesome-swift, ios, linux, list, lists, swift, swift-extensions, swift-framework, swift-language, swift-library
-
-
 
 ---
 
@@ -604,8 +553,6 @@ For empowering community 🌱
 
 **Topics**：community, discussion, feedback, hacktoberfest, open-source, rails, ruby
 
-
-
 ---
 
 ### 22. github/explore
@@ -631,8 +578,6 @@ GitHub 上社区策划的主题和集合页面
 
 
 **Topics**：collections, community-driven, explore, github, topics
-
-
 
 ---
 
@@ -660,8 +605,6 @@ Open-source headless eCommerce platform with REST API, TypeScript SDK, and Next.
 
 **Topics**：b2b-commerce, e-commerce, ecommerce, ecommerce-api, ecommerce-framework, ecommerce-platform, headless, headless-commerce, headless-ecommerce, marketplace, multi-tenant, multi-vendor, multi-vendor-ecommerce, open-source, spree-commerce
 
-
-
 ---
 
 ### 24. lewagon/setup
@@ -687,8 +630,6 @@ Le Wagon 学生人工智能软件开发训练营第一天的设置说明
 
 
 **Topics**：ruby, setup
-
-
 
 ---
 
@@ -716,8 +657,6 @@ Language Savant. If your repository's language is being reported incorrectly, se
 
 **Topics**：language-grammars, language-statistics, linguistic, syntax-highlighting
 
-
-
 ---
 
 ### 26. opf/openproject
@@ -743,8 +682,6 @@ OpenProject 是领先的开源项目管理软件。
 
 
 **Topics**：angular, bcf, boards, bug-tracker, gantt, gantt-chart, ifc, issue-tracker, kanban, openproject, project-management, project-planning, roadmap, ruby, scrum, timeline, workflows
-
-
 
 ---
 
@@ -772,8 +709,6 @@ Open source DocuSign alternative. Create, fill, and sign digital documents ✍�
 
 **Topics**：document-signing, documents, e-signature, hotwired-turbo, open-source, pdf, pdf-sign, pdf-signature, ruby-on-rails, self-hosted, tailwindcss, vue, webpack
 
-
-
 ---
 
 ### 28. CocoaPods/CocoaPods
@@ -799,9 +734,6 @@ Cocoa 依赖管理器。
 
 
 **Topics**：cocoapods, dependency-manager, ios, mac, objective-c, package-manager, swift
-
-**中文Topics**：可可足类, 依赖管理器, ios, 苹果, 目标-c, 包管理器, swift
-
 
 ---
 
@@ -829,8 +761,6 @@ Cocoa 依赖管理器。
 
 **Topics**：mail, mail-server, postal, ruby, smtp
 
-
-
 ---
 
 ### 30. diaspora/diaspora
@@ -856,8 +786,6 @@ A privacy-aware, distributed, open source social network.
 
 
 **Topics**：decentralized, distributed, federated, hacktoberfest, rails, ruby, social-network
-
-
 
 ---
 
@@ -885,8 +813,6 @@ Ruby 静态代码分析器和格式化程序，基于社区 Ruby 风格指南。
 
 **Topics**：code-formatter, hacktoberfest, linter, rubocop, ruby, static-code-analysis
 
-
-
 ---
 
 ### 32. sidekiq/sidekiq
@@ -912,8 +838,6 @@ Simple, efficient background processing for Ruby
 
 
 **Topics**：background-jobs, jobs, ruby, sidekiq
-
-
 
 ---
 
@@ -941,8 +865,6 @@ A simple, Git-powered wiki with a local frontend and support for many kinds of m
 
 **Topics**：documentation, documentation-tool, gollum, jruby-support, markdown, ruby, wiki
 
-
-
 ---
 
 ### 34. faker-ruby/faker
@@ -968,8 +890,6 @@ A library for generating fake data such as names, addresses, and phone numbers.
 
 
 **Topics**：fake, ruby
-
-
 
 ---
 
@@ -997,8 +917,6 @@ Fluentd：统一日志记录层（CNCF下的项目）
 
 **Topics**：cncf, data-collector, fluentd, logging, ruby
 
-
-
 ---
 
 ### 36. neutraltone/awesome-stock-resources
@@ -1024,8 +942,6 @@ Fluentd：统一日志记录层（CNCF下的项目）
 
 
 **Topics**：awesome, awesome-list, font, free-photos, icon-font, icons, list, music, patterns, stock-photography, stock-photos, stock-videos, templates, weather-icons
-
-
 
 ---
 
@@ -1053,8 +969,6 @@ A deployment automation tool built on Ruby, Rake, and SSH.
 
 **Topics**：capistrano, deployment, ruby, ssh
 
-
-
 ---
 
 ### 38. basecamp/kamal
@@ -1080,8 +994,6 @@ Deploy web apps anywhere.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1109,8 +1021,6 @@ An uroboros program with 100+ programming languages
 
 **Topics**：quine
 
-
-
 ---
 
 ### 40. sinatra/sinatra
@@ -1136,8 +1046,6 @@ Classy web-development dressed in a DSL (official / canonical repo)
 
 
 **Topics**：rack, ruby, sinatra, web-framework
-
-
 
 ---
 
@@ -1165,8 +1073,6 @@ Manage complex tmux sessions easily
 
 **Topics**：-
 
-
-
 ---
 
 ### 42. activeadmin/activeadmin
@@ -1192,8 +1098,6 @@ Ruby on Rails 应用程序的管理框架。
 
 
 **Topics**：activeadmin, admin-ui, arbre, rails, ruby
-
-
 
 ---
 
@@ -1221,8 +1125,6 @@ Liquid markup language. Safe, customer facing template language for flexible web
 
 **Topics**：-
 
-
-
 ---
 
 ### 44. community/community
@@ -1249,8 +1151,6 @@ Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codes
 
 **Topics**：feedback, github, github-actions, github-codespaces, github-discussions, github-enterprise, github-issues, github-mobile, github-packages, github-releases, github-sponsors
 
-
-
 ---
 
 ### 45. DeathKing/Learning-SICP
@@ -1274,9 +1174,6 @@ MIT视频公开课《计算机程序的构造和解释》中文化项目及课�
 
 
 **Topics**：compiler-principles, functional-programming, interpreters, open-course, scheme, sicp
-
-**中文Topics**：编译器原理, 函数式编程, 口译员, 开放课程, 方案, 西客普
-
 
 ---
 
@@ -1304,8 +1201,6 @@ Effing package management! Build packages for multiple platforms (deb, rpm, etc)
 
 **Topics**：packaging
 
-
-
 ---
 
 ### 47. ubicloud/ubicloud
@@ -1332,8 +1227,6 @@ AWS 的开源替代品。弹性计算、块存储（非复制）、防火墙和�
 
 **Topics**：bare-metal, cloud, github-actions, hosting, kubernetes, linux, managed-cloud, open, opensource, portable, postgresql, ruby
 
-
-
 ---
 
 ### 48. greatghoul/remote-working
@@ -1357,9 +1250,6 @@ AWS 的开源替代品。弹性计算、块存储（非复制）、防火墙和�
 
 
 **Topics**：china, freelancer, remote-work, remote-workers, soho, telecommunications, work-from-home
-
-**中文Topics**：中国, 自由职业者, 远程工作, 远程工作者, 苏豪区, 电信, 在家工作
-
 
 ---
 
@@ -1387,8 +1277,6 @@ Octopress 是一个专为 Jekyll 博客而设计的框架。它易于配置和�
 
 **Topics**：-
 
-
-
 ---
 
 ### 50. thoughtbot/paperclip
@@ -1414,8 +1302,6 @@ ActiveRecord 的轻松文件附件管理
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1443,8 +1329,6 @@ Web 应用程序的验收测试框架
 
 **Topics**：hacktoberfest
 
-
-
 ---
 
 ### 52. freeCodeCamp/how-to-contribute-to-open-source
@@ -1470,8 +1354,6 @@ A guide to contributing to open source
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1499,8 +1381,6 @@ Sell stuff and see what sticks
 
 **Topics**：-
 
-
-
 ---
 
 ### 54. resque/resque
@@ -1526,9 +1406,6 @@ Resque 是一个 Redis 支持的 Ruby 库，用于创建后台作业，将它们
 
 
 **Topics**：asynchronous-tasks, asynctask, background-jobs, background-service, background-worker, job-management, job-queue, job-scheduler, queue, ruby
-
-**中文Topics**：异步任务, asynctask, background-jobs, 后台服务, 后台工作者, 工作管理, 作业队列, job-scheduler, 队列, ruby
-
 
 ---
 
@@ -1556,8 +1433,6 @@ An opinionated framework for creating REST-like APIs in Ruby.
 
 **Topics**：api, grape, hacktoberfest, ruby
 
-
-
 ---
 
 ### 56. thoughtbot/factory_bot
@@ -1583,8 +1458,6 @@ A library for setting up Ruby objects as test data.
 
 
 **Topics**：factories, factory-bot, factory-girl, fixtures, rails, ruby, rubygems, testing, thoughtbot
-
-
 
 ---
 
@@ -1612,8 +1485,6 @@ Chef Infra，一个强大的自动化平台，可将基础设施转换为代码�
 
 **Topics**：automation, cfgmgt, chef, deployment, devops, hacktoberfest, infrastructure
 
-
-
 ---
 
 ### 58. wpscanteam/wpscan
@@ -1639,8 +1510,6 @@ WPScan WordPress 安全扫描器。为安全专业人员和博客维护人员编
 
 
 **Topics**：hacking-tool, scan, scanner, security, security-scanner, wordpress, wpscan, wpvulndb
-
-
 
 ---
 
@@ -1668,8 +1537,6 @@ A guide for programming in style.
 
 **Topics**：-
 
-
-
 ---
 
 ### 60. carrierwaveuploader/carrierwave
@@ -1695,8 +1562,6 @@ Classier solution for file uploads for Rails, Sinatra and other Ruby web framewo
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1724,8 +1589,6 @@ RailsAdmin 是一个 Rails 引擎，提供易于使用的界面来管理数据
 
 **Topics**：-
 
-
-
 ---
 
 ### 62. puppetlabs/puppet
@@ -1751,8 +1614,6 @@ Server automation framework and application
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1780,8 +1641,6 @@ Instruct, Inc. 的开放式 LMS
 
 **Topics**：canvas-lms, gerrit-mirror, instructure
 
-
-
 ---
 
 ### 64. github/markup
@@ -1807,8 +1666,6 @@ Determines which markup library to use to render a content file (e.g. README) on
 
 
 **Topics**：readme
-
-
 
 ---
 
@@ -1836,8 +1693,6 @@ A Lightweight Sass Tool Set
 
 **Topics**：bourbon, bourbon-family, css, sass, sass-functions, sass-library, sass-mixins, scss
 
-
-
 ---
 
 ### 66. kaminari/kaminari
@@ -1863,8 +1718,6 @@ A Lightweight Sass Tool Set
 
 
 **Topics**：kaminari, pagination, rails, ruby
-
-
 
 ---
 
@@ -1892,8 +1745,6 @@ Rails 的表单变得简单！它与简单的 DSL 相关，对标记没有意见
 
 **Topics**：dsl, form-builder, rails, rails-helper, ruby
 
-
-
 ---
 
 ### 68. puma/puma
@@ -1919,8 +1770,6 @@ A Ruby/Rack web server built for parallelism
 
 
 **Topics**：multithreading, rack, ruby, server
-
-
 
 ---
 
@@ -1948,8 +1797,6 @@ Ruby 中的 Cron 职位
 
 **Topics**：-
 
-
-
 ---
 
 ### 70. Freika/dawarich
@@ -1975,8 +1822,6 @@ Your favorite self-hostable alternative to Google Timeline (Google Location Hist
 
 
 **Topics**：google-maps, gpslogger, hacktoberfest, homelab, maps, memory, owntracks, self-hosted, timeline
-
-
 
 ---
 
@@ -2004,8 +1849,6 @@ Postgres 的性能仪表板
 
 **Topics**：-
 
-
-
 ---
 
 ### 72. omniauth/omniauth
@@ -2031,8 +1874,6 @@ OmniAuth 是一个利用 Rack 中间件的灵活身份验证系统。
 
 
 **Topics**：authentication, hacktoberfest, omniauth, ruby
-
-
 
 ---
 
@@ -2060,8 +1901,6 @@ Minimal authorization through OO design and pure Ruby classes
 
 **Topics**：ruby
 
-
-
 ---
 
 ### 74. basecamp/fizzy
@@ -2087,8 +1926,6 @@ Kanban as it should be. Not as it has been.
 
 
 **Topics**：hotwire, kanban, rails, ruby
-
-
 
 ---
 
@@ -2116,8 +1953,6 @@ redmine 代码源镜像 - 官方 Subversion 存储库位于 https://svn.redmine.
 
 **Topics**：-
 
-
-
 ---
 
 ### 76. progit/progit
@@ -2143,8 +1978,6 @@ Pro Git 书籍内容，第一版 - 此内容已弃用。请参阅第二版 [prog
 
 
 **Topics**：book, deprecated
-
-
 
 ---
 
@@ -2172,8 +2005,6 @@ YADR - 你见过的最好的 vim、git、zsh 插件和最干净的 vimrc
 
 **Topics**：-
 
-
-
 ---
 
 ### 78. we-promise/sure
@@ -2199,8 +2030,6 @@ The personal finance app for everyone (by everyone)
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2228,8 +2057,6 @@ Automatically generate change log from your tags, issues, labels and pull reques
 
 **Topics**：changelog, changelog-generator, generator, github-api, github-extension, hacktoberfest, labels, markdown, notable-changes, ruby
 
-
-
 ---
 
 ### 80. chyingp/nodejs-learning-guide
@@ -2253,9 +2080,6 @@ Nodejs学习笔记以及经验总结，公众号"程序猿小卡"
 
 
 **Topics**：crypto, express, nodejs
-
-**中文Topics**：crypto, 表达, nodejs
-
 
 ---
 
@@ -2283,8 +2107,6 @@ Nodejs学习笔记以及经验总结，公众号"程序猿小卡"
 
 **Topics**：refactoring, ruby, rubygem, scientist
 
-
-
 ---
 
 ### 82. presidentbeef/brakeman
@@ -2310,8 +2132,6 @@ A static analysis security vulnerability scanner for Ruby on Rails applications
 
 
 **Topics**：brakeman, rails, ruby, security, security-audit, security-tools, security-vulnerability, static-analysis, vulnerabilities
-
-
 
 ---
 
@@ -2339,8 +2159,6 @@ Track changes to your rails models
 
 **Topics**：activerecord, audit, log, rails, ruby
 
-
-
 ---
 
 ### 84. middleman/middleman
@@ -2366,8 +2184,6 @@ Hand-crafted frontend development
 
 
 **Topics**：middleman, static-site-generator
-
-
 
 ---
 
@@ -2395,8 +2211,6 @@ Complete Ruby geocoding solution.
 
 **Topics**：geocoding, geocoding-api, geocoding-objects, geocoding-requests
 
-
-
 ---
 
 ### 86. urbanadventurer/WhatWeb
@@ -2422,8 +2236,6 @@ Next generation web scanner
 
 
 **Topics**：application-security, appsec, hacking, hacking-tools, kali-linux, network-security, owasp, penetration-test, penetration-testing, penetration-testing-tools, pentest, pentesting, pentesting-tools, recon, ruby, scanner, security, security-tools, web, web-hacking
-
-
 
 ---
 
@@ -2451,8 +2263,6 @@ Swift 和 Objective-C 的深情文档
 
 **Topics**：ruby, sourcekit, sourcekitten, swift, xcode
 
-
-
 ---
 
 ### 88. flyerhzm/bullet
@@ -2478,8 +2288,6 @@ help to kill N+1 queries and unused eager loading
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2507,8 +2315,6 @@ Active Merchant 是一个从 Shopify 中提取的简单支付抽象库。该项�
 
 **Topics**：-
 
-
-
 ---
 
 ### 90. ankane/searchkick
@@ -2534,8 +2340,6 @@ Intelligent search made easy
 
 
 **Topics**：elasticsearch, opensearch, rails
-
-
 
 ---
 
@@ -2563,8 +2367,6 @@ A runtime developer console and IRB alternative with powerful introspection capa
 
 **Topics**：console, debugger, introspection, irb, pry, reflection, ruby, runtime
 
-
-
 ---
 
 ### 92. rubygems/bundler
@@ -2590,8 +2392,6 @@ Manage your Ruby application's gem dependencies
 
 
 **Topics**：dependency-manager, ruby, rubygems
-
-
 
 ---
 
@@ -2619,8 +2419,6 @@ Better error page for Rack apps
 
 **Topics**：-
 
-
-
 ---
 
 ### 94. bkeepers/dotenv
@@ -2646,8 +2444,6 @@ A Ruby gem to load environment variables from `.env`.
 
 
 **Topics**：dotenv, ruby
-
-
 
 ---
 
@@ -2675,8 +2471,6 @@ A modular Ruby web server interface.
 
 **Topics**：rack, ruby, web
 
-
-
 ---
 
 ### 96. rmosolgo/graphql-ruby
@@ -2702,8 +2496,6 @@ GraphQL 的 Ruby 实现
 
 
 **Topics**：graphql, graphql-ruby, hacktoberfest, rails, relay, ruby
-
-
 
 ---
 
@@ -2731,8 +2523,6 @@ Chinese-specific configuration to improve your favorite DNS server. Best partner
 
 **Topics**：-
 
-
-
 ---
 
 ### 98. TheOdinProject/theodinproject
@@ -2758,8 +2548,6 @@ Main website for The Odin Project
 
 
 **Topics**：curriculum, odin, ruby, ruby-on-rails, theodinproject
-
-
 
 ---
 
@@ -2787,8 +2575,6 @@ Simple, but flexible HTTP client library, with support for multiple backends.
 
 **Topics**：-
 
-
-
 ---
 
 ### 100. ankane/chartkick
@@ -2814,8 +2600,6 @@ Create beautiful JavaScript charts with one line of Ruby
 
 
 **Topics**：chartjs, charts, google-charts, highcharts, visualization
-
-
 
 ---
 

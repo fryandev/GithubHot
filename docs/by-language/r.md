@@ -1,7 +1,7 @@
 # 💻 R 热门项目
 
 > 使用 R 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **7** 个项目
 
@@ -33,8 +33,6 @@
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. hadley/r4ds
@@ -60,8 +58,6 @@ R 数据科学：一本书
 
 
 **Topics**：book, bookdown, data-science, r
-
-
 
 ---
 
@@ -89,8 +85,6 @@ An implementation of the Grammar of Graphics in R
 
 **Topics**：data-visualisation, r, visualisation
 
-
-
 ---
 
 ### 4. qinwf/awesome-R
@@ -116,8 +110,6 @@ A curated list of awesome R packages, frameworks and software.
 
 
 **Topics**：awesome, awesome-list, data-analysis, data-science, list, r, rstats
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Easy interactive web applications with R
 
 **Topics**：r, reactive, rstudio, shiny, web-app, web-development
 
-
-
 ---
 
 ### 6. tidyverse/dplyr
@@ -173,8 +163,6 @@ dplyr：数据操作语法
 
 **Topics**：data-manipulation, grammar, r
 
-
-
 ---
 
 ### 7. cxli233/FriendsDontLetFriends
@@ -200,8 +188,6 @@ Friends don't let friends make certain types of data visualization - What are th
 
 
 **Topics**：data-visualization, r
-
-
 
 ---
 

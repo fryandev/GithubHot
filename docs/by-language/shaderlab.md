@@ -1,7 +1,7 @@
 # 💻 ShaderLab 热门项目
 
 > 使用 ShaderLab 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **3** 个项目
 
@@ -33,8 +33,6 @@ A very simple toon lit shader example, for you to learn writing custom lit shade
 
 **Topics**：character, hlsl, lit, outline, shader, toon, unity, urp
 
-
-
 ---
 
 ### 2. candycat1992/Unity_Shaders_Book
@@ -61,8 +59,6 @@ A very simple toon lit shader example, for you to learn writing custom lit shade
 
 **Topics**：-
 
-
-
 ---
 
 ### 3. QianMo/Awesome-Unity-Shader
@@ -88,8 +84,6 @@ A very simple toon lit shader example, for you to learn writing custom lit shade
 
 
 **Topics**：awesome, graphics-programming, posteffect, shader, shaderlab, unity, unity-shader, unity3d-shader
-
-
 
 ---
 

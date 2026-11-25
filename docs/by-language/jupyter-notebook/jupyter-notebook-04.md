@@ -1,7 +1,7 @@
 # 💻 Jupyter Notebook 热门项目 - 第 4 页
 
 > 使用 Jupyter Notebook 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **342** 个项目
 （第 4/4 页）
@@ -33,8 +33,6 @@ A comprehensive machine learning repository containing 30+ notebooks on differen
 
 **Topics**：computer-vision, data-analysis, data-science, data-visualization, datascience, deep-learning, keras, machine-learning, matplotlib, neural-networks, nlp, numpy, open-source, pandas, python, scikit-learn, seaborn, tensorflow
 
-
-
 ---
 
 ### 302. naganandy/graph-based-deep-learning-literature
@@ -60,8 +58,6 @@ links to conference publications in graph-based deep learning
 
 
 **Topics**：conference-publications, deep-learning, graph, graph-convolutional-networks, graph-neural-networks, graph-representation-learning, neural-networks
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Performance analysis of predictive (alpha) stock factors
 
 **Topics**：algorithmic-trading, finance, jupyter, numpy, pandas, python
 
-
-
 ---
 
 ### 304. BinRoot/TensorFlow-Book
@@ -116,8 +110,6 @@ Accompanying source code for Machine Learning with TensorFlow. Refer to the book
 
 
 **Topics**：autoencoder, book, classification, clustering, convolutional-neural-networks, linear-regression, logistic-regression, machine-learning, regression, reinforcement-learning, tensorflow
-
-
 
 ---
 
@@ -145,8 +137,6 @@ A clean implementation based on AlphaZero for any game in any framework + tutori
 
 **Topics**：alpha-zero, alphago, alphago-zero, alphazero, deep-learning, gobang, gomoku, keras, mcts, monte-carlo-tree-search, neural-network, othello, pytorch, reinforcement-learning, self-play, tensorflow, tf
 
-
-
 ---
 
 ### 306. AnswerDotAI/nbdev
@@ -172,8 +162,6 @@ Create delightful software with Jupyter Notebooks
 
 
 **Topics**：conda, developer-tools, documentation-generator, documentation-tool, fastai, jupyter, jupyter-notebooks, literate-programming, nbdev, pypi, python, python-modules
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Go to https://github.com/pytorch/tutorials - this repo is deprecated and no long
 
 **Topics**：natural-language-generation, natural-language-processing, nlg, nlp, seq2seq
 
-
-
 ---
 
 ### 308. dsgiitr/d2l-pytorch
@@ -229,8 +215,6 @@ This project reproduces the book Dive Into Deep Learning (https://d2l.ai/), adap
 
 **Topics**：book, computer-vision, d2l, data-science, deep-learning, dive-into-deep-learning, mxnet, nlp, pytorch, pytorch-implmention
 
-
-
 ---
 
 ### 309. phodal/understand-prompt
@@ -254,9 +238,6 @@ This project reproduces the book Dive Into Deep Learning (https://d2l.ai/), adap
 
 
 **Topics**：ai, aigc, chatgpt, github-copilot, stable-diffusion
-
-**中文Topics**：ai, 空中交通管制, 聊天室, github副驾驶, 稳定扩散
-
 
 ---
 
@@ -284,8 +265,6 @@ TensorFlow 中的概率推理和统计分析
 
 **Topics**：bayesian-methods, data-science, deep-learning, machine-learning, neural-networks, probabilistic-programming, statistics, tensorflow
 
-
-
 ---
 
 ### 311. boyu-ai/Hands-on-RL
@@ -309,8 +288,6 @@ https://hrl.boyuai.com/
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -338,8 +315,6 @@ TensorFlow 中的一种概率编程语言。深度生成模型，变分推理。
 
 **Topics**：bayesian-methods, data-science, deep-learning, machine-learning, neural-networks, probabilistic-programming, statistics, tensorflow
 
-
-
 ---
 
 ### 313. Deci-AI/super-gradients
@@ -365,8 +340,6 @@ Easily train or fine-tune SOTA computer vision models with one open source train
 
 
 **Topics**：dependency-graph
-
-
 
 ---
 
@@ -394,8 +367,6 @@ Machine Learning Containers for NVIDIA Jetson and JetPack-L4T
 
 **Topics**：containers, docker, dockerfiles, jetson, machine-learning, numpy, nvidia, pandas, pytorch, ros-containers, ros2-foxy, scikit-learn, tensorflow
 
-
-
 ---
 
 ### 315. neo4j-labs/llm-graph-builder
@@ -421,8 +392,6 @@ Neo4j graph construction from unstructured data using LLMs
 
 
 **Topics**：data-import, genai, graph, graph-rag, graph-search, graphdb, graphrag, knowledge-graph, langchain, neo4j, rag, unstructured-data, vectordb
-
-
 
 ---
 
@@ -450,8 +419,6 @@ Neo4j graph construction from unstructured data using LLMs
 
 **Topics**：computer-vision, deep-learning, depth-estimation, monodepth, neural-network, pytorch, self-supervision
 
-
-
 ---
 
 ### 317. py-why/EconML
@@ -477,8 +444,6 @@ ALICE（因果关系和经济学的自动学习和智能）是一个微软研究
 
 
 **Topics**：causal-inference, causality, econometrics, economics, machine-learning, treatment-effects
-
-
 
 ---
 
@@ -506,8 +471,6 @@ Learn Deep Reinforcement Learning in 60 days! Lectures & Code in Python. Reinfor
 
 **Topics**：a2c, artificial-intelligence, deep-learning, deep-reinforcement-learning, deepmind, dqn, evolution-strategies, machine-learning, policy-gradients, ppo, qlearning, reinforcement-learning
 
-
-
 ---
 
 ### 319. HT524/500LineorLess_CN
@@ -533,8 +496,6 @@ Learn Deep Reinforcement Learning in 60 days! Lectures & Code in Python. Reinfor
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -562,8 +523,6 @@ A collection of infrastructure and tools for research in neural network interpre
 
 **Topics**：colab, interpretability, jupyter-notebook, machine-learning, tensorflow, visualization
 
-
-
 ---
 
 ### 321. gepa-ai/gepa
@@ -589,8 +548,6 @@ Optimize prompts, code, and more with AI-powered Reflective Text Evolution
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -618,8 +575,6 @@ A computer science textbook
 
 **Topics**：computer-science, education, markdown
 
-
-
 ---
 
 ### 323. zotroneneis/machine_learning_basics
@@ -646,8 +601,6 @@ Plain python implementations of basic machine learning algorithms
 
 **Topics**：algorithm, ipynb, k-nearest-neighbor, k-nearest-neighbours, k-nn, kmeans, linear-regression, logistic-regression, machine-learning, machine-learning-algorithms, neural-network, neural-networks, perceptron, python, python-implementations, python3
 
-
-
 ---
 
 ### 324. datawhalechina/tiny-universe
@@ -671,9 +624,6 @@ Plain python implementations of basic machine learning algorithms
 
 
 **Topics**：agent, diffusion, evaluation-metrics, llama, qwen, rag, transformers
-
-**中文Topics**：代理人, 扩散, 评估指标, llama, qwen, rag, transformers
-
 
 ---
 
@@ -701,8 +651,6 @@ CoTracker 是一个用于跟踪视频上任意点（像素）的模型。
 
 **Topics**：optical-flow, point-tracking, track-anything
 
-
-
 ---
 
 ### 326. MarkFzp/mobile-aloha
@@ -728,8 +676,6 @@ Mobile ALOHA：通过低成本全身远程操作学习双手移动操作
 
 
 **Topics**：imitation-learning, robotics
-
-
 
 ---
 
@@ -757,8 +703,6 @@ SimCLRv2 - 大型自监督模型是强大的半监督学习者
 
 **Topics**：computer-vision, contrastive-learning, representation-learning, self-supervised-learning, simclr, simclrv2, unsupervised-learning
 
-
-
 ---
 
 ### 328. bryandlee/animegan2-pytorch
@@ -784,8 +728,6 @@ AnimeGANv2 的 PyTorch 实现
 
 
 **Topics**：gan, image2image, style-transfer
-
-
 
 ---
 
@@ -813,8 +755,6 @@ Implement a reasoning LLM in PyTorch from scratch, step by step
 
 **Topics**：ai, artificial-intelligence, chain-of-thought, deep-learning, distillation, grpo, inference-time-scaling, large-language-models, llm, llms, machine-learning, math-reasoning, python, pytorch, reasoning, reasoning-models, reinforcement-learning, rlhf, test-time-compute
 
-
-
 ---
 
 ### 330. makcedward/nlpaug
@@ -840,8 +780,6 @@ NLP 的数据增强
 
 
 **Topics**：adversarial-attacks, adversarial-example, ai, artificial-intelligence, augmentation, data-science, machine-learning, ml, natural-language-processing, nlp
-
-
 
 ---
 
@@ -869,8 +807,6 @@ OpenAI 的 Whisper 模型的 JAX 实现可在 TPU 上实现高达 70 倍的加�
 
 **Topics**：deep-learning, jax, speech-recognition, speech-to-text, whisper
 
-
-
 ---
 
 ### 332. TingsongYu/PyTorch-Tutorial-2nd
@@ -894,9 +830,6 @@ OpenAI 的 Whisper 模型的 JAX 实现可在 TPU 上实现高达 70 倍的加�
 
 
 **Topics**：computer-vision, deepsort, diffusion-models, llm, onnx, pytorch, pytorch-tutorial, qwen, tensorrt, yolov5
-
-**中文Topics**：计算机视觉, 深度排序, 扩散模型, llm, 奥恩克斯, pytorch, pytorch 教程, qwen, 张量, 约洛夫5
-
 
 ---
 
@@ -924,8 +857,6 @@ A Bulletproof Way to Generate Structured JSON from Language Models
 
 **Topics**：-
 
-
-
 ---
 
 ### 334. lixin4ever/Conference-Acceptance-Rate
@@ -951,8 +882,6 @@ Acceptance rates for the major AI conferences
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -980,8 +909,6 @@ A better notebook for Scala (and more)
 
 **Topics**：notebook, scala
 
-
-
 ---
 
 ### 336. microsoft/FLAML
@@ -1007,8 +934,6 @@ A fast library for AutoML and tuning. Join our Discord: https://discord.gg/Cppx2
 
 
 **Topics**：automated-machine-learning, automl, classification, data-science, deep-learning, finetuning, hyperparam, hyperparameter-optimization, jupyter-notebook, machine-learning, natural-language-generation, natural-language-processing, python, random-forest, regression, scikit-learn, tabular-data, timeseries-forecasting, tuning
-
-
 
 ---
 
@@ -1036,8 +961,6 @@ Segment Anything in Medical Images
 
 **Topics**：-
 
-
-
 ---
 
 ### 338. huggingface/diffusion-models-class
@@ -1063,8 +986,6 @@ Materials for the Hugging Face Diffusion Models Course
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1092,8 +1013,6 @@ An Open Source text-to-speech system built by inverting Whisper.
 
 **Topics**：pytorch, speech-synthesis, tts
 
-
-
 ---
 
 ### 340. dempfi/ayu
@@ -1119,8 +1038,6 @@ An Open Source text-to-speech system built by inverting Whisper.
 
 
 **Topics**：ayu, dark-theme, light-theme, sublime, sublime-text, sublime-text-3, sublime-text-4, theme
-
-
 
 ---
 
@@ -1148,8 +1065,6 @@ OmniGen：统一图像生成。 https://arxiv.org/pdf/2409.11340
 
 **Topics**：diffusion, image, image-edit, image-generation, multi-modal, multi-task
 
-
-
 ---
 
 ### 342. Tencent-Hunyuan/HunyuanDiT
@@ -1175,8 +1090,6 @@ Hunyuan-DiT：一个强大的多分辨率扩散变压器，具有细粒度的中
 
 
 **Topics**：-
-
-
 
 ---
 

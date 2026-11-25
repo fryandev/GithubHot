@@ -1,7 +1,7 @@
 # 💻 JavaScript 热门项目 - 第 13 页
 
 > 使用 JavaScript 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1823** 个项目
 （第 13/19 页）
@@ -33,8 +33,6 @@ Eliminates layout thrashing by batching DOM measurement and mutation tasks
 
 **Topics**：-
 
-
-
 ---
 
 ### 1202. jerosoler/Drawflow
@@ -61,8 +59,6 @@ Simple flow library 🖥️🖱️
 
 **Topics**：dataflow, dataflow-programming, drawflow, editor, flow, flow-based-programming, flowchart, graph-editor, javascript, javascript-library, nodebased, visual-programming, vue
 
-
-
 ---
 
 ### 1203. wenda-LLM/wenda
@@ -86,9 +82,6 @@ Simple flow library 🖥️🖱️
 
 
 **Topics**：chatglm-6b, chatrwkv, rwkv
-
-**中文Topics**：chatglm-6b, 聊天室, 有效值
-
 
 ---
 
@@ -116,8 +109,6 @@ Horizo​​n 是 JavaScript 应用程序的实时开源后端。
 
 **Topics**：-
 
-
-
 ---
 
 ### 1205. flightjs/flight
@@ -143,8 +134,6 @@ Twitter 的基于组件、事件驱动的 JavaScript 框架
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -172,8 +161,6 @@ Twitter 的基于组件、事件驱动的 JavaScript 框架
 
 **Topics**：canvas, charts, mini-program, wechat
 
-
-
 ---
 
 ### 1207. dataease/SQLBot
@@ -197,9 +184,6 @@ Twitter 的基于组件、事件驱动的 JavaScript 框架
 
 
 **Topics**：chatbi, deepseek, llm, nl2sql, rag, sqlbot, text-to-sql, text2sql
-
-**中文Topics**：查比, 深度搜索, llm, nl2sql, rag, sqlbot, 文本转SQL, 文本2SQL
-
 
 ---
 
@@ -227,8 +211,6 @@ a modern & lightweight HTML5 game engine
 
 **Topics**：2d-game-engine, canvas2d, contributions-welcome, es6, game-development, game-engine, gamedev, hacktoberfest, html5, html5-canvas, javascript, melonjs, tiled, typescript, web3, webaudio, webgl, webgl2
 
-
-
 ---
 
 ### 1209. RockstarLang/rockstar
@@ -254,8 +236,6 @@ Rockstar 编程语言之家
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -283,8 +263,6 @@ Rockstar 编程语言之家
 
 **Topics**：distributed-systems, microservice, microservice-framework, microservices, moleculer, nodejs
 
-
-
 ---
 
 ### 1211. Countly/countly-server
@@ -310,8 +288,6 @@ Countly 是一个隐私优先、人工智能驱动的分析和参与平台，用
 
 
 **Topics**：ai, analytics, coppa, crash-analytics, customer-engagement, dashboard, data-ownership, data-privacy, digital-analytics, feature-flags, gdpr, hipaa, insights, mobile-analytics, push-notifications, remote-configuration, tracking, user-feedback, user-journeys, web-analytics
-
-
 
 ---
 
@@ -339,8 +315,6 @@ Node.js 的流媒体 torrent 客户端
 
 **Topics**：-
 
-
-
 ---
 
 ### 1213. chancejs/chancejs
@@ -367,8 +341,6 @@ Chance - JavaScript 的随机生成器助手
 
 **Topics**：chance, javascript, random
 
-
-
 ---
 
 ### 1214. HcySunYang/vue-design
@@ -392,8 +364,6 @@ Chance - JavaScript 的随机生成器助手
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -421,8 +391,6 @@ Stylus - 用户风格管理器
 
 **Topics**：chrome-extension, firefox-extension, opera-addon, privacy, stylish, usercss, userstyles
 
-
-
 ---
 
 ### 1216. aisingapore/TagUI
@@ -449,8 +417,6 @@ AI Singapore 的免费 RPA 工具
 
 **Topics**：ai, nlp, opencv, rpa, tesseract
 
-
-
 ---
 
 ### 1217. BetaSu/just-react
@@ -474,9 +440,6 @@ AI Singapore 的免费 RPA 工具
 
 
 **Topics**：fiber, hooks, react, reactjs, source-code
-
-**中文Topics**：纤维, 钩子, react, 反应js, 源代码
-
 
 ---
 
@@ -504,8 +467,6 @@ OpenMTP - 适用于 macOS 的高级 Android 文件传输应用程序
 
 **Topics**：android, electron, file-transfer, macos, mtp, nodejs, openmtp, react, reactjs
 
-
-
 ---
 
 ### 1219. share/sharedb
@@ -531,8 +492,6 @@ Realtime database backend based on Operational Transformation (OT)
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -560,8 +519,6 @@ A simple micro-library for defining and  dispatching keyboard shortcuts. It has 
 
 **Topics**：-
 
-
-
 ---
 
 ### 1221. nodeca/pako
@@ -587,8 +544,6 @@ high speed zlib port to javascript, works in browser & node.js
 
 
 **Topics**：zlib, zlib-port
-
-
 
 ---
 
@@ -616,8 +571,6 @@ Tools for smoother shape animations.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1223. bookshelf/bookshelf
@@ -643,8 +596,6 @@ A simple Node.js ORM for PostgreSQL, MySQL and SQLite3 built on top of Knex.js
 
 
 **Topics**：bookshelf, database, javascript, mysql, nodejs, orm, postgresql, sqlite
-
-
 
 ---
 
@@ -672,8 +623,6 @@ draw.io 是一个用于一般图表绘制的 JavaScript 客户端编辑器。
 
 **Topics**：diagram, javascript, whiteboard
 
-
-
 ---
 
 ### 1225. stubbornella/oocss
@@ -699,8 +648,6 @@ Object Oriented CSS Framework
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -728,8 +675,6 @@ Tradução do livro "Eloquent JavaScript" 4ª edição, por Marijn Haverbeke
 
 **Topics**：eloquent-javascript, javascript, programming
 
-
-
 ---
 
 ### 1227. Famous/famous
@@ -755,8 +700,6 @@ This repo is being deprecated. Please check out http://github.com/famous/engine
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -784,8 +727,6 @@ A web-friendly way for anyone to build unusual displays
 
 **Topics**：hardware, javascript, schematics
 
-
-
 ---
 
 ### 1229. sverweij/dependency-cruiser
@@ -811,8 +752,6 @@ Validate and visualize dependencies. Your rules. JavaScript, TypeScript, CoffeeS
 
 
 **Topics**：architecture-diagram, circular-dependencies, dependencies, dependency-analysis, dependency-cruiser, dependency-graph, javascript, jsx, static-analysis, tsx, typescript, vue
-
-
 
 ---
 
@@ -840,8 +779,6 @@ Convert Word documents (.docx files) to HTML
 
 **Topics**：-
 
-
-
 ---
 
 ### 1231. briangonzalez/jquery.adaptive-backgrounds.js
@@ -867,8 +804,6 @@ Convert Word documents (.docx files) to HTML
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -896,8 +831,6 @@ Node.js 应用程序配置
 
 **Topics**：config, deployment, properties, registry, settings, state
 
-
-
 ---
 
 ### 1233. iGaoWei/BigDataView
@@ -921,9 +854,6 @@ Node.js 应用程序配置
 
 
 **Topics**：bigdata, bigdataviewer, echarts, html-template, viewmodel
-
-**中文Topics**：大数据, 大数据查看器, 图表, html 模板, 视图模型
-
 
 ---
 
@@ -951,8 +881,6 @@ Create HTML presentations in seconds —
 
 **Topics**：css, design, html, html-presentation, javascript, slides, slideshow, webpack, webslides
 
-
-
 ---
 
 ### 1235. chrisleekr/binance-trading-bot
@@ -978,8 +906,6 @@ Automated Binance trading bot -  Trade multiple cryptocurrencies. Buy low/sell h
 
 
 **Topics**：binance, binance-api, binance-api-node, binance-trading-bot, bot, cryptocurrency, cryptotrading, grid-trading, technical-analysis-indicators, trading-bot, traidingview
-
-
 
 ---
 
@@ -1007,8 +933,6 @@ Automated Binance trading bot -  Trade multiple cryptocurrencies. Buy low/sell h
 
 **Topics**：screenshot, snippets, visual-studio-code, vscode
 
-
-
 ---
 
 ### 1237. xiangyuecn/Recorder
@@ -1034,8 +958,6 @@ html5 js 录音 mp3 wav ogg webm amr g711a g711u 格式，支持pc和Android、i
 
 
 **Topics**：amr, asr, audio, browser, dtmf, h5, html, html5, javascript, luyin, mp3, ogg, record, recorder, recording, sound-record, wav, web, webm, webrtc
-
-
 
 ---
 
@@ -1063,8 +985,6 @@ html5 js 录音 mp3 wav ogg webm amr g711a g711u 格式，支持pc和Android、i
 
 **Topics**：bash, book, guide, handbook, how-to, learning, shell, shell-scripts
 
-
-
 ---
 
 ### 1239. hiloteam/Hilo
@@ -1090,8 +1010,6 @@ A Cross-end HTML5 Game development solution
 
 
 **Topics**：canvas, game, hilo, webgl
-
-
 
 ---
 
@@ -1119,8 +1037,6 @@ An awesome, fully responsive jQuery slider plugin
 
 **Topics**：-
 
-
-
 ---
 
 ### 1241. openpgpjs/openpgpjs
@@ -1147,8 +1063,6 @@ JavaScript 的 OpenPGP 实现
 
 **Topics**：-
 
-
-
 ---
 
 ### 1242. chavyleung/scripts
@@ -1172,9 +1086,6 @@ BoxJs
 
 
 **Topics**：boxjs
-
-**中文Topics**：boxjs
-
 
 ---
 
@@ -1202,8 +1113,6 @@ A beautiful hexo blog theme with material design and responsive design.一个基
 
 **Topics**：featured-pictures, hexo-blog-theme, hexo-theme, hexo-theme-matery, material-design, responsive-design, theme
 
-
-
 ---
 
 ### 1244. vakata/jstree
@@ -1229,8 +1138,6 @@ jquery树插件
 
 
 **Topics**：jquery-plugin, jstree
-
-
 
 ---
 
@@ -1258,8 +1165,6 @@ SyntaxHighlighter 是一个用 JavaScript 开发的功能齐全的独立代码�
 
 **Topics**：-
 
-
-
 ---
 
 ### 1246. hovancik/stretchly
@@ -1285,8 +1190,6 @@ The break time reminder app
 
 
 **Topics**：breaks, bsd, electron, linux, longer-breaks, macos, reminder, windows
-
-
 
 ---
 
@@ -1314,8 +1217,6 @@ Acode - 适用于 Android 的强大文本/代码编辑器
 
 **Topics**：android-application, code-editor, cordova
 
-
-
 ---
 
 ### 1248. ecrmnn/collect.js
@@ -1341,8 +1242,6 @@ Acode - 适用于 Android 的强大文本/代码编辑器
 
 
 **Topics**：collection, laravel, laravel-collections, nested-arrays, nested-objects
-
-
 
 ---
 
@@ -1370,8 +1269,6 @@ Check for outdated, incorrect, and unused dependencies.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1250. antfu/eslint-config
@@ -1397,8 +1294,6 @@ Anthony 的 ESLint 配置预设
 
 
 **Topics**：eslint, eslint-config, eslint-flat-config
-
-
 
 ---
 
@@ -1426,8 +1321,6 @@ Anthony 的 ESLint 配置预设
 
 **Topics**：awesome, book, ebook, es6, es7, javascript, portugues, portuguese, portuguese-language, traducao, translation, ydkjs
 
-
-
 ---
 
 ### 1252. googlearchive/code-prettify
@@ -1453,8 +1346,6 @@ An embeddable script that makes source-code snippets in HTML prettier.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1482,8 +1373,6 @@ Duktape - 可嵌入的 Javascript 引擎，专注于可移植性和紧凑的占�
 
 **Topics**：duktape, javascript, javascript-engine
 
-
-
 ---
 
 ### 1254. Azgaar/Fantasy-Map-Generator
@@ -1509,8 +1398,6 @@ Web 应用程序生成交互式和高度可定制的地图
 
 
 **Topics**：cartography, dungeons-and-dragons, fantasy-maps, generator, javascript, map-generation, mapmaker, procedural-generation
-
-
 
 ---
 
@@ -1538,8 +1425,6 @@ Manga & Anime Downloader for Linux, Windows & MacOS
 
 **Topics**：anime, anime-downloader, manga, manga-downloader, manga-reader, novel, novel-downloader
 
-
-
 ---
 
 ### 1256. deezertidal/shadowrocket-rules
@@ -1563,8 +1448,6 @@ Manga & Anime Downloader for Linux, Windows & MacOS
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1592,8 +1475,6 @@ Mac 版 ChatGPT，就在您的菜单栏中。
 
 **Topics**：chatgpt, gpt-3, macos, menubar, menubar-app, openai
 
-
-
 ---
 
 ### 1258. evidence-dev/evidence
@@ -1619,8 +1500,6 @@ Business intelligence as code: build fast, interactive data visualizations in SQ
 
 
 **Topics**：analytics, business-intelligence, dashboard, data-engineering, data-science, data-visualization, dbt, duckdb, exploratory-data-analysis, self-hosted, sql, svelte, tailwindcss, webassembly
-
-
 
 ---
 
@@ -1648,8 +1527,6 @@ Curated list of the best free apps for PC and mobile
 
 **Topics**：android, awesome, awesome-list, free-apps, ios, linux, macos, microsoft, mobile, windows
 
-
-
 ---
 
 ### 1260. lrsjng/h5ai
@@ -1675,8 +1552,6 @@ Apache httpd、lighttpd 和 nginx 的 HTTP Web 服务器索引。
 
 
 **Topics**：apache, apache2, h5ai, index, lighttpd, nginx
-
-
 
 ---
 
@@ -1704,9 +1579,6 @@ A simple demo app using node and mongodb for beginners (with docker)
 
 **Topics**：demo, docker, express, mongodb, mongoose, node, passport, pug
 
-**中文Topics**：演示, docker, 表达, mongodb, 猫鼬, node, 护照, 哈巴狗
-
-
 ---
 
 ### 1262. WhitestormJS/whs.js
@@ -1732,8 +1604,6 @@ A simple demo app using node and mongodb for beginners (with docker)
 
 
 **Topics**：component-driven, framework, high-performance, modular, physics, react, scene-graph, web-development, webpack
-
-
 
 ---
 
@@ -1761,8 +1631,6 @@ SVGO 的 Web 图形用户界面
 
 **Topics**：-
 
-
-
 ---
 
 ### 1264. nathancahill/split
@@ -1789,8 +1657,6 @@ Unopinionated utilities for resizeable split views
 
 **Topics**：css, flexbox, split, split-layout, tiny
 
-
-
 ---
 
 ### 1265. gz-yami/mall4j
@@ -1814,9 +1680,6 @@ Unopinionated utilities for resizeable split views
 
 
 **Topics**：java, jdk17, springboot4, uniapp, vue3
-
-**中文Topics**：java, jdk17, 弹簧靴4, 统一应用程序, 视图3
-
 
 ---
 
@@ -1844,8 +1707,6 @@ Check if a number is equal to 13.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1267. medialize/URI.js
@@ -1871,8 +1732,6 @@ Javascript URL 突变库
 
 
 **Topics**：javascript, rfc-2732, rfc-3986, rfc-6570, uri, uri-template, url, url-parser
-
-
 
 ---
 
@@ -1900,8 +1759,6 @@ Node.js CORS 中间件
 
 **Topics**：cors, expressjs, javascript, middleware, nodejs
 
-
-
 ---
 
 ### 1269. wordshub/free-font
@@ -1925,9 +1782,6 @@ Node.js CORS 中间件
 
 
 **Topics**：cjk, font, free, opentype, sil
-
-**中文Topics**：cjk, 字体, 自由的, 开放式, 锡尔
-
 
 ---
 
@@ -1955,8 +1809,6 @@ Client-side HTML-to-PDF rendering using pure JS.
 
 **Topics**：canvas, client-side, html, javascript, pdf-generation
 
-
-
 ---
 
 ### 1271. brookhong/Surfingkeys
@@ -1982,8 +1834,6 @@ Map your keys for web surfing, expand your browser with javascript and keyboard.
 
 
 **Topics**：chrome, chromium, edge-extension, extension, firefox, firefox-addon, safari-extension, vim
-
-
 
 ---
 
@@ -2011,8 +1861,6 @@ JavaScript MD5 实现。与服务器端环境（如 Node.js）、模块加载器
 
 **Topics**：-
 
-
-
 ---
 
 ### 1273. CreditTone/hooker
@@ -2038,8 +1886,6 @@ JavaScript MD5 实现。与服务器端环境（如 Node.js）、模块加载器
 
 
 **Topics**：android, apk, boringssl, frida, justtrustme, mcp, reverse-engineering, sslunpinning, xposed
-
-
 
 ---
 
@@ -2067,8 +1913,6 @@ Redux 的 Flux 标准操作实用程序。
 
 **Topics**：-
 
-
-
 ---
 
 ### 1275. log4js-node/log4js-node
@@ -2094,8 +1938,6 @@ log4js 到 node.js 的端口
 
 
 **Topics**：javascript, log4js-node
-
-
 
 ---
 
@@ -2123,8 +1965,6 @@ A Library for creating beautiful mobile shelfs in Javascript (Facebook and Path 
 
 **Topics**：-
 
-
-
 ---
 
 ### 1277. dariusk/corpora
@@ -2151,8 +1991,6 @@ A collection of small corpuses of interesting data for the creation of bots and 
 
 **Topics**：bots, corpus, language, words
 
-
-
 ---
 
 ### 1278. cteamx/Thief
@@ -2176,9 +2014,6 @@ A collection of small corpuses of interesting data for the creation of bots and 
 
 
 **Topics**：book, electron, electron-app, js, nodejs, thief, tools, touchbar, vue
-
-**中文Topics**：书, 电子, 电子应用程序, js, nodejs, 贼, 工具, 触摸栏, vue
-
 
 ---
 
@@ -2206,8 +2041,6 @@ Beautiful typographic defaults for HTML you don't control.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1280. affinelayer/pix2pix-tensorflow
@@ -2234,8 +2067,6 @@ Tensorflow port of Image-to-Image Translation with Conditional Adversarial Nets 
 
 **Topics**：-
 
-
-
 ---
 
 ### 1281. w37fhy/QuantumultX
@@ -2259,8 +2090,6 @@ Tensorflow port of Image-to-Image Translation with Conditional Adversarial Nets 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2288,8 +2117,6 @@ React Move | Beautiful, data-driven animations for React
 
 **Topics**：animate, animation, easing, interpolation, motion, move, movement, react, transition-animation
 
-
-
 ---
 
 ### 1283. otale/tale
@@ -2315,8 +2142,6 @@ React Move | Beautiful, data-driven animations for React
 
 
 **Topics**：blade, blog, java-blog, java8, sqlite3, tale
-
-
 
 ---
 
@@ -2344,8 +2169,6 @@ A blockchain implementation in 200 lines of code
 
 **Topics**：-
 
-
-
 ---
 
 ### 1285. nikolaeu/numi
@@ -2371,8 +2194,6 @@ Beautiful calculator app for macOS, Linux & Windows
 
 
 **Topics**：app, calculator, cli, converter, extensions, javascript, linux, macos, numi, plugins
-
-
 
 ---
 
@@ -2400,8 +2221,6 @@ Beautiful calculator app for macOS, Linux & Windows
 
 **Topics**：alert, confirm, growl, input, javascript, notification, notifications, prompt, selection, toast
 
-
-
 ---
 
 ### 1287. microsoft/vscode-recipes
@@ -2425,8 +2244,6 @@ Beautiful calculator app for macOS, Linux & Windows
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2454,8 +2271,6 @@ SSH2 client and server modules written in pure JavaScript for node.js
 
 **Topics**：-
 
-
-
 ---
 
 ### 1289. imba/imba
@@ -2481,8 +2296,6 @@ SSH2 client and server modules written in pure JavaScript for node.js
 
 
 **Topics**：declarative, dom, framework, frontend, imba, javascript, programming-language, ui
-
-
 
 ---
 
@@ -2510,8 +2323,6 @@ Translate your page in real time using Google, Bing or Yandex
 
 **Topics**：addons, chrome, edge, firefox, google, pages, site, traduzir, translate, translation, webextension
 
-
-
 ---
 
 ### 1291. vvo/gifify
@@ -2538,8 +2349,6 @@ Translate your page in real time using Google, Bing or Yandex
 
 **Topics**：ffmpeg, gif, gifify, gifsicle, imagemagick, mp4, nodejs, screencast, video
 
-
-
 ---
 
 ### 1292. node-webot/wechat
@@ -2563,8 +2372,6 @@ Translate your page in real time using Google, Bing or Yandex
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2592,8 +2399,6 @@ WAI-ARIA compliant React autosuggest component
 
 **Topics**：accessible, autocomplete, autosuggest, react, typeahead
 
-
-
 ---
 
 ### 1294. nextapps-de/winbox
@@ -2619,8 +2424,6 @@ WinBox 是一个现代 HTML5 Web 窗口管理器。
 
 
 **Topics**：box, desktop, desktop-app, desktop-widget, frame, popup, winbox, window, window-manager, windowmanager, windows
-
-
 
 ---
 
@@ -2648,8 +2451,6 @@ Native Node bindings to Git.
 
 **Topics**：c-plus-plus, electron, git, javascript, js, libgit2, linux, macos, mit, node, nodegit, nodejs, windows
 
-
-
 ---
 
 ### 1296. thx/gogocode
@@ -2675,8 +2476,6 @@ GoGoCode 是一个基于 AST 的 JavaScript/Typescript/HTML 转换器，但提�
 
 
 **Topics**：ast, babel, jscodeshift, recast, vue
-
-
 
 ---
 
@@ -2704,8 +2503,6 @@ GoGoCode 是一个基于 AST 的 JavaScript/Typescript/HTML 转换器，但提�
 
 **Topics**：3rd-party-connectors, ajax, elfinder, filemanager, html5, integration, javascript, jquery-ui, php
 
-
-
 ---
 
 ### 1298. ChrisWiles/claude-code-showcase
@@ -2731,8 +2528,6 @@ Comprehensive Claude Code project configuration example with hooks, skills, agen
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2760,8 +2555,6 @@ Comprehensive Claude Code project configuration example with hooks, skills, agen
 
 **Topics**：archived, deprecated, obsolete
 
-
-
 ---
 
 ### 1300. linuxmint/cinnamon
@@ -2787,8 +2580,6 @@ Linux 桌面采用传统布局，采用现代技术构建，并引入了全新�
 
 
 **Topics**：-
-
-
 
 ---
 

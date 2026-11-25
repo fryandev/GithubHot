@@ -1,7 +1,7 @@
 # 基础设施 - 第 7 页
 
 > 基础设施 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1091** 个项目
 （第 7/11 页）
@@ -33,8 +33,6 @@ A Datacenter Scale Distributed Inference Serving Framework
 
 **Topics**：-
 
-
-
 ---
 
 ### 602. dotnetcore/CAP
@@ -60,8 +58,6 @@ Distributed transaction solution in micro-service base on eventually consistency
 
 
 **Topics**：distributed-transactions, eventbus, kafka, microservices, outbox-pattern, rabbitmq, service-bus
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Fastest, smallest, and fully autonomous AI assistant infrastructure written in Z
 
 **Topics**：ai, assistant, personal, zig
 
-
-
 ---
 
 ### 604. Dooy/chatgpt-web-midjourney-proxy
@@ -116,8 +110,6 @@ One UI is all done with chatgpt web, midjourney, gpts,suno,luma,runway,viggle,fl
 
 
 **Topics**：chatgpt-ui, fal-ai, flux, gpts, ideogram, kling, luma, midjourney-ui, pika, realtime, riffusion, runway, sora-video, suno, veo3, viggle
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Automated ACME SSL certificate generation for nginx-proxy
 
 **Topics**：acme, acme-protocol, acme-v2, buypass, docker, letsencrypt, nginx-proxy, ssl, zerossl
 
-
-
 ---
 
 ### 606. tonyantony300/alt-sendme
@@ -172,8 +162,6 @@ Send files and folders anywhere in the world without storing in cloud - any size
 
 
 **Topics**：blake3, encryption, file-transfer, hole-punching, open-source, p2p, privacy, quic, react, resumable, tauri
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Cloud-Native distributed storage built on and for Kubernetes
 
 **Topics**：cncf, distributed-systems, high-availability, k8s-sig-storage, kubernetes, longhorn, storage
 
-
-
 ---
 
 ### 608. cortexlabs/cortex
@@ -228,8 +214,6 @@ Production infrastructure for machine learning at scale
 
 
 **Topics**：infrastructure, machine-learning
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Kubernetes based Cloud Development Environments for Enterprise Teams
 
 **Topics**：cloud, cloud-ide, containers, devtools, eclipse, ide, kubernetes
 
-
-
 ---
 
 ### 610. kbengine/kbengine
@@ -284,8 +266,6 @@ A MMOG engine of server.
 
 
 **Topics**：game-server, gameserver, kbengine, mmog-engine, mmorpg, server, unity3d, unrealengine
-
-
 
 ---
 
@@ -313,8 +293,6 @@ Disque 是一个分布式消息代理
 
 **Topics**：-
 
-
-
 ---
 
 ### 612. haad/proxychains
@@ -340,8 +318,6 @@ proxychains - 一种工具，强制任何给定应用程序建立的任何 TCP �
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -369,8 +345,6 @@ Inertia.js 可让您使用经典的服务器端路由和控制器快速构建现
 
 **Topics**：-
 
-
-
 ---
 
 ### 614. verlok/vanilla-lazyload
@@ -396,8 +370,6 @@ LazyLoad 是一个轻量级、灵活的脚本，它通过将首屏图像、背�
 
 
 **Topics**：hacktoberfest, iframes, images, intersectionobserver, lazy-loading, lazy-sizes, lazyload, lazyload-iframes, lazyload-images, lazyload-script, lazyload-videos, picture, picture-tag, responsive-images, srcset, srcset-sizes, vanilla-javascript, vanilla-js, videos, webp
-
-
 
 ---
 
@@ -425,8 +397,6 @@ Robust, Ubiquitous and Massively Scalable Messaging Platform (XMPP, MQTT, SIP Se
 
 **Topics**：chat, ejabberd, erlang, groupchat, iot, jabber, matrix, messaging, mqtt, pubsub, server, sip, stun, turn, voip, xmpp
 
-
-
 ---
 
 ### 616. UnblockNeteaseMusic/server
@@ -452,8 +422,6 @@ Revive unavailable songs for Netease Cloud Music (Refactored & Enhanced version)
 
 
 **Topics**：hacktoberfest
-
-
 
 ---
 
@@ -481,8 +449,6 @@ Revive unavailable songs for Netease Cloud Music (Refactored & Enhanced version)
 
 **Topics**：cross-platform, emby, javascript, jellyfin, media-server, music, music-library, music-player, musicplayer, navidrome, opensubsonic, pinia, splayer, streaming, vite, vue, vue3
 
-
-
 ---
 
 ### 618. chillzhuang/SpringBlade
@@ -506,8 +472,6 @@ SpringBlade 是一个由商业级项目升级优化而来的SpringCloud分布式
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -535,8 +499,6 @@ Draco 是一个用于压缩和解压缩 3D 几何网格和点云的库。它旨�
 
 **Topics**：3d-graphics, compression, mesh, point-cloud
 
-
-
 ---
 
 ### 620. mher/flower
@@ -562,8 +524,6 @@ Celery分布式任务队列的实时监控和Web管理
 
 
 **Topics**：administration, asynchronous, celery, monitoring, python, rabbitmq, redis, task-queue, workers
-
-
 
 ---
 
@@ -591,8 +551,6 @@ High performance, multi-platform VNC client and server
 
 **Topics**：-
 
-
-
 ---
 
 ### 622. gocd/gocd
@@ -618,8 +576,6 @@ GoCD - 持续交付服务器主存储库
 
 
 **Topics**：cd, ci, ci-cd, continuous-delivery, continuous-delivery-server, continuous-deployment, continuous-integration, continuous-testing, gocd, infrastructure-as-code
-
-
 
 ---
 
@@ -647,8 +603,6 @@ ServerBox - 服务器状态和工具箱
 
 **Topics**：android, dart, flutter, ios, server, ssh, status, vps
 
-
-
 ---
 
 ### 624. jpillora/cloud-torrent
@@ -674,8 +628,6 @@ ServerBox - 服务器状态和工具箱
 
 
 **Topics**：cloud, golang, self-hosted, torrent, torrent-client
-
-
 
 ---
 
@@ -703,8 +655,6 @@ A minimal programming example for a chat server
 
 **Topics**：-
 
-
-
 ---
 
 ### 626. Mailu/Mailu
@@ -730,8 +680,6 @@ Insular 电子邮件分发 - 作为 Docker 镜像的邮件服务器
 
 
 **Topics**：dkim, dmarc, docker, docker-compose, email, fetchmail, imap, letsencrypt, mail, mailserver, pop3, smtp, webmail
-
-
 
 ---
 
@@ -759,8 +707,6 @@ Password protect a static HTML page, decrypted in-browser in JS with no dependen
 
 **Topics**：cli, encryption, html, javascript, password, static, static-html, webcrypto
 
-
-
 ---
 
 ### 628. hyperf/hyperf
@@ -786,8 +732,6 @@ Password protect a static HTML page, decrypted in-browser in JS with no dependen
 
 
 **Topics**：amqp, annotation, aop, attributes, coroutine, dependency-injection, framework, grpc, hyperf, json-rpc, microservice, microservices, opentracing, php, psr-14, psr-15, psr-7, swoole, swow, websocket
-
-
 
 ---
 
@@ -815,8 +759,6 @@ Selfhosted alternative to 12ft.io. and 1ft.io. Proxy to remove CORS headers and 
 
 **Topics**：bypass, cors, cors-proxy, paywall, paywall-blocker, paywall-bypasser
 
-
-
 ---
 
 ### 630. chriskacerguis/codeigniter-restserver
@@ -842,8 +784,6 @@ CodeIgniter 的完全 RESTful 服务器实现，使用一个库、一个配置�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -871,8 +811,6 @@ The leader in Customer Data Infrastructure
 
 **Topics**：analytics, data, data-collection, data-pipeline, marketing-analytics, product-analytics, snowplow, snowplow-events, snowplow-pipeline
 
-
-
 ---
 
 ### 632. anaibol/awesome-serverless
@@ -898,8 +836,6 @@ The leader in Customer Data Infrastructure
 
 
 **Topics**：cloud, cloud-computing, microservice, nobackend, serverless-applications, webservices
-
-
 
 ---
 
@@ -927,8 +863,6 @@ Distributed Configuration Management Platform(分布式配置管理平台)
 
 **Topics**：-
 
-
-
 ---
 
 ### 634. novicezk/midjourney-proxy
@@ -952,9 +886,6 @@ Distributed Configuration Management Platform(分布式配置管理平台)
 
 
 **Topics**：midjourney, midjourney-api
-
-**中文Topics**：中途, 中途API
-
 
 ---
 
@@ -982,8 +913,6 @@ PDFCraft 是一个免费、注重隐私的 PDF 工具包，完全在浏览器中
 
 **Topics**：-
 
-
-
 ---
 
 ### 636. floccusaddon/floccus
@@ -1009,8 +938,6 @@ PDFCraft 是一个免费、注重隐私的 PDF 工具包，完全在浏览器中
 
 
 **Topics**：bookmark, bookmarks, browser-bookmarks, chrome, chrome-extension, edge-extension, firefox, firefox-addon, firefox-extension, nextcloud, nextcloud-bookmarks, owncloud, sync, sync-solution, syncing-bookmarks, webdav, webextension
-
-
 
 ---
 
@@ -1038,8 +965,6 @@ PDFCraft 是一个免费、注重隐私的 PDF 工具包，完全在浏览器中
 
 **Topics**：aliyun, aws, azure, cloud, dependency-injection-container, enterprise, framework, ioc, midway, mircoservices, react, serverless, serverless-framework, typescript, vue, web
 
-
-
 ---
 
 ### 638. tubearchivist/tubearchivist
@@ -1065,8 +990,6 @@ Your self hosted YouTube media server
 
 
 **Topics**：archive, download-manager, download-videos, elasticsearch, media-server, youtube, youtube-dl
-
-
 
 ---
 
@@ -1094,8 +1017,6 @@ bridge between mattermost, IRC, gitter, xmpp, slack, discord, telegram, rocketch
 
 **Topics**：bridge, counter-strike, discord, facebook-messenger, gitter, irc, matrix, mattermost, microsoft-teams, minecraft-chat, mumble, nextcloud, rocketchat, slack, telegram, twitch, vk, whatsapp, xmpp, zulip
 
-
-
 ---
 
 ### 640. labring/laf
@@ -1121,8 +1042,6 @@ Laf 是一个充满活力的云开发平台，提供云功能、数据库和存�
 
 
 **Topics**：cloudbase, faas, firebase, kubernetes, minio, mongodb, serverless, supabase, typescript
-
-
 
 ---
 
@@ -1150,8 +1069,6 @@ Empowering everyone to host fast and efficient Minecraft servers.
 
 **Topics**：docker, game-server, gamedev, minecraft, minecraft-bedrock-edition, minecraft-protocol, minecraft-server, networking, rust, server
 
-
-
 ---
 
 ### 642. GoogleCloudPlatform/agent-starter-pack
@@ -1177,8 +1094,6 @@ Ship AI Agents to Google Cloud in minutes, not months. Production-ready template
 
 
 **Topics**：agents, gcp, gemini, genai-agents, generative-ai, llmops, mlops, observability
-
-
 
 ---
 
@@ -1206,8 +1121,6 @@ A framework for distributed systems verification, with fault injection
 
 **Topics**：-
 
-
-
 ---
 
 ### 644. stefanprodan/podinfo
@@ -1233,8 +1146,6 @@ Kubernetes 的 Go 微服务模板
 
 
 **Topics**：cuelang, e2e-testing, gitops, golang, helm, kubernetes, kustomize, microservice
-
-
 
 ---
 
@@ -1262,8 +1173,6 @@ Production-tested AI infrastructure tools for efficient AGI development and comm
 
 **Topics**：-
 
-
-
 ---
 
 ### 646. aws/aws-sam-cli
@@ -1289,8 +1198,6 @@ CLI tool to build, test, debug, and deploy Serverless applications using AWS SAM
 
 
 **Topics**：api-gateway, aws, docker, lambda, python, sam, serverless, serverlessapplicationmodel
-
-
 
 ---
 
@@ -1318,8 +1225,6 @@ Apache OpenWhisk 是一个开源无服务器云平台
 
 **Topics**：apache, cloud, docker, faas, functions, functions-as-a-service, kubernetes, openwhisk, serverless, serverless-architectures, serverless-functions
 
-
-
 ---
 
 ### 648. swisspol/GCDWebServer
@@ -1345,8 +1250,6 @@ The #1 HTTP server for iOS, macOS & tvOS (also includes web based uploader & Web
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1374,8 +1277,6 @@ The #1 HTTP server for iOS, macOS & tvOS (also includes web based uploader & Web
 
 **Topics**：ai, ai-agents, ai-tools, browser-automation, llm
 
-
-
 ---
 
 ### 650. ONLYOFFICE/DocumentServer
@@ -1401,8 +1302,6 @@ ONLYOFFICE Docs 是一款免费的协作在线办公套件，包括文本、电�
 
 
 **Topics**：collaboration, collaborative, doc, docx, excel, node, node-js, nodejs, odp, ods, odt, office, onlyoffice, ppt, pptx, presentation, spreadsheet, word, xls, xlsx
-
-
 
 ---
 
@@ -1430,8 +1329,6 @@ Stylish, intuitive and user-friendly prompts. Used by eslint, webpack, yarn, pm2
 
 **Topics**：bash, cli, command-line, confirm, console, dialog, hyper, inquirer, interactive, iterm, prompt, prompts, question, readline, shell, terminal, tty, yeoman, yo, zsh
 
-
-
 ---
 
 ### 652. sta/websocket-sharp
@@ -1457,8 +1354,6 @@ WebSocket 协议客户端和服务器的 C# 实现
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1486,8 +1381,6 @@ MySQL 和 PostgreSQL 的高性能代理
 
 **Topics**：-
 
-
-
 ---
 
 ### 654. brianfrankcooper/YCSB
@@ -1513,8 +1406,6 @@ Yahoo! Cloud Serving Benchmark
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1542,8 +1433,6 @@ RTMP/HTTP-FLV 媒体服务器的 Node.js 实现
 
 **Topics**：av1, flv, h264, hevc, livestream, media-server, nodejs, rtmp, vp9
 
-
-
 ---
 
 ### 656. TelegramMessenger/MTProxy
@@ -1567,8 +1456,6 @@ RTMP/HTTP-FLV 媒体服务器的 Node.js 实现
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1596,8 +1483,6 @@ Go 的 HTTP 代理库
 
 **Topics**：-
 
-
-
 ---
 
 ### 658. refly-ai/refly
@@ -1619,12 +1504,10 @@ Go 的 HTTP 代理库
 The first open-source agent skills builder. Define skills by vibe workflow, run on Claude Code, Cursor, Codex & more. Build Clawdbot 🦞· APIs for Lovable · Bots for Slack & Lark/Feishu · Skills are infrastructure, not prompts.
 
 **中文简介**：
-第一个开源代理技能构建器。通过氛围工作流程定义技能，在 Claude Code、Cursor、Codex 等上运行。构建 Clawdbot 🦞· Lovable 的 API · Slack & Lark/Fishu 的机器人 · 技能是基础设施，而不是提示。
+第一个开源agent skill构建器。通过氛围工作流程定义技能，在 Claude Code、Cursor、Codex 等上运行。构建 Clawdbot 🦞· Lovable 的 API · Slack & Lark/Fishu 的机器人 · 技能是基础设施，而不是提示。
 
 
 **Topics**：agent, agent-skills, automation, claude, clawdbot, codex, cursor, lark-bot, lovable, n8n-alternative, skills, skills-builder, slack, slack-bot, vibe-coding, vibe-workflow, workflow
-
-
 
 ---
 
@@ -1652,8 +1535,6 @@ Rules engine for cloud security, cost optimization, and governance, DSL in yaml 
 
 **Topics**：aws, azure, cloud, cloud-computing, compliance, finops, gcp, kubernetes, management, oci, rules-engine, serverless, tencent-cloud, terraform
 
-
-
 ---
 
 ### 660. mozilla/sccache
@@ -1679,8 +1560,6 @@ Sccache 是一个类似 ccache 的工具。它用作编译器包装器并尽可�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1708,8 +1587,6 @@ Swift Web 框架和 HTTP 服务器。
 
 **Topics**：kitura, routing, server, server-side-swift, ssl, swift, web
 
-
-
 ---
 
 ### 662. spring-cloud/spring-cloud-netflix
@@ -1735,8 +1612,6 @@ Integration with Netflix OSS components
 
 
 **Topics**：cloud-native, feign, java, microservices, netflix-eureka, netflix-hystrix, netflix-zuul, netflixoss, ribbon, spring, spring-boot, spring-cloud, spring-cloud-core
-
-
 
 ---
 
@@ -1764,8 +1639,6 @@ A cross-language remote procedure call(RPC) framework for rapid development of h
 
 **Topics**：-
 
-
-
 ---
 
 ### 664. yuesong-feng/30dayMakeCppServer
@@ -1789,9 +1662,6 @@ A cross-language remote procedure call(RPC) framework for rapid development of h
 
 
 **Topics**：cpp, cppserver, epoll, server, socket
-
-**中文Topics**：程序文件, 程序服务器, epoll, 服务器, 插座
-
 
 ---
 
@@ -1819,8 +1689,6 @@ A network filesystem client to connect to SSH servers
 
 **Topics**：-
 
-
-
 ---
 
 ### 666. jquery/esprima
@@ -1846,8 +1714,6 @@ ECMAScript parsing infrastructure for multipurpose analysis
 
 
 **Topics**：ast, ecmascript, esprima, javascript, parser, parsing
-
-
 
 ---
 
@@ -1875,8 +1741,6 @@ Apache Pinot - 实时分布式 OLAP 数据存储
 
 **Topics**：java
 
-
-
 ---
 
 ### 668. thephpleague/oauth2-server
@@ -1902,9 +1766,6 @@ A spec compliant, secure by default PHP OAuth 2.0 Server
 
 
 **Topics**：oauth, oauth2, oauth2-server, php
-
-**中文Topics**：oauth, oauth2, oauth2-服务器, php
-
 
 ---
 
@@ -1932,8 +1793,6 @@ Rich, real-time user experiences with server-rendered HTML
 
 **Topics**：-
 
-
-
 ---
 
 ### 670. remotely-save/remotely-save
@@ -1959,8 +1818,6 @@ Sync notes between local and cloud with smart conflict: S3 (Amazon S3/Cloudflare
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1988,8 +1845,6 @@ JWA, JWS, JWE, JWT, JWK, JWKS for Node.js, Browser, Cloudflare Workers, Deno, Bu
 
 **Topics**：browser, bun, cloudflare-workers, deno, jose, jsonwebtoken, jwa, jwe, jwk, jwks, jws, jwt, node
 
-
-
 ---
 
 ### 672. nextcloud/android
@@ -2015,8 +1870,6 @@ JWA, JWS, JWE, JWT, JWK, JWKS for Node.js, Browser, Cloudflare Workers, Deno, Bu
 
 
 **Topics**：android, hacktoberfest, java, kotlin, mobile, mobile-app, nextcloud, open-source, opensource
-
-
 
 ---
 
@@ -2044,8 +1897,6 @@ Kubernetes 上多人游戏的专用游戏服务器托管和扩展
 
 **Topics**：agones, dedicated-game-servers, dedicated-gameservers, game-development, game-server, go, golang, kubernetes, multiplayer
 
-
-
 ---
 
 ### 674. pig-mesh/pig
@@ -2071,9 +1922,6 @@ Kubernetes 上多人游戏的专用游戏服务器托管和扩展
 
 
 **Topics**：docker, oauth2, openai, rbac-management, sa-token, spring-ai, spring-authorization-server, spring-boot, spring-cloud, spring-cloud-alibaba, spring-security, vue3
-
-**中文Topics**：docker, oauth2, openai, rbac 管理, 佐令牌, 春艾, spring 授权服务器, 弹簧靴, 春云, spring-cloud-阿里巴巴, 弹簧安全, 视图3
-
 
 ---
 
@@ -2101,8 +1949,6 @@ The most used, flexible, fast and streaming parser for multipart form data. Supp
 
 **Topics**：aws-lambda, aws-s3, azure, azure-storage, file-upload, form, formdata, formidable, incomingform, multipart, multipart-formdata, multipart-parser, querystring-parser, serverless
 
-
-
 ---
 
 ### 676. dromara/lamp-cloud
@@ -2126,9 +1972,6 @@ The most used, flexible, fast and streaming parser for multipart form data. Supp
 
 
 **Topics**：admin, cloud, eureka, gateway, hystrix, java, jwt, mybatis, nacos, seata, spring, spring-cloud, springboot, springcloud, xss, zuul
-
-**中文Topics**：行政, 云, 尤里卡, 网关, hystrix, java, jwt, 我的鞋, 纳科斯, 放, 春天, 春云, 弹簧靴, 春云, xss, 祖尔
-
 
 ---
 
@@ -2156,8 +1999,6 @@ Rust 分布式 SQL 数据库，作为教育项目编写
 
 **Topics**：database, distributed, mvcc, raft, rust, sql
 
-
-
 ---
 
 ### 678. gz-yami/mall4cloud
@@ -2181,9 +2022,6 @@ Rust 分布式 SQL 数据库，作为教育项目编写
 
 
 **Topics**：java, mall, springboot4, springcloud, vue3
-
-**中文Topics**：java, 购物中心, 弹簧靴4, 春云, 视图3
-
 
 ---
 
@@ -2211,8 +2049,6 @@ A high-performance MySQL proxy
 
 **Topics**：kingshard, mysql, mysql-proxy
 
-
-
 ---
 
 ### 680. modelcontextprotocol/registry
@@ -2238,8 +2074,6 @@ A community driven registry service for Model Context Protocol (MCP) servers.
 
 
 **Topics**：mcp, mcp-servers
-
-
 
 ---
 
@@ -2267,8 +2101,6 @@ A sample MySQL database with an integrated test suite, used to test your applica
 
 **Topics**：-
 
-
-
 ---
 
 ### 682. ddean2009/MoneyPrinterPlus
@@ -2294,8 +2126,6 @@ AI一键批量生成大众短视频，自动批量混剪短视频，自动把视
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2323,8 +2153,6 @@ MCP 资源精选， MCP 指南，Claude MCP，MCP 服务器，MCP 客户端
 
 **Topics**：claude, claude-mcp, deepseek, deepseek-mcp, mcp, mcp-clients, mcp-host, mcp-server, mcp-servers, mcp-servers-directory, mcp-tools, qwen-mcp
 
-
-
 ---
 
 ### 684. DEAP/deap
@@ -2350,8 +2178,6 @@ Python 中的分布式进化算法
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2379,8 +2205,6 @@ Python 中的分布式进化算法
 
 **Topics**：ansible-playbook, ansible-role, automation, docker, jitsi, matrix-org, matrix-server, self-hosting
 
-
-
 ---
 
 ### 686. openai/point-e
@@ -2406,8 +2230,6 @@ Point cloud diffusion for 3D model synthesis
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2435,8 +2257,6 @@ Web Crawler/Spider for NodeJS + server-side jQuery ;-)
 
 **Topics**：cheerio, crawler, extract-data, javascript, jquery, nodejs, spider
 
-
-
 ---
 
 ### 688. ffay/lanproxy
@@ -2460,9 +2280,6 @@ lanproxy是一个将局域网个人电脑、服务器代理到公网的内网穿
 
 
 **Topics**：firewall, frp, java, lanproxy, nat, ngrok, proxy, reverse-proxy, tunnel
-
-**中文Topics**：防火墙, 玻璃钢, java, 兰代理, 纳特, 恩格罗克, 代理人, 反向代理, 隧道
-
 
 ---
 
@@ -2490,8 +2307,6 @@ Active Merchant 是一个从 Shopify 中提取的简单支付抽象库。该项�
 
 **Topics**：-
 
-
-
 ---
 
 ### 690. julep-ai/julep
@@ -2517,8 +2332,6 @@ Deploy serverless AI workflows at scale. Firebase for AI agents
 
 
 **Topics**：agents, ai, ai-agents, ai-agents-framework, ai-memory, ai-platform, aiagents, developer-tools, devfest, llm, llm-ops, node, node-js, nodejs, python
-
-
 
 ---
 
@@ -2546,8 +2359,6 @@ HAProxy负载均衡器的开发分支（git.haproxy.org的镜像）
 
 **Topics**：cache, caching, ddos-mitigation, fastcgi, haproxy, high-availability, high-performance, http, http2, https, ipv6, load-balancer, proxy, proxy-protocol, reverse-proxy, tls13
 
-
-
 ---
 
 ### 692. OpenDroneMap/ODM
@@ -2573,8 +2384,6 @@ A command line toolkit to generate maps, point clouds, 3D models and DEMs from d
 
 
 **Topics**：aerial-imagery, drone, photogrammetry, point-cloud, structure-from-motion, uas
-
-
 
 ---
 
@@ -2602,8 +2411,6 @@ Kubernetes 原生无服务器框架
 
 **Topics**：faas, function-as-a-service, golang, kubeless, kubernetes, serverless, serverless-architectures
 
-
-
 ---
 
 ### 694. appcypher/awesome-mcp-servers
@@ -2629,8 +2436,6 @@ Awesome MCP Servers - 模型上下文协议服务器的精选列表
 
 
 **Topics**：ai, anthropic-claude, awesome, context, mcp, model-context-protocol, servers, tool-use, tools
-
-
 
 ---
 
@@ -2658,8 +2463,6 @@ Detours 是一个用于在 Windows 上监视和检测 API 调用的软件包。 
 
 **Topics**：hacktoberfest, microsoft
 
-
-
 ---
 
 ### 696. supercollider/supercollider
@@ -2685,8 +2488,6 @@ An audio server, programming language, and IDE for sound synthesis and algorithm
 
 
 **Topics**：algorithmic-composition, audio, c-plus-plus, computer-music, electronic-music, hacktoberfest, livecoding, music, programming-language, sclang, scsynth, sonification, sound, supercollider, synthesis
-
-
 
 ---
 
@@ -2714,8 +2515,6 @@ The tiniest authentication and authorization server you have ever seen.
 
 **Topics**：2fa, authentication, caddy, golang, middleware, nginx, oidc, selfhosted, sso, tinyauth, totp, typescipt
 
-
-
 ---
 
 ### 698. aws-samples/aws-serverless-workshops
@@ -2742,8 +2541,6 @@ Code and walkthrough labs to set up serverless applications for Wild Rydes works
 
 **Topics**：aws, lambda, serverless, tutorial
 
-
-
 ---
 
 ### 699. ddgth/cf2dns
@@ -2767,8 +2564,6 @@ Code and walkthrough labs to set up serverless applications for Wild Rydes works
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2795,8 +2590,6 @@ Kotlin/Native 基础设施
 
 
 **Topics**：c, compiler, kotlin, llvm, objective-c
-
-
 
 ---
 

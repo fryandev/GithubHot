@@ -1,7 +1,7 @@
 # 💻 Svelte 热门项目
 
 > 使用 Svelte 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **11** 个项目
 
@@ -33,9 +33,6 @@ best way to save what you love
 
 **Topics**：collaboration, downloader, instagram, javascript, music, reddit, social-media, soundcloud, svelte, tiktok, twitter, typescript, video, vimeo, vk, webapp, youtube, youtube-downloader
 
-**中文Topics**：协作, 下载器, instagram, javascript, 音乐, reddit, 社交媒体, soundcloud, svelte, tiktok, twitter, typescript, 视频, vimeo, vk, web应用, youtube, youtube下载器
-
-
 ---
 
 ### 2. saadeghi/daisyui
@@ -61,9 +58,6 @@ best way to save what you love
 
 
 **Topics**：component, component-library, components, css, css-components, css-framework, daisyui, design-system, design-systems, front-end, postcss, svelte, tailwind, tailwind-css, tailwindcss, ui-design, ui-framework, ui-kit, ui-library, ui-pattern
-
-**中文Topics**：组件, 组件库, 组件, css, css组件, css框架, daisyui, 设计系统, 设计系统, 前端, postcss, svelte, tailwind, tailwind-css, tailwindcss, ui设计, ui框架, ui套件, ui库, ui模式
-
 
 ---
 
@@ -91,8 +85,6 @@ The next-generation file converter. Open source, fully local* and free forever.
 
 **Topics**：conversion, ffmpeg, imagemagick, magick, pandoc, svelte, sveltekit, wasm
 
-
-
 ---
 
 ### 4. Abdenasser/neohtop
@@ -118,8 +110,6 @@ The next-generation file converter. Open source, fully local* and free forever.
 
 
 **Topics**：activity, btop, cross-platform, htop, monitoring, rust, svelte, system
-
-
 
 ---
 
@@ -147,8 +137,6 @@ MySQL、PostgreSQL、SQL Server、MongoDB、SQLite 等数据库管理器。在 W
 
 **Topics**：cassandra, clickhouse, cockroachdb, cosmosdb, database-gui, database-manager, duckdb, electron, firebird, firestore, libsql, mariadb, mongodb, mysql, oracle, postgresql, redis, sql, sql-server, sqlite
 
-
-
 ---
 
 ### 6. mistweaverco/bananas
@@ -174,8 +162,6 @@ Bananas🍌, Cross-Platform screen 🖥️ sharing 📡 made simple ⚡.
 
 
 **Topics**：cross-platform, multi-cursor, p2p, pair-programming, pairing, peer-to-peer, screensharing
-
-
 
 ---
 
@@ -203,8 +189,6 @@ A web interface for chatting with Alpaca through llama.cpp. Fully dockerized, wi
 
 **Topics**：alpaca, docker, fastapi, llama, llamacpp, nginx, python, svelte, sveltekit, tailwindcss, web
 
-
-
 ---
 
 ### 8. tonhowtf/omniget
@@ -230,8 +214,6 @@ Open-source desktop app for downloading, organizing and studying media. Native c
 
 
 **Topics**：bilibili-downloader, course-downloader, desktop-app, download-manager, downloader, hotmart-downloader, instagram-downloader, media-downloader, open-source, reddit-downloader, rust, svelte, tauri, tiktok-downloader, twitter-downloader, udemy, udemy-downloader, video-downloader, youtube-downloader, yt-dlp
-
-
 
 ---
 
@@ -259,8 +241,6 @@ An intuitive spreadsheet-like interface that lets users of all technical skill l
 
 **Topics**：airtable-alternative, automatic-api, database-access, database-gui, database-management, db-admin, django, javascript, postgres, postgresql, postgresql-database, python, svelte, sveltejs, typescript
 
-
-
 ---
 
 ### 10. rajnandan1/kener
@@ -287,8 +267,6 @@ Stunning status pages, batteries included!
 
 **Topics**：awesome-list, docker, monitoring, monitoring-tool, nodejs, observability, status-page, statuspage, sveltekit
 
-
-
 ---
 
 ### 11. Finsys/dockhand
@@ -314,9 +292,6 @@ Dockhand - 您会喜欢的 Docker 管理。
 
 
 **Topics**：docker, docker-compose, docker-management, docker-management-tool, dockerfile, dockerfiles
-
-**中文Topics**：docker, docker 撰写, docker管理, docker 管理工具, docker文件, docker文件
-
 
 ---
 

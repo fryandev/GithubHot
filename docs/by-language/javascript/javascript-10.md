@@ -1,7 +1,7 @@
 # 💻 JavaScript 热门项目 - 第 10 页
 
 > 使用 JavaScript 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1823** 个项目
 （第 10/19 页）
@@ -33,8 +33,6 @@ Calculate the real cost to run your JS app or lib to keep good performance. Show
 
 **Topics**：-
 
-
-
 ---
 
 ### 902. bramp/js-sequence-diagrams
@@ -60,8 +58,6 @@ Draws simple SVG sequence diagrams from textual representation of the diagram
 
 
 **Topics**：javascript, sequence-diagram, svg
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Private & local AI personal knowledge management app for high entropy people.
 
 **Topics**：ai, lancedb, llama, llamacpp, local-first, markdown, note-taking, ollama, pkm, rag, second-brain, vector-database
 
-
-
 ---
 
 ### 904. developit/htm
@@ -116,8 +110,6 @@ Hyperscript 标记标记：使用标准标记模板的 JSX 替代方案，具有
 
 
 **Topics**：babel, babel-plugin, jsx, tagged-template, virtual-dom
-
-
 
 ---
 
@@ -145,8 +137,6 @@ A renderer agnostic two-dimensional drawing api for the web
 
 **Topics**：2d, animation, bitmap-graphics, canvas, es6, html5, javascript, renderer, rendering-engine, scenegraph, svg, text-rendering, vector-graphics, webgl
 
-
-
 ---
 
 ### 906. mde/ejs
@@ -172,8 +162,6 @@ Embedded JavaScript templates -- http://ejs.co
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -201,8 +189,6 @@ BDD / TDD assertion framework for node.js and the browser that can be paired wit
 
 **Topics**：assertions, bdd, chai, javascript, tdd
 
-
-
 ---
 
 ### 908. MarshallOfSound/Google-Play-Music-Desktop-Player-UNOFFICIAL-
@@ -228,8 +214,6 @@ A beautiful cross platform Desktop Player for Google Play Music
 
 
 **Topics**：cross-platform, electron, google-play-music, music, player
-
-
 
 ---
 
@@ -257,8 +241,6 @@ A beautiful cross platform Desktop Player for Google Play Music
 
 **Topics**：bat, brave, browser, electron, javascript, linux, macos, muon, windows
 
-
-
 ---
 
 ### 910. GoogleChrome/web-vitals
@@ -284,8 +266,6 @@ Essential metrics for a healthy site.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -313,8 +293,6 @@ The GEP-powered self-evolving engine for AI agents. Auditable evolution with Gen
 
 **Topics**：a2a, agent-evolution, agent-framework, agent-protocol, ai-agent, auditable-ai, autonomous-agent, cli, evomap, gep, llm-agent, mcp, memory-system, nodejs, prompt-engineering, prompt-governance, self-evolution, self-evolving, skill-library, skills
 
-
-
 ---
 
 ### 912. ProseMirror/prosemirror
@@ -340,8 +318,6 @@ ProseMirror 所见即所得编辑器
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -369,8 +345,6 @@ Fastest way to build modern websites
 
 **Topics**：design, design-system, javascript, javascript-framework, markdown-flavour, nuejs
 
-
-
 ---
 
 ### 914. hilongjw/vue-lazyload
@@ -396,8 +370,6 @@ A Vue.js plugin for lazyload your Image or Component in your application.
 
 
 **Topics**：lazyload, vue, vue-lazyload
-
-
 
 ---
 
@@ -425,8 +397,6 @@ A graph node engine and editor written in Javascript similar to PD or UDK Bluepr
 
 **Topics**：blueprints, canvas2d, editor, graph, graphs, javascript, modular, nocode, node-graph, nodejs, nodes, visual, visual-programming, workflow
 
-
-
 ---
 
 ### 916. appbaseio/dejavu
@@ -452,8 +422,6 @@ A Web UI for Elasticsearch and OpenSearch: Import, browse and edit data with ric
 
 
 **Topics**：appbaseio, chrome-extension, database, database-gui, dejavu, elasticsearch, elasticsearch-gui, elasticsearch-plugin, nosql, opensearch, opensearch-plugins, react, reactjs, realtime-updates
-
-
 
 ---
 
@@ -481,8 +449,6 @@ A Web UI for Elasticsearch and OpenSearch: Import, browse and edit data with ric
 
 **Topics**：graphql, gridsome, jamstack, nodejs, static-site-generator, vue
 
-
-
 ---
 
 ### 918. dataarts/dat.gui
@@ -508,8 +474,6 @@ JavaScript 的轻量级控制器库。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -537,8 +501,6 @@ JavaScript 的轻量级控制器库。
 
 **Topics**：cerebro, electron, launcher, search
 
-
-
 ---
 
 ### 920. porsager/postgres
@@ -564,8 +526,6 @@ Postgres.js - 适用于 Node.js、Deno、Bun 和 CloudFlare 的最快全功能 P
 
 
 **Topics**：client, cockroachdb, database, deno, driver, nodejs, postgres, postgresql
-
-
 
 ---
 
@@ -593,8 +553,6 @@ Postgres.js - 适用于 Node.js、Deno、Bun 和 CloudFlare 的最快全功能 P
 
 **Topics**：custom-hooks, front-end, hooks, react, react-components, react-hooks
 
-
-
 ---
 
 ### 922. harthur/brain
@@ -620,8 +578,6 @@ JavaScript 中的简单前馈神经网络
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -649,8 +605,6 @@ JavaScript 中的简单前馈神经网络
 
 **Topics**：-
 
-
-
 ---
 
 ### 924. feross/simple-peer
@@ -676,8 +630,6 @@ JavaScript 中的简单前馈神经网络
 
 
 **Topics**：browser, data-channels, javascript, nodejs, p2p, peer-connection, webrtc
-
-
 
 ---
 
@@ -705,8 +657,6 @@ JavaScript 中的简单前馈神经网络
 
 **Topics**：aplayer, html, html5, music, player
 
-
-
 ---
 
 ### 926. CareyWang/sub-web
@@ -730,8 +680,6 @@ JavaScript 中的简单前馈神经网络
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -759,8 +707,6 @@ A free, fast, and reliable Open Source CDN for npm, GitHub, Javascript, and ESM
 
 **Topics**：cdn, cdn-providers, distribution, esm, esmodules, http, infrastructure, javascript, jsdelivr, npm, npm-cdn, traffic
 
-
-
 ---
 
 ### 928. elasticsearch-dump/elasticsearch-dump
@@ -786,8 +732,6 @@ elasticsearch 和 opensearch 的导入和导出工具
 
 
 **Topics**：backup, docker, elasticdump, elasticsearch, export, import, javascript, opensearch
-
-
 
 ---
 
@@ -815,8 +759,6 @@ A repo containing samples tied to new functionality in each release of Google Ch
 
 **Topics**：-
 
-
-
 ---
 
 ### 930. pt-plugins/PT-Plugin-Plus
@@ -842,9 +784,6 @@ PT助手Plus，是适用于Microsoft Edge、Google Chrome、Firefox浏览器的�
 
 
 **Topics**：chrome-extension, edge-extension, firefox-addon, web-extension
-
-**中文Topics**：Chrome扩展, Edge扩展, Firefox插件, 网页扩展
-
 
 ---
 
@@ -872,8 +811,6 @@ Exemplary real world application built with React + Redux
 
 **Topics**：-
 
-
-
 ---
 
 ### 932. kamens/jQuery-menu-aim
@@ -899,8 +836,6 @@ jQuery plugin to fire events when user's cursor aims at particular dropdown menu
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -928,8 +863,6 @@ Easily manage the brightness of your monitors in Windows from the system tray
 
 **Topics**：backlight, backlight-brightness, brightness, brightness-control, brightness-level, brightness-levels, brightness-slider, ddc-ic, electron-app, monitors, multiple-monitors, nodejs, react, reactjs, windows, windows-10, windows-11
 
-
-
 ---
 
 ### 934. up-for-grabs/up-for-grabs.net
@@ -955,8 +888,6 @@ This is a list of projects which have curated tasks specifically for new contrib
 
 
 **Topics**：good-first-issue, help-wanted, javascript, ruby, up-for-grabs
-
-
 
 ---
 
@@ -984,8 +915,6 @@ qr code generator
 
 **Topics**：-
 
-
-
 ---
 
 ### 936. ipfs/js-ipfs
@@ -1011,8 +940,6 @@ JavaScript 中的 IPFS 实现
 
 
 **Topics**：decentralized, distributed, immutable, ipfs, ipld, javascript, js-ipfs, libp2p, p2p, peer-to-peer
-
-
 
 ---
 
@@ -1040,8 +967,6 @@ JavaScript 中的 IPFS 实现
 
 **Topics**：changelog, cli, git, hacktoberfest, history, release, semantic, standard, tag, tags, version, versioning
 
-
-
 ---
 
 ### 938. pickle-com/glass
@@ -1067,8 +992,6 @@ Digital Mind Extension
 
 
 **Topics**：electron, local-first, nextjs, open-source, tailwindcss
-
-
 
 ---
 
@@ -1096,8 +1019,6 @@ A desktop application for downloading Udemy Courses
 
 **Topics**：downloader, electron, linux, mac, macos, nodejs, udemy, udemy-dl, udemy-downloader-gui, windows
 
-
-
 ---
 
 ### 940. bestony/logoly
@@ -1123,8 +1044,6 @@ Pornhub 风味标志生成器
 
 
 **Topics**：generator, hacktoberfest, logo, pornhub, vue
-
-
 
 ---
 
@@ -1152,8 +1071,6 @@ The mobile-friendly, responsive, and lightweight jQuery date & time input picker
 
 **Topics**：calendar, date, picker, time
 
-
-
 ---
 
 ### 942. bitcoinjs/bitcoinjs-lib
@@ -1179,8 +1096,6 @@ A javascript Bitcoin library for node.js and browsers.
 
 
 **Topics**：bitcoin, bitcoinjs, bitcoinjs-lib, browserify, javascript, nodejs
-
-
 
 ---
 
@@ -1208,8 +1123,6 @@ A javascript Bitcoin library for node.js and browsers.
 
 **Topics**：algorithm, algorithms, book, coding-interviews, computer-science, data-structures, graph, heap, javascript, javascript-algorithms, search, tree
 
-
-
 ---
 
 ### 944. thebird/Swipe
@@ -1235,8 +1148,6 @@ Swipe is the most accurate touch slider.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1264,9 +1175,6 @@ Swipe is the most accurate touch slider.
 
 **Topics**：chinese, hanzi, pinyin, zhongwen
 
-**中文Topics**：中文, 汉字, 拼音, 中文
-
-
 ---
 
 ### 946. jawil/blog
@@ -1292,8 +1200,6 @@ Too young, too simple. Sometimes, naive & stupid 🐌
 
 
 **Topics**：blog, css, difficulty, es6, github, javascript, js, nodejs, notes, study
-
-
 
 ---
 
@@ -1321,8 +1227,6 @@ Too young, too simple. Sometimes, naive & stupid 🐌
 
 **Topics**：electron, emulator, javascript, macintosh
 
-
-
 ---
 
 ### 948. mcollina/autocannon
@@ -1348,8 +1252,6 @@ fast HTTP/1.1 benchmarking tool written in Node.js
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1377,8 +1279,6 @@ Buttons with built-in loading indicators.
 
 **Topics**：-
 
-
-
 ---
 
 ### 950. mgonto/restangular
@@ -1404,8 +1304,6 @@ AngularJS 服务可以正确、轻松地处理 Rest API Restful 资源
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1433,8 +1331,6 @@ Node.js 的 HTTP 请求记录器中间件
 
 **Topics**：express, javascript, logger, nodejs
 
-
-
 ---
 
 ### 952. google/traceur-compiler
@@ -1460,8 +1356,6 @@ Traceur 是一个 JavaScript.next-to-JavaScript-of-today 编译器
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1489,8 +1383,6 @@ Read e-books in style
 
 **Topics**：azw, azw3, cbz, ebook-reader, epub, fb2, gjs, gtk, mobi, opds
 
-
-
 ---
 
 ### 954. isomorphic-git/isomorphic-git
@@ -1516,8 +1408,6 @@ A pure JavaScript implementation of git for node and browsers!
 
 
 **Topics**：browser, git, hacktoberfest, isomorphic-javascript, javascript, nodejs, vcs
-
-
 
 ---
 
@@ -1545,8 +1435,6 @@ Create Minecraft bots with a powerful, stable, and high level JavaScript API.
 
 **Topics**：bot, minecraft, minecraft-api, minecraft-bot, network, nodejs
 
-
-
 ---
 
 ### 956. poloclub/transformer-explainer
@@ -1572,8 +1460,6 @@ Transformer 直观解释：了解 LLM Transformer 模型如何与交互式可视
 
 
 **Topics**：deep-learning, generative-ai, gpt, langauge-model, llm, visualization
-
-
 
 ---
 
@@ -1601,8 +1487,6 @@ JavaScript 的交互式表格和数据网格
 
 **Topics**：ajax, cdnjs, data, grid, grid-layout, grid-system, javascript, jquery, json, list, react, sort, table, tabulator, tabulator-table, widget
 
-
-
 ---
 
 ### 958. postmanlabs/newman
@@ -1628,8 +1512,6 @@ Newman 是 Postman 的命令行收集运行程序
 
 
 **Topics**：api-test, api-testing, ci, jenkins, json-report, newman, postman, postman-collection
-
-
 
 ---
 
@@ -1657,8 +1539,6 @@ Newman 是 Postman 的命令行收集运行程序
 
 **Topics**：antv, charts, data-visualisation, data-visualization, f2, grammar, html5-canvas, mobile, visualization
 
-
-
 ---
 
 ### 960. alibaba/rax
@@ -1684,8 +1564,6 @@ Newman 是 Postman 的命令行收集运行程序
 
 
 **Topics**：framework, javascript, miniapp, mobile, pwa, rax, ssr, typescript, universal, web, weex
-
-
 
 ---
 
@@ -1713,8 +1591,6 @@ One UI is all done with chatgpt web, midjourney, gpts,suno,luma,runway,viggle,fl
 
 **Topics**：chatgpt-ui, fal-ai, flux, gpts, ideogram, kling, luma, midjourney-ui, pika, realtime, riffusion, runway, sora-video, suno, veo3, viggle
 
-
-
 ---
 
 ### 962. relax/relax
@@ -1740,8 +1616,6 @@ New generation CMS on top of React, Redux and GraphQL
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1769,8 +1643,6 @@ New generation CMS on top of React, Redux and GraphQL
 
 **Topics**：command-line, dat, dat-node, dat-protocol
 
-
-
 ---
 
 ### 964. cryptpad/cryptpad
@@ -1796,8 +1668,6 @@ Collaborative office suite, end-to-end encrypted and open-source.
 
 
 **Topics**：chainpad, collaboration, collaborative-editing, cryptpad, e2ee, end-to-end-encryption, javascript, real-time
-
-
 
 ---
 
@@ -1825,8 +1695,6 @@ uBlock：适用于 Chrome、Firefox 和 Safari 的快速、轻量且精简的拦
 
 **Topics**：adblock, blocker, chrome, extension, firefox, javascript, safari, safari-extension, ublock
 
-
-
 ---
 
 ### 966. evilstreak/markdown-js
@@ -1852,8 +1720,6 @@ JavaScript 的 Markdown 解析器
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1881,8 +1747,6 @@ In-place editing with Twitter Bootstrap, jQuery UI or pure jQuery
 
 **Topics**：-
 
-
-
 ---
 
 ### 968. fangwei716/30-days-of-react-native
@@ -1908,8 +1772,6 @@ In-place editing with Twitter Bootstrap, jQuery UI or pure jQuery
 
 
 **Topics**：ios, react-native
-
-
 
 ---
 
@@ -1937,8 +1799,6 @@ In-place editing with Twitter Bootstrap, jQuery UI or pure jQuery
 
 **Topics**：editor, editor-plugin, quil, quill, quill-editor, quill-vue, quilljs, text-editor, vue, vue-component, vue-components, vue-directive, vue-plugin, vue-quill-editor, vue-resource, vue2, vuejs, vuejs2, web-editor
 
-
-
 ---
 
 ### 970. midudev/preguntas-entrevista-react
@@ -1964,9 +1824,6 @@ Preguntas típicas sobre React para entrevistas de trabajo ⚛️
 
 
 **Topics**：hacktoberfest, javascript, react, react-entrevista-tecnica, react-native, react-prueba-tecnica, reactjs
-
-**中文Topics**：黑客啤酒节, javascript, react, 反应技术面试, 反应本机, 反应技术测试, 反应js
-
 
 ---
 
@@ -1994,8 +1851,6 @@ Preguntas típicas sobre React para entrevistas de trabajo ⚛️
 
 **Topics**：color, components, css, design-system, emotion, grid, javascript, layout, react, react-components, rebass, styled-components, styled-system, theme, typography, ui
 
-
-
 ---
 
 ### 972. verlok/vanilla-lazyload
@@ -2021,8 +1876,6 @@ LazyLoad 是一个轻量级、灵活的脚本，它通过将首屏图像、背�
 
 
 **Topics**：hacktoberfest, iframes, images, intersectionobserver, lazy-loading, lazy-sizes, lazyload, lazyload-iframes, lazyload-images, lazyload-script, lazyload-videos, picture, picture-tag, responsive-images, srcset, srcset-sizes, vanilla-javascript, vanilla-js, videos, webp
-
-
 
 ---
 
@@ -2050,8 +1903,6 @@ Revive unavailable songs for Netease Cloud Music (Refactored & Enhanced version)
 
 **Topics**：hacktoberfest
 
-
-
 ---
 
 ### 974. wuchangming/spy-debugger
@@ -2075,9 +1926,6 @@ Revive unavailable songs for Netease Cloud Music (Refactored & Enhanced version)
 
 
 **Topics**：debug, spy-debugger, wechat, weinre
-
-**中文Topics**：调试, 间谍调试器, 微信, 哭
-
 
 ---
 
@@ -2105,8 +1953,6 @@ A simple, delicate, and modern theme for the static site generator Hexo.
 
 **Topics**：hexo, hexo-theme, static-site, theme
 
-
-
 ---
 
 ### 976. mishoo/UglifyJS-old
@@ -2132,8 +1978,6 @@ NodeJS 的 JavaScript 解析器/修饰器/压缩器/美化器库
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2161,8 +2005,6 @@ A dependency-free JavaScript ES6 slider and carousel. It’s lightweight, flexib
 
 **Topics**：carousel, dependency-free, es6, javascript, lightweight, slider
 
-
-
 ---
 
 ### 978. Momo707577045/m3u8-downloader
@@ -2186,9 +2028,6 @@ m3u8 视频在线提取工具
 
 
 **Topics**：blob, m3u8
-
-**中文Topics**：斑点, m3u8
-
 
 ---
 
@@ -2216,8 +2055,6 @@ The Backbone Framework
 
 **Topics**：backbone, backbone-framework, framework, frontend, javascript, marionette, marionettejs
 
-
-
 ---
 
 ### 980. lokesh/lightbox2
@@ -2243,8 +2080,6 @@ THE original Lightbox script (v2).
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2272,8 +2107,6 @@ Vue Native 是一个使用 JavaScript 构建跨平台本机移动应用程序的
 
 **Topics**：android, framework, ios, javascript, mobile-app-development, vue, vue-native
 
-
-
 ---
 
 ### 982. 1j01/jspaint
@@ -2299,8 +2132,6 @@ Vue Native 是一个使用 JavaScript 构建跨平台本机移动应用程序的
 
 
 **Topics**：app, canvas, drawing, editor, html5, image, image-editing, image-editor, image-manipulation, javascript, jspaint, ms-paint, mspaint, online, paint, painting, remake, retro, web-app, web-application
-
-
 
 ---
 
@@ -2328,8 +2159,6 @@ UI 网格：角度数据网格
 
 **Topics**：angular, javascript, ui-grid
 
-
-
 ---
 
 ### 984. nodejs/undici
@@ -2355,8 +2184,6 @@ An HTTP/1.1 client, written from scratch for Node.js
 
 
 **Topics**：client, http, nodejs
-
-
 
 ---
 
@@ -2384,8 +2211,6 @@ An open IDE for web and native mobile development, built on top of Atom
 
 **Topics**：-
 
-
-
 ---
 
 ### 986. hpneo/gmaps
@@ -2411,8 +2236,6 @@ the easiest way to use Google Maps
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2440,8 +2263,6 @@ An extremely simple, pluggable static site generator for Node.js
 
 **Topics**：javascript, markdown, markdown-to-html, metalsmith, nodejs, ssg, static-site-generator, templates
 
-
-
 ---
 
 ### 988. tobspr-games/shapez.io
@@ -2467,8 +2288,6 @@ shapez 是 Steam 上的一款开源基地建设游戏，灵感来自异星工厂
 
 
 **Topics**：game, game-2d, game-development, gamedev, games, javascript-game
-
-
 
 ---
 
@@ -2496,8 +2315,6 @@ A comparison of the performance of a few popular javascript frameworks
 
 **Topics**：-
 
-
-
 ---
 
 ### 990. developit/microbundle
@@ -2523,8 +2340,6 @@ A comparison of the performance of a few popular javascript frameworks
 
 
 **Topics**：build, bundle, microlib, module-bundler, rollup, tiny-modules, umd
-
-
 
 ---
 
@@ -2552,8 +2367,6 @@ An extensible, plugin-oriented, HTML5-first media player for the web
 
 **Topics**：clappr, dash, hls, html5-audio, html5-video, html5-video-player, javascript, mp4, player, video, video-player
 
-
-
 ---
 
 ### 992. visionmedia/page.js
@@ -2579,8 +2392,6 @@ Micro client-side router inspired by the Express router
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2608,8 +2419,6 @@ Ruthlessly simple bindings to keep react-router and redux in sync
 
 **Topics**：-
 
-
-
 ---
 
 ### 994. pinokiocomputer/pinokio
@@ -2635,8 +2444,6 @@ AI Browser
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2664,8 +2471,6 @@ Chai aur code youtube 频道上的 javascript 系列代码仓库
 
 **Topics**：-
 
-
-
 ---
 
 ### 996. module-federation/module-federation-examples
@@ -2691,8 +2496,6 @@ Implementation examples of module federation , by the creators of module federat
 
 
 **Topics**：demo, examples, federated, federation, federation-dashboard, module, module-federation, nextjs, stream-federated
-
-
 
 ---
 
@@ -2720,8 +2523,6 @@ Reduce misspelled email addresses in your web apps.
 
 **Topics**：-
 
-
-
 ---
 
 ### 998. styled-system/styled-system
@@ -2747,8 +2548,6 @@ Reduce misspelled email addresses in your web apps.
 
 
 **Topics**：colors, css, css-in-js, design-systems, emotion, layout, react, responsive, style-props, styled-components, styling, theming, tokens, typography
-
-
 
 ---
 
@@ -2776,8 +2575,6 @@ Reduce misspelled email addresses in your web apps.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1000. futurepress/epub.js
@@ -2803,8 +2600,6 @@ Enhanced eBooks in the browser.
 
 
 **Topics**：epub
-
-
 
 ---
 

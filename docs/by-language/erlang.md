@@ -1,7 +1,7 @@
 # 💻 Erlang 热门项目
 
 > 使用 Erlang 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **6** 个项目
 
@@ -33,8 +33,6 @@ The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehic
 
 **Topics**：aiot, broker, coap, emqx, erlang, iiot, industry-40, iot, iot-middleware, lorawan, lwm2m, m2m, manufacturing, message-queue, messaging, mqtt, mqtt-broker, mqtt-protocol, mqtt-server, pubsub
 
-
-
 ---
 
 ### 2. erlang/otp
@@ -60,8 +58,6 @@ Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Small, fast, modern HTTP server for Erlang/OTP.
 
 **Topics**：cowboy, erlang, functional, high-performance, http, http-server, http2, http2-server, http3, http3-server, https, production-ready, rest, web, web-framework, websocket, websocket-server, websockets, webtransport
 
-
-
 ---
 
 ### 4. processone/ejabberd
@@ -116,8 +110,6 @@ Robust, Ubiquitous and Massively Scalable Messaging Platform (XMPP, MQTT, SIP Se
 
 
 **Topics**：chat, ejabberd, erlang, groupchat, iot, jabber, matrix, messaging, mqtt, pubsub, server, sip, stun, turn, voip, xmpp
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Seamless multi-primary syncing database with an intuitive HTTP/JSON API, designe
 
 **Topics**：big-data, cloud, content, couchdb, database, erlang, http, javascript, network-client, network-server
 
-
-
 ---
 
 ### 6. dgiot/dgiot
@@ -172,8 +162,6 @@ Open source platform for iot , 6 min Quick Deployment,10M devices connection,Car
 
 
 **Topics**：dgiot, industrial-iot, iot, iot-platform, iot-server, modbus, modbus-protocol, modbus-tcp, mqtt, mqtt-broker, mqtt-server, opc, opc-server, plc, plc-controller
-
-
 
 ---
 

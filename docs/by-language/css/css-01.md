@@ -1,7 +1,7 @@
 # 💻 CSS 热门项目 - 第 1 页
 
 > 使用 CSS 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **117** 个项目
 （第 1/2 页）
@@ -33,9 +33,6 @@
 
 **Topics**：animation, css, css-animations, stylesheets
 
-**中文Topics**：动画, css, css-animations, 样式表
-
-
 ---
 
 ### 2. ColorlibHQ/AdminLTE
@@ -61,9 +58,6 @@ AdminLTE —— 基于 Bootstrap 5 的免费管理后台仪表盘模板。
 
 
 **Topics**：admin, admin-dashboard, admin-dashboard-template, admin-dashboard-ui, admin-panel, admin-template, admin-ui, astro-template, bootstrap, bootstrap-admin-panel, css, dashboard, dashboard-template, dashboard-templates, dashboards, html
-
-**中文Topics**：管理, 管理后台, 管理后台模板, 管理后台界面, 管理面板, 管理模板, 管理界面, astro模板, bootstrap, bootstrap管理面板, css, 仪表盘, 仪表盘模板, 仪表盘模板, 仪表盘, html
-
 
 ---
 
@@ -91,9 +85,6 @@ Iconic font aggregator, collection, & patcher. 3,600+ icons, 50+ patched fonts: 
 
 **Topics**：font, font-awesome, fonts, hacktoberfest, icon-font, iconic-fonts, octicons, patched-fonts, patcher, powerline, python, shell, statusline
 
-**中文Topics**：字体, font-awesome, fonts, hacktoberfest, icon-font, iconic-fonts, octicons, patched-fonts, patcher, powerline, python, shell, statusline
-
-
 ---
 
 ### 4. necolas/normalize.css
@@ -119,9 +110,6 @@ CSS 重置的现代替代方案
 
 
 **Topics**：css, css-reset, normalize-css
-
-**中文Topics**：css, css-reset, normalize-css
-
 
 ---
 
@@ -149,9 +137,6 @@ Modern CSS framework based on Flexbox
 
 **Topics**：css, css-framework, design, flexbox, html
 
-**中文Topics**：css, css框架, 设计, flexbox, html
-
-
 ---
 
 ### 6. barryclark/jekyll-now
@@ -177,8 +162,6 @@ Build a Jekyll blog in minutes, without touching the command line.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -206,8 +189,6 @@ Build a Jekyll blog in minutes, without touching the command line.
 
 **Topics**：-
 
-
-
 ---
 
 ### 8. isocpp/CppCoreGuidelines
@@ -233,8 +214,6 @@ C++ 核心准则是一套经过实践检验的 C++ 编码指南、规则与最�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -262,8 +241,6 @@ A sample Spring-based application
 
 **Topics**：-
 
-
-
 ---
 
 ### 10. FreeCodeCampChina/freecodecamp.cn
@@ -289,9 +266,6 @@ FCC 中国开源代码库和课程体系。学习编程并帮助非营利组织�
 
 
 **Topics**：career, certification, cn-freecodecamp, community, curriculum, d3, education, freecodecamp, javascript, learn-to-code, math, nodejs, nonprofits, react
-
-**中文Topics**：career, certification, cn-freecodecamp, community, curriculum, d3, education, freecodecamp, javascript, 学习编程, math, nodejs, nonprofits, react
-
 
 ---
 
@@ -319,9 +293,6 @@ FCC 中国开源代码库和课程体系。学习编程并帮助非营利组织�
 
 **Topics**：download, ebooks, economist, economist-ebooks, new-yorker, pdf
 
-**中文Topics**：download, 电子书, economist, economist-ebooks, new-yorker, pdf
-
-
 ---
 
 ### 12. houshanren/hangzhou_house_knowledge
@@ -347,9 +318,6 @@ FCC 中国开源代码库和课程体系。学习编程并帮助非营利组织�
 
 
 **Topics**：hangzhou, knowledge
-
-**中文Topics**：["hangzhou", "knowledge"]
-
 
 ---
 
@@ -377,8 +345,6 @@ Skeleton：一个非常简单、响应式的样板，适合移动设备开发
 
 **Topics**：-
 
-
-
 ---
 
 ### 14. adobe-fonts/source-code-pro
@@ -404,8 +370,6 @@ Monospaced font family for user interface and coding environments
 
 
 **Topics**：afdko, fonts, opentype-fonts, otf, ttf-fonts, variable-fonts
-
-
 
 ---
 
@@ -433,8 +397,6 @@ A collection of loading indicators animated with CSS
 
 **Topics**：-
 
-
-
 ---
 
 ### 16. uvdesk/community-skeleton
@@ -460,8 +422,6 @@ UVdesk 开源社区帮助台是一款专为所有人设计的综合票务支持�
 
 
 **Topics**：agent-privilege, backbonejs, customer-support, docker-runtime, ecommerce-apps, ecommerce-apps-integration, freshdesk-alternative, knowledgebase, mailboxes, opensource, osticket-alternative, support-tickets, symfony4, ticketing-system, uvdesk, uvdesk-community, workflows, zendesk-alternative
-
-
 
 ---
 
@@ -489,9 +449,6 @@ Tomorrow Theme
 
 **Topics**：color-scheme, theme
 
-**中文Topics**：配色方案, 主题
-
-
 ---
 
 ### 18. CodeByZach/pace
@@ -517,8 +474,6 @@ Automatically add a progress bar to your site.
 
 
 **Topics**：loading-animation, loading-bar, loading-indicator, pace, pace-js, progress-bar
-
-
 
 ---
 
@@ -546,8 +501,6 @@ Short CSS code snippets for all your development needs
 
 **Topics**：css, css-snippets, education, learn-to-code, learning-resources, programming, snippets, snippets-collection
 
-
-
 ---
 
 ### 20. picocss/pico
@@ -573,8 +526,6 @@ Minimal CSS Framework for semantic HTML
 
 
 **Topics**：css, css-framework, dark-mode, dark-theme, lightweight, minimal, minimalist, minimalistic, native-html, scss, scss-framework, semantic
-
-
 
 ---
 
@@ -602,8 +553,6 @@ Build mobile apps with simple HTML, CSS, and JavaScript components.
 
 **Topics**：css, html, javascript, ratchet
 
-
-
 ---
 
 ### 22. HackTricks-wiki/hacktricks
@@ -629,8 +578,6 @@ Welcome to the page where you will find each trick/technique/whatever I have lea
 
 
 **Topics**：hacking, hacktricks, peass, pentesting
-
-
 
 ---
 
@@ -658,8 +605,6 @@ Inactive project – please visit https://themeshaper.com/block-themes/ to learn
 
 **Topics**：-
 
-
-
 ---
 
 ### 24. devicons/devicon
@@ -685,8 +630,6 @@ Set of icons representing programming languages, designing & development tools
 
 
 **Topics**：brands, devicon, font, hacktoberfest, icons, logos, stylesheet, svg
-
-
 
 ---
 
@@ -714,8 +657,6 @@ The simplest way to run LLaMA on your local machine
 
 **Topics**：ai, llama, llm
 
-
-
 ---
 
 ### 26. philipwalton/solved-by-flexbox
@@ -741,8 +682,6 @@ A showcase of problems once hard or impossible to solve with CSS alone, now made
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -770,8 +709,6 @@ A showcase of problems once hard or impossible to solve with CSS alone, now made
 
 **Topics**：buidler, create-react-app, dapp, eth, ethereum, ethers, graph, react, scaffoldeth, scaffolding, solidity, uniswap
 
-
-
 ---
 
 ### 28. codeguy/php-the-right-way
@@ -797,8 +734,6 @@ An easy-to-read, quick reference for PHP best practices, accepted coding standar
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -826,8 +761,6 @@ This repo is archived. Thanks!
 
 **Topics**：-
 
-
-
 ---
 
 ### 30. tachyons-css/tachyons
@@ -854,8 +787,6 @@ Functional css for humans
 
 **Topics**：css, design, design-patterns, design-systems, design-tools, frontend, functional-css, html, responsive
 
-
-
 ---
 
 ### 31. safak/youtube
@@ -879,8 +810,6 @@ Functional css for humans
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -908,8 +837,6 @@ Accurately Locate Smartphones using Social Engineering
 
 **Topics**：accuracy, altitude, geolocation, latitude, longitude, reconnaissance, system-information
 
-
-
 ---
 
 ### 33. picturepan2/spectre
@@ -935,8 +862,6 @@ Spectre.css - 轻量级、响应式、现代的 CSS 框架
 
 
 **Topics**：css, css-framework, flexbox, lightweight, modern, responsive-grid, spectre, utilities
-
-
 
 ---
 
@@ -964,8 +889,6 @@ IBM 字体 IBM Plex 的封装。
 
 **Topics**：design, font, typeface
 
-
-
 ---
 
 ### 35. chokcoco/CSS-Inspiration
@@ -991,8 +914,6 @@ CSS灵感，在这里找到写CSS的灵感！
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1020,8 +941,6 @@ A Patch for GIMP 3+ for Photoshop Users
 
 **Topics**：-
 
-
-
 ---
 
 ### 37. ConnorAtherton/loaders.css
@@ -1047,8 +966,6 @@ Delightful, performance-focused pure css loading animations.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1076,8 +993,6 @@ Starter files, final projects and FAQ for my Advanced CSS course
 
 **Topics**：css-course, starter-files, udemy
 
-
-
 ---
 
 ### 39. sindresorhus/github-markdown-css
@@ -1103,8 +1018,6 @@ The minimal amount of CSS to replicate the GitHub Markdown style
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1132,8 +1045,6 @@ A design system for building faithful recreations of old UIs
 
 **Topics**：css, design-system, guy-fieri, windows98
 
-
-
 ---
 
 ### 41. dunovank/jupyter-themes
@@ -1159,9 +1070,6 @@ Custom Jupyter Notebook Themes
 
 
 **Topics**：css, jupyter, jupyter-notebook, jupyter-themes, syntax-highlighting, theme
-
-**中文Topics**：css, 木星, jupyter笔记本, jupyter主题, 语法高亮, 主题
-
 
 ---
 
@@ -1189,8 +1097,6 @@ The fastest way to build beautiful Electron apps using simple HTML and CSS
 
 **Topics**：css, electron, html, photon
 
-
-
 ---
 
 ### 43. StylishThemes/GitHub-Dark
@@ -1216,8 +1122,6 @@ The fastest way to build beautiful Electron apps using simple HTML and CSS
 
 
 **Topics**：awesome, css, dark, dark-theme, github, theme, usercss, userstyle
-
-
 
 ---
 
@@ -1245,8 +1149,6 @@ A spinning activity indicator
 
 **Topics**：-
 
-
-
 ---
 
 ### 45. john-smilga/react-projects
@@ -1270,8 +1172,6 @@ A spinning activity indicator
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1299,8 +1199,6 @@ DataTables - 遗留存储库
 
 **Topics**：-
 
-
-
 ---
 
 ### 47. WebStackPage/WebStackPage.github.io
@@ -1324,9 +1222,6 @@ DataTables - 遗留存储库
 
 
 **Topics**：bookmark, dao-hang, nav, navigation, tags, website, webstack
-
-**中文Topics**：书签, dao-hang, 导航, navigation, 标签, 网站, 网络堆栈
-
 
 ---
 
@@ -1354,8 +1249,6 @@ Smarter defaults for colors on the web.
 
 **Topics**：-
 
-
-
 ---
 
 ### 49. troxler/awesome-css-frameworks
@@ -1381,8 +1274,6 @@ List of awesome CSS frameworks in 2026
 
 
 **Topics**：awesome, awesome-list, collection, css, css-framework, framework, list, scss
-
-
 
 ---
 
@@ -1410,8 +1301,6 @@ MacOS like theme for all gtk based desktops
 
 **Topics**：gnome, gtk, gtk-theme, gtk3, gtk4, macos
 
-
-
 ---
 
 ### 51. primefaces/primereact
@@ -1437,8 +1326,6 @@ The Most Complete React UI Component Library
 
 
 **Topics**：bootstrap, bootstrap-table, charts, datatable, flex, flex-carousel, flex-galleria, grid, material, material-table, primereact, react, react-components, responsive-components, ripple, ripple-effect, tree, treetable, ui-components
-
-
 
 ---
 
@@ -1466,8 +1353,6 @@ Machine Learning Yearning 中文版 - 《机器学习训练秘籍》 - Andrew Ng
 
 **Topics**：book, deep-learning, machine-learning
 
-
-
 ---
 
 ### 53. zyronon/TypeWords
@@ -1493,8 +1378,6 @@ Practice English, one strike, one step forward; 练习英语，一次敲击，�
 
 
 **Topics**：english-learn, learn-english, memorizing-words, type-words, typing-practice, typingspeedtest
-
-
 
 ---
 
@@ -1522,8 +1405,6 @@ Automatically display online/offline indication to your users
 
 **Topics**：-
 
-
-
 ---
 
 ### 55. ai/easings.net
@@ -1549,8 +1430,6 @@ Easing Functions Cheat Sheet
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1578,8 +1457,6 @@ Highly customizable checkboxes and radio buttons (jQuery & Zepto)
 
 **Topics**：-
 
-
-
 ---
 
 ### 57. kmaasrud/awesome-obsidian
@@ -1605,8 +1482,6 @@ Highly customizable checkboxes and radio buttons (jQuery & Zepto)
 
 
 **Topics**：awesome, awesome-list, obsidian
-
-
 
 ---
 
@@ -1634,8 +1509,6 @@ A CSS only tooltip library for your lovely websites.
 
 **Topics**：accessibility, bem, css, purecss, simple-api, tooltip, tooltip-library
 
-
-
 ---
 
 ### 59. progit/progit2
@@ -1661,8 +1534,6 @@ Pro Git 第二版
 
 
 **Topics**：asciidoc, book, git, pro-git
-
-
 
 ---
 
@@ -1690,8 +1561,6 @@ A drop-in collection of CSS styles to make simple websites just a little nicer
 
 **Topics**：css, css-framework, hacktoberfest, minimal, simple
 
-
-
 ---
 
 ### 61. horst3180/arc-theme
@@ -1717,8 +1586,6 @@ A flat theme with transparent elements
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1746,8 +1613,6 @@ A specification for building JSON APIs
 
 **Topics**：-
 
-
-
 ---
 
 ### 63. thejsway/thejsway
@@ -1773,8 +1638,6 @@ The JavaScript Way book
 
 
 **Topics**：book, es2015, es6, free, javascript, learn-to-code
-
-
 
 ---
 
@@ -1802,8 +1665,6 @@ ConardLi 的开源技能集合，包括网页设计、知识检索、图像生�
 
 **Topics**：agent, claude, gpt-image-2, rag, skills, web-design
 
-
-
 ---
 
 ### 65. simeydotme/pokemon-cards-css
@@ -1829,8 +1690,6 @@ A collection of advanced CSS styles to create realistic-looking effects for the 
 
 
 **Topics**：blend-modes, css, filter, gradient, holo, holographic, pokemon, svelte, sveltejs, transform
-
-
 
 ---
 
@@ -1858,8 +1717,6 @@ HTML/CSS drawing in the style of an 18th-century oil painting. Hand-coded entire
 
 **Topics**：-
 
-
-
 ---
 
 ### 67. lukehaas/css-loaders
@@ -1885,8 +1742,6 @@ A collection of loading spinners animated with CSS
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1914,8 +1769,6 @@ Tabula 是一款用于释放 PDF 文件中数据表的工具
 
 **Topics**：csv, excel, pdf, scraping, tables
 
-
-
 ---
 
 ### 69. erikflowers/weather-icons
@@ -1941,8 +1794,6 @@ Tabula 是一款用于释放 PDF 文件中数据表的工具
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1970,8 +1821,6 @@ Compass is no longer actively maintained. Compass is a Stylesheet Authoring Envi
 
 **Topics**：-
 
-
-
 ---
 
 ### 71. HubSpot/odometer
@@ -1997,8 +1846,6 @@ Smoothly transitions numbers with ease. #hubspot-open-source
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2026,8 +1873,6 @@ Smoothly transitions numbers with ease. #hubspot-open-source
 
 **Topics**：book, python, python3, skills
 
-
-
 ---
 
 ### 73. spicetify/spicetify-themes
@@ -2053,8 +1898,6 @@ A community-driven collection of themes for customizing Spotify through Spicetif
 
 
 **Topics**：beautify, css, customization, spicetify, spicetify-themes, spotify, theme, themes-css, ui, unixporn
-
-
 
 ---
 
@@ -2082,8 +1925,6 @@ Wave - 软件即服务入门套件，旨在帮助您构建梦想的 SAAS 🚀 �
 
 **Topics**：devdojo, hacktoberfest, laravel, php, saas, saas-boilerplate, subscription, tailwindcss, voyager, wave
 
-
-
 ---
 
 ### 75. ubuwaits/beautiful-web-type
@@ -2109,8 +1950,6 @@ In-depth guide to the best open-source typefaces: https://www.beautifulwebtype.c
 
 
 **Topics**：font, fonts, google-fonts, typeface, typography, webfonts
-
-
 
 ---
 
@@ -2138,8 +1977,6 @@ The Missing Semester of Your CS Education 📚
 
 **Topics**：-
 
-
-
 ---
 
 ### 77. LearnOpenGL-CN/LearnOpenGL-CN
@@ -2163,9 +2000,6 @@ http://learnopengl.com 系列教程的简体中文翻译
 
 
 **Topics**：learnopengl, translation
-
-**中文Topics**：学习opengl, 翻译
-
 
 ---
 
@@ -2193,8 +2027,6 @@ An Information Security Reference That Doesn't Suck; https://rmusser.net/git/adm
 
 **Topics**：blueteam, forensics, hacking, hacking-simulator, hacktoberfest, hacktoberfest2021, information-security, infosec, infosec-reference, linux, osx, penetration-testing, pentesting, privilege-escalation, privilege-escalation-exploits, red-team, references, reverse-engineering, windows
 
-
-
 ---
 
 ### 79. HubSpot/vex
@@ -2221,8 +2053,6 @@ A modern dialog library which is highly configurable and easy to style. #hubspot
 
 **Topics**：-
 
-
-
 ---
 
 ### 80. xtyxtyx/sorry
@@ -2246,8 +2076,6 @@ A modern dialog library which is highly configurable and easy to style. #hubspot
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2275,8 +2103,6 @@ An experiment using the peerflix module of nodejs and connecting a bunch of APIs
 
 **Topics**：-
 
-
-
 ---
 
 ### 82. adamschwartz/magic-of-css
@@ -2302,8 +2128,6 @@ CSS 课程让你成为魔术师。
 
 
 **Topics**：css, design, examples, textbook, tutorials
-
-
 
 ---
 
@@ -2331,9 +2155,6 @@ CSS 课程让你成为魔术师。
 
 **Topics**：documentation, machine-learning, python, scikit-learn
 
-**中文Topics**：文档, 机器学习, python, scikit-learn
-
-
 ---
 
 ### 84. jd-opensource/micro-app
@@ -2359,8 +2180,6 @@ A simple, efficient and powerful micro front-end framework. 一款简约、高�
 
 
 **Topics**：javascript, micro-frontend, microapp, webcomponents
-
-
 
 ---
 
@@ -2388,8 +2207,6 @@ JavaScript 教程书
 
 **Topics**：-
 
-
-
 ---
 
 ### 86. learntocloud/learn-to-cloud
@@ -2415,8 +2232,6 @@ A courseware built on the belief that anyone can learn foundational cloud engine
 
 
 **Topics**：aws, azure, cloud, devops, hacktoberfest, learning, python
-
-
 
 ---
 
@@ -2444,8 +2259,6 @@ Synthwave inspired colour theme for VS Code 🌅🕶
 
 **Topics**：-
 
-
-
 ---
 
 ### 88. DMQ/mvvm
@@ -2469,9 +2282,6 @@ Synthwave inspired colour theme for VS Code 🌅🕶
 
 
 **Topics**：mvvm, vue
-
-**中文Topics**：mvvm, vue
-
 
 ---
 
@@ -2499,8 +2309,6 @@ Create beautiful CSS3 powered animations in no time.
 
 **Topics**：-
 
-
-
 ---
 
 ### 90. UndeadSec/SocialFish
@@ -2527,8 +2335,6 @@ Phishing Tool & Information Collector
 
 **Topics**：educational, pentest, pentesting, phishing, python, undead
 
-
-
 ---
 
 ### 91. Wei-Xia/most-frequent-technology-english-words
@@ -2552,9 +2358,6 @@ Phishing Tool & Information Collector
 
 
 **Topics**：chinese, english, learning, translation
-
-**中文Topics**：中国人, 英语, 学习, 翻译
-
 
 ---
 
@@ -2582,8 +2385,6 @@ High-quality PNGs for logos I made for fun
 
 **Topics**：-
 
-
-
 ---
 
 ### 93. connorferster/handcalcs
@@ -2609,8 +2410,6 @@ Python library for converting Python calculations into rendered latex.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2638,8 +2437,6 @@ Low-level CSS Toolkit – the original Functional/Utility/Atomic CSS library
 
 **Topics**：atomic-css, basscss, css, design-system, functional-css, oocss, utility, utility-css
 
-
-
 ---
 
 ### 95. l-hammer/You-need-to-know-css
@@ -2665,8 +2462,6 @@ Low-level CSS Toolkit – the original Functional/Utility/Atomic CSS library
 
 
 **Topics**：css, css-animations, css-center, css-effects, css-experiment, css-flexbox, css-layout, css-properties, css-scrollbar, css-shadow-parts, css-shapes, css-snippets, css-transitions, css-tricks, css-variables, css3, cssnext, docsify, pseudo-elements
-
-
 
 ---
 
@@ -2694,8 +2489,6 @@ Low-level CSS Toolkit – the original Functional/Utility/Atomic CSS library
 
 **Topics**：assistant, grid-layout, home
 
-
-
 ---
 
 ### 97. joshuaclayton/blueprint-css
@@ -2721,8 +2514,6 @@ A CSS framework that aims to cut down on your CSS development time
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2750,8 +2541,6 @@ Free prompt engineering online course. ChatGPT and Midjourney tutorials are now 
 
 **Topics**：prompt, prompt-engineering, prompt-toolkit
 
-
-
 ---
 
 ### 99. ronggang/transmission-web-control
@@ -2778,8 +2567,6 @@ Free prompt engineering online course. ChatGPT and Midjourney tutorials are now 
 
 **Topics**：-
 
-
-
 ---
 
 ### 100. steshaw/plt
@@ -2805,8 +2592,6 @@ Programming Language Theory λΠ
 
 
 **Topics**：category-theory, functional-programming, logic, programming-languages, proof-theory, type-theory
-
-
 
 ---
 

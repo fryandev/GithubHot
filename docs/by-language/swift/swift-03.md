@@ -1,7 +1,7 @@
 # 💻 Swift 热门项目 - 第 3 页
 
 > 使用 Swift 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **269** 个项目
 （第 3/3 页）
@@ -33,8 +33,6 @@ You don't need an animation library to add a simple effect to your SwiftUI app. 
 
 **Topics**：animations, app-animations, dynamic-island, dynamic-island-animation, ios, ios-animations, ios-design-patterns, iosanimation, swift, swift5, swiftui, swiftui-animations, transition-animation, transitions, uianimations, watchos, xcode
 
-
-
 ---
 
 ### 202. Ahmed-Ali/JSONExport
@@ -60,8 +58,6 @@ JSONExport 是一款适用于 Mac OS X 的桌面应用程序，它使您能够�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ One-click screenshots, video recordings, app installation for iOS and Android
 
 **Topics**：-
 
-
-
 ---
 
 ### 204. ephread/Instructions
@@ -116,8 +110,6 @@ Create walkthroughs and guided tours (coach marks) in a simple way, with Swift.
 
 
 **Topics**：coach-marks, tour, walkthrough
-
-
 
 ---
 
@@ -145,8 +137,6 @@ The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interac
 
 **Topics**：apple-intelligence, apple-silicon, cli, foundationmodels, homebrew, llm, macos, macos-26, on-device, openai-compatible, swift, tool-calling, unix
 
-
-
 ---
 
 ### 206. Yummypets/YPImagePicker
@@ -172,8 +162,6 @@ The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interac
 
 
 **Topics**：camera, filter, gallery, image-picker, imagepicker, instagram, ios, library, photo, picker, picture, swift, video, ypimagepicker
-
-
 
 ---
 
@@ -201,8 +189,6 @@ The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interac
 
 **Topics**：imagepicker, ios, swift
 
-
-
 ---
 
 ### 208. alin23/Lunar
@@ -228,8 +214,6 @@ Intelligent adaptive brightness for your external monitors
 
 
 **Topics**：adaptive-brightness, brightness, brightness-control, contrast, ddc, ddc-ci, display, macbook, macos, monitor, swift, swiftui, volume-control, xdr
-
-
 
 ---
 
@@ -257,8 +241,6 @@ idb 是一个灵活的命令行界面，用于自动化 iOS 模拟器和设备
 
 **Topics**：-
 
-
-
 ---
 
 ### 210. BradLarson/GPUImage2
@@ -284,8 +266,6 @@ GPUImage 2 是一个 BSD 许可的 Swift 框架，用于 GPU 加速视频和图�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -313,8 +293,6 @@ GPUImage 2 是一个 BSD 许可的 Swift 框架，用于 GPU 加速视频和图�
 
 **Topics**：apple-music, audirvana, download-lyrics, itunes, lyrics, macos-app, menubar, music, spotify, swinsian, vox
 
-
-
 ---
 
 ### 212. Daltron/NotificationBanner
@@ -340,8 +318,6 @@ The easiest way to display highly customizable in app notification banners in iO
 
 
 **Topics**：ios, ios-animation, ios-swift, swift, swift3
-
-
 
 ---
 
@@ -369,8 +345,6 @@ General-purpose contextual cards for iOS
 
 **Topics**：card, configuration, ios, onboarding, swift
 
-
-
 ---
 
 ### 214. lexrus/VPNOn
@@ -396,8 +370,6 @@ Turn On your VPN like a hero.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -425,8 +397,6 @@ macOS 菜单栏应用程序可以用简单的英语告诉您插入 Mac 的每根
 
 **Topics**：apple-silicon, hardware-info, iokit, mac-app, macos, menubar, menubar-app, swift, swiftui, thunderbolt, usb-c, usb-power-delivery, utility
 
-
-
 ---
 
 ### 216. Quick/Nimble
@@ -452,8 +422,6 @@ Swift 和 Objective-C 的匹配器框架
 
 
 **Topics**：asynchronous-expectations, bdd, failure-messages, matcher-functions, operator-overloads, swift, swift-assertions, swift-generics, testing
-
-
 
 ---
 
@@ -481,8 +449,6 @@ Plugin and runtime library for using protobuf with Swift
 
 **Topics**：-
 
-
-
 ---
 
 ### 218. Lakr233/Asspp
@@ -508,8 +474,6 @@ The App Store for your multi-account eco system.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -537,8 +501,6 @@ The App Store for your multi-account eco system.
 
 **Topics**：apple, calendar, google-calendar, google-meet, macos, macos-calendar, meetings, microsoft-teams, productivity, swift, zoom
 
-
-
 ---
 
 ### 220. scinfu/SwiftSoup
@@ -564,8 +526,6 @@ SwiftSoup：纯 Swift HTML 解析器，具有 DOM、CSS 和 jquery 的优点（�
 
 
 **Topics**：dom, extract, html, html-document, parse, selector, swift, swiftsoup
-
-
 
 ---
 
@@ -593,8 +553,6 @@ UILabel 直接替换支持用 Swift 编写的主题标签 (#)、提及 (@) 和 U
 
 **Topics**：activelabel, swift, twitter, uilabel
 
-
-
 ---
 
 ### 222. ejbills/DockDoor
@@ -620,8 +578,6 @@ macOS 的窗口查看、alt-tab 和其他增强功能
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -649,8 +605,6 @@ Intelligent iOS permissions UI and unified API
 
 **Topics**：-
 
-
-
 ---
 
 ### 224. JohnSundell/Publish
@@ -676,8 +630,6 @@ A static site generator for Swift developers
 
 
 **Topics**：publish, static-site-generator, swift, web-development
-
-
 
 ---
 
@@ -705,8 +657,6 @@ A better way to operate QRCode in Swift, support iOS, macOS, watchOS, tvOS, and/
 
 **Topics**：barcode, barcode-generator, barcode-scanner, barcodes, generator, hacktoberfest, ios, qr, qr-code, qr-code-generator, qr-codes, qr-generator, qrcode, qrcode-generator, qrcode-reader, qrcode-scanner, qrcodes, recognizer, swift, watchos
 
-
-
 ---
 
 ### 226. sunshinejr/SwiftyUserDefaults
@@ -732,9 +682,6 @@ NSUserDefaults 的现代 Swift API
 
 
 **Topics**：ios, nsuserdefaults, swift, swifty
-
-**中文Topics**：ios, ns 用户默认值, swift, 迅速
-
 
 ---
 
@@ -762,8 +709,6 @@ Template iOS app using Clean Architecture and MVVM. Includes DIContainer, FlowCo
 
 **Topics**：architecture, clean-architecture, ios-swift, mvvm, mvvm-architecture, mvvm-ios, swiftui, viewmodel, viewmodels, xcode
 
-
-
 ---
 
 ### 228. devicekit/DeviceKit
@@ -789,8 +734,6 @@ DeviceKit 是 UIDevice 的值类型替代品。
 
 
 **Topics**：battery-level, battery-state, device, device-family, hacktoberfest, ios, simulator, swift, swiftpm, tvos
-
-
 
 ---
 
@@ -818,8 +761,6 @@ UICollectionViewLayout 子类，可将自定义过渡/动画添加到 UICollecti
 
 **Topics**：animation, cocoapods, ios, swift, transition, uicollectionview, uicollectionviewlayout-subclass
 
-
-
 ---
 
 ### 230. badoo/Chatto
@@ -845,8 +786,6 @@ A lightweight framework to build chat applications, made in Swift
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -874,8 +813,6 @@ Fast and simple OCR library written in Swift
 
 **Topics**：deprecated, ios, macos, ocr, ocr-engine, ocr-library, optical-character-recognition, swift, swiftocr
 
-
-
 ---
 
 ### 232. ninxsoft/Mist
@@ -901,8 +838,6 @@ A Mac utility that automatically downloads macOS Firmwares / Installers.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -930,8 +865,6 @@ A handy swift json-object serialization/deserialization library
 
 **Topics**：deserialization, json, json-fields, mapping, serialization, swift
 
-
-
 ---
 
 ### 234. MarkEdit-app/MarkEdit
@@ -957,8 +890,6 @@ Just like TextEdit on Mac but dedicated to Markdown.
 
 
 **Topics**：codemirror, codemirror6, editor, mac, macos, markdown, markdown-editor, swift, typescript
-
-
 
 ---
 
@@ -986,8 +917,6 @@ Just like TextEdit on Mac but dedicated to Markdown.
 
 **Topics**：screenshot-testing, snapshot-testing, swift, testing
 
-
-
 ---
 
 ### 236. xtool-org/xtool
@@ -1013,8 +942,6 @@ Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linu
 
 
 **Topics**：ios, linux, swift, swift-package-manager, windows, xcode
-
-
 
 ---
 
@@ -1042,8 +969,6 @@ Peekaboo 是一款 macOS CLI 和可选的 MCP 服务器，使 AI 代理能够捕
 
 **Topics**：ai, macos, mcp, screenshots, swift
 
-
-
 ---
 
 ### 238. quoid/userscripts
@@ -1069,8 +994,6 @@ Safari 的开源用户脚本管理器
 
 
 **Topics**：safari, safari-app-extension, safari-extension, swift, userscript, userscript-editor, web-extension
-
-
 
 ---
 
@@ -1098,8 +1021,6 @@ A powerful cross-platform port management tool for developers. Monitor ports, ma
 
 **Topics**：developer-tools, kubernetes, macos, macos-app, menu-bar, port-killer, process-manager, swift, swiftui, windows
 
-
-
 ---
 
 ### 240. calimarkus/JDStatusBarNotification
@@ -1125,8 +1046,6 @@ Highly customizable & feature rich notifications. Interactive dismiss. Custom Vi
 
 
 **Topics**：activity, alert, banner, bubble, ios, notification, pill, progress, progress-bar, toast, toast-notifications, tooltip
-
-
 
 ---
 
@@ -1154,8 +1073,6 @@ UILabel 的直接替代品，当标签的文本不适合指定框架时，​​
 
 **Topics**：appletv, ios, ios-animation, ios-ui, marquee, objective-c, swift, uilabel
 
-
-
 ---
 
 ### 242. mamaral/Neon
@@ -1181,8 +1098,6 @@ A powerful Swift programmatic UI layout framework.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1210,8 +1125,6 @@ Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Nat
 
 **Topics**：cache-cleaner, cleanmymac, cleanup, disk-cleaner, disk-space, homebrew, mac-utility, macos, macos-app, macos-cleaner, macosx, native, oss, osx, privacy, swift, swiftui, system-cleaner, xcode-cleaner
 
-
-
 ---
 
 ### 244. duemunk/Async
@@ -1237,8 +1150,6 @@ Swift 中用于 Grand Central Dispatch 中异步调度的语法糖
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1266,8 +1177,6 @@ Swift 常用的数据结构
 
 **Topics**：collection, container, deque, dequeue, hash, ordered-dictionary, ordered-set, queue, sequence
 
-
-
 ---
 
 ### 246. XcodesOrg/xcodes
@@ -1293,8 +1202,6 @@ The best command-line tool to install and switch between multiple versions of Xc
 
 
 **Topics**：hacktoberfest, macos, swift, xcode
-
-
 
 ---
 
@@ -1322,8 +1229,6 @@ Reimagining UICollectionView
 
 **Topics**：collectionkit, ios, swift, uicollectionview, uicollectionviewlayout
 
-
-
 ---
 
 ### 248. yagiz/Bagel
@@ -1349,8 +1254,6 @@ a little native network debugging tool for iOS
 
 
 **Topics**：alamofire, debug, ios, network, network-traffic, swift
-
-
 
 ---
 
@@ -1378,8 +1281,6 @@ Notify users when a new version of your app is available and prompt them to upgr
 
 **Topics**：alert, alerts, cocoapods, notify-users, swift, swift-package-manager, update
 
-
-
 ---
 
 ### 250. nguyenphutrong/quotio
@@ -1405,8 +1306,6 @@ Stop juggling AI accounts. Quotio is a beautiful native macOS menu bar app that 
 
 
 **Topics**：ai-tools, developer-tools, proxy, quota-monitor
-
-
 
 ---
 
@@ -1434,8 +1333,6 @@ A small utility app for macOS that makes sure you know about all the latest upda
 
 **Topics**：app, cocoa, macos, swift, updater
 
-
-
 ---
 
 ### 252. uraimo/Awesome-Swift-Playgrounds
@@ -1461,8 +1358,6 @@ A List of Awesome Swift Playgrounds
 
 
 **Topics**：apple, apple-playground, awesome, awesome-list, learning-swift, playground, swift, swift-language, swift-playgrounds, swift3, swift4
-
-
 
 ---
 
@@ -1490,8 +1385,6 @@ A fast GUI for Homebrew written in SwiftUI
 
 **Topics**：homebrew, homebrew-cask, macos, macos-app, macos-application, macos-swift, swift, swiftui
 
-
-
 ---
 
 ### 254. devxoul/Then
@@ -1517,8 +1410,6 @@ A fast GUI for Homebrew written in SwiftUI
 
 
 **Topics**：swift, syntactic-sugar
-
-
 
 ---
 
@@ -1546,8 +1437,6 @@ Physics-based animations for iOS, tvOS, and macOS.
 
 **Topics**：animation, gestures, interaction, ios, motion, physics, springs, swift, ui
 
-
-
 ---
 
 ### 256. TableProApp/TablePro
@@ -1573,8 +1462,6 @@ Free and open source database client built natively for developers
 
 
 **Topics**：appkit, database, database-client, database-gui, database-management, macos, macos-app, mongodb, mssql, mysql, mysql-client, native, postgresql, redis, sql, sql-editor, sqlite, swift, swiftui, tableplus
-
-
 
 ---
 
@@ -1602,8 +1489,6 @@ Build Time Analyzer for Swift
 
 **Topics**：analyzer, build, compile-time, swift, time, xcode
 
-
-
 ---
 
 ### 258. SvenTiigi/WhatsNewKit
@@ -1629,8 +1514,6 @@ Showcase your awesome new app features 📱
 
 
 **Topics**：ios, macos, swift, swift-package, swiftui, whatsnew
-
-
 
 ---
 
@@ -1658,8 +1541,6 @@ Mac app for crushing tech interviews with AI
 
 **Topics**：ai, chatgpt, gpt, gpt-4, openai, swift, swiftui, whisper, whisper-cpp
 
-
-
 ---
 
 ### 260. Toxblh/MTMR
@@ -1685,8 +1566,6 @@ Mac app for crushing tech interviews with AI
 
 
 **Topics**：applescript, bar, custom-touchbar, customization, customization-app, dock, macbook, macos, statusbar, touch, touch-bar-customization, touch-bar-customization-app, touchbar
-
-
 
 ---
 
@@ -1714,8 +1593,6 @@ Free and open source manga reader for iOS and iPadOS
 
 **Topics**：ios, manga, reading, swift
 
-
-
 ---
 
 ### 262. EmergeTools/Pow
@@ -1741,8 +1618,6 @@ Delightful SwiftUI effects for your app
 
 
 **Topics**：animation, effects, ios, particles, swift, swiftui, transitions
-
-
 
 ---
 
@@ -1770,8 +1645,6 @@ Make. It. Bounce.
 
 **Topics**：bounce, bouncy, collection, collectionview, flow, flowlayout, layout, libraries, library, spring, springy, swift, swift3, swift4, uicollectionview, uicollectionviewlayout, uikitdynamics, view
 
-
-
 ---
 
 ### 264. SwiftWebUI/SwiftWebUI
@@ -1797,8 +1670,6 @@ Web 版 SwiftUI 的演示实现
 
 
 **Topics**：swift-library, swift5, swiftui, swiftui-example, swiftwebui
-
-
 
 ---
 
@@ -1826,9 +1697,6 @@ macOS video editor built for AI
 
 **Topics**：ai-video, claude, macos, mcp, seedance2, swift, video-editor
 
-**中文Topics**：AI视频, claude, macos, mcp, seedance2, swift, 视频编辑器
-
-
 ---
 
 ### 266. vorssaint/vorssaint-utils
@@ -1852,9 +1720,6 @@ Free and open-source macOS menu bar toolkit.
 
 
 **Topics**：alt-tab, app-uninstaller, appkit, finder, free, keep-awake, mac-os, menu-bar, menubar, open-source, swift, swift-ui, system-monitor, uninstaller, volume-mixer, window-switcher
-
-**中文Topics**：alt-tab, app-uninstaller, appkit, finder, free, keep-awake, mac-os, menu-bar, menubar, open-source, swift, swift-ui, system-monitor, uninstaller, volume-mixer, window-switcher
-
 
 ---
 
@@ -1880,8 +1745,6 @@ The Photoshop alternative for Mac
 
 **Topics**：-
 
-
-
 ---
 
 ### 268. ARahim3/DigUp
@@ -1906,9 +1769,6 @@ Search your computer by what's in your files: photos, PDFs, documents, recording
 
 **Topics**：embeddinggemma, embeddings, file-search, linux, llama-cpp, local-first, macos, menubar-app, multimodal, on-device, semantic-search, swift, tauri, windows
 
-**中文Topics**：embeddinggemma, embeddings, file-search, linux, llama-cpp, local-first, macos, menubar-app, multimodal, on-device, semantic-search, swift, tauri, windows
-
-
 ---
 
 ### 269. huamidev/GestaltX
@@ -1932,8 +1792,6 @@ An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device prese
 
 
 **Topics**：-
-
-
 
 ---
 

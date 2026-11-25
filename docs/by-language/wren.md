@@ -1,7 +1,7 @@
 # 💻 Wren 热门项目
 
 > 使用 Wren 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1** 个项目
 
@@ -32,8 +32,6 @@ The Wren Programming Language. Wren is a small, fast, class-based concurrent scr
 
 
 **Topics**：bytecode, c, fibers, interpreter, language, scripting-languages, wren
-
-
 
 ---
 

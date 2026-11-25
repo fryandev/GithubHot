@@ -1,7 +1,7 @@
 # 基础设施 - 第 11 页
 
 > 基础设施 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1091** 个项目
 （第 11/11 页）
@@ -33,8 +33,6 @@ AWS CloudWatch logs for Humans™
 
 **Topics**：-
 
-
-
 ---
 
 ### 1002. Freeyourgadget/Gadgetbridge
@@ -60,8 +58,6 @@ We are on codeberg.org now! https://codeberg.org/Freeyourgadget/Gadgetbridge -  
 
 
 **Topics**：amazfit, android-application, hplus, mi-band, pebble, pebble-smartwatch, sexy, teclast
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Versatile and extensible page transition library for server-rendered websites �
 
 **Topics**：animation, javascript, page-transitions, router, transition, view-transitions
 
-
-
 ---
 
 ### 1004. sintaxi/harp
@@ -116,8 +110,6 @@ Static Web Server/Generator/Bundler
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Go 服务器的优雅重启和零停机部署。
 
 **Topics**：-
 
-
-
 ---
 
 ### 1006. psviderski/uncloud
@@ -172,8 +162,6 @@ A lightweight tool for deploying and managing containerised applications across 
 
 
 **Topics**：containers, deployment, devops, docker, docker-compose, golang, kubernetes, orchestration, self-hosted
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Rust 中的分布式流处理引擎
 
 **Topics**：data, data-stream-processing, dev-tools, infrastructure, kafka, rust, sql, stream-processing, stream-processing-engine
 
-
-
 ---
 
 ### 1008. sorintlab/stolon
@@ -228,8 +214,6 @@ PostgreSQL 云原生高可用性等。
 
 
 **Topics**：cloud-native, consul, data-consistency, declarative-config, disaster-recovery, docker, etcd, golang, high-availability, kubernetes, postgresql, standby-cluster, synchronous-replication
-
-
 
 ---
 
@@ -257,8 +241,6 @@ ACI.dev 是开源工具调用平台，可通过直接函数调用或统一的 MC
 
 **Topics**：agents, ai, ai-agents, api, developer-tools, function-calling, integration, llm, mcp, oauth2, open-source, permissions, tools, vibeops
 
-
-
 ---
 
 ### 1010. graph-gophers/graphql-go
@@ -284,8 +266,6 @@ GraphQL server with a focus on ease of use
 
 
 **Topics**：go, golang, graphql
-
-
 
 ---
 
@@ -313,8 +293,6 @@ A simple CalDAV (calendar) and CardDAV (contact) server.
 
 **Topics**：caldav, carddav, icalendar, python
 
-
-
 ---
 
 ### 1012. supabase-community/postgres-language-server
@@ -340,8 +318,6 @@ Postgres 的语言服务器
 
 
 **Topics**：language-server-protocol, postgres
-
-
 
 ---
 
@@ -369,8 +345,6 @@ Telegram Bot API 服务器
 
 **Topics**：-
 
-
-
 ---
 
 ### 1014. CarperAI/trlx
@@ -396,8 +370,6 @@ A repo for distributed training of language models with Reinforcement Learning v
 
 
 **Topics**：machine-learning, pytorch, reinforcement-learning
-
-
 
 ---
 
@@ -425,8 +397,6 @@ Python framework for building microservices
 
 **Topics**：framework, microservices, nameko, python
 
-
-
 ---
 
 ### 1016. bartonhammond/snowflake
@@ -452,8 +422,6 @@ Python framework for building microservices
 
 
 **Topics**：async-storage, bitrise, eslint, fastlane, hapi-server, i18n, immutablejs, jest, key-mirror, parse-server, react-native, react-native-router-flux, react-native-vector-icons, redux, snowflake, standard-js, tcomb-form-native, validate
-
-
 
 ---
 
@@ -481,8 +449,6 @@ Orchestrate end-to-end encryption, cryptographic identities, mutual authenticati
 
 **Topics**：authentication, authorization, credentials, distributed-systems, e2ee, encrypted-connections, encrypted-messages, encryption, end-to-end-encryption, identity, kafka, key-management, messaging, rust, security, snowflake, trust, zero-trust
 
-
-
 ---
 
 ### 1018. pry0cc/axiom
@@ -508,8 +474,6 @@ The dynamic infrastructure framework for everybody! Distribute the workload of m
 
 
 **Topics**：axiom, bug-bounty, dnsgen, dnsx, ffuf, gau, gowitness, hacking-vps, httprobe, httpx, masscan, massdns, meg, nmap, nuclei, shuffledns, subfinder, tmux
-
-
 
 ---
 
@@ -537,8 +501,6 @@ Socket.IO JavaScript 服务器中使用的引擎，管理低级传输，例如 H
 
 **Topics**：javascript, nodejs, real-time, websocket
 
-
-
 ---
 
 ### 1020. neuland/micro-frontends
@@ -564,8 +526,6 @@ extending the microservice paradigms to web development
 
 
 **Topics**：architecture, micro-frontends, microservice-paradigms, microservices
-
-
 
 ---
 
@@ -593,8 +553,6 @@ Villain 是一个高级阶段 0/1 C2 框架，可以处理多个反向 TCP 和�
 
 **Topics**：c2, cybersecurity, hacking, hacking-tool, offensive-security, open-source, penetration-testing, penetration-testing-tools, pentest, pentesting, readteaming, redteam, redteam-tools
 
-
-
 ---
 
 ### 1022. InterceptSuite/ProxyBridge
@@ -620,8 +578,6 @@ Proxifier 将任何 Windows/MacOS/Linux TCP 和 UDP 流量重定向到 HTTP/Sock
 
 
 **Topics**：c, cybersecurity, http3, httpproxy, linux, linux-proxy, macos, macos-app, macos-proxy, proxifier, proxifier-alternative, proxyclient, tcp, thick-client, udp, windivert, windows
-
-
 
 ---
 
@@ -649,8 +605,6 @@ Pomerium 是一个身份和上下文感知的访问代理。
 
 **Topics**：aigateway, beyondcorp, gateway, go, iam, identity, identity-aware-proxy, pomerium, reverse-proxy, vpn, zero-trust
 
-
-
 ---
 
 ### 1024. modelcontextprotocol/csharp-sdk
@@ -676,8 +630,6 @@ The official C# SDK for Model Context Protocol servers and clients. Maintained i
 
 
 **Topics**：csharp, dotnet, mcp, mcp-client, mcp-server, modelcontextprotocol
-
-
 
 ---
 
@@ -705,8 +657,6 @@ Dkron - 分布式容错作业调度系统 https://dkron.io
 
 **Topics**：cron, distributed-systems, fault-tolerance, scheduled-jobs
 
-
-
 ---
 
 ### 1026. modelcontextprotocol/go-sdk
@@ -732,8 +682,6 @@ The official Go SDK for Model Context Protocol servers and clients. Maintained i
 
 
 **Topics**：go, mcp
-
-
 
 ---
 
@@ -761,8 +709,6 @@ A scriptable music downloader for Qobuz, Tidal, SoundCloud, and Deezer
 
 **Topics**：deezer, hi-res, lossless-music, qobuz, soundcloud, tidal
 
-
-
 ---
 
 ### 1028. tapio/live-server
@@ -788,8 +734,6 @@ A simple development http server with live reload capability.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -817,8 +761,6 @@ Continuous profiling for analysis of CPU and memory usage, down to the line numb
 
 **Topics**：bpf, c, containers, continuous-profiling, cpp, ebpf, ebpf-programs, golang, javascript, kubernetes, observability, performance, php, pprof, profiles, profiling, prometheus, python, ruby, rust
 
-
-
 ---
 
 ### 1030. crate/crate
@@ -844,8 +786,6 @@ CrateDB 是一个分布式且可扩展的 SQL 数据库，用于近乎实时地�
 
 
 **Topics**：analytics, big-data, cratedb, database, dbms, distributed, distributed-database, distributed-sql-database, elasticsearch, industrial-iot, iot, iot-analytics, iot-database, lucene, olap, postgresql, sql, time-series, tsdb, vector-database
-
-
 
 ---
 
@@ -873,8 +813,6 @@ CrateDB 是一个分布式且可扩展的 SQL 数据库，用于近乎实时地�
 
 **Topics**：aop, lazy-loading, oop, proxy
 
-
-
 ---
 
 ### 1032. vllm-project/semantic-router
@@ -900,8 +838,6 @@ System Level Intelligent Router for Mixture-of-Models at Cloud, Data Center and 
 
 
 **Topics**：ai-gateway, bert-classification, fine-tuning, golang, huggingface-candle, huggingface-transformers, kubernetes, llm, llmrouter, mcp, mixture-of-models, openclaw, pii-detection, prompt-engineering, prompt-guard, rust, semantic-router, vllm
-
-
 
 ---
 
@@ -929,8 +865,6 @@ C++ 中的跨平台、基于终端的音乐播放器、音频引擎、元数据�
 
 **Topics**：alsa, audio-engine, audio-player, coreaudio, cross-platform, curses, directsound, music-library, music-player, music-player-client, pulseaudio, terminal, wasapi
 
-
-
 ---
 
 ### 1034. reactjs/server-components-demo
@@ -956,8 +890,6 @@ React 服务器组件的演示应用程序。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -985,8 +917,6 @@ React 服务器组件的演示应用程序。
 
 **Topics**：ascii, emulator, game, gameboy, ternimal
 
-
-
 ---
 
 ### 1036. liveblocks/liveblocks
@@ -1012,8 +942,6 @@ Realtime infrastructure for multiplayer apps and agents
 
 
 **Topics**：ai-agents, ai-copilot, collaboration, commenting-system, comments, crdt, liveblocks, multiplayer, notifications-systems, presence, react, real-time, toolkit, websockets, yjs, yjs-provider
-
-
 
 ---
 
@@ -1041,8 +969,6 @@ Apache Kvrocks是一个分布式键值NoSQL数据库，使用RocksDB作为存储
 
 **Topics**：database, distributed, kv, namespace, redis, redis-cluster
 
-
-
 ---
 
 ### 1038. ServiceWeaver/weaver
@@ -1068,8 +994,6 @@ Programming framework for writing and deploying cloud applications.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1097,8 +1021,6 @@ Python Socket.IO 服务器和客户端
 
 **Topics**：asyncio, eventlet, gevent, long-polling, low-latency, python, socket-io, socketio, socketio-server, web-server, websocket
 
-
-
 ---
 
 ### 1040. makenotion/notion-mcp-server
@@ -1124,8 +1046,6 @@ Official Notion MCP Server
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1153,8 +1073,6 @@ An encrypted HTTP server
 
 **Topics**：golang, mitmproxy, socks, tcp-tunnel, udp-tunnel, websocket
 
-
-
 ---
 
 ### 1042. Strider-CD/strider
@@ -1180,8 +1098,6 @@ Open Source Continuous Integration & Deployment Server
 
 
 **Topics**：angular, continuous-deployment, continuous-integration, emberjs, nodejs, web-app
-
-
 
 ---
 
@@ -1209,8 +1125,6 @@ Synapse：用 Python/Twisted + Rust 编写的 Matrix 主服务器
 
 **Topics**：-
 
-
-
 ---
 
 ### 1044. microsoft/code-push
@@ -1236,8 +1150,6 @@ A cloud service that enables Cordova and React Native developers to deploy mobil
 
 
 **Topics**：codepush, cordova, react, react-native, reactnative
-
-
 
 ---
 
@@ -1265,8 +1177,6 @@ Peekaboo 是一款 macOS CLI 和可选的 MCP 服务器，使 AI 代理能够捕
 
 **Topics**：ai, macos, mcp, screenshots, swift
 
-
-
 ---
 
 ### 1046. productdevbook/port-killer
@@ -1292,8 +1202,6 @@ A powerful cross-platform port management tool for developers. Monitor ports, ma
 
 
 **Topics**：developer-tools, kubernetes, macos, macos-app, menu-bar, port-killer, process-manager, swift, swiftui, windows
-
-
 
 ---
 
@@ -1321,8 +1229,6 @@ A fully automated HTTPS server powered by Nginx, Let's Encrypt and Docker.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1048. serverless-nextjs/serverless-next.js
@@ -1348,8 +1254,6 @@ A fully automated HTTPS server powered by Nginx, Let's Encrypt and Docker.
 
 
 **Topics**：api-gateway, aws, aws-lambda, cloudfront, edge, lambda, lambdaatedge, next, nextjs, serverless, serverless-framework
-
-
 
 ---
 
@@ -1377,8 +1281,6 @@ OSv，一种新的云操作系统。
 
 **Topics**：-
 
-
-
 ---
 
 ### 1050. PiotrMachowski/Xiaomi-cloud-tokens-extractor
@@ -1404,8 +1306,6 @@ This tool retrieves tokens for all devices connected to Xiaomi cloud and encrypt
 
 
 **Topics**：roborock, xiaomi, xiaomi-vacuum
-
-
 
 ---
 
@@ -1433,8 +1333,6 @@ A simple, battle-tested and generic set type for the Go language. Trusted by Goo
 
 **Topics**：concurrency, datastructures, generics, go, golang, set, threadsafe
 
-
-
 ---
 
 ### 1052. dqzboy/Docker-Proxy
@@ -1460,8 +1358,6 @@ A simple, battle-tested and generic set type for the Go language. Trusted by Goo
 
 
 **Topics**：docker-proxy, docker-registry, gcr-registry
-
-
 
 ---
 
@@ -1489,8 +1385,6 @@ Fork of Paper 将区域化多线程添加到专用服务器。
 
 **Topics**：bukkit, craftbukkit, java, minecraft, minecraft-api, minecraft-multithreading, minecraft-performance, minecraft-server, multithreading, paper-fork, papermc
 
-
-
 ---
 
 ### 1054. free18/v2ray
@@ -1515,9 +1409,6 @@ Fork of Paper 将区域化多线程添加到专用服务器。
 
 **Topics**：android-vpn, bulink, clash, fanqiang, free-ss, freefq, gfw, iphone-vpn, proxy, quantumult, quantumult-x, shadowrocket, ss, ssr, trojan, v2ray, v2rayn, vless, vmess, vpn
 
-**中文Topics**：android-vpn, 布林克, 冲突, fanqiang, 自由SS, 自由q, 防火墙, iphone-vpn, 代理人, 多少, 量子超X, 影子火箭, ss, ssr, trojan, v2ray, v2雨, 弗莱斯, 虚拟消息, vpn
-
-
 ---
 
 ### 1055. GMOogway/shadowrocket-rules
@@ -1541,9 +1432,6 @@ Fork of Paper 将区域化多线程添加到专用服务器。
 
 
 **Topics**：adblock, direct, gfw, gfwlist, ios, module, proxy, reject, rules, shadowrocket, ss, v2ray, xray
-
-**中文Topics**：广告拦截, 直接的, 防火墙, GFW列表, ios, 模块, 代理人, 拒绝, 规则, 影子火箭, ss, v2ray, X射线
-
 
 ---
 
@@ -1571,8 +1459,6 @@ Blazing fast deployer and server automation tool
 
 **Topics**：deployment, mina, rails, ruby, ssh
 
-
-
 ---
 
 ### 1057. exa-labs/exa-mcp-server
@@ -1598,8 +1484,6 @@ Exa MCP 用于网络搜索和网络爬行！
 
 
 **Topics**：code-search, codesearch, crawling, mcp, mcp-server, model-context-protocol, web-search, websearch
-
-
 
 ---
 
@@ -1627,8 +1511,6 @@ A guide to writing a DNS Server from scratch in Rust
 
 **Topics**：dns, dns-server, internet, network-programming, rust, tcp, udp
 
-
-
 ---
 
 ### 1059. lazy-luo/smarGate
@@ -1652,9 +1534,6 @@ A guide to writing a DNS Server from scratch in Rust
 
 
 **Topics**：android, free, ipv6, nat, p2p, proxy, tools
-
-**中文Topics**：安卓, 自由的, ipv6, 纳特, 点对点, 代理人, 工具
-
 
 ---
 
@@ -1682,8 +1561,6 @@ An OOB interaction gathering server and client library
 
 **Topics**：appsec, bugbounty, dns, golang, hacktoberfest, http, ldap, oast, oob, security, smtp
 
-
-
 ---
 
 ### 1061. thangchung/go-coffeeshop
@@ -1710,8 +1587,6 @@ An OOB interaction gathering server and client library
 
 **Topics**：alpinejs, clean-architecture, consul-connect, ddd, dependency-injection, echo-framework, event-driven-architecture, event-driven-microservices, golang, grpc-gateway, microservices, nomad, postgresql, rabbitmq, sqlc, terraform, vertical-slice-architecture, wire
 
-
-
 ---
 
 ### 1062. jing332/tts-server-android
@@ -1735,9 +1610,6 @@ An OOB interaction gathering server and client library
 
 
 **Topics**：android, compose-ui, golang, jetpack-compose, kotlin, legado, microsoft, tts
-
-**中文Topics**：安卓, 撰写用户界面, 戈兰, Jetpack 组合, kotlin, 遗产, 微软, 语音合成
-
 
 ---
 
@@ -1765,8 +1637,6 @@ Offline translation model server with low resource consumption, fast speed, and 
 
 **Topics**：-
 
-
-
 ---
 
 ### 1064. beclab/Olares
@@ -1792,8 +1662,6 @@ Olares：用于回收数据的开源个人云
 
 
 **Topics**：ai-agents, ai-privacy, edge-ai, home-automation, home-cloud, home-server, homelab, homeserver, kubernetes, local-ai, mcp, model-serving, personal-cloud, self-hosted
-
-
 
 ---
 
@@ -1821,8 +1689,6 @@ XLibre X服务器
 
 **Topics**：glamor, glx, linux, macos, opengl, windows, x, x11, xauth, xdmcp, xephyr, xinerama, xlibre, xnest, xorg, xquartz, xserver, xvfb, xvmc, xwin
 
-
-
 ---
 
 ### 1066. denuitt1/mhr-cfw
@@ -1848,8 +1714,6 @@ A Domain-Fronting Relay that routes traffic though GAS (Google Apps Script) and 
 
 
 **Topics**：cloudflare-workers, domain-fronting, dpi, dpi-bypass, google-apps-script, http, mitm, proxy, sni
-
-
 
 ---
 
@@ -1877,8 +1741,6 @@ Knowledge Agents and Management in the Cloud
 
 **Topics**：document, document-parser, document-parsing, docx-to-markdown, parsing, pdf, pdf-document-processor, pdf-to-excel, pdf-to-json, pdf-to-markdown, pdf-to-text, ppt-to-json, ppt-to-markdown, pptx, structured-data, tables
 
-
-
 ---
 
 ### 1068. pixlcore/xyops
@@ -1904,8 +1766,6 @@ A complete workflow automation and server monitoring system.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1933,8 +1793,6 @@ A language server that offers Lua language support - programmed in Lua
 
 **Topics**：hacktoberfest, language-server, lpeg, lpeglabel, lsp, lsp-server, lua
 
-
-
 ---
 
 ### 1070. psviderski/unregistry
@@ -1960,8 +1818,6 @@ Push docker images directly to remote servers without an external registry
 
 
 **Topics**：containerd, docker, golang, kubernetes, oci, registry
-
-
 
 ---
 
@@ -1989,8 +1845,6 @@ Reliable model swapping for any local OpenAI/Anthropic compatible server - llama
 
 **Topics**：golang, llama, llamacpp, localllama, localllm, openai, openai-api, vllm
 
-
-
 ---
 
 ### 1072. ultrafunkamsterdam/nodriver
@@ -2017,8 +1871,6 @@ UnDetected-Chromedriver 的后继者。为网络自动化、网络抓取、机�
 
 **Topics**：-
 
-
-
 ---
 
 ### 1073. luestr/ProxyResource
@@ -2042,8 +1894,6 @@ UnDetected-Chromedriver 的后继者。为网络自动化、网络抓取、机�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2071,8 +1921,6 @@ A distributed unique ID generator inspired by Twitter's Snowflake
 
 **Topics**：golang, id-generator
 
-
-
 ---
 
 ### 1075. lucaslorentz/caddy-docker-proxy
@@ -2098,8 +1946,6 @@ Caddy 作为 Docker 的反向代理
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2127,8 +1973,6 @@ A modern reverse proxy for node
 
 **Topics**：-
 
-
-
 ---
 
 ### 1077. purpleidea/mgmt
@@ -2154,8 +1998,6 @@ Next generation distributed, event-driven, parallel config management!
 
 
 **Topics**：choreography, config-management, configuration-management, devops, distributed-systems, etcd, go, golang, graph-theory
-
-
 
 ---
 
@@ -2183,8 +2025,6 @@ Next generation distributed, event-driven, parallel config management!
 
 **Topics**：capture-traffic, chrome-devtools, electron, mitm, proxy
 
-
-
 ---
 
 ### 1079. gnmyt/Nexterm
@@ -2210,8 +2050,6 @@ The open source server management software for SSH, VNC & RDP
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2239,8 +2077,6 @@ Webfont loading. Simple, small, and efficient.
 
 **Topics**：font-loading, fontfaceobserver, web-fonts, webfonts
 
-
-
 ---
 
 ### 1081. codegangsta/gin
@@ -2266,8 +2102,6 @@ Go Web 服务器的实时重新加载实用程序
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2295,8 +2129,6 @@ PostgreSQL 连接池、负载均衡器和数据库分片器。
 
 **Topics**：load-balancer, pooler, postgresql, rust, sharding
 
-
-
 ---
 
 ### 1083. p2r3/bareiron
@@ -2322,8 +2154,6 @@ Minimalist Minecraft server for memory-restrictive embedded systems
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2351,8 +2181,6 @@ Web 服务器的高性能图像处理。包括 imageflow_server、imageflow_tool
 
 **Topics**：image-compression, image-manipulation, image-server, imagemagick, lib, tool
 
-
-
 ---
 
 ### 1085. blackcandy-org/blackcandy
@@ -2378,8 +2206,6 @@ A self hosted music streaming server
 
 
 **Topics**：audio, hotwire, music, music-player, music-streaming, musicplayer, rails, ruby, self-hosted
-
-
 
 ---
 
@@ -2407,8 +2233,6 @@ Golang 和 React 中以隐私和安全为重点的细分市场替代方案
 
 **Topics**：bigquery, cdp, customer-data, customer-data-lake, customer-data-pipeline, customer-data-platform, data-engineering, data-integration, data-pipeline, data-synchronization, data-warehouse, elt, etl, event-streaming, privacy, redshift, segment-alternative, snowflake, warehouse-management, warehouse-native
 
-
-
 ---
 
 ### 1087. Maxteabag/sqlit
@@ -2434,8 +2258,6 @@ A user friendly TUI for SQL databases. Written in python. Supports SQL server, M
 
 
 **Topics**：cockroachdb, command-line-tool, duckdb, mariadb, mysql, oracle, postgresql, python, sql, sqlite, ssh, tui, turso
-
-
 
 ---
 
@@ -2463,9 +2285,6 @@ High-performance code intelligence MCP server. Indexes codebases into a persiste
 
 **Topics**：aider, ast, claude-code, code-analysis, code-intelligence, codex, cursor, cypher, developer-tools, gemini-cli, graph-visualization, kilocode, knowledge-graph, mcp, mcp-server, model-context-protocol, opencode, sqlite, tree-sitter, windsurf
 
-**中文Topics**：辅助工具, AST解析器, Claude代码编辑器, 代码分析工具, 代码智能分析工具, codex, cursor, 密码加密工具, 开发者工具集, Gemini命令行工具, 图形可视化工具, Kilocode工具, 知识图谱, mcp, MCP服务器, 模型上下文协议, OpenCode工具, SQLite数据库, Tree-Sitter解析器, Windsurf工具
-
-
 ---
 
 ### 1089. semantica-agi/semantica
@@ -2492,9 +2311,6 @@ Graph-Native Infrastructure for Context and Accountable AI Systems
 
 **Topics**：agent-memory, ai, ai-governance, ai-infrastructure, artificial-intelligence, context-engineering, context-graphs, data-engineering, decision-intelligence, developer-tools, explainable-ai, generative-ai, graph-rag, knowledge-graph, llm, ontology, provenance, python, reasoning, semantic-search
 
-**中文Topics**：代理记忆, ai, 人工智能治理, 人工智能基础设施, 人工智能, 情境工程, 上下文图, 数据工程, 决策智能, 开发人员工具, 可解释的人工智能, 生成式人工智能, 图形抹布, 知识图, llm, 本体论, 出处, python, 推理, 语义搜索
-
-
 ---
 
 ### 1090. t8y2/dbx
@@ -2519,9 +2335,6 @@ Graph-Native Infrastructure for Context and Accountable AI Systems
 
 **Topics**：ai, cli, clickhouse, database, database-client, database-management, docker, gui, mcp, mongodb, mysql, postgresql, redis, rust, sql-server, sqlite, tauri, vue
 
-**中文Topics**：ai, cli, clickhouse, database, database-client, database-management, docker, gui, mcp, mongodb, mysql, postgresql, redis, rust, sql-server, sqlite, tauri, vue
-
-
 ---
 
 ### 1091. DuarteSantos8/openGym
@@ -2545,9 +2358,6 @@ Self-hosted gym & body-weight tracker — plan routines, log workouts (supersets
 
 
 **Topics**：bodyweight, docker, fitness, fitness-tracker, gym, health, mcp, nodejs, passkeys, progressive-web-applications, pwa, react, self-hosted, self-hosting, vite, webauthn, weightlifting, workout-tracker
-
-**中文Topics**：bodyweight, docker, fitness, fitness-tracker, gym, health, mcp, nodejs, passkeys, progressive-web-applications, pwa, react, self-hosted, self-hosting, vite, webauthn, weightlifting, workout-tracker
-
 
 ---
 

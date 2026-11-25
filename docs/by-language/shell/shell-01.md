@@ -1,7 +1,7 @@
 # 💻 Shell 热门项目 - 第 1 页
 
 > 使用 Shell 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **338** 个项目
 （第 1/4 页）
@@ -33,8 +33,6 @@ An agentic skills framework & software development methodology that works.
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. ohmyzsh/ohmyzsh
@@ -60,9 +58,6 @@ An agentic skills framework & software development methodology that works.
 
 
 **Topics**：cli, cli-app, oh-my-zsh, oh-my-zsh-plugin, oh-my-zsh-theme, ohmyzsh, plugin-framework, plugins, productivity, shell, terminal, theme, themes, zsh, zsh-configuration
-
-**中文Topics**：cli, cli应用, oh-my-zsh, oh-my-zsh插件, oh-my-zsh主题, ohmyzsh, 插件框架, 插件, 生产力,  shell, 终端, 主题, 主题, zsh, zsh配置
-
 
 ---
 
@@ -90,9 +85,6 @@ Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_tre
 
 **Topics**：chart, charts, d3, data-visualization, svg, visualization
 
-**中文Topics**：图表, 图表, d3, 数据可视化, svg, 可视化
-
-
 ---
 
 ### 4. mattpocock/skills
@@ -118,8 +110,6 @@ Skills for Real Engineers. Straight from my .claude directory.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -147,8 +137,6 @@ A complete AI agency at your fingertips - From frontend wizards to Reddit commun
 
 **Topics**：-
 
-
-
 ---
 
 ### 6. papers-we-love/papers-we-love
@@ -174,9 +162,6 @@ Papers from the computer science community to read and discuss.
 
 
 **Topics**：awesome, computer-science, meetup, papers, programming, read-papers, theory
-
-**中文Topics**：精选, 计算机科学, 聚会, 论文, 编程, 读论文, 理论
-
 
 ---
 
@@ -204,9 +189,6 @@ Node 版本管理器——符合 POSIX 规范的 bash 脚本，用于管理多�
 
 **Topics**：bash, install, lts, node, node-js, nodejs, nvm, nvmrc, posix, posix-compliant, shell, version-manager, zsh
 
-**中文Topics**：bash, install, lts, node, node-js, nodejs, nvm, nvmrc, posix, posix-compliant, shell, version-manager, zsh
-
-
 ---
 
 ### 8. youngyangyang04/leetcode-master
@@ -232,9 +214,6 @@ Node 版本管理器——符合 POSIX 规范的 bash 脚本，用于管理多�
 
 
 **Topics**：algorithm, cpp, go, interview, java, javascript, leetcode, offer, programmer, python
-
-**中文Topics**：算法, cpp, go, 面试, java, javascript, leetcode, offer, 程序员, python
-
 
 ---
 
@@ -262,8 +241,6 @@ Everything required to run your own Base node
 
 **Topics**：-
 
-
-
 ---
 
 ### 10. pi-hole/pi-hole
@@ -289,9 +266,6 @@ A black hole for Internet advertisements
 
 
 **Topics**：ad-blocker, blocker, cloud, dashboard, dhcp, dhcp-server, dns-server, dnsmasq, pi-hole, raspberry-pi, shell
-
-**中文Topics**：广告拦截器, 拦截器, 云, 仪表盘, dhcp, dhcp服务器, dns服务器, dnsmasq, pi-hole, 树莓派, shell
-
 
 ---
 
@@ -319,8 +293,6 @@ Le Wagon 学生的默认配置
 
 **Topics**：-
 
-
-
 ---
 
 ### 12. romkatv/powerlevel10k
@@ -346,9 +318,6 @@ A Zsh theme
 
 
 **Topics**：zsh
-
-**中文Topics**：zsh
-
 
 ---
 
@@ -376,9 +345,6 @@ Windows inside a Docker container.
 
 **Topics**：docker, docker-container, virtualization, windows, windows-virtual-desktop, windows-virtual-machine, windows-virtual-machines, windows-vm
 
-**中文Topics**：docker, docker容器, 虚拟化, windows, windows虚拟桌面, windows虚拟机, windows虚拟机, windows-vm
-
-
 ---
 
 ### 14. tw93/Mole
@@ -404,9 +370,6 @@ Windows inside a Docker container.
 
 
 **Topics**：analyzer, appcleaner, clean, cleaner, cleaner-cli, cleaner-script, command-line, daisydisk, istat, mac, macos, optimize, sensei, shell, uninstall
-
-**中文Topics**：分析器, appcleaner, 清理, 清理工具, cleaner-cli, cleaner-script, 命令行, daisydisk, istat, mac, macos, 优化, sensei, shell, 卸载
-
 
 ---
 
@@ -434,9 +397,6 @@ Run macOS VM in a Docker! Run near native OSX-KVM in Docker! X11 Forwarding! CI/
 
 **Topics**：container, docker, docker-osx, kvm, macos, os, osx, osx-kvm, x, x11
 
-**中文Topics**：container, docker, docker-osx, kvm, macos, os, osx, osx-kvm, x, x11
-
-
 ---
 
 ### 16. addyosmani/agent-skills
@@ -462,9 +422,6 @@ Production-grade engineering skills for AI coding agents.
 
 
 **Topics**：agent-skills, antigravity, antigravity-ide, claude-code, cursor, skills
-
-**中文Topics**：agent-skills, antigravity, antigravity-ide, claude-code, cursor, 技能
-
 
 ---
 
@@ -492,9 +449,6 @@ A pure Unix shell script ACME client for SSL / TLS certificate automation
 
 **Topics**：acme, acme-challenge, acme-protocol, acme-v2, ash, bash, buypass, certbot, lets-encrypt, posix, posix-sh, shell, ssl, ssl-certificate, ssl-certificates, tls, tls-certificate, zerossl
 
-**中文Topics**：acme, acme-challenge, acme协议, acme-v2, ash, bash, buypass, certbot, lets-encrypt, posix, posix-sh, shell, ssl, ssl证书, ssl证书, tls, tls证书, zerossl
-
-
 ---
 
 ### 18. 233boy/v2ray
@@ -518,9 +472,6 @@ A pure Unix shell script ACME client for SSL / TLS certificate automation
 
 
 **Topics**：shell-script, v2ray, vmess
-
-**中文Topics**：shell 脚本, v2ray, 虚拟消息
-
 
 ---
 
@@ -548,9 +499,6 @@ Simple Python version management
 
 **Topics**：python, shell
 
-**中文Topics**：python, shell
-
-
 ---
 
 ### 20. dylanaraps/pure-bash-bible
@@ -576,9 +524,6 @@ Simple Python version management
 
 
 **Topics**：bash, bible, book, guide, handbook, how-to, learning, list, reference, script, shell, shell-scripts
-
-**中文Topics**：bash, 宝典, 书籍, 指南, 手册, how-to, 学习, 列表, 参考, 脚本, shell, shell脚本
-
 
 ---
 
@@ -606,8 +551,6 @@ Integrate Magisk root and Google Apps into WSA (Windows Subsystem for Android)
 
 **Topics**：android, google-apps, magisk, windows, windows11, wsa
 
-
-
 ---
 
 ### 22. mathiasbynens/dotfiles
@@ -633,8 +576,6 @@ Integrate Magisk root and Google Apps into WSA (Windows Subsystem for Android)
 
 
 **Topics**：bash, dotfiles, macos
-
-
 
 ---
 
@@ -662,8 +603,6 @@ Integrate Magisk root and Google Apps into WSA (Windows Subsystem for Android)
 
 **Topics**：-
 
-
-
 ---
 
 ### 24. Leonxlnx/taste-skill
@@ -689,9 +628,6 @@ Taste-Skill - 让你的 AI 拥有好品味。阻止 AI 生成无聊、千篇一�
 
 
 **Topics**：agent, ai, claude, claude-code, codex, coding, design, frontend, lowcode, nocode, skill, skills, vibecoding
-
-**中文Topics**：agent, ai, claude, claude-code, codex, coding, 设计, 前端, lowcode, nocode, skill, skills, vibecoding
-
 
 ---
 
@@ -719,9 +655,6 @@ This repository started out as a learning in public project for myself and has n
 
 **Topics**：ansible, backup, containers, devops, iac, kubernetes, networking, terraform
 
-**中文Topics**：安西布尔, backup, containers, devops, 爱克, kubernetes, 联网, 地形
-
-
 ---
 
 ### 26. zsh-users/zsh-autosuggestions
@@ -747,9 +680,6 @@ zsh 的 Fish 式自动建议
 
 
 **Topics**：autocomplete, autosuggest, fish, shell, zsh, zsh-autosuggestions
-
-**中文Topics**：autocomplete, autosuggest, fish, shell, zsh, zsh-autosuggestions
-
 
 ---
 
@@ -777,8 +707,6 @@ How to run an Ink Node
 
 **Topics**：-
 
-
-
 ---
 
 ### 28. hwdsl2/setup-ipsec-vpn
@@ -804,8 +732,6 @@ Set up your own IPsec VPN server in just a few minutes, with IPsec/L2TP, Cisco I
 
 
 **Topics**：alpine-linux, bash, cisco-ipsec, debian, encryption, ikev2, ipsec, l2tp, libreswan, linux, network, raspberry-pi, security, self-hosted, shell, strongswan, ubuntu, vpn, vpn-client, vpn-server
-
-
 
 ---
 
@@ -833,9 +759,6 @@ Over 450 terminal color schemes/themes for iTerm/iTerm2. Includes ports to Termi
 
 **Topics**：color-scheme, freebsd-vt, iterm, iterm2, konsole, konsole-color-schemes, lxterminal, osx-terminal-themes, putty, putty-color-schemes, schemes, terminal, terminal-schemes, terminal-themes, terminator, theme, themes, windows-terminal, xrdb, xresources
 
-**中文Topics**：["color-scheme", "freebsd-vt", "iterm", "iterm2", "konsole", "konsole-color-schemes", "lxterminal", "osx-terminal-themes", "putty", "putty-color-schemes", "schemes", "terminal", "terminal-schemes", "terminal-themes", "terminator", "theme", "themes", "windows-terminal", "xrdb", "xresources"]
-
-
 ---
 
 ### 30. dokku/dokku
@@ -861,9 +784,6 @@ A docker-powered PaaS that helps you build and manage the lifecycle of applicati
 
 
 **Topics**：buildpack, containers, devops, docker, dokku, heroku, kubernetes, nomad, paas, self-hosted, selfhosted
-
-**中文Topics**：buildpack, containers, devops, docker, dokku, heroku, kubernetes, nomad, paas, 自托管, 自托管
-
 
 ---
 
@@ -891,9 +811,6 @@ binary releases of VS Code without MS branding/telemetry/licensing
 
 **Topics**：editor, floss, ide, open-source-licensing, vscode
 
-**中文Topics**：编辑器, floss, ide, open-source-licensing, vscode
-
-
 ---
 
 ### 32. community-scripts/ProxmoxVE
@@ -920,8 +837,6 @@ Proxmox VE Helper-Scripts（社区版）
 
 **Topics**：alpine, authentification, container, debian, docker, home-assistant, home-automation, homelab, homelab-setup, lxc, network, proxmox, proxmox-ve, scripts, security, self-hosted, self-hosting, smarthome, ubuntu, vm
 
-
-
 ---
 
 ### 33. shengxinjing/programmer-job-blacklist
@@ -945,8 +860,6 @@ Proxmox VE Helper-Scripts（社区版）
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -974,9 +887,6 @@ Proxmox VE Helper-Scripts（社区版）
 
 **Topics**：cursor, error
 
-**中文Topics**：["cursor", "error"]
-
-
 ---
 
 ### 35. powerline/fonts
@@ -1002,9 +912,6 @@ Patched fonts for Powerline users.
 
 
 **Topics**：-
-
-**中文Topics**：[]
-
 
 ---
 
@@ -1032,9 +939,6 @@ Git extensions to provide high-level repository operations for Vincent Driessen'
 
 **Topics**：-
 
-**中文Topics**：[]
-
-
 ---
 
 ### 37. gpakosz/.tmux
@@ -1060,8 +964,6 @@ Oh my tmux! My self-contained, pretty & versatile tmux configuration made with �
 
 
 **Topics**：cli, conf, configuration, console, customization, dotfiles, powerline, screen, shell, terminal, theme, tmux, tmux-conf, tmux-config, tmux-configuration, tmux-plugins, tmux-theme, tpm, tty, wsl
-
-
 
 ---
 
@@ -1089,9 +991,6 @@ Xray、Tuic、hysteria2、sing-box 八合一键脚本
 
 **Topics**：cloudflare, grpc-cloudflare, httpupgrade, hysteria2, nginx, reality, reality-grpc, shell, sing-box, trojan, trojan-grpc, tuic-v5, v2ray, vless, vmess, websockettlscdn-cloudflare-ip, xray, xray-core, xray-install, xtls-rprx-vision
 
-**中文Topics**：云耀, grpc-cloudflare, http升级, 歇斯底里2, nginx, 现实, 现实-grpc, shell, 唱盒, 特洛伊木马, grpc木马, 理解-v5, v2ray, 无价值, 虚拟消息, websockettlscdn-cloudflare-ip, X光, X射线核心, xray 安装, xtls-rprx-视觉
-
-
 ---
 
 ### 39. deviantony/docker-elk
@@ -1117,8 +1016,6 @@ The Elastic stack (ELK) powered by Docker and Compose.
 
 
 **Topics**：docker, docker-compose, elasticsearch, elk, kibana, logstash, searchguard
-
-
 
 ---
 
@@ -1146,8 +1043,6 @@ Agent2Agent (A2A) 是一种开放协议，支持不透明代理应用程序之�
 
 **Topics**：a2a, a2a-mcp, a2a-protocol, a2a-server, agents, generative-ai, linux-foundation
 
-
-
 ---
 
 ### 41. Nyr/openvpn-install
@@ -1173,8 +1068,6 @@ OpenVPN road warrior installer for Ubuntu, Debian, AlmaLinux, Rocky Linux, CentO
 
 
 **Topics**：almalinux, bash, centos, debian, fedora, openvpn, rockylinux, shell, ubuntu, vpn
-
-
 
 ---
 
@@ -1202,8 +1095,6 @@ Beautiful, Modern & Opinionated Linux
 
 **Topics**：-
 
-
-
 ---
 
 ### 43. dylanaraps/neofetch
@@ -1229,8 +1120,6 @@ Beautiful, Modern & Opinionated Linux
 
 
 **Topics**：bash, command-line, commandline, distro, neofetch, screenshot, script
-
-
 
 ---
 
@@ -1258,8 +1147,6 @@ Streisand 设置一个新服务器，运行您选择的 WireGuard、OpenConnect�
 
 **Topics**：ansible, anyconnect, censorship, openconnect, openvpn, shadowsocks, ssh, streisand, stunnel, tor, vpn, wireguard
 
-
-
 ---
 
 ### 45. kholia/OSX-KVM
@@ -1285,8 +1172,6 @@ Run macOS on QEMU/KVM. With OpenCore + Monterey + Ventura + Sonoma support now! 
 
 
 **Topics**：catalina-hackinotsh, emulation, hackintosh, kernel-debugging, kvm, macos, macos-installer, osx, qemu, qemu-kvm, sonoma, sonoma-hackintosh, tahoe, tahoe-hackintosh, ventura, ventura-hackintosh, virtualization
-
-
 
 ---
 
@@ -1314,8 +1199,6 @@ An unprofessional open-source Chinese font derived from Fontworks' Klee One. 一
 
 **Topics**：cjk, font, typeface
 
-
-
 ---
 
 ### 47. Donchitos/Claude-Code-Game-Studios
@@ -1342,8 +1225,6 @@ Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skill
 
 **Topics**：ai-agents, ai-assisted-development, anthropic, claude, claude-code, game-design, game-development, gamedev, godot, indie-game-dev, unity, unreal-engine
 
-
-
 ---
 
 ### 48. taizilongxu/interview_python
@@ -1367,8 +1248,6 @@ Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skill
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1396,8 +1275,6 @@ A collection of 100+ specialized Claude Code subagents covering a wide range of 
 
 **Topics**：ai-agent-framework, ai-agent-tools, ai-agents, awesome, awesome-list, claude, claude-ai, claude-code-subagents, claude-subagents, subagents
 
-
-
 ---
 
 ### 50. zsh-users/zsh-syntax-highlighting
@@ -1423,8 +1300,6 @@ Zsh 的类似于 Fish shell 的语法突出显示。
 
 
 **Topics**：screenshot, shell, syntax-highlighting, zsh, zsh-syntax-highlighting
-
-
 
 ---
 
@@ -1452,8 +1327,6 @@ Certified Kubernetes Administrator - CKA Course
 
 **Topics**：-
 
-
-
 ---
 
 ### 52. ansible/ansible-examples
@@ -1479,8 +1352,6 @@ Ansible 剧本的一些入门示例，用于展示功能以及它们如何协同
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1508,8 +1379,6 @@ kaldi-asr/kaldi 是 Kaldi 项目的官方位置。
 
 **Topics**：c-plus-plus, cuda, kaldi, shell, speaker-id, speaker-verification, speech, speech-recognition, speech-to-text
 
-
-
 ---
 
 ### 54. rockerBOO/awesome-neovim
@@ -1535,8 +1404,6 @@ Collections of awesome neovim plugins.
 
 
 **Topics**：awesome, awesome-list, neovim, neovim-plugins, nvim-lua
-
-
 
 ---
 
@@ -1564,8 +1431,6 @@ Termux 的包构建系统。
 
 **Topics**：android, hacktoberfest, linux, linux-distribution, packages, termux
 
-
-
 ---
 
 ### 56. spaceship-prompt/spaceship-prompt
@@ -1591,8 +1456,6 @@ Termux 的包构建系统。
 
 
 **Topics**：oh-my-zsh, prompt, shell, shell-prompt, shell-theme, spaceship, terminal, zsh, zsh-theme, zsh-users
-
-
 
 ---
 
@@ -1620,8 +1483,6 @@ Termux 的包构建系统。
 
 **Topics**：awesome, awesome-list, cli, cli-app, list
 
-
-
 ---
 
 ### 58. dockur/macos
@@ -1647,8 +1508,6 @@ Docker 容器内的 MacOS。
 
 
 **Topics**：docker, docker-container, mac, macos, macos-virtual-machine, macos-vm, macosx, osx, osx-virtual-machine, virtualization
-
-
 
 ---
 
@@ -1676,8 +1535,6 @@ Production-ready fullstack but simple mail server (SMTP, IMAP, LDAP, Antispam, A
 
 **Topics**：antispam, antivirus, container, docker, dovecot, fail2ban, imap, kubernetes, ldap, mail, mailserver, postfix, rspamd, smtp
 
-
-
 ---
 
 ### 60. tj/n
@@ -1703,8 +1560,6 @@ Node version management
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1732,8 +1587,6 @@ Zsh的配置框架
 
 **Topics**：cli, framework, plugin-framewoek, plugin-manager, prezto, shell, terminal, theme, zsh, zsh-configuration, zsh-plugin-manager
 
-
-
 ---
 
 ### 62. angristan/openvpn-install
@@ -1759,8 +1612,6 @@ Set up your own OpenVPN server on Debian, Ubuntu, Fedora, CentOS, Arch Linux and
 
 
 **Topics**：arch-linux, bash, censorship, centos, debian, encryption, fedora, linux, openvpn, openvpn-server, privacy, ubuntu, vpn, vpn-manager, vpn-server
-
-
 
 ---
 
@@ -1788,9 +1639,6 @@ An innovative superfamily of fonts for code
 
 **Topics**：font, fonts, monospace, monospaced, typography
 
-**中文Topics**：字体, 字体, 小型货车, 等宽, 版式
-
-
 ---
 
 ### 64. tj/git-extras
@@ -1816,8 +1664,6 @@ GIT 实用程序——repo 摘要、repl、变更日志数量、作者提交百�
 
 
 **Topics**：git
-
-
 
 ---
 
@@ -1845,8 +1691,6 @@ A curated list for awesome kubernetes sources :ship::tada:
 
 **Topics**：aws, azure, books, cloud-providers, deploy-kubernetes, docker, enterprise-kubernetes-products, google-cloud, google-kubernetes, kubernetes, kubernetes-cluster, kubernetes-sources, machine-learning, meetup, minikube, monitoring-kubernetes, resource, schedule
 
-
-
 ---
 
 ### 66. rbenv/rbenv
@@ -1872,8 +1716,6 @@ Manage your app's Ruby environment
 
 
 **Topics**：bash, ruby, ruby-installation, ruby-versions, shell
-
-
 
 ---
 
@@ -1901,8 +1743,6 @@ z - 跳跃
 
 **Topics**：-
 
-
-
 ---
 
 ### 68. tteck/Proxmox
@@ -1928,8 +1768,6 @@ Proxmox VE 帮助程序脚本
 
 
 **Topics**：home-assistant, home-automation, homelab, lxc, proxmox, scripts, self-hosted, vm
-
-
 
 ---
 
@@ -1957,8 +1795,6 @@ ZSH 框架、插件、主题和教程的集合。
 
 **Topics**：awesome, awesome-list, collection, hacktoberfest, list, oh-my-zsh, zgenom, zsh-completions, zsh-configuration, zsh-framework, zsh-plugin, zsh-prompt, zsh-theme
 
-
-
 ---
 
 ### 70. Bash-it/bash-it
@@ -1984,8 +1820,6 @@ A community Bash framework.
 
 
 **Topics**：bash, bash-alias, bash-completion, bash-configuration, bash-hacks, bash-prompt, productivity, shell, terminal, themes
-
-
 
 ---
 
@@ -2013,8 +1847,6 @@ A typeface designed for source code
 
 **Topics**：developer, developer-tools, font, hack, ttf, typeface, web-fonts
 
-
-
 ---
 
 ### 72. nodesource/distributions
@@ -2040,8 +1872,6 @@ NodeSource Node.js 二进制发行版
 
 
 **Topics**：javascript, linux, node, nodejs, runtime
-
-
 
 ---
 
@@ -2069,8 +1899,6 @@ NodeSource Node.js 二进制发行版
 
 **Topics**：awesome, awesome-list, list, raspberry-pi, resources, rpi
 
-
-
 ---
 
 ### 74. hq450/fancyss
@@ -2096,8 +1924,6 @@ fancyss 是一个项目，提供在基于 asuswrt/merlin 的路由器上跨 GFW 
 
 
 **Topics**：arm, koolgame, merlin, naiveproxy, shadowsocks, shadowsocks-rust, ss, ssr, trojan, v2ray, x64, xray
-
-
 
 ---
 
@@ -2125,8 +1951,6 @@ Lynis - 适用于 Linux、macOS 和基于 UNIX 的系统的安全审核工具。
 
 **Topics**：auditing, compliance, devops, devops-tools, gdpr, hardening, hipaa, linux, pci-dss, security-audit, security-hardening, security-scanner, security-tools, security-vulnerability, shell, system-hardening, unix, vulnerability-assessment, vulnerability-detection, vulnerability-scanners
 
-
-
 ---
 
 ### 76. fuzhengwei/CodeGuide
@@ -2151,9 +1975,6 @@ Lynis - 适用于 Linux、macOS 和基于 UNIX 的系统的安全审核工具。
 
 **Topics**：aop, asm, bytecode, ddd, drools, java, javafx, javassist, mybaits, mysql, spring, springboot
 
-**中文Topics**：奥普, 汇编, 字节码, 滴滴, 流口水, java, javafx, javassist, 我的诱饵, mysql, 春天, 弹簧靴
-
-
 ---
 
 ### 77. jnMetaCode/agency-agents-zh
@@ -2177,9 +1998,6 @@ Lynis - 适用于 Linux、macOS 和基于 UNIX 的系统的安全审核工具。
 
 
 **Topics**：agency-orchestrator, agent-definitions, ai-agents, ai-roles, chinese, claude, claude-code, copilot-agent, cursor-rules, deepseek, hermes-agent, llm, multi-agent, no-code, prompt-engineering, qwen, system-prompt, workbuddy, workflow
-
-**中文Topics**：代理协调者, 代理定义, 人工智能代理, 空中角色, 中国人, claude, 克劳德代码, 副驾驶座席, 游标规则, 深度搜索, 爱马仕代理, llm, 多代理, 无代码, 即时工程, qwen, 系统提示符, 工作伙伴, 工作流程
-
 
 ---
 
@@ -2207,8 +2025,6 @@ A template for building OpenWrt with GitHub Actions | 使用 GitHub Actions 在�
 
 **Topics**：actions, actions-openwrt, github-actions, lede, openwrt, openwrt-firmware, openwrt-zh-cn
 
-
-
 ---
 
 ### 79. alex000kim/nsfw_data_scraper
@@ -2235,8 +2051,6 @@ Collection of scripts to aggregate image data for the purposes of training an NS
 
 **Topics**：content-moderation, deep-learning, machine-learning, nsfw, nsfw-classifier, pornography
 
-
-
 ---
 
 ### 80. DaoCloud/public-image-mirror
@@ -2260,9 +2074,6 @@ Collection of scripts to aggregate image data for the purposes of training an NS
 
 
 **Topics**：mirror, speedup
-
-**中文Topics**：镜子, 加速
-
 
 ---
 
@@ -2290,9 +2101,6 @@ Docker 镜像，提供 Minecraft Java 版服务器，在启动时自动安装/�
 
 **Topics**：docker-image, dockerfiles, hacktoberfest, java, minecraft-server
 
-**中文Topics**：docker镜像, docker文件, 黑客啤酒节, java, 我的世界服务器
-
-
 ---
 
 ### 82. quickemu-project/quickemu
@@ -2318,8 +2126,6 @@ Quickly create and run optimised Windows, macOS and Linux virtual machines
 
 
 **Topics**：9p, efi, hackintosh, hacktoberfest, kvm, linux, macos, qemu, spice, tpm, virgl, virglrenderer, virtio, virtualization, windows
-
-
 
 ---
 
@@ -2347,8 +2153,6 @@ OSS-Fuzz - 开源软件的连续模糊测试。
 
 **Topics**：fuzz-testing, fuzzing, oss-fuzz, security, stability, vulnerabilities
 
-
-
 ---
 
 ### 84. winapps-org/winapps
@@ -2375,8 +2179,6 @@ OSS-Fuzz - 开源软件的连续模糊测试。
 
 **Topics**：cassowary, docker, freerdp, gnome, hacktoberfest, integration, kde, libvirt, linux, linux-app, nautilus, nix-flake, podman, qemu, qemu-kvm, seamless, winapps, windows, wine, xfce
 
-
-
 ---
 
 ### 85. haoel/haoel.github.io
@@ -2400,8 +2202,6 @@ OSS-Fuzz - 开源软件的连续模糊测试。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2429,8 +2229,6 @@ How to improve NGINX performance, security, and other important things.
 
 **Topics**：best-practices, cheatsheet, hacks, handbook, http, https, nginx, nginx-configuration, nginx-proxy, notes, openresty, performance, reference, security, snippets, ssllabs, tengine
 
-
-
 ---
 
 ### 87. sindresorhus/pure
@@ -2456,9 +2254,6 @@ Pretty, minimal and fast ZSH prompt
 
 
 **Topics**：git, minimal, prompt, pure, shell, shell-prompt, shell-theme, terminal, theme, zsh
-
-**中文Topics**：git, 最小的, 迅速的, 纯的, shell, shell提示符, shell主题, 终端, 主题, 桀骜
-
 
 ---
 
@@ -2486,8 +2281,6 @@ Tools to set up a quick macOS VM in QEMU, accelerated by KVM.
 
 **Topics**：bigsur, catalina, hackintosh, high-sierra, kvm, linux, macos, mojave, qemu, virtual-machine
 
-
-
 ---
 
 ### 89. tmux-plugins/tpm
@@ -2514,8 +2307,6 @@ Tmux 插件管理器
 
 **Topics**：-
 
-
-
 ---
 
 ### 90. nelvko/clash-for-linux-install
@@ -2540,9 +2331,6 @@ Tmux 插件管理器
 
 **Topics**：clash, clash-meta, linux, mihomo, subconverter
 
-**中文Topics**：冲突, 冲突元, linux, 米霍莫, 子转换器
-
-
 ---
 
 ### 91. skywind3000/awesome-cheatsheets
@@ -2566,9 +2354,6 @@ Tmux 插件管理器
 
 
 **Topics**：adb, awesome, bash, cheatsheet, gdb, go, linux, nano, vim
-
-**中文Topics**：亚行, 惊人的, bash, 备忘单, 数据库, go, linux, 纳米, 维姆
-
 
 ---
 
@@ -2596,8 +2381,6 @@ Run sing-box/mihomo as client in shell
 
 **Topics**：-
 
-
-
 ---
 
 ### 93. myspaghetti/macos-virtualbox
@@ -2623,8 +2406,6 @@ Push-button installer of macOS Catalina, Mojave, and High Sierra guests in Virtu
 
 
 **Topics**：bash-script, macos, macos-installer, macos-virtual-machine, virtualbox, virtualbox-efi
-
-
 
 ---
 
@@ -2652,8 +2433,6 @@ Prevents you from committing secrets and credentials into git repositories
 
 **Topics**：-
 
-
-
 ---
 
 ### 95. bin456789/reinstall
@@ -2679,8 +2458,6 @@ Prevents you from committing secrets and credentials into git repositories
 
 
 **Topics**：alpine, alpine-linux, boot, distro, linux, linux-distribution, liveos, netboot, netinst, netinstall, operating-systems, os, reinstall, shell-script, vps, windows
-
-
 
 ---
 
@@ -2708,8 +2485,6 @@ Powerlevel9k 是一个为您定制的用于构建美观且功能强大的 CLI �
 
 **Topics**：eye-candy, powerline-fonts, terminal, terminal-themes, tools, zsh
 
-
-
 ---
 
 ### 97. oracle/docker-images
@@ -2735,8 +2510,6 @@ Oracle 产品和项目的容器配置、镜像和示例的官方来源
 
 
 **Topics**：coherence-ce, docker, docker-images, dockerfile, dockerfiles, graalvm, nosql, oci, oracle, oracle-commercial, oracle-database, oracle-instantclient, oracle-linux, oracle-products, oraclelinux
-
-
 
 ---
 
@@ -2764,8 +2537,6 @@ Auto Install Shadowsocks Server for CentOS/Debian/Ubuntu
 
 **Topics**：shadowsocks, shadowsocks-libev, shadowsocks-server, shadowsocksr, ssr
 
-
-
 ---
 
 ### 99. EtherDream/jsproxy
@@ -2792,8 +2563,6 @@ An online proxy based on ServiceWorker
 
 **Topics**：-
 
-
-
 ---
 
 ### 100. wulabing/Xray_onekey
@@ -2819,8 +2588,6 @@ Xray基于Nginx的VLESS + XTLS一键安装脚本
 
 
 **Topics**：nginx, tls, v2ray, vless, vmess, websocket, xray, xtls
-
-
 
 ---
 

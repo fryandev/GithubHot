@@ -1,7 +1,7 @@
 # 💻 AutoIt 热门项目
 
 > 使用 AutoIt 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **3** 个项目
 
@@ -33,8 +33,6 @@ Detection Script to help identify why your PC is not Windows 11 Release Ready. N
 
 **Topics**：readiness, windows-11
 
-
-
 ---
 
 ### 2. rcmaehl/MSEdgeRedirect
@@ -61,8 +59,6 @@ A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Brows
 
 **Topics**：edge, image-file-execution-options, msedge, uri, uri-manipulations, uri-parser, uri-solutions, windows, windows10, windows11
 
-
-
 ---
 
 ### 3. Bioruebe/UniExtract2
@@ -88,8 +84,6 @@ Universal Extractor 2 是一个从任何类型的存档或安装程序中提取�
 
 
 **Topics**：decompression, extractor, file-analysis, unpacker
-
-
 
 ---
 

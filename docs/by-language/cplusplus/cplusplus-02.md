@@ -1,7 +1,7 @@
 # 💻 C++ 热门项目 - 第 2 页
 
 > 使用 C++ 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **721** 个项目
 （第 2/8 页）
@@ -33,8 +33,6 @@ Haptic input knob with software-defined endstops and virtual detents
 
 **Topics**：-
 
-
-
 ---
 
 ### 102. pqrs-org/Karabiner-Elements
@@ -60,8 +58,6 @@ Karabiner-Elements 是一款用于在 macOS 上自定义键盘的强大工具
 
 
 **Topics**：keyboard, macos
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Microsoft Cognitive Toolkit (CNTK)，开源深度学习工具包
 
 **Topics**：c-plus-plus, c-sharp, cntk, cognitive-toolkit, deep-learning, deep-neural-networks, distributed, java, machine-learning, neural-network, python
 
-
-
 ---
 
 ### 104. id-Software/DOOM
@@ -116,8 +110,6 @@ DOOM 开源版本
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -145,8 +137,6 @@ C++11 多线程 Linux 服务器的事件驱动网络库
 
 **Topics**：-
 
-
-
 ---
 
 ### 106. swoole/swoole-src
@@ -172,8 +162,6 @@ C++11 多线程 Linux 服务器的事件驱动网络库
 
 
 **Topics**：concurrency, coroutines, event, php, swoole, websocket
-
-
 
 ---
 
@@ -201,8 +189,6 @@ brpc是一个使用C++语言的工业级RPC框架，常用于搜索、存储、�
 
 **Topics**：rpc
 
-
-
 ---
 
 ### 108. google/filament
@@ -228,8 +214,6 @@ Filament 是一个基于物理的实时渲染引擎，适用于 Android、iOS、
 
 
 **Topics**：3d-graphics, android, gltf, gltf-viewer, graphics, metal, opengl, opengl-es, pbr, real-time, vulkan, wasm, webgl
-
-
 
 ---
 
@@ -257,8 +241,6 @@ A virtual machine for executing programs written in Hack.
 
 **Topics**：hack, hacklang, hhvm, php
 
-
-
 ---
 
 ### 110. blender/blender
@@ -284,9 +266,6 @@ Blender官方镜像
 
 
 **Topics**：3d, animation, b3d, computer-graphics, modeling, rendering
-
-**中文Topics**：3d, 动画片, b3d, 计算机图形学, 造型, 渲染
-
 
 ---
 
@@ -314,8 +293,6 @@ Mars是微信开发的跨平台网络组件。
 
 **Topics**：cross-platform, log, network, wechat
 
-
-
 ---
 
 ### 112. ZLMediaKit/ZLMediaKit
@@ -341,8 +318,6 @@ WebRTC/RTSP/RTMP/HTTP/HLS/HTTP-FLV/WebSocket-FLV/HTTP-TS/HTTP-fMP4/WebSocket-TS/
 
 
 **Topics**：flv, gb28181, hls, http, http-flv, http-fmp4, http-ts, live, media-server, mp4, rtmp, rtp, rtsp, srt, stun, ts, turn, webrtc, websocket, websocket-flv
-
-
 
 ---
 
@@ -370,8 +345,6 @@ Apache Arrow 是通用的柱状格式和多语言工具箱，用于快速数据�
 
 **Topics**：arrow, parquet
 
-
-
 ---
 
 ### 114. k4yt3x/video2x
@@ -397,8 +370,6 @@ A machine learning-based video super resolution and frame interpolation framewor
 
 
 **Topics**：anime4k, frame-interpolation, machine-learning, neural-networks, realcugan, realesrgan, rife, super-resoluion, upscale-video, vulkan
-
-
 
 ---
 
@@ -426,8 +397,6 @@ PlayStation 3 模拟器和调试器
 
 **Topics**：assembly-language, c, cpp, emulation, emulator, hacktoberfest, llvm, multiplatform, opengl, ps3, vulkan
 
-
-
 ---
 
 ### 116. tindy2013/subconverter
@@ -453,8 +422,6 @@ Utility to convert between various subscription format
 
 
 **Topics**：clash, clashr, emoji, gist, quantumult, quantumultx, regular-expression, rename, ss, ssr, subconverter, surfboard, surge, v2ray
-
-
 
 ---
 
@@ -482,8 +449,6 @@ Utility to convert between various subscription format
 
 **Topics**：3d, 3d-graphics, game-development, gamedev, glsl, glsl-shader, glsl-shaders, godot, graphics, graphics-programming, hlsl, indiedev, opengl, panda3d, shader, shaders, unity, unity3d, vulkan, webgl
 
-
-
 ---
 
 ### 118. alibaba/weex
@@ -509,8 +474,6 @@ A framework for building Mobile cross-platform UI
 
 
 **Topics**：android, ios, mobile, sdk, web, weex
-
-
 
 ---
 
@@ -538,8 +501,6 @@ Abseil 通用库 (C++)
 
 **Topics**：-
 
-
-
 ---
 
 ### 120. uNetworking/uWebSockets
@@ -565,8 +526,6 @@ Simple, secure & standards compliant web server for the most demanding of applic
 
 
 **Topics**：commercial, cross-platform, http, proxy-protocol, pubsub, router, websockets
-
-
 
 ---
 
@@ -594,8 +553,6 @@ A lightweight utility that makes the Windows taskbar translucent/transparent.
 
 **Topics**：acrylic, aero, blur, customization, discord, fluent-design, gitter, taskbar, undocumented, windows, windows-10
 
-
-
 ---
 
 ### 122. Tencent/MMKV
@@ -621,8 +578,6 @@ An efficient, small mobile key-value storage framework developed by WeChat. Work
 
 
 **Topics**：android, flutter, golang, ios, key-value, kotlin, macos, ohos, python, swift, tvos, visionos, watchos, wechat, windows
-
-
 
 ---
 
@@ -650,8 +605,6 @@ An efficient, small mobile key-value storage framework developed by WeChat. Work
 
 **Topics**：aur, cmake, cpp, cpp17, debian, plugin, qt5, qv2ray, qv2ray-plugins, ssr, trojan, trojan-go, v2fly, v2ray
 
-
-
 ---
 
 ### 124. Atmosphere-NX/Atmosphere
@@ -677,8 +630,6 @@ Atmosphère 是一款正在开发中的 Nintendo Switch 定制固件。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -706,8 +657,6 @@ C++11 和 Python 之间的无缝操作
 
 **Topics**：bindings, python
 
-
-
 ---
 
 ### 126. google/libphonenumber
@@ -733,8 +682,6 @@ Google 的通用 Java、C++ 和 JavaScript 库，用于解析、格式化和验�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -762,8 +709,6 @@ Yoga 是一个针对 Web 标准的嵌入式布局引擎。
 
 **Topics**：-
 
-
-
 ---
 
 ### 128. USTC-Resource/USTC-Course
@@ -787,9 +732,6 @@ Yoga 是一个针对 Web 标准的嵌入式布局引擎。
 
 
 **Topics**：computer-science, course, share, ustc
-
-**中文Topics**：计算机科学, 课程, 分享, 多于
-
 
 ---
 
@@ -817,8 +759,6 @@ Free and Open Source Reverse Engineering Platform powered by rizin
 
 **Topics**：cutter, debugger, gui, reverse-engineering, security
 
-
-
 ---
 
 ### 130. audacity/audacity
@@ -844,8 +784,6 @@ Audio Editor
 
 
 **Topics**：audio, cross-platform, editor, gplv2, wxwidgets-applications
-
-
 
 ---
 
@@ -873,8 +811,6 @@ Open-source simulator for autonomous driving research.
 
 **Topics**：ai, artificial-intelligence, autonomous-driving, autonomous-vehicles, carla, carla-simulator, computer-vision, cross-platform, deep-learning, deep-reinforcement-learning, imitation-learning, research, ros, self-driving-car, simulator, ue4, unreal-engine-4
 
-
-
 ---
 
 ### 132. yhirose/cpp-httplib
@@ -900,8 +836,6 @@ A C++ header-only HTTP/HTTPS server and client library
 
 
 **Topics**：cpp, cpp11, header-only, http, https
-
-
 
 ---
 
@@ -929,9 +863,6 @@ Background Music, a macOS audio utility: automatically pause your music, set ind
 
 **Topics**：audio, audio-utility, cpp, macos, objective-c
 
-**中文Topics**：声音的, 音频实用程序, 程序文件, macos, 目标-c
-
-
 ---
 
 ### 134. Tencent/rapidjson
@@ -957,8 +888,6 @@ A fast JSON parser/generator for C++ with both SAX/DOM style API
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -986,8 +915,6 @@ Nix，纯功能包管理器
 
 **Topics**：c-plus-plus, declarative-language, functional-programming, nix, package-manager
 
-
-
 ---
 
 ### 136. official-stockfish/Stockfish
@@ -1013,9 +940,6 @@ A free and strong UCI chess engine
 
 
 **Topics**：chess, chess-engine, cpp, stockfish, uci
-
-**中文Topics**：棋, 国际象棋引擎, 程序文件, 鳕鱼干, 乌西
-
 
 ---
 
@@ -1043,8 +967,6 @@ UPX - 可执行文件的终极加壳器
 
 **Topics**：-
 
-
-
 ---
 
 ### 138. zerotier/ZeroTierOne
@@ -1070,8 +992,6 @@ A Smart Ethernet Switch for Earth
 
 
 **Topics**：decentralization, networking, peer-to-peer, sd-wan, sdn, virtual-network, vpn
-
-
 
 ---
 
@@ -1099,8 +1019,6 @@ very currency
 
 **Topics**：cryptocurrency, dogecoin, wallet
 
-
-
 ---
 
 ### 140. dolphin-emu/dolphin
@@ -1126,8 +1044,6 @@ Dolphin 是一款 GameCube / Wii 模拟器，经过改进，您可以在 PC 上�
 
 
 **Topics**：cpp, emulation, emulator, gamecube, wii
-
-
 
 ---
 
@@ -1155,8 +1071,6 @@ MuseScore 是一款开源免费的乐谱软件。如需支持、贡献、错误�
 
 **Topics**：cpp, musescore, music-notation, musicxml, qt, sfz, sheet-music, sheetmusic
 
-
-
 ---
 
 ### 142. TrinityCore/TrinityCore
@@ -1182,8 +1096,6 @@ TrinityCore 开源 MMO 框架（master = 12.0.5.67823、3.3.5 = 3.3.5a.12340、c
 
 
 **Topics**：hacktoberfest, linux, mmorpg, multi-platform, multiplayer, trinitycore, wow
-
-
 
 ---
 
@@ -1211,8 +1123,6 @@ Wazuh - 开源安全平台。针对端点和云工作负载的统一 XDR 和 SIE
 
 **Topics**：cloud-security, compliance, configuration-assessement, container-security, cybersecurity, file-integrity-monitoring, incident-response, infosec, log-analysis, malware-detection, pci-dss, security, security-audit, security-automation, security-hardening, security-tools, siem, vulnerability-detection, wazuh, xdr
 
-
-
 ---
 
 ### 144. davisking/dlib
@@ -1238,8 +1148,6 @@ A toolkit for making real world machine learning and data analysis applications 
 
 
 **Topics**：c-plus-plus, computer-vision, deep-learning, dlib, machine-learning, machine-learning-library, python
-
-
 
 ---
 
@@ -1267,8 +1175,6 @@ GameStream client for PCs (Windows, Mac, Linux, and Steam Link)
 
 **Topics**：gamestream, linux-app, macos-app, moonlight, nvidia, qt, sdl2, steam-link, windows-app
 
-
-
 ---
 
 ### 146. microsoft/react-native-windows
@@ -1294,8 +1200,6 @@ A framework for building native Windows apps with React.
 
 
 **Topics**：dotnet, react, react-native, uwp, xbox
-
-
 
 ---
 
@@ -1323,8 +1227,6 @@ QGIS 是一个免费、开源、跨平台（lin/win/mac）的地理信息系统�
 
 **Topics**：-
 
-
-
 ---
 
 ### 148. doitsujin/dxvk
@@ -1350,8 +1252,6 @@ Vulkan-based implementation of D3D8, 9, 10 and 11 for Linux / Wine
 
 
 **Topics**：d3d11, d3d9, dxbc, gaming, linux, spir-v, vulkan, wine
-
-
 
 ---
 
@@ -1379,8 +1279,6 @@ World's largest Contributor driven code dataset | Used in Quark Search Engine, @
 
 **Topics**：algorithm, datastructures, hacktoberfest, hacktoberfest-accepted, hacktoberfest2022, hacktoberfest2023, hacktoberfest2024, internship, internships, interview-questions, library, offline-app, opengenus, search-algorithms, sorting-algorithms
 
-
-
 ---
 
 ### 150. CoatiSoftware/Sourcetrail
@@ -1406,8 +1304,6 @@ Sourcetrail - 免费开源交互式源浏览器
 
 
 **Topics**：c, cpp, java, python
-
-
 
 ---
 
@@ -1435,8 +1331,6 @@ BulletPhysics SDK：用于 VR、游戏、视觉效果、机器人、机器学习
 
 **Topics**：computer-animation, game-development, kinematics, pybullet, reinforcement-learning, robotics, simulation, simulator, virtual-reality
 
-
-
 ---
 
 ### 152. CleverRaven/Cataclysm-DDA
@@ -1462,8 +1356,6 @@ Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalypti
 
 
 **Topics**：c-plus-plus, cataclysm, game, hacktoberfest, zombies
-
-
 
 ---
 
@@ -1491,8 +1383,6 @@ MNN：一款经过阿里巴巴久经考验的超快、轻量级推理引擎，�
 
 **Topics**：arm, convolution, deep-learning, embedded-devices, llm, machine-learning, ml, mnn, transformer, vulkan, winograd-algorithm
 
-
-
 ---
 
 ### 154. apple/foundationdb
@@ -1518,8 +1408,6 @@ FoundationDB - 开源、分布式、事务性键值存储
 
 
 **Topics**：acid, distributed-database, foundationdb, key-value-store, transactional
-
-
 
 ---
 
@@ -1547,8 +1435,6 @@ ESPHome 是一个通过简单而强大的配置文件控制 ESP32、ESP8266、BK
 
 **Topics**：esp32, esp8266, hacktoberfest, home-assistant, home-automation, iot, mqtt, platformio, python, yaml
 
-
-
 ---
 
 ### 156. OpenRCT2/OpenRCT2
@@ -1574,8 +1460,6 @@ RollerCoaster Tycoon 2 的开源重新实现 🎢
 
 
 **Topics**：c-plus-plus, cmake, cpp, discord, game, hacktoberfest, linux, msbuild, multiplayer, opengl, openrct2, roller-coaster, roller-coaster-tycoon, sdl2, server, simulation, visual-studio, windows
-
-
 
 ---
 
@@ -1603,8 +1487,6 @@ G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, 
 
 **Topics**：3d-printer, 3d-printing, makers, orca, orcaslicer, slicer
 
-
-
 ---
 
 ### 158. opencv/opencv_contrib
@@ -1630,8 +1512,6 @@ OpenCV 额外模块的存储库
 
 
 **Topics**：opencv
-
-
 
 ---
 
@@ -1659,9 +1539,6 @@ Video, Image and GIF upscale/enlarge(Super-Resolution) and Video frame interpola
 
 **Topics**：anime, anime4k, esrgan, frame-interpolation, image-enlarger, ncnn, noise-reduction, rtx-video-super-resolution, rtx-vsr, super-resolution, upscaling, video, video-enlarger, video-frame-interpolation, video-interpolation, video-processing, video-super-resolution, vulkan, waifu2x, waifu2x-ncnn-vulkan
 
-**中文Topics**：日本动画片, 动漫4k, 埃斯尔甘, 帧插值, 图像放大器, 数控网络, 降噪, rtx 视频超分辨率, rtx-vsr, 超分辨率, 升级, 视频, 视频放大器, 视频帧插值, 视频插值, 视频处理, 视频超分辨率, 沃尔坎, waifu2x, waifu2x-ncnn-vulkan
-
-
 ---
 
 ### 160. mysql/mysql-server
@@ -1687,8 +1564,6 @@ MySQL Server（世界上最流行的开源数据库）和 MySQL Cluster（实时
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1716,8 +1591,6 @@ NoSQL data store using the Seastar framework, compatible with Apache Cassandra a
 
 **Topics**：c-plus-plus, cassandra, cpp, database, nosql, scylla, seastar
 
-
-
 ---
 
 ### 162. sogou/workflow
@@ -1743,8 +1616,6 @@ C++ 并行计算和异步网络框架
 
 
 **Topics**：consul, dag, http, kafka, mysql, redis, sogou, tasking
-
-
 
 ---
 
@@ -1772,8 +1643,6 @@ C++ 并行计算和异步网络框架
 
 **Topics**：cplusplus, gamedev, gamemod, pc, qt, speed-engine, toolkit, windows
 
-
-
 ---
 
 ### 164. PCSX2/pcsx2
@@ -1799,8 +1668,6 @@ PCSX2 - Playstation 2 模拟器
 
 
 **Topics**：cpp, emulation, emulator, pcsx2, ps2
-
-
 
 ---
 
@@ -1828,8 +1695,6 @@ Frame profiler
 
 **Topics**：gamedev, gamedev-library, gamedevelopment, library, performance, performance-analysis, profiler, profiling, profiling-library
 
-
-
 ---
 
 ### 166. imputnet/helium
@@ -1855,8 +1720,6 @@ Private, fast, and honest web browser
 
 
 **Topics**：browser, chromium, privacy, web-browser
-
-
 
 ---
 
@@ -1884,8 +1747,6 @@ Private, fast, and honest web browser
 
 **Topics**：-
 
-
-
 ---
 
 ### 168. hrydgard/ppsspp
@@ -1912,8 +1773,6 @@ A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to
 
 **Topics**：emulators, ppsspp, psp
 
-
-
 ---
 
 ### 169. gcc-mirror/gcc
@@ -1937,8 +1796,6 @@ A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1966,8 +1823,6 @@ Point Cloud Library (PCL)
 
 **Topics**：c-plus-plus, computer-vision, cpp, pcl, point-cloud, pointcloud
 
-
-
 ---
 
 ### 171. rui314/mold
@@ -1993,8 +1848,6 @@ mold: A Modern Linker 🦠
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2022,8 +1875,6 @@ The official Open-Asset-Importer-Library Repository. Loads 40+ 3D-file-formats i
 
 **Topics**：3mf, android, asset-pipeline, assets, assimp, c-plus-plus, collada, dae, fbx, fbx-exporter, game-development, gamedev-tool, gamedevelopment, gltf, gltf2, ifc, patreon, python, stl
 
-
-
 ---
 
 ### 173. wkhtmltopdf/wkhtmltopdf
@@ -2049,8 +1900,6 @@ Convert HTML to PDF using Webkit (QtWebKit)
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2078,8 +1927,6 @@ Open3D：用于 3D 数据处理的现代库
 
 **Topics**：3d, 3d-perception, arm, computer-graphics, cpp, cuda, gpu, gui, machine-learning, mesh-processing, odometry, opengl, pointcloud, python, pytorch, reconstruction, registration, rendering, tensorflow, visualization
 
-
-
 ---
 
 ### 175. Snapchat/Valdi
@@ -2105,8 +1952,6 @@ Valdi 是一个跨平台 UI 框架，可在不牺牲开发人员速度的情况�
 
 
 **Topics**：android, cross-platform, ios, typescript, valdi
-
-
 
 ---
 
@@ -2134,8 +1979,6 @@ Tensor library for machine learning
 
 **Topics**：automatic-differentiation, large-language-models, machine-learning, tensor-algebra
 
-
-
 ---
 
 ### 177. Alinshans/MyTinySTL
@@ -2161,8 +2004,6 @@ Achieve a tiny STL in C++11
 
 
 **Topics**：algorithm, cpp, cpp-library, cpp11, data-structure, stl
-
-
 
 ---
 
@@ -2190,8 +2031,6 @@ Google's Operations Research tools:
 
 **Topics**：combinatorial-optimization, linear-programming, operations-research, optimization, or-tools
 
-
-
 ---
 
 ### 179. ShiqiYu/libfacedetection
@@ -2217,8 +2056,6 @@ An open source library for face detection in images. The face detection speed ca
 
 
 **Topics**：arm, cnn, face-detection
-
-
 
 ---
 
@@ -2246,8 +2083,6 @@ Official Transmission BitTorrent client repository
 
 **Topics**：-
 
-
-
 ---
 
 ### 181. raulmur/ORB_SLAM2
@@ -2273,8 +2108,6 @@ Real-Time SLAM for Monocular, Stereo and RGB-D Cameras, with Loop Detection and 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2302,8 +2135,6 @@ Dear PyGui: A fast and powerful Graphical User Interface Toolkit for Python with
 
 **Topics**：cpp, cross-platform, dearpygui, graphics, gui, imgui, linux, macos, native, python, python-gui, toolkit, tools, ui, windows
 
-
-
 ---
 
 ### 183. JoeyDeVries/LearnOpenGL
@@ -2329,8 +2160,6 @@ Code repository of all OpenGL chapters from the book and its accompanying websit
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2358,8 +2187,6 @@ Apache Thrift
 
 **Topics**：actionscript, c, cplusplus, csharp, d, dart, http, library, network-client, network-server, thrift
 
-
-
 ---
 
 ### 185. organicmaps/organicmaps
@@ -2385,8 +2212,6 @@ Apache Thrift
 
 
 **Topics**：android, app, cpp, cyclists, hacktoberfest, hikers, ios, java, maps, mobile, mobile-app, navigation, objective-c, offline, offline-maps, openstreetmap, privacy, routing, tourists, travelers
-
-
 
 ---
 
@@ -2414,9 +2239,6 @@ Xournal++是一款支持PDF注释的手写笔记软件。使用 GTK3 用 C++ 编
 
 **Topics**：c-plus-plus, crossplatform, gtk3, notes, notetaking, pdf, pdf-viewer, pen
 
-**中文Topics**：c-加-加, 跨平台, gtk3, 笔记, 做笔记, pdf, pdf阅读器, 笔
-
-
 ---
 
 ### 187. polybar/polybar
@@ -2442,8 +2264,6 @@ A fast and easy-to-use status bar
 
 
 **Topics**：bar, bspwm, cpp, hacktoberfest, i3wm, linux, polybar, window-manager, x11
-
-
 
 ---
 
@@ -2471,8 +2291,6 @@ NVIDIA® TensorRT™ 是一款用于在 NVIDIA GPU 上进行高性能深度学�
 
 **Topics**：deep-learning, gpu-acceleration, inference, nvidia, tensorrt
 
-
-
 ---
 
 ### 189. android/ndk-samples
@@ -2498,8 +2316,6 @@ Android NDK samples with Android Studio
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2527,8 +2343,6 @@ Luanti（以前称为 Minetest）是一个开源体素游戏创建平台，可�
 
 **Topics**：c-plus-plus, cpp17, game-engine, lua, luanti, minetest, voxel, voxel-engine
 
-
-
 ---
 
 ### 191. EOSIO/eos
@@ -2554,8 +2368,6 @@ An open source smart contract platform
 
 
 **Topics**：eosio
-
-
 
 ---
 
@@ -2583,8 +2395,6 @@ cross-platform (Qt), open-source (GPLv3) video editor
 
 **Topics**：cross-platform, gplv3, mlt, shotcut, video-editor
 
-
-
 ---
 
 ### 193. apache/incubator-weex
@@ -2610,8 +2420,6 @@ Apache Weex（孵化中）
 
 
 **Topics**：weex
-
-
 
 ---
 
@@ -2639,8 +2447,6 @@ C++/Python 中的近似最近邻针对内存使用和加载/保存到磁盘进�
 
 **Topics**：approximate-nearest-neighbor-search, c-plus-plus, golang, locality-sensitive-hashing, lua, nearest-neighbor-search, python
 
-
-
 ---
 
 ### 195. google-deepmind/mujoco
@@ -2666,8 +2472,6 @@ Multi-Joint dynamics with Contact. A general purpose physics simulator.
 
 
 **Topics**：mujoco, physics, robotics
-
-
 
 ---
 
@@ -2695,9 +2499,6 @@ Drogon：基于 C++14/17/20 的 HTTP Web 应用程序框架，运行在 Linux/ma
 
 **Topics**：asynchronous-programming, drogon, http, http-framework, http-server, linux, non-blocking-io
 
-**中文Topics**：异步编程, 一种药物, http, http框架, http服务器, linux, 非阻塞io
-
-
 ---
 
 ### 197. lynx-family/lynx
@@ -2723,8 +2524,6 @@ Empower the Web community and invite more to build across platforms.
 
 
 **Topics**：cross-platform, lynx, lynxjs
-
-
 
 ---
 
@@ -2752,8 +2551,6 @@ Tiny cross-platform webview library for C/C++. Uses WebKit (GTK/Cocoa) and Edge 
 
 **Topics**：c, cpp, cross-platform, css, gtk, gui, html, javascript, library, single-header-lib, web, webkit, webui, webview, webview2
 
-
-
 ---
 
 ### 199. flutter/engine
@@ -2780,8 +2577,6 @@ The Flutter engine
 
 **Topics**：c-plus-plus
 
-
-
 ---
 
 ### 200. realsenseai/librealsense
@@ -2807,8 +2602,6 @@ RealSense SDK
 
 
 **Topics**：camera-api, computer-vision, developer-kits, hardware, library, librealsense, sdk
-
-
 
 ---
 

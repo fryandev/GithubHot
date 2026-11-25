@@ -1,7 +1,7 @@
 # 💻 Mermaid 热门项目
 
 > 使用 Mermaid 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1** 个项目
 
@@ -30,9 +30,6 @@ Kubernetes 架构与生态：从云原生到 AI 原生基础设施的构建指�
 
 
 **Topics**：cloud-native, cncf, gitbook, handbook, istio, k8s, kubernetes, service-mesh
-
-**中文Topics**：云原生, 数控机床, 吉特书, 手册, 对此, k8s, kubernetes, service-mesh
-
 
 ---
 

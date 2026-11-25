@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 80 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 80/123 页）
@@ -31,9 +31,6 @@
 
 **Topics**：elk, gpe, java, jwt, microservices, nacos, oauth2, platform, rbac, sentiel, spring-boot, spring-cloud, spring-cloud-alibaba, zuul
 
-**中文Topics**：elk, 通用电气, java, jwt, 微服务, 纳科斯, oauth2, 平台, 受体巴克, 哨兵, 弹簧靴, 春云, spring-cloud-阿里巴巴, 祖尔
-
-
 ---
 
 ### 7902. meta-pytorch/gpt-fast
@@ -59,8 +56,6 @@ Simple and efficient pytorch-native transformer text generation in <1000 LOC of 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -88,8 +83,6 @@ The break time reminder app
 
 **Topics**：breaks, bsd, electron, linux, longer-breaks, macos, reminder, windows
 
-
-
 ---
 
 ### 7904. Acode-Foundation/Acode
@@ -115,8 +108,6 @@ Acode - 适用于 Android 的强大文本/代码编辑器
 
 
 **Topics**：android-application, code-editor, cordova
-
-
 
 ---
 
@@ -144,8 +135,6 @@ A tiny WebSocket library for Go.
 
 **Topics**：fast, go, golang, rfc-6455, websocket
 
-
-
 ---
 
 ### 7906. ecrmnn/collect.js
@@ -171,8 +160,6 @@ A tiny WebSocket library for Go.
 
 
 **Topics**：collection, laravel, laravel-collections, nested-arrays, nested-objects
-
-
 
 ---
 
@@ -200,8 +187,6 @@ docTR（文档文本识别）- 一个无缝、高性能且可访问的库，用�
 
 **Topics**：deep-learning, document-recognition, ocr, optical-character-recognition, pytorch, tensorflow2, text-detection, text-detection-recognition, text-recognition
 
-
-
 ---
 
 ### 7908. RediSearch/RediSearch
@@ -227,8 +212,6 @@ Redis 的查询和索引引擎，提供二级索引、全文搜索、向量相�
 
 
 **Topics**：fulltext, geospatial, gis, inverted-index, redis, redis-module, search, search-engine, vector-database
-
-
 
 ---
 
@@ -256,8 +239,6 @@ A courseware built on the belief that anyone can learn foundational cloud engine
 
 **Topics**：aws, azure, cloud, devops, hacktoberfest, learning, python
 
-
-
 ---
 
 ### 7910. Akegarasu/lora-scripts
@@ -283,8 +264,6 @@ SD 培训师。 LoRA 和 Dreambooth 训练脚本和 GUI 使用 kohya-ss 的训�
 
 
 **Topics**：dreambooth, finetune, lora, stable-diffusion
-
-
 
 ---
 
@@ -312,8 +291,6 @@ Python 包的 Cookiecutter 模板。
 
 **Topics**：-
 
-
-
 ---
 
 ### 7912. YunYouJun/cook
@@ -337,9 +314,6 @@ Python 包的 Cookiecutter 模板。
 
 
 **Topics**：cook, food, recipe
-
-**中文Topics**：厨师, 食物, 食谱
-
 
 ---
 
@@ -367,8 +341,6 @@ A RecyclerView that implements pullrefresh and loadingmore featrues.you can use 
 
 **Topics**：custom-view, featrue, load-more, pull-refresh, recyclerview
 
-
-
 ---
 
 ### 7914. Meloong-Git/PCL
@@ -394,9 +366,6 @@ Minecraft启动器 Plain Craft Launcher（PCL）。
 
 
 **Topics**：launcher, minecraft, minecraft-launcher
-
-**中文Topics**：启动器, 我的世界, 我的世界启动器
-
 
 ---
 
@@ -424,8 +393,6 @@ GPU 模式讲座材料
 
 **Topics**：-
 
-
-
 ---
 
 ### 7916. hartator/wayback-machine-downloader
@@ -451,8 +418,6 @@ Download an entire website from the Wayback Machine.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -480,8 +445,6 @@ vim 和 tmux 的配​​置文件。
 
 **Topics**：-
 
-
-
 ---
 
 ### 7918. amusi/AI-Job-Notes
@@ -505,9 +468,6 @@ AI算法岗求职攻略（涵盖准备攻略、刷题指南、内推和AI公司�
 
 
 **Topics**：algorithms, artificial-intelligence, computer-vision, deep-learning, image-processing, jobs, machine-learning, natural-language-processing, opencv, resume, slam
-
-**中文Topics**：算法, 人工智能, 计算机视觉, 深度学习, 图像处理, 职位, 机器学习, 自然语言处理, 开放式计算机视觉, 恢复, 满贯
-
 
 ---
 
@@ -535,8 +495,6 @@ Create a GraphQL HTTP server with Express.
 
 **Topics**：express-graphql, express-middleware, graphql
 
-
-
 ---
 
 ### 7920. eooce/Sing-box
@@ -562,8 +520,6 @@ Create a GraphQL HTTP server with Express.
 
 
 **Topics**：argo, hysteria2, oneclick, reality, serv00, sing-box, tuic, tunnel, vmess-ws-tls
-
-
 
 ---
 
@@ -591,8 +547,6 @@ Create a GraphQL HTTP server with Express.
 
 **Topics**：awesome, docs, documentation, documentation-template, documentation-theme, documentation-tool, guidelines, project-documentation, readme, readme-bolierplate, readme-first, readme-md, readme-standard, readme-template, technical-writing, template-project, templates
 
-
-
 ---
 
 ### 7922. activerecord-hackery/ransack
@@ -618,8 +572,6 @@ Object-based searching.
 
 
 **Topics**：activerecord, rails, ruby, ruby-gem, ruby-library, ruby-on-rails, search, search-interface, sql
-
-
 
 ---
 
@@ -647,8 +599,6 @@ Flutter 开发的高度主观路线图
 
 **Topics**：-
 
-
-
 ---
 
 ### 7924. stephenmcd/mezzanine
@@ -674,8 +624,6 @@ Django 的 CMS 框架
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -703,8 +651,6 @@ Check for outdated, incorrect, and unused dependencies.
 
 **Topics**：-
 
-
-
 ---
 
 ### 7926. antfu/eslint-config
@@ -730,8 +676,6 @@ Anthony 的 ESLint 配置预设
 
 
 **Topics**：eslint, eslint-config, eslint-flat-config
-
-
 
 ---
 
@@ -759,8 +703,6 @@ Anthony 的 ESLint 配置预设
 
 **Topics**：discord, discord-open-source, foss, open-source, opensource, spacebarchat
 
-
-
 ---
 
 ### 7928. tenacityteam/tenacity-legacy
@@ -786,8 +728,6 @@ Anthony 的 ESLint 配置预设
 
 
 **Topics**：audacity, audio, audio-applications, audio-processing, floss, hacktoberfest, libre, privacy-friendly, privacy-preserving, recorder, recording-app
-
-
 
 ---
 
@@ -815,8 +755,6 @@ Anthony 的 ESLint 配置预设
 
 **Topics**：awesome, book, ebook, es6, es7, javascript, portugues, portuguese, portuguese-language, traducao, translation, ydkjs
 
-
-
 ---
 
 ### 7930. georgezouq/awesome-ai-in-finance
@@ -842,8 +780,6 @@ Anthony 的 ESLint 配置预设
 
 
 **Topics**：analysis, awesome, awesome-list, cryptocurrency, deep-learning, financial, neural-network, quant, quantitative-finance, reinforcement-learning, stock-market, technology-analysis
-
-
 
 ---
 
@@ -871,8 +807,6 @@ A horizontally scalable, highly available, multi-tenant, long term Prometheus.
 
 **Topics**：cncf, hacktoberfest, kubernetes, monitoring, prometheus
 
-
-
 ---
 
 ### 7932. hwanz/SSR-V2ray-Trojan-vpn
@@ -896,8 +830,6 @@ A horizontally scalable, highly available, multi-tenant, long term Prometheus.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -925,8 +857,6 @@ Prevents your Mac from going to sleep.
 
 **Topics**：caffeine, macos, menubar, objective-c, utility
 
-
-
 ---
 
 ### 7934. asaskevich/govalidator
@@ -953,8 +883,6 @@ Prevents your Mac from going to sleep.
 
 **Topics**：go, govalidator, sanitization, validation, validation-library
 
-
-
 ---
 
 ### 7935. fancy88/iBook
@@ -978,8 +906,6 @@ Prevents your Mac from going to sleep.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1007,8 +933,6 @@ This repository has be archived and moved to the new repository https://github.c
 
 **Topics**：cloud-native, cncf, docker-image, p2p, pouch, registry
 
-
-
 ---
 
 ### 7937. googlearchive/code-prettify
@@ -1034,8 +958,6 @@ An embeddable script that makes source-code snippets in HTML prettier.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1063,8 +985,6 @@ Binance API 和 Streams 的官方文档
 
 **Topics**：-
 
-
-
 ---
 
 ### 7939. hanc00l/wooyun_public
@@ -1090,8 +1010,6 @@ This repo is archived. Thanks for wooyun!  乌云公开漏洞、知识库爬虫�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1119,8 +1037,6 @@ notes for software engineers getting up to speed on new AI developments. Serves 
 
 **Topics**：ai, gpt, gpt-3, multimodal, openai, prompt-engineering, stable-diffusion
 
-
-
 ---
 
 ### 7941. svaarala/duktape
@@ -1146,8 +1062,6 @@ Duktape - 可嵌入的 Javascript 引擎，专注于可移植性和紧凑的占�
 
 
 **Topics**：duktape, javascript, javascript-engine
-
-
 
 ---
 
@@ -1175,8 +1089,6 @@ Powerful context menu manager for Windows File Explorer
 
 **Topics**：context-menu, file-explorer, nilesoft-shell, right-click, shell-extension
 
-
-
 ---
 
 ### 7943. docker/genai-stack
@@ -1200,8 +1112,6 @@ Langchain + Docker + Neo4j + Ollama
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1229,8 +1139,6 @@ Langchain + Docker + Neo4j + Ollama
 
 **Topics**：angular, angular-components, angular2, angular4, datagrid, datatable, grid, hacktoberfest, table, typescript
 
-
-
 ---
 
 ### 7945. tanprathan/MobileApp-Pentest-Cheatsheet
@@ -1256,8 +1164,6 @@ The Mobile App Pentest cheat sheet was created to provide concise collection of 
 
 
 **Topics**：android-application, dynamic-analysis, ios-app, mobile-app, network-analysis, pentesting, reverse-engineers, runtime-analysis, static-analysis
-
-
 
 ---
 
@@ -1285,8 +1191,6 @@ Complete BIOS and firmware packs for RetroArch, Batocera, Recalbox, Lakka, Retro
 
 **Topics**：batocera, bios, emudeck, emulator, emulatorjs, firmware, lakka, libretro, mame, nintendo, playstation, preservation, recalbox, retroarch, retrobat, retrodeck, retrogaming, retropie, romm, sega
 
-
-
 ---
 
 ### 7947. leela-zero/leela-zero
@@ -1312,8 +1216,6 @@ Go engine with no human-provided knowledge, modeled after the AlphaGo Zero paper
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1341,8 +1243,6 @@ Doom 3 GPL source release
 
 **Topics**：-
 
-
-
 ---
 
 ### 7949. lightdash/lightdash
@@ -1369,8 +1269,6 @@ Agentic BI. Analytics at the speed of code ⚡️
 
 **Topics**：business-intelligence, data-analytics, data-visualization, dbt
 
-
-
 ---
 
 ### 7950. giantray/stackoverflow-java-top-qa
@@ -1394,8 +1292,6 @@ stackoverflow上Java相关回答整理翻译
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1423,8 +1319,6 @@ stackoverflow上Java相关回答整理翻译
 
 **Topics**：dash-player, flv-player, hls-player, player, player-video, react-player, react-video-player, react-videojs, video-player, videojs, videojs-flv, videojs-player, vue, vue-component, vue-hls, vue-player, vue-video-player, vue-videojs, web-media-player
 
-
-
 ---
 
 ### 7952. puikinsh/Adminator-admin-dashboard
@@ -1450,8 +1344,6 @@ Adminator is easy to use and well design admin dashboard template with dark mode
 
 
 **Topics**：admin, admin-dashboard, admin-dashboard-ui, admin-panel, admin-template, admin-ui, bootstrap, bootstrap-5, bootstrap-5-admin-template, bootstrap-5-dashboard, bootstrap-5-template, bootstrap-dashboard, bootstrap-theme, bootstrap5, dashboard, dashboard-template, dashboards, free-admin-template, html, website-template
-
-
 
 ---
 
@@ -1479,8 +1371,6 @@ A beginner's guide to setting up a development environment on macOS
 
 **Topics**：-
 
-
-
 ---
 
 ### 7954. fizyr/keras-retinanet
@@ -1506,8 +1396,6 @@ RetinaNet 对象检测的 Keras 实现。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1535,8 +1423,6 @@ Detection Script to help identify why your PC is not Windows 11 Release Ready. N
 
 **Topics**：readiness, windows-11
 
-
-
 ---
 
 ### 7956. kkuchta/css-only-chat
@@ -1563,8 +1449,6 @@ A truly monstrous async web chat using no JS whatsoever on the frontend
 
 **Topics**：-
 
-
-
 ---
 
 ### 7957. beeradmoore/dlss-swapper
@@ -1588,8 +1472,6 @@ A truly monstrous async web chat using no JS whatsoever on the frontend
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1617,8 +1499,6 @@ An interactive Formula 1 race visualisation and data analysis tool built with Py
 
 **Topics**：f1, formula1, formula1-data-analysis
 
-
-
 ---
 
 ### 7959. rizonesoft/Notepad3
@@ -1644,8 +1524,6 @@ Notepad like text editor based on the Scintilla source code. Notepad3 based on c
 
 
 **Topics**：syntax-highlighting
-
-
 
 ---
 
@@ -1673,8 +1551,6 @@ Swift for TensorFlow
 
 **Topics**：differentiable-programming, machine-learning, tensorflow
 
-
-
 ---
 
 ### 7961. secfigo/Awesome-Fuzzing
@@ -1701,8 +1577,6 @@ A curated list of fuzzing resources ( Books, courses - free and paid, videos, to
 
 **Topics**：awesome, awesome-list, fuzzing, fuzzing-framework, secfigo
 
-
-
 ---
 
 ### 7962. nishant-Tiwari24/company-wise-dsa
@@ -1726,8 +1600,6 @@ A curated list of fuzzing resources ( Books, courses - free and paid, videos, to
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1755,8 +1627,6 @@ EyeWitness 旨在截取网站屏幕截图，提供一些服务器标头信息，
 
 **Topics**：-
 
-
-
 ---
 
 ### 7964. apple/swift-algorithms
@@ -1782,8 +1652,6 @@ Swift 常用的序列和集合算法
 
 
 **Topics**：algorithm, iterator, itertools
-
-
 
 ---
 
@@ -1811,8 +1679,6 @@ A command-line DNS client.
 
 **Topics**：client, command-line, dns, rust
 
-
-
 ---
 
 ### 7966. shadowsocksr-backup/shadowsocksr-csharp
@@ -1836,8 +1702,6 @@ A command-line DNS client.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1865,8 +1729,6 @@ Neovim 文件浏览器：像缓冲区一样编辑文件系统
 
 **Topics**：neovim, neovim-plugin, nvim, nvim-plugin
 
-
-
 ---
 
 ### 7968. argmaxinc/argmax-oss-swift
@@ -1892,8 +1754,6 @@ On-device Speech AI for Apple Silicon
 
 
 **Topics**：inference, ios, macos, pyannote, qwen3-tts, speaker-diarization, speakerkit, speech-recognition, speech-to-text, swift, text-to-speech, transformers, ttskit, whisper, whisperkit
-
-
 
 ---
 
@@ -1921,8 +1781,6 @@ Web 应用程序生成交互式和高度可定制的地图
 
 **Topics**：cartography, dungeons-and-dragons, fantasy-maps, generator, javascript, map-generation, mapmaker, procedural-generation
 
-
-
 ---
 
 ### 7970. stonerl/Thaw
@@ -1948,8 +1806,6 @@ macOS 26 的菜单栏管理器
 
 
 **Topics**：macos, macos-app, menu-bar, menubar, menubar-app, status-bar, statusbar, swift, swiftui, utility
-
-
 
 ---
 
@@ -1977,8 +1833,6 @@ A32NX 和 A380X 项目是社区驱动的开源项目，旨在在 Microsoft 飞�
 
 **Topics**：a320, a380, javascript, matlab, msfs2020, react, reactjs, rust, typescript
 
-
-
 ---
 
 ### 7972. agiresearch/AIOS
@@ -2004,8 +1858,6 @@ AIOS：人工智能代理操作系统
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2033,8 +1885,6 @@ Manga & Anime Downloader for Linux, Windows & MacOS
 
 **Topics**：anime, anime-downloader, manga, manga-downloader, manga-reader, novel, novel-downloader
 
-
-
 ---
 
 ### 7974. doorkeeper-gem/doorkeeper
@@ -2060,8 +1910,6 @@ Doorkeeper 是 Ruby on Rails / Grape 的 OAuth 2 提供程序。
 
 
 **Topics**：authentication, authorization, doorkeeper, grape, identity, oauth, oauth2, oauth2-provider, oauth2-server, ruby-on-rails
-
-
 
 ---
 
@@ -2089,8 +1937,6 @@ Turn checkboxes and radio buttons in toggle switches.
 
 **Topics**：bootstrap, bootstrap-switch, checkbox, radio, switch, toggle-switches, toggles
 
-
-
 ---
 
 ### 7976. ZheC/Realtime_Multi-Person_Pose_Estimation
@@ -2116,8 +1962,6 @@ CVPR'17 中实时多人姿态估计的代码库（口头）
 
 
 **Topics**：caffe, computer-vision, cpp11, cvpr-2017, deep-learning, human-behavior-understanding, human-pose-estimation, matlab, python, realtime
-
-
 
 ---
 
@@ -2145,8 +1989,6 @@ CVPR'17 中实时多人姿态估计的代码库（口头）
 
 **Topics**：awesome-list, computer-science, papers, research, software-engineering
 
-
-
 ---
 
 ### 7978. promptslab/Awesome-Prompt-Engineering
@@ -2173,8 +2015,6 @@ This repository contains a hand-curated resources for Prompt Engineering with a 
 
 **Topics**：chatgpt, chatgpt-api, deep-learning, few-shot-learning, gpt, gpt-3, machine-learning, openai, prompt, prompt-based-learning, prompt-engineering, prompt-generator, prompt-learning, prompt-toolkit, prompt-tuning, promptengineering, text-to-image, text-to-speech, text-to-video
 
-
-
 ---
 
 ### 7979. SAWARATSUKI/KawaiiLogos
@@ -2198,8 +2038,6 @@ This repository contains a hand-curated resources for Prompt Engineering with a 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2227,8 +2065,6 @@ Pytorch 重新实现了官方的 effectivedet，具有 SOTA 实时性能和预�
 
 **Topics**：bifpn, detection, efficientdet, efficientnet, object-detection, pytorch
 
-
-
 ---
 
 ### 7981. amitshekhariitbhu/go-backend-clean-architecture
@@ -2254,8 +2090,6 @@ A Go (Golang) Backend Clean Architecture project with Gin, MongoDB, JWT Authenti
 
 
 **Topics**：api, architecture, backend, clean-architecture, docker, gin, go, golang, jwt-authentication, project, project-template, test
-
-
 
 ---
 
@@ -2283,8 +2117,6 @@ Rust 中级中间表示的解释器
 
 **Topics**：-
 
-
-
 ---
 
 ### 7983. google-ar/arcore-android-sdk
@@ -2311,8 +2143,6 @@ ARCore SDK for Android Studio
 
 **Topics**：-
 
-
-
 ---
 
 ### 7984. deezertidal/shadowrocket-rules
@@ -2336,8 +2166,6 @@ ARCore SDK for Android Studio
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2365,8 +2193,6 @@ Mac 版 ChatGPT，就在您的菜单栏中。
 
 **Topics**：chatgpt, gpt-3, macos, menubar, menubar-app, openai
 
-
-
 ---
 
 ### 7986. thewh1teagle/vibe
@@ -2392,8 +2218,6 @@ Transcribe on your own!
 
 
 **Topics**：ai, cross-platform, desktop, openai, rust, transcribe, whisper
-
-
 
 ---
 
@@ -2421,8 +2245,6 @@ LaTeX Thesis Template for Tsinghua University
 
 **Topics**：ctan, latex, latex-thesis-template, tex, thuthesis, tsinghua, tsinghua-university
 
-
-
 ---
 
 ### 7988. reorx/awesome-chatgpt-api
@@ -2448,8 +2270,6 @@ Curated list of apps and tools that not only use the new ChatGPT API, but also a
 
 
 **Topics**：awesome, awesome-list, chatgpt, chatgpt-api
-
-
 
 ---
 
@@ -2477,8 +2297,6 @@ Multi agent system for AI-driven software development. Combine LLM with DevOps t
 
 **Topics**：-
 
-
-
 ---
 
 ### 7990. houbb/sensitive-word
@@ -2504,9 +2322,6 @@ Multi agent system for AI-driven software development. Combine LLM with DevOps t
 
 
 **Topics**：dfa, dirty-word, filter, java, nlp, pinyin, search, sensitive, sensitive-word, sensitive-word-filter, string-matching, textfliter, trie-tree
-
-**中文Topics**：德法, 脏话, 筛选, java, nlp, 拼音, 搜索, 敏感的, 敏感词, 敏感词过滤器, 字符串匹配, 文字闪烁, 特里树
-
 
 ---
 
@@ -2534,8 +2349,6 @@ a script to run docker-compose.yml using podman
 
 **Topics**：docker-compose, linux-containers, podman, rootless-containers
 
-
-
 ---
 
 ### 7992. anacrolix/torrent
@@ -2561,8 +2374,6 @@ Full-featured BitTorrent client package and utilities
 
 
 **Topics**：bittorrent, go, magnet-link, p2p, streaming, torrent, tracker
-
-
 
 ---
 
@@ -2590,8 +2401,6 @@ Full-featured BitTorrent client package and utilities
 
 **Topics**：all-in-one, bruteforce, cibersecurity, ctf-tools, ddos-attacks, hacking, hacking-tool, packages, password-attack, penetration-testing, programming, sms-bomber, termux, termux-hacking, termux-tool, tools, web-hacking, wireless-attacks, xss-attacks, xss-detection
 
-
-
 ---
 
 ### 7994. cnr-isti-vclab/meshlab
@@ -2617,8 +2426,6 @@ The open source mesh processing system
 
 
 **Topics**：3d, 3d-models, 3d-printing, 3d-reconstruction, 3d-scanning, mesh, mesh-editing, mesh-generation, mesh-processing, mesh-simplification, point-cloud, triangle-mesh
-
-
 
 ---
 
@@ -2646,8 +2453,6 @@ Business intelligence as code: build fast, interactive data visualizations in SQ
 
 **Topics**：analytics, business-intelligence, dashboard, data-engineering, data-science, data-visualization, dbt, duckdb, exploratory-data-analysis, self-hosted, sql, svelte, tailwindcss, webassembly
 
-
-
 ---
 
 ### 7996. iOfficeAI/OfficeCLI
@@ -2673,8 +2478,6 @@ OfficeCLI 是第一个也是最好的 Office 套件，专为 AI 代理构建，�
 
 
 **Topics**：agent, ai, cli, office, openclaw, skills
-
-
 
 ---
 
@@ -2702,8 +2505,6 @@ A flexible event/agent & automation system with lots of bees 🐝
 
 **Topics**：automation, event-driven, hacktoberfest, ifttt, workflow
 
-
-
 ---
 
 ### 7998. vimeo/psalm
@@ -2729,8 +2530,6 @@ PHP静态分析工具，用于查找PHP应用程序中的错误和安全漏洞
 
 
 **Topics**：hacktoberfest, php, security-analysis, static-analysis, taint-analysis, type-inference
-
-
 
 ---
 
@@ -2758,8 +2557,6 @@ xhyve，轻量级 OS X 虚拟化解决方案
 
 **Topics**：-
 
-
-
 ---
 
 ### 8000. hugo2046/QuantsPlaybook
@@ -2783,9 +2580,6 @@ xhyve，轻量级 OS X 虚拟化解决方案
 
 
 **Topics**：quant, quantitative-finance, stock-analysis, trading-algorithms
-
-**中文Topics**：定量, 定量金融, 库存分析, 交易算法
-
 
 ---
 

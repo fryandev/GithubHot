@@ -1,7 +1,7 @@
 # 💻 Nunjucks 热门项目
 
 > 使用 Nunjucks 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1** 个项目
 
@@ -32,9 +32,6 @@ A list of helpful front-end related questions you can use to interview potential
 
 
 **Topics**：css-questions, front-end, html-questions, interview-questions, interview-test, js-questions
-
-**中文Topics**：css问题, 前端, html问题, 面试题, 面试测试, js问题
-
 
 ---
 

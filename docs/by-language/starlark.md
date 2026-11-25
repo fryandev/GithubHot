@@ -1,7 +1,7 @@
 # 💻 Starlark 热门项目
 
 > 使用 Starlark 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2** 个项目
 
@@ -33,8 +33,6 @@
 
 **Topics**：bazel, docker
 
-
-
 ---
 
 ### 2. googleapis/googleapis
@@ -60,8 +58,6 @@ Google API 的公共接口定义。
 
 
 **Topics**：protocol-buffers
-
-
 
 ---
 

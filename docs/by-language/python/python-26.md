@@ -1,7 +1,7 @@
 # 💻 Python 热门项目 - 第 26 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2507** 个项目
 （第 26/26 页）
@@ -31,9 +31,6 @@ Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
 
 **Topics**：adb, adblock, android-tv, android-tv-launcher, apple-tv, bloatware-removal, claude-code, debloat, fire-tv, google-tv, launcher, privacy, smart-tv, sony-bravia, tcl, vibe-coding, xiaomi
 
-**中文Topics**：adb, adblock, android-tv, android-tv-launcher, apple-tv, bloatware-removal, claude-code, debloat, fire-tv, google-tv, launcher, privacy, smart-tv, sony-bravia, tcl, vibe-coding, xiaomi
-
-
 ---
 
 ### 2502. deepseek-ai/DeepInfer
@@ -57,8 +54,6 @@ DeepInfer: High-performance, large-scale inference framework for DeepSeek models
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -84,9 +79,6 @@ claude-red is a curated library of offensive security skills designed for the Cl
 
 **Topics**：claude-ai, claude-pt, claude-skills, redteam, redteam-tools, skills
 
-**中文Topics**：claude-ai, claude-pt, claude-skills, redteam, redteam-tools, skills
-
-
 ---
 
 ### 2504. rlaope/oh-my-hermes
@@ -110,9 +102,6 @@ The coding intelligence and skills for Hermes Agent ⚚ just install once. then 
 
 
 **Topics**：agent, ai, ai-agent, ai-tools, claude-code, codex, hermes-agent, hermes-skill, skills
-
-**中文Topics**：agent, ai, ai-agent, ai-tools, claude-code, codex, hermes-agent, hermes-skill, skills
-
 
 ---
 
@@ -138,8 +127,6 @@ The coding intelligence and skills for Hermes Agent ⚚ just install once. then 
 
 **Topics**：chinese, curriculum, diagnostic, edtech, education, elementary-school, english, high-school, junior-high-school, k12, knowledge-graph, math, mathematics, middle-school, open-data, primary-school
 
-
-
 ---
 
 ### 2506. rddmwmddr/android-ad-cleaner
@@ -164,8 +151,6 @@ The coding intelligence and skills for Hermes Agent ⚚ just install once. then 
 
 **Topics**：adb, ai-agent, android, coloros, debloat, hyperos, magicos, originos
 
-
-
 ---
 
 ### 2507. interplains/Zero-Breach-Toolkit
@@ -189,8 +174,6 @@ Free, open-source, offline checks for traces of known mercenary spyware. Works o
 
 
 **Topics**：-
-
-
 
 ---
 

@@ -1,7 +1,7 @@
 # DevOps / 运维 - 第 6 页
 
 > DevOps / 运维 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **508** 个项目
 （第 6/6 页）
@@ -33,8 +33,6 @@
 
 **Topics**：command-line, gpu, gpustat, monitoring, nvidia-smi, python
 
-
-
 ---
 
 ### 502. cocopon/tweakpane
@@ -60,8 +58,6 @@
 
 
 **Topics**：creative-coding, gui, tweakpane, tweaks, zero-dependency
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Unified monitoring wallboard — Light, ergonomic and reliable monitoring for an
 
 **Topics**：monitor, monitoring, monitoring-server, monitoring-tool, wallboard
 
-
-
 ---
 
 ### 504. kubero-dev/kubero
@@ -116,8 +110,6 @@ A free and self-hosted PaaS alternative to Heroku / Netlify / Coolify / Vercel /
 
 
 **Topics**：ci-cd, cloud, coolify, developer-tools, dokku, gitops, hacktoberfest, heroku, hosting, infrastructure, internal-developer-platform, kubernetes, netlify, nodejs, operator, paas, productivity, self-hosted, vercel
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Development and deployment made easy.
 
 **Topics**：-
 
-
-
 ---
 
 ### 506. domcyrus/rustnet
@@ -172,8 +162,6 @@ Per-process network monitoring for your terminal with deep packet inspection. Cr
 
 
 **Topics**：cli, dpi, ebpf, freebsd, geoip, landlock, linux, macos, netstat-alternative, network-monitoring, packet-capture, process-monitoring, ratatui, rust, seatbelt, tui, windows
-
-
 
 ---
 
@@ -201,9 +189,6 @@ Self-hosted deployment platform
 
 **Topics**：agents, ai, deployments, self-hosted
 
-**中文Topics**：代理, ai, 部署, 自托管
-
-
 ---
 
 ### 508. t8y2/dbx
@@ -227,9 +212,6 @@ Self-hosted deployment platform
 
 
 **Topics**：ai, cli, clickhouse, database, database-client, database-management, docker, gui, mcp, mongodb, mysql, postgresql, redis, rust, sql-server, sqlite, tauri, vue
-
-**中文Topics**：ai, cli, clickhouse, database, database-client, database-management, docker, gui, mcp, mongodb, mysql, postgresql, redis, rust, sql-server, sqlite, tauri, vue
-
 
 ---
 

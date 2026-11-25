@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 74 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 74/123 页）
@@ -33,8 +33,6 @@
 
 **Topics**：artificial-intelligence, computer-vision, deep-learning, deep-neural-networks, machine-learning, natural-language-processing, robotics
 
-
-
 ---
 
 ### 7302. fabiospampinato/cash
@@ -60,8 +58,6 @@ An absurdly small jQuery alternative for modern browsers.
 
 
 **Topics**：cash, dom, javascript, jquery, jquery-alternative, modern-browsers, selector, small, tiny, typescript
-
-
 
 ---
 
@@ -89,8 +85,6 @@ CLI/GUI for managing the battery charging status for Apple silicon (M1, M2, M3) 
 
 **Topics**：-
 
-
-
 ---
 
 ### 7304. amacneil/dbmate
@@ -116,8 +110,6 @@ CLI/GUI for managing the battery charging status for Apple silicon (M1, M2, M3) 
 
 
 **Topics**：clickhouse, cpp, database, database-migrations, database-schema, docker, go, golang, migration, migrations, mysql, nodejs, postgres, postgresql, python, rust, sqlite
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Pydoll 是一个无需 WebDriver 即可实现基于 chromium 的浏览器自动�
 
 **Topics**：anti-detection, automation, browser-automation, cdp, chromium, crawler, e2e-tests, fingerprinting, headless, playwright, puppeteer, recaptcha-v3, scraping, selenium, testing, testing-tools, turnstile-solver, web-scraping, webdriver
 
-
-
 ---
 
 ### 7306. ZipArchive/ZipArchive
@@ -172,8 +162,6 @@ ZipArchive 是一个简单的实用程序类，用于在 iOS、macOS 和 tvOS �
 
 
 **Topics**：objective-c, objective-c-library, swift, swift-3, swift-library, unzipping-files, ziparchive
-
-
 
 ---
 
@@ -201,8 +189,6 @@ ZipArchive 是一个简单的实用程序类，用于在 iOS、macOS 和 tvOS �
 
 **Topics**：-
 
-
-
 ---
 
 ### 7308. markbates/goth
@@ -228,8 +214,6 @@ Goth 包提供了一种简单、干净且惯用的方式来为 Go Web 应用程�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Goth 包提供了一种简单、干净且惯用的方式来为 Go Web 应用程�
 
 **Topics**：-
 
-
-
 ---
 
 ### 7310. dominikh/go-tools
@@ -284,8 +266,6 @@ Staticcheck - 高级 Go linter
 
 
 **Topics**：linter, linters, sponsor, static-analysis, staticcheck
-
-
 
 ---
 
@@ -313,8 +293,6 @@ Expose your local web server to the internet with a public URL.
 
 **Topics**：async-io, expose, localhost, rust, tunnel
 
-
-
 ---
 
 ### 7312. ant-design/ant-design-landing
@@ -340,8 +318,6 @@ Expose your local web server to the internet with a public URL.
 
 
 **Topics**：design, editor, home-page, homepage, landing, landing-page, landing-pages, landingpage, landings, page-editor, react, site, template, templates
-
-
 
 ---
 
@@ -369,8 +345,6 @@ SwiftUI 和使用 MovieDB API 组合应用程序。使用自定义 Flux (Redux) 
 
 **Topics**：-
 
-
-
 ---
 
 ### 7314. OutlineFoundation/outline-server
@@ -396,8 +370,6 @@ Outline Server，由 Jigsaw 开发。 Outline Server 是一个代理服务器，
 
 
 **Topics**：docker, linux, outline, outline-vpn, proxy-server, shadowsocks
-
-
 
 ---
 
@@ -425,8 +397,6 @@ Intuitive find & replace CLI (sed alternative)
 
 **Topics**：cli, command-line, regex, rust, terminal, text-processing
 
-
-
 ---
 
 ### 7316. hijkzzz/Awesome-LLM-Strawberry
@@ -452,8 +422,6 @@ LLM 论文、博客和项目的集合，重点关注 OpenAI o1 🍓 和推理技
 
 
 **Topics**：chain-of-thought, coding, llm, mathematics, mcts, openai-o1, reinforcement-learning, strawberry
-
-
 
 ---
 
@@ -481,8 +449,6 @@ Postman 是一个用于构建和使用 API 的 API 平台。 Postman 简化了 A
 
 **Topics**：-
 
-
-
 ---
 
 ### 7318. Kunzisoft/KeePassDX
@@ -508,8 +474,6 @@ Lightweight vault and password manager for Android, KeePassDX allows editing enc
 
 
 **Topics**：android, android-application, fingerprint, keepass, keepass-dx, keepassdx, material, material-design, password-manager, vault
-
-
 
 ---
 
@@ -537,8 +501,6 @@ Preview GitHub README.md files locally before committing them.
 
 **Topics**：commandline-interface, flask, github, html, python, readme
 
-
-
 ---
 
 ### 7320. luckjiawei/frpc-desktop
@@ -564,8 +526,6 @@ FRP跨平台桌面客户端，可视化配置，轻松实现内网穿透！
 
 
 **Topics**：desktop, electron, frp, frp-desktop, frp-linux, frp-macos, frp-window, frpc, javascript, tailwindcss, typescript, vite, vue
-
-
 
 ---
 
@@ -593,8 +553,6 @@ Free, open-source and self-hosted CAPTCHA alternative to reCAPTCHA. Privacy-firs
 
 **Topics**：anti-abuse, anti-bot, anti-scraper, antispam, captcha, defense, javascript, proof-of-work
 
-
-
 ---
 
 ### 7322. Arduino-IRremote/Arduino-IRremote
@@ -620,8 +578,6 @@ Arduino 红外遥控库：使用多种协议发送和接收红外信号
 
 
 **Topics**：arduino, arduino-library, infrared, library, remote
-
-
 
 ---
 
@@ -649,8 +605,6 @@ Arduino 红外遥控库：使用多种协议发送和接收红外信号
 
 **Topics**：hacktoberfest, machine-learning, performance, prefetch, prerender, web-performance
 
-
-
 ---
 
 ### 7324. mnfst/manifest
@@ -676,8 +630,6 @@ Smart Model Routing for Agents. Cut Costs up to 70% 🦚
 
 
 **Topics**：ai, ai-, ai-sdk, anthropic, byok, cheap, cost-optimization, cost-tracking, gateway, hermes-agent, llm-observability, llm-router, open-source, openai-api, openclaw, personal-ai, token-tracking
-
-
 
 ---
 
@@ -705,8 +657,6 @@ an efficient feature complete C++ bittorrent implementation
 
 **Topics**：bittorrent, cpp, library
 
-
-
 ---
 
 ### 7326. google/j2objc
@@ -733,8 +683,6 @@ Java 到 iOS Objective-C 的转换工具和运行时。
 
 **Topics**：-
 
-
-
 ---
 
 ### 7327. JefferyHcool/BiliNote
@@ -758,8 +706,6 @@ AI 视频笔记生成工具 让 AI 为你的视频做笔记
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -787,8 +733,6 @@ ConvNeXt 模型的代码发布
 
 **Topics**：-
 
-
-
 ---
 
 ### 7329. SwipeCellKit/SwipeCellKit
@@ -815,8 +759,6 @@ Swipeable UITableViewCell/UICollectionViewCell based on the stock Mail.app, impl
 
 **Topics**：drag, ios, swift, swipe, tableview, uikit, uitableview, uitableviewcell
 
-
-
 ---
 
 ### 7330. lintsinghua/DeepAudit
@@ -841,9 +783,6 @@ DeepAudit：人人拥有的 AI 黑客战队，让漏洞挖掘触手可及。国�
 
 **Topics**：ai, bug-detection, code-audit, code-quality, code-review, developer-tools, devsecops, google-gemini, llm, react, sast, security-scanner, supabase, typescript, vite, vulnerability-scanner, xai
 
-**中文Topics**：ai, 错误检测, 代码审计, 代码质量, 代码审查, 开发者工具, 开发安全警察, 谷歌双子座, llm, react, 坐, 安全扫描仪, 苏帕贝斯, typescript, vite, 漏洞扫描器, 哈伊
-
-
 ---
 
 ### 7331. craft-ai-agents/craft-agents-oss
@@ -867,8 +806,6 @@ DeepAudit：人人拥有的 AI 黑客战队，让漏洞挖掘触手可及。国�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -896,8 +833,6 @@ Reformats Java source code to comply with Google Java Style.
 
 **Topics**：formatter, java
 
-
-
 ---
 
 ### 7333. feiskyer/kubernetes-handbook
@@ -923,8 +858,6 @@ Kubernetes 手册（Kubernetes 指南） https://kubernetes.feisky.xyz
 
 
 **Topics**：books, cloud-native, containers, docker, gitbook, handbook, kubernetes, kubernetes-handbook, microservice, service-mesh
-
-
 
 ---
 
@@ -952,8 +885,6 @@ Clarity 是一个使用 Web 组件构建的可扩展、可访问、可定制的�
 
 **Topics**：accessibility, accessible-components, accessible-design, angular, angular-components, clarity, component-library, components, css, design-system, lit-elements, typescript, ui, ux, web, web-components, web-components-library
 
-
-
 ---
 
 ### 7335. ffffffff0x/1earn
@@ -977,9 +908,6 @@ ffffffff0x 团队维护的安全知识框架,内容包括不仅限于 web安全�
 
 
 **Topics**：blueteam, collection, ctf, hacking, ics-security, infosec, linux-learning, markdown-article, pentest, pentest-tool, poc, post-penetration, redteam, security, security-tools, study, writeup
-
-**中文Topics**：蓝队, 收藏, ctf, 黑客攻击, ICS-安全, 信息安全, Linux学习, 降价文章, 渗透测试, 渗透测试工具, 波克, 后渗透, 红队, 安全, 安全工具, 学习, 写稿
-
 
 ---
 
@@ -1007,8 +935,6 @@ Turn any webpage into structured data using LLMs
 
 **Topics**：ai, artificial-intelligence, browser, browser-automation, gpt, gpt-4, langchain, llama, llm, openai, playwright, puppeteer, scraper
 
-
-
 ---
 
 ### 7337. vas3k/TaxHacker
@@ -1034,8 +960,6 @@ Self-hosted AI accounting app. LLM analyzer for receipts, invoices, transactions
 
 
 **Topics**：accounting, ai-analysis, currency-exchange, expenses, gemini, invoices, llm, ocr-recognition, ollama, openai, self-hosted, taxes
-
-
 
 ---
 
@@ -1063,8 +987,6 @@ Simple, flexible, interactive & powerful charts, maps and gauges for .Net
 
 **Topics**：chart, data-visualization, maps, uwp, winforms, wpf
 
-
-
 ---
 
 ### 7339. reek/anti-adblock-killer
@@ -1090,8 +1012,6 @@ Anti-Adblock Killer helps you keep your Ad-Blocker active, when you visit a webs
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1119,8 +1039,6 @@ An Android NFC app for reading, writing, analyzing, etc. MIFARE Classic RFID tag
 
 **Topics**：android, android-nfc, mifare, mifare-classic, nfc, rfid, rfid-tags, security
 
-
-
 ---
 
 ### 7341. amitshekhariitbhu/from-java-to-kotlin
@@ -1146,8 +1064,6 @@ From Java To Kotlin - Your Cheat Sheet For Java To Kotlin
 
 
 **Topics**：android, cheet-sheet, java, java-to-kotiln, kotlin, kotlin-android, kotlin-language
-
-
 
 ---
 
@@ -1175,8 +1091,6 @@ From Java To Kotlin - Your Cheat Sheet For Java To Kotlin
 
 **Topics**：bash, changelog, commits, contributors, detailed, git, git-addons, git-pathspec, gitlog, history, meeting, review, reviewer, shell, shell-script, statistical-analysis, statistics, stats, suggestion, topics
 
-
-
 ---
 
 ### 7343. signalwire/freeswitch
@@ -1203,8 +1117,6 @@ FreeSWITCH 是一个软件定义的电信堆栈，可实现从专有电信交换
 
 **Topics**：freeswitch, iot, open-source, signalwire, sip, source-code, telephony, voip, webrtc
 
-
-
 ---
 
 ### 7344. pdone/lx-music-source
@@ -1228,9 +1140,6 @@ FreeSWITCH 是一个软件定义的电信堆栈，可实现从专有电信交换
 
 
 **Topics**：lx-music, lx-music-desktop, lx-music-mobile
-
-**中文Topics**：lx-music, lx-music-desktop, lx-music-mobile
-
 
 ---
 
@@ -1258,8 +1167,6 @@ Github.com/CryptoSignal - 交易和技术分析机器人 - 4,100 多个星星，
 
 **Topics**：abenezer-mamo, algorithmic-trading, binance, binance-api, bitcoin, bittrex-api, coinbase, coinbase-api, coinbase-pro, crypto, crypto-signal, cryptosignal, cryptotrading, ethereum, gdax, mamo, technical-analysis, trading, trading-bot, trading-strategies
 
-
-
 ---
 
 ### 7346. EmenstaNougat/ESP32-BlueJammer
@@ -1285,8 +1192,6 @@ ESP32-BlueJammer（蓝牙干扰器、BLE 干扰器、WiFi 干扰器、RC 干扰�
 
 
 **Topics**：bluetooth, bt, coding, cybersecurity, diy, electronics, esp32, flashing, hacker, hacking, jammer, nrf24, programming
-
-
 
 ---
 
@@ -1314,8 +1219,6 @@ A Scalable, User-Friendly Source Control System.
 
 **Topics**：-
 
-
-
 ---
 
 ### 7348. robbiehanson/CocoaHTTPServer
@@ -1341,8 +1244,6 @@ A small, lightweight, embeddable HTTP server for Mac OS X or iOS applications
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1370,8 +1271,6 @@ Barcode generation library written in JavaScript that works in both the browser 
 
 **Topics**：barcode, barcode-generator, es2015, es6, javascript
 
-
-
 ---
 
 ### 7350. rack/rack
@@ -1397,8 +1296,6 @@ A modular Ruby web server interface.
 
 
 **Topics**：rack, ruby, web
-
-
 
 ---
 
@@ -1426,8 +1323,6 @@ A tool designed to simplify the creation of OpenCore EFI
 
 **Topics**：hackintosh, hackintosh-efi, lzhoang2601, lzhoang2801, macos, opencore, opencore-efi, opencoresimplify
 
-
-
 ---
 
 ### 7352. google/seq2seq
@@ -1453,8 +1348,6 @@ Tensorflow 的通用编码器-解码器框架
 
 
 **Topics**：deeplearning, machine-translation, neural-network, tensorflow, translation
-
-
 
 ---
 
@@ -1482,8 +1375,6 @@ The fastest way to create an HTML app
 
 **Topics**：-
 
-
-
 ---
 
 ### 7354. GNOME/gimp
@@ -1509,8 +1400,6 @@ https://gitlab.gnome.org/GNOME/gimp 的只读镜像
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1538,8 +1427,6 @@ Create and modify Word documents with Python
 
 **Topics**：-
 
-
-
 ---
 
 ### 7356. AutoPiano/AutoPiano
@@ -1565,8 +1452,6 @@ Create and modify Word documents with Python
 
 
 **Topics**：anti-996, audio-player, entertainment, instruments, music, piano, relax
-
-
 
 ---
 
@@ -1594,8 +1479,6 @@ An experiment using the peerflix module of nodejs and connecting a bunch of APIs
 
 **Topics**：-
 
-
-
 ---
 
 ### 7358. microsoft/aspire
@@ -1621,8 +1504,6 @@ Aspire 是用于代码优先、可扩展、可观察的开发和部署的工具�
 
 
 **Topics**：cloud, dotnet, hacktoberfest, python, typescript
-
-
 
 ---
 
@@ -1650,8 +1531,6 @@ A natural language modeling framework based on PyTorch
 
 **Topics**：-
 
-
-
 ---
 
 ### 7360. Netflix/dispatch
@@ -1677,8 +1556,6 @@ All of the ad-hoc things you're doing to manage incidents today, done for you, a
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1706,8 +1583,6 @@ CASL 是一个同构授权 JavaScript 库，它限制允许给定用户访问的
 
 **Topics**：acl, authorization, cancan, casl, isomorphic-javascript, permissions
 
-
-
 ---
 
 ### 7362. Kavex/GameDev-Resources
@@ -1733,8 +1608,6 @@ CASL 是一个同构授权 JavaScript 库，它限制允许给定用户访问的
 
 
 **Topics**：2d, 2d-framework, 2d-game, 2d-game-engine, 2d-game-framework, 3d, 3d-engine, 3d-game, engine, game, game-2d, game-dev, game-development, game-engine, game-jam, game-programming, game-source, gamedev, making-2d-games, video-game
-
-
 
 ---
 
@@ -1762,8 +1635,6 @@ CASL 是一个同构授权 JavaScript 库，它限制允许给定用户访问的
 
 **Topics**：dynamic-types, safety, type-checking, type-safety, type-utilities, types, typescript, typescript-library, utility
 
-
-
 ---
 
 ### 7364. BlockRunAI/ClawRouter
@@ -1789,8 +1660,6 @@ OpenClaw 的代理本机 LLM 路由器。 41+ 型号，<1ms 路由，通过 x402
 
 
 **Topics**：ai, ai-agents, anthropic, cost-optimization, deepseek, gemini, llm, llm-router, micropayments, openai, openclaw, smart-routing, stablecoin-payment, stablecoin-payments, usdc, x402
-
-
 
 ---
 
@@ -1818,8 +1687,6 @@ Google Tesseract 的 Python 包装器
 
 **Topics**：-
 
-
-
 ---
 
 ### 7366. rancher/os
@@ -1845,8 +1712,6 @@ Tiny Linux distro that runs the entire OS as Docker containers
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1874,8 +1739,6 @@ Keras 的深度强化学习。
 
 **Topics**：keras, machine-learning, neural-networks, reinforcement-learning, tensorflow, theano
 
-
-
 ---
 
 ### 7368. aceberg/WatchYourLAN
@@ -1901,8 +1764,6 @@ Lightweight network IP scanner written in Go. With notifications, history, expor
 
 
 **Topics**：arp-scan, arp-scanner, intrusion-detection, monitoring, network-security, self-hosted, selfhosted
-
-
 
 ---
 
@@ -1930,8 +1791,6 @@ The Open Source Agentic IDE. Create and orchestrate coding agents, show app prev
 
 **Topics**：agent, agent-orchestration, ide
 
-
-
 ---
 
 ### 7370. Tautulli/Tautulli
@@ -1957,8 +1816,6 @@ A Python based monitoring and tracking tool for Plex Media Server.
 
 
 **Topics**：analytics, monitoring, notifications, plex, plexpy, python, statistics, stats, tautulli
-
-
 
 ---
 
@@ -1986,8 +1843,6 @@ A Python based monitoring and tracking tool for Plex Media Server.
 
 **Topics**：games, hlapi, kcp, libuv, mirror, mmo, mmorpg, mmos, networking, tcp, telepathy, udp, ummorpg, unet, unity
 
-
-
 ---
 
 ### 7372. zai-org/CogVLM
@@ -2013,8 +1868,6 @@ a state-of-the-art-level open visual language model | 多模态预训练模型
 
 
 **Topics**：cross-modality, language-model, multi-modal, pretrained-models, visual-language-models
-
-
 
 ---
 
@@ -2042,8 +1895,6 @@ Project moved to: https://github.com/llvm/llvm-project
 
 **Topics**：code-generation, intermediate-representation, llvm, optimization, virtual-machine
 
-
-
 ---
 
 ### 7374. serialport/node-serialport
@@ -2069,8 +1920,6 @@ Access serial ports with JavaScript. Linux, OSX and Windows. Welcome your roboti
 
 
 **Topics**：electron, hardware, iot, javascript, node-serialport, nodebots, nodejs, promise, robot, serial, serial-ports, serialport
-
-
 
 ---
 
@@ -2098,9 +1947,6 @@ Access serial ports with JavaScript. Linux, OSX and Windows. Welcome your roboti
 
 **Topics**：android-library, android-ui, awesome
 
-**中文Topics**：android 库, android-ui, 惊人的
-
-
 ---
 
 ### 7376. simeji/jid
@@ -2126,8 +1972,6 @@ json增量挖掘机
 
 
 **Topics**：cli, go, golang, jid, json, tool
-
-
 
 ---
 
@@ -2155,8 +1999,6 @@ Book of Elementary Functional Algorithms and Data structures
 
 **Topics**：algorithms, functional-programming, haskell
 
-
-
 ---
 
 ### 7378. youssefHosni/Data-Science-Interview-Questions-Answers
@@ -2182,8 +2024,6 @@ Curated list of data science interview questions and answers
 
 
 **Topics**：data-science, deep-learning, interview-questions, machine-learning, python
-
-
 
 ---
 
@@ -2211,8 +2051,6 @@ Load CSS asynchronously
 
 **Topics**：-
 
-
-
 ---
 
 ### 7380. mongo-express/mongo-express
@@ -2238,8 +2076,6 @@ Web-based MongoDB admin interface, written with Node.js and Express
 
 
 **Topics**：express-middleware, gui, hacktoberfest, hacktoberfest2020, javascript, mongodb, standalone
-
-
 
 ---
 
@@ -2267,8 +2103,6 @@ Java implementation of a Disk-based LRU cache which specifically targets Android
 
 **Topics**：-
 
-
-
 ---
 
 ### 7382. GetBindu/Bindu
@@ -2294,8 +2128,6 @@ Bindu：人工智能代理的身份、通信和支付层。
 
 
 **Topics**：a2a, agent-communication, agent-orchestration, ai-agent, autonomous-agents, eu-ai-act, machine-learning
-
-
 
 ---
 
@@ -2323,8 +2155,6 @@ GraphQL 的 Ruby 实现
 
 **Topics**：graphql, graphql-ruby, hacktoberfest, rails, relay, ruby
 
-
-
 ---
 
 ### 7384. uber/kraken
@@ -2350,8 +2180,6 @@ P2P Docker 注册表能够在几秒钟内分发 TB 级数据
 
 
 **Topics**：bittorrent, container, containerd, docker, docker-image, docker-registry, p2p
-
-
 
 ---
 
@@ -2379,8 +2207,6 @@ AMD ROCm™ 软件 - GitHub 主页
 
 **Topics**：documentation
 
-
-
 ---
 
 ### 7386. microsoft/WinObjC
@@ -2406,8 +2232,6 @@ Objective-C for Windows
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2435,8 +2259,6 @@ The official repo of Qwen-VL (通义千问-VL) chat & pretrained large vision la
 
 **Topics**：large-language-models, vision-language-model
 
-
-
 ---
 
 ### 7388. potree/potree
@@ -2462,8 +2284,6 @@ WebGL point cloud viewer for large datasets
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2491,8 +2311,6 @@ A container platform that needs no Kubernetes learning, Build, deploy, assemble,
 
 **Topics**：application, cloud-native, cloud-native-applications, continuous-delivery, devops, heroku, hybrid-cloud, k8s, kubernetes, microservice-architecture, microservice-governance, multi-cloud, multi-cluster, paas, rainbond, saas, service-mesh
 
-
-
 ---
 
 ### 7390. schemaorg/schemaorg
@@ -2518,8 +2336,6 @@ Schema.org - 模式和支持软件
 
 
 **Topics**：json-ld, rdf, structured-data
-
-
 
 ---
 
@@ -2547,8 +2363,6 @@ Barcode Scanner Libraries for Android
 
 **Topics**：-
 
-
-
 ---
 
 ### 7392. charmbracelet/soft-serve
@@ -2574,8 +2388,6 @@ The mighty, self-hostable Git server for the command line🍦
 
 
 **Topics**：git, golang, ssh
-
-
 
 ---
 
@@ -2603,8 +2415,6 @@ Chinese-specific configuration to improve your favorite DNS server. Best partner
 
 **Topics**：-
 
-
-
 ---
 
 ### 7394. thesysdev/openui
@@ -2630,8 +2440,6 @@ The Open Standard for Generative UI
 
 
 **Topics**：agent, agents, ai, generative-ui, help-wanted, javascript, llm, looking-for-contributors
-
-
 
 ---
 
@@ -2659,8 +2467,6 @@ Kafka Web UI
 
 **Topics**：consumer-group, consumer-producer, docker, event-sourcing, event-streaming, kafka, kafka-tools, kafka-ui, kafka-utils, kubernetes, pub-sub, topic, web-ui, zookeeper
 
-
-
 ---
 
 ### 7396. DavidAnson/markdownlint
@@ -2686,8 +2492,6 @@ A Node.js style checker and lint tool for Markdown/CommonMark files.
 
 
 **Topics**：commonmark, lint, markdown, nodejs
-
-
 
 ---
 
@@ -2715,8 +2519,6 @@ HTML、CSS 和 Javascript 的最简单示例：
 
 **Topics**：css, html, javascript
 
-
-
 ---
 
 ### 7398. revfactory/harness
@@ -2742,8 +2544,6 @@ A meta-skill that designs domain-specific agent teams, defines specialized agent
 
 
 **Topics**：claude-code, claude-code-plugin, harness, harness-engineering
-
-
 
 ---
 
@@ -2771,8 +2571,6 @@ NeMo Guardrails 是一个开源工具包，可轻松向基于 LLM 的对话系�
 
 **Topics**：agents, generative-ai, guardrails, llm-safety, llm-security, llms, nvidia, python, safety
 
-
-
 ---
 
 ### 7400. souzatharsis/podcastfy
@@ -2798,8 +2596,6 @@ NotebookLM 播客功能的开源 Python 替代方案：使用 GenAI 将多模式
 
 
 **Topics**：elevenlabs, gemini, genai, notebooklm, openai, podcast
-
-
 
 ---
 

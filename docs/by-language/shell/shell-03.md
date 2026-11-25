@@ -1,7 +1,7 @@
 # 💻 Shell 热门项目 - 第 3 页
 
 > 使用 Shell 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **338** 个项目
 （第 3/4 页）
@@ -33,8 +33,6 @@ A pandoc LaTeX template to convert markdown files to PDF or LaTeX.
 
 **Topics**：eisvogel, koma-script, latex, latex-template, markdown, markdown-to-pdf, pandoc, pandoc-template, pandoc-templates, pdf, pdf-generation, tex
 
-
-
 ---
 
 ### 202. SuperManito/LinuxMirrors
@@ -58,9 +56,6 @@ GNU/Linux 更换系统软件源脚本及 Docker 安装与换源脚本
 
 
 **Topics**：almalinux, alpine, archlinux, armbian, centos, debian, docker, fedora, kali, linux, linuxmint, openeuler, opensuse, proxmox-ve, raspberry, raspberry-pi-os, redhat, rocky-linux, ubuntu
-
-**中文Topics**：阿尔玛Linux, 高山, 架构Linux, 阿姆比安, centos, debian, docker, fedora, 卡利, linux, linuxmint, 开放式, 开放使用, proxmox-ve, 覆盆子, 树莓派, 红帽, 洛基Linux, ubuntu
-
 
 ---
 
@@ -88,8 +83,6 @@ Xcode iPhoneOS (iOS) DeviceSupport 文件 (6.0 - 17.0)
 
 **Topics**：-
 
-
-
 ---
 
 ### 204. awesome-jellyfin/awesome-jellyfin
@@ -115,8 +108,6 @@ A Collection of Awesome Jellyfin Plugins, Themes, Guides and More!
 
 
 **Topics**：awesome, awesome-list, jellyfin
-
-
 
 ---
 
@@ -144,8 +135,6 @@ ONLYOFFICE Docs 是一款免费的协作在线办公套件，包括文本、电�
 
 **Topics**：collaboration, collaborative, doc, docx, excel, node, node-js, nodejs, odp, ods, odt, office, onlyoffice, ppt, pptx, presentation, spreadsheet, word, xls, xlsx
 
-
-
 ---
 
 ### 206. teddysun/across
@@ -171,8 +160,6 @@ Across the Great Wall we can reach every corner in the world
 
 
 **Topics**：auto-transfer-backup, backup, bbr, benchmark, kms, l2tp, shell, unixbench
-
-
 
 ---
 
@@ -200,8 +187,6 @@ Git your game on!
 
 **Topics**：git
 
-
-
 ---
 
 ### 208. nilbuild/git-standup
@@ -227,8 +212,6 @@ Recall what you or your team did on the last working day
 
 
 **Topics**：agile, git, git-, git-addons, git-standup, meeting, standup
-
-
 
 ---
 
@@ -256,8 +239,6 @@ docker-library 中 Docker 官方镜像的文档
 
 **Topics**：hacktoberfest
 
-
-
 ---
 
 ### 210. magicmonty/bash-git-prompt
@@ -284,8 +265,6 @@ An informative and fancy bash prompt for Git users
 
 **Topics**：-
 
-
-
 ---
 
 ### 211. dunwu/linux-tutorial
@@ -309,9 +288,6 @@ An informative and fancy bash prompt for Git users
 
 
 **Topics**：docker, git, linux, python, shell, vim
-
-**中文Topics**：docker, git, linux, python, shell, 维姆
-
 
 ---
 
@@ -339,8 +315,6 @@ An informative and fancy bash prompt for Git users
 
 **Topics**：bible, book, guide, handbook, how-to, learning, list, reference, script, shell, shellscripts
 
-
-
 ---
 
 ### 213. NodeOS/NodeOS
@@ -366,8 +340,6 @@ Lightweight operating system using Node.js as userspace
 
 
 **Topics**：javascript, nodejs, nodeos, operating-system
-
-
 
 ---
 
@@ -395,8 +367,6 @@ Linux提权审计工具
 
 **Topics**：applicable-exploits, exploits, hacking-tool, kernel-exploitation, kernel-exploits, linux-exploits, linux-kernel, lpe, privilege-escalation-exploits, published-exploits, security-tools
 
-
-
 ---
 
 ### 215. yonggekkk/argosbx
@@ -422,8 +392,6 @@ Linux提权审计工具
 
 
 **Topics**：anytls, argo, claw-cloud, cloudflared, docker-image, google-idx, hysteria2, ml-kem-768, sap, shadowsocks-2022, singbox, socks5, tuic, vless-reality-vision, vless-ws-tls, vless-xhttp-reality, vmess-ws, warp, wireguard, xray
-
-
 
 ---
 
@@ -451,8 +419,6 @@ Script Commands let you tailor Raycast to your needs. Think of them as little pr
 
 **Topics**：-
 
-
-
 ---
 
 ### 217. SuLingGG/OpenWrt-Rpi
@@ -478,8 +444,6 @@ Raspberry Pi & NanoPi R2S/R4S & G-Dock & x86 OpenWrt 编译项目。 （基于 G
 
 
 **Topics**：g-dock, github-actions, nanopi-r2s, nanopi-r4s, openwrt, raspberry-pi, x86
-
-
 
 ---
 
@@ -507,8 +471,6 @@ Dropbox Uploader 是一个 BASH 脚本，可用于从 Dropbox（一种在线文�
 
 **Topics**：-
 
-
-
 ---
 
 ### 219. ToyoDAdoubi/doubi
@@ -532,8 +494,6 @@ Dropbox Uploader 是一个 BASH 脚本，可用于从 Dropbox（一种在线文�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -561,8 +521,6 @@ Surface 设备的 Linux 内核
 
 **Topics**：linux, linux-surface, surface-devices
 
-
-
 ---
 
 ### 221. snowdream/awesome-android
@@ -588,8 +546,6 @@ android libs from github or other websites
 
 
 **Topics**：android, android-libs
-
-
 
 ---
 
@@ -617,8 +573,6 @@ Voilà, install macOS on ANY Computer! This is really and magic easiest way! PVE
 
 **Topics**：apple, hackintosh, macos, opencore, proxmox, virtualization
 
-
-
 ---
 
 ### 223. marcan/takeover.sh
@@ -644,8 +598,6 @@ Wipe and reinstall a running Linux system via SSH, without rebooting. You know y
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -673,8 +625,6 @@ Bash自动化测试系统
 
 **Topics**：-
 
-
-
 ---
 
 ### 225. sdkman/sdkman-cli
@@ -700,8 +650,6 @@ SDKMAN！命令行界面
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -729,8 +677,6 @@ VPS 融合怪服务器评测项目 更推荐使用无环境依赖的Go版本 VPS
 
 **Topics**：almalinux, arch, astralinux, bench-script, benchmark, cdn, centos, checker, debian, fedora, goecs, ipv6, lemonbench, openai, oracle-linux, rockylinux, speedtest, sysbench, ubuntu, vps
 
-
-
 ---
 
 ### 227. actuallymentor/battery
@@ -756,8 +702,6 @@ CLI/GUI for managing the battery charging status for Apple silicon (M1, M2, M3) 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -785,8 +729,6 @@ CLI/GUI for managing the battery charging status for Apple silicon (M1, M2, M3) 
 
 **Topics**：bash, changelog, commits, contributors, detailed, git, git-addons, git-pathspec, gitlog, history, meeting, review, reviewer, shell, shell-script, statistical-analysis, statistics, stats, suggestion, topics
 
-
-
 ---
 
 ### 229. ROCm/ROCm
@@ -812,8 +754,6 @@ AMD ROCm™ 软件 - GitHub 主页
 
 
 **Topics**：documentation
-
-
 
 ---
 
@@ -841,8 +781,6 @@ a pyenv plugin to manage virtualenv (a.k.a. python-virtualenv)
 
 **Topics**：-
 
-
-
 ---
 
 ### 231. opengapps/opengapps
@@ -868,8 +806,6 @@ Open GApps 项目的主要存储库
 
 
 **Topics**：android, apk, gapps, open, opengapps, opensource, xda
-
-
 
 ---
 
@@ -897,8 +833,6 @@ To fix the Docker and UFW security flaw without disabling iptables
 
 **Topics**：debian, docker, docker-swarm, firewall, linux, security, ubuntu, ufw
 
-
-
 ---
 
 ### 233. masonr/yet-another-bench-script
@@ -924,8 +858,6 @@ YABS - 一个简单的 bash 脚本，用于使用 fio、iperf3 和 Geekbench 估
 
 
 **Topics**：bash, bench-script, benchmark, benchmark-scripts, disk-performance, fio, geekbench, iperf3, linux, performance, speedtest
-
-
 
 ---
 
@@ -953,8 +885,6 @@ ACME 客户端作为简单的 shell 脚本实现 – 只需加水
 
 **Topics**：acme, bash, certificate, letsencrypt, shell, signing, zerossl, zsh
 
-
-
 ---
 
 ### 235. jenv/jenv
@@ -980,8 +910,6 @@ Manage your Java environment
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1009,8 +937,6 @@ Manage your Java environment
 
 **Topics**：cli, linux, shell, todo, todo-cli, todo-list, todoapp, todolist, todos, todotxt
 
-
-
 ---
 
 ### 237. appleboy/ssh-action
@@ -1036,8 +962,6 @@ GitHub Actions for executing remote ssh commands.
 
 
 **Topics**：github-actions, ssh, ssh-client
-
-
 
 ---
 
@@ -1065,8 +989,6 @@ redroid (Remote-Android) 是一个多架构、支持 GPU 的 Android 云解决�
 
 **Topics**：android, container, docker
 
-
-
 ---
 
 ### 239. jinwyp/one_click_script
@@ -1092,8 +1014,6 @@ install latest or LTS linux kernel and enable BBR or BBR plus
 
 
 **Topics**：acme, bbr, bbrplus, cloudflare, frp, linux-kernel, netflix, nginx, ngrok, openwrt, shadowsocks, trojan, trojan-go, v2ray, v2ray-ws-tls, warp, wireguard, xray, xtls-reality, xtls-rprx-vision
-
-
 
 ---
 
@@ -1121,8 +1041,6 @@ install latest or LTS linux kernel and enable BBR or BBR plus
 
 **Topics**：argo, hysteria2, oneclick, reality, serv00, sing-box, tuic, tunnel, vmess-ws-tls
 
-
-
 ---
 
 ### 241. nicolashery/mac-dev-setup
@@ -1148,8 +1066,6 @@ A beginner's guide to setting up a development environment on macOS
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1177,8 +1093,6 @@ A beginner's guide to setting up a development environment on macOS
 
 **Topics**：all-in-one, bruteforce, cibersecurity, ctf-tools, ddos-attacks, hacking, hacking-tool, packages, password-attack, penetration-testing, programming, sms-bomber, termux, termux-hacking, termux-tool, tools, web-hacking, wireless-attacks, xss-attacks, xss-detection
 
-
-
 ---
 
 ### 243. tensorchord/Awesome-LLMOps
@@ -1205,8 +1119,6 @@ An awesome & curated list of best LLMOps tools for developers
 
 **Topics**：ai-development-tools, awesome-list, llmops, mlops
 
-
-
 ---
 
 ### 244. wnlen/clash-for-linux
@@ -1230,9 +1142,6 @@ An awesome & curated list of best LLMOps tools for developers
 
 
 **Topics**：clash-meta, devops-tools, linux, mihomo, openclaw, proxy, shell-script, vpn
-
-**中文Topics**：冲突元, DevOps 工具, linux, 米霍莫, openclaw, 代理人, shell脚本, vpn
-
 
 ---
 
@@ -1260,8 +1169,6 @@ An awesome & curated list of best LLMOps tools for developers
 
 **Topics**：asynchronous, autocomplete, autocompletion, completion, non-blocking, typeahead, typeahead-completions, zsh, zsh-autocomplete, zsh-completion, zsh-plugin, zsh-plugins
 
-
-
 ---
 
 ### 246. MichaIng/DietPi
@@ -1288,8 +1195,6 @@ Lightweight justice for your single-board computer!
 
 **Topics**：bash, debian, dietpi, lightweight, nanopi, odroid, optimization, orangepi, pine64, radxa, raspberrypi, risc-v, sbc, shell
 
-
-
 ---
 
 ### 247. ben1234560/k8s_PaaS
@@ -1313,9 +1218,6 @@ Lightweight justice for your single-board computer!
 
 
 **Topics**：apollo, cd, ci, cicd, dubbo, etcd, git, gitlab, grafana, harbor, jenkins, kubernetes, paas, prometheus, spinnaker, zookeeper
-
-**中文Topics**：阿波罗, 光盘, 词, 自行车, 达博, 等, git, gitlab, grafana, 港口, jenkins, kubernetes, paas, prometheus, 三角帆, 动物园管理员
-
 
 ---
 
@@ -1343,8 +1245,6 @@ Claude Code技能支持Android应用程序的逆向工程
 
 **Topics**：-
 
-
-
 ---
 
 ### 249. mviereck/x11docker
@@ -1370,8 +1270,6 @@ Run GUI applications and desktops in docker and podman containers. Focus on secu
 
 
 **Topics**：containers, desktop, docker, gpu, gui, html5, nerdctl, podman, printer, pulseaudio, sandbox, sound, ssh, vnc, wayland, webcam, x, x11, xorg, xpra
-
-
 
 ---
 
@@ -1399,8 +1297,6 @@ A huge collection of polybar themes with different styles, colors and variants.
 
 **Topics**：adi1090x, archcraft, archlinux, debian, desktop-environment, i3status, icon-fonts, lemonbar, linux, material-icons, nerd-fonts, polybar, polybar-config, polybar-scripts, polybar-themes, status-bar, statusbar, ubuntu, unixporn, window-manager
 
-
-
 ---
 
 ### 251. bats-core/bats-core
@@ -1426,8 +1322,6 @@ Bash自动化测试系统
 
 
 **Topics**：bash, bats, junit, shell, tap, testing, testing-tools, xunit
-
-
 
 ---
 
@@ -1455,8 +1349,6 @@ tmux 窗格和 vim 拆分之间的无缝导航
 
 **Topics**：tmux, vim
 
-
-
 ---
 
 ### 253. rvm/rvm
@@ -1482,8 +1374,6 @@ Ruby 环境管理器 (RVM)
 
 
 **Topics**：jruby, mri-ruby, mruby, rbx, rubinius, ruby, ruby-environment, ruby-versions, rvm, truffleruby
-
-
 
 ---
 
@@ -1511,8 +1401,6 @@ NOTE: Most of the contents of this repository have been migrated to the new devc
 
 **Topics**：codespaces, containers, dev-containers, devcontainer, devcontainers, docker, github, github-codespaces, remote, remote-development, visual-studio-code, visual-studio-codespaces, vs, vscode
 
-
-
 ---
 
 ### 255. czlonkowski/n8n-skills
@@ -1538,8 +1426,6 @@ Claude Code 的 n8n 技能组可构建完美的 n8n 工作流程
 
 
 **Topics**：ai-agents, n8n, workflow-automation
-
-
 
 ---
 
@@ -1567,8 +1453,6 @@ Uses Git to upload only changed files to FTP servers.
 
 **Topics**：deploy, ftp, git, git-ftp, shell, sync, upload
 
-
-
 ---
 
 ### 257. walidshaari/Kubernetes-Certified-Administrator
@@ -1595,8 +1479,6 @@ Online resources that will help you prepare for taking the CNCF CKA  2020 "Kuber
 
 **Topics**：certification, certification-exam, cka, ckad, cncf, exam, exam-objectives, k8s, kubernetes, kubernetes-certified-administrator, kubernetes-cluster, kubernetes-native
 
-
-
 ---
 
 ### 258. HIT-Alibaba/interview
@@ -1620,9 +1502,6 @@ Online resources that will help you prepare for taking the CNCF CKA  2020 "Kuber
 
 
 **Topics**：interview, interview-preparation
-
-**中文Topics**：面试, 面试准备
-
 
 ---
 
@@ -1650,8 +1529,6 @@ Online resources that will help you prepare for taking the CNCF CKA  2020 "Kuber
 
 **Topics**：-
 
-
-
 ---
 
 ### 260. gliderlabs/docker-alpine
@@ -1677,8 +1554,6 @@ Alpine Linux Docker 镜像。以极简主义取胜！
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1706,8 +1581,6 @@ Directory-based environments.
 
 **Topics**：bash, cd, environment, shell, shell-extension, shell-script, shell-scripts, terminal, zsh
 
-
-
 ---
 
 ### 262. HQarroum/docker-android
@@ -1733,8 +1606,6 @@ Directory-based environments.
 
 
 **Topics**：android, android-emulator, ci-pipeline, docker, docker-android
-
-
 
 ---
 
@@ -1762,8 +1633,6 @@ Rules and Knowledge to work better with agents such as Claude Code or Cursor
 
 **Topics**：agent, claudecode, cursor, llms, rules
 
-
-
 ---
 
 ### 264. npryce/adr-tools
@@ -1789,8 +1658,6 @@ Command-line tools for working with Architecture Decision Records
 
 
 **Topics**：architecture, architecture-decision-records, documentation, markdown
-
-
 
 ---
 
@@ -1818,8 +1685,6 @@ zsh 的下一代插件管理器 — 通过并行安装和延迟加载来管理�
 
 **Topics**：zplug, zsh
 
-
-
 ---
 
 ### 266. clvv/fasd
@@ -1845,8 +1710,6 @@ Command-line productivity booster, offers quick access to files and directories,
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1874,8 +1737,6 @@ WireGuard road warrior installer for Ubuntu, Debian, AlmaLinux, Rocky Linux, Cen
 
 **Topics**：almalinux, bash, centos, debian, fedora, rockylinux, shell, ubuntu, vpn, wireguard
 
-
-
 ---
 
 ### 268. petervanderdoes/gitflow-avh
@@ -1901,8 +1762,6 @@ AVH 版本的 git 扩展为 Vincent Driessen 的分支模型提供高级存储�
 
 
 **Topics**：git, git-flow, shell, workflow
-
-
 
 ---
 
@@ -1930,8 +1789,6 @@ Docker 容器通过 OpenVPN 隧道运行带有 WebUI 的 Transmission torrent �
 
 **Topics**：docker, openvpn, torrent, transmission
 
-
-
 ---
 
 ### 270. ivanhao/pvetools
@@ -1957,8 +1814,6 @@ proxmox ve 工具脚本（debian9+ 可以使用）。包括电子邮件、samba�
 
 
 **Topics**：proxmox, proxmox-ve, samba, zfs
-
-
 
 ---
 
@@ -1986,8 +1841,6 @@ easy-rsa - 基于简单 shell 的 CA 实用程序
 
 **Topics**：-
 
-
-
 ---
 
 ### 272. fscarmen/sing-box
@@ -2014,8 +1867,6 @@ Sing-box全家桶 --- 一键多协议脚本。支持 Reality、Hysteria2 、TUIC
 
 **Topics**：anytls, argo, hysteria2, mihomo, nekobox, reality, shadowrocket, shadowsocks-2022, shadowtls, sing-box, throne, tuic, v2ray, v2rayn, vless, vmess, xray, xtls-reality, xtls-rprx-vision
 
-
-
 ---
 
 ### 273. yonggekkk/warp-yg
@@ -2039,9 +1890,6 @@ warp多功能一键脚本，支持warp-go与wgcf切换，无限生成warp配置�
 
 
 **Topics**：chatgpt, cloudflare, endpoint, netflix, replit, socks5-proxy, vpn, warp, warp-cli, warp-go, wgcf, wireguard, ygkkk
-
-**中文Topics**：聊天室, 云耀, 终点, netflix, 重复, ocks5-代理, vpn, 经, 扭曲-cli, 曲速运行, 工作组, 线卫, ygkkk
-
 
 ---
 
@@ -2069,8 +1917,6 @@ paul 的 Fish、bash、git 等配置文件。好东西。
 
 **Topics**：dotfiles, fish, homebrew, yay
 
-
-
 ---
 
 ### 275. LukeSmithxyz/voidrice
@@ -2096,8 +1942,6 @@ My dotfiles (deployed by LARBS)
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2125,8 +1969,6 @@ Add your HDD, SSD and NVMe drives to your Synology's compatible drive database a
 
 **Topics**：diskstation, dsm, rackstation, synology, synology-disk-station, synology-dsm, synology-nas
 
-
-
 ---
 
 ### 277. GameServerManagers/LinuxGSM
@@ -2152,8 +1994,6 @@ The command-line tool for quick, simple deployment and management of Linux dedic
 
 
 **Topics**：bash, dedicated-game-servers, game, game-server, game-servers, gameserver, gaming, linux, linuxgsm, multiplayer-game-server, server, shell
-
-
 
 ---
 
@@ -2181,8 +2021,6 @@ Bash Infinity 是 Bash 的现代标准库/框架/样板文件
 
 **Topics**：bash, boilerplate, error-handling, framework, functional-programming, logging, oop, shell, standard-library, testing
 
-
-
 ---
 
 ### 279. aws/containers-roadmap
@@ -2208,8 +2046,6 @@ This is the public roadmap for AWS container services (ECS, ECR, Fargate, and EK
 
 
 **Topics**：aws, containers, ecr, ecs, eks, fargate, kubernetes, roadmap
-
-
 
 ---
 
@@ -2237,8 +2073,6 @@ This is the public roadmap for AWS container services (ECS, ECR, Fargate, and EK
 
 **Topics**：access-point, hostapd, wifi, wpa2
 
-
-
 ---
 
 ### 281. lmc999/RegionRestrictionCheck
@@ -2264,8 +2098,6 @@ A bash script to check the status of your IP on various geo-restricted services.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2293,8 +2125,6 @@ Unlock an Android phone (or device) by bruteforcing the lockscreen PIN. Turn you
 
 **Topics**：android, android-security, bruteforce, kali-linux, nethunter, security, security-tools, usb-hid
 
-
-
 ---
 
 ### 283. buildermethods/agent-os
@@ -2321,8 +2151,6 @@ Agent OS 是一个用于注入代码库标准并为规范驱动的开发编写�
 
 **Topics**：-
 
-
-
 ---
 
 ### 284. docker-easyconnect/docker-easyconnect
@@ -2346,9 +2174,6 @@ Agent OS 是一个用于注入代码库标准并为规范驱动的开发编写�
 
 
 **Topics**：docker, docker-container, docker-image, easyconnect, maintainer-wanted, podman, podman-image, sangfor, sslvpn
-
-**中文Topics**：docker, docker容器, docker镜像, 轻松连接, 需要维护者, 被征服的, podman 图像, 歌曲为, sslvpn
-
 
 ---
 
@@ -2376,8 +2201,6 @@ LAZY 脚本将使您的生活更轻松，当然也更快。
 
 **Topics**：antivirus-evasion, bypass-antivirus, bypass-av, eternalblue-doublepulsar-metasploit, kali-linux, kali-scripts, metasploit-framework, payload, payload-generator, penetration-testing, pentest-tool, pentesting, pixie-dust, shell-script, sqlinjection, wifi-password, wifi-testing, wifiphisher, wpa-cracker, wpa2-handshake
 
-
-
 ---
 
 ### 286. SpotX-Official/SpotX-Bash
@@ -2403,8 +2226,6 @@ SpotX Mac and Linux adblocker for the Spotify desktop client, in Bash
 
 
 **Topics**：adblock, adblocker, linux, mac, macos, spotify, spotify-ad-blocker, spotify-ad-free, spotify-adblock, spotify-adblocker, spotify-ads, spotify-linux, spotify-mac, spotify-no-ads, spotify-no-update
-
-
 
 ---
 
@@ -2432,8 +2253,6 @@ Bash 教程
 
 **Topics**：-
 
-
-
 ---
 
 ### 288. JamesTurland/JimsGarage
@@ -2459,8 +2278,6 @@ Homelab Goodies
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2488,8 +2305,6 @@ iFlow cli 是一种全面的命令行智能，它嵌入在您的终端中，分�
 
 **Topics**：-
 
-
-
 ---
 
 ### 290. deanpeters/Product-Manager-Skills
@@ -2515,8 +2330,6 @@ Product Management skills framework built on battle-tested methods for Claude Co
 
 
 **Topics**：ai-agents, ai-product-management, claude-skills, pm-frameworks, product-management
-
-
 
 ---
 
@@ -2544,8 +2357,6 @@ A short tutorial about building Linux based operating systems.
 
 **Topics**：busybox, kernel, tutorial
 
-
-
 ---
 
 ### 292. Varying-Vagrant-Vagrants/VVV
@@ -2571,8 +2382,6 @@ An open source Vagrant configuration for developing with WordPress
 
 
 **Topics**：vagrant, varying-vagrant-vagrants, vvv, wordpress
-
-
 
 ---
 
@@ -2600,8 +2409,6 @@ Enterprise-Grade OSS PostgreSQL Distribution with HA, PITR, IaC, Monitor, 12 ker
 
 **Topics**：graphics, infra, postgres, service, toolbox, yours
 
-
-
 ---
 
 ### 294. EliasKotlyar/Xiaomi-Dafang-Hacks
@@ -2625,8 +2432,6 @@ Enterprise-Grade OSS PostgreSQL Distribution with HA, PITR, IaC, Monitor, 12 ker
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2654,8 +2459,6 @@ Chris Titus Tech 的 Linux 工具箱 - Linutil 是一个与发行版无关的工
 
 **Topics**：linux
 
-
-
 ---
 
 ### 296. spotify/docker-gc
@@ -2681,8 +2484,6 @@ INACTIVE：容器和镜像的 Docker 垃圾回收
 
 
 **Topics**：docker, garbage-collection, shell
-
-
 
 ---
 
@@ -2710,8 +2511,6 @@ Hestia Control Panel | A lightweight and powerful control panel for the modern w
 
 **Topics**：apache2, control-panel, control-panels, dns-server, dovecot, exim, linux-server, mail-server, nginx, php, web-panel, web-server
 
-
-
 ---
 
 ### 298. tfutils/tfenv
@@ -2737,8 +2536,6 @@ Terraform 版本管理器
 
 
 **Topics**：bash, terraform
-
-
 
 ---
 
@@ -2766,8 +2563,6 @@ An open-source Android app to let you browse YouTube and other services freely.
 
 **Topics**：android, mediaplayer, newpipe, sponsorblock, youtube
 
-
-
 ---
 
 ### 300. holoiso-eol/holoiso
@@ -2793,8 +2588,6 @@ SteamOS 3 (Holo) archiso 配置
 
 
 **Topics**：-
-
-
 
 ---
 

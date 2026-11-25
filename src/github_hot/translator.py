@@ -5,15 +5,13 @@
 - googletrans: googletrans.Translator（备选，速度更快）
 
 使用 deep_translator (Google Translate 免费接口) 或 googletrans 进行批量翻译。
-- 项目描述：auto → zh-CN
-- Topics：保留技术专有名词（python、api、react 等不翻译），只翻译普通词
+- 项目描述：auto → zh-CN，译文再按 TERM_FIXES 修正专有名词误译
+- Topics：是 GitHub 的标识符，保留英文原文，不做翻译
 - 已经是中文的内容：直接保留
 - 空内容：跳过
 """
 
-import json
 import re
-import time
 from abc import ABC, abstractmethod
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from typing import List, Dict, Any, Optional
@@ -22,39 +20,29 @@ import requests
 from tqdm import tqdm
 
 
-# 技术专有名词白名单（不翻译）
-TECH_KEYWORDS = {
-    "python", "javascript", "typescript", "java", "go", "rust", "c++", "c#", "c",
-    "ruby", "php", "swift", "kotlin", "scala", "r", "matlab", "dart", "lua",
-    "html", "css", "sql", "bash", "shell", "powershell",
-    "react", "vue", "angular", "svelte", "nextjs", "nuxt",
-    "node", "nodejs", "deno", "bun",
-    "docker", "kubernetes", "k8s", "helm",
-    "aws", "gcp", "azure", "alicloud",
-    "git", "github", "gitlab", "bitbucket",
-    "linux", "ubuntu", "debian", "centos", "macos", "windows",
-    "nginx", "apache", "redis", "mysql", "postgresql", "mongodb", "elasticsearch",
-    "tensorflow", "pytorch", "keras", "scikit-learn", "pandas", "numpy",
-    "api", "rest", "graphql", "grpc", "websocket", "http", "https",
-    "json", "xml", "yaml", "toml", "csv", "protobuf",
-    "cli", "gui", "sdk", "ide", "ci/cd", "devops", "saas", "paas", "iaas",
-    "ai", "ml", "llm", "nlp", "cv", "ocr", "rag",
-    "blockchain", "web3", "nft", "defi", "dao",
-    "gpu", "cpu", "tpu", "cuda", "opencl",
-    "wasm", "webassembly", "pwa", "spa", "ssr",
-    "oauth", "jwt", "sso", "ldap", "saml",
-    "crud", "mvc", "mvvm", "orm", "db", "sql", "nosql",
-    "ui", "ux", "css", "sass", "less", "tailwind",
-    "webpack", "vite", "rollup", "parcel", "esbuild",
-    "jest", "mocha", "pytest", "unittest", "cypress", "playwright",
-    "github-actions", "jenkins", "travis", "circleci",
-    "prometheus", "grafana", "elk", "loki", "jaeger",
-    "kafka", "rabbitmq", "nats", "mqtt",
-    "openai", "anthropic", "claude", "gpt", "gemini", "llama", "mistral",
-    "huggingface", "hf", "hugging-face",
-    "mcp", "copilot", "codex", "cursor",
-    "open-source", "oss", "foss",
-}
+# 机翻常见的专有名词误译 → 正确写法
+# 按顺序替换，长词必须排在短词之前，否则会被短词提前命中
+TERM_FIXES = [
+    ("克劳德·代码", "Claude Code"),
+    ("克劳德代码", "Claude Code"),
+    ("克劳德密码", "Claude Code"),
+    ("克劳德技能", "Claude skill"),
+    ("克劳德", "Claude"),
+    ("美人鱼-替代品", "Mermaid 替代方案"),
+    ("美人鱼的污迹", "Mermaid 风格"),
+    ("美人鱼", "Mermaid"),
+    ("编码剂线束", "coding agent harness"),
+    ("编码代理线束", "coding agent harness"),
+    ("编码剂", "coding agent"),
+    ("座席技能", "agent skill"),
+    ("代理技能", "agent skill"),
+    ("座席", "agent"),
+    ("浏览器线束", "浏览器 harness"),
+    ("代理线束", "agent harness"),
+    ("线束工程", "harness 工程"),
+    ("线束构建器", "harness 构建器"),
+    ("开源线束", "开源 harness"),
+]
 
 
 class TranslatorBackend(ABC):
@@ -185,10 +173,19 @@ class MultiBackendTranslator:
             try:
                 result = backend.translate(text)
                 if result and result.strip() and result.strip().lower() != text.strip().lower():
-                    return result
+                    return self.apply_term_fixes(result)
             except Exception:
                 continue
         return None
+
+    @staticmethod
+    def apply_term_fixes(text: str) -> str:
+        """按 TERM_FIXES 修正机翻产生的专有名词误译"""
+        if not text:
+            return text
+        for wrong, right in TERM_FIXES:
+            text = text.replace(wrong, right)
+        return text
 
     @staticmethod
     def _is_chinese(text: str) -> bool:
@@ -198,61 +195,9 @@ class MultiBackendTranslator:
         chinese_chars = len(re.findall(r"[\u4e00-\u9fff]", text))
         return chinese_chars / max(len(text), 1) > 0.3
 
-    @staticmethod
-    def _translate_topics(topics: List[str], translator: "MultiBackendTranslator") -> str:
-        """翻译 Topics，保留技术专有名词
-
-        优化：将多个 topics 批量拼接成一句话一次性翻译，减少 API 调用次数。
-        """
-        if not topics:
-            return ""
-
-        # 先过滤出需要翻译的 topics（非白名单、非中文）
-        to_translate = []
-        to_translate_indices = []
-        results = [None] * len(topics)
-
-        for i, topic in enumerate(topics):
-            topic_lower = topic.lower().replace("-", "")
-            if topic_lower in TECH_KEYWORDS or MultiBackendTranslator._is_chinese(topic):
-                results[i] = topic
-            else:
-                to_translate.append(topic)
-                to_translate_indices.append(i)
-
-        if not to_translate:
-            return ", ".join(results)
-
-        # 批量翻译：用 " | " 分隔，一次性翻译后拆分
-        batch_text = " | ".join(to_translate)
-        translated_batch = translator.translate(batch_text)
-
-        if translated_batch:
-            # 按 "|" 拆分，去除多余空格
-            parts = [p.strip() for p in translated_batch.split("|")]
-            # 如果拆分数量和输入一致，一一对应
-            if len(parts) == len(to_translate):
-                for idx, part in zip(to_translate_indices, parts):
-                    original = topics[idx].lower().replace("-", "")
-                    if part and part.lower() != original:
-                        results[idx] = part
-                    else:
-                        results[idx] = topics[idx]
-            else:
-                # 拆分不一致，逐个回退翻译
-                for idx, original_topic in zip(to_translate_indices, to_translate):
-                    t = translator.translate(original_topic)
-                    results[idx] = t if t and t.lower() != original_topic.lower() else original_topic
-        else:
-            # 批量翻译失败，回退到保留原文
-            for idx in to_translate_indices:
-                results[idx] = topics[idx]
-
-        return ", ".join(results)
-
     def translate_project(self, project: Dict[str, Any]) -> Dict[str, str]:
-        """翻译单个项目，返回 {description_zh, topics_zh}"""
-        result = {"description_zh": "", "topics_zh": ""}
+        """翻译单个项目的描述，返回 {description_zh}"""
+        result = {"description_zh": ""}
 
         desc = (project.get("description") or "").strip()
         if desc:
@@ -261,16 +206,6 @@ class MultiBackendTranslator:
             else:
                 translated = self.translate(desc)
                 result["description_zh"] = translated or desc
-
-        topics = project.get("topics", [])
-        if isinstance(topics, str):
-            try:
-                import json
-                topics = json.loads(topics)
-            except Exception:
-                topics = []
-        if topics:
-            result["topics_zh"] = self._translate_topics(topics, self)
 
         return result
 
@@ -298,7 +233,6 @@ class MultiBackendTranslator:
                     results.append({
                         "id": project["id"],
                         "description_zh": "",
-                        "topics_zh": "",
                     })
 
         return results

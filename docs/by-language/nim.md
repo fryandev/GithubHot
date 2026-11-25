@@ -1,7 +1,7 @@
 # 💻 Nim 热门项目
 
 > 使用 Nim 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **3** 个项目
 
@@ -33,8 +33,6 @@ Nim 是一种静态类型编译系统编程语言。它结合了 Python、Ada �
 
 **Topics**：compiler, efficient, hacktoberfest, language, macros, metaprogramming, nim, procedural
 
-
-
 ---
 
 ### 2. zedeus/nitter
@@ -61,8 +59,6 @@ Alternative Twitter front-end
 
 **Topics**：nim, privacy, self-hosted, twitter, x
 
-
-
 ---
 
 ### 3. WyattBlue/auto-editor
@@ -88,8 +84,6 @@ Effort free video editing!
 
 
 **Topics**：audio, audio-editing, audio-processing, automatic, nim, video, video-editing, video-processing
-
-
 
 ---
 

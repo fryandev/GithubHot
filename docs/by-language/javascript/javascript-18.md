@@ -1,7 +1,7 @@
 # 💻 JavaScript 热门项目 - 第 18 页
 
 > 使用 JavaScript 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1823** 个项目
 （第 18/19 页）
@@ -33,8 +33,6 @@ Gnome Shell 的底座。此扩展将仪表板移出概览，将其转换为扩�
 
 **Topics**：dock, gnome, linux
 
-
-
 ---
 
 ### 1702. react-syntax-highlighter/react-syntax-highlighter
@@ -60,8 +58,6 @@ syntax highlighting component for react with prismjs or highlightjs ast using in
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ syntax highlighting component for react with prismjs or highlightjs ast using in
 
 **Topics**：animation, ant-motion, javascript, motion, motion-design, react, react-animate, react-components, react-motion
 
-
-
 ---
 
 ### 1704. ClearURLs/Addon
@@ -116,8 +110,6 @@ ClearURLs 是一个基于新 WebExtensions 技术的附加组件，会自动从 
 
 
 **Topics**：addon, addons-mozilla-org, anti-tracking, chrome, firefox, privacy, security, tracking-protection, webextensions
-
-
 
 ---
 
@@ -145,8 +137,6 @@ A workflow for building Backbone applications.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1706. preactjs/wmr
@@ -172,8 +162,6 @@ A workflow for building Backbone applications.
 
 
 **Topics**：build-tool, esmodules, preact, rollup
-
-
 
 ---
 
@@ -201,8 +189,6 @@ A workflow for building Backbone applications.
 
 **Topics**：chatgpt, codereview, probot
 
-
-
 ---
 
 ### 1708. dqzboy/Docker-Proxy
@@ -228,8 +214,6 @@ A workflow for building Backbone applications.
 
 
 **Topics**：docker-proxy, docker-registry, gcr-registry
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Lightweight CSS framework
 
 **Topics**：css-framework, google-material, javascript, lightweight-css-framework, material, meteor, mui, nodejs
 
-
-
 ---
 
 ### 1710. garbles/why-did-you-update
@@ -284,8 +266,6 @@ Lightweight CSS framework
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -313,8 +293,6 @@ Visual/CSS regression testing with PhantomJS
 
 **Topics**：-
 
-
-
 ---
 
 ### 1712. xixu-me/awesome-persona-distill-skills
@@ -340,8 +318,6 @@ Curated list of Agent Skills centered on people, relationships, commemorative sc
 
 
 **Topics**：agent-skills, awesome, awesome-list, persona-distill
-
-
 
 ---
 
@@ -369,8 +345,6 @@ Twitter API Client for node (REST & Streaming API)
 
 **Topics**：-
 
-
-
 ---
 
 ### 1714. GargantuaX/gemini-watermark-remover
@@ -396,8 +370,6 @@ A high-performance, 100% client-side tool for removing Gemini AI watermarks. Bui
 
 
 **Topics**：chrome-extension, gemini, gemini-watermark-remover, skills, userscript, watermark-remover
-
-
 
 ---
 
@@ -425,8 +397,6 @@ Component library for making games with React  & React Native
 
 **Topics**：component-tree, game, matter, physics-bodies, physics-engine, react, reactjs, sprite-animation, spritesheet, tilemap
 
-
-
 ---
 
 ### 1716. genesislab-io/beatai
@@ -450,9 +420,6 @@ Component library for making games with React  & React Native
 
 
 **Topics**：ai, ai-learning, engineering, llm, neural-network, transformer
-
-**中文Topics**：ai, 人工智能学习, 工程, llm, 神经网络, 变压器
-
 
 ---
 
@@ -480,8 +447,6 @@ Axios API，作为 800 字节的 Fetch 包装器。
 
 **Topics**：-
 
-
-
 ---
 
 ### 1718. facebookarchive/fixed-data-table
@@ -507,8 +472,6 @@ A React table component designed to allow presenting thousands of rows of data.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -536,8 +499,6 @@ JavaScript 中的野牛。
 
 **Topics**：-
 
-
-
 ---
 
 ### 1720. fisshy/react-scroll
@@ -563,8 +524,6 @@ React scroll component
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -592,8 +551,6 @@ Rich content editing entirely re-imagined for the web
 
 **Topics**：-
 
-
-
 ---
 
 ### 1722. lazy-luo/smarGate
@@ -617,9 +574,6 @@ Rich content editing entirely re-imagined for the web
 
 
 **Topics**：android, free, ipv6, nat, p2p, proxy, tools
-
-**中文Topics**：安卓, 自由的, ipv6, 纳特, 点对点, 代理人, 工具
-
 
 ---
 
@@ -647,8 +601,6 @@ how to build modular applications with browserify
 
 **Topics**：-
 
-
-
 ---
 
 ### 1724. MaggieAppleton/digital-gardeners
@@ -674,9 +626,6 @@ Resources, links, projects, and ideas for gardeners tending their digital notes 
 
 
 **Topics**：digital-garden, digital-gardening, second-brain, wiki, zettelkasten
-
-**中文Topics**：数字花园, 数字园艺, second-brain, 维基百科, 笔记盒
-
 
 ---
 
@@ -704,8 +653,6 @@ JavaScript 源代码可视化、静态分析和复杂性工具
 
 **Topics**：-
 
-
-
 ---
 
 ### 1726. cyrus-and/chrome-remote-interface
@@ -731,8 +678,6 @@ Node.js 的 Chrome 调试协议接口
 
 
 **Topics**：browser, chrome-debugging-protocol, firefox, google-chrome, headless, javascript, microsoft-edge, mobile-safari, nodejs, opera
-
-
 
 ---
 
@@ -760,8 +705,6 @@ A light-weight torrent media center at one place.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1728. varunshenoy/GraphGPT
@@ -787,8 +730,6 @@ Extrapolating knowledge graphs from unstructured text using GPT-3 🕵️‍♂�
 
 
 **Topics**：gpt-3, knowledge-graph
-
-
 
 ---
 
@@ -816,8 +757,6 @@ A script allowing you to download images and videos from Telegram web even if th
 
 **Topics**：greasyfork, greasymonkey, greasymonkey-userscript, javascript, telegram, userscript
 
-
-
 ---
 
 ### 1730. syhyz1990/baiduyun
@@ -841,9 +780,6 @@ A script allowing you to download images and videos from Telegram web even if th
 
 
 **Topics**：baidu, chrome, idm, linux, motrix, rpc, tamper, tampermonkey, userscript, wangpan, xdown
-
-**中文Topics**：百度, 铬合金, idm, linux, 莫特里克斯, 远程过程调用, tamper, 篡改猴, 用户脚本, wangpan, 向下
-
 
 ---
 
@@ -871,8 +807,6 @@ Node.js 框架
 
 **Topics**：framework, javascript, node, quality, web, websocket
 
-
-
 ---
 
 ### 1732. jimmywarting/StreamSaver.js
@@ -899,8 +833,6 @@ StreamSaver直接异步将流写入文件系统
 
 **Topics**：filesaver, html5, ram, service-worker, stream
 
-
-
 ---
 
 ### 1733. Tencent/westore
@@ -924,9 +856,6 @@ StreamSaver直接异步将流写入文件系统
 
 
 **Topics**：diff, json-diff, miniprogram, model, mp, mvc, mvp, mvvm, setdata, setstate, state, state-management, store, update, weapp, web, westore
-
-**中文Topics**：差异, json 差异, 小程序, 模型, 议员, mvc, 最有价值球员, mvvm, 设定日期, 设置状态, 状态, 状态管理, 店铺, 更新, 应用程序, 网络, 韦斯托雷
-
 
 ---
 
@@ -954,8 +883,6 @@ frontend package manager and build tool for modular web applications
 
 **Topics**：-
 
-
-
 ---
 
 ### 1735. andrewplummer/Sugar
@@ -981,8 +908,6 @@ A Javascript library for working with native objects.
 
 
 **Topics**：javascript, native-objects, polyfill, sugar, utility-library
-
-
 
 ---
 
@@ -1010,8 +935,6 @@ React props 和类似对象的运行时类型检查
 
 **Topics**：-
 
-
-
 ---
 
 ### 1737. camwiegert/in-view
@@ -1037,8 +960,6 @@ Get notified when a DOM element enters or exits the viewport. :eyes:
 
 
 **Topics**：javascript, utility, viewport
-
-
 
 ---
 
@@ -1066,8 +987,6 @@ A tiny JavaScript library for making contenteditable beautiful (Like Medium's ed
 
 **Topics**：-
 
-
-
 ---
 
 ### 1739. callmecavs/bricks.js
@@ -1093,8 +1012,6 @@ A blazing fast masonry layout generator for fixed width elements.
 
 
 **Topics**：masonry
-
-
 
 ---
 
@@ -1122,8 +1039,6 @@ Flexbox 的 JavaScript 填充
 
 **Topics**：-
 
-
-
 ---
 
 ### 1741. redux-utilities/flux-standard-action
@@ -1149,8 +1064,6 @@ Flux 动作对象的人性化标准。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1178,8 +1091,6 @@ webpack 的离线插件（ServiceWorker、AppCache）（https://webpack.js.org/�
 
 **Topics**：appcache, application-cache, caching, javascript, offline, offline-first, plugin, progressive-web-app, pwa, service-worker, service-workers, serviceworker, storage, webpack, webpack-plugin
 
-
-
 ---
 
 ### 1743. pixlcore/xyops
@@ -1205,8 +1116,6 @@ A complete workflow automation and server monitoring system.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1234,8 +1143,6 @@ CSS 元素查询又名容器查询。有效 CSS 中的高速元素维度/媒体�
 
 **Topics**：css, element-query, media-query, responsive
 
-
-
 ---
 
 ### 1745. faye/faye
@@ -1261,8 +1168,6 @@ Simple pub/sub messaging for the web
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1290,8 +1195,6 @@ AmplitudeJS：开源 HTML5 Web 音频库。按照您想要的方式设计您的�
 
 **Topics**：css, html, html5, html5-audio, javascript, mit-license, web-audio, web-audio-library
 
-
-
 ---
 
 ### 1747. node-ffi/node-ffi
@@ -1317,8 +1220,6 @@ Node.js 外部函数接口
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1346,8 +1247,6 @@ A command-line tool to turn web pages into readable PDF, EPUB, HTML, or Markdown
 
 **Topics**：cli, epub, html, markdown, pdf, puppeteer, readability
 
-
-
 ---
 
 ### 1749. simonwep/pickr
@@ -1373,8 +1272,6 @@ A command-line tool to turn web pages into readable PDF, EPUB, HTML, or Markdown
 
 
 **Topics**：color, color-palette, color-picker, color-picker-library, color-picker-popup, colorpicker, js, js-library, material-design, picker, pickr, swatches, ux-design, ux-ui, widget
-
-
 
 ---
 
@@ -1402,8 +1299,6 @@ Gnome Shell 的图标任务栏。此扩展将破折号移至 gnome 主面板中�
 
 **Topics**：-
 
-
-
 ---
 
 ### 1751. swapagarwal/swag-for-dev
@@ -1429,8 +1324,6 @@ Gnome Shell 的图标任务栏。此扩展将破折号移至 gnome 主面板中�
 
 
 **Topics**：awesome, awesome-list, hacktoberfest, stickers, swag
-
-
 
 ---
 
@@ -1458,8 +1351,6 @@ JavaScript 深度学习和强化学习库。
 
 **Topics**：deep-learning, javascript, machine-learning, neural-network, reinforcement-learning, self-driving-car
 
-
-
 ---
 
 ### 1753. pa11y/pa11y
@@ -1485,8 +1376,6 @@ Pa11y 是您的自动化可访问性测试伙伴
 
 
 **Topics**：a11y, accessibility, accessibility-testing, automated-testing, axe, html-codesniffer, javascript, pa11y, testing
-
-
 
 ---
 
@@ -1514,8 +1403,6 @@ Sweeten your JavaScript.
 
 **Topics**：javascript, macros, parser
 
-
-
 ---
 
 ### 1755. oframe/ogl
@@ -1541,8 +1428,6 @@ Minimal WebGL Library
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1570,8 +1455,6 @@ stage-0 JavaScript 装饰器库（又名 ES2016/ES7 装饰器，但不准确）�
 
 **Topics**：-
 
-
-
 ---
 
 ### 1757. primus/primus
@@ -1597,8 +1480,6 @@ stage-0 JavaScript 装饰器库（又名 ES2016/ES7 装饰器，但不准确）�
 
 
 **Topics**：browserchannel, framework, http, javascript, node, nodejs, polling, real-time, sockjs, websocket
-
-
 
 ---
 
@@ -1626,8 +1507,6 @@ OpenLens 二进制构建存储库
 
 **Topics**：-
 
-
-
 ---
 
 ### 1759. CanadaHonk/porffor
@@ -1653,8 +1532,6 @@ An ahead-of-time JavaScript compiler
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1682,8 +1559,6 @@ Detect the file type of a file, stream, or data
 
 **Topics**：buffer, detect, file, file-types, javascript, magic, magic-numbers, nodejs, uint8array
 
-
-
 ---
 
 ### 1761. developit/greenlet
@@ -1709,8 +1584,6 @@ Detect the file type of a file, stream, or data
 
 
 **Topics**：thread, web-worker, webworker, worker, workerize
-
-
 
 ---
 
@@ -1738,8 +1611,6 @@ Graphviz in your browser
 
 **Topics**：dot, emscripten, graphviz, javascript
 
-
-
 ---
 
 ### 1763. reactjs/react-codemod
@@ -1765,8 +1636,6 @@ React codemod 脚本
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1794,8 +1663,6 @@ React codemod 脚本
 
 **Topics**：compiler, javascript, webassembly
 
-
-
 ---
 
 ### 1765. francisrstokes/super-expressive
@@ -1821,8 +1688,6 @@ React codemod 脚本
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1850,8 +1715,6 @@ Run Google Lighthouse on your entire site.
 
 **Topics**：google-lighthouse, puppeteer, site-audit
 
-
-
 ---
 
 ### 1767. amperser/proselint
@@ -1877,8 +1740,6 @@ A linter for prose.
 
 
 **Topics**：advice, knowledge, language, linter, prose, style, writer
-
-
 
 ---
 
@@ -1906,8 +1767,6 @@ IDE and toolkit for building scalable web applications with React, Redux and Rea
 
 **Topics**：react, react-router, redux, rekit
 
-
-
 ---
 
 ### 1769. timuric/Content-generator-sketch-plugin
@@ -1933,8 +1792,6 @@ Sketch 应用程序插件，用于生成虚拟数据，例如头像、姓名、�
 
 
 **Topics**：avatars, design-assets, dummy-data, javascript, sketch-plugin
-
-
 
 ---
 
@@ -1962,8 +1819,6 @@ Sketch 应用程序插件，用于生成虚拟数据，例如头像、姓名、�
 
 **Topics**：-
 
-
-
 ---
 
 ### 1771. keithwhor/nodal
@@ -1989,8 +1844,6 @@ API Services Made Easy With Node.js
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2018,8 +1871,6 @@ Beyond the basics of Node.js testing. Including a super-comprehensive best pract
 
 **Topics**：backend, best-practices, component-testing, database, express, fastify, integration-testing, javascript, jest, message-queue, microservices, mocha, nestjs, nodejs, rest, testing
 
-
-
 ---
 
 ### 1773. limbopro/Adblock4limbo
@@ -2043,9 +1894,6 @@ Beyond the basics of Node.js testing. Including a super-comprehensive best pract
 
 
 **Topics**：adblock, adblocker, adguard, ios, javascript, limbopro, loon, nobyda, pornhub, quantumult, quantumultx, shadowrocket, stash, surge, surge4, tampermonkey, userscripts
-
-**中文Topics**：adblock, 广告拦截器, 广告卫士, ios, javascript, 林波普罗, 潜鸟, 注意, 色情中心, 多少, 一样多, 影子火箭, 藏, 涌, 浪涌4, 篡改猴, 用户脚本
-
 
 ---
 
@@ -2073,8 +1921,6 @@ Beyond the basics of Node.js testing. Including a super-comprehensive best pract
 
 **Topics**：-
 
-
-
 ---
 
 ### 1775. unconed/TermKit
@@ -2100,8 +1946,6 @@ Experimental Terminal platform built on WebKit + node.js. Currently only for Mac
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2129,8 +1973,6 @@ A react renderer for blessed.
 
 **Topics**：blessed, cli, react, renderer
 
-
-
 ---
 
 ### 1777. manuelbieh/geolib
@@ -2156,8 +1998,6 @@ Zero dependency library to provide some basic geo functions
 
 
 **Topics**：distance, geography, geojson, geolib, hacktoberfest, latlng, sexagesimal, wgs84
-
-
 
 ---
 
@@ -2185,8 +2025,6 @@ Zero dependency library to provide some basic geo functions
 
 **Topics**：capture-traffic, chrome-devtools, electron, mitm, proxy
 
-
-
 ---
 
 ### 1779. nolanlawson/fuite
@@ -2212,8 +2050,6 @@ A tool for finding memory leaks in web apps
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2241,8 +2077,6 @@ Scripts for agents, shared between my repositories.
 
 **Topics**：ai-agents
 
-
-
 ---
 
 ### 1781. siddharthkp/bundlesize
@@ -2268,8 +2102,6 @@ Keep your bundle size in check
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2297,8 +2129,6 @@ The open source server management software for SSH, VNC & RDP
 
 **Topics**：-
 
-
-
 ---
 
 ### 1783. hugomd/parrot.live
@@ -2324,8 +2154,6 @@ The open source server management software for SSH, VNC & RDP
 
 
 **Topics**：curl, parrot, party, terminal
-
-
 
 ---
 
@@ -2353,8 +2181,6 @@ Webfont loading. Simple, small, and efficient.
 
 **Topics**：font-loading, fontfaceobserver, web-fonts, webfonts
 
-
-
 ---
 
 ### 1785. babel/minify
@@ -2380,8 +2206,6 @@ Webfont loading. Simple, small, and efficient.
 
 
 **Topics**：babel, babel-minify, babel-preset, minify
-
-
 
 ---
 
@@ -2409,8 +2233,6 @@ Use your Laravel routes in JavaScript.
 
 **Topics**：javascript, laravel, routes, ziggy
 
-
-
 ---
 
 ### 1787. peterramsing/lost
@@ -2436,8 +2258,6 @@ LostGrid 是一个用 PostCSS 构建的强大网格系统，可与任何预处�
 
 
 **Topics**：css, grid, javascript, postcss
-
-
 
 ---
 
@@ -2465,8 +2285,6 @@ Smarter YAML front matter parser, used by metalsmith, Gatsby, Netlify, Assemble,
 
 **Topics**：assemble, config, data, front-matter, front-matter-parsers, frontmatter, gatsby, javascript, jonschlinkert, mapbox, markdown, matter, metalsmith, netlify, node, nodejs, parse, phenomic, yaml
 
-
-
 ---
 
 ### 1789. adaltas/node-csv
@@ -2492,8 +2310,6 @@ Full featured CSV parser with simple api and tested against large datasets.
 
 
 **Topics**：csv, nodejs, parser, streaming
-
-
 
 ---
 
@@ -2521,8 +2337,6 @@ An easy way to animate SVG elements.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1791. wooorm/franc
@@ -2548,8 +2362,6 @@ Natural language detection
 
 
 **Topics**：classification, classify, detect, detection, javascript, language, language-detection, natural, natural-language, nlp
-
-
 
 ---
 
@@ -2577,8 +2389,6 @@ Natural language detection
 
 **Topics**：babel, build, es6, javascript, node, webpack
 
-
-
 ---
 
 ### 1793. akxcv/vuera
@@ -2605,8 +2415,6 @@ Natural language detection
 
 **Topics**：babel-plugin, interop, migrate, react, seamless-integration, vue, vue-plugin
 
-
-
 ---
 
 ### 1794. jgraph/drawio-mcp
@@ -2630,8 +2438,6 @@ Natural language detection
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2659,8 +2465,6 @@ A flexible and beautiful UI framework for React.js
 
 **Topics**：-
 
-
-
 ---
 
 ### 1796. mikeal/r2
@@ -2686,8 +2490,6 @@ HTTP 客户端。精神接班人的要求。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2715,8 +2517,6 @@ Typora 插件。功能增强工具| Typora 插件，功能增强工具
 
 **Topics**：electron, hijacking, markdown, nodejs, plugin, scripts, typora, typora-extension, typora-plugin
 
-
-
 ---
 
 ### 1798. Clooos/Bubble-Card
@@ -2742,8 +2542,6 @@ Bubble Card 是家庭助理的简约卡片系列，具有漂亮的弹出式触�
 
 
 **Topics**：button, card, cards, custom-card, custom-cards, dashboard, frontend, hacktoberfest, hacs, home-assistant, home-assistant-custom, homeassistant, lovelace, lovelace-custom-card, media-player, minimalist, mobile-first, pop-up, popup, slider
-
-
 
 ---
 
@@ -2771,8 +2569,6 @@ Bubble Card 是家庭助理的简约卡片系列，具有漂亮的弹出式触�
 
 **Topics**：data-binding, dom, dom-manipulation, grab-n-go, lightweight, lightweight-framework, lightweight-javascript-library, minimalist, no-dependencies, no-setup, reactive, reactive-ui, ui-framework, ultra-light, ultra-thin, vanilla-dom-manipulation, vanilla-javascript, vanilla-js, vannilajs
 
-
-
 ---
 
 ### 1800. SparkPost/heml
@@ -2798,8 +2594,6 @@ HEML 是一种用于构建响应式电子邮件的开源标记语言。
 
 
 **Topics**：email, framework, markup-language, responsive-email, sparkpost, team-fe
-
-
 
 ---
 

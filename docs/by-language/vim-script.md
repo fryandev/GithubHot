@@ -1,7 +1,7 @@
 # 💻 Vim script 热门项目
 
 > 使用 Vim script 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **6** 个项目
 
@@ -33,8 +33,6 @@ precision color scheme for multiple applications (terminal, vim, etc.) with both
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. mhinz/vim-galore
@@ -60,8 +58,6 @@ precision color scheme for multiple applications (terminal, vim, etc.) with both
 
 
 **Topics**：awesome, awesome-list, guide, help, learn, neovim, tips, tricks, vim, vim-scripts, viml
-
-
 
 ---
 
@@ -89,8 +85,6 @@ vim 的语法检查技巧
 
 **Topics**：lint, lint-checking, linters, syntax-checker, syntax-checking, vim-plugin
 
-
-
 ---
 
 ### 4. carlhuda/janus
@@ -116,8 +110,6 @@ Vim 发行版
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Vim 的真正 Sublime Text 样式多选
 
 **Topics**：-
 
-
-
 ---
 
 ### 6. easymotion/vim-easymotion
@@ -172,8 +162,6 @@ Vim 动作速度很快！
 
 
 **Topics**：vim, vim-easymotion, vim-plugin
-
-
 
 ---
 

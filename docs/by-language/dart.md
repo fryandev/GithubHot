@@ -1,7 +1,7 @@
 # 💻 Dart 热门项目
 
 > 使用 Dart 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **81** 个项目
 
@@ -33,9 +33,6 @@ Flutter 让你能够轻松快速地构建适用于移动设备及其他平台的
 
 **Topics**：android, app-framework, cross-platform, dart, dart-platform, desktop, flutter, flutter-package, fuchsia, ios, linux-desktop, macos, material-design, mobile, mobile-development, skia, web, web-framework, windows
 
-**中文Topics**：android, 应用框架, 跨平台, dart, dart平台, 桌面, flutter, flutter包, fuchsia, ios, linux桌面, macos, material-design, 移动, 移动开发, skia, web, web框架, windows
-
-
 ---
 
 ### 2. localsend/localsend
@@ -61,9 +58,6 @@ An open-source cross-platform alternative to AirDrop
 
 
 **Topics**：dart, file-sharing, flutter, flutter-apps
-
-**中文Topics**：dart, file-sharing, flutter, flutter-apps
-
 
 ---
 
@@ -91,9 +85,6 @@ Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborat
 
 **Topics**：blog, confluence-alternative, content-management, content-services, documentation, flutter, note-taking, notion-alternative, project-management, task-management, team-collaboration, wiki
 
-**中文Topics**：博客, confluence-alternative, 内容管理, content-services, 文档, flutter, 笔记, notion-alternative, 项目管理, 任务管理, 团队协作, wiki
-
-
 ---
 
 ### 4. Solido/awesome-flutter
@@ -119,9 +110,6 @@ An awesome list that curates the best Flutter libraries, tools, tutorials, artic
 
 
 **Topics**：android, awesome, awesome-list, collections, cross-platform, dartlang, flutter, flutter-apps, flutter-examples, flutter-plugin, flutter-plugins, ios, material-design, mobile, mobile-app, mobile-development, reactive-programming, resources
-
-**中文Topics**：android, awesome, awesome清单, 合集, 跨平台, dartlang, flutter, flutter应用, flutter示例, flutter插件, flutter插件集, ios, material-design, 移动端, 移动应用, 移动开发, 响应式编程, 资源
-
 
 ---
 
@@ -149,9 +137,6 @@ An awesome list that curates the best Flutter libraries, tools, tutorials, artic
 
 **Topics**：android, android-client, android-music-player, desktop-client, fdroid, flutter, flutter-desktop, linux, macos, music, music-player, windows, youtube
 
-**中文Topics**：android, android客户端, android音乐播放器, 桌面客户端, fdroid, flutter, flutter桌面, linux, macos, 音乐, 音乐播放器, windows, youtube
-
-
 ---
 
 ### 6. chen08209/FlClash
@@ -177,9 +162,6 @@ A multi-platform proxy client based on ClashMeta,simple and easy to use, open-so
 
 
 **Topics**：clash, clash-meta, flutter, hysteria, multi-platform, proxy, v2ray, vless, vpn
-
-**中文Topics**：clash, clash-meta, flutter, hysteria, 多平台, 代理, v2ray, vless, vpn
-
 
 ---
 
@@ -207,8 +189,6 @@ Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Re
 
 **Topics**：clash, clashmeta, ech, hysteria, hysteria2, proxy, reality, shadowsocks, shadowtls, sing-box, singbox, ssh, tuic, v2ray, vless, vmess, wireguard, xray
 
-
-
 ---
 
 ### 8. flutter/plugins
@@ -234,8 +214,6 @@ Flutter 团队维护的 Flutter 插件
 
 
 **Topics**：android, dart, flutter, flutter-plugin, ios, plugin
-
-
 
 ---
 
@@ -263,8 +241,6 @@ Open-source VPN for speed, privacy, and censorship circumvention. Free to downlo
 
 **Topics**：accelerator, censorship, circumvention, gfw, lantern, router, vpn
 
-
-
 ---
 
 ### 10. flutter/samples
@@ -290,8 +266,6 @@ Flutter 示例和演示的集合
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -319,9 +293,6 @@ Flutter 示例和演示的集合
 
 **Topics**：2fa, android, authy, e2ee, encryption, end-to-end-encryption, flutter, golang, google-photos, google-photos-alternative, ios, opensource, photos, privacy, privacy-tools, typescript, zero-knowledge
 
-**中文Topics**：["2fa", "android", "authy", "e2ee", "encryption", "end-to-end-encryption", "flutter", "golang", "google-photos", "google-photos-alternative", "ios", "opensource", "photos", "privacy", "privacy-tools", "typescript", "zero-knowledge"]
-
-
 ---
 
 ### 12. mitesh77/Best-Flutter-UI-Templates
@@ -348,8 +319,6 @@ completely free for everyone. Its build-in Flutter Dart.
 
 **Topics**：cross-platform, flutter, flutter-app, flutter-apps, flutter-demo, flutter-examples, flutter-material, flutter-ui, flutter-widget
 
-
-
 ---
 
 ### 13. alibaba/flutter-go
@@ -374,9 +343,6 @@ flutter 开发者帮助 APP，包含 flutter 常用 140+ 组件的demo 演示与
 
 **Topics**：dart, flutter, flutter-demo, flutter-doc
 
-**中文Topics**：dart, 扑, 颤动演示, 颤动文档
-
-
 ---
 
 ### 14. Predidit/Kazumi
@@ -400,9 +366,6 @@ flutter 开发者帮助 APP，包含 flutter 常用 140+ 组件的demo 演示与
 
 
 **Topics**：android, cross-platform, danmaku, flutter, ios, linux-desktop, macos, windows
-
-**中文Topics**：安卓, 跨平台, 弹幕, 扑动, ios, linux 桌面, macos, windows
-
 
 ---
 
@@ -430,8 +393,6 @@ flutter 开发者帮助 APP，包含 flutter 常用 140+ 组件的demo 演示与
 
 **Topics**：android, apps, cross-platform, dart, dartlang, flutter, flutter-apps, flutter-plugin, ios, material-design
 
-
-
 ---
 
 ### 16. xiaoyaocz/dart_simple_live
@@ -456,8 +417,6 @@ flutter 开发者帮助 APP，包含 flutter 常用 140+ 组件的demo 演示与
 
 **Topics**：-
 
-
-
 ---
 
 ### 17. CarGuo/gsy_github_app_flutter
@@ -481,9 +440,6 @@ Flutter 超完整的开源项目，功能丰富，适合学习和日常使用。
 
 
 **Topics**：android, cross-platform, dart, dartlang, flutter, flutter-app, flutter-demo, flutter-ui, flutter-widget, github-app, ios, mobile-app
-
-**中文Topics**：安卓, 跨平台, dart, 飞镖, 扑, 颤振应用程序, 颤动演示, 颤动用户界面, 颤动小部件, github-应用程序, ios, 移动应用程序
-
 
 ---
 
@@ -511,8 +467,6 @@ Get Android app updates straight from the source.
 
 **Topics**：android, apk, apk-update, apk-updater, app-updater, automation, foss, github, github-apk-updater, gitlab, notifications, obtainium, privacy, security, update-checker, updater
 
-
-
 ---
 
 ### 19. felangel/bloc
@@ -538,8 +492,6 @@ A predictable state management library that helps implement the BLoC design patt
 
 
 **Topics**：angulardart, bloc, concurrency, dart, dart-library, dart-web, dartlang, flutter, flutter-package, library, state-management
-
-
 
 ---
 
@@ -567,8 +519,6 @@ PiliPlus
 
 **Topics**：android, flutter, ios, linux-desktop, macos, windows
 
-
-
 ---
 
 ### 21. bagisto/opensource-ecommerce-mobile-app
@@ -594,8 +544,6 @@ This open-source mobile ecommerce app seamlessly transforms your Bagisto store i
 
 
 **Topics**：ecommerce-mobile, ecommerce-mobile-app, flutter-apps, flutter-ecommerce, flutter-ecommerce-app, laravel-ecommerce, laravel-ecommerce-project, laravel-mobile, mobile-app, mobile-ecommerce, opensource-ecommerce
-
-
 
 ---
 
@@ -623,8 +571,6 @@ AI that sees your screen, listens to your conversations and tells you what to do
 
 **Topics**：ai, app, bci, c, flutter, friend, mobile, necklace, nextjs, omi, personas, python, smartglasses, summary, transcription, wearable
 
-
-
 ---
 
 ### 23. guozhigq/pilipala
@@ -648,9 +594,6 @@ PiliPala 是使用Flutter开发的BiliBili第三方客户端，感谢使用。
 
 
 **Topics**：bilibili, dart, flutter, material-ui
-
-**中文Topics**：胆汁, dart, 扑, 材料用户界面
-
 
 ---
 
@@ -678,8 +621,6 @@ A powerful HTTP client for Dart and Flutter, which supports global settings, Int
 
 **Topics**：adapter, cancellable, dart, dio, flutter, http, interceptor, middleware, network, timeout, transformer
 
-
-
 ---
 
 ### 25. wanghongenpin/proxypin
@@ -705,8 +646,6 @@ Open source free capture HTTP(S) traffic  software ProxyPin, supporting full pla
 
 
 **Topics**：capture-traffic, charles, fiddler, proxy, proxypin, zhuabao
-
-
 
 ---
 
@@ -734,8 +673,6 @@ Open source free capture HTTP(S) traffic  software ProxyPin, supporting full pla
 
 **Topics**：dart, firebase, flutter, google
 
-
-
 ---
 
 ### 27. dart-lang/sdk
@@ -761,8 +698,6 @@ Dart SDK，包括 VM、JS 和 Wasm 编译器、分析、核心库等。
 
 
 **Topics**：dart, language, programming-language, sdk
-
-
 
 ---
 
@@ -790,8 +725,6 @@ Simple & Powerful proxy utility, Support routing rules for clash/sing-box
 
 **Topics**：-
 
-
-
 ---
 
 ### 29. jonataslaw/getx
@@ -818,8 +751,6 @@ Open screens/snackbars/dialogs/bottomSheets without context, manage states and i
 
 **Topics**：dart, dependency-injection, flutter, framework, get, getx, http, internationalization, mobile, routes, state-management, web
 
-
-
 ---
 
 ### 30. Notsfsssf/pixez-flutter
@@ -843,9 +774,6 @@ Open screens/snackbars/dialogs/bottomSheets without context, manage states and i
 
 
 **Topics**：android, flutter, ios, pixez, pixiv
-
-**中文Topics**：安卓, 扑, ios, 通过撒尿, pixiv
-
 
 ---
 
@@ -873,8 +801,6 @@ A Flutter based game engine.
 
 **Topics**：dart, flame, flutter, game, game-development, game-engine, gamedev, hacktoberfest
 
-
-
 ---
 
 ### 32. kaina404/FlutterDouBan
@@ -900,9 +826,6 @@ A Flutter based game engine.
 
 
 **Topics**：android, dart, flutter, ios
-
-**中文Topics**：安卓, dart, 扑动, ios
-
 
 ---
 
@@ -930,8 +853,6 @@ TodoMVC for Flutter
 
 **Topics**：dart, flutter, redux
 
-
-
 ---
 
 ### 34. simplezhli/flutter_deer
@@ -957,8 +878,6 @@ TodoMVC for Flutter
 
 
 **Topics**：amap, android, chart, citypicker, customview, dart, dio, flutter, flutter-app, flutter-ui, flutter-web, flutter-widget, ios, popup-window, provider, rxdart, sliver, sticky-headers, test-drive
-
-
 
 ---
 
@@ -986,9 +905,6 @@ All Platform Flutter Experience App
 
 **Topics**：dart, flutter, learning, painting, widget-library
 
-**中文Topics**：dart, 扑, 学习, 绘画, 小部件库
-
-
 ---
 
 ### 36. venera-app/venera
@@ -1014,9 +930,6 @@ A comic app
 
 
 **Topics**：android-app, comic, flutter, ios-app, linux, macos-app, windows-app
-
-**中文Topics**：android 应用程序, 漫画, 扑, ios应用程序, linux, Macos 应用程序, 窗口应用程序
-
 
 ---
 
@@ -1044,8 +957,6 @@ Flutter 团队维护的有用包的集合
 
 **Topics**：-
 
-
-
 ---
 
 ### 38. imaNNeo/fl_chart
@@ -1071,8 +982,6 @@ FL Chart 是一个高度可定制的 Flutter 图表库，支持折线图、条�
 
 
 **Topics**：barchart, candlestick, candlestick-chart, candlesticks, chart, charts, datasets, fl-chart, flutter, flutter-widget, graph, hacktoberfest, linechart, piechart, radar-chart, radar-graphs, scatter-chart, scatter-plot
-
-
 
 ---
 
@@ -1100,8 +1009,6 @@ A comic app built with Flutter, supporting multiple comic sources.
 
 **Topics**：android-application, dart, e-hentai, flutter, hitomi-la, ios-app, jmcomic, nhentai, picacg, windows-app
 
-
-
 ---
 
 ### 40. abuanwar072/Flutter-Responsive-Admin-Panel-or-Dashboard
@@ -1127,8 +1034,6 @@ Responsive Admin Panel or Dashboard using Flutter
 
 
 **Topics**：app, dashboard, dashboard-templates, flutter, web
-
-
 
 ---
 
@@ -1156,8 +1061,6 @@ Responsive Admin Panel or Dashboard using Flutter
 
 **Topics**：android, application-framework, cross-platform, dart, dartlang, flutter, flutter-apps, flutter-examples, flutter-material, google-flutter, ios, java, objective-c, swift
 
-
-
 ---
 
 ### 42. Anxcye/anx-reader
@@ -1183,8 +1086,6 @@ Featuring powerful AI capabilities and supporting various e-book formats, it mak
 
 
 **Topics**：dart, ebook-reader, flutter
-
-
 
 ---
 
@@ -1212,8 +1113,6 @@ FlutterBoost 是一个 Flutter 插件，可以轻松地将 Flutter 混合集成�
 
 **Topics**：android, dart, flutter, hybrid-app, hybrid-flutter, ios
 
-
-
 ---
 
 ### 44. ComicSparks/pikapika
@@ -1240,8 +1139,6 @@ A comic browser，support Android / iOS / MacOS / Windows / Linux.
 
 **Topics**：acg, android, bika, comic-books, cosplay, cross-platform, e-hentai, flutter, game, go, golang, hentai, ios, picacg, picacomic, r-18
 
-
-
 ---
 
 ### 45. OpenFlutter/Flutter-Notebook
@@ -1265,9 +1162,6 @@ FlutterDemo合集，今天你fu了吗
 
 
 **Topics**：flutter, flutter-demo
-
-**中文Topics**：扑, 颤动演示
-
 
 ---
 
@@ -1295,8 +1189,6 @@ A reactive caching and data-binding framework.   Riverpod makes working with asy
 
 **Topics**：dart, flutter, hacktoberfest, inheritedwidget, provider, riverpod, service-locator, state-management
 
-
-
 ---
 
 ### 47. lollipopkit/flutter_server_box
@@ -1322,8 +1214,6 @@ ServerBox - 服务器状态和工具箱
 
 
 **Topics**：android, dart, flutter, ios, server, ssh, status, vps
-
-
 
 ---
 
@@ -1351,8 +1241,6 @@ Flutter Gallery 是帮助开发人员评估和使用 Flutter 的资源
 
 **Topics**：dart, flutter
 
-
-
 ---
 
 ### 49. alibaba/fish-redux
@@ -1378,8 +1266,6 @@ An assembled flutter application framework.
 
 
 **Topics**：adapter, aop, component, flutter, framework, functional-programming, reactive, redux
-
-
 
 ---
 
@@ -1407,8 +1293,6 @@ An APP that integrates mainstream large language models and image generation mod
 
 **Topics**：ai, chatbot, flutter, gpt, gpt-4, stable-diffusion, tongyiqianwen, wenxinyiyan
 
-
-
 ---
 
 ### 51. vandadnp/flutter-tips-and-tricks
@@ -1434,8 +1318,6 @@ Flutter 和 Dart 提示和技巧的集合
 
 
 **Topics**：dart, flutter, flutter-ui
-
-
 
 ---
 
@@ -1463,8 +1345,6 @@ Clash Mihomo 适用于 iOS/MacOS/Android/Windows/Linux
 
 **Topics**：clash, clashmi, mihomo
 
-
-
 ---
 
 ### 53. 2d-inc/HistoryOfEverything
@@ -1490,8 +1370,6 @@ Flutter 启动时间线演示
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1519,8 +1397,6 @@ A collection of Screens and attractive UIs built with Flutter ready to be used i
 
 **Topics**：dart, dartlang, flutter, flutter-apps, flutter-widget
 
-
-
 ---
 
 ### 55. iampawan/Flutter-UI-Kit
@@ -1546,8 +1422,6 @@ Flutter 应用程序用于在 UIKit 中收集 UI
 
 
 **Topics**：dart, flutter, uikit
-
-
 
 ---
 
@@ -1575,8 +1449,6 @@ FlutterShop 模板使使用 Flutter 开发电子商务应用程序变得更加�
 
 **Topics**：android, android-app, ecommerce, flutter, flutter-ecommerce, flutter-ecommerce-template, flutter-examples, flutter-shop-app, ios-app, shop, shop-app, shopapp
 
-
-
 ---
 
 ### 57. Sky24n/flutter_wanandroid
@@ -1602,8 +1474,6 @@ FlutterShop 模板使使用 Flutter 开发电子商务应用程序变得更加�
 
 
 **Topics**：bloc, flutter, rxdart, wanandroid
-
-
 
 ---
 
@@ -1631,8 +1501,6 @@ The repo contains the source code for all the tutorials on the FilledStacks Yout
 
 **Topics**：dart, flutter, flutter-examples, tutorial-code, tutorials
 
-
-
 ---
 
 ### 59. flutterchina/flukit
@@ -1658,8 +1526,6 @@ The repo contains the source code for all the tutorials on the FilledStacks Yout
 
 
 **Topics**：flutter
-
-
 
 ---
 
@@ -1687,8 +1553,6 @@ Updated for Flutter 3.x ** 100+ Professional UI implementations with Code in Flu
 
 **Topics**：flutter, flutter-demo, flutter-examples, flutter-ui, flutter-ui-challenges, flutter-widget
 
-
-
 ---
 
 ### 61. AweiLoveAndroid/Flutter-learning
@@ -1714,8 +1578,6 @@ Updated for Flutter 3.x ** 100+ Professional UI implementations with Code in Flu
 
 
 **Topics**：android-flutter, android-ios, dart, flutter, flutter-app, flutter-apps, flutter-examples, flutter-plugin, flutter-ui, flutter-widget
-
-
 
 ---
 
@@ -1743,8 +1605,6 @@ Script that organizes the Google Takeout archive into one big chronological fold
 
 **Topics**：exif, exif-data, google-photos, google-takeout, json, python-scripts
 
-
-
 ---
 
 ### 63. namidaco/namida
@@ -1770,8 +1630,6 @@ A Beautiful and Feature-rich Music & Video Player with Youtube Support, Built in
 
 
 **Topics**：android, android-app, android-music-player, audio-player, beautiful-ui, flutter, flutter-app, flutter-apps, flutter-music-app, flutter-music-player, lastfm, music, music-player, music-player-application, player, playlist, video, video-player, video-player-application, youtube
-
-
 
 ---
 
@@ -1799,8 +1657,6 @@ A collection of fun Flutter experiments, created by gskinner, in partnership wit
 
 **Topics**：-
 
-
-
 ---
 
 ### 65. rrousselGit/provider
@@ -1826,8 +1682,6 @@ InheritedWidgets, but simple
 
 
 **Topics**：dart, flutter, hacktoberfest, provider, state-management
-
-
 
 ---
 
@@ -1855,8 +1709,6 @@ Flutter SDK 的展示应用程序。当您发现有关世界上一些最著名�
 
 **Topics**：-
 
-
-
 ---
 
 ### 67. miru-project/miru-app
@@ -1882,8 +1734,6 @@ Flutter SDK 的展示应用程序。当您发现有关世界上一些最著名�
 
 
 **Topics**：android, anime, apk, bangumi, bittorrent, flutter, manga, miru, novel, player, video, windows
-
-
 
 ---
 
@@ -1911,8 +1761,6 @@ Flutter 版本管理：用于管理 Flutter SDK 版本的简单 CLI。
 
 **Topics**：cli, dart, flutter, flutter-releases, flutter-sdk-versions, fvm, sdk
 
-
-
 ---
 
 ### 69. fzyzcjy/flutter_rust_bridge
@@ -1938,8 +1786,6 @@ Flutter/Dart <-> Rust 绑定生成器，功能丰富，但无缝且简单。
 
 
 **Topics**：bindgen, dart, ffi, flutter, rust
-
-
 
 ---
 
@@ -1967,8 +1813,6 @@ A comic browser，support Android / iOS / MacOS / Windows / Linux.
 
 **Topics**：acg, comic, cosplay, flutter, hentai, ios, jmcomic, pica, picacg, rust
 
-
-
 ---
 
 ### 71. ionicfirebaseapp/getwidget
@@ -1994,8 +1838,6 @@ Most popular and easy to use open source UI library with 1000+ Widgets to build 
 
 
 **Topics**：dart, dart-library, dart-package, dartlang, darts, flutter, flutter-app, flutter-library, flutter-ui, flutter-widget, widgetkit
-
-
 
 ---
 
@@ -2023,8 +1865,6 @@ Most popular and easy to use open source UI library with 1000+ Widgets to build 
 
 **Topics**：android, android-app, application, awesome-list, dart, flutter, flutter-apps, flutter-examples, ios, ios-app, opensource, opensource-apps
 
-
-
 ---
 
 ### 73. jameskokoska/Cashew
@@ -2050,8 +1890,6 @@ Most popular and easy to use open source UI library with 1000+ Widgets to build 
 
 
 **Topics**：android, budget-app, budgeting, finance, flutter, ios, sql, ui-design, webapp
-
-
 
 ---
 
@@ -2079,8 +1917,6 @@ Flutter 为 e-hentai 和 exhentai 制作的跨平台漫画应用程序
 
 **Topics**：e-hentai, ehentai, ehtagtranslation, ehviewer, exhentai, flutter, hentai, manga
 
-
-
 ---
 
 ### 75. Sle2p/AniCh
@@ -2104,9 +1940,6 @@ Flutter 为 e-hentai 和 exhentai 制作的跨平台漫画应用程序
 
 
 **Topics**：acg, anime, anime-chan, anime-channel, anime4k, bangumi, danmaku
-
-**中文Topics**：acg, 日本动画片, 动漫酱, 动漫频道, 动漫4k, 班古米, 弹幕
-
 
 ---
 
@@ -2134,8 +1967,6 @@ Aves 是一款图库和元数据浏览器应用程序，使用 Flutter 为 Andro
 
 **Topics**：android, exif, flutter, gallery, geotiff, gpx, metadata, metadata-explorer, motion-photos, mpf, svg, tiff, topojson, xmp
 
-
-
 ---
 
 ### 77. isar/hive
@@ -2161,8 +1992,6 @@ Lightweight and blazing fast key-value database written in pure Dart.
 
 
 **Topics**：dart, database, encryption, flutter, hive, key-value, nosql
-
-
 
 ---
 
@@ -2190,8 +2019,6 @@ The cross-platform open-source app built for handwriting
 
 **Topics**：android, cross-platform, dart, f-droid, flatpak, flutter, handwritten-notes, ios, linux, macos, notes, notes-app, saber, windows
 
-
-
 ---
 
 ### 79. harmonoid/harmonoid
@@ -2217,8 +2044,6 @@ The cross-platform open-source app built for handwriting
 
 
 **Topics**：android, desktop, flutter, harmonoid, libmpv, linux, lyrics, macos, media-tags, metadata, mpv, music, music-library, music-player, tag-parsing, tags, windows
-
-
 
 ---
 
@@ -2246,8 +2071,6 @@ Mobile music utility built with Flutter and Go. High-quality audio management fo
 
 **Topics**：android, flac, flutter, golang, ios, lossless, music-downloader, music-management
 
-
-
 ---
 
 ### 81. ccch1mneyyy/dsh-Go
@@ -2271,8 +2094,6 @@ dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你�
 
 
 **Topics**：ai-agent, android, android-app, coding-agent, deepseek, deepseek-harness, dsh, dsh-plugin, dsh-tui, flutter, llm
-
-
 
 ---
 

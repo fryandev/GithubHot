@@ -1,7 +1,7 @@
 # 💻 GLSL 热门项目
 
 > 使用 GLSL 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **4** 个项目
 
@@ -33,8 +33,6 @@ Vulkan 图形 API 的 C++ 示例
 
 **Topics**：glsl, hlsl, slang, vulkan, vulkan-api
 
-
-
 ---
 
 ### 2. patriciogonzalezvivo/thebookofshaders
@@ -61,8 +59,6 @@ Step-by-step guide through the abstract and complex universe of Fragment Shaders
 
 **Topics**：book, fragment-shader, glsl, glsl-editors, glsl-sandbox, glsl-shader, glsl-shaders, shader, shaders, tutorial
 
-
-
 ---
 
 ### 3. hooke007/mpv_PlayKit
@@ -87,9 +83,6 @@ Step-by-step guide through the abstract and complex universe of Fragment Shaders
 
 **Topics**：mpv, mpv-config, mpv-player, mpv-script, mpv-shader, vapoursynth
 
-**中文Topics**：多用途车, mpv 配置, mpv-player, mpv脚本, mpv着色器, 蒸气合成器
-
-
 ---
 
 ### 4. Richasy/Bili.Copilot
@@ -113,9 +106,6 @@ B站第三方 Windows 桌面客户端，使用 Windows App SDK 构建的原生�
 
 
 **Topics**：bilibili, windows-app-sdk, winui3
-
-**中文Topics**：胆汁, Windows 应用程序 SDK, winui3
-
 
 ---
 

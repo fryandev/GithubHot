@@ -1,7 +1,7 @@
 # ⭐⭐ 非常热门 - 第 14 页
 
 > ⭐⭐ 非常热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2006** 个项目
 （第 14/21 页）
@@ -33,8 +33,6 @@ A game theoretic approach to explain the output of any machine learning model.
 
 **Topics**：deep-learning, explainability, gradient-boosting, interpretability, machine-learning, shap, shapley
 
-
-
 ---
 
 ### 1302. powerline/fonts
@@ -60,9 +58,6 @@ Patched fonts for Powerline users.
 
 
 **Topics**：-
-
-**中文Topics**：[]
-
 
 ---
 
@@ -90,9 +85,6 @@ Event Driven Orchestration & Scheduling Platform for Mission Critical Applicatio
 
 **Topics**：automation, data-orchestration, devops, hacktoberfest, high-availability, infrastructure-as-code, java, low-code, lowcode, orchestration, pipeline, pipeline-as-code, workflow
 
-**中文Topics**：["automation", "data-orchestration", "devops", "hacktoberfest", "high-availability", "infrastructure-as-code", "java", "low-code", "lowcode", "orchestration", "pipeline", "pipeline-as-code", "workflow"]
-
-
 ---
 
 ### 1304. BabylonJS/Babylon.js
@@ -118,8 +110,6 @@ Babylon.js 是一个强大、美观、简单且开放的游戏和渲染引擎，
 
 
 **Topics**：3d, babylon, game-development, game-engine, game-engine-3d, typescript, webaudio, webgl, webgl2, webgpu, webvr, webxr
-
-
 
 ---
 
@@ -147,8 +137,6 @@ Official Jetpack Compose samples.
 
 **Topics**：android, jetpack-compose
 
-
-
 ---
 
 ### 1306. ColorlibHQ/gentelella
@@ -174,8 +162,6 @@ Free Bootstrap 5 Admin Dashboard Template
 
 
 **Topics**：admin, admin-dashboard, admin-dashboard-template, admin-dashboard-ui, admin-panel, admin-template, admin-ui, bootstrap, bootstrap-5, bootstrap-5-admin-template, bootstrap-5-dashboard, bootstrap-5-template, bootstrap-admin-panel, colorlib, css, dashboard, dashboard-template, dashboard-templates, html, html-template
-
-
 
 ---
 
@@ -203,8 +189,6 @@ Move and resize windows on macOS with keyboard shortcuts and snap areas
 
 **Topics**：-
 
-
-
 ---
 
 ### 1308. modood/Administrative-divisions-of-China
@@ -228,9 +212,6 @@ Move and resize windows on macOS with keyboard shortcuts and snap areas
 
 
 **Topics**：address, administrative-divisions, area, china, city, csv, json, nodejs, province, street
-
-**中文Topics**：地址, 行政区划, 区域, 中国, 城市, csv, json, nodejs, 省, 街道
-
 
 ---
 
@@ -258,9 +239,6 @@ Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent 
 
 **Topics**：agentic-ai, agents, ai, autonomous-agents, deepseek-r1, llm, llm-agents, voice-assistant
 
-**中文Topics**：["agentic-ai", "agents", "ai", "autonomous-agents", "deepseek-r1", "llm", "llm-agents", "voice-assistant"]
-
-
 ---
 
 ### 1310. fyne-io/fyne
@@ -286,8 +264,6 @@ Cross platform GUI toolkit in Go inspired by Material Design
 
 
 **Topics**：android, cross-platform, fyne, go, golang, gui, hacktoberfest, ios, theme, toolkit
-
-
 
 ---
 
@@ -315,8 +291,6 @@ Principles of Writing Consistent, Idiomatic JavaScript
 
 **Topics**：-
 
-
-
 ---
 
 ### 1312. Leey21/awesome-ai-research-writing
@@ -342,8 +316,6 @@ Elevate your AI research writing, no more tedious polishing ✨
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -371,8 +343,6 @@ Find secrets with Gitleaks 🔑
 
 **Topics**：ai-powered, ci-cd, cicd, cli, data-loss-prevention, devsecops, dlp, git, gitleaks, go, golang, hacktoberfest, llm, llm-inference, llm-training, nhi, open-source, secret, security, security-tools
 
-
-
 ---
 
 ### 1314. Hannibal046/Awesome-LLM
@@ -398,9 +368,6 @@ Awesome-LLM：大型语言模型精选列表
 
 
 **Topics**：-
-
-**中文Topics**：[]
-
 
 ---
 
@@ -428,9 +395,6 @@ Git extensions to provide high-level repository operations for Vincent Driessen'
 
 **Topics**：-
 
-**中文Topics**：[]
-
-
 ---
 
 ### 1316. PanJiaChen/vue-admin-template
@@ -456,8 +420,6 @@ a vue2.0 minimal admin template
 
 
 **Topics**：axios, element-ui, javascript, vue, vue-admin, vue-cli, vue-router, vuex
-
-
 
 ---
 
@@ -485,9 +447,6 @@ Switch hosts quickly!
 
 **Topics**：electron, hosts, hostseditor, hostsfile, switch-hosts, switchhosts
 
-**中文Topics**：["electron", "hosts", "hostseditor", "hostsfile", "switch-hosts", "switchhosts"]
-
-
 ---
 
 ### 1318. Fincept-Corporation/FinceptTerminal
@@ -514,8 +473,6 @@ FinceptTerminal 是一款现代金融应用程序，提供先进的市场分析�
 
 **Topics**：ai-agents, algorithmic-trading, bloomberg-terminal, cpp, finance, financial-markets, fintech, good-first-issue, investment, investment-research, machine-learning, opensource, python, qt, quantitative-finance, stock-market, trading
 
-
-
 ---
 
 ### 1319. pppscn/SmsForwarder
@@ -539,9 +496,6 @@ FinceptTerminal 是一款现代金融应用程序，提供先进的市场分析�
 
 
 **Topics**：android, api, app, bark, call, chatgpt, dingding, forward, mqtt, pushdear, pushplus, serverchan, sms, smtp, telegram, webhook, wechatapp
-
-**中文Topics**：安卓, api, 应用程序, 树皮, 致电, 聊天gpt, 叮叮, 前进, mqtt, 推亲爱的, 推加, 服务器陈, 短信, 邮件传输协议, 电报, 网络钩子, 微信应用程序
-
 
 ---
 
@@ -569,8 +523,6 @@ Open-source IoT Platform - Device management, data collection, processing and vi
 
 **Topics**：big-data, cloud, coap-server, dashboards, http, iiot, iot, iot-analytics, iot-framework, iot-platform, iot-solutions, lwm2m-server, microservices, middleware, mqtt, snmp, thingsboard, visualization
 
-
-
 ---
 
 ### 1321. agentscope-ai/agentscope
@@ -596,9 +548,6 @@ Build and run agents you can see, understand and trust.
 
 
 **Topics**：agent, chatbot, large-language-models, llm, llm-agent, mcp, multi-agent, multi-modal, react-agent
-
-**中文Topics**：["agent", "chatbot", "large-language-models", "llm", "llm-agent", "mcp", "multi-agent", "multi-modal", "react-agent"]
-
 
 ---
 
@@ -626,8 +575,6 @@ Build and run agents you can see, understand and trust.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1323. SigNoz/signoz
@@ -653,8 +600,6 @@ SigNoz 是 OpenTelemetry 原生的开源可观察性平台，在单个应用程�
 
 
 **Topics**：apm, application-monitoring, distributed-tracing, go, good-first-issue, jaeger, log, logs, metrics, monitoring, nextjs, observability, open-source, opentelemetry, prometheus, react, reactjs, self-hosted, tracing, typescript
-
-
 
 ---
 
@@ -682,8 +627,6 @@ SigNoz 是 OpenTelemetry 原生的开源可观察性平台，在单个应用程�
 
 **Topics**：c-sharp, decompile, decompiler, decompiler-engine, dotnet, dotnetcore, ilspy, mono, pdb, unity
 
-
-
 ---
 
 ### 1325. actualbudget/actual
@@ -709,9 +652,6 @@ A local-first personal finance app
 
 
 **Topics**：budgeting, finance, money, personal-finance
-
-**中文Topics**：["budgeting", "finance", "money", "personal-finance"]
-
 
 ---
 
@@ -739,9 +679,6 @@ IT公司系统设计面试
 
 **Topics**：design-systems, interview, interview-preparation, interview-questions, system, system-design
 
-**中文Topics**：设计系统, 面试, 面试准备, 面试问题, 系统, 系统设计
-
-
 ---
 
 ### 1327. matteocrippa/awesome-swift
@@ -767,8 +704,6 @@ A collaborative list of awesome Swift libraries and resources. Feel free to cont
 
 
 **Topics**：awesome, awesome-list, awesome-lists, awesome-swift, ios, linux, list, lists, swift, swift-extensions, swift-framework, swift-language, swift-library
-
-
 
 ---
 
@@ -796,8 +731,6 @@ A list of developer portfolios for your inspiration
 
 **Topics**：-
 
-
-
 ---
 
 ### 1329. dennybritz/reinforcement-learning
@@ -823,8 +756,6 @@ Implementation of Reinforcement Learning Algorithms. Python, OpenAI Gym, Tensorf
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -852,8 +783,6 @@ Completely unstyled, fully accessible UI components, designed to integrate beaut
 
 **Topics**：a11y, accessibility, components, headless-ui, headlessui, react, tailwindcss, vue
 
-
-
 ---
 
 ### 1331. Wox-launcher/Wox
@@ -879,9 +808,6 @@ A cross-platform launcher that simply works
 
 
 **Topics**：alfred, launcher, launchy, linux, macos, raycast, spotlight, windows, wox
-
-**中文Topics**：["alfred", "launcher", "launchy", "linux", "macos", "raycast", "spotlight", "windows", "wox"]
-
 
 ---
 
@@ -909,8 +835,6 @@ Swift 中的响应式编程
 
 **Topics**：functional, ios, observer, reactive, reactivex, rxswift, swift, unidirectional
 
-
-
 ---
 
 ### 1333. NickeManarin/ScreenToGif
@@ -936,9 +860,6 @@ Swift 中的响应式编程
 
 
 **Topics**：editor, gif, recorder, sketchboard, video, webcam, wpf
-
-**中文Topics**：["editor", "gif", "recorder", "sketchboard", "video", "webcam", "wpf"]
-
 
 ---
 
@@ -966,8 +887,6 @@ Python Fire 是一个用于从任何 Python 对象自动生成命令行界面 (C
 
 **Topics**：cli, python
 
-
-
 ---
 
 ### 1335. imthenachoman/How-To-Secure-A-Linux-Server
@@ -993,8 +912,6 @@ An evolving how-to guide for securing a Linux server.
 
 
 **Topics**：cc-by-sa, hardening, hardening-steps, linux, linux-server, security, security-hardening, server
-
-
 
 ---
 
@@ -1022,8 +939,6 @@ An evolving how-to guide for securing a Linux server.
 
 **Topics**：algorithm, jupyter, jupyter-notebook, machine-learning, machine-learning-algorithms, machinelearning, python
 
-
-
 ---
 
 ### 1337. modular/modular
@@ -1049,9 +964,6 @@ Modular 平台（包含 MAX 和 Mojo）
 
 
 **Topics**：ai, language, machine-learning, max, modular, mojo, programming-language
-
-**中文Topics**：["ai", "language", "machine-learning", "max", "modular", "mojo", "programming-language"]
-
 
 ---
 
@@ -1079,8 +991,6 @@ Complete container management platform
 
 **Topics**：cattle, containers, docker, kubernetes, orchestration, rancher
 
-
-
 ---
 
 ### 1339. google/gson
@@ -1106,8 +1016,6 @@ A Java serialization/deserialization library to convert Java Objects into JSON a
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1135,8 +1043,6 @@ Unified ingress for developers
 
 **Topics**：-
 
-
-
 ---
 
 ### 1341. rustfs/rustfs
@@ -1162,8 +1068,6 @@ Unified ingress for developers
 
 
 **Topics**：ai-native, ai-storage, amazon-s3, bigdata, cloud-native, filesystem, minio, multi-cloud, object-storage, objectstorage, rust, s3
-
-
 
 ---
 
@@ -1191,8 +1095,6 @@ A curated list of awesome actions to use on GitHub
 
 **Topics**：actions, actions-list, awesome, awesome-list, awesome-lists, curated-list, github, github-actions
 
-
-
 ---
 
 ### 1343. immerjs/immer
@@ -1218,9 +1120,6 @@ Create the next immutable state by mutating the current one
 
 
 **Topics**：immutable, immutables, reducer, redux, state-tree
-
-**中文Topics**：不可变的, 不可变的, 减速器, 还原, 状态树
-
 
 ---
 
@@ -1248,9 +1147,6 @@ Python scraper based on AI
 
 **Topics**：ai-crawler, ai-scraping, ai-search, crawler, data-extraction, firecrawl-alternative, large-language-model, llm, markdown, rag, scraping, scraping-python, web-crawler, web-crawlers, web-data, web-data-extraction, web-scraper, web-scraping, web-search, webscraping
 
-**中文Topics**：["ai-crawler", "ai-scraping", "ai-search", "crawler", "data-extraction", "firecrawl-alternative", "large-language-model", "llm", "markdown", "rag", "scraping", "scraping-python", "web-crawler", "web-crawlers", "web-data", "web-data-extraction", "web-scraper", "web-scraping", "web-search", "webscraping"]
-
-
 ---
 
 ### 1345. robertdavidgraham/masscan
@@ -1276,8 +1172,6 @@ TCP 端口扫描器，异步发出 SYN 数据包，在 5 分钟内扫描整个�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1305,9 +1199,6 @@ The hacker's browser.
 
 **Topics**：-
 
-**中文Topics**：[]
-
-
 ---
 
 ### 1347. linlinjava/litemall
@@ -1331,9 +1222,6 @@ The hacker's browser.
 
 
 **Topics**：litemall, mall, spring-boot, vue, wechat, wechat-mini-program
-
-**中文Topics**：商场, 购物中心, 弹簧靴, vue, 微信, 微信小程序
-
 
 ---
 
@@ -1361,8 +1249,6 @@ KeePassXC 是 Windows 应用程序“KeePass Password Safe”的跨平台社区�
 
 **Topics**：cross-platform, hacktoberfest, keepass, keepassxc, linux, macos, password, password-manager, privacy, security, windows, yubikey
 
-
-
 ---
 
 ### 1349. asmvik/yabai
@@ -1388,8 +1274,6 @@ A tiling window manager for macOS based on binary space partitioning
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1417,8 +1301,6 @@ Cross-platform automation framework for all kinds of apps, built on top of the W
 
 **Topics**：android, appium, automation, ios, macos, test-automation, webdriver, windows
 
-
-
 ---
 
 ### 1351. abiosoft/colima
@@ -1444,8 +1326,6 @@ Container runtimes on macOS (and Linux) with minimal setup
 
 
 **Topics**：containerd, containerd-compose, containers, docker, docker-compose, incus, k3s, k8s, kubernetes, lima, macos, nerdctl
-
-
 
 ---
 
@@ -1473,8 +1353,6 @@ This project is deprecated and stale. The latest ExoPlayer code is available in 
 
 **Topics**：-
 
-
-
 ---
 
 ### 1353. lucidrains/vit-pytorch
@@ -1500,8 +1378,6 @@ Implementation of Vision Transformer, a simple way to achieve SOTA in vision cla
 
 
 **Topics**：artificial-intelligence, attention-mechanism, computer-vision, image-classification, transformers
-
-
 
 ---
 
@@ -1529,8 +1405,6 @@ Android apk文件逆向工程工具
 
 **Topics**：9patch, android, apk, apktool, arsc, reverse-engineering
 
-
-
 ---
 
 ### 1355. trufflesecurity/trufflehog
@@ -1556,9 +1430,6 @@ Find, verify, and analyze leaked credentials
 
 
 **Topics**：credentials, devsecops, dynamic-analysis, precommit, scanning, secret, secret-management, secrets, security, security-tools, trufflehog, verification
-
-**中文Topics**：["credentials", "devsecops", "dynamic-analysis", "precommit", "scanning", "secret", "secret-management", "secrets", "security", "security-tools", "trufflehog", "verification"]
-
 
 ---
 
@@ -1586,8 +1457,6 @@ Qwen3是阿里云Qwen团队开发的大型语言模型系列。
 
 **Topics**：-
 
-
-
 ---
 
 ### 1357. apache/shardingsphere
@@ -1613,8 +1482,6 @@ Empowering Data Intelligence with Distributed SQL for Sharding, Scalability, and
 
 
 **Topics**：bigdata, data-encryption, data-pipeline, database, database-cluster, database-gateway, database-middleware, distributed-database, distributed-sql-database, distributed-transaction, encrypt, mysql, postgresql, read-write-splitting, shard, sql
-
-
 
 ---
 
@@ -1642,8 +1509,6 @@ Useful resources for creating apps with Electron [SUBMISSIONS ARE TEMPORARILY PA
 
 **Topics**：awesome, awesome-list, electron, list
 
-
-
 ---
 
 ### 1359. highlightjs/highlight.js
@@ -1669,8 +1534,6 @@ JavaScript 语法荧光笔，具有语言自动检测和零依赖性。
 
 
 **Topics**：hacktoberfest, highlighting, javascript, language-grammars, syntax-highlighter, syntax-highlighting
-
-
 
 ---
 
@@ -1698,8 +1561,6 @@ The Single Sign-On Multi-Factor portal for web apps, now OpenID Certified™
 
 **Topics**：2fa, authentication, docker, golang, kubernetes, ldap, mfa, multifactor, oauth2, openid-connect, passkeys, push-notifications, security, sso, sso-authentication, totp, two-factor, two-factor-authentication, webauthn, yubikey
 
-
-
 ---
 
 ### 1361. Molunerfinn/PicGo
@@ -1725,9 +1586,6 @@ The Single Sign-On Multi-Factor portal for web apps, now OpenID Certified™
 
 
 **Topics**：aliyun-oss, cloudflare-r2, electron, electron-app, electron-vue, github, image, imageuploader, imgur, imgur-uploader, qiniu, s3-uploader, smms, tencent-cos, upyun, vue, weibo
-
-**中文Topics**：["aliyun-oss", "cloudflare-r2", "electron", "electron-app", "electron-vue", "github", "image", "imageuploader", "imgur", "imgur-uploader", "qiniu", "s3-uploader", "smms", "tencent-cos", "upyun", "vue", "weibo"]
-
 
 ---
 
@@ -1755,8 +1613,6 @@ Infisical 是用于秘密、证书和特权访问管理的开源平台。
 
 **Topics**：acme, certificate-management, cli, environment-variables, go, golang, node-js, open-source, pki, postgres, private-ca, secret-management, secret-manager, secret-scanning, secrets, secrets-management, security, security-tools, typescript, vault
 
-
-
 ---
 
 ### 1363. apache/mxnet
@@ -1782,8 +1638,6 @@ Lightweight, Portable, Flexible Distributed/Mobile Deep Learning with Dynamic, M
 
 
 **Topics**：mxnet
-
-
 
 ---
 
@@ -1811,8 +1665,6 @@ If you want to become good at system design, join this newsletter now 👇
 
 **Topics**：computer-science, development, distributed-systems, high-level-design, interview-questions, programming, scalability, software-engineering, system-design, system-design-interview
 
-
-
 ---
 
 ### 1365. mbeaudru/modern-js-cheatsheet
@@ -1838,8 +1690,6 @@ Cheatsheet for the JavaScript knowledge you will frequently encounter in modern 
 
 
 **Topics**：es6, javascript
-
-
 
 ---
 
@@ -1867,8 +1717,6 @@ A modern ebook manager and reader with sync and backup capacities for Windows, m
 
 **Topics**：book, cb7, cbr, cbt, cbz, comic, docx, ebook, epub, fb2, html, markdown, mobi, pdf, reader, rtf, txt, xml
 
-
-
 ---
 
 ### 1367. gpakosz/.tmux
@@ -1894,8 +1742,6 @@ Oh my tmux! My self-contained, pretty & versatile tmux configuration made with �
 
 
 **Topics**：cli, conf, configuration, console, customization, dotfiles, powerline, screen, shell, terminal, theme, tmux, tmux-conf, tmux-config, tmux-configuration, tmux-plugins, tmux-theme, tpm, tty, wsl
-
-
 
 ---
 
@@ -1923,8 +1769,6 @@ Redefined chart library built with React and D3
 
 **Topics**：chart, charting-library, components, d3, data-visualisation, javascript, react, recharts, typescript, ui
 
-
-
 ---
 
 ### 1369. google/iosched
@@ -1950,8 +1794,6 @@ Google I/O Android 应用
 
 
 **Topics**：android, architecture, conference, coroutines, kotlin
-
-
 
 ---
 
@@ -1979,9 +1821,6 @@ A curated list of awesome warez and piracy links
 
 **Topics**：audiobooks, awesome-list, comics, ebooks, movies, music, piracy, tv, warez
 
-**中文Topics**：["audiobooks", "awesome-list", "comics", "ebooks", "movies", "music", "piracy", "tv", "warez"]
-
-
 ---
 
 ### 1371. request/request
@@ -2007,8 +1846,6 @@ A curated list of awesome warez and piracy links
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2036,9 +1873,6 @@ A curated list of awesome warez and piracy links
 
 **Topics**：adblock, adguard, anticensorship, chinalist, clash, dnsmasq, easylist, geosite, gfw, gfwlist, proxy, routing, shadowsocks, ss, ssr, surge, v2ray
 
-**中文Topics**：广告拦截器, adguard, 反审查工具, 亲华派, 冲突解决工具, dnsmasq, 简单列表工具, 地理位置限制工具, 国家防火墙, 国家防火墙列表, 代理工具, 路由工具, shadowsocks, SSH, ssr, surge, v2ray
-
-
 ---
 
 ### 1373. AlexsJones/llmfit
@@ -2064,8 +1898,6 @@ Hundreds of models & providers. One command to find what runs on your hardware.
 
 
 **Topics**：gguf, llm, localai, mlx, skill, unsloth
-
-
 
 ---
 
@@ -2093,8 +1925,6 @@ Open-source AI hackers to find and fix your app’s vulnerabilities.
 
 **Topics**：agents, artificial-intelligence, cybersecurity, generative-ai, llm, penetration-testing
 
-
-
 ---
 
 ### 1375. ArchiveBox/ArchiveBox
@@ -2120,8 +1950,6 @@ Open-source AI hackers to find and fix your app’s vulnerabilities.
 
 
 **Topics**：archivebox, backups, bookmark-archiver, browser-bookmarks, chromium, digipres, firefox, headless-browser, internet-archiving, pinboard, pocket, python, rss, self-hosted, singlefile, warc, wayback-machine, web-archiving, wget, youtube-dl
-
-
 
 ---
 
@@ -2149,8 +1977,6 @@ Open-source AI hackers to find and fix your app’s vulnerabilities.
 
 **Topics**：cpp, cpp-tutorial, cpp11, cpp14, cpp17, cpp20, modern-cpp
 
-
-
 ---
 
 ### 1377. cmderdev/cmder
@@ -2176,9 +2002,6 @@ Windows 下美观的控制台模拟器套件
 
 
 **Topics**：c-plus-plus, cmder, color-scheme, command-line, conemu, mintty, portable, powershell, shell, ssh-agent, windows
-
-**中文Topics**：["c-plus-plus", "cmder", "color-scheme", "command-line", "conemu", "mintty", "portable", "powershell", "shell", "ssh-agent", "windows"]
-
 
 ---
 
@@ -2206,9 +2029,6 @@ Focalboard 是 Trello、Notion 和 Asana 的开源自托管替代品
 
 **Topics**：asana, collaboration, goal-tracking, golang, hacktoberfest, kanban-board, notion, project, project-management, trello
 
-**中文Topics**：["asana", "collaboration", "goal-tracking", "golang", "hacktoberfest", "kanban-board", "notion", "project", "project-management", "trello"]
-
-
 ---
 
 ### 1379. JakeChampion/fetch
@@ -2234,8 +2054,6 @@ window.fetch JavaScript 填充。
 
 
 **Topics**：fetch, javascript, polyfill, promise
-
-
 
 ---
 
@@ -2263,8 +2081,6 @@ MagicMirror² 是一个开源模块化智能镜子平台。随着可安装模块
 
 **Topics**：domotics, javascript, magicmirror, mirror, raspberry-pi, smarthome
 
-
-
 ---
 
 ### 1381. ReVanced/revanced-manager
@@ -2290,8 +2106,6 @@ MagicMirror² 是一个开源模块化智能镜子平台。随着可安装模块
 
 
 **Topics**：android, jetpack-compose, manager, modding, patching, revanced
-
-
 
 ---
 
@@ -2319,8 +2133,6 @@ eBPF-based Networking, Security, and Observability
 
 **Topics**：bpf, cncf, cni, containers, ebpf, k8s, kernel, kubernetes, kubernetes-networking, loadbalancing, monitoring, networking, observability, security, troubleshooting, xdp
 
-
-
 ---
 
 ### 1383. Modernizr/Modernizr
@@ -2346,8 +2158,6 @@ Modernizr 是一个 JavaScript 库，可检测用户浏览器中的 HTML5 和 CS
 
 
 **Topics**：css3-features, feature-detection, hacktoberfest, javascript, javascript-library, modernizr
-
-
 
 ---
 
@@ -2375,8 +2185,6 @@ ML 代码 100 天英文版
 
 **Topics**：100-days-of-ml-code, chinese-simplified, deep-learning, infographics, jupyter-notebook, keras, machine-learning, python, supervised-learning, tensorflow, tutorial, unsupervised-learning
 
-
-
 ---
 
 ### 1385. nsqio/nsq
@@ -2402,8 +2210,6 @@ A realtime distributed messaging platform
 
 
 **Topics**：distributed-systems, go, message-queue, messaging, nsq, queue
-
-
 
 ---
 
@@ -2431,8 +2237,6 @@ Vim 的代码完成引擎
 
 **Topics**：code-analysis, code-completion, semantic-engine, vim
 
-
-
 ---
 
 ### 1387. electron-react-boilerplate/electron-react-boilerplate
@@ -2458,8 +2262,6 @@ A Foundation for Scalable Cross-Platform Apps
 
 
 **Topics**：babel, boilerplate, electron, eslint, javascript, react, typescript, webpack
-
-
 
 ---
 
@@ -2487,8 +2289,6 @@ Tornado 是一个 Python Web 框架和异步网络库，最初由 FriendFeed 开
 
 **Topics**：asynchronous, python
 
-
-
 ---
 
 ### 1389. Vision-CAIR/MiniGPT-4
@@ -2514,8 +2314,6 @@ MiniGPT-4 和 MiniGPT-v2 的开源代码（https://minigpt-4.github.io、https:/
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2543,9 +2341,6 @@ JavaScript image gallery for mobile and desktop, modular, framework independent
 
 **Topics**：gallery, image, javascript, lightbox
 
-**中文Topics**：画廊, 图像, javascript, 灯箱
-
-
 ---
 
 ### 1391. rethinkdb/rethinkdb
@@ -2571,9 +2366,6 @@ The open-source database for the realtime web.
 
 
 **Topics**：-
-
-**中文Topics**：[]
-
 
 ---
 
@@ -2601,8 +2393,6 @@ Kodi 是一款屡获殊荣的免费开源家庭影院/媒体中心软件和数�
 
 **Topics**：android, c-plus-plus, entertainment-hub, hacktoberfest, home-theater, ios, kodi, linux, macos, media-center, media-player, multimedia, python, windows-desktop, windows-uwp, xbmc, xml
 
-
-
 ---
 
 ### 1393. koreader/koreader
@@ -2628,8 +2418,6 @@ An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more format
 
 
 **Topics**：cbz, djvu, djvu-reflow, ebook, ebook-reader, eink, epub, ereader, fb2, kindle, kobo, luajit, opds, pdf, pdf-reflow, pocketbook, reader, reflow, remarkable-tablet, ubuntu-touch
-
-
 
 ---
 
@@ -2657,8 +2445,6 @@ gorilla/websocket 包是一个快速、经过充分测试且广泛使用的 Go W
 
 **Topics**：go, golang, gorilla, gorilla-web-toolkit, websocket, websockets
 
-
-
 ---
 
 ### 1395. OtterMind/Chat2DB
@@ -2684,8 +2470,6 @@ AI驱动的数据库工具和SQL客户端，最热门的GUI客户端，支持MyS
 
 
 **Topics**：ai, bi, chatgpt, clickhouse, clickhouse-client, database, datagrip, db2, dbeaver, gpt, hive, mysql, navicat, oracle, postgresql, redis, redis-client, sqlserver, text2sql
-
-
 
 ---
 
@@ -2713,8 +2497,6 @@ AI驱动的数据库工具和SQL客户端，最热门的GUI客户端，支持MyS
 
 **Topics**：apache-doris, business-intelligence, data-analysis, data-visualization, echarts, kettle, superset, tableau
 
-
-
 ---
 
 ### 1397. leereilly/games
@@ -2740,8 +2522,6 @@ Archived — A list of games, add-ons, maps, etc. hosted on GitHub. Any genre. A
 
 
 **Topics**：game, game-development, game-engine, gamedev, games, html5-games
-
-
 
 ---
 
@@ -2769,8 +2549,6 @@ SoTA 开源 TTS
 
 **Topics**：-
 
-
-
 ---
 
 ### 1399. simple-icons/simple-icons
@@ -2797,8 +2575,6 @@ SVG icons for popular brands
 
 **Topics**：brand, brand-assets, brand-colors, branding, branding-assets, brands, company-brands, design, design-assets, icon-pack, icon-packs, icons, iconset, logo, logos, svg, svg-files, svg-icons, svg-images
 
-
-
 ---
 
 ### 1400. lvgl/lvgl
@@ -2824,8 +2600,6 @@ Embedded graphics library to create beautiful UIs for any MCU, MPU and display t
 
 
 **Topics**：c, embedded, graphics, gui, mcu, microcontroller, tft
-
-
 
 ---
 

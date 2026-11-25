@@ -564,7 +564,7 @@ class Database:
         """获取未翻译的项目列表（description_zh 为空/与原文相同，且 description 不为空、非中文）"""
         import re
         sql = """
-            SELECT id, full_name, description, topics
+            SELECT id, full_name, description
             FROM projects
             WHERE (description_zh IS NULL OR description_zh = '' OR description_zh = description)
               AND (description IS NOT NULL AND description != '')

@@ -1,7 +1,7 @@
 # 💻 MDX 热门项目
 
 > 使用 MDX 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **29** 个项目
 
@@ -33,9 +33,6 @@ The most popular HTML, CSS, and JavaScript framework for developing responsive, 
 
 **Topics**：bootstrap, css, css-framework, html, javascript, sass, scss
 
-**中文Topics**：bootstrap, css, css框架, html, javascript, sass, scss
-
-
 ---
 
 ### 2. dair-ai/Prompt-Engineering-Guide
@@ -61,9 +58,6 @@ The most popular HTML, CSS, and JavaScript framework for developing responsive, 
 
 
 **Topics**：agent, agents, ai-agents, chatgpt, deep-learning, generative-ai, language-model, llms, openai, prompt-engineering, rag
-
-**中文Topics**：agent, agents, ai-agents, chatgpt, 深度学习, 生成式 AI, 语言模型, llms, openai, prompt-engineering, rag
-
 
 ---
 
@@ -91,9 +85,6 @@ The most popular HTML, CSS, and JavaScript framework for developing responsive, 
 
 **Topics**：ai-agent, ai-agents, checklist, css, front-end-developer-tool, front-end-development, frontend, guidelines, html, javascript, lists, reference, resources, rules, web-development
 
-**中文Topics**：ai-agent, ai-agents, 清单, css, front-end-developer-tool, 前端开发, frontend, 指南, html, javascript, 列表, 参考, 资源, 规则, web-development
-
-
 ---
 
 ### 4. yangshun/front-end-interview-handbook
@@ -119,9 +110,6 @@ Front End interview preparation materials for busy engineers (updated for 2026)
 
 
 **Topics**：css, css-questions, front-end, front-end-development, front-end-interview, front-end-system-design, html, html-questions, interview, interview-preparation, interview-questions, interview-test, javascript, js-questions, web-development
-
-**中文Topics**：css, css问题, 前端, 前端开发, 前端面试, 前端系统设计, html, html问题, 面试, 面试准备, 面试题, 面试测试, javascript, js问题, web开发
-
 
 ---
 
@@ -149,8 +137,6 @@ Ink 文档。
 
 **Topics**：-
 
-
-
 ---
 
 ### 6. heroui-inc/heroui
@@ -176,9 +162,6 @@ Ink 文档。
 
 
 **Topics**：component-library, components, library, reactjs
-
-**中文Topics**：组件库, 成分, library, reactjs
-
 
 ---
 
@@ -206,8 +189,6 @@ Cross-Platform React Native UI Toolkit
 
 **Topics**：android, cross-platform, hacktoberfest, ios, mobile-app, react, react-native, ui, ui-components
 
-
-
 ---
 
 ### 8. huggingface/agents-course
@@ -233,8 +214,6 @@ This repository contains the Hugging Face Agents Course.
 
 
 **Topics**：agentic-ai, agents, course, huggingface, langchain, llamaindex, smolagents
-
-
 
 ---
 
@@ -262,8 +241,6 @@ Open-source AI orchestration framework for building context-engineered, producti
 
 **Topics**：agent, agents, ai, gemini, generative-ai, gpt-4, information-retrieval, large-language-models, llm, machine-learning, nlp, orchestration, python, pytorch, question-answering, rag, retrieval-augmented-generation, semantic-search, summarization, transformers
 
-
-
 ---
 
 ### 10. cloudflare/cloudflare-docs
@@ -289,8 +266,6 @@ Cloudflare 的文档
 
 
 **Topics**：cloudflare, docs, hacktoberfest, markdown, mdx
-
-
 
 ---
 
@@ -318,8 +293,6 @@ UI Library for Design Engineers. Animated components and effects you can copy an
 
 **Topics**：components, framer-motion, nextjs, react, shadcn-ui, tailwindcss, typescript
 
-
-
 ---
 
 ### 12. wix/react-native-navigation
@@ -345,8 +318,6 @@ React Native 的完整原生导航解决方案
 
 
 **Topics**：hacktoberfest, navigation, navigator, react-native, react-native-navigation
-
-
 
 ---
 
@@ -374,8 +345,6 @@ A collection of modern, server-safe React hooks – from the ui.dev team
 
 **Topics**：astro, blog, hooks, react, react-hooks, vercel
 
-
-
 ---
 
 ### 14. all-contributors/allcontributors.org
@@ -401,8 +370,6 @@ A collection of modern, server-safe React hooks – from the ui.dev team
 
 
 **Topics**：acknowledgements, all-contributors, contributors, open-source-tooling, opensource, opensource-management, recognition
-
-
 
 ---
 
@@ -430,9 +397,6 @@ Top JavaScript interview questions and answers for Frontend Engineers (updated f
 
 **Topics**：front-end-development, interviews, javascript, javascript-interview-questions, react, reactjs, web-development
 
-**中文Topics**：前端开发, 采访, javascript, javascript 面试问题, react, 反应js, 网络开发
-
-
 ---
 
 ### 16. phuocng/csslayout
@@ -458,8 +422,6 @@ A collection of popular layouts and patterns made with CSS. Now it has 100+ patt
 
 
 **Topics**：css, css-grid, flexbox, flexbox-layout, grid-layout, reactjs, typescript, webpack
-
-
 
 ---
 
@@ -487,8 +449,6 @@ Official Discord Developer Docs
 
 **Topics**：discord, discord-api, discordapp, memescale
 
-
-
 ---
 
 ### 18. expressjs/expressjs.com
@@ -514,8 +474,6 @@ Express.js 网站
 
 
 **Topics**：express, expressjs, javascript, nodejs, website
-
-
 
 ---
 
@@ -543,8 +501,6 @@ What's your favorite JavaScript single LOC (line of code)?
 
 **Topics**：eleventy, javascript, javascript-utils, js-tips, one-line-code, one-liner, tips-and-tricks
 
-
-
 ---
 
 ### 20. phuocng/html-dom
@@ -570,8 +526,6 @@ Common tasks of managing HTML DOM with vanilla JavaScript. Give me 1 ⭐if it’
 
 
 **Topics**：document-object-model, dom, dom-api, dom-manipulation, html, javascript, typescript
-
-
 
 ---
 
@@ -599,8 +553,6 @@ AI 原生开源 Next.js 商务。由条纹提供支持。使用类型安全的 C
 
 **Topics**：ai-friendly, ai-native, bun, commerce, nextjs, reactjs, stripe, tailwindcss, typescript
 
-
-
 ---
 
 ### 22. getbem/getbem.github.io
@@ -626,8 +578,6 @@ Get BEM to all people in simplest way
 
 
 **Topics**：bem, css, getbem
-
-
 
 ---
 
@@ -655,8 +605,6 @@ This repo contains the Hugging Face Deep Reinforcement Learning Course.
 
 **Topics**：deep-learning, deep-reinforcement-learning, reinforcement-learning, reinforcement-learning-excercises
 
-
-
 ---
 
 ### 24. greatfrontend/top-reactjs-interview-questions
@@ -683,8 +631,6 @@ Most important React.js interview questions for busy Frontend Engineers (updated
 
 **Topics**：front-end-development, interviews, javascript, react, react-interview-questions, reactjs
 
-
-
 ---
 
 ### 25. lvwzhen/law-cn-ai
@@ -708,9 +654,6 @@ Most important React.js interview questions for busy Frontend Engineers (updated
 
 
 **Topics**：chatgpt, law, openai
-
-**中文Topics**：聊天室, 法律, openai
-
 
 ---
 
@@ -738,8 +681,6 @@ A technical explainer by @kognise of how your computer runs programs, from start
 
 **Topics**：cpu, elf, linux, linux-kernel
 
-
-
 ---
 
 ### 27. trigaten/Learn_Prompting
@@ -765,8 +706,6 @@ Learn Prompting 提供的提示工程、生成式 AI 和 LLM 指南 |加入我�
 
 
 **Topics**：chatgpt, chatgpt-api, deep-learning, gpt-3, gpt-4, gpt-4-api, gpt3, large-language-models, llm, machine-learning, nlp, openai-api, prompt-engineering, prompt-toolkit, prompt-tuning, prompting, transformers
-
-
 
 ---
 
@@ -794,8 +733,6 @@ A collection of JavaScript modern interview code challenges for beginners to exp
 
 **Topics**：challenges, coding-interview, frontend, frontend-challenge, frontend-development, frontend-framework, hacktoberfest, interview-preparation, interview-questions, interviewers, javascript, javascript-challenges, javascript-interview, javascript-interview-questions, javascript-modern-interview, web
 
-
-
 ---
 
 ### 29. openui/open-ui
@@ -821,8 +758,6 @@ Maintain an open standard for UI and promote its adherence and adoption.
 
 
 **Topics**：standards, ui, ux, w3c, web-components
-
-
 
 ---
 

@@ -1,7 +1,7 @@
 # 💻 CSS 热门项目 - 第 2 页
 
 > 使用 CSS 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **117** 个项目
 （第 2/2 页）
@@ -33,8 +33,6 @@ A best-practices CSS foundation
 
 **Topics**：css, normalization, opinionated
 
-
-
 ---
 
 ### 102. kazzkiq/balloon.css
@@ -60,8 +58,6 @@ Simple tooltips made of pure CSS
 
 
 **Topics**：css, html, less, sass, tooltip
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Ultra-lightweight, zero dependency, semantic HTML, CSS, JS UI library. ~8KB min+
 
 **Topics**：component-library, css, css-framework, dashboard-design, semantic-html, semantic-web, ui-components, ui-design, web-ui, web-ui-framework, webcomponents
 
-
-
 ---
 
 ### 104. mozilla/Fira
@@ -116,8 +110,6 @@ DEPRECATED - Mozilla's new typeface, used in Firefox OS
 
 
 **Topics**：abandoned, unmaintained
-
-
 
 ---
 
@@ -145,8 +137,6 @@ A distraction-free and highly customizable theme for Obsidian.
 
 **Topics**：dark-mode, dark-theme, light-theme, obsidian, obsidian-md, obsidian-theme, theme
 
-
-
 ---
 
 ### 106. pattle/simpsons-in-css
@@ -172,8 +162,6 @@ CSS 中的辛普森一家角色
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -201,8 +189,6 @@ A modular minifier, built on top of the PostCSS ecosystem.
 
 **Topics**：css, cssnano, minification, optimisation, postcss
 
-
-
 ---
 
 ### 108. cssanimation/css-animation-101
@@ -228,8 +214,6 @@ Learn how to bring animation to your web projects
 
 
 **Topics**：animation, css, ebook, free
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Michael Abrash 的图形编程黑皮书的 Markdown 源代码
 
 **Topics**：-
 
-
-
 ---
 
 ### 110. zarazhangrui/codebase-to-course
@@ -284,8 +266,6 @@ Claude Code 技能可将任何代码库转变为适合非技术氛围编码人�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -313,8 +293,6 @@ Design and development standards to align and guide your project.
 
 **Topics**：-
 
-
-
 ---
 
 ### 112. BingyanStudio/LapisCV
@@ -340,8 +318,6 @@ Design and development standards to align and guide your project.
 
 
 **Topics**：obsidian, resume-builder, resume-template, typora, vscode-extension
-
-
 
 ---
 
@@ -369,8 +345,6 @@ Unobtrusive page transitions with jQuery.
 
 **Topics**：-
 
-
-
 ---
 
 ### 114. MrOtherGuy/firefox-csshacks
@@ -396,8 +370,6 @@ Collection of userstyles affecting the browser
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -425,8 +397,6 @@ macOS Big Sur 风格的流行应用程序的替换图标
 
 **Topics**：hacktoberfest, hacktoberfest2020, icons, macos, macos-big-sur, replacements-icons
 
-
-
 ---
 
 ### 116. assemble/assemble
@@ -453,8 +423,6 @@ Get the rocks out of your socks! Assemble makes you fast at web development! Use
 
 **Topics**：assemble, blog-engine, build, css, docs, documentation, generator, grunt, gulp, html, html-templates, javascript, markdown, md, nodejs, pwa, scaffold, static-site, static-site-generator, templates
 
-
-
 ---
 
 ### 117. Nutlope/hallmark
@@ -480,8 +448,6 @@ Claude Code、Cursor、Codex 的防 AI 设计技巧。
 
 
 **Topics**：-
-
-
 
 ---
 

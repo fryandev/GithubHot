@@ -1,7 +1,7 @@
 # 💻 Assembly 热门项目
 
 > 使用 Assembly 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **14** 个项目
 
@@ -33,9 +33,6 @@ Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar
 
 **Topics**：agc, apollo, hacktoberfest, nasa
 
-**中文Topics**：agc, apollo, hacktoberfest, nasa
-
-
 ---
 
 ### 2. microsoft/MS-DOS
@@ -61,9 +58,6 @@ MS-DOS 1.25、2.0 和 4.0 的原始源代码，供参考使用
 
 
 **Topics**：ms-dos
-
-**中文Topics**：ms-dos
-
 
 ---
 
@@ -91,8 +85,6 @@ Collection of malware source code for a variety of platforms in an array of diff
 
 **Topics**：malware, malware-detection, malware-development, malware-research
 
-
-
 ---
 
 ### 4. mytechnotalent/Reverse-Engineering
@@ -118,9 +110,6 @@ A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-b
 
 
 **Topics**：arm, assembly, assembly-language, assembly-language-programming, avr, c, c-plus-plus, cyber-security, cybersecurity, go, golang, hacking, malware, reverse-engineering, reverse-engineering-tutorial, risc-v, rust, wasm, x64, x86
-
-**中文Topics**：手臂, 集会, 汇编语言, 汇编语言编程, 平均电压, c, c-加-加, 网络安全, 网络安全, go, 戈兰, 黑客攻击, malware, 逆向工程, 逆向工程教程, risc-v, rust, wasm, x64, x86
-
 
 ---
 
@@ -148,8 +137,6 @@ Hello world in every computer language.  Thanks to everyone who contributes to t
 
 **Topics**：esolangs, example-code, hacktoberfest, hello-world
 
-
-
 ---
 
 ### 6. kanaka/mal
@@ -175,8 +162,6 @@ mal - 口齿不清
 
 
 **Topics**：bash, c, c-plus-plus, c-sharp, clojure, docker, java, javascript, learn-to-code, lisp, lisp-interpreter, makefile, mal, php, python, r, ruby, scala, swift, webassembly
-
-
 
 ---
 
@@ -204,8 +189,6 @@ File formats dissections and more...
 
 **Topics**：dissection, fileformats, patreon, poster
 
-
-
 ---
 
 ### 8. dspinellis/unix-history-repo
@@ -231,8 +214,6 @@ Continuous Unix commit history from 1970 until today
 
 
 **Topics**：bell-labs, berkeley, evolution, freebsd, history, snapshot, unix
-
-
 
 ---
 
@@ -260,8 +241,6 @@ A running-jumping-swordfighting game I made on the Apple II from 1985-89
 
 **Topics**：-
 
-
-
 ---
 
 ### 10. BLAKE3-team/BLAKE3
@@ -287,8 +266,6 @@ BLAKE3 加密哈希函数的官方 Rust 和 C 实现
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -316,8 +293,6 @@ Disassembly of Pokémon Red/Blue
 
 **Topics**：disassembly, gameboy, gbz80, pokemon, reverse-engineering
 
-
-
 ---
 
 ### 12. cirosantilli/x86-bare-metal-examples
@@ -341,9 +316,6 @@ Dozens of minimal operating systems to learn x86 system programming. Tested on U
 
 
 **Topics**：assembly, bare-metal, baremetal, x64, x86, x86-64
-
-**中文Topics**：集会, bare-metal, 裸机, x64, x86, x86-64
-
 
 ---
 
@@ -371,8 +343,6 @@ Apple Silicon Mac 上的 ARM64 汇编简介
 
 **Topics**：aarch64, apple, apple-silicon, arm, arm64, assembler, assembly, clang-assembler, darwin, ios, m1, mach-o, macos
 
-
-
 ---
 
 ### 14. microsoft/BASIC-M6502
@@ -398,8 +368,6 @@ Microsoft BASIC for 6502 Microprocessor - Version 1.1
 
 
 **Topics**：6502-assembly
-
-
 
 ---
 

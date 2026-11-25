@@ -1,7 +1,7 @@
 # 💻 JavaScript 热门项目 - 第 19 页
 
 > 使用 JavaScript 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1823** 个项目
 （第 19/19 页）
@@ -33,8 +33,6 @@ JavaScript 的类似 SublimeText 的快速模糊搜索。
 
 **Topics**：filter, fuzzy, javascript, search, sublime
 
-
-
 ---
 
 ### 1802. vadimdemedes/tailwind-rn
@@ -60,8 +58,6 @@ JavaScript 的类似 SublimeText 的快速模糊搜索。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ JavaScript 的类似 SublimeText 的快速模糊搜索。
 
 **Topics**：threading, web-worker, web-workers
 
-
-
 ---
 
 ### 1804. jlongster/absurd-sql
@@ -116,8 +110,6 @@ sqlite3 在你的 indexeddb 中（希望很快会有更好的后端）
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -145,8 +137,6 @@ ECMAScript 针对已删除类型语法的提案 - 第 1 阶段
 
 **Topics**：-
 
-
-
 ---
 
 ### 1806. segmentio/myth
@@ -172,8 +162,6 @@ CSS 预处理器，其作用类似于未来版本规范的填充程序。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Happiness in the form of faster webpack build times.
 
 **Topics**：build-tool, performance, webpack
 
-
-
 ---
 
 ### 1808. stackryze/FreeDomains
@@ -228,8 +214,6 @@ Stackryze 域名：适合所有人的免费域名，立即领取。
 
 
 **Topics**：developer-tools, dns, domain, freedomain, homelab, hosting, opensource
-
-
 
 ---
 
@@ -257,8 +241,6 @@ sync gas code to github
 
 **Topics**：chrome-extension, diff-dialog, gas, gas-editor, github, github-api, github-enterprise, google-apps-script
 
-
-
 ---
 
 ### 1810. DietrichGebert/ponytail
@@ -284,9 +266,6 @@ Makes your AI agent think like the laziest senior dev in the room. The best code
 
 
 **Topics**：agent-skills, ai-agents, claude, claude-code, claude-code-plugin, cursor-rules, developer-tools, llm, prompt-engineering, yagni
-
-**中文Topics**：智能体技能, AI智能体, claude, Claude-Code, Claude-Code插件, Cursor规则, 开发者工具, llm, 提示词工程, yagni
-
 
 ---
 
@@ -314,8 +293,6 @@ Codex Dream Skin
 
 **Topics**：-
 
-
-
 ---
 
 ### 1812. citrolabs/ego-lite
@@ -342,9 +319,6 @@ AI 代理运行浏览器自动化的最快浏览器，专为与您的 AI 代理�
 
 **Topics**：agent-skills, ai-agent, automation, browser, browser-automation, claude-code, codex, hermes-agent, skills, skills-sh
 
-**中文Topics**：agent-skills, ai-agent, automation, browser, browser-automation, claude-code, codex, hermes-agent, skills, skills-sh
-
-
 ---
 
 ### 1813. bilawalsidhu/gods-eye-view
@@ -368,9 +342,6 @@ A spy satellite simulator in your browser, except the data is real. Live open so
 
 
 **Topics**：3d-globe, cesium, flight-tracking, geospatial, geospatial-intelligence, gis, osint, photogrammetry, satellite-tracking, spatial-intelligence, webgl, worldview
-
-**中文Topics**：3d-globe, cesium, flight-tracking, geospatial, geospatial-intelligence, gis, osint, photogrammetry, satellite-tracking, spatial-intelligence, webgl, worldview
-
 
 ---
 
@@ -396,8 +367,6 @@ A coding-agent skill for multi-phase security audits with independently verified
 
 **Topics**：-
 
-
-
 ---
 
 ### 1815. DuarteSantos8/openGym
@@ -421,9 +390,6 @@ Self-hosted gym & body-weight tracker — plan routines, log workouts (supersets
 
 
 **Topics**：bodyweight, docker, fitness, fitness-tracker, gym, health, mcp, nodejs, passkeys, progressive-web-applications, pwa, react, self-hosted, self-hosting, vite, webauthn, weightlifting, workout-tracker
-
-**中文Topics**：bodyweight, docker, fitness, fitness-tracker, gym, health, mcp, nodejs, passkeys, progressive-web-applications, pwa, react, self-hosted, self-hosting, vite, webauthn, weightlifting, workout-tracker
-
 
 ---
 
@@ -449,8 +415,6 @@ Self-hosted gym & body-weight tracker — plan routines, log workouts (supersets
 
 **Topics**：-
 
-
-
 ---
 
 ### 1817. wheresryan22/anatomy
@@ -474,9 +438,6 @@ An agent skill for creating detailed, interactive isometric illustrations of rea
 
 
 **Topics**：agent-skill, open-source, svg, vizualization
-
-**中文Topics**：agent-skill, open-source, svg, vizualization
-
 
 ---
 
@@ -502,8 +463,6 @@ An agent skill for creating detailed, interactive isometric illustrations of rea
 
 **Topics**：-
 
-
-
 ---
 
 ### 1819. HeyPuter/everything
@@ -527,9 +486,6 @@ We're rebuilding and open-sourcing the world’s software from scratch.
 
 
 **Topics**：adobe, cad, microsoft, office, photoshop, saas, spreadsheet
-
-**中文Topics**：adobe, cad, microsoft, office, photoshop, saas, spreadsheet
-
 
 ---
 
@@ -555,9 +511,6 @@ Answer me with HTML — an agent skill that answers hard questions with a one-pa
 
 **Topics**：agent-skill, ai-agent, claude-code, claude-code-skill, claude-skill, claude-skills, cli, diagram, dsh-plugin, explainer, html, llm, ste100
 
-**中文Topics**：agent-skill, ai-agent, claude-code, claude-code-skill, claude-skill, claude-skills, cli, diagram, dsh-plugin, explainer, html, llm, ste100
-
-
 ---
 
 ### 1821. heydamir/unslop
@@ -581,8 +534,6 @@ A Claude skill that turns vibecoded, AI-looking UI into a designed interface
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -608,9 +559,6 @@ A Claude skill that turns vibecoded, AI-looking UI into a designed interface
 
 **Topics**：agent-skills, animation, canvas, claude-code-plugin, gamedev, pixel-art, sprite-sheet, vfx
 
-**中文Topics**：agent-skills, animation, canvas, claude-code-plugin, gamedev, pixel-art, sprite-sheet, vfx
-
-
 ---
 
 ### 1823. JenkinWoo/sheeridVerify
@@ -634,8 +582,6 @@ A Claude skill that turns vibecoded, AI-looking UI into a designed interface
 
 
 **Topics**：-
-
-
 
 ---
 

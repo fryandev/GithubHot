@@ -1,7 +1,7 @@
 # 嵌入式 / IoT - 第 2 页
 
 > 嵌入式 / IoT 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **125** 个项目
 （第 2/2 页）
@@ -33,8 +33,6 @@ Open source platform for iot , 6 min Quick Deployment,10M devices connection,Car
 
 **Topics**：dgiot, industrial-iot, iot, iot-platform, iot-server, modbus, modbus-protocol, modbus-tcp, mqtt, mqtt-broker, mqtt-server, opc, opc-server, plc, plc-controller
 
-
-
 ---
 
 ### 102. hzeller/rpi-rgb-led-matrix
@@ -60,8 +58,6 @@ Controlling up to three chains of 64x64, 32x32, 16x32 or similar RGB LED display
 
 
 **Topics**：gpio, led-panels, multiplexing, raspberry-pi, rgb-panels
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Controlling up to three chains of 64x64, 32x32, 16x32 or similar RGB LED display
 
 **Topics**：coap, gateway, internet-of-things, iot, iot-platform, jwt, micorservice, modbus, mqtt, multitenant, nosql, opc-ua, real-time, rule-engine, thingsboard, token, tsl, websocket
 
-
-
 ---
 
 ### 104. hylang/hy
@@ -116,8 +110,6 @@ A dialect of Lisp that's embedded in Python
 
 
 **Topics**：compiler, hy, lisps, macros, metaprogramming, python
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Tengine 是一款用于嵌入式设备的精简型高性能模块化推理引擎
 
 **Topics**：acl, arm, artificial-intelligence, cnn, container, cuda, machine-learning, mips, npu, nvdla, onnx, pytorch, riscv, supperedge, tensorflow, tensorrt, x86-64
 
-
-
 ---
 
 ### 106. openinterpreter/01
@@ -172,8 +162,6 @@ The #1 open-source voice interface for desktop, mobile, and ESP32 chips.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -201,8 +189,6 @@ A collection of scripts to flash Tuya IoT devices to alternative firmwares
 
 **Topics**：35c3, esp8266, iot, mqtt, smarthome, tuya, tuya-smart
 
-
-
 ---
 
 ### 108. rhaiscript/rhai
@@ -228,8 +214,6 @@ Rhai - Rust 的嵌入式脚本语言。
 
 
 **Topics**：embedded, embedded-scripting-language, no-std, rhai, scripting-engine, scripting-language, wasm, webassembly
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Awesome IoT. A collaborative list of great resources about IoT Framework, Librar
 
 **Topics**：awesome-iot, awesome-list, azure-iot, iot, iot-application, iot-cloud, iot-device, iot-platform
 
-
-
 ---
 
 ### 110. blueimp/JavaScript-Load-Image
@@ -284,8 +266,6 @@ Load images provided as File or Blob objects or via URL. Retrieve an optionally 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -313,8 +293,6 @@ An open source quadruped robot pet framework for developing Boston Dynamics-styl
 
 **Topics**：ai, arduino, block-coding, education, iot, legged-robot, quadruped, quadruped-robot-gaits, raspberry-pi, robot-cat, robot-dog, robot-kit, robot-pet, robotics, robotics-education, simulation, stem, visual-programming, walking
 
-
-
 ---
 
 ### 112. arduino/arduino-cli
@@ -340,8 +318,6 @@ Arduino 命令行工具
 
 
 **Topics**：arduino, cli, command-line, golang, tooling-team
-
-
 
 ---
 
@@ -369,8 +345,6 @@ An IoT Solution,Blinker library for embedded hardware. Works with Arduino R4, ES
 
 **Topics**：arduino, ble, blinker, embedded, esp32, esp8266, hardware, iot, mqtt, nbiot, websockets, wifi, wifiduino
 
-
-
 ---
 
 ### 114. chromiumembedded/cef
@@ -396,8 +370,6 @@ Chromium 嵌入式框架 (CEF)。用于将基于 Chromium 的浏览器嵌入其�
 
 
 **Topics**：browser, cef, chromium, framework
-
-
 
 ---
 
@@ -425,8 +397,6 @@ Raspberry Pi config for all things Internet.
 
 **Topics**：-
 
-
-
 ---
 
 ### 116. F5OEO/rpitx
@@ -452,8 +422,6 @@ RF transmitter for Raspberry Pi
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -481,8 +449,6 @@ P4wnP1 是一个高度可定制的 USB 攻击平台，基于低成本 Raspberry 
 
 **Topics**：-
 
-
-
 ---
 
 ### 118. SPLWare/esProc
@@ -508,8 +474,6 @@ esProc SPL is a JVM-based programming language designed for structured data comp
 
 
 **Topics**：cluster-computing, database, dataset, esproc, java, sql
-
-
 
 ---
 
@@ -537,8 +501,6 @@ Embedded JavaScript templates for node
 
 **Topics**：-
 
-
-
 ---
 
 ### 120. cberner/redb
@@ -564,8 +526,6 @@ An embedded key-value database in pure Rust
 
 
 **Topics**：rust
-
-
 
 ---
 
@@ -593,8 +553,6 @@ Minimalist Minecraft server for memory-restrictive embedded systems
 
 **Topics**：-
 
-
-
 ---
 
 ### 122. hyperlight-dev/hyperlight
@@ -620,8 +578,6 @@ Hyperlight 是一个轻量级虚拟机管理器 (VMM)，旨在嵌入到应用程
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -649,8 +605,6 @@ Blinker python library for hardware. Works with Raspberry Pi, Banan Pi, Linux de
 
 **Topics**：ble, blinker, embedded, hardware, linux, mqtt, respberry-pi, websocket, wifi, windows
 
-
-
 ---
 
 ### 124. blinker-iot/blinker-js
@@ -677,8 +631,6 @@ Blinker node.js library for hardware. Works with Raspberry Pi, Banana Pi, linux,
 
 **Topics**：iot, linux, mqtt, raspberry-pi, typescript
 
-
-
 ---
 
 ### 125. cordiverse/cordis
@@ -704,9 +656,6 @@ Meta-Framework of Spatiotemporal Composability
 
 
 **Topics**：effect, framework, nodejs, plugin
-
-**中文Topics**：效果, 框架, nodejs, 插件
-
 
 ---
 

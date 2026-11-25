@@ -1,7 +1,7 @@
 # 💻 Pascal 热门项目
 
 > 使用 Pascal 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **5** 个项目
 
@@ -33,8 +33,6 @@ RDP 包装库
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. cheat-engine/cheat-engine
@@ -60,8 +58,6 @@ Cheat Engine. A development environment focused on modding
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Free Zip / Unzip software and Rar file extractor. Cross-platform file and archiv
 
 **Topics**：archiver, brotli, compression, encryption, extractor, paq, peazip, rar, zip, zstandard
 
-
-
 ---
 
 ### 4. HeidiSQL/HeidiSQL
@@ -117,8 +111,6 @@ A lightweight client for managing MariaDB, MySQL, SQL Server, PostgreSQL, SQLite
 
 **Topics**：delphi, firebird-database, freepascal, gtk2, heidisql, icons8, interbase, lazarus-ide, linux, macos, mariadb, mssql, mysql, postgresql, sql, sqlite, sqlite3, windows
 
-
-
 ---
 
 ### 5. jrsoftware/issrc
@@ -144,8 +136,6 @@ Inno Setup 是一个由 Jordan Russell 和 Martijn Laan 开发的用于 Windows 
 
 
 **Topics**：inno-setup, installer
-
-
 
 ---
 

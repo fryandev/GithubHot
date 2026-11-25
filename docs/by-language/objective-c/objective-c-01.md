@@ -1,7 +1,7 @@
 # 💻 Objective-C 热门项目 - 第 1 页
 
 > 使用 Objective-C 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **160** 个项目
 （第 1/2 页）
@@ -33,8 +33,6 @@ A delightful networking framework for iOS, macOS, watchOS, and tvOS.
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. dcloudio/uni-app
@@ -60,9 +58,6 @@ A cross-platform framework using Vue.js
 
 
 **Topics**：android, cross-platform, crossplatform, hbuilderx, ios, javascript, miniprogram, uni, uni-app, uniapp, vue, vue3
-
-**中文Topics**：android, 跨平台, 跨平台, hbuilderx, ios, javascript, 小程序, uni, uni-app, uniapp, vue, vue3
-
 
 ---
 
@@ -90,8 +85,6 @@ Asynchronous image downloader with cache support as a UIImageView category
 
 **Topics**：cache, carthage, cocoapods, gif, heif, image, ios, jpeg, macos, objective-c, png, sdwebimage, swift, visionos, watchos, webp
 
-
-
 ---
 
 ### 4. MustangYM/WeChatExtension-ForMac
@@ -117,8 +110,6 @@ Mac微信插件
 
 
 **Topics**：alfred, macos, wechat, wechat-macos, wechat-plugin, weixin-plugin
-
-
 
 ---
 
@@ -146,8 +137,6 @@ An open source iOS framework for GPU-based image and video processing
 
 **Topics**：-
 
-
-
 ---
 
 ### 6. opa334/TrollStore
@@ -173,8 +162,6 @@ Jailed iOS app that can install IPAs permanently with arbitary entitlements and 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -202,8 +189,6 @@ Harness the power of AutoLayout NSLayoutConstraints with a simplified, chainable
 
 **Topics**：-
 
-
-
 ---
 
 ### 8. jdg/MBProgressHUD
@@ -229,8 +214,6 @@ MBProgressHUD + 自定义
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -258,8 +241,6 @@ Realm 是一个移动数据库：Core Data 和 SQLite 的替代品
 
 **Topics**：database, ios, mobile, mobile-database, objective-c, realtime, swift, sync, threadsafe
 
-
-
 ---
 
 ### 10. gnachman/iTerm2
@@ -285,8 +266,6 @@ iTerm2 是 Mac OS X 的终端仿真器，可以做一些令人惊奇的事情。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -314,8 +293,6 @@ iOS 组件的集合。
 
 **Topics**：-
 
-
-
 ---
 
 ### 12. CoderMJLee/MJRefresh
@@ -341,8 +318,6 @@ An easy way to use pull-to-refresh.
 
 
 **Topics**：objective-c, refresh
-
-
 
 ---
 
@@ -370,8 +345,6 @@ An iOS/OSX bridge for sending messages between Obj-C and JavaScript in UIWebView
 
 **Topics**：-
 
-
-
 ---
 
 ### 14. TKkk-iOSer/WeChatPlugin-MacOS
@@ -395,9 +368,6 @@ An iOS/OSX bridge for sending messages between Obj-C and JavaScript in UIWebView
 
 
 **Topics**：alfred-workflow, macos, plugin, tweak, wechat, weixin
-
-**中文Topics**：阿尔弗雷德工作流程, macos, 插件, 调整, 微信, 微信
-
 
 ---
 
@@ -425,8 +395,6 @@ SQLite 的 Cocoa / Objective-C 包装器
 
 **Topics**：-
 
-
-
 ---
 
 ### 16. FLEXTool/FLEX
@@ -452,8 +420,6 @@ An in-app debugging and exploration tool for iOS
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -481,8 +447,6 @@ Staggeringly powerful macOS desktop automation with Lua
 
 **Topics**：automation, hammerspoon, irc, lua, macos, mjolnir, objective-c, osx
 
-
-
 ---
 
 ### 18. robbiehanson/CocoaAsyncSocket
@@ -508,8 +472,6 @@ Asynchronous socket networking library for Mac and iOS
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -537,8 +499,6 @@ A fast & simple, yet powerful & flexible logging framework for macOS, iOS, tvOS,
 
 **Topics**：carthage, cocoalumberjack, cocoapods, ios, log, logger, logging, lumberjack, macos, objective-c, spm, swift, swift-package-manager, tvos, visionos, watchos
 
-
-
 ---
 
 ### 20. SVProgressHUD/SVProgressHUD
@@ -564,8 +524,6 @@ A clean and lightweight progress HUD for your iOS and tvOS app.
 
 
 **Topics**：apple, carthage, cocoapods, hud, ios, objective-c, progress, svprogresshud, swift, tvos
-
-
 
 ---
 
@@ -593,8 +551,6 @@ KeyCastr，开源击键可视化工具
 
 **Topics**：-
 
-
-
 ---
 
 ### 22. nicklockwood/iCarousel
@@ -620,8 +576,6 @@ A simple, highly customisable, data-driven 3D carousel for iOS and Mac OS
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -649,9 +603,6 @@ A data-driven UICollectionView framework for building fast and flexible lists.
 
 **Topics**：diffing, instagram, ios, objective-c, uicollectionview
 
-**中文Topics**：差异化, instagram, ios, 目标-c, UI集合视图
-
-
 ---
 
 ### 24. eczarny/spectacle
@@ -677,8 +628,6 @@ Spectacle 允许您在不使用鼠标的情况下组织窗口。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -706,8 +655,6 @@ An elegant messages UI library for iOS
 
 **Topics**：ios, ios-ui, jsqmessagesviewcontroller, message, messaging, messenger, viewcontroller
 
-
-
 ---
 
 ### 26. dzenbot/DZNEmptyDataSet
@@ -733,8 +680,6 @@ A drop-in UITableView/UICollectionView superclass category for showing empty dat
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -762,8 +707,6 @@ JSPatch 使用 Objective-C 运行时桥接 Objective-C 和 Javascript。只需�
 
 **Topics**：hotfix, jsbridge, jspatch, objc-runtime
 
-
-
 ---
 
 ### 28. vicc/chameleon
@@ -789,8 +732,6 @@ Swift 和 Objective-C 的颜色框架（渐变颜色、十六进制代码支持�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -818,8 +759,6 @@ The Git interface you've been missing all your life has finally arrived.
 
 **Topics**：-
 
-
-
 ---
 
 ### 30. objective-see/LuLu
@@ -845,8 +784,6 @@ LuLu 是免费的开源 macOS 防火墙
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -874,8 +811,6 @@ Darwin/macOS emulation layer for Linux
 
 **Topics**：-
 
-
-
 ---
 
 ### 32. WenchaoD/FSCalendar
@@ -901,8 +836,6 @@ A fully customizable iOS calendar library, compatible with Objective-C and Swift
 
 
 **Topics**：calendar, carthage, cocoapods, ios, library, objective-c, swift
-
-
 
 ---
 
@@ -930,8 +863,6 @@ Cocoa 和 Cocoa Touch 的模型框架
 
 **Topics**：boilerplate, json, objective-c
 
-
-
 ---
 
 ### 34. magicalpanda/MagicalRecord
@@ -957,8 +888,6 @@ Super Awesome Easy Fetching for Core Data!
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -986,8 +915,6 @@ RestKit 是一个用于在 iOS 和 OS X 上使用和建模 RESTful Web 资源的
 
 **Topics**：-
 
-
-
 ---
 
 ### 36. shadowsocks/shadowsocks-iOS
@@ -1013,8 +940,6 @@ Removed according to regulations.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1042,8 +967,6 @@ Template auto layout cell for automatically UITableViewCell height calculating
 
 **Topics**：-
 
-
-
 ---
 
 ### 38. facebookincubator/SocketRocket
@@ -1069,8 +992,6 @@ A conforming Objective-C WebSocket client library.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1098,8 +1019,6 @@ A simple iOS photo and video browser with grid view, captions and selections.
 
 **Topics**：-
 
-
-
 ---
 
 ### 40. kevinzhow/PNChart
@@ -1125,8 +1044,6 @@ A simple and beautiful chart lib used in Piner and CoinsMan for iOS
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1154,8 +1071,6 @@ Powerful text framework for iOS to display and edit rich text.
 
 **Topics**：-
 
-
-
 ---
 
 ### 42. CoderMJLee/MJExtension
@@ -1181,8 +1096,6 @@ A fast, convenient and nonintrusive conversion framework between JSON and model.
 
 
 **Topics**：array, dictionary, json, model, objective-c
-
-
 
 ---
 
@@ -1210,8 +1123,6 @@ Xcode 的包管理器
 
 **Topics**：-
 
-
-
 ---
 
 ### 44. CodeTips/BaiduNetdiskPlugin-macOS
@@ -1235,8 +1146,6 @@ For macOS.百度网盘 破解SVIP、下载速度限制~
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1264,8 +1173,6 @@ UILabel 的直接替代品，支持属性、数据检测器、链接等
 
 **Topics**：-
 
-
-
 ---
 
 ### 46. Aufree/trip-to-iOS
@@ -1291,8 +1198,6 @@ A curated list of delightful iOS resources.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1320,8 +1225,6 @@ An easy way to add a simple, shimmering effect to any view in an iOS app.
 
 **Topics**：-
 
-
-
 ---
 
 ### 48. banchichen/TZImagePickerController
@@ -1347,8 +1250,6 @@ An easy way to add a simple, shimmering effect to any view in an iOS app.
 
 
 **Topics**：imagepicker, imagepickercontroller, imagepickerview, photokit, uiimagepickercontroller, videopicker
-
-
 
 ---
 
@@ -1376,8 +1277,6 @@ Draven's Blog
 
 **Topics**：analyze, article, ios, objective-c, sourcecode, swift
 
-
-
 ---
 
 ### 50. noah-nuebling/mac-mouse-fix
@@ -1403,8 +1302,6 @@ Mac 鼠标修复 - 让您的 10 美元鼠标比 Apple 触控板更好！
 
 
 **Topics**：3rd-party-mouse, invert-scrolling, mac-mouse, mouse, mouse-events, mousewheel, remap, remapping, scroll, scrolling, smooth-scrolling, symbolic-hotkeys, tools, utility
-
-
 
 ---
 
@@ -1432,8 +1329,6 @@ A software update framework for macOS
 
 **Topics**：framework, macos, software-update, update
 
-
-
 ---
 
 ### 52. sequelpro/sequelpro
@@ -1459,8 +1354,6 @@ MySQL/MariaDB database management for macOS
 
 
 **Topics**：macos, mysql, objective-c, sequelpro
-
-
 
 ---
 
@@ -1488,8 +1381,6 @@ Xcode 插件，可帮助您更轻松地为 Objective-C 和 Swift 编写文档注
 
 **Topics**：-
 
-
-
 ---
 
 ### 54. steipete/Aspects
@@ -1515,8 +1406,6 @@ Delightful, simple library for aspect oriented programming in Objective-C and Sw
 
 
 **Topics**：aspects, hooks, objective-c, objectivec, swift
-
-
 
 ---
 
@@ -1544,8 +1433,6 @@ iOS Objective-C 头文件源自运行时内省
 
 **Topics**：-
 
-
-
 ---
 
 ### 56. slackhq/SlackTextViewController
@@ -1571,8 +1458,6 @@ iOS Objective-C 头文件源自运行时内省
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1600,8 +1485,6 @@ Performant animated GIF engine for iOS
 
 **Topics**：-
 
-
-
 ---
 
 ### 58. renzifeng/ZFPlayer
@@ -1627,8 +1510,6 @@ Support customization of any player SDK and control layer(支持定制任何播�
 
 
 **Topics**：controlview, custom, player
-
-
 
 ---
 
@@ -1656,8 +1537,6 @@ iOS library for quickly displaying images while scrolling
 
 **Topics**：-
 
-
-
 ---
 
 ### 60. Cenmrev/V2RayX
@@ -1684,8 +1563,6 @@ macOS 上 v2ray-core 的 GUI
 
 **Topics**：-
 
-
-
 ---
 
 ### 61. Tencent/QMUI_iOS
@@ -1709,9 +1586,6 @@ QMUI iOS——致力于提高项目 UI 开发效率的解决方案
 
 
 **Topics**：ios, ios-ui, ui-components, uikit
-
-**中文Topics**：ios, ios 用户界面, ui组件, uikit
-
 
 ---
 
@@ -1739,8 +1613,6 @@ Mac 应用程序，显示所有正在运行的进程使用的所有打开的文�
 
 **Topics**：directories, domain-sockets, filter, gui, ip-sockets, lsof, macos, macos-app, macos-application, macosx, native-mac, native-mac-app, objective-c, open-files, osx, pipes, sloth, socket, unix, unix-domain-sockets
 
-
-
 ---
 
 ### 63. facebookarchive/three20
@@ -1766,8 +1638,6 @@ Three20 是一个面向 iPhone 开发者的 Objective-C 库
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1795,8 +1665,6 @@ A collection of awesome flat UI components for iOS.
 
 **Topics**：-
 
-
-
 ---
 
 ### 65. romaonthego/RESideMenu
@@ -1822,8 +1690,6 @@ iOS 7/8 风格的侧边菜单，带有视差效果。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1851,8 +1717,6 @@ YTKNetwork 是一个基于 AFNetworking 的高级请求工具。
 
 **Topics**：-
 
-
-
 ---
 
 ### 67. CEWendel/SWTableViewCell
@@ -1878,8 +1742,6 @@ An easy-to-use UITableViewCell subclass that implements a swippable content view
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1907,8 +1769,6 @@ An XMPP Framework in Objective-C for Mac and iOS
 
 **Topics**：-
 
-
-
 ---
 
 ### 69. tonymillion/Reachability
@@ -1934,8 +1794,6 @@ ARC and GCD Compatible Reachability Class for iOS and MacOS. Drop in replacement
 
 
 **Topics**：apple, objective-c, reachability, wwan
-
-
 
 ---
 
@@ -1963,8 +1821,6 @@ The ultimate API for iOS & OS X Auto Layout — impressively simple, immensely p
 
 **Topics**：autolayout, ios, purelayout
 
-
-
 ---
 
 ### 71. griddynamics/MMDrawerController
@@ -1990,8 +1846,6 @@ The ultimate API for iOS & OS X Auto Layout — impressively simple, immensely p
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2019,8 +1873,6 @@ iOS/Android 图像选择器，支持相机、视频、可配置压缩、多图�
 
 **Topics**：android, crop, cropping, image, ios, react, react-native, recording, video
 
-
-
 ---
 
 ### 73. jigish/slate
@@ -2046,8 +1898,6 @@ A window management application (replacement for Divvy/SizeUp/ShiftIt)
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2075,8 +1925,6 @@ Simple, modern, thread-safe key-value observing for iOS and OS X.
 
 **Topics**：-
 
-
-
 ---
 
 ### 75. BlocksKit/BlocksKit
@@ -2102,8 +1950,6 @@ The Objective-C block utilities you always wish you had.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2131,8 +1977,6 @@ CaptainHook 调整、徽标调整和命令行工具、修补 iOS 应用程序，
 
 **Topics**：cocoapods, ios, iosopendev, ipa, objective-c, reverse-engineering, theos, xcode
 
-
-
 ---
 
 ### 77. MatthewYork/DateTools
@@ -2158,8 +2002,6 @@ iOS 中的日期和时间变得简单
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2187,8 +2029,6 @@ The #1 HTTP server for iOS, macOS & tvOS (also includes web based uploader & Web
 
 **Topics**：-
 
-
-
 ---
 
 ### 79. johnezang/JSONKit
@@ -2212,8 +2052,6 @@ Objective-C JSON
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2241,8 +2079,6 @@ An easy to use UITableViewCell subclass that allows to display swippable buttons
 
 **Topics**：-
 
-
-
 ---
 
 ### 81. Kapeli/Dash-iOS
@@ -2269,8 +2105,6 @@ iOS 版 Dash 已停产。请查看 macOS 版 Dash。
 
 **Topics**：api, app, documentation, ipad, iphone, offline
 
-
-
 ---
 
 ### 82. gsdios/SDCycleScrollView
@@ -2294,8 +2128,6 @@ Autoscroll Banner.   无限循环图片、文字轮播器。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2323,8 +2155,6 @@ JSON 的神奇数据建模框架 - 允许快速创建智能数据模型。您可
 
 **Topics**：-
 
-
-
 ---
 
 ### 84. jverkoey/nimbus
@@ -2350,8 +2180,6 @@ iOS 框架的增长速度与其文档的增长速度一样快
 
 
 **Topics**：cocoapods, ios, objective-c, ui
-
-
 
 ---
 
@@ -2379,8 +2207,6 @@ UITextField subclass with floating labels - inspired by Matt D. Smith's design: 
 
 **Topics**：carthage, floating-labels, forms, objective-c, pod, ui-components, uikit
 
-
-
 ---
 
 ### 86. maderix/ANE
@@ -2407,8 +2233,6 @@ Training neural networks on Apple Neural Engine via reverse-engineered private A
 
 **Topics**：-
 
-
-
 ---
 
 ### 87. JackJiang2011/MobileIMSDK
@@ -2432,9 +2256,6 @@ Training neural networks on Apple Neural Engine via reverse-engineered private A
 
 
 **Topics**：harmonyos-next, html5, im, netty, nio, push, socket, tcp, udp, uniapp, websocket
-
-**中文Topics**：Harmonyos-下一个, html5, 我是, 网蒂, 尼奥, 推, 插座, TCP协议, UDP协议, 统一应用程序, websocket
-
 
 ---
 
@@ -2462,8 +2283,6 @@ MySQL/MariaDB database management for macOS
 
 **Topics**：hacktoberfest, macos, mariadb, mysql, objective-c, sequel, sequelace, sequelpro
 
-
-
 ---
 
 ### 89. facebookarchive/xctool
@@ -2489,8 +2308,6 @@ Apple xcodebuild 的扩展，可以更轻松地测试 iOS 和 macOS 应用程序
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2518,8 +2335,6 @@ This is an app for OS X that can (re)sign apps and bundle them into ipa files th
 
 **Topics**：-
 
-
-
 ---
 
 ### 91. pujiaxin33/JXCategoryView
@@ -2545,8 +2360,6 @@ A powerful and easy to use category view (segmentedcontrol, segmentview, pagingv
 
 
 **Topics**：category, categoryview, collectionview, indicator, ios, objective-c, page, pagecontrol, pageview, pagingview, scrollview, segment, segmentedcontrol, segmentedview
-
-
 
 ---
 
@@ -2574,8 +2387,6 @@ Send User Notifications on macOS from the command-line.
 
 **Topics**：command-line, notifications, objective-c, osx, ruby
 
-
-
 ---
 
 ### 93. pokeb/asi-http-request
@@ -2601,8 +2412,6 @@ Easy to use CFNetwork wrapper for HTTP requests, Objective-C,  Mac OS X and iPho
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2630,8 +2439,6 @@ An iOS framework to easily create a beautiful and engaging onboarding experience
 
 **Topics**：-
 
-
-
 ---
 
 ### 95. NJHu/iOSProject
@@ -2657,8 +2464,6 @@ iOS 项目包含一系列使用 Objective-C 开发的 iOS 应用程序演示；i
 
 
 **Topics**：animation, coreanimation, coregraphics, drawrect, gcd, ios-animation, ios-app, ios-demo, ios-ui, iosproject, nsoperation, nsthread, objective-c, runloop, runtime
-
-
 
 ---
 
@@ -2686,8 +2491,6 @@ One line of code to implement automatic layout.  一行代码搞定自动布局�
 
 **Topics**：-
 
-
-
 ---
 
 ### 97. MacPass/MacPass
@@ -2713,8 +2516,6 @@ A native macOS KeePass client
 
 
 **Topics**：autotype, kdbx, keepass, macos, macpass, objective-c, password, password-manager
-
-
 
 ---
 
@@ -2742,8 +2543,6 @@ Keep It Function - iOS 功能测试框架
 
 **Topics**：-
 
-
-
 ---
 
 ### 99. forkingdog/FDFullscreenPopGesture
@@ -2770,8 +2569,6 @@ A UINavigationController's category to enable fullscreen pop gesture with iOS7+ 
 
 **Topics**：-
 
-
-
 ---
 
 ### 100. robbiehanson/CocoaHTTPServer
@@ -2797,8 +2594,6 @@ A small, lightweight, embeddable HTTP server for Mac OS X or iOS applications
 
 
 **Topics**：-
-
-
 
 ---
 

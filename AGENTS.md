@@ -105,6 +105,7 @@ PYTHONPATH=src python -m github_hot.cli backfill-trends
 PYTHONPATH=src python -m github_hot.cli score
 PYTHONPATH=src python -m github_hot.cli classify
 PYTHONPATH=src python -m github_hot.cli translate
+PYTHONPATH=src python -m github_hot.cli fix-translations
 PYTHONPATH=src python -m github_hot.cli generate
 
 # 日常刷新（活跃度/趋势/翻译/文档会随时间自然变化）
@@ -223,8 +224,8 @@ ranking_date, fetched_at
 - `MLXBackend`：调用本地 `http://localhost:8080/v1/chat/completions`（需预先启动 `mlx_lm.server`），带 Semaphore(2) 并发限制
 - `GoogleTranslatorBackend`：基于 `deep_translator.GoogleTranslator`
 - `GoogletransBackend`：基于 `googletrans.Translator`（不同内部端点）
-- 技术专有名词白名单 `TECH_KEYWORDS`（120+ 词汇）不翻译
-- Topics 翻译采用批量拼接策略：用 `" | "` 将多个 topic 拼成一句一次性翻译，再拆分，减少 API 调用
+- 误译修正表 `TERM_FIXES`：译文返回后按表替换机翻产生的中文误名（`克劳德代码` → `Claude Code`、`美人鱼` → `Mermaid`、`编码剂` → `coding agent`、`线束` 只在固定搭配里换成 `harness`）
+- Topics 不翻译：GitHub topics 是标识符，保留英文原文，`topics_zh` 字段留空
 - 中文原文智能识别：中文字符占比 >30% 则直接保留
 
 ### `writer.py`
@@ -358,19 +359,15 @@ ls -la docs/by-language/ docs/by-category/
 
 ## 常见问题与修复模式
 
-### 1. 发现系统性翻译错误（如 "LLM" → "法学硕士"）
+### 1. 发现系统性翻译错误（如 "Claude" → "克劳德"）
 ```bash
-PYTHONPATH=src python3 -c "
-from github_hot.database import Database
-db = Database()
-db.conn.execute(\"UPDATE projects SET description_zh = REPLACE(description_zh, '法学硕士', 'LLM'), topics_zh = REPLACE(topics_zh, '法学硕士', 'LLM') WHERE description_zh LIKE '%法学硕士%' OR topics_zh LIKE '%法学硕士%'\")
-db.conn.commit()
-"
+PYTHONPATH=src python -m github_hot.cli fix-translations
 PYTHONPATH=src python -m github_hot.cli generate
 ```
+`fix-translations` 按 `TERM_FIXES` 修正全部已有译文，并清空历史遗留的 `topics_zh`。
 
-### 2. 新增技术名词到白名单
-编辑 `src/github_hot/translator.py` 中的 `TECH_KEYWORDS`，然后清空受影响项目的翻译并重新执行 `translate`。
+### 2. 新增误译词条
+把「错误写法 → 正确写法」加进 `src/github_hot/translator.py` 的 `TERM_FIXES`，长词排在短词之前，然后执行 `fix-translations`。只收录不会与其他含义冲突的词条，有正常含义的词只写固定搭配。
 
 ### 3. GraphQL 抓取大量数据
 ```bash

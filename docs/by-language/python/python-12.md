@@ -1,7 +1,7 @@
 # 💻 Python 热门项目 - 第 12 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2507** 个项目
 （第 12/26 页）
@@ -33,8 +33,6 @@ Python client for Baidu Yun (Personal Cloud Storage) 百度云/百度网盘Pytho
 
 **Topics**：-
 
-
-
 ---
 
 ### 1102. canonical/microk8s
@@ -60,8 +58,6 @@ MicroK8s 是一种小型、快速、单包 Kubernetes，适用于数据中心和
 
 
 **Topics**：cicd, developer-workstations, hacktoberfest, iot, k8s, kubernetes, snap
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Kimi Code CLI 是您的下一个 CLI 代理。
 
 **Topics**：-
 
-
-
 ---
 
 ### 1104. seatgeek/fuzzywuzzy
@@ -117,8 +111,6 @@ Python 中的模糊字符串匹配
 
 **Topics**：-
 
-
-
 ---
 
 ### 1105. Sitoi/dailycheckin
@@ -142,9 +134,6 @@ Python 中的模糊字符串匹配
 
 
 **Topics**：acfun, aliyundrive, baidu, bilibili, chatgpt, checkin, dailycheckin, docker, imaotai, iqiyi, kgqq, mimotion, pypi, python, qinglong, signin, smzdm, tieba, v2ex, youdaonote
-
-**中文Topics**：阿卡芬, 阿里云盘, 百度, 胆汁, 聊天室, 报到, 每日签到, docker, imaotai, 爱奇艺, 克格克, 动作, 皮皮, python, qinglong, 符号, smzdm, 你吃, v2ex, youdaonote
-
 
 ---
 
@@ -172,8 +161,6 @@ ChatRWKV 类似于 ChatGPT，但由 RWKV（100% RNN）语言模型提供支持�
 
 **Topics**：chatbot, chatgpt, language-model, pytorch, rnn, rwkv
 
-
-
 ---
 
 ### 1107. khuedoan/homelab
@@ -199,8 +186,6 @@ Fully automated homelab from empty disk to running services with a single comman
 
 
 **Topics**：ansible, argocd, devops, docker, fedora, gitops, helm, home-operations, homelab, k3s, k8s-at-home, kubernetes, netboot, pxe, self-hosting, terraform
-
-
 
 ---
 
@@ -228,8 +213,6 @@ Fully automated homelab from empty disk to running services with a single comman
 
 **Topics**：-
 
-
-
 ---
 
 ### 1109. Atarity/deploy-your-own-saas
@@ -255,8 +238,6 @@ List of "only yours" cloud services for everyday needs :black_flag:
 
 
 **Topics**：awesome, awesome-list, list, open-source, self-hosted
-
-
 
 ---
 
@@ -284,8 +265,6 @@ Python 数据。 Leaflet.js 地图。
 
 **Topics**：data-science, data-visualization, javascript, maps, python
 
-
-
 ---
 
 ### 1111. vvbbnn00/WARP-Clash-API
@@ -311,8 +290,6 @@ Python 数据。 Leaflet.js 地图。
 
 
 **Topics**：clash, cloudflare, docker, docker-compose, flask, shadowrocket, warp, warp-plus
-
-
 
 ---
 
@@ -340,9 +317,6 @@ Deep universal probabilistic programming with Python and PyTorch
 
 **Topics**：bayesian, bayesian-inference, deep-learning, machine-learning, probabilistic-modeling, probabilistic-programming, python, pytorch, variational-inference
 
-**中文Topics**：贝叶斯, 贝叶斯推理, 深度学习, 机器学习, 概率建模, 概率编程, python, pytorch, 变分推理
-
-
 ---
 
 ### 1113. conda/conda
@@ -368,8 +342,6 @@ A system-level, binary package and environment manager running on all major oper
 
 
 **Topics**：conda, package-management, python
-
-
 
 ---
 
@@ -397,8 +369,6 @@ The awesome document factory
 
 **Topics**：converter, css, html, pdf, python, weasyprint
 
-
-
 ---
 
 ### 1115. gruns/icecream
@@ -425,8 +395,6 @@ The awesome document factory
 
 **Topics**：debug, debugging, debugging-tool, inspects, library, print, python, python3
 
-
-
 ---
 
 ### 1116. TingsongYu/PyTorch_Tutorial
@@ -450,8 +418,6 @@ The awesome document factory
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -479,8 +445,6 @@ Multi-user anti-filtering panel, with an effortless installation and supporting 
 
 **Topics**：clash, clashforwindows, clashmeta, ech, hiddify, hysteria, hysteria2, reality, shadowsocks, shadowtls, sing-box, ssh, telegram-proxy, trojan, tuic, v2ray, vless, vmess, x-ui, xray
 
-
-
 ---
 
 ### 1118. YelpArchive/elastalert
@@ -506,8 +470,6 @@ Easy & Flexible Alerting With ElasticSearch
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -535,8 +497,6 @@ Easily fine-tune, evaluate and deploy Gemma 4, Qwen3.5, Qwen3.6, gpt-oss, DeepSe
 
 **Topics**：dpo, evaluation, fine-tuning, gpt-oss, gpt-oss-120b, gpt-oss-20b, inference, llama, llms, sft, slms, vlms
 
-
-
 ---
 
 ### 1120. nbedos/termtosvg
@@ -562,8 +522,6 @@ Record terminal sessions as SVG animations
 
 
 **Topics**：animation, cli, recorder, recording, shell, svg, svg-animations, terminal
-
-
 
 ---
 
@@ -591,8 +549,6 @@ A tutorial and implement of disease centered Medical knowledge graph and qa syst
 
 **Topics**：-
 
-
-
 ---
 
 ### 1122. togethercomputer/OpenChatKit
@@ -617,8 +573,6 @@ A tutorial and implement of disease centered Medical knowledge graph and qa syst
 
 **Topics**：-
 
-
-
 ---
 
 ### 1123. lining0806/PythonSpiderNotes
@@ -642,9 +596,6 @@ Python入门网络爬虫之精华版
 
 
 **Topics**：captcha, cookie, python, scrapy, selenium, wechat, zhihu
-
-**中文Topics**：验证码, cookie, python, 刮毛, 硒, 微信, 知乎
-
 
 ---
 
@@ -672,8 +623,6 @@ Pytorch implementation of our method for high-resolution (e.g. 2048x1024) photor
 
 **Topics**：-
 
-
-
 ---
 
 ### 1125. CTFd/CTFd
@@ -699,8 +648,6 @@ CTFs as you need them
 
 
 **Topics**：ctf, ctfd, education, flask, security
-
-
 
 ---
 
@@ -728,8 +675,6 @@ AI Toolkit for Healthcare Imaging
 
 **Topics**：deep-learning, healthcare-imaging, medical-image-computing, medical-image-processing, monai, python3, pytorch
 
-
-
 ---
 
 ### 1127. snakers4/silero-vad
@@ -755,8 +700,6 @@ Silero VAD：预先训练的企业级语音活动检测器
 
 
 **Topics**：onnx, onnx-runtime, onnxruntime, pytorch, speech, speech-processing, vad, voice-activity-detection, voice-commands, voice-control, voice-detection, voice-recognition
-
-
 
 ---
 
@@ -784,8 +727,6 @@ EfficientNet 的 PyTorch 实现
 
 **Topics**：efficientnet-pytorch, feature-extraction, imagenet, pretrained-models
 
-
-
 ---
 
 ### 1129. microsoft/UFO
@@ -811,8 +752,6 @@ UFO³：编织数字特工银河
 
 
 **Topics**：agent, automation, copilot, gui, llm, windows
-
-
 
 ---
 
@@ -840,8 +779,6 @@ A sound cloning tool with a web interface, using your voice or any sound to reco
 
 **Topics**：clonevoice, speech-analysis, sts, tts, voice-assistant
 
-
-
 ---
 
 ### 1131. bytedance/monolith
@@ -867,8 +804,6 @@ A Lightweight Recommendation System
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -896,8 +831,6 @@ Typed interactions with the GitHub API v3
 
 **Topics**：github, github-api, pygithub, python
 
-
-
 ---
 
 ### 1133. ml-explore/mlx-examples
@@ -923,8 +856,6 @@ MLX 框架中的示例
 
 
 **Topics**：mlx
-
-
 
 ---
 
@@ -952,8 +883,6 @@ A multi-module course teaching everything you need to know about using GitHub Co
 
 **Topics**：copilot, csharp, dotnet, github, github-copilot, github-copilot-chat, github-copilot-for-azure, github-copilot-free, github-copilot-training, javascript, lab, labs, microsoft, python, sql, tutorial, tutorial-code, tutorial-exercises, visual-studio-code, vscode
 
-
-
 ---
 
 ### 1135. ChristianLempa/boilerplates
@@ -979,8 +908,6 @@ Create reusable templates and turn them into configurable workloads for homelabs
 
 
 **Topics**：ansible, bash, docker, docker-compose, docker-swarm, kubernetes, packer, python, terraform
-
-
 
 ---
 
@@ -1008,8 +935,6 @@ Binance Exchange API python implementation for automated trading
 
 **Topics**：api, binance, cryptocurrency, python, python2, python3, websockets
 
-
-
 ---
 
 ### 1137. facebook/chisel
@@ -1035,8 +960,6 @@ Chisel 是 LLDB 命令的集合，用于协助调试 iOS 应用程序。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1064,8 +987,6 @@ ModelScope：将模型即服务的概念变为现实。
 
 **Topics**：cv, deep-learning, machine-learning, multi-modal, nlp, python, science, speech
 
-
-
 ---
 
 ### 1139. openatx/uiautomator2
@@ -1091,8 +1012,6 @@ Android Uiautomator2 Python 包装器
 
 
 **Topics**：python, test, uiautomator
-
-
 
 ---
 
@@ -1120,8 +1039,6 @@ Pytorch implementation of convolutional neural network visualization techniques
 
 **Topics**：cam, cnn-visualization, deep-dream, grad-cam, gradient, gradient-visualization, guided-backpropagation, guided-grad-cam, pytorch, saliency, segmentation, smooth-grad
 
-
-
 ---
 
 ### 1141. shadowsocksr-backup/shadowsocksr
@@ -1148,8 +1065,6 @@ ShadowsocksR 的 Python 端口
 
 **Topics**：-
 
-
-
 ---
 
 ### 1142. kangvcar/InfoSpider
@@ -1173,9 +1088,6 @@ INFO-SPIDER 是一个集众多数据源于一身的爬虫工具箱🧰，旨在�
 
 
 **Topics**：automation, chrome, crawl, csdn, hotmail, outlook, python3, selenium, spider, tkinter, wxpython
-
-**中文Topics**：自动化, 铬合金, 爬行, csdn, 热邮件, 前景, 蟒蛇3, 硒, 蜘蛛, 特金特, wxpython
-
 
 ---
 
@@ -1203,8 +1115,6 @@ A free & open modern, fast email client with user-friendly encryption and privac
 
 **Topics**：e-mail, imap-client, pgp, search-engine, security, smtp-client, tags
 
-
-
 ---
 
 ### 1144. xingyizhou/CenterNet
@@ -1230,8 +1140,6 @@ Object detection, 3D detection, and pose estimation using center point detection
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1259,8 +1167,6 @@ Collection of generative models, e.g. GAN, VAE in Pytorch and Tensorflow.
 
 **Topics**：gan, generative-model, machine-learning, pytorch, rbm, restricted-boltzmann-machine, tensorflow, vae
 
-
-
 ---
 
 ### 1146. YaoFANGUK/video-subtitle-extractor
@@ -1286,9 +1192,6 @@ Collection of generative models, e.g. GAN, VAE in Pytorch and Tensorflow.
 
 
 **Topics**：deep-learning, extract, hardsub, ocr, ripper, srt, subrip, subtitles
-
-**中文Topics**：深度学习, 提炼, 硬子, ocr, 开膛手, srt, 子里, 字幕
-
 
 ---
 
@@ -1316,8 +1219,6 @@ Open Source Image and Video Restoration Toolbox for Super-resolution, Denoise, D
 
 **Topics**：basicsr, basicvsr, dfdnet, ecbsr, edsr, edvr, esrgan, pytorch, rcan, restoration, srgan, srresnet, stylegan2, super-resolution, swinir
 
-
-
 ---
 
 ### 1148. facebookresearch/ImageBind
@@ -1343,8 +1244,6 @@ ImageBind 一个嵌入空间将它们全部绑定
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1372,8 +1271,6 @@ Open GenAI Stack
 
 **Topics**：-
 
-
-
 ---
 
 ### 1150. FMInference/FlexLLMGen
@@ -1399,8 +1296,6 @@ Running large language models on a single GPU for throughput-oriented scenarios.
 
 
 **Topics**：deep-learning, gpt-3, high-throughput, large-language-models, machine-learning, offloading, opt
-
-
 
 ---
 
@@ -1428,8 +1323,6 @@ Malicious traffic detection system
 
 **Topics**：attack-detection, intrusion-detection, malware, network-monitoring, python, security, sensor
 
-
-
 ---
 
 ### 1152. apify/crawlee-python
@@ -1455,8 +1348,6 @@ Crawlee——一个用于 Python 的网络抓取和浏览器自动化库，用�
 
 
 **Topics**：apify, automation, beautifulsoup, crawler, crawling, headless, headless-chrome, parsel, pip, playwright, python, scraper, scraping, selenium, web-crawler, web-crawling, web-scraping
-
-
 
 ---
 
@@ -1484,8 +1375,6 @@ Rewrite of the popular wireless network auditor, "wifite"
 
 **Topics**：wifi-cracker, wifi-password, wifi-security, wifite
 
-
-
 ---
 
 ### 1154. fudan-generative-vision/hallo
@@ -1511,8 +1400,6 @@ Hallo：用于肖像图像动画的分层音频驱动视觉合成
 
 
 **Topics**：face-animation, image-animation, video-animation
-
-
 
 ---
 
@@ -1540,9 +1427,6 @@ Hallo：用于肖像图像动画的分层音频驱动视觉合成
 
 **Topics**：geek, python, spider
 
-**中文Topics**：极客, python, 蜘蛛
-
-
 ---
 
 ### 1156. facebookresearch/mae
@@ -1569,8 +1453,6 @@ MAE 的 PyTorch 实现 https://arxiv.org/abs/2111.06377
 
 **Topics**：-
 
-
-
 ---
 
 ### 1157. Jrohy/multi-v2ray
@@ -1594,9 +1476,6 @@ v2ray/xray多用户管理部署程序
 
 
 **Topics**：gfw, grpc, http2, mtproto, multi-v2ray, multiple, reality, socks5, trojan, v2ray, vless, vmess, websockets, xray, xtls
-
-**中文Topics**：防火墙, grpc, http2, MT原型, 多v2ray, 多种的, reality, 袜子5, trojan, v2ray, 弗莱斯, 虚拟消息, 网络套接字, X射线, xtls
-
 
 ---
 
@@ -1624,8 +1503,6 @@ WhatsApp 库
 
 **Topics**：-
 
-
-
 ---
 
 ### 1159. freemocap/freemocap
@@ -1651,8 +1528,6 @@ Free Motion Capture for Everyone 💀✨
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1680,8 +1555,6 @@ Free Motion Capture for Everyone 💀✨
 
 **Topics**：3d-printing, cura, gcode, gui, pyqt6, python, qml, slicer, uranium
 
-
-
 ---
 
 ### 1161. LMCache/LMCache
@@ -1708,8 +1581,6 @@ LMCache：用最快的 KV 缓存层增强您的 LLM
 
 **Topics**：amd, cuda, fast, inference, kv-cache, llm, pytorch, rocm, speed, vllm
 
-
-
 ---
 
 ### 1162. tssovi/grokking-the-object-oriented-design-interview
@@ -1733,8 +1604,6 @@ LMCache：用最快的 KV 缓存层增强您的 LLM
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1762,8 +1631,6 @@ Implementation of Graph Convolutional Networks in TensorFlow
 
 **Topics**：-
 
-
-
 ---
 
 ### 1164. mage-ai/mage-ai
@@ -1789,8 +1656,6 @@ Implementation of Graph Convolutional Networks in TensorFlow
 
 
 **Topics**：artificial-intelligence, data, data-engineering, data-integration, data-pipelines, data-science, dbt, elt, etl, machine-learning, orchestration, pipeline, pipelines, python, reverse-etl, spark, sql, transformation
-
-
 
 ---
 
@@ -1818,8 +1683,6 @@ An open Apple AirDrop implementation written in Python
 
 **Topics**：airdrop, apple, awdl, linux, macos
 
-
-
 ---
 
 ### 1166. arrow-py/arrow
@@ -1845,8 +1708,6 @@ An open Apple AirDrop implementation written in Python
 
 
 **Topics**：arrow, date, datetime, hacktoberfest, python, time, timestamp, timezones
-
-
 
 ---
 
@@ -1874,8 +1735,6 @@ A suite of plugins for legal workflows
 
 **Topics**：-
 
-
-
 ---
 
 ### 1168. arogozhnikov/einops
@@ -1901,8 +1760,6 @@ Flexible and powerful tensor operations for readable and reliable code (for pyto
 
 
 **Topics**：cupy, deep-learning, einops, jax, mlx, numpy, pytorch, tensor, tensorflow
-
-
 
 ---
 
@@ -1930,8 +1787,6 @@ This repository is for active development of the Azure SDK for Python. For consu
 
 **Topics**：azure, azure-sdk, hacktoberfest, python
 
-
-
 ---
 
 ### 1170. garrettj403/SciencePlots
@@ -1957,8 +1812,6 @@ Matplotlib styles for scientific plotting
 
 
 **Topics**：cjk-fonts, ieee-paper, latex, matplotlib-figures, matplotlib-style-sheets, matplotlib-styles, python, scientific-papers, thesis-template
-
-
 
 ---
 
@@ -1986,9 +1839,6 @@ The official repo for “Dolphin: Document Image Parsing via Heterogeneous Ancho
 
 **Topics**：document-analysis, layout-analysis, ocr, parser, pdf, pdf-converter, pdf-parser, python, vlm-ocr
 
-**中文Topics**：文件分析, 布局分析, ocr, 解析器, pdf, pdf转换器, pdf-parser, python, vlm-ocr
-
-
 ---
 
 ### 1172. Urinx/WeixinBot
@@ -2012,9 +1862,6 @@ The official repo for “Dolphin: Document Image Parsing via Heterogeneous Ancho
 
 
 **Topics**：api, web-weixin-pipeline, wechat, weixinbot, wxapi
-
-**中文Topics**：api, web-weixin-pipeline, 微信, weixinbot, wxapi
-
 
 ---
 
@@ -2042,8 +1889,6 @@ PyTorch 中的开源神经机器翻译和（大型）语言模型
 
 **Topics**：deep-learning, language-model, llms, machine-translation, neural-machine-translation, pytorch
 
-
-
 ---
 
 ### 1174. alex-damian/pulse
@@ -2069,8 +1914,6 @@ PULSE：通过生成模型的潜在空间探索进行自监督照片上采样
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2098,8 +1941,6 @@ Code for the paper "Jukebox: A Generative Model for Music"
 
 **Topics**：audio, generative-model, music, paper, pytorch, transformer, vq-vae
 
-
-
 ---
 
 ### 1176. wepe/MachineLearning
@@ -2125,8 +1966,6 @@ Basic Machine Learning and Deep Learning
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2154,8 +1993,6 @@ Multilingual Document Layout Parsing in a Single Vision-Language Model
 
 **Topics**：-
 
-
-
 ---
 
 ### 1178. pyca/cryptography
@@ -2181,8 +2018,6 @@ cryptography 是一个旨在向 Python 开发人员公开加密原语和配方�
 
 
 **Topics**：cryptography, python
-
-
 
 ---
 
@@ -2210,8 +2045,6 @@ Claude Code 的通用 SEO 技能。 25 个子技能 + 18 个子代理，涵盖�
 
 **Topics**：ai, ai-seo, claude-code, claude-code-skill, marketing-automation, open-source, seo
 
-
-
 ---
 
 ### 1180. X-PLUG/MobileAgent
@@ -2237,8 +2070,6 @@ Mobile-Agent：强大的 GUI 代理系列
 
 
 **Topics**：agent, android, app, automation, copilot, gui, mllm, mobile, mobile-agents, multimodal, multimodal-agent, multimodal-large-language-models
-
-
 
 ---
 
@@ -2266,8 +2097,6 @@ The easiest way to serve AI apps and models - Build Model Inference APIs, Job qu
 
 **Topics**：ai-inference, deep-learning, generative-ai, inference-platform, llm, llm-inference, llm-serving, llmops, machine-learning, ml-engineering, mlops, model-inference-service, model-serving, multimodal, python
 
-
-
 ---
 
 ### 1182. nashsu/FreeAskInternet
@@ -2293,8 +2122,6 @@ FreeAskInternet 是一个完全免费、私有且本地运行的搜索聚合器�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2322,8 +2149,6 @@ abusing github commit history for the lulz
 
 **Topics**：art, contribution-graph, contributions-calendar, gitfiti, pixel-art, pixelart, pixels, python
 
-
-
 ---
 
 ### 1184. microsoft/presidio
@@ -2350,8 +2175,6 @@ An open-source framework for detecting, redacting, masking, and anonymizing sens
 
 **Topics**：anonymization, data-anonymization, data-masking, data-obfuscation, data-privacy, data-redaction, de-identification, guardrails, image-redactor, named-entity-recognition, nlp, personally-identifiable-information, phi, pii, pii-detection, privacy, python, sensitive-data, spacy, transformers
 
-
-
 ---
 
 ### 1185. ermaozi/get_subscribe
@@ -2376,9 +2199,6 @@ An open-source framework for detecting, redacting, masking, and anonymizing sens
 
 **Topics**：android, clash, sr, ssr, trojan, trojan-go, v2ray, vpn
 
-**中文Topics**：安卓, 冲突, 高级, ssr, 木马, 木马程序, v2ray, vpn
-
-
 ---
 
 ### 1186. wbt5/real-url
@@ -2402,9 +2222,6 @@ An open-source framework for detecting, redacting, masking, and anonymizing sens
 
 
 **Topics**：bilibili, danmu, douyin, douyu, huya, kuaishou, python, streaming
-
-**中文Topics**：胆汁, 我们的儿子, douyin, 斗鱼, 快点, 魁首, python, 流媒体
-
 
 ---
 
@@ -2432,8 +2249,6 @@ An open-source framework for detecting, redacting, masking, and anonymizing sens
 
 **Topics**：django, django-ninja, openapi, pydantic, python, rest-api, swagger, swagger-ui
 
-
-
 ---
 
 ### 1188. automl/auto-sklearn
@@ -2459,8 +2274,6 @@ Automated Machine Learning with scikit-learn
 
 
 **Topics**：automated-machine-learning, automl, bayesian-optimization, hyperparameter-optimization, hyperparameter-search, hyperparameter-tuning, meta-learning, metalearning, scikit-learn, smac
-
-
 
 ---
 
@@ -2488,8 +2301,6 @@ Text-to-3D & Image-to-3D & Mesh Exportation with NeRF + Diffusion.
 
 **Topics**：dreamfusion, gui, image-to-3d, nerf, stable-diffusion, text-to-3d
 
-
-
 ---
 
 ### 1190. paperswithbacktest/awesome-systematic-trading
@@ -2515,8 +2326,6 @@ A curated list of awesome libraries, packages, strategies, books, blogs, tutoria
 
 
 **Topics**：algorithmic-trading, algotrading, alpha, arbitrage-bot, awesome, awesome-list, book, finance, futures, futures-historical-data, futures-market, futuresmarkets, paper, quant, quantitative-finance, quantitative-trading, trading-algorithms, trading-bot, trading-strategies
-
-
 
 ---
 
@@ -2544,8 +2353,6 @@ Python library for audio and music analysis
 
 **Topics**：audio, dsp, librosa, music, python, scipy
 
-
-
 ---
 
 ### 1192. Morizeyao/GPT2-Chinese
@@ -2571,8 +2378,6 @@ Chinese version of GPT2 training code, using BERT tokenizer.
 
 
 **Topics**：chinese, gpt-2, nlp, text-generation, transformer
-
-
 
 ---
 
@@ -2600,8 +2405,6 @@ Democratizing Deep-Learning for Drug Discovery, Quantum Chemistry, Materials Sci
 
 **Topics**：biology, deep-learning, drug-discovery, hacktoberfest, materials-science, quantum-chemistry
 
-
-
 ---
 
 ### 1194. google-deepmind/pysc2
@@ -2627,8 +2430,6 @@ StarCraft II Learning Environment
 
 
 **Topics**：blizzard-api, deepmind, machine-learning, reinforcement-learning, starcraft-ii, starcraft-ii-replays
-
-
 
 ---
 
@@ -2656,8 +2457,6 @@ A template for PostgreSQL High Availability with Etcd, Consul, ZooKeeper, or Kub
 
 **Topics**：consul, etcd, failover, haproxy, high-availability, kubernetes, postgresql, raft, zookeeper
 
-
-
 ---
 
 ### 1196. django-commons/django-debug-toolbar
@@ -2683,8 +2482,6 @@ A configurable set of panels that display various debug information about the cu
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2712,8 +2509,6 @@ fast-stable-diffusion + DreamBooth
 
 **Topics**：a1111, ai, colab, comfyui, dreambooth, flux, notebook, sd, sd15, sdxl, stable-diffusion
 
-
-
 ---
 
 ### 1198. volatilityfoundation/volatility
@@ -2739,8 +2534,6 @@ An advanced memory forensics framework
 
 
 **Topics**：malware, memory, python, ram, volatility-framework
-
-
 
 ---
 
@@ -2768,8 +2561,6 @@ High accuracy RAG for answering questions from scientific documents with citatio
 
 **Topics**：ai, rag, science, search
 
-
-
 ---
 
 ### 1200. jzhang38/TinyLlama
@@ -2795,8 +2586,6 @@ TinyLlama 项目是一项开放项目，旨在在 3 万亿代币上预训练 1.1
 
 
 **Topics**：-
-
-
 
 ---
 

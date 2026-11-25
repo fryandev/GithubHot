@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 96 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 96/123 页）
@@ -33,8 +33,6 @@ An HTML5 parsing library in pure C99
 
 **Topics**：-
 
-
-
 ---
 
 ### 9502. HuolalaTech/page-spy-web
@@ -60,8 +58,6 @@ A remote debugging platform you'll definitely find useful. Lightweight, cross-pl
 
 
 **Topics**：console, debugger, devtools, remote-control
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Windows 版电报
 
 **Topics**：mtproto, secret-chats, telegram, tgcalls, unigram, universal, uwp, windows
 
-
-
 ---
 
 ### 9504. lni/dragonboat
@@ -116,8 +110,6 @@ Go 中功能完整且高性能的多组 Raft 库。
 
 
 **Topics**：consensus, distributed-consensus, distributed-storage, distributed-systems, go, golang, paxos, raft, raft-algorithm, raft-protocol, replicated-state-machines
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Go 中功能完整且高性能的多组 Raft 库。
 
 **Topics**：animation, ios, objective-c, swift, tabbar, tabbarcontroller
 
-
-
 ---
 
 ### 9506. yonggekkk/warp-yg
@@ -170,9 +160,6 @@ warp多功能一键脚本，支持warp-go与wgcf切换，无限生成warp配置�
 
 
 **Topics**：chatgpt, cloudflare, endpoint, netflix, replit, socks5-proxy, vpn, warp, warp-cli, warp-go, wgcf, wireguard, ygkkk
-
-**中文Topics**：聊天室, 云耀, 终点, netflix, 重复, ocks5-代理, vpn, 经, 扭曲-cli, 曲速运行, 工作组, 线卫, ygkkk
-
 
 ---
 
@@ -200,8 +187,6 @@ Perplexity Inspired Answer Engine
 
 **Topics**：-
 
-
-
 ---
 
 ### 9508. imagemin/imagemin
@@ -227,8 +212,6 @@ Minify images seamlessly
 
 
 **Topics**：buffer, gif, imagemin, jpg, minify, nodejs, optimization, png, svg
-
-
 
 ---
 
@@ -256,8 +239,6 @@ tun2socks - 由 gVisor TCP/IP 堆栈提供支持
 
 **Topics**：go, golang, gvisor, http-proxy, nat, proxifier, proxy, shadowsocks, socks4, socks5, ssh, ssh-tunnel, tcpip-stack, tor, tun-device, tun2socks, udp, wireguard
 
-
-
 ---
 
 ### 9510. clown-coding/vpn
@@ -281,8 +262,6 @@ tun2socks - 由 gVisor TCP/IP 堆栈提供支持
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -310,8 +289,6 @@ A CSS framework that aims to cut down on your CSS development time
 
 **Topics**：-
 
-
-
 ---
 
 ### 9512. DiUS/java-faker
@@ -337,8 +314,6 @@ Brings the popular ruby faker gem to Java
 
 
 **Topics**：faker-gem, java, java-faker
-
-
 
 ---
 
@@ -366,8 +341,6 @@ NGINX Unit - 通用 Web 应用程序服务器 - 一种轻量级、多功能的�
 
 **Topics**：-
 
-
-
 ---
 
 ### 9514. laravel/telescope
@@ -393,8 +366,6 @@ Laravel 框架的优雅调试助手。
 
 
 **Topics**：debugging, laravel, monitoring
-
-
 
 ---
 
@@ -422,9 +393,6 @@ Laravel 框架的优雅调试助手。
 
 **Topics**：computer-forensics, dfir, digital-forensics, forensic-analysis, free, open-source
 
-**中文Topics**：计算机取证, 冷杉, 数字取证, 取证分析, 自由的, open-source
-
-
 ---
 
 ### 9516. obfuscator-llvm/obfuscator
@@ -448,8 +416,6 @@ Laravel 框架的优雅调试助手。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -477,8 +443,6 @@ This repository contains content which will be helpful in your journey as a fron
 
 **Topics**：animation-frameworks, color-scheme, css, css-framework, css-grid, framework, free-photos, front-end, front-end-development, frontend, frontend-framework, hacktoberfest, html, javascript, resources, stock-resources, tutorial, youtube-channel
 
-
-
 ---
 
 ### 9518. alangpierce/sucrase
@@ -504,8 +468,6 @@ Super-fast alternative to Babel for when you can target modern JS runtimes
 
 
 **Topics**：compiler, es-modules, javascript, jsx, typescript
-
-
 
 ---
 
@@ -533,8 +495,6 @@ TensorFlow 的 Rust 语言绑定
 
 **Topics**：machine-learning, rust, tensorflow
 
-
-
 ---
 
 ### 9520. amundsen-io/amundsen
@@ -560,8 +520,6 @@ Amundsen 是一款元数据驱动的应用程序，用于提高数据分析师�
 
 
 **Topics**：amundsen, data-catalog, data-discovery, linuxfoundation, metadata
-
-
 
 ---
 
@@ -589,8 +547,6 @@ OpenChat：利用不完美的数据推进开源语言模型
 
 **Topics**：large-language-models, open-source, transformers
 
-
-
 ---
 
 ### 9522. lyst/lightfm
@@ -616,8 +572,6 @@ LightFM（一种混合推荐算法）的 Python 实现。
 
 
 **Topics**：learning-to-rank, machine-learning, matrix-factorization, python, recommender, recommender-system
-
-
 
 ---
 
@@ -645,8 +599,6 @@ This is a movies sample app in Kotlin, which is part of a serie of blog posts I 
 
 **Topics**：android, android-cleanarchitecture-kotlin, android-development, architectural, architectural-patterns, clean-architecture, functional-programming, kotlin, kotlin-android, lessons-learned, mobile-development
 
-
-
 ---
 
 ### 9524. antiwork/shortest
@@ -672,8 +624,6 @@ QA via natural language AI tests
 
 
 **Topics**：anthropic, automation, chromium, e2e-testing, e2e-tests, end-to-end-testing, javascript, nextjs, playwright, test-automation, testing, testing-framework, testing-tool
-
-
 
 ---
 
@@ -701,8 +651,6 @@ A simple wake on lan web app written with SvelteKit, Go and PocketBase.
 
 **Topics**：golang, pocketbase, sveltekit, wakeonlan, wol
 
-
-
 ---
 
 ### 9526. authlib/authlib
@@ -728,8 +676,6 @@ The ultimate Python library in building OAuth, OpenID Connect clients and server
 
 
 **Topics**：django, flask, jose, jwe, jwk, jws, jwt, oauth, oauth2, oauth2-provider, oauth2-server, oidc, openid-connect
-
-
 
 ---
 
@@ -757,8 +703,6 @@ A Canvas/SVG-based rich text editor
 
 **Topics**：ai, browser, canvas, canvas-editor, control, date-picker, editor, emr, latex, pdf, pdf-generation, rich-text, svg, typescript, vite, word, wysiwyg
 
-
-
 ---
 
 ### 9528. remsky/Kokoro-FastAPI
@@ -784,8 +728,6 @@ Dockerized FastAPI wrapper for Kokoro-82M text-to-speech model w/multiplatform C
 
 
 **Topics**：fastapi, huggingface-spaces, kokoro, kokoro-tts, openai-compatible-api, openwebui, pytorch, sillytavern, text-to-speech, tts, tts-api, uv
-
-
 
 ---
 
@@ -813,8 +755,6 @@ An Easy and Fast WYSIWYG Editor
 
 **Topics**：coffeescript, javascript, rich-text-editor, wysiwyg, wysiwyg-editor
 
-
-
 ---
 
 ### 9530. moezbhatti/qksms
@@ -840,8 +780,6 @@ Android 上最漂亮的短信使者
 
 
 **Topics**：android, dagger2, kotlin, material-design, messaging, mvi, mvvm, qksms, rxjava2, sms
-
-
 
 ---
 
@@ -869,8 +807,6 @@ List of telegram groups, channels & bots // Список интересных г
 
 **Topics**：bot, coding, community, data-science, data-science-club, deep-learning, devops, devops-teams, frontend, hacker-news, linux, machine-learning, microsoft, news, programming, programming-languages, smm, telegram, telegram-group, theory
 
-
-
 ---
 
 ### 9532. darjun/go-daily-lib
@@ -894,8 +830,6 @@ Go 每日一库
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -923,8 +857,6 @@ Xplorer，可定制的现代文件管理器
 
 **Topics**：cross-platform, file, file-manager, file-xplorer, files, fluent-design, hacktoberfest, tauri, xplorer
 
-
-
 ---
 
 ### 9534. zhanghai/Douya
@@ -950,8 +882,6 @@ Xplorer，可定制的现代文件管理器
 
 
 **Topics**：android, android-application, douban, material-design
-
-
 
 ---
 
@@ -979,8 +909,6 @@ Keras 模型从手绘网站模型生成 HTML 代码。为绘制的源图像实�
 
 **Topics**：augmentation, deep-learning, image-processing, keras, tensorflow
 
-
-
 ---
 
 ### 9536. biliup/biliup
@@ -1005,9 +933,6 @@ Keras 模型从手绘网站模型生成 HTML 代码。为绘制的源图像实�
 
 **Topics**：bilibili, douyin, douyu, huya, twitch, youtube
 
-**中文Topics**：胆汁, douyin, 斗鱼, 快点, 抽搐, youtube
-
-
 ---
 
 ### 9537. brunosimon/folio-2019
@@ -1031,8 +956,6 @@ Keras 模型从手绘网站模型生成 HTML 代码。为绘制的源图像实�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1060,8 +983,6 @@ NG-ZORRO管理面板前端框架
 
 **Topics**：angular, angular-applications, angular-components, angular-seed, angular-start, angular10, angular9, ant-design, antd, antd-design-pro, delon, ng-alain, ng-zorro, ng-zorro-antd
 
-
-
 ---
 
 ### 9539. quantopian/alphalens
@@ -1087,8 +1008,6 @@ Performance analysis of predictive (alpha) stock factors
 
 
 **Topics**：algorithmic-trading, finance, jupyter, numpy, pandas, python
-
-
 
 ---
 
@@ -1116,8 +1035,6 @@ Short id generator. Url-friendly. Non-predictable. Cluster-compatible.
 
 **Topics**：-
 
-
-
 ---
 
 ### 9541. emailmonday/Cerberus
@@ -1143,8 +1060,6 @@ A few simple, but solid patterns for responsive HTML email templates and newslet
 
 
 **Topics**：cerberus, email, email-boilerplate, email-template, html-email, hybrid-email, newsletter, responsive-email
-
-
 
 ---
 
@@ -1172,8 +1087,6 @@ A few simple, but solid patterns for responsive HTML email templates and newslet
 
 **Topics**：desktop-app, inaotu, mind, mindmap, naotu
 
-
-
 ---
 
 ### 9543. nadbm/react-datasheet
@@ -1199,8 +1112,6 @@ React 类似 Excel 的数据网格（表）组件
 
 
 **Topics**：component, grid, javascript, react, sheet, spreadsheet, table, tableau
-
-
 
 ---
 
@@ -1228,8 +1139,6 @@ Active record style SQLite persistence for Android
 
 **Topics**：-
 
-
-
 ---
 
 ### 9545. formtastic/formtastic
@@ -1255,8 +1164,6 @@ A Rails form builder plugin with semantically rich and accessible markup.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1284,8 +1191,6 @@ A Rails form builder plugin with semantically rich and accessible markup.
 
 **Topics**：agent-evaluation, ai-red-team, ai-security, ai-testing, fairness-ai, llm, llm-eval, llm-evaluation, llm-security, llmops, ml-testing, ml-validation, mlops, rag-evaluation, red-team-tools, responsible-ai, trustworthy-ai
 
-
-
 ---
 
 ### 9547. iCSToCS/CSBook
@@ -1309,8 +1214,6 @@ A Rails form builder plugin with semantically rich and accessible markup.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1338,8 +1241,6 @@ paul 的 Fish、bash、git 等配置文件。好东西。
 
 **Topics**：dotfiles, fish, homebrew, yay
 
-
-
 ---
 
 ### 9549. getbem/getbem.github.io
@@ -1365,8 +1266,6 @@ Get BEM to all people in simplest way
 
 
 **Topics**：bem, css, getbem
-
-
 
 ---
 
@@ -1394,8 +1293,6 @@ Long list of geospatial tools and resources
 
 **Topics**：awesome, awesome-list, data-analysis, deep-learning, earth-observation, geoprocessing, geospatial, geospatial-analysis, geotools, gis, machine-learning, map, remote-sensing, spatial-analysis, spatial-data
 
-
-
 ---
 
 ### 9551. rmcrackan/Libation
@@ -1421,8 +1318,6 @@ Libation: Liberate your Library
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1450,8 +1345,6 @@ An online request replication and TCP stream replay tool, ideal for real testing
 
 **Topics**：apache, load-testing, mysql, nginx, performance, performance-improvements, performance-testing, real-testing, redis, replay, replay-http-traffic, replay-mysql-traffic, simulation, smoke-testing, stability, stress-testing, tcp, tcp-server, testing, testing-tools
 
-
-
 ---
 
 ### 9553. tonhowtf/omniget
@@ -1477,8 +1370,6 @@ Open-source desktop app for downloading, organizing and studying media. Native c
 
 
 **Topics**：bilibili-downloader, course-downloader, desktop-app, download-manager, downloader, hotmart-downloader, instagram-downloader, media-downloader, open-source, reddit-downloader, rust, svelte, tauri, tiktok-downloader, twitter-downloader, udemy, udemy-downloader, video-downloader, youtube-downloader, yt-dlp
-
-
 
 ---
 
@@ -1506,8 +1397,6 @@ A simple online fake REST API server
 
 **Topics**：api, fake, online, rest
 
-
-
 ---
 
 ### 9555. ChanChiChoi/awesome-Face_Recognition
@@ -1533,8 +1422,6 @@ papers about Face Detection; Face Alignment; Face Recognition && Face Identifica
 
 
 **Topics**：face-alignment, face-detection, face-generation, face-recognition, face-reconstruction, face-retrieval, face-superresolution, face-tracking, face-transfer
-
-
 
 ---
 
@@ -1562,8 +1449,6 @@ React Native 和 Web 的高性能列表视图！
 
 **Topics**：60fps, cross-platform, flatlist-alternative, listview, performance, react-native, react-native-web, recyclerview, web
 
-
-
 ---
 
 ### 9557. ant-design/x
@@ -1590,8 +1475,6 @@ Craft AI-driven interface effortlessly🤖
 
 **Topics**：ai, antd, chat-ui, copilot, react
 
-
-
 ---
 
 ### 9558. sylar-yin/sylar
@@ -1615,9 +1498,6 @@ C++高性能分布式服务器框架,webserver,websocket server,自定义tcp_ser
 
 
 **Topics**：coroutine, cpp, distribution, fiber, framework, high-performance, http-client, http-server, network, orm, sqlite3, websocket-client, websocket-server
-
-**中文Topics**：协程, 程序文件, 分配, 纤维, 框架, 高性能, http客户端, http服务器, 网络, orm, sqlite3, websocket 客户端, websocket 服务器
-
 
 ---
 
@@ -1645,8 +1525,6 @@ Your super agent for work: local-first, learn your working context in mins and n
 
 **Topics**：agent, agent-harness, agent-os, agentic, ai, ai-agent, ai-agents, artificial-intelligence, electron, holaboss, holaos, llm, mcp, memory, model-context-protocol, proactive, proactive-ai, runtime, typescript, workspace
 
-
-
 ---
 
 ### 9560. dmunozv04/iSponsorBlockTV
@@ -1672,8 +1550,6 @@ SponsorBlock client for all YouTube TV clients.
 
 
 **Topics**：androidtv, appletv, chromecast, python, roku, samsungtv, sponsorblock, tizen-tv, youtube
-
-
 
 ---
 
@@ -1701,8 +1577,6 @@ A simple, high-throughput file client for mounting an Amazon S3 bucket as a loca
 
 **Topics**：aws, filesystem, fuse, object-storage, s3
 
-
-
 ---
 
 ### 9562. shakacode/react_on_rails
@@ -1728,8 +1602,6 @@ React + Webpack + Rails 的集成，包括 React 的服务器端渲染，可实�
 
 
 **Topics**：heroku-deployment, javascript-api, npm-module, rails-development, rails-views, react, react-components, react-rails, redux, redux-saga, redux-store, ruby-gem, ruby-on-rails, shakacode, webpack
-
-
 
 ---
 
@@ -1757,8 +1629,6 @@ Box64 - Linux 用户空间 x86_64 模拟器，针对 ARM64、RV64 和 LoongArch 
 
 **Topics**：arm64, box64, dynarec, emulator, linux
 
-
-
 ---
 
 ### 9564. slim-template/slim
@@ -1784,8 +1654,6 @@ Slim 是一种模板语言，其目标是将语法减少到基本部分而不变
 
 
 **Topics**：ruby, slim, template-engines
-
-
 
 ---
 
@@ -1813,8 +1681,6 @@ PowerShell script for automation of routine tasks done after fresh installations
 
 **Topics**：powershell, sysadmin, sysadmin-tasks, tweaks, windows-10, windows-server-2016, windows-server-2019
 
-
-
 ---
 
 ### 9566. c3lang/c3c
@@ -1840,8 +1706,6 @@ C3语言的编译器
 
 
 **Topics**：c3, compiler, language
-
-
 
 ---
 
@@ -1869,8 +1733,6 @@ Personal blockchain for Ethereum development
 
 **Topics**：blockchain, development, electron, ethereum, ganache, truffle
 
-
-
 ---
 
 ### 9568. fikovnik/ShiftIt
@@ -1897,8 +1759,6 @@ Managing windows size and position in OSX
 
 **Topics**：-
 
-
-
 ---
 
 ### 9569. Ridter/Intranet_Penetration_Tips
@@ -1922,8 +1782,6 @@ Managing windows size and position in OSX
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1951,8 +1809,6 @@ A curated list of awesome CMake resources, scripts, modules and examples.
 
 **Topics**：awesome, awesome-list, cmake, cmake-examples, cmake-modules, cmake-resources, cmake-scripts, cmake-toolchains, list
 
-
-
 ---
 
 ### 9571. sger/RustBooks
@@ -1979,8 +1835,6 @@ Rust 书籍列表
 
 **Topics**：programming-language, programming-rust, rust-book, rust-language
 
-
-
 ---
 
 ### 9572. ShameCom/ShameCom
@@ -2004,8 +1858,6 @@ Rust 书籍列表
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2033,8 +1885,6 @@ A comparison of some web frameworks and libs written in Rust
 
 **Topics**：blogs, comparison, framework, libraries, rust, web
 
-
-
 ---
 
 ### 9574. kucherenko/jscpd
@@ -2060,8 +1910,6 @@ Copy/paste detector for programming source code, supports 223 formats. AI-ready 
 
 
 **Topics**：ai, clones-detection, code-quality, coding-agents, copy-paste, cpd, detector, dry, duplicates, duplications, mcp, quality, skill, skills
-
-
 
 ---
 
@@ -2089,8 +1937,6 @@ A minimal, accessible and SEO-friendly Astro blog theme.
 
 **Topics**：a11y, accessibility, astro, astro-theme, astro-themes, blog, jamstack, markdown, ssg, static-site, static-site-generator, tailwindcss, template, theme, typescript
 
-
-
 ---
 
 ### 9576. treeverse/lakeFS
@@ -2116,8 +1962,6 @@ LakeFS - 数据湖的数据版本控制 | Git 获取数据
 
 
 **Topics**：apache-spark, apache-sparksql, aws-s3, azure-blob-storage, azure-storage, data-engineering, data-lake, data-quality, data-version-control, data-versioning, datalake, datalakes, git-for-data, go, golang, google-cloud-storage, hadoop-filesystem, lakefs, object-storage
-
-
 
 ---
 
@@ -2145,8 +1989,6 @@ LakeFS - 数据湖的数据版本控制 | Git 获取数据
 
 **Topics**：bash, cli, clipboard, clipboard-manager, cmd, collaborate, command-line, console, cpp, cross-platform, hacktoberfest, learn, library, linux, macos, productivity, shell, terminal, windows
 
-
-
 ---
 
 ### 9578. R3nzTheCodeGOD/R3nzSkin
@@ -2172,8 +2014,6 @@ Skin changer for League of Legends (LOL)
 
 
 **Topics**：cheat, cheating, cpp, cpp17, cpp20, dll, dll-injection, game-hacking, imgui, internal, json, league-of-legends, league-of-legends-cheat, lol, r3nzskin, reverse-engineering, skinchanger, windows
-
-
 
 ---
 
@@ -2201,8 +2041,6 @@ Emby Server 是一款个人媒体服务器，几乎所有设备上都有应用�
 
 **Topics**：-
 
-
-
 ---
 
 ### 9580. Docile-Alligator/Infinity-For-Reddit
@@ -2228,8 +2066,6 @@ A Reddit client for Android
 
 
 **Topics**：android, java, reddit, reddit-client
-
-
 
 ---
 
@@ -2257,8 +2093,6 @@ A collection of prompts, system prompts and LLM instructions
 
 **Topics**：-
 
-
-
 ---
 
 ### 9582. fengshao1227/ccg-workflow
@@ -2282,9 +2116,6 @@ A collection of prompts, system prompts and LLM instructions
 
 
 **Topics**：agent-teams, ai, ccg, claude-code, cli, codex, gemini, llm, no-de, nodejs, opsxspec, prompt, workflow
-
-**中文Topics**：代理团队, ai, ccg, 克劳德代码, cli, codex, gemini, llm, no-de, nodejs, 操作规范, 迅速的, 工作流程
-
 
 ---
 
@@ -2312,8 +2143,6 @@ An Xposed module to intercept applist detections
 
 **Topics**：android, xposed
 
-
-
 ---
 
 ### 9584. googleapis/google-api-go-client
@@ -2339,8 +2168,6 @@ Auto-generated Google APIs for Go.
 
 
 **Topics**：go
-
-
 
 ---
 
@@ -2368,8 +2195,6 @@ Converts .py to .exe using a simple graphical interface
 
 **Topics**：automation, bundle, executable, package, py2exe, pyinstaller, python, python-to-exe
 
-
-
 ---
 
 ### 9586. Automattic/simplenote-electron
@@ -2396,8 +2221,6 @@ Simplenote for Web, Windows, and Linux
 
 **Topics**：-
 
-
-
 ---
 
 ### 9587. heilcheng/awesome-agent-skills
@@ -2419,12 +2242,10 @@ Simplenote for Web, Windows, and Linux
 Tutorials, Guides and Agent Skills Directories
 
 **中文简介**：
-教程、指南和代理技能目录
+教程、指南和agent skill目录
 
 
 **Topics**：agent-skills, ai-agents, ai-development, anthropic, automation, awesome, awesome-list, claude, codex, github-copilot, llm, mcp, openai, productivity, skill-md, vscode
-
-
 
 ---
 
@@ -2449,9 +2270,6 @@ HttpRunner 是一款开源的 API/UI 测试框架，简单易用，功能强大�
 
 
 **Topics**：adb, agent-tars, mcp-server, mcphost, testing, ui-tars, ui-testing, uiautomator2, wda, webdriveragent
-
-**中文Topics**：亚行, 代理焦油, mcp 服务器, 麦克主机, 测试, ui-tars, UI测试, uiautomator2, 不, 网络驱动代理
-
 
 ---
 
@@ -2479,8 +2297,6 @@ Lightweight and customizable notification daemon
 
 **Topics**：c, dbus, libnotify, notification-daemon, wayland, x11
 
-
-
 ---
 
 ### 9590. ThoughtfulDev/EagleEye
@@ -2506,8 +2322,6 @@ Stalk your Friends. Find their Instagram, FB and Twitter Profiles using Image Re
 
 
 **Topics**：face-recognition, machine-learning, python3, social-media, stalking
-
-
 
 ---
 
@@ -2535,8 +2349,6 @@ Open source and extensible Platform as a Service (PaaS).
 
 **Topics**：containers, devops, docker, go, hacktoberfest, kubernetes, paas
 
-
-
 ---
 
 ### 9592. zongzibinbin/MallChat
@@ -2560,8 +2372,6 @@ mallchat的后端项目，是一个既能购物又能聊天的电商系统。以
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2589,8 +2399,6 @@ Making it easier to work with shaders
 
 **Topics**：cuda, d3d12, glsl, hlsl, shaders, vulkan
 
-
-
 ---
 
 ### 9594. phpbrew/phpbrew
@@ -2616,8 +2424,6 @@ Brew & manage PHP versions in pure PHP at HOME
 
 
 **Topics**：php-versions, phpbrew
-
-
 
 ---
 
@@ -2645,8 +2451,6 @@ package for building REST-style Web Services using Go
 
 **Topics**：customizable, go, openapi, rest, routing
 
-
-
 ---
 
 ### 9596. jacklandrin/OnlySwitch
@@ -2672,8 +2476,6 @@ package for building REST-style Web Services using Go
 
 
 **Topics**：ai, ai-agents, audioplayer, clamshell, composable-architecture, dark-mode, macos, menubar-app, notch, pomodoro-timer, shortcuts, stagemanager, statusbar, swiftui, wallpaper, widgetkit, widgets
-
-
 
 ---
 
@@ -2701,8 +2503,6 @@ C macros for hash tables and more
 
 **Topics**：-
 
-
-
 ---
 
 ### 9598. QianMo/Unity-Design-Pattern
@@ -2728,8 +2528,6 @@ C macros for hash tables and more
 
 
 **Topics**：bridge-pattern, command-pattern, csharp-design-patterns, csharp-resources, design-pattern, design-patterns, facade-pattern, factory-pattern, game-development, game-programming, game-programming-pattern, iterator-pattern, mediator-pattern, memento-pattern, pool-pattern, singleton-pattern, unity, unity-design-pattern, unity3d, visitor-pattern
-
-
 
 ---
 
@@ -2757,8 +2555,6 @@ Obfuscate Go builds
 
 **Topics**：binary, build, code-obfuscator, golang, obfuscation
 
-
-
 ---
 
 ### 9600. zapplyjobs/Research-Internships-for-Undergraduates
@@ -2784,8 +2580,6 @@ List of Research Internships for Undergraduate Students
 
 
 **Topics**：internship, scholars, summer, undergraduate-students
-
-
 
 ---
 

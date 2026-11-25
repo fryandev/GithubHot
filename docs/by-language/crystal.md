@@ -1,7 +1,7 @@
 # 💻 Crystal 热门项目
 
 > 使用 Crystal 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **3** 个项目
 
@@ -33,8 +33,6 @@ Invidious 是 YouTube 的替代前端
 
 **Topics**：agplv3, hacktoberfest, invidious, libre, video, watch, youtube, youtube-video
 
-
-
 ---
 
 ### 2. crystal-lang/crystal
@@ -61,8 +59,6 @@ The Crystal Programming Language
 
 **Topics**：compiler, crystal, crystal-language, hacktoberfest, programming-language
 
-
-
 ---
 
 ### 3. mint-lang/mint
@@ -88,8 +84,6 @@ The Crystal Programming Language
 
 
 **Topics**：compile-to-js, compiler, crystal, language, mint-lang, programming-language
-
-
 
 ---
 

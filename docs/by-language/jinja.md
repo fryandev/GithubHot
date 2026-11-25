@@ -1,7 +1,7 @@
 # 💻 Jinja 热门项目
 
 > 使用 Jinja 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **6** 个项目
 
@@ -33,8 +33,6 @@ Deploy a Production Ready Kubernetes Cluster
 
 **Topics**：ansible, aws, bare-metal, gce, hacktoberfest, high-availability, k8s-sig-cluster-lifecycle, kubernetes, kubernetes-cluster, kubespray
 
-
-
 ---
 
 ### 2. easzlab/kubeasz
@@ -58,9 +56,6 @@ Deploy a Production Ready Kubernetes Cluster
 
 
 **Topics**：ansible, calico, cilium, docker, etcd, flannel, k8s, kubeasz, kubernetes
-
-**中文Topics**：安西布尔, 印花布, 睫毛, docker, 等, 绒布, k8s, 库贝亚斯, kubernetes
-
 
 ---
 
@@ -88,8 +83,6 @@ Your favorite operating systems in one place.  A network-based bootable operatin
 
 **Topics**：ansible, baremetal, boot, dhcp, docker, hacktoberfest, homelab, install, installer, ipxe, linux, liveos, menu, netboot, netbootxyz, operating-systems, provisioning, pxe, pxeboot, tftp
 
-
-
 ---
 
 ### 4. spantaleev/matrix-docker-ansible-deploy
@@ -115,8 +108,6 @@ Your favorite operating systems in one place.  A network-based bootable operatin
 
 
 **Topics**：ansible-playbook, ansible-role, automation, docker, jitsi, matrix-org, matrix-server, self-hosting
-
-
 
 ---
 
@@ -144,8 +135,6 @@ This Ansible collection provides battle tested hardening for Linux, SSH, nginx, 
 
 **Topics**：ansible, ansible-collection, collection, devsec, hacktoberfest, hardening, linux, mysql-hardening, nginx, nginx-hardening, os-hardening, playbook, protection, role, ssh-hardening, sysctl
 
-
-
 ---
 
 ### 6. geerlingguy/internet-pi
@@ -171,8 +160,6 @@ Raspberry Pi config for all things Internet.
 
 
 **Topics**：-
-
-
 
 ---
 

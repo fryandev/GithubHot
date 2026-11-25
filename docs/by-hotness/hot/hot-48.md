@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 48 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 48/123 页）
@@ -33,8 +33,6 @@ Libre Hardware Monitor 是一款免费软件，可以监控计算机的温度传
 
 **Topics**：free, hacktoberfest, hardware, hardware-monitoring, libre-hardware-monitor, monitor, monitoring, open-source, opensource, system, system-monitor, system-monitoring
 
-
-
 ---
 
 ### 4702. elder-plinius/G0DM0D3
@@ -60,8 +58,6 @@ LIBERATED AI CHAT
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ LIBERATED AI CHAT
 
 **Topics**：awsome, express, regex, regexp, zheng-ze
 
-
-
 ---
 
 ### 4704. ikuaitu/vue-fabric-editor
@@ -116,8 +110,6 @@ LIBERATED AI CHAT
 
 
 **Topics**：canvas-editor, design, design-editor, editor, fabricjs, image-editor, poster, svg-editor, vue-fabric
-
-
 
 ---
 
@@ -145,8 +137,6 @@ An Autonomous LLM Agent for Complex Task Solving
 
 **Topics**：-
 
-
-
 ---
 
 ### 4706. MervinPraison/PraisonAI
@@ -172,8 +162,6 @@ PraisonAI 🦞 — 雇用 24/7 的人工智能劳动力。停止编写样板文�
 
 
 **Topics**：agents, ai, ai-agent-framework, ai-agent-sdk, ai-agents, ai-agents-framework, ai-agents-sdk, ai-framwork, aiagent, aiagentframework, aiagents, aiagentsframework, claw, framework, multi-agent, multi-agent-system, multi-agent-systems, multi-agents, multi-ai-agents, openclaw
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Java DSL for easy testing of REST services
 
 **Topics**：groovy, http, java, json, kotlin, rest, rest-api, test, test-automation, xml
 
-
-
 ---
 
 ### 4708. lecho/hellocharts-android
@@ -228,8 +214,6 @@ Charts library for Android compatible with API 8+, several chart types with scal
 
 
 **Topics**：android, chart
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Modelos readmes
 
 **Topics**：iuricode, modelos, profile, readme, template
 
-
-
 ---
 
 ### 4710. OpenSPG/KAG
@@ -285,8 +267,6 @@ KAG是一个基于OpenSPG引擎和LLM的逻辑形式引导推理和检索框架�
 
 **Topics**：knowledge-graph, large-language-model, logical-reasoning, multi-hop-question-answering, trustfulness
 
-
-
 ---
 
 ### 4711. Rockyzsu/stock
@@ -310,9 +290,6 @@ KAG是一个基于OpenSPG引擎和LLM的逻辑形式引导推理和检索框架�
 
 
 **Topics**：python, quant, stock
-
-**中文Topics**：python, 定量, 库存
-
 
 ---
 
@@ -340,8 +317,6 @@ KAG是一个基于OpenSPG引擎和LLM的逻辑形式引导推理和检索框架�
 
 **Topics**：artificial-intelligence, artificial-neural-networks, chinese-characters, computer-vision, datasets, machine-learning, opencv, opencv3, plate-recognition, supervised-learning, support-vector-machines, unconstrained-situation
 
-
-
 ---
 
 ### 4713. DevToys-app/DevToysMac
@@ -367,8 +342,6 @@ DevToys For Mac 版
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -396,8 +369,6 @@ VITS：具有对抗性学习的条件变分自动编码器，用于端到端文�
 
 **Topics**：deep-learning, pytorch, speech-synthesis, text-to-speech, tts
 
-
-
 ---
 
 ### 4715. release-it/release-it
@@ -423,8 +394,6 @@ VITS：具有对抗性学习的条件变分自动编码器，用于端到端文�
 
 
 **Topics**：automation, bump, changelog, ci-mode, cli, continuous-delivery, git, github, gitlab, gitlab-releases, hooks, npm, publish, release, release-automation, release-helper, semver, tool, version
-
-
 
 ---
 
@@ -452,8 +421,6 @@ CodeGeeX：开放的多语言代码生成模型（KDD 2023）
 
 **Topics**：code-generation, pretrained-models, tools
 
-
-
 ---
 
 ### 4717. gotwarlost/istanbul
@@ -479,8 +446,6 @@ Yet another JS code coverage tool that computes statement, line, function and br
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -508,8 +473,6 @@ Yet another JS code coverage tool that computes statement, line, function and br
 
 **Topics**：choice, cli, command-line, interface, nodejs, prompt, prompter, prompts
 
-
-
 ---
 
 ### 4719. KotatsuApp/Kotatsu
@@ -535,8 +498,6 @@ Android 漫画阅读器
 
 
 **Topics**：android, comics, manga, manga-reader, mangareader, webtoon
-
-
 
 ---
 
@@ -564,9 +525,6 @@ Open-Source Form Builder
 
 **Topics**：form, quiz, survey
 
-**中文Topics**：形式, 测验, 民意调查
-
-
 ---
 
 ### 4721. segmentio/kafka-go
@@ -593,8 +551,6 @@ Go 中的 Kafka 库
 
 **Topics**：consumer, go, golang, golang-library, golang-native, kafka, kafka-client, producer, segment
 
-
-
 ---
 
 ### 4722. gopherchina/conference
@@ -618,8 +574,6 @@ Go 中的 Kafka 库
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -647,8 +601,6 @@ Deep Residual Learning for Image Recognition
 
 **Topics**：-
 
-
-
 ---
 
 ### 4724. KathanP19/HowToHunt
@@ -674,8 +626,6 @@ Collection of methodology and test case for various web vulnerabilities.
 
 
 **Topics**：bugbounty, bugbountytips, bughunting-methodology, tutorials, vulnerability
-
-
 
 ---
 
@@ -703,8 +653,6 @@ Drools 是 Java 的规则引擎、DMN 引擎和复杂事件处理 (CEP) 引擎
 
 **Topics**：apache, dmn, hacktoberfest, java, rule-engine
 
-
-
 ---
 
 ### 4726. jeffheaton/t81_558_deep_learning
@@ -731,8 +679,6 @@ T81-558：Keras - 深度神经网络的应用@华盛顿大学圣路易斯分校
 
 **Topics**：convolutional-neural-networks, deeplearning, gan, keras, machine-learning, neural-network, tensorflow
 
-
-
 ---
 
 ### 4727. 648540858/wvp-GB28181-pro
@@ -756,9 +702,6 @@ T81-558：Keras - 深度神经网络的应用@华盛顿大学圣路易斯分校
 
 
 **Topics**：1078, 28181, 28181web, 808, gb28181, gb28181server, wvp
-
-**中文Topics**：1078, 28181, 28181网, 808, 国标28181, GB28181服务器, 水蒸气压
-
 
 ---
 
@@ -786,8 +729,6 @@ PaddlePaddle GAN 库，包括很多有趣的应用程序，如一阶运动传输
 
 **Topics**：animeganv2, basicvsrplusplus, cyclegan, edvr, first-order-motion-model, gan, gpen, image-editing, image-generation, motion-transfer, photo2cartoon, pix2pix, psgan, realsr, resolution, stylegan2, super-resolution, wav2lip
 
-
-
 ---
 
 ### 4729. droidrun/mobilerun
@@ -813,8 +754,6 @@ Automate your mobile devices with natural language commands - an LLM agnostic mo
 
 
 **Topics**：ai-agents, android, android-automation, hacktoberfest, mobile-automation
-
-
 
 ---
 
@@ -842,9 +781,6 @@ CloudNativePG 是一个综合平台，旨在无缝管理 Kubernetes 环境中的
 
 **Topics**：automated-failover, business-continuity, database, database-management, devops, disaster-recovery, failover, high-availability, json-logging, k8s, kubectl-plugin, kubernetes, operator, postgres, postgresql, prometheus-exporter, replication, self-healing, sql, switchover
 
-**中文Topics**：自动故障转移, 业务连续性, 数据库, 数据库管理, devops, 灾难恢复, 故障转移, 高可用, json 日志记录, k8s, kubectl 插件, kubernetes, 操作员, postgres, postgresql, 普罗米修斯出口商, 复制, 自愈, sql, 切换
-
-
 ---
 
 ### 4731. huggingface/smol-course
@@ -870,8 +806,6 @@ A course on aligning smol models.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -899,8 +833,6 @@ Technitium DNS Server
 
 **Topics**：cross-platform, dhcp-server, dns, dns-client, dns-over-https, dns-over-quic, dns-over-tls, dns-over-tor, dns-server, dotnet, privacy, technitium-dns-server
 
-
-
 ---
 
 ### 4733. microsoft/ailab
@@ -926,8 +858,6 @@ Experience, Learn and Code the latest breakthrough innovations with Microsoft AI
 
 
 **Topics**：ai, algorithms, azure-functions, bing-search, bot, computer-vision, csharp, custom-vision, dnn, html5, image-classification, iot, javascript, language-learning, luis, object-detection, ocr, translation
-
-
 
 ---
 
@@ -955,8 +885,6 @@ OpenBLAS 是一个基于 GotoBLAS2 1.13 BSD 版本优化的 BLAS 库。
 
 **Topics**：blas, lapack, lapacke
 
-
-
 ---
 
 ### 4735. yonaskolb/XcodeGen
@@ -982,8 +910,6 @@ A Swift command line tool for generating your Xcode project
 
 
 **Topics**：ci, cli, generator, specification, swift, xcode, xcodeproj, xcodeproject, yaml
-
-
 
 ---
 
@@ -1011,8 +937,6 @@ mxGraph 是一个完全客户端 JavaScript 图表库
 
 **Topics**：-
 
-
-
 ---
 
 ### 4737. tashfeenahmed/freellmapi
@@ -1038,8 +962,6 @@ OpenAI 兼容代理，将 16 个 LLM 提供商的免费层（约 1.7B 代币/月
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1067,8 +989,6 @@ SQLite 数据库工具包，重点关注应用程序开发
 
 **Topics**：database, database-observation, grdb, spm, sql, sql-builder, sqlite, sqlite-databases
 
-
-
 ---
 
 ### 4739. slackhq/SlackTextViewController
@@ -1094,8 +1014,6 @@ SQLite 数据库工具包，重点关注应用程序开发
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1123,8 +1041,6 @@ NSFW detection on the client-side via TensorFlow.js
 
 **Topics**：content-management, javascript, machine-learning, machinelearning, node-module, nsfw-recognition, tensorflow-js, tensorflowjs
 
-
-
 ---
 
 ### 4741. Hopding/pdf-lib
@@ -1150,8 +1066,6 @@ Create and modify PDF documents in any JavaScript environment
 
 
 **Topics**：copy, copying, create, creation, document, documents, edit, editing, generation, javascript, lib, library, modification, modify, pdf, typescript, umd
-
-
 
 ---
 
@@ -1179,8 +1093,6 @@ Create and modify PDF documents in any JavaScript environment
 
 **Topics**：anonymous, fastapi, filecodebox, python, tool, vue
 
-
-
 ---
 
 ### 4743. davidsonfellipe/awesome-wpo
@@ -1206,8 +1118,6 @@ Web 性能优化的精选列表。
 
 
 **Topics**：awesome, awesome-list, list, webperf, webperf-metrics, webperformance
-
-
 
 ---
 
@@ -1235,8 +1145,6 @@ Web 性能优化的精选列表。
 
 **Topics**：article, blog, fluid, hexo, hexo-theme, material, material-design, static-site, theme
 
-
-
 ---
 
 ### 4745. django-oscar/django-oscar
@@ -1262,8 +1170,6 @@ Django 领域驱动的电子商务
 
 
 **Topics**：django, django-oscar, ecommerce, oscar
-
-
 
 ---
 
@@ -1291,8 +1197,6 @@ Diff Match Patch 是一个处理纯文本的多种语言的高性能库。
 
 **Topics**：diff, difference, match, patch, text-processing
 
-
-
 ---
 
 ### 4747. HubSpot/offline
@@ -1319,8 +1223,6 @@ Automatically display online/offline indication to your users
 
 **Topics**：-
 
-
-
 ---
 
 ### 4748. elder-frog/OpenCourseCatalog
@@ -1344,9 +1246,6 @@ Bilibili 公开课目录
 
 
 **Topics**：awesome-opencourse, catelog, open-course
-
-**中文Topics**：awesome-opencourse, 目录, 开放课程
-
 
 ---
 
@@ -1374,8 +1273,6 @@ Design and prototype customized UI, interaction, navigation, transition and anim
 
 **Topics**：animation, interface-builder, ios, protocol-oriented, prototyping, swift, transition-animation, ui-components, uikit
 
-
-
 ---
 
 ### 4750. kimmobrunfeldt/progressbar.js
@@ -1401,8 +1298,6 @@ Responsive and slick progress bars
 
 
 **Topics**：animation, javascript, progressbar
-
-
 
 ---
 
@@ -1430,8 +1325,6 @@ A minimalist, open source online pastebin where the server has zero knowledge of
 
 **Topics**：crypto, cryptography, encrypted, hacktoberfest, one-time, paste, pastebin, php, security, self-destroy, self-hosted, self-hosting
 
-
-
 ---
 
 ### 4752. kyverno/kyverno
@@ -1457,8 +1350,6 @@ Unified Policy as Code
 
 
 **Topics**：compliance, governance, kubernetes, policy-as-code, security
-
-
 
 ---
 
@@ -1486,9 +1377,6 @@ Get Spotify tracks in true FLAC from Tidal, Qobuz & Amazon Music — no account 
 
 **Topics**：amazon-music, flac, hi-res, lossless, lossless-music, qobuz, spotify, spotify-downloader, tidal, wails
 
-**中文Topics**：亚马逊音乐, 弗拉克, 没有什么, 无损的, 无损音乐, 科布兹, spotify, Spotify 下载器, tidal, 哀号
-
-
 ---
 
 ### 4754. Clipy/Clipy
@@ -1514,8 +1402,6 @@ Clipboard extension app for macOS.
 
 
 **Topics**：clipboard, clipboard-extension, clipmenu, macos, swift, xcode
-
-
 
 ---
 
@@ -1543,8 +1429,6 @@ Web 应用程序的视觉连接
 
 **Topics**：diagram, flowchart, gojs, html5, jointjs, nextjs, react, reactflow, reactjs, svelte, svelteflow, sveltekit, svg, vuejs
 
-
-
 ---
 
 ### 4756. GoogleChromeLabs/carlo
@@ -1570,8 +1454,6 @@ Node 应用程序的 Web 渲染表面
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1599,8 +1481,6 @@ WebGL 加速的 ML // 线性代数 // JavaScript 的自动微分。
 
 **Topics**：deep-learning, deep-neural-networks, gpu-acceleration, javascript, machine-learning, neural-network, typescript, webgl
 
-
-
 ---
 
 ### 4758. apenwarr/sshuttle
@@ -1626,8 +1506,6 @@ Wrong project!  You should head over to http://github.com/sshuttle/sshuttle
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1655,8 +1533,6 @@ JSON Web Tokens (JWT) 的 Go 实现。
 
 **Topics**：auth, ed25519, go, golang, jwt, security
 
-
-
 ---
 
 ### 4760. prasanthrangan/hyprdots
@@ -1683,8 +1559,6 @@ JSON Web Tokens (JWT) 的 Go 实现。
 
 **Topics**：arch, archlinux, dolphin, dotfiles, dots, hypr, hyprdots, hyprland, installer, kitty, linux, modular, neofetch, rice, rofi, shell, swww, theme-switcher, waybar, zsh
 
-
-
 ---
 
 ### 4761. taobao/nginx-book
@@ -1708,8 +1582,6 @@ Nginx开发从入门到精通
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1737,8 +1609,6 @@ WebAssembly 的优化器和编译器/工具链库
 
 **Topics**：c-plus-plus, compilers, emscripten, hacktoberfest, webassembly
 
-
-
 ---
 
 ### 4763. rovo89/Xposed
@@ -1764,8 +1634,6 @@ Xpose框架的原生部分（主要是修改后的app_process二进制文件）�
 
 
 **Topics**：android, xposed
-
-
 
 ---
 
@@ -1793,9 +1661,6 @@ Xpose框架的原生部分（主要是修改后的app_process二进制文件）�
 
 **Topics**：awesome-list, book, course, large-language-models, llama, llm, mistral, openai, qwen, rag, retrieval-augmented-generation, webui
 
-**中文Topics**：很棒的列表, 书, 课程, 大语言模型, llama, llm, mistral, openai, qwen, rag, 检索增强生成, 网络
-
-
 ---
 
 ### 4765. mrdbourke/tensorflow-deep-learning
@@ -1821,8 +1686,6 @@ All course materials for the Zero to Mastery Deep Learning with TensorFlow cours
 
 
 **Topics**：curriculum, deep-learning, deep-neural-networks, tensorflow, tensorflow-course, tensorflow-tutorials, tensorflow2
-
-
 
 ---
 
@@ -1850,8 +1713,6 @@ Introduce technologies on blockchain and distributed ledger, from theory to prac
 
 **Topics**：bitcoin, blockchain, book, distributed-ledger, distributed-system, ethereum, fintech, hyperledger, technology
 
-
-
 ---
 
 ### 4767. alibaba/ali-dbhub
@@ -1875,8 +1736,6 @@ Introduce technologies on blockchain and distributed ledger, from theory to prac
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1904,8 +1763,6 @@ IP质量检测脚本 - IP质量检查脚本
 
 **Topics**：-
 
-
-
 ---
 
 ### 4769. ecomfe/echarts-for-weixin
@@ -1929,9 +1786,6 @@ IP质量检测脚本 - IP质量检查脚本
 
 
 **Topics**：chart, echarts, visualization, weixin
-
-**中文Topics**：图表, 图表, 可视化, 微信
-
 
 ---
 
@@ -1959,8 +1813,6 @@ Official PyTorch Implementation of "Scalable Diffusion Models with Transformers"
 
 **Topics**：-
 
-
-
 ---
 
 ### 4771. iflytek/astron-agent
@@ -1986,8 +1838,6 @@ Enterprise-grade, commercial-friendly agentic workflow platform for building nex
 
 
 **Topics**：agent, agentic-workflow, ai, enterprise, iflytek-astron, llm, low-code, mcp, multi-agent, next-gen, orchestration, python, superagent, workflow
-
-
 
 ---
 
@@ -2015,8 +1865,6 @@ A standard style for README files
 
 **Topics**：docs, documentation, readme, readme-standard, standard
 
-
-
 ---
 
 ### 4773. Graylog2/graylog2-server
@@ -2042,8 +1890,6 @@ Free and open log management
 
 
 **Topics**：amqp, gelf, graylog, hacktoberfest, kafka, log-analysis, log-collector, log-management, log-viewer, logging, logging-server, secure-logging, security, siem, syslog
-
-
 
 ---
 
@@ -2071,8 +1917,6 @@ OpenMMLab 姿势估计工具箱和基准。
 
 **Topics**：animal-pose-estimation, benchmark, cpm, crowdpose, face-keypoint, freihand, hand-pose-estimation, higher-hrnet, hourglass, hrnet, human-pose, mmpose, mpii, mspn, ochuman, pose-estimation, pytorch, rsn, rtmpose, udp
 
-
-
 ---
 
 ### 4775. nvim-mini/mini.nvim
@@ -2098,8 +1942,6 @@ Library of 45+ independent Lua modules improving Neovim experience with minimal 
 
 
 **Topics**：lua, mini-nvim, neovim, neovim-plugin
-
-
 
 ---
 
@@ -2127,8 +1969,6 @@ Android 库 (AAR)。高度可配置、可轻松扩展的深度变焦视图，可
 
 **Topics**：android, android-lib, android-library, android-libs, deep-zoom-images, large-images, pan, scale, zoom-gestures, zoom-images
 
-
-
 ---
 
 ### 4777. github/semantic
@@ -2154,8 +1994,6 @@ Parsing, analyzing, and comparing source code across many languages
 
 
 **Topics**：keep
-
-
 
 ---
 
@@ -2183,8 +2021,6 @@ Monkey testing library for web apps and Node.js
 
 **Topics**：frontend, fuzz-testing, test
 
-
-
 ---
 
 ### 4779. aws/aws-sdk-js
@@ -2210,8 +2046,6 @@ AWS SDK for JavaScript v2（自 2025 年 9 月 8 日起终止）。浏览器和 
 
 
 **Topics**：aws, aws-sdk, javascript
-
-
 
 ---
 
@@ -2239,8 +2073,6 @@ The vip.com's java coding standard, libraries and tools
 
 **Topics**：java, java-library
 
-
-
 ---
 
 ### 4781. olton/metroui
@@ -2266,8 +2098,6 @@ A progressive front-end framework for creating high-performance responsive react
 
 
 **Topics**：bootstrap, bootstrap-replacement, component-library, components, css, css-framework, css-frameworks, html, html5, javascript, less, metro, metro-style, metro-ui, metro-ui-css, no-dependencies, no-jquery-required, reactive, reactive-data-model
-
-
 
 ---
 
@@ -2295,8 +2125,6 @@ A strongly-typed language that compiles to JavaScript
 
 **Topics**：alt-js, haskell, javascript, purescript, typed-language
 
-
-
 ---
 
 ### 4783. PaddlePaddle/ERNIE
@@ -2322,8 +2150,6 @@ ERNIE 4.5 和 ERNIEKit 的官方存储库——其基于 PaddlePaddle 的工业�
 
 
 **Topics**：ernie, ernie-45, ernie-45-vl, erniekit, llm, vlm
-
-
 
 ---
 
@@ -2351,8 +2177,6 @@ Fish 的插件管理器
 
 **Topics**：fish, fish-plugin, plugin-manager
 
-
-
 ---
 
 ### 4785. r0ysue/r0capture
@@ -2376,8 +2200,6 @@ Fish 的插件管理器
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2405,8 +2227,6 @@ Fish 的插件管理器
 
 **Topics**：android, bottomsheet, dialog, drawerlayout, popup, popup-dialog, popup-menu, popup-window, popup-windows, popupdialog, popupmenu, popupwindow, xpopup
 
-
-
 ---
 
 ### 4787. vudovn/ag-kit
@@ -2430,8 +2250,6 @@ Fish 的插件管理器
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2459,8 +2277,6 @@ Train the smallest LM you can that fits in 16MB. Best model wins!
 
 **Topics**：-
 
-
-
 ---
 
 ### 4789. axi0mX/ipwndfu
@@ -2486,8 +2302,6 @@ open-source jailbreaking tool for many iOS devices
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2515,8 +2329,6 @@ This repo contains the DirectX Graphics samples that demonstrate how to build gr
 
 **Topics**：-
 
-
-
 ---
 
 ### 4791. nodegui/nodegui
@@ -2542,8 +2354,6 @@ A library for building cross-platform native desktop applications with Node.js a
 
 
 **Topics**：cross-platform, desktop, gui, javascript, nodejs, openlibrary, qt
-
-
 
 ---
 
@@ -2571,8 +2381,6 @@ A library for building cross-platform native desktop applications with Node.js a
 
 **Topics**：ai-avatars, ai-boyfriend, ai-companion, ai-girlfriend, digital-human, intereactive-avatar, realtime-avatar
 
-
-
 ---
 
 ### 4793. mps-youtube/yewtube
@@ -2598,8 +2406,6 @@ yewtube 是从 mps-youtube 分叉出来的，是一个基于终端的 YouTube �
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2627,8 +2433,6 @@ free online AI resume editor，the only official website is  https://magicv.art
 
 **Topics**：ai, deepseek, doubao, motion, react, resume-website, shadcn-ui, tanstack, tanstack-start
 
-
-
 ---
 
 ### 4795. openstatusHQ/openstatus
@@ -2654,8 +2458,6 @@ free online AI resume editor，the only official website is  https://magicv.art
 
 
 **Topics**：bun, drizzle-orm, monitoring, monitoring-as-code, nextjs, observability, on-call, open-source, shadcn-ui, status-page, statuspage, synthetic-monitoring, tinybird, turso, uptime, uptime-checker, uptime-monitor
-
-
 
 ---
 
@@ -2683,8 +2485,6 @@ Create useful .gitignore files for your project
 
 **Topics**：gitignore, gitignore-files, linux, macos, server-side-swift, swift, vapor-swift
 
-
-
 ---
 
 ### 4797. TeamVanced/VancedManager
@@ -2710,8 +2510,6 @@ Vanced Installer
 
 
 **Topics**：apk, vanced, vanced-developers
-
-
 
 ---
 
@@ -2739,8 +2537,6 @@ A network load-balancer implementation for Kubernetes using standard routing pro
 
 **Topics**：arp, bare-metal, bgp, frr, hacktoberfest, keepalived, kubernetes, load-balancer, vrrp
 
-
-
 ---
 
 ### 4799. zubair-trabzada/geo-seo-claude
@@ -2767,8 +2563,6 @@ Claude Code 的 GEO-first SEO 技能。适用于任何网站的全面人工智�
 
 **Topics**：-
 
-
-
 ---
 
 ### 4800. bloomrpc/bloomrpc
@@ -2794,8 +2588,6 @@ Former GUI client for gRPC services. No longer maintained.
 
 
 **Topics**：grpc
-
-
 
 ---
 

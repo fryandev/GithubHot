@@ -1,7 +1,7 @@
 # 📈 日飙升榜
 
 > 📈 日飙升榜 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **10** 个项目
 
@@ -31,8 +31,6 @@ A Claude skill that turns vibecoded, AI-looking UI into a designed interface
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. huamidev/GestaltX
@@ -57,8 +55,6 @@ An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device prese
 
 **Topics**：-
 
-
-
 ---
 
 ### 3. CopilotKit/OpenBot
@@ -82,9 +78,6 @@ Open-source AI coworkers that each get a computer of their own: a browser, files
 
 
 **Topics**：ag-ui, agent-governance, ai-agents, browser-automation, copilotkit, generative-ui, mcp
-
-**中文Topics**：ag-ui, agent-governance, ai-agents, browser-automation, copilotkit, generative-ui, mcp
-
 
 ---
 
@@ -112,8 +105,6 @@ Use your most capable model to audit your codebase and write plans for cheaper m
 
 **Topics**：-
 
-
-
 ---
 
 ### 5. JenkinWoo/sheeridVerify
@@ -137,8 +128,6 @@ Use your most capable model to audit your codebase and write plans for cheaper m
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -164,8 +153,6 @@ like netcat, but over Tailscale's data plane, without Tailscale's control plane
 
 **Topics**：-
 
-
-
 ---
 
 ### 7. tangerineturtle1/NX2navi
@@ -189,8 +176,6 @@ like netcat, but over Tailscale's data plane, without Tailscale's control plane
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -216,8 +201,6 @@ like netcat, but over Tailscale's data plane, without Tailscale's control plane
 
 **Topics**：ai-agents, automation, claude-code, cli, codex, event-driven, mcp, nodejs, self-hosted, typescript, workflow
 
-
-
 ---
 
 ### 9. zortos293/Lichii
@@ -242,8 +225,6 @@ VERY experimental Nintendo Switch 2 emulator
 
 **Topics**：-
 
-
-
 ---
 
 ### 10. pengchujin/aerial-tv
@@ -267,8 +248,6 @@ VERY experimental Nintendo Switch 2 emulator
 
 
 **Topics**：-
-
-
 
 ---
 

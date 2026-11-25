@@ -1,7 +1,7 @@
 # ⭐⭐ 非常热门 - 第 9 页
 
 > ⭐⭐ 非常热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2006** 个项目
 （第 9/21 页）
@@ -33,9 +33,6 @@ Python sample codes and textbook for robotics algorithms.
 
 **Topics**：algorithm, animation, autonomous-driving, autonomous-navigation, autonomous-vehicles, control, cvxpy, ekf, hacktoberfest, localization, mapping, path-planning, python, robot, robotics, slam
 
-**中文Topics**：算法, 动画片, 自动驾驶, 自主导航, 自动驾驶汽车, control, cvxpy, 情商, 黑客啤酒节, 本土化, 映射, 路径规划, python, 机器人, 机器人技术, 满贯
-
-
 ---
 
 ### 802. ziadoz/awesome-php
@@ -61,9 +58,6 @@ A curated list of amazingly awesome PHP libraries, resources and shiny things.
 
 
 **Topics**：awesome, awesome-lists, php, php-applications, php-framework, php-installation, php-library
-
-**中文Topics**：awesome, awesome-lists, php, php-applications, php-framework, php-installation, php-library
-
 
 ---
 
@@ -91,9 +85,6 @@ A curated list of amazingly awesome PHP libraries, resources and shiny things.
 
 **Topics**：clipboard, javascript
 
-**中文Topics**：剪贴板, javascript
-
-
 ---
 
 ### 804. gitroomhq/postiz-app
@@ -119,9 +110,6 @@ A curated list of amazingly awesome PHP libraries, resources and shiny things.
 
 
 **Topics**：nextjs, open-source, open-source-social-media-scheduling-tool, oss, redis, scheduling-tool, social-media-scheduling-tool, typescript
-
-**中文Topics**：nextjs, open-source, open-source-social-media-scheduling-tool, oss, redis, scheduling-tool, social-media-scheduling-tool, typescript
-
 
 ---
 
@@ -149,9 +137,6 @@ Taste-Skill - 让你的 AI 拥有好品味。阻止 AI 生成无聊、千篇一�
 
 **Topics**：agent, ai, claude, claude-code, codex, coding, design, frontend, lowcode, nocode, skill, skills, vibecoding
 
-**中文Topics**：agent, ai, claude, claude-code, codex, coding, 设计, 前端, lowcode, nocode, skill, skills, vibecoding
-
-
 ---
 
 ### 806. anoma/anoma
@@ -177,9 +162,6 @@ Anoma 的参考实现
 
 
 **Topics**：blockchain, consensus, cryptography, distributed-systems, elixir, erlang, operating-system, p2p, protocol
-
-**中文Topics**：区块链, 共识, 密码学, 分布式系统, elixir, erlang, 操作系统, p2p, 协议
-
 
 ---
 
@@ -207,9 +189,6 @@ The 500 AI Agents Projects is a curated collection of AI agent use cases across 
 
 **Topics**：ai-agents, genai
 
-**中文Topics**：ai-agents, genai
-
-
 ---
 
 ### 808. coreyhaines31/marketingskills
@@ -235,9 +214,6 @@ Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics
 
 
 **Topics**：claude, codex, marketing
-
-**中文Topics**：claude, codex, 营销
-
 
 ---
 
@@ -265,9 +241,6 @@ Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics
 
 **Topics**：date, date-fns, hacktoberfest, javascript, modules, nodejs, time, utilities
 
-**中文Topics**：date, date-fns, hacktoberfest, javascript, modules, nodejs, time, utilities
-
-
 ---
 
 ### 810. qier222/YesPlayMusic
@@ -293,9 +266,6 @@ Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics
 
 
 **Topics**：electron, javascript, linux, mac, macos, music, music-player, netease-music, player, progressive-web-app, pwa, pwa-apps, vue, vue-cli, vue-router, vuex, web-music-player, windows
-
-**中文Topics**：electron, javascript, linux, mac, macos, 音乐, 音乐播放器, 网易云音乐, 播放器, progressive-web-app, pwa, pwa-apps, vue, vue-cli, vue-router, vuex, 网页音乐播放器, windows
-
 
 ---
 
@@ -323,8 +293,6 @@ Convert PDF to markdown + JSON quickly with high accuracy
 
 **Topics**：-
 
-
-
 ---
 
 ### 812. FreeCAD/FreeCAD
@@ -350,8 +318,6 @@ FreeCAD 的官方源代码，一个免费的开源多平台 3D 参数化建模�
 
 
 **Topics**：3d, 3d-printing, architecture, bim, cad, cam, coin, engineering, fem, freecad, linux, macos, opencascade, windows
-
-
 
 ---
 
@@ -379,9 +345,6 @@ The Frontend Stack for Agents & Generative UI. React + Angular.  Makers of the A
 
 **Topics**：agent, agent-native, agentic-ai, agents, ai, ai-agent, ai-assistant, assistant, assistant-chat-bots, copilot, copilot-chat, generative-ui, js, llm, nextjs, open-source, react, reactjs, ts, typescript
 
-**中文Topics**：agent, agent-native, agentic-ai, agents, ai, ai-agent, ai-assistant, 助手, assistant-chat-bots, copilot, copilot-chat, generative-ui, js, llm, nextjs, open-source, react, reactjs, ts, typescript
-
-
 ---
 
 ### 814. lerna/lerna
@@ -407,9 +370,6 @@ Lerna 是一个快速、现代化的构建系统，用于从同一仓库中管�
 
 
 **Topics**：lerna, monorepo, npm, package, publishing
-
-**中文Topics**：lerna, monorepo, npm, package, publishing
-
 
 ---
 
@@ -437,9 +397,6 @@ CLIP（对比语言-图像预训练），预测与图像最相关的文本片段
 
 **Topics**：deep-learning, machine-learning
 
-**中文Topics**：深度学习, 机器学习
-
-
 ---
 
 ### 816. docsifyjs/docsify
@@ -465,8 +422,6 @@ CLIP（对比语言-图像预训练），预测与图像最相关的文本片段
 
 
 **Topics**：doc, docs, docsify, documentation, documentation-tool, github-pages, markdown, vue
-
-
 
 ---
 
@@ -494,9 +449,6 @@ Curso para aprender el lenguaje de programación Python desde cero y para princi
 
 **Topics**：backend, chatgpt, chatgpt-api, fastapi, frontend, gpt-3, gpt-4, mongodb, openai, openai-api, python, python3, reflex, tutorial
 
-**中文Topics**：backend, chatgpt, chatgpt-api, fastapi, frontend, gpt-3, gpt-4, mongodb, openai, openai-api, python, python3, reflex, tutorial
-
-
 ---
 
 ### 818. eriklindernoren/ML-From-Scratch
@@ -522,9 +474,6 @@ Machine Learning From Scratch. Bare bones NumPy implementations of machine learn
 
 
 **Topics**：data-mining, data-science, deep-learning, deep-reinforcement-learning, genetic-algorithm, machine-learning, machine-learning-from-scratch
-
-**中文Topics**：数据挖掘, 数据科学, 深度学习, 深度强化学习, 遗传算法, 机器学习, 从零开始机器学习
-
 
 ---
 
@@ -552,9 +501,6 @@ A React Framework for building  internal tools, admin panels, dashboards & B2B a
 
 **Topics**：admin, admin-ui, ant-design, crud, developer-tools, frontend-framework, good-first-issue, graphql, hacktoberfest, headless, internal-tools, javascript, low-code, nestjs, nextjs, open-source-project, react, react-framework, react-hooks, typescript
 
-**中文Topics**：admin, admin-ui, ant-design, crud, 开发者工具, 前端框架, good-first-issue, graphql, hacktoberfest, headless, 内部工具, javascript, low-code, nestjs, nextjs, 开源项目, react, react-framework, react-hooks, typescript
-
-
 ---
 
 ### 820. PostHog/posthog
@@ -580,9 +526,6 @@ A React Framework for building  internal tools, admin panels, dashboards & B2B a
 
 
 **Topics**：ab-testing, ai-analytics, analytics, cdp, data-warehouse, experiments, feature-flags, javascript, product-analytics, python, react, session-replay, surveys, typescript, web-analytics
-
-**中文Topics**：ab-testing, ai-analytics, 分析, cdp, 数据仓库, 实验, 功能标志, javascript, 产品分析, python, react, 会话回放, 调查, typescript, web-analytics
-
 
 ---
 
@@ -610,9 +553,6 @@ Run Kubernetes locally
 
 **Topics**：cluster, cncf, containers, go, kubernetes, minikube
 
-**中文Topics**：集群, cncf, containers, go, kubernetes, minikube
-
-
 ---
 
 ### 822. OpenBMB/ChatDev
@@ -638,8 +578,6 @@ ChatDev 2.0：基于 LLM 的多智能体协作，全方位辅助开发。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -667,8 +605,6 @@ DSPy：用于编程（而非提示）语言模型的框架
 
 **Topics**：-
 
-
-
 ---
 
 ### 824. zeromicro/go-zero
@@ -694,9 +630,6 @@ A cloud-native Go microservices framework with cli tool for productivity.
 
 
 **Topics**：ai-native, ai-native-development, cloud-native, code-generation, framework, gateway, go, golang, grpc-gateway, microservice, microservice-framework, microservices, microservices-architecture, rest-api, restful, restful-api, rpc, rpc-framework, spec-driven-development, web-framework
-
-**中文Topics**：ai-native, ai-native-development, cloud-native, 代码生成, 框架, gateway, go, golang, grpc-gateway, 微服务, 微服务框架, 微服务, 微服务架构, rest-api, restful, restful-api, rpc, rpc-framework, 规约驱动开发, web-framework
-
 
 ---
 
@@ -724,9 +657,6 @@ Material Design Components in HTML/CSS/JS
 
 **Topics**：material, material-components, material-design, material-design-lite, mdl
 
-**中文Topics**：material, material-components, material-design, material-design-lite, mdl
-
-
 ---
 
 ### 826. CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers
@@ -752,8 +682,6 @@ aka "Bayesian Methods for Hackers": An introduction to Bayesian methods + probab
 
 
 **Topics**：bayesian-methods, data-science, jupyter-notebook, mathematical-analysis, pymc, statistics
-
-
 
 ---
 
@@ -781,9 +709,6 @@ aka "Bayesian Methods for Hackers": An introduction to Bayesian methods + probab
 
 **Topics**：chinese, document, edit, english, japanese, korean, latex, math, mcp, modify, obsidian, openai, pdf, pdf2zh, python, russian, translate, translation, zotero
 
-**中文Topics**：chinese, 文档, edit, english, japanese, korean, latex, 数学, mcp, modify, obsidian, openai, pdf, pdf2zh, python, russian, 翻译, translation, zotero
-
-
 ---
 
 ### 828. microsoft/calculator
@@ -809,8 +734,6 @@ Windows 计算器：Windows 附带的简单但功能强大的计算器
 
 
 **Topics**：cpp, csharp, uwp, windows, windows-10, windows-11, xaml
-
-
 
 ---
 
@@ -838,9 +761,6 @@ Windows 计算器：Windows 附带的简单但功能强大的计算器
 
 **Topics**：beautiful, carbon, education, github-gist, javascript, presentation, sharing, snippets, tweet
 
-**中文Topics**：beautiful, carbon, education, github-gist, javascript, presentation, sharing, snippets, tweet
-
-
 ---
 
 ### 830. hyprwm/Hyprland
@@ -866,9 +786,6 @@ Hyprland 是一个独立、高度可定制、动态平铺的 Wayland 合成器�
 
 
 **Topics**：compositor, cpp26, wayland, wayland-compositor
-
-**中文Topics**：compositor, cpp26, wayland, wayland-compositor
-
 
 ---
 
@@ -896,8 +813,6 @@ Use Claude Code as the foundation for coding infrastructure, allowing you to dec
 
 **Topics**：-
 
-
-
 ---
 
 ### 832. zulip/zulip
@@ -924,8 +839,6 @@ Zulip 服务器和 Web 应用程序。开源团队聊天可帮助团队保持高
 
 **Topics**：apache, chat, collaboration, electron, foss, free, javascript, python, python3, react-native, slack, zulip
 
-
-
 ---
 
 ### 833. formulahendry/955.WLB
@@ -949,8 +862,6 @@ Zulip 服务器和 Web 应用程序。开源团队聊天可帮助团队保持高
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -978,8 +889,6 @@ You like pytorch? You like micrograd? You love tinygrad! ❤️
 
 **Topics**：-
 
-
-
 ---
 
 ### 835. DioxusLabs/dioxus
@@ -1005,9 +914,6 @@ Fullstack app framework for web, desktop, and mobile.
 
 
 **Topics**：android, css, desktop, html, ios, native, react, rust, ssr, ui, virtualdom, wasm, web
-
-**中文Topics**：android, css, desktop, html, ios, native, react, rust, ssr, ui, virtualdom, wasm, web
-
 
 ---
 
@@ -1035,8 +941,6 @@ Learn OpenCV  : C++ and Python Examples
 
 **Topics**：ai, computer-vision, computervision, deep-learning, deep-neural-networks, deeplearning, machine-learning, opencv, opencv-cpp, opencv-library, opencv-python, opencv-tutorial, opencv3
 
-
-
 ---
 
 ### 837. gulpjs/gulp
@@ -1062,8 +966,6 @@ A toolkit to automate & enhance your workflow
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1091,8 +993,6 @@ A toolkit to automate & enhance your workflow
 
 **Topics**：-
 
-
-
 ---
 
 ### 839. MichaelCade/90DaysOfDevOps
@@ -1118,9 +1018,6 @@ This repository started out as a learning in public project for myself and has n
 
 
 **Topics**：ansible, backup, containers, devops, iac, kubernetes, networking, terraform
-
-**中文Topics**：安西布尔, backup, containers, devops, 爱克, kubernetes, 联网, 地形
-
 
 ---
 
@@ -1148,8 +1045,6 @@ Browser automation CLI for AI agents
 
 **Topics**：-
 
-
-
 ---
 
 ### 841. apache/rocketmq
@@ -1175,8 +1070,6 @@ Apache RocketMQ 是一个云原生消息传递和流媒体平台，可以轻松�
 
 
 **Topics**：cloud-native, eventing, hacktoberfest, java, messaging, rocketmq, streaming
-
-
 
 ---
 
@@ -1204,9 +1097,6 @@ Screenshots with JavaScript
 
 **Topics**：dom, javascript, screenshot
 
-**中文Topics**：dom, javascript, 截图
-
-
 ---
 
 ### 843. ajeetdsouza/zoxide
@@ -1232,9 +1122,6 @@ A smarter cd command. Supports all major shells.
 
 
 **Topics**：autojump, bash, cli, command-line, command-line-tool, elvish, fasd, fish, fish-shell, fzf, hacktoberfest, jump, nushell, powershell, rust, shell, xonsh, xontrib, z, zsh
-
-**中文Topics**：autojump, bash, cli, command-line, command-line-tool, elvish, fasd, fish, fish-shell, fzf, hacktoberfest, jump, nushell, powershell, rust, shell, xonsh, xontrib, z, zsh
-
 
 ---
 
@@ -1262,9 +1149,6 @@ The first real AI developer
 
 **Topics**：ai, codegen, coding-assistant, developer-tools, gpt-4, research-project
 
-**中文Topics**：ai, codegen, 编程助手, 开发者工具, gpt-4, 研究项目
-
-
 ---
 
 ### 845. WordPress/WordPress
@@ -1291,8 +1175,6 @@ WordPress，Git 化。该存储库只是 WordPress subversion 存储库的镜像
 
 **Topics**：-
 
-
-
 ---
 
 ### 846. chenfei-wu/TaskMatrix
@@ -1316,8 +1198,6 @@ WordPress，Git 化。该存储库只是 WordPress subversion 存储库的镜像
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1345,9 +1225,6 @@ MS-DOS 1.25、2.0 和 4.0 的原始源代码，供参考使用
 
 **Topics**：ms-dos
 
-**中文Topics**：ms-dos
-
-
 ---
 
 ### 848. GorvGoyl/Clone-Wars
@@ -1373,9 +1250,6 @@ MS-DOS 1.25、2.0 和 4.0 的原始源代码，供参考使用
 
 
 **Topics**：airbnb, clone, instagram, netflix, reddit, spotify, tiktok, twitter, whatsapp
-
-**中文Topics**：airbnb, 克隆, instagram, netflix, reddit, spotify, tiktok, twitter, whatsapp
-
 
 ---
 
@@ -1403,9 +1277,6 @@ Make any web page a desktop application
 
 **Topics**：desktop-application, electron, linux, macos, nodejs, windows
 
-**中文Topics**：桌面应用, electron, linux, macos, nodejs, windows
-
-
 ---
 
 ### 850. jenkinsci/jenkins
@@ -1431,8 +1302,6 @@ Jenkins 自动化服务器
 
 
 **Topics**：cicd, continuous-delivery, continuous-deployment, continuous-integration, devops, groovy, hacktoberfest, java, jenkins, pipelines-as-code
-
-
 
 ---
 
@@ -1460,8 +1329,6 @@ A curated list of awesome awesomeness
 
 **Topics**：-
 
-
-
 ---
 
 ### 852. junegunn/vim-plug
@@ -1487,9 +1354,6 @@ A curated list of awesome awesomeness
 
 
 **Topics**：vim
-
-**中文Topics**：vim
-
 
 ---
 
@@ -1517,9 +1381,6 @@ A modular graph-based Retrieval-Augmented Generation (RAG) system
 
 **Topics**：gpt, gpt-4, gpt4, graphrag, llm, llms, rag
 
-**中文Topics**：gpt, gpt-4, gpt4, graphrag, llm, llms, rag
-
-
 ---
 
 ### 854. facebook/folly
@@ -1545,8 +1406,6 @@ Facebook 开发和使用的开源 C++ 库。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1574,8 +1433,6 @@ fastai深度学习库
 
 **Topics**：colab, deep-learning, fastai, gpu, machine-learning, notebooks, python, pytorch
 
-
-
 ---
 
 ### 856. zsh-users/zsh-autosuggestions
@@ -1601,9 +1458,6 @@ zsh 的 Fish 式自动建议
 
 
 **Topics**：autocomplete, autosuggest, fish, shell, zsh, zsh-autosuggestions
-
-**中文Topics**：autocomplete, autosuggest, fish, shell, zsh, zsh-autosuggestions
-
 
 ---
 
@@ -1631,9 +1485,6 @@ Docker container for managing Nginx proxy hosts with a simple, powerful interfac
 
 **Topics**：nginx, nginx-proxy
 
-**中文Topics**：nginx, nginx-proxy
-
-
 ---
 
 ### 858. geekan/HowToLiveLonger
@@ -1659,9 +1510,6 @@ Docker container for managing Nginx proxy hosts with a simple, powerful interfac
 
 
 **Topics**：livelonger, programmer
-
-**中文Topics**：终生伴侣, 程序员
-
 
 ---
 
@@ -1689,8 +1537,6 @@ JumpServer 是一个开源特权访问管理 (PAM) 平台，可通过 Web 浏览
 
 **Topics**：bastion-host, cyberark, django, jumpserver, pam, python, ssh-server, teleport, terminal
 
-
-
 ---
 
 ### 860. cockroachdb/cockroach
@@ -1716,9 +1562,6 @@ CockroachDB — 云原生分布式 SQL 数据库，专为高可用性、轻松�
 
 
 **Topics**：cockroachdb, database, distributed-database, go, hacktoberfest, sql
-
-**中文Topics**：cockroachdb, 数据库, 分布式数据库, go, hacktoberfest, sql
-
 
 ---
 
@@ -1746,9 +1589,6 @@ OWASP 速查表系列旨在提供针对特定应用安全主题的高价值信�
 
 **Topics**：application-security, appsec, best-practices, cheatsheets, code, owasp, security
 
-**中文Topics**：应用安全, 应用安全, 最佳实践, 速查表, 代码, owasp, 安全
-
-
 ---
 
 ### 862. jaredpalmer/formik
@@ -1774,9 +1614,6 @@ Build forms in React, without the tears 😭
 
 
 **Topics**：form, formik, forms, higher-order-component, hooks, react, react-hooks, react-native, render-props
-
-**中文Topics**：form, formik, forms, higher-order-component, hooks, react, react-hooks, react-native, render-props
-
 
 ---
 
@@ -1804,9 +1641,6 @@ Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, 
 
 **Topics**：agent, agentic, ai, infra, ml, openclaw, os, zeroclaw
 
-**中文Topics**：agent, agentic, ai, infra, ml, openclaw, os, zeroclaw
-
-
 ---
 
 ### 864. Dokploy/dokploy
@@ -1832,9 +1666,6 @@ Vercel、Netlify 和 Heroku 的开源替代品
 
 
 **Topics**：backend, backups, databases, deployment, devops, docker, frontend, mariadb, mongodb, mysql, nextjs, postgresql, self-hosted, vps
-
-**中文Topics**：后端, 备份, 数据库, 部署, devops, docker, 前端, mariadb, mongodb, mysql, nextjs, postgresql, self-hosted, vps
-
 
 ---
 
@@ -1862,9 +1693,6 @@ Vercel、Netlify 和 Heroku 的开源替代品
 
 **Topics**：analytics, awesome-list, data-mining, data-science, data-scientists, data-visualization, deep-learning, hacktoberfest, machine-learning, science
 
-**中文Topics**：分析, 很棒的列表, 数据挖掘, 数据科学, 数据科学家, 数据可视化, 深度学习, 黑客啤酒节, 机器学习, 科学
-
-
 ---
 
 ### 866. firecracker-microvm/firecracker
@@ -1890,9 +1718,6 @@ Secure and fast microVMs for serverless computing.
 
 
 **Topics**：containers, minimalist, open-source, oversubscription, rust, sandbox, serverless, virtual-machine, virtualization
-
-**中文Topics**：容器, 极简主义, 开源, 超售, rust, 沙箱, serverless, 虚拟机, 虚拟化
-
 
 ---
 
@@ -1920,8 +1745,6 @@ Secure and fast microVMs for serverless computing.
 
 **Topics**：-
 
-
-
 ---
 
 ### 868. qishibo/AnotherRedisDesktopManager
@@ -1947,9 +1770,6 @@ Secure and fast microVMs for serverless computing.
 
 
 **Topics**：redis, redis-client, redis-cluster, redis-desktop-manager, redis-gui
-
-**中文Topics**：redis, redis-client, redis-cluster, redis-desktop-manager, redis-gui
-
 
 ---
 
@@ -1977,8 +1797,6 @@ Let us control diffusion models!
 
 **Topics**：-
 
-
-
 ---
 
 ### 870. AdguardTeam/AdGuardHome
@@ -2004,9 +1822,6 @@ Network-wide ads & trackers blocking DNS server
 
 
 **Topics**：adblock, adguard, dns, dns-over-https, dns-over-quic, dns-over-tls, dnscrypt, golang, open-source, privacy
-
-**中文Topics**：adblock, adguard, dns, dns-over-https, dns-over-quic, dns-over-tls, dnscrypt, golang, 开源, 隐私
-
 
 ---
 
@@ -2034,9 +1849,6 @@ Obsidian 的智能体技能。教您的智能体使用 Markdown、Bases、JSON C
 
 **Topics**：claude, clawdbot, cli, codex, defuddle, obsidian, openclaw, opencode, skills
 
-**中文Topics**：claude, clawdbot, cli, codex, defuddle, obsidian, openclaw, opencode, skills
-
-
 ---
 
 ### 872. blakeblackshear/frigate
@@ -2062,9 +1874,6 @@ NVR with realtime local object detection for IP cameras
 
 
 **Topics**：ai, camera, google-coral, home-assistant, home-automation, homeautomation, mqtt, nvr, object-detection, realtime, rtsp, tensorflow
-
-**中文Topics**：ai, 摄像头, google-coral, home-assistant, home-automation, homeautomation, mqtt, nvr, 目标检测, 实时, rtsp, tensorflow
-
 
 ---
 
@@ -2092,9 +1901,6 @@ A curated and opinionated list of resources for Chief Technology Officers, with 
 
 **Topics**：architecture, awesome, awesome-list, cto, decision-making, engineering-management, hiring, interviewing, leadership, management, principles, roadmap, software-engineering, startups
 
-**中文Topics**：架构, awesome, awesome-list, cto, 决策, 工程管理, 招聘, 面试, 领导力, 管理, 原则, 路线图, 软件工程, 初创公司
-
-
 ---
 
 ### 874. signalapp/Signal-Android
@@ -2120,8 +1926,6 @@ A private messenger for Android.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2149,9 +1953,6 @@ Your AI second brain. Self-hostable. Get answers from the web or your docs. Buil
 
 **Topics**：agent, ai, assistant, chat, chatgpt, emacs, image-generation, llama3, llamacpp, llm, obsidian, obsidian-md, offline-llm, productivity, rag, research, self-hosted, semantic-search, stt, whatsapp-ai
 
-**中文Topics**：agent, ai, 助手, chat, chatgpt, emacs, 图像生成, llama3, llamacpp, llm, obsidian, obsidian-md, offline-llm, 生产力, rag, 研究, self-hosted, 语义搜索, stt, whatsapp-ai
-
-
 ---
 
 ### 876. pbakaus/impeccable
@@ -2177,8 +1978,6 @@ The design language that makes your AI harness better at design.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2206,8 +2005,6 @@ Cross-platform .NET sample microservices and container based application that ru
 
 **Topics**：ddd, ddd-patterns, docker, microservices, netcore, spa, windowscontainers, xamarin
 
-
-
 ---
 
 ### 878. apache/incubator-seata
@@ -2233,8 +2030,6 @@ Cross-platform .NET sample microservices and container based application that ru
 
 
 **Topics**：at, consistency, distributed-transaction, microservice, saga, tcc, xa
-
-
 
 ---
 
@@ -2262,8 +2057,6 @@ GPTs 提示词泄露合集。
 
 **Topics**：-
 
-
-
 ---
 
 ### 880. SerenityOS/serenity
@@ -2289,9 +2082,6 @@ Serenity 操作系统 🐞
 
 
 **Topics**：browser, c-plus-plus, desktop-environment, kernel, operating-system, os, unix
-
-**中文Topics**：browser, c-plus-plus, 桌面环境, 内核, 操作系统, os, unix
-
 
 ---
 
@@ -2319,9 +2109,6 @@ Python 的精简应用框架。使用简单的 Python API 构建复杂的用户�
 
 **Topics**：cli, framework, python, rich, terminal, tui
 
-**中文Topics**：cli, framework, python, rich, terminal, tui
-
-
 ---
 
 ### 882. labring/FastGPT
@@ -2347,8 +2134,6 @@ FastGPT 是一个基于LLM的知识平台，提供一整套开箱即用的功能
 
 
 **Topics**：agent, claude, deepseek, llm, mcp, nextjs, openai, qwen, rag, workflow
-
-
 
 ---
 
@@ -2376,9 +2161,6 @@ Certbot 是 EFF 开发的工具，用于从 Let's Encrypt 获取证书，并可�
 
 **Topics**：acme, acme-client, certbot, certificate, letsencrypt, python
 
-**中文Topics**：acme, acme-client, certbot, 证书, letsencrypt, python
-
-
 ---
 
 ### 884. Asabeneh/30-Days-Of-React
@@ -2404,8 +2186,6 @@ Certbot 是 EFF 开发的工具，用于从 Let's Encrypt 获取证书，并可�
 
 
 **Topics**：30dayofjavascript, challenge, css, html, html5, javascript, js, programming, react, react-router-dom, reactjs, redux, webdevelopment, website
-
-
 
 ---
 
@@ -2433,8 +2213,6 @@ Certbot 是 EFF 开发的工具，用于从 Let's Encrypt 获取证书，并可�
 
 **Topics**：algorithm, coding, competitive-programming, data-structure, development, interview, interview-practice, interview-questions, programming, python
 
-
-
 ---
 
 ### 886. sudheerj/javascript-interview-questions
@@ -2460,8 +2238,6 @@ List of 1000 JavaScript Interview Questions
 
 
 **Topics**：angular, core-javascript, javascript, javascript-applications, javascript-interview-questions, react, vanilla-javascript, vuejs
-
-
 
 ---
 
@@ -2489,9 +2265,6 @@ Beautiful and accessible drag and drop for lists with React
 
 **Topics**：dnd, drag, drag-and-drop, react, reordering, sortable
 
-**中文Topics**：dnd, drag, 拖放, react, 重新排序, 可排序
-
-
 ---
 
 ### 888. fastai/fastbook
@@ -2517,8 +2290,6 @@ fastai 书，作为 Jupyter Notebooks 出版
 
 
 **Topics**：book, data-science, deep-learning, fastai, machine-learning, notebooks, python
-
-
 
 ---
 
@@ -2546,8 +2317,6 @@ Java 的 MyBatis SQL 映射器框架
 
 **Topics**：java, mybatis, sql
 
-
-
 ---
 
 ### 890. sgl-project/sglang
@@ -2573,8 +2342,6 @@ SGLang 是一个用于大型语言模型和多模态模型的高性能服务框�
 
 
 **Topics**：attention, blackwell, cuda, deepseek, diffusion, glm, gpt-oss, inference, llama, llm, minimax, moe, qwen, qwen-image, reinforcement-learning, transformer, vlm, wan
-
-
 
 ---
 
@@ -2602,8 +2369,6 @@ Client-side JavaScript PDF generation for everyone.
 
 **Topics**：hacktoberfest
 
-
-
 ---
 
 ### 892. python-poetry/poetry
@@ -2629,9 +2394,6 @@ Python packaging and dependency management made easy
 
 
 **Topics**：dependency-manager, package-manager, packaging, poetry, python
-
-**中文Topics**：依赖管理器, 包管理器, 打包, poetry, python
-
 
 ---
 
@@ -2659,9 +2421,6 @@ Python packaging and dependency management made easy
 
 **Topics**：i18n, immer, offline-first, react, react-boilerplate, redux, redux-saga, scaffolding, styled-components, webpack4
 
-**中文Topics**：国际化, 总是, offline-first, react, react-boilerplate, 还原, redux-saga, 脚手架, 样式组件, 网页包4
-
-
 ---
 
 ### 894. pnpm/pnpm
@@ -2687,9 +2446,6 @@ Fast, disk space efficient package manager
 
 
 **Topics**：dependency-manager, install, javascript, modules, node, nodejs, npm, package-manager
-
-**中文Topics**：依赖管理器, install, javascript, 模块, node, nodejs, npm, 包管理器
-
 
 ---
 
@@ -2717,9 +2473,6 @@ A simple and easy-to-use library to enjoy videogames programming
 
 **Topics**：android, c, embedded, game-development, game-engine, gamedev, graphics, iot, linux, opengl, programming, raspberry-pi, raylib, riscv, videogames, wasm, webassembly, win32
 
-**中文Topics**：android, c, 嵌入式, 游戏开发, 游戏引擎, gamedev, 图形, iot, linux, opengl, 编程, raspberry-pi, raylib, riscv, 电子游戏, wasm, webassembly, win32
-
-
 ---
 
 ### 896. realpython/python-guide
@@ -2745,9 +2498,6 @@ Python 最佳实践指南，为人类编写。
 
 
 **Topics**：book, guide, python
-
-**中文Topics**：书, 指导, python
-
 
 ---
 
@@ -2775,8 +2525,6 @@ Python 最佳实践指南，为人类编写。
 
 **Topics**：cask, hacktoberfest, homebrew
 
-
-
 ---
 
 ### 898. inkonchain/node
@@ -2802,8 +2550,6 @@ How to run an Ink Node
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2831,8 +2577,6 @@ OpenAI API 的官方 Python 库
 
 **Topics**：openai, python
 
-
-
 ---
 
 ### 900. aosabook/500lines
@@ -2858,8 +2602,6 @@ OpenAI API 的官方 Python 库
 
 
 **Topics**：-
-
-
 
 ---
 

@@ -1,7 +1,7 @@
 # 💻 C++ 热门项目 - 第 4 页
 
 > 使用 C++ 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **721** 个项目
 （第 4/8 页）
@@ -33,9 +33,6 @@ cuDF - GPU 数据帧库
 
 **Topics**：arrow, cpp, cuda, cudf, dask, data-analysis, data-science, dataframe, gpu, pandas, pydata, python, rapids
 
-**中文Topics**：箭, 程序文件, cuda, 库德夫, dask, 数据分析, 数据科学, 数据框, gpu, pandas, pydata, python, 急流
-
-
 ---
 
 ### 302. mavlink/qgroundcontrol
@@ -61,8 +58,6 @@ Cross-platform ground control station for drones (Android, iOS, Mac OS, Linux, W
 
 
 **Topics**：ardupilot, drone, hacktoberfest, mavlink, pixhawk, px4, qt, uas, uav
-
-
 
 ---
 
@@ -90,8 +85,6 @@ Library for conversion between Traditional and Simplified Chinese
 
 **Topics**：chinese, chinese-conversion, chinese-translation, simplified-chinese, traditional-chinese
 
-
-
 ---
 
 ### 304. linyacool/WebServer
@@ -117,8 +110,6 @@ C++ 高性能 Web 服务器
 
 
 **Topics**：cpp11, epoll, http, http-server, raii, reactor, thread-pool, webserver
-
-
 
 ---
 
@@ -146,8 +137,6 @@ C++ 高性能 Web 服务器
 
 **Topics**：arthursonzogni, ascii, ascii-art, cpp, curse, simple, terminal, terminal-based, tui, ui, user-interface, xterm
 
-
-
 ---
 
 ### 306. Stellarium/stellarium
@@ -173,9 +162,6 @@ Stellarium 是一款免费的 GPL 软件，可使用 OpenGL 实时渲染逼真�
 
 
 **Topics**：astronomy, c, c-plus-plus, planetarium, qt5, qt6, science, sky, stars, stellarium, universe
-
-**中文Topics**：天文学, c, c-加-加, 天文馆, qt5, qt6, 科学, 天空, 星星, 星辰, 宇宙
-
 
 ---
 
@@ -203,8 +189,6 @@ Main gperftools repository
 
 **Topics**：-
 
-
-
 ---
 
 ### 308. meshtastic/firmware
@@ -230,8 +214,6 @@ Meshtastic 的官方固件，这是一个开源、离网网状通信系统。
 
 
 **Topics**：esp32, gps, heltec, hiking, lora, mesh, mesh-networks, meshtastic, nrf52, off-grid, pico, rp2040, stm32, ttgo, ttgo-tbeam
-
-
 
 ---
 
@@ -259,8 +241,6 @@ A cross-platform shadowsocks GUI client
 
 **Topics**：cross-platform, proxy, qt5, shadowsocks
 
-
-
 ---
 
 ### 310. cartographer-project/cartographer
@@ -286,8 +266,6 @@ Cartographer 是一个跨多个平台和传感器配置提供 2D 和 3D 实时�
 
 
 **Topics**：localization, mapping, robotics, self-driving, slam
-
-
 
 ---
 
@@ -315,8 +293,6 @@ Krita 是一款免费开源跨平台应用程序，它提供了基于 KDE 和 Qt
 
 **Topics**：-
 
-
-
 ---
 
 ### 312. diasurgical/DevilutionX
@@ -342,9 +318,6 @@ Diablo build for modern operating systems
 
 
 **Topics**：debian, devilution, diablo, game, hacktober, hacktoberfest, homebrew
-
-**中文Topics**：debian, 退化, diablo, game, 哈克托伯, hacktoberfest, 自制的
-
 
 ---
 
@@ -372,8 +345,6 @@ Log file navigator
 
 **Topics**：command-line-tool, less, log-analysis, log-monitor, log-viewer, log-visualization, logging, more, pager, tail, terminal, terminal-pager, tui
 
-
-
 ---
 
 ### 314. TechEmpower/FrameworkBenchmarks
@@ -399,8 +370,6 @@ TechEmpower 框架基准项目的来源
 
 
 **Topics**：benchmark, framework, frameworkbenchmarks, performance, suite
-
-
 
 ---
 
@@ -428,8 +397,6 @@ Production ready toolkit to run AI locally
 
 **Topics**：android, apple-intelligence, cpp, diffusion-models, edge, flutter, inference, ios, kotlin, llamacpp, llm, multimodal, ollama, on-device-ai, react-native, swift, vlm, voice-ai, web, websdk
 
-
-
 ---
 
 ### 316. Oneflow-Inc/oneflow
@@ -455,8 +422,6 @@ OneFlow 是一个深度学习框架，旨在用户友好、可扩展且高效。
 
 
 **Topics**：cuda, deep-learning, deep-neural-networks, distributed, machine-learning, ml, neural-network
-
-
 
 ---
 
@@ -484,8 +449,6 @@ A fast, scalable, high performance Gradient Boosting on Decision Trees library, 
 
 **Topics**：big-data, catboost, categorical-features, coreml, cuda, data-mining, data-science, decision-trees, gbdt, gbm, gpu, gpu-computing, gradient-boosting, kaggle, machine-learning, python, r, tutorial
 
-
-
 ---
 
 ### 318. electronicarts/EASTL
@@ -511,8 +474,6 @@ EASTL 代表电子艺术标准模板库。  它是一个广泛而强大的实施
 
 
 **Topics**：c-plus-plus, c-plus-plus-11, c-plus-plus-14, c-plus-plus-17, c-plus-plus-20, eastl, games, modern-cpp, stl
-
-
 
 ---
 
@@ -540,8 +501,6 @@ Anbox 是一种基于容器的方法，可在常规 GNU/Linux 系统上启动完
 
 **Topics**：anbox, android, linux, snap
 
-
-
 ---
 
 ### 320. ValveSoftware/GameNetworkingSockets
@@ -567,8 +526,6 @@ Reliable & unreliable messages over UDP.  Robust message fragmentation & reassem
 
 
 **Topics**：game-development, networking, peer-to-peer, realtime-messaging, reliable-messages
-
-
 
 ---
 
@@ -596,8 +553,6 @@ Combustion engine simulator that generates realistic audio.
 
 **Topics**：engine, simulation
 
-
-
 ---
 
 ### 322. cemu-project/Cemu
@@ -623,8 +578,6 @@ Cemu - Wii U 模拟器
 
 
 **Topics**：cemu, cemu-emulator, cpp, emulation, emulator, nintendo, wiiu
-
-
 
 ---
 
@@ -652,8 +605,6 @@ C++ REST SDK 是一个 Microsoft 项目，用于使用现代异步 C++ API 设�
 
 **Topics**：async, asynchronous-tasks, cloud, cpp, cpp-library, cpp11, http, oauth, oauth2, sdk, tasks, websockets
 
-
-
 ---
 
 ### 324. zaphoyd/websocketpp
@@ -679,8 +630,6 @@ C++ websocket 客户端/服务器库
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -708,8 +657,6 @@ Native cross-platform MongoDB management tool
 
 **Topics**：-
 
-
-
 ---
 
 ### 326. alibaba/zvec
@@ -735,8 +682,6 @@ A lightweight, lightning-fast, in-process vector database
 
 
 **Topics**：agent-skills, db, embedded, faiss, hnsw, llm-memory, local, rag, search-engine, semantic-search, similarity-search, vector-database, vector-db
-
-
 
 ---
 
@@ -764,8 +709,6 @@ MariaDB 服务器是社区开发的 MySQL 服务器分支。 MariaDB 由原始 M
 
 **Topics**：amazon-web-services, database, fulltext-search, galera, geographical-information-system, innodb, json, mariadb, mysql, nearest-neighbor-search, rdbms, relational-databases, sql, storage-engine, vector-database
 
-
-
 ---
 
 ### 328. AGWA/git-crypt
@@ -791,8 +734,6 @@ git 中的透明文件加密
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -820,8 +761,6 @@ git 中的透明文件加密
 
 **Topics**：c-plus-plus, cpp, cross-platform, iot, microservices, oatpp, webframework, webserver, zero-dependency
 
-
-
 ---
 
 ### 330. klzgrad/naiveproxy
@@ -847,8 +786,6 @@ Make a fortune quietly
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -876,8 +813,6 @@ Cloud Native Runtime Security
 
 **Topics**：cloud-native, cncf, cncf-project, containers, ebpf, falco, hacktoberfest, kubernetes, runtime-security, security
 
-
-
 ---
 
 ### 332. facebook/proxygen
@@ -903,8 +838,6 @@ C++ HTTP 库的集合，包括易于使用的 HTTP 服务器。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -932,8 +865,6 @@ Sampling CPU and HEAP profiler for Java featuring AsyncGetCallTrace + perf_event
 
 **Topics**：-
 
-
-
 ---
 
 ### 334. TonyChen56/WeChatRobot
@@ -957,9 +888,6 @@ Sampling CPU and HEAP profiler for Java featuring AsyncGetCallTrace + perf_event
 
 
 **Topics**：wechat, wechatapi, wechatrobot, wxhook
-
-**中文Topics**：微信, 微信API, 微信机器人, 钩子
-
 
 ---
 
@@ -987,8 +915,6 @@ High-speed Large Language Model Serving for Local Deployment
 
 **Topics**：large-language-models, llama, llm, llm-inference, local-inference
 
-
-
 ---
 
 ### 336. wang-xinyu/tensorrtx
@@ -1014,8 +940,6 @@ Implementation of popular deep learning networks with TensorRT network definitio
 
 
 **Topics**：arcface, crnn, detr, mnasnet, mobilenetv2, mobilenetv3, resnet, retinaface, squeezenet, swin-transformer, tensorrt, yolo11, yolov3, yolov3-spp, yolov4, yolov5, yolov7, yolov8, yolov9
-
-
 
 ---
 
@@ -1043,8 +967,6 @@ Bringing Characters to Life with Computer Brains in Unity
 
 **Topics**：-
 
-
-
 ---
 
 ### 338. ideawu/ssdb
@@ -1070,8 +992,6 @@ SSDB - 快速 NoSQL 数据库，Redis 的替代品
 
 
 **Topics**：leveldb, nosql-databases, redis, rocksdb, ssdb
-
-
 
 ---
 
@@ -1099,8 +1019,6 @@ SSDB - 快速 NoSQL 数据库，Redis 的替代品
 
 **Topics**：libsass, node-sass, sass-files, scss, scss-files
 
-
-
 ---
 
 ### 340. canonical/multipass
@@ -1126,8 +1044,6 @@ Multipass 编排虚拟 Ubuntu 实例
 
 
 **Topics**：cloud, container, hyper-v, libvirt, linux, macos, qemu, qemu-kvm, virtual-machine, virtualbox, windows
-
-
 
 ---
 
@@ -1155,8 +1071,6 @@ Diablo devolved - magic behind the 1996 computer game
 
 **Topics**：devilution, diablo, game, hellfire
 
-
-
 ---
 
 ### 342. WinMerge/winmerge
@@ -1182,8 +1096,6 @@ WinMerge 是一个适用于 Windows 的开源差异和合并工具。 WinMerge �
 
 
 **Topics**：c-plus-plus, compare-files, csv, csv-comparison, csv-diff, csv-files, diff, editor, image, image-comparison, image-diff, merge, mfc, tsv, tsv-diff, tsv-files, webpage-diff, win32, windows, winmerge
-
-
 
 ---
 
@@ -1211,8 +1123,6 @@ A Tunnel which Turns UDP Traffic into Encrypted UDP/FakeTCP/ICMP Traffic by usin
 
 **Topics**：bypass-firewall, fake-header, faketcp, icmp, icmp-tunnel, icmptunnel, raw-socket, raw-tunnel, tcp, tunnel, udp, udp-tunnel
 
-
-
 ---
 
 ### 344. lballabio/QuantLib
@@ -1238,8 +1148,6 @@ QuantLib C++ 库
 
 
 **Topics**：quantitative-finance
-
-
 
 ---
 
@@ -1267,8 +1175,6 @@ Sunshine fork - 以客户端设备的本机分辨率进行流传输的最简单�
 
 **Topics**：gaming, remote-control, remote-desktop, streaming
 
-
-
 ---
 
 ### 346. recastnavigation/recastnavigation
@@ -1294,8 +1200,6 @@ Industry-standard navigation-mesh toolset for games
 
 
 **Topics**：ai, crowd-simulation, game, game-ai, game-dev, game-development, game-tool, gamedev, navigation, navmesh, navmesh-generation, pathfinding, pathfinding-library
-
-
 
 ---
 
@@ -1323,8 +1227,6 @@ Google 日志记录模块的 C++ 实现
 
 **Topics**：-
 
-
-
 ---
 
 ### 348. oguzhaninan/Stacer
@@ -1351,8 +1253,6 @@ Linux 系统优化器和监控 - https://oguzhaninan.github.io/Stacer-Web
 
 **Topics**：desktop-application, linux, monitoring, optimizer, stacer, system, system-information, ubuntu
 
-
-
 ---
 
 ### 349. cxasm/notepad--
@@ -1376,8 +1276,6 @@ Linux 系统优化器和监控 - https://oguzhaninan.github.io/Stacer-Web
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1405,8 +1303,6 @@ Deeplake 是代理的人工智能数据运行时。它为无服务器 postgres �
 
 **Topics**：agent, agentic-rag, ai, clawbot, computer-vision, datalake, deep-learning, filesystem, large-language-models, llm, memory, mlops, multimodal, openclaw, postgres, pytorch, rag, skill, vector-database
 
-
-
 ---
 
 ### 351. Nevcairiel/LAVFilters
@@ -1432,8 +1328,6 @@ LAV Filters - 开源 DirectShow 媒体分配器和解码器
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1461,8 +1355,6 @@ LAV Filters - 开源 DirectShow 媒体分配器和解码器
 
 **Topics**：antidetect, antidetect-browser, fingerprint, firefox, networking, playwright, scraping, webscraping
 
-
-
 ---
 
 ### 353. ConEmu/ConEmu
@@ -1488,8 +1380,6 @@ ConEmu：可定制的 Windows 终端，具有选项卡、拆分、地震风格�
 
 
 **Topics**：command-line, conemu, console, customizable, shell, terminal, windows
-
-
 
 ---
 
@@ -1517,8 +1407,6 @@ ESP8266 WiFi Connection manager with web captive portal
 
 **Topics**：arduino, captive, configuration-portal, esp8266, wifimanager
 
-
-
 ---
 
 ### 355. uNetworking/uWebSockets.js
@@ -1544,8 +1432,6 @@ ESP8266 WiFi Connection manager with web captive portal
 
 
 **Topics**：commercial, http, nodejs, proxy-protocol, pubsub, router, runtime, typescript, websockets
-
-
 
 ---
 
@@ -1573,8 +1459,6 @@ RetDec 是一个基于 LLVM 的可重定向机器代码反编译器。
 
 **Topics**：-
 
-
-
 ---
 
 ### 357. olive-editor/olive
@@ -1600,8 +1484,6 @@ Free open-source non-linear video editor
 
 
 **Topics**：cpp, cross-platform, glsl, hardware-acceleration, linux, macos, opengl, qt, video-editor, vst, windows
-
-
 
 ---
 
@@ -1629,8 +1511,6 @@ Hippy 旨在轻松构建跨平台动态应用程序。 👏
 
 **Topics**：android, cross-platform, frontend, hippy, ios, mobile, react, vue, web
 
-
-
 ---
 
 ### 359. wxWidgets/wxWidgets
@@ -1656,8 +1536,6 @@ Cross-Platform C++ GUI Library
 
 
 **Topics**：c-plus-plus, cocoa, cross-platform, cross-platform-desktop, desktop, gtk, gui, gui-framework, linux, macos, portable, win32, windows, wxwidgets, x11
-
-
 
 ---
 
@@ -1685,8 +1563,6 @@ Mumble 是一款开源、低延迟、高质量的语音聊天软件。
 
 **Topics**：audio, client, cmake, cross-platform, gaming, hacktoberfest, linux, macos, open-source, quality-voice-chat, server, voicechat, voip, windows
 
-
-
 ---
 
 ### 361. OSGeo/gdal
@@ -1712,8 +1588,6 @@ GDAL 是一个开源的 MIT 许可的栅格和矢量地理空间数据格式转�
 
 
 **Topics**：geospatial-data, raster, remote-sensing, vector
-
-
 
 ---
 
@@ -1741,8 +1615,6 @@ GDAL 是一个开源的 MIT 许可的栅格和矢量地理空间数据格式转�
 
 **Topics**：acoustic, eavesdrop, microphone-audio-capture
 
-
-
 ---
 
 ### 363. FastLED/FastLED
@@ -1768,8 +1640,6 @@ The FastLED library for colored LED animation on Arduino.  Please direct questio
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1797,8 +1667,6 @@ The FastLED library for colored LED animation on Arduino.  Please direct questio
 
 **Topics**：artificial-intelligence, artificial-neural-networks, chinese-characters, computer-vision, datasets, machine-learning, opencv, opencv3, plate-recognition, supervised-learning, support-vector-machines, unconstrained-situation
 
-
-
 ---
 
 ### 365. rovo89/Xposed
@@ -1824,8 +1692,6 @@ Xpose框架的原生部分（主要是修改后的app_process二进制文件）�
 
 
 **Topics**：android, xposed
-
-
 
 ---
 
@@ -1853,8 +1719,6 @@ This repo contains the DirectX Graphics samples that demonstrate how to build gr
 
 **Topics**：-
 
-
-
 ---
 
 ### 367. nodegui/nodegui
@@ -1880,8 +1744,6 @@ A library for building cross-platform native desktop applications with Node.js a
 
 
 **Topics**：cross-platform, desktop, gui, javascript, nodejs, openlibrary, qt
-
-
 
 ---
 
@@ -1909,8 +1771,6 @@ A library for building cross-platform native desktop applications with Node.js a
 
 **Topics**：ai-avatars, ai-boyfriend, ai-companion, ai-girlfriend, digital-human, intereactive-avatar, realtime-avatar
 
-
-
 ---
 
 ### 369. microsoft/napajs
@@ -1936,8 +1796,6 @@ Napa.js：多线程 JavaScript 运行时
 
 
 **Topics**：javascript, multi-core, multithreading, napajs, nodejs, parallel, runtime
-
-
 
 ---
 
@@ -1965,8 +1823,6 @@ Easy to use device for connecting "old" measuring units (water, power, gas, ...)
 
 **Topics**：-
 
-
-
 ---
 
 ### 371. OpenTTD/OpenTTD
@@ -1993,8 +1849,6 @@ OpenTTD是一款基于Transport Tycoon Deluxe的开源模拟游戏
 
 **Topics**：game, isometric, openttd, sandbox, simulation
 
-
-
 ---
 
 ### 372. me115/design_patterns
@@ -2018,8 +1872,6 @@ OpenTTD是一款基于Transport Tycoon Deluxe的开源模拟游戏
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2047,8 +1899,6 @@ Zeek 是一个功能强大的网络分析框架，与您可能知道的典型 ID
 
 **Topics**：bro, dfir, ndr, network-monitoring, nsm, pcap, security, zeek
 
-
-
 ---
 
 ### 374. liuliu/ccv
@@ -2074,8 +1924,6 @@ C-based/Cached/Core Computer Vision Library, A Modern Computer Vision Library
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2103,8 +1951,6 @@ PaddlePaddle High Performance Deep Learning Inference Engine for Mobile and Edge
 
 **Topics**：arm, baidu, deep-learning, embedded, fpga, mali, mdl, mobile, mobile-deep-learning, neural-network
 
-
-
 ---
 
 ### 376. gaoxiang12/slambook2
@@ -2130,8 +1976,6 @@ slambook第二版
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2159,8 +2003,6 @@ a lighter, faster browser kernel of blink to integrate HTML UI in your app. 一�
 
 **Topics**：blink, chromium, electron, nodejs
 
-
-
 ---
 
 ### 378. Squirrel/Squirrel.Windows
@@ -2186,8 +2028,6 @@ Windows桌面应用程序的安装和更新框架
 
 
 **Topics**：c-sharp, installer, squirrel, windows
-
-
 
 ---
 
@@ -2215,8 +2055,6 @@ Wechat Chat History Exporter 微信聊天记录导出备份程序
 
 **Topics**：backup, chat, dump, export, friend, history, itunes, libmp3lame, libplist, silk, wechat
 
-
-
 ---
 
 ### 380. lltcggie/waifu2x-caffe
@@ -2243,8 +2081,6 @@ waifu2xの咖啡版
 
 **Topics**：-
 
-
-
 ---
 
 ### 381. 0voice/introduce_c-cpp_manual
@@ -2268,8 +2104,6 @@ waifu2xの咖啡版
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2297,8 +2131,6 @@ Mixxx 是一款免费 DJ 软件，可为您提供现场混音所需的一切。
 
 **Topics**：audio, dj, hid, linux, mac, midi, music, qt, windows
 
-
-
 ---
 
 ### 383. tensorflow/serving
@@ -2324,8 +2156,6 @@ A flexible, high-performance serving system for machine learning models
 
 
 **Topics**：cpp, deep-learning, deep-neural-networks, machine-learning, ml, neural-network, python, serving, tensorflow
-
-
 
 ---
 
@@ -2353,8 +2183,6 @@ Spine 的 2D 骨骼动画运行时。
 
 **Topics**：2d, animations, game-dev, gamedev, runtimes, skeletal, spine
 
-
-
 ---
 
 ### 385. BoomingTech/Piccolo
@@ -2380,8 +2208,6 @@ Piccolo（以前的 Pilot）——games104 的迷你游戏引擎
 
 
 **Topics**：cplusplus, cpp, game-development, game-engine, imgui, physics, rendering, vulkan
-
-
 
 ---
 
@@ -2409,8 +2235,6 @@ Linux 系统探索和故障排除工具，为容器提供一流的支持
 
 **Topics**：-
 
-
-
 ---
 
 ### 387. PixarAnimationStudios/OpenUSD
@@ -2436,8 +2260,6 @@ Universal Scene Description
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2465,8 +2287,6 @@ Light-weight system monitor for X, Wayland, and other things, too
 
 **Topics**：c-plus-plus, cairo, conky, imlib2, linux, lua, system-monitoring, wayland
 
-
-
 ---
 
 ### 389. neutralinojs/neutralinojs
@@ -2492,8 +2312,6 @@ Portable and lightweight cross-platform desktop application development framewor
 
 
 **Topics**：c-plus-plus, cross-platform, css, framework, hacktoberfest, html, http-server, javascript, json, native-development, neutralinojs
-
-
 
 ---
 
@@ -2521,8 +2339,6 @@ LÖVE 是一个很棒的 Lua 2D 游戏框架。
 
 **Topics**：game-development, gamedev, love2d, lua, luajit
 
-
-
 ---
 
 ### 391. feiyangqingyun/QWidgetDemo
@@ -2546,8 +2362,6 @@ Qt编写的一些开源的demo，预计会有100多个，一直持续更新完�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2575,8 +2389,6 @@ The JavaScript / Wasm runtime that powers Cloudflare Workers
 
 **Topics**：-
 
-
-
 ---
 
 ### 393. alibaba/AndFix
@@ -2602,8 +2414,6 @@ AndFix 是一个为 Android 应用程序提供热修复的库。
 
 
 **Topics**：android, hotfix
-
-
 
 ---
 
@@ -2631,8 +2441,6 @@ Space exploration, trading, and combat game.
 
 **Topics**：2d-game, adventure-game, arcade-game, c-plus-plus, cpp, endless-sky, exploration, free, game, game-development, gamedev, indie, modding, multiplatform, open-source, opengl, opensource, rpg, space, top-down
 
-
-
 ---
 
 ### 395. WebAssembly/wabt
@@ -2658,8 +2466,6 @@ WebAssembly 二进制工具包
 
 
 **Topics**：webassembly
-
-
 
 ---
 
@@ -2687,8 +2493,6 @@ LiteIDE 是一个简单、开源、跨平台的 Go IDE。
 
 **Topics**：cross-platform, go, golang, ide, liteide, qt
 
-
-
 ---
 
 ### 397. optiscaler/OptiScaler
@@ -2714,8 +2518,6 @@ OptiScaler 在 GPU 之间架起了升级/帧生成的桥梁。支持 DLSS2+/XeSS
 
 
 **Topics**：amd, dlss, framegeneration, fsr2, fsr3, fsr4, intel, ml-fg, nvidia, redstone, tweak, upscaler, xefg, xell, xess, xess-fg, xess-sr
-
-
 
 ---
 
@@ -2743,8 +2545,6 @@ GNU Radio – 自由开放的软件无线电生态系统
 
 **Topics**：c-plus-plus, cybersecurity, dsp, gnu, gnuradio, hacktoberfest, python, radio, sdr, wireless
 
-
-
 ---
 
 ### 399. firebase/firebase-ios-sdk
@@ -2771,8 +2571,6 @@ Firebase SDK for Apple App Development
 
 **Topics**：ai, analytics, authentication, crash-reporting, database, database-as-a-service, firebase, firebase-auth, firebase-authentication, firebase-database, firebase-messaging, firebase-storage, gemini, ios-sdk, objective-c, push-notifications, storage-service
 
-
-
 ---
 
 ### 400. ethereum-mining/ethminer
@@ -2798,8 +2596,6 @@ Ethereum miner with OpenCL, CUDA and stratum support
 
 
 **Topics**：-
-
-
 
 ---
 

@@ -1,7 +1,7 @@
 # 工具 - 第 6 页
 
 > 工具 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2143** 个项目
 （第 6/22 页）
@@ -33,8 +33,6 @@ Dear PyGui: A fast and powerful Graphical User Interface Toolkit for Python with
 
 **Topics**：cpp, cross-platform, dearpygui, graphics, gui, imgui, linux, macos, native, python, python-gui, toolkit, tools, ui, windows
 
-
-
 ---
 
 ### 502. duixcom/Duix-Avatar
@@ -60,8 +58,6 @@ Dear PyGui: A fast and powerful Graphical User Interface Toolkit for Python with
 
 
 **Topics**：ai-avatar, ai-avatars, cloning, cloning-tool, digital-human, multimodal-ai, video-generation, video-synthesis
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Lightweight, dependency-free Python library and CLI for downloading YouTube vide
 
 **Topics**：python, youtube, youtube-downloader
 
-
-
 ---
 
 ### 504. eigent-ai/eigent
@@ -116,8 +110,6 @@ Eigent：开源协同工作桌面，可释放您卓越的生产力。 Claude Cow
 
 
 **Topics**：agent-framework, agent-skills, agentic-ai, agentic-workflow, claude-cowork, claude-cowork-alternative, claude-cowork-free, desktop-agent, multi-agent-systems
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Analyze coding (agent) CLI token usage and costs from local data.
 
 **Topics**：-
 
-
-
 ---
 
 ### 506. shadow1ng/fscan
@@ -172,8 +162,6 @@ Analyze coding (agent) CLI token usage and costs from local data.
 
 
 **Topics**：fscan, scanner, scanning, sec, security, security-tools
-
-
 
 ---
 
@@ -201,8 +189,6 @@ A React utility belt for function components and higher-order components.
 
 **Topics**：-
 
-
-
 ---
 
 ### 508. ReFirmLabs/binwalk
@@ -228,8 +214,6 @@ Firmware Analysis Tool
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Firmware Analysis Tool
 
 **Topics**：awesome, awesome-list, collection, curated-list, ruby, ruby-libraries
 
-
-
 ---
 
 ### 510. ConardLi/easy-dataset
@@ -284,8 +266,6 @@ A powerful tool for creating datasets for LLM fine-tuning 、RAG and Eval
 
 
 **Topics**：dataset, fine-tuning, javascript, llm, rag
-
-
 
 ---
 
@@ -313,8 +293,6 @@ A powerful tool for creating datasets for LLM fine-tuning 、RAG and Eval
 
 **Topics**：android, app, cpp, cyclists, hacktoberfest, hikers, ios, java, maps, mobile, mobile-app, navigation, objective-c, offline, offline-maps, openstreetmap, privacy, routing, tourists, travelers
 
-
-
 ---
 
 ### 512. scalar/scalar
@@ -340,8 +318,6 @@ Scalar 是一个开源 API 平台：现代 REST API 客户端美丽的 API参考
 
 
 **Topics**：api, api-client, docs, http-client, openapi, openapi3, reference, rest-api, swagger, vue
-
-
 
 ---
 
@@ -369,8 +345,6 @@ CLI tool for spawning and running containers according to the OCI specification
 
 **Topics**：containers, docker, oci
 
-
-
 ---
 
 ### 514. checkly/headless-recorder
@@ -396,8 +370,6 @@ Chrome 扩展程序可记录您的浏览器交互并生成 Playwright 或 Puppet
 
 
 **Topics**：chrome, chrome-extension, playwright, puppeteer, vue
-
-
 
 ---
 
@@ -425,8 +397,6 @@ Cloudflare 隧道客户端
 
 **Topics**：cloudflare, cloudflare-tunnel, reverse-proxy, zero-trust-network-access
 
-
-
 ---
 
 ### 516. vuejs/pinia
@@ -452,8 +422,6 @@ Cloudflare 隧道客户端
 
 
 **Topics**：composition-api, ssr, store, vue, vuex
-
-
 
 ---
 
@@ -481,8 +449,6 @@ A bunch of lints to catch common mistakes and improve your Rust code. Book: http
 
 **Topics**：lint, rust
 
-
-
 ---
 
 ### 518. ixartz/Next-js-Boilerplate
@@ -508,8 +474,6 @@ A bunch of lints to catch common mistakes and improve your Rust code. Book: http
 
 
 **Topics**：boilerplate, boilerplate-code, jamstack, javascript, js-boilerplate, netlify-template, next-js, next-theme, nextjs, nextjs-starter, nextjs-template, react, react-boilerplate, reactjs, starter-kit, starter-project, starter-template, tailwind-css, tailwindcss, typescript
-
-
 
 ---
 
@@ -537,8 +501,6 @@ Powerline 是 vim 的状态行插件，并为其他几个应用程序提供状�
 
 **Topics**：bash, fish, ipython, powerline, prompt, python, statusline, tmux, vim, zsh
 
-
-
 ---
 
 ### 520. Tamsiree/RxTool
@@ -562,9 +524,6 @@ Android开发人员不得不收集的工具类集合 | 支付宝支付 | 微信�
 
 
 **Topics**：alipay, barcode, dialog, java, likeview, netspeed, progressbar, qrcode, seat, share, shoppingview, sidebar, toast, tools, utils, wechatpay, wxpay, zip4j
-
-**中文Topics**：支付宝, 条形码, 对话, java, 点赞, 网速, 进度条, 二维码, 座位, 分享, 购物视图, 侧边栏, 吐司, 工具, 实用程序, 微信支付, 支付宝, zip4j
-
 
 ---
 
@@ -592,8 +551,6 @@ Instant messaging platform. Backend in Go. Clients: Swift iOS, Java Android, JS 
 
 **Topics**：chat, chat-application, chatapp, chatbots, chatserver, collaboration, go, golang, instant-messaging, messaging, messaging-api, messenger, telegram, video-call, video-chat, video-conferencing, webchat-server, webrtc, whatsapp, xmpp
 
-
-
 ---
 
 ### 522. phobal/ivideo
@@ -619,8 +576,6 @@ Instant messaging platform. Backend in Go. Clients: Swift iOS, Java Android, JS 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -648,8 +603,6 @@ Tools to work with android .dex and java .class files
 
 **Topics**：-
 
-
-
 ---
 
 ### 524. mltframework/shotcut
@@ -675,8 +628,6 @@ cross-platform (Qt), open-source (GPLv3) video editor
 
 
 **Topics**：cross-platform, gplv3, mlt, shotcut, video-editor
-
-
 
 ---
 
@@ -704,8 +655,6 @@ CodexApp的增强工具，努力让Codex更好用、更舒适一个CodexApp的�
 
 **Topics**：-
 
-
-
 ---
 
 ### 526. Gallopsled/pwntools
@@ -731,8 +680,6 @@ CTF框架和漏洞利用开发库
 
 
 **Topics**：assembly, bsd, capture-the-flag, ctf, ctf-framework, defcon, exploit, hacktoberfest, linux, pwnable, pwntools, python, python2, python3, rop, shellcode, shellcode-development, shellcoding, wargame
-
-
 
 ---
 
@@ -760,8 +707,6 @@ Useful tool to track location or mobile number
 
 **Topics**：cybersecurity, fyp, hacking, hacking-tool, indonesia, information, information-gathering, ip-geolocation, linux, osint, osint-python, osint-tool, pentesting, phone-number, python, python-hacking, termux, termux-hacks, termux-tool
 
-
-
 ---
 
 ### 528. android-async-http/android-async-http
@@ -787,8 +732,6 @@ An asynchronous, callback-based Http client for Android built on top of Apache's
 
 
 **Topics**：android, java
-
-
 
 ---
 
@@ -816,8 +759,6 @@ Redux 的 DevTools 具有热重载、动作重放和可定制的 UI
 
 **Topics**：-
 
-
-
 ---
 
 ### 530. Nuitka/Nuitka
@@ -843,8 +784,6 @@ Nuitka 是一个用 Python 编写的 Python 编译器。  它与Python 2.6、2.7
 
 
 **Topics**：compiler, nuitka, packaging-tool, performance, programming, python, python-compiler
-
-
 
 ---
 
@@ -872,8 +811,6 @@ A command-line tool for tweaking WeChat - 首款微信 macOS 客户端撤回拦�
 
 **Topics**：alfred, alfred-workflow, macos, no-revoke, norevoke, raycast-extension, revoke, tweak, wechat, wechat-macos, wechat-plugin, wechat-plugin-macos, wechat-raycast, wechat-tweak, wechathook, wechattweak, wechattweak-macos, weixin, weixin-plugin, weixin-tweak
 
-
-
 ---
 
 ### 532. zotero/zotero
@@ -899,8 +836,6 @@ Zotero 是一款免费且易于使用的工具，可帮助您收集、组织、�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -928,8 +863,6 @@ Directory/File, DNS and VHost busting tool written in Go
 
 **Topics**：dns, go, pentesting, tool, web
 
-
-
 ---
 
 ### 534. raycast/extensions
@@ -955,8 +888,6 @@ Everything you need to extend Raycast.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -984,8 +915,6 @@ Rust 中没有废话 Neovim 客户端
 
 **Topics**：gpu, neovim, neovim-guis, rust, skia
 
-
-
 ---
 
 ### 536. projectdiscovery/subfinder
@@ -1011,8 +940,6 @@ Fast passive subdomain enumeration tool.
 
 
 **Topics**：bugbounty, hacking, hacktoberfest, osint, reconnaissance, subdomain-enumeration, subdomains
-
-
 
 ---
 
@@ -1040,8 +967,6 @@ Disk Usage/Free Utility - a better 'df' alternative
 
 **Topics**：cli, df, disk-space, disk-usage, filesystem, freebsd, hacktoberfest, linux, macos, openbsd, terminal, tui, user-friendly, windows
 
-
-
 ---
 
 ### 538. star7th/showdoc
@@ -1067,8 +992,6 @@ ShowDoc是一款非常适合IT团队在线共享文档的工具一个非常适�
 
 
 **Topics**：api, document, documentation-tool, showdoc
-
-
 
 ---
 
@@ -1096,8 +1019,6 @@ ShowDoc是一款非常适合IT团队在线共享文档的工具一个非常适�
 
 **Topics**：come-and-take-it, e-hoarding, its-mine, make-the-internet-great-again, no-more-404, procrastination, save-the-internet, tab-rehab
 
-
-
 ---
 
 ### 540. electerm/electerm
@@ -1123,8 +1044,6 @@ ShowDoc是一款非常适合IT团队在线共享文档的工具一个非常适�
 
 
 **Topics**：ai, electerm, electron, file-manager, ftp, linux-app, macos-app, mcp, open-source, rdp, serialport, sftp, spice, ssh, telnet, terminal, vnc, windows-app, zmodem
-
-
 
 ---
 
@@ -1152,8 +1071,6 @@ File Converter is a very simple tool which allows you to convert and compress fi
 
 **Topics**：-
 
-
-
 ---
 
 ### 542. npm/cli
@@ -1179,8 +1096,6 @@ JavaScript 的包管理器
 
 
 **Topics**：javascript, nodejs, npm, npm-cli, package-manager, tools
-
-
 
 ---
 
@@ -1208,8 +1123,6 @@ JavaScript 的包管理器
 
 **Topics**：alfred, application-launcher, desktop, finder, flow-launcher, hacktoberfest, keyboard-launcher, launcher, launchy, listary, plugins, portable, productivity, productivity-tools, raycast, search, spotlight, windows, wox
 
-
-
 ---
 
 ### 544. PHP-CS-Fixer/PHP-CS-Fixer
@@ -1235,8 +1148,6 @@ A tool to automatically fix PHP Coding Standards issues
 
 
 **Topics**：code-standards, code-style, php, static-analysis
-
-
 
 ---
 
@@ -1264,9 +1175,6 @@ Codespaces 但开源、仅限客户端且不偏不倚：可与任何 IDE 配合�
 
 **Topics**：cloud, devcontainer, devcontainers, developer-tools, development, docker, ide, kubernetes, remote-development, remote-development-environment, vscode
 
-**中文Topics**：云, 开发容器, 开发容器, 开发者工具, 发展, docker, ide, kubernetes, 远程开发, 远程开发环境, vscode
-
-
 ---
 
 ### 546. zhuima/awesome-cloudflare
@@ -1293,8 +1201,6 @@ Codespaces 但开源、仅限客户端且不偏不倚：可与任何 IDE 配合�
 
 **Topics**：-
 
-
-
 ---
 
 ### 547. doocs/md
@@ -1318,9 +1224,6 @@ Codespaces 但开源、仅限客户端且不偏不倚：可与任何 IDE 配合�
 
 
 **Topics**：ai-bot, doocs, editor, llm, markdown, markdown-editor, tailwindcss, vite, vue, vue3, wechat, weixin
-
-**中文Topics**：机器人人工智能, 多克斯, 编辑, llm, 降价, Markdown 编辑器, 顺风CSS, vite, vue, 视图3, 微信, 微信
-
 
 ---
 
@@ -1348,8 +1251,6 @@ CLIP 的开源实现。
 
 **Topics**：computer-vision, contrastive-loss, deep-learning, language-model, multi-modal-learning, pretrained-models, pytorch, zero-shot-classification
 
-
-
 ---
 
 ### 549. keiyoushi/extensions
@@ -1375,8 +1276,6 @@ Mihon 及其变体的扩展存储库
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1404,8 +1303,6 @@ Mihon 及其变体的扩展存储库
 
 **Topics**：bert, bert-as-service, clip-as-service, clip-model, cross-modal-retrieval, cross-modality, deep-learning, image2vec, multi-modality, neural-search, onnx, openai, pytorch, sentence-encoding, sentence2vec
 
-
-
 ---
 
 ### 551. AstroNvim/AstroNvim
@@ -1431,8 +1328,6 @@ AstroNvim 是一个美观且功能丰富的 neovim 配置，可扩展且易于�
 
 
 **Topics**：astronvim, astrovim, hacktoberfest, ide, lua, neovim, neovim-config, neovim-configuration, neovim-dotfiles, neovim-lua, neovim-lua-plugin, neovim-plugin, neovim-plugins, neovim-setup, nvim, vim
-
-
 
 ---
 
@@ -1460,9 +1355,6 @@ Research and development (R&D) is crucial for the enhancement of industrial prod
 
 **Topics**：agent, ai, automation, data-mining, data-science, development, llm, research
 
-**中文Topics**：代理人, ai, 自动化, 数据挖掘, 数据科学, 发展, llm, 研究
-
-
 ---
 
 ### 553. plait-board/drawnix
@@ -1488,9 +1380,6 @@ Research and development (R&D) is crucial for the enhancement of industrial prod
 
 
 **Topics**：collaboration, drawing, flowchart, localfirst, mind-map, mindmap, productivity, whiteboard
-
-**中文Topics**：合作, 绘画, 流程图, 本地优先, 思维导图, 思维导图, 生产率, 白板
-
 
 ---
 
@@ -1518,8 +1407,6 @@ Bitwarden 客户端应用程序（Web、浏览器扩展、桌面和 cli）。
 
 **Topics**：angular, bitwarden, browser-extension, chrome, cli, desktop, electron, firefox, javascript, nodejs, safari, typescript, webextension
 
-
-
 ---
 
 ### 555. semaphoreui/semaphore
@@ -1545,8 +1432,6 @@ Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShel
 
 
 **Topics**：ansible, awx, ci, cicd, devops, docker, docker-ui, go, golang, jenkins, opentofu, pulumi, terraform, terraform-ui, terragrunt
-
-
 
 ---
 
@@ -1574,8 +1459,6 @@ Tool for shell commands execution, visualization and alerting. Configured with a
 
 **Topics**：alerting, charts, cmd, command-line, command-line-tool, dashbord, golang, monitoring, sampler, shell, terminal, visualization
 
-
-
 ---
 
 ### 557. foxlet/macOS-Simple-KVM
@@ -1601,8 +1484,6 @@ Tools to set up a quick macOS VM in QEMU, accelerated by KVM.
 
 
 **Topics**：bigsur, catalina, hackintosh, high-sierra, kvm, linux, macos, mojave, qemu, virtual-machine
-
-
 
 ---
 
@@ -1630,8 +1511,6 @@ A search tool helps dev to solve the naming things problem.
 
 **Topics**：atom-plugin, chrome-extension, codelf, naming, vscode-extension
 
-
-
 ---
 
 ### 559. ckeditor/ckeditor5
@@ -1657,8 +1536,6 @@ Powerful rich text editor framework with a modular architecture, modern integrat
 
 
 **Topics**：ckeditor, ckeditor5, contenteditable, javascript, rich-text-editor, rte, wysiwyg, wysiwyg-editor
-
-
 
 ---
 
@@ -1686,8 +1563,6 @@ Tmux 插件管理器
 
 **Topics**：-
 
-
-
 ---
 
 ### 561. arangodb/arangodb
@@ -1713,8 +1588,6 @@ Tmux 插件管理器
 
 
 **Topics**：arangodb, database, distributed-database, document-database, graph-database, graphdb, key-value, multi-model, nosql
-
-
 
 ---
 
@@ -1742,8 +1615,6 @@ A full-featured Webpack + vue-loader setup with hot reload, linting, testing & c
 
 **Topics**：-
 
-
-
 ---
 
 ### 563. langchain4j/langchain4j
@@ -1769,9 +1640,6 @@ LangChain4j 是一个惯用的开源 Java 库，用于在 JVM 上构建 LLM 支�
 
 
 **Topics**：anthropic, chatgpt, chroma, embeddings, gemini, gpt, huggingface, java, langchain, llama, llm, llms, milvus, ollama, onnx, openai, openai-api, pgvector, pinecone, vector-database
-
-**中文Topics**：anthropic, 聊天室, 色度, 嵌入, gemini, gpt, huggingface, java, 朗查恩, llama, llm, 勒姆斯, 一只风筝, 成为, 奥恩克斯, openai, 开火, PG向量, 松果, 矢量数据库
-
 
 ---
 
@@ -1799,9 +1667,6 @@ PHP 静态分析工具 - 无需运行即可发现代码中的错误！
 
 **Topics**：php, php7, phpstan, static-analysis, static-analyzer, static-code-analysis, testing
 
-**中文Topics**：php, php7, php斯坦, 静态分析, 静态分析仪, 静态代码分析, 测试
-
-
 ---
 
 ### 565. jackc/pgx
@@ -1827,8 +1692,6 @@ Go 的 PostgreSQL 驱动程序和工具包
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1856,8 +1719,6 @@ A deployment automation tool built on Ruby, Rake, and SSH.
 
 **Topics**：capistrano, deployment, ruby, ssh
 
-
-
 ---
 
 ### 567. juewuy/ShellCrash
@@ -1883,8 +1744,6 @@ Run sing-box/mihomo as client in shell
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1912,8 +1771,6 @@ VPN 客户端位于适用于多个 VPN 提供商的瘦 Docker 容器中，用 Go
 
 **Topics**：alpine, cyberghost, dns-over-tls, docker, golang, http-proxy, mullvad, nordvpn, openvpn, pia, privado, private-internet-access, purevpn, shadowsocks, surfshark, vpn-client, vyprvpn, windscribe, wireguard
 
-
-
 ---
 
 ### 569. microsoft/vscode-extension-samples
@@ -1939,8 +1796,6 @@ Sample code illustrating the VS Code extension API.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1968,8 +1823,6 @@ CMAK是管理Apache Kafka集群的工具
 
 **Topics**：big-data, cluster-management, kafka, scala
 
-
-
 ---
 
 ### 571. lint-staged/lint-staged
@@ -1995,8 +1848,6 @@ CMAK是管理Apache Kafka集群的工具
 
 
 **Topics**：developer-experience, eslint, git, linter, stage-files, stylelint, workflow
-
-
 
 ---
 
@@ -2024,8 +1875,6 @@ GitHub 的 MySQL 在线架构迁移工具
 
 **Topics**：mysql, schema-migrations
 
-
-
 ---
 
 ### 573. mapeditor/tiled
@@ -2051,8 +1900,6 @@ Flexible level editor
 
 
 **Topics**：c-plus-plus, editor, game, game-development, hacktoberfest, java, level, level-editor, map-editor, qbs, qt, qt-framework, tile, tilesets
-
-
 
 ---
 
@@ -2080,8 +1927,6 @@ A curated list of awesome Claude Skills, resources, and tools for customizing Cl
 
 **Topics**：agentic-coding, anthropic, awesome, awesome-list, awesome-lists, claude, claude-ai, claude-code, claude-desktop, claude-skills, claudeskills
 
-
-
 ---
 
 ### 575. PaddlePaddle/PaddleSpeech
@@ -2107,8 +1952,6 @@ Easy-to-use Speech Toolkit including Self-Supervised Learning model, SOTA/Stream
 
 
 **Topics**：asr, code-switch, conformer, kws, punctuation-restoration, self-supervised-learning, sound-classification, speech-alignment, speech-recognition, speech-synthesis, speech-translation, streaming-asr, streaming-tts, transformer, tts, vocoder, voice-cloning, voice-recognition, wav2vec2, whisper
-
-
 
 ---
 
@@ -2136,8 +1979,6 @@ Easy-to-use Speech Toolkit including Self-Supervised Learning model, SOTA/Stream
 
 **Topics**：blitz, blitzjs, framework, fullstack, javascript, nextjs, prisma, prisma2, react, reactjs, typescript
 
-
-
 ---
 
 ### 577. modelcontextprotocol/typescript-sdk
@@ -2163,8 +2004,6 @@ The official TypeScript SDK for Model Context Protocol servers and clients
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2192,8 +2031,6 @@ The official TypeScript SDK for Model Context Protocol servers and clients
 
 **Topics**：android, desktop, github-app, github-store, kotlin, kotlin-android, kotlin-desktop, kotlin-multiplatform, linux, macos, macos-app, online-store, open-source, open-source-project, windows
 
-
-
 ---
 
 ### 579. foreversd/forever
@@ -2220,8 +2057,6 @@ A simple CLI tool for ensuring that a given script runs continuously (i.e. forev
 
 **Topics**：-
 
-
-
 ---
 
 ### 580. babalae/better-genshin-impact
@@ -2245,9 +2080,6 @@ A simple CLI tool for ensuring that a given script runs continuously (i.e. forev
 
 
 **Topics**：auto-play-game, automatic, genius-invokation-tcg, genshin, genshin-impact, yuanshen
-
-**中文Topics**：自动玩游戏, 自动的, 天才调用-tcg, 原神, Genshin-影响, yuanshen
-
 
 ---
 
@@ -2275,8 +2107,6 @@ The Privacy First PDF Toolkit
 
 **Topics**：adobe-acrobat, docker, hacktoberfest, javascript, jpgtopdf, pdf, pdf-converter, pdf-editor, pdf-generation, pdf-ocr, pdf-tools, pdf-viewer, pdf-viewer-component, pdffiller, pdfjs, privacy, self-hosted, self-hosting, toolkit, typescript
 
-
-
 ---
 
 ### 582. bpampuch/pdfmake
@@ -2302,8 +2132,6 @@ Client/server side PDF printing in pure JavaScript
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2331,8 +2159,6 @@ This project is deprecated. Check my new project ChatHub:
 
 **Topics**：browser-extension, chatgpt, chrome-extension, firefox-addon
 
-
-
 ---
 
 ### 584. revel/revel
@@ -2358,8 +2184,6 @@ A high productivity, full-stack web framework for the Go language.
 
 
 **Topics**：hacktoberfest, revel, web-application, web-application-framework, web-framework
-
-
 
 ---
 
@@ -2387,8 +2211,6 @@ A web-based tool to view, edit, format, and validate JSON
 
 **Topics**：-
 
-
-
 ---
 
 ### 586. mishoo/UglifyJS
@@ -2414,8 +2236,6 @@ JavaScript 解析器/修饰器/压缩器/美化器工具包
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2443,8 +2263,6 @@ Server-side Swift. The Perfect core toolset and framework for Swift Developers. 
 
 **Topics**：perfect, server-side-swift, swift, swift-framework, swift-perfect-community, web-application-framework
 
-
-
 ---
 
 ### 588. devicons/devicon
@@ -2470,8 +2288,6 @@ Set of icons representing programming languages, designing & development tools
 
 
 **Topics**：brands, devicon, font, hacktoberfest, icons, logos, stylesheet, svg
-
-
 
 ---
 
@@ -2499,8 +2315,6 @@ Open-Source Chrome extension for AI-powered web automation. Run multi-agent work
 
 **Topics**：agent, ai, ai-agents, ai-tools, automation, browser, browser-automation, browser-use, chrome-extension, comet, dia, extension, manus, mariner, multi-agent, n8n, nano, opensource, playwright, web-automation
 
-
-
 ---
 
 ### 590. brianc/node-postgres
@@ -2526,9 +2340,6 @@ Node.js 的 PostgreSQL 客户端。
 
 
 **Topics**：libpq, node-postgres, postgres, postgresql, postgresql-driver
-
-**中文Topics**：库, 节点 postgres, postgres, postgresql, postgresql-driver
-
 
 ---
 
@@ -2556,8 +2367,6 @@ Office Tool Plus 本地化项目。
 
 **Topics**：msoffice, msproject, office, office-365, office-tools, office365, visio
 
-
-
 ---
 
 ### 592. Manisso/fsociety
@@ -2583,8 +2392,6 @@ fsociety 黑客工具包 – 渗透测试框架
 
 
 **Topics**：brute-force-attacks, desktop, exploitation, finder, fsociety, fsociety-hacking, information-gathering, network, penetration-testing-framework, port-scanning, post-exploitation, python, web-hacking
-
-
 
 ---
 
@@ -2612,8 +2419,6 @@ A powerful HTTP client for Dart and Flutter, which supports global settings, Int
 
 **Topics**：adapter, cancellable, dart, dio, flutter, http, interceptor, middleware, network, timeout, transformer
 
-
-
 ---
 
 ### 594. ast-grep/ast-grep
@@ -2639,8 +2444,6 @@ A powerful HTTP client for Dart and Flutter, which supports global settings, Int
 
 
 **Topics**：ast, babel, codemod, codereview, command-line, command-line-tool, grep, linter, refactoring, rust, search, static-analysis, structural-search, tree-sitter, typescript
-
-
 
 ---
 
@@ -2668,8 +2471,6 @@ Google 官方支持用于访问 Google API 的 Node.js 客户端库。包括对 
 
 **Topics**：client, client-library, google, google-api, nodejs
 
-
-
 ---
 
 ### 596. zalmoxisus/redux-devtools-extension
@@ -2695,8 +2496,6 @@ Redux DevTools 扩展。
 
 
 **Topics**：debug, devtools, extension, javascript, redux
-
-
 
 ---
 
@@ -2724,9 +2523,6 @@ Redux DevTools 扩展。
 
 **Topics**：anti-detection, bot-detection, chromedriver, chromium, e2e-testing, end-to-end-testing, playwright, pytest, python, python-scraper, selenium, selenium-python, seleniumbase, test-automation, web-automation, web-scraping, webdriver, webscraping
 
-**中文Topics**：反侦查, 机器人检测, 铬驱动程序, 铬, e2e测试, 端到端测试, playwright, pytest, python, 蟒蛇刮刀, 硒, 硒蟒蛇, 硒基, 测试自动化, 网络自动化, 网络抓取, 网络驱动程序, 网络抓取
-
-
 ---
 
 ### 598. srwi/EverythingToolbar
@@ -2752,8 +2548,6 @@ Windows 任务栏的一切集成。
 
 
 **Topics**：deskband, everything, everything-search, search-interface, taskbar, taskbar-application, toolbar, windows, windows-taskbar, wpf
-
-
 
 ---
 
@@ -2781,8 +2575,6 @@ A curated list of awesome Flask resources and plugins
 
 **Topics**：awesome, flask, flask-resources
 
-
-
 ---
 
 ### 600. summernote/summernote
@@ -2808,8 +2600,6 @@ Super Simple WYSIWYG Editor
 
 
 **Topics**：javascript, summernote, wysiwyg, wysiwyg-editor
-
-
 
 ---
 

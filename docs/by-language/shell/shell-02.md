@@ -1,7 +1,7 @@
 # 💻 Shell 热门项目 - 第 2 页
 
 > 使用 Shell 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **338** 个项目
 （第 2/4 页）
@@ -33,8 +33,6 @@
 
 **Topics**：awesome-lists, cli-lovers, curated-list, terminal
 
-
-
 ---
 
 ### 102. kiddin9/Kwrt
@@ -58,9 +56,6 @@ openwrt 软路由固件
 
 
 **Topics**：k2p, kwrt, nanopi-r2s, nanopi-r4s, nanopi-r5s, nanopi-r6s, openwrt, orange-pi-r1-plus, phicomm-n1, raspberry-pi-4b, redmi-ac2100, redmi-ax6, redmi-ax6s, x86-64, xiaomi-4, xiaomi-ax3600, xiaomi-ax9000, xiaomi-cr660x, xiaomi-r3g, xiaomi-r3p
-
-**中文Topics**：k2p, 科沃特, 纳米PI-R2S, 纳米PI-R4S, 纳米PI-R5S, 纳米PI-R6S, 开放式网络, 橙色-pi-r1-plus, 斐通-N1, 树莓派-4b, 红米-ac2100, 红米-ax6, 红米-AX6S, x86-64, 小米4, 小米-ax3600, xiaomi-ax9000, 小米-CR660x, 小米-R3G, 小米-R3P
-
 
 ---
 
@@ -88,8 +83,6 @@ Docker 用大约 100 行 bash 实现
 
 **Topics**：-
 
-
-
 ---
 
 ### 104. pystardust/ani-cli
@@ -115,8 +108,6 @@ A cli tool to browse and play anime
 
 
 **Topics**：anime, cli, fzf, linux, mac, posix, rofi, shell, steamdeck, syncplay, terminal, termux, webscraping, windows
-
-
 
 ---
 
@@ -144,8 +135,6 @@ Persists tmux environment across system restarts.
 
 **Topics**：-
 
-
-
 ---
 
 ### 106. bitnami/containers
@@ -172,8 +161,6 @@ Bitnami 容器镜像
 
 **Topics**：bitnami, containers, docker, docker-image, non-root, vmware
 
-
-
 ---
 
 ### 107. YanG-1989/m3u
@@ -197,8 +184,6 @@ Bitnami 容器镜像
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -226,8 +211,6 @@ Use any linux distribution inside your terminal. Enable both backward and forwar
 
 **Topics**：almalinux, alpine, archlinux, bash, centos, command-line, containers, debian, development, docker, fedora, linux, opensuse, podman, posix, posix-sh, rockylinux, suse, tools, ubuntu
 
-
-
 ---
 
 ### 109. JetBrains/JetBrainsMono
@@ -253,9 +236,6 @@ JetBrains Mono – 为开发人员提供的免费开源字体
 
 
 **Topics**：coding-font, font, ligatures, monospaced-font, programming-font, programming-ligatures
-
-**中文Topics**：编码字体, 字体, 连字, 等宽字体, 编程字体, 编程连字
-
 
 ---
 
@@ -283,8 +263,6 @@ WireGuard VPN installer for Linux servers
 
 **Topics**：linux, nat, privacy, vpn, wireguard
 
-
-
 ---
 
 ### 111. ophub/amlogic-s9xxx-armbian
@@ -310,8 +288,6 @@ Supports running Armbian on Amlogic, Allwinner, and Rockchip devices. Support a3
 
 
 **Topics**：a311d, allwinner, amlogic, armbian, debian, rockchip, s905, s905d, s905w, s905x, s905x2, s905x3, s912, s922x, ubuntu
-
-
 
 ---
 
@@ -339,8 +315,6 @@ Supports running Armbian on Amlogic, Allwinner, and Rockchip devices. Support a3
 
 **Topics**：awesome, awesome-list, collection, curated-list, hacking, list, movies, sexy-lists
 
-
-
 ---
 
 ### 113. BtbN/FFmpeg-Builds
@@ -364,8 +338,6 @@ Supports running Armbian on Amlogic, Allwinner, and Rockchip devices. Support a3
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -393,8 +365,6 @@ GitHub Copilot CLI 将 Copilot 编码代理的强大功能直接带到您的终�
 
 **Topics**：-
 
-
-
 ---
 
 ### 115. kubernetes/examples
@@ -421,8 +391,6 @@ Kubernetes 应用示例教程
 
 **Topics**：-
 
-
-
 ---
 
 ### 116. yonggekkk/sing-box-yg
@@ -446,9 +414,6 @@ Sing-box精装桶五合一协议VPS专用脚本：三大独家功能！自签/ac
 
 
 **Topics**：acme, alpine, anytls, argo, clash-meta, cloudflared, hostuno, hysteria2, oblivion, openclash, psiphon, serv00, shadowrocket, sing-box, tuic, v2ray, v2rayn, warp, xray
-
-**中文Topics**：极致, 高山, 任意, 阿尔戈, 冲突元, 云焰, 霍斯图诺, 歇斯底里2, 遗忘, 开放冲突, 赛风, 服务00, 影子火箭, 唱盒, 理解, v2ray, v2雨, 经, X射线
-
 
 ---
 
@@ -476,8 +441,6 @@ Attack Surface Management Platform
 
 **Topics**：attack-surface, attack-surface-management, attacksurface, bugbounty-platform, cybersecurity, hacking, hacking-tools, osint-framework, osint-tool, penetration-testing, pentest-scripts, pentest-tool, pentest-tools, pentesting, pentesting-tools, security, security-tools, sn1per, sn1per-professional
 
-
-
 ---
 
 ### 118. pi-hole/docker-pi-hole
@@ -503,8 +466,6 @@ The official Pi-hole Docker image from pi-hole.net
 
 
 **Topics**：ad-blocker, dns, docker-container, pi-hole, web-app
-
-
 
 ---
 
@@ -532,8 +493,6 @@ Performance analysis tools based on Linux perf_events (aka perf) and ftrace
 
 **Topics**：-
 
-
-
 ---
 
 ### 120. moovweb/gvm
@@ -559,8 +518,6 @@ Go Version Manager
 
 
 **Topics**：dependency-manager, golang
-
-
 
 ---
 
@@ -588,8 +545,6 @@ Fish Shell 框架
 
 **Topics**：fish, fishshell, fishshell-framework, hacktoberfest, oh-my-fish, oh-my-zsh, omf, prompt, shell, terminal
 
-
-
 ---
 
 ### 122. xzhih/one-key-hidpi
@@ -615,8 +570,6 @@ Enable macOS HiDPI and have a native setting.
 
 
 **Topics**：hidpi, macos-hidpi
-
-
 
 ---
 
@@ -644,8 +597,6 @@ Enable macOS HiDPI and have a native setting.
 
 **Topics**：docker, docker-container, docker-openvpn, easyrsa-pki, openvpn, openvpn-server, pki
 
-
-
 ---
 
 ### 124. RetroPie/RetroPie-Setup
@@ -671,8 +622,6 @@ Shell script to set up a Raspberry Pi/Odroid/PC with RetroArch emulator and vari
 
 
 **Topics**：emulation, pi, raspberry-pi, retrogaming
-
-
 
 ---
 
@@ -700,8 +649,6 @@ Docker + Kubernetes 网络故障排除瑞士军容器
 
 **Topics**：containers, docker, kubernetes, network, network-namespace, troubleshooting
 
-
-
 ---
 
 ### 126. holman/dotfiles
@@ -727,8 +674,6 @@ Docker + Kubernetes 网络故障排除瑞士军容器
 
 
 **Topics**：dotfiles, shell, zsh
-
-
 
 ---
 
@@ -756,8 +701,6 @@ A curated list of awesome search engines useful during Penetration testing, Vuln
 
 **Topics**：awesome, awesome-list, awesome-lists, bugbounty, cve, dns, exploit, hacking, hacking-tools, hacktoberfest, osint, osint-tool, redteam, redteaming, search-engine, security, security-tools, threat-intelligence, vulnerabilities, wifi-network
 
-
-
 ---
 
 ### 128. SeleniumHQ/docker-selenium
@@ -783,8 +726,6 @@ Provides a simple way to run Selenium Grid with Chrome, Firefox, and Edge using 
 
 
 **Topics**：containerization, devops, distributed-systems, docker, docker-selenium-grid, helm-chart, keda, kubernetes, kubernetes-selenium-grid, selenium, selenium-grid, selenium-grid-4, selenium-grid-setup, selenium-server, tools-and-automation, webdriver
-
-
 
 ---
 
@@ -812,8 +753,6 @@ Blame someone else for your bad code.
 
 **Topics**：-
 
-
-
 ---
 
 ### 130. getsentry/self-hosted
@@ -840,9 +779,6 @@ Sentry，功能完整并打包用于小批量部署和概念验证
 
 **Topics**：docker, docker-compose, fair-source, hacktoberfest, on-premise, self-hosted, sentry, tag-production
 
-**中文Topics**：docker, docker 撰写, 公平来源, 黑客啤酒节, 本地, 自托管, 哨兵, 标签制作
-
-
 ---
 
 ### 131. judasn/Linux-Tutorial
@@ -866,9 +802,6 @@ Sentry，功能完整并打包用于小批量部署和概念验证
 
 
 **Topics**：centos, elasticsearch, fastdfs, gitlab, jenkins, linux, mysql, nginx, nmon, ubuntu, vmware
-
-**中文Topics**：centos, elasticsearch, 快速DFS, gitlab, jenkins, linux, mysql, nginx, 尼蒙, ubuntu, 虚拟机
-
 
 ---
 
@@ -896,8 +829,6 @@ Some setup scripts for security research tools.
 
 **Topics**：-
 
-
-
 ---
 
 ### 133. super-linter/super-linter
@@ -923,8 +854,6 @@ Combination of multiple linters to run as a GitHub Action or standalone
 
 
 **Topics**：actions, ci, code-quality, code-quality-analyzer, linter, quality-check, super-linter
-
-
 
 ---
 
@@ -952,8 +881,6 @@ Linux/OSX/FreeBSD 资源监视器
 
 **Topics**：-
 
-
-
 ---
 
 ### 135. toniblyx/my-arsenal-of-aws-security-tools
@@ -979,8 +906,6 @@ AWS 安全开源工具列表：防御、进攻、审计、DFIR 等。
 
 
 **Topics**：auditing, aws-infrastructure, aws-inventory, aws-lambda, cloud, cloudtrail, dfir, iam, incident-response, security, security-tools
-
-
 
 ---
 
@@ -1008,8 +933,6 @@ AI 代码完成
 
 **Topics**：ai, artificial-intelligence, atom-package, bash, cpp, golang, gpt-2, java, javascript, jetbrains-plugin, lua, php, python, ruby, rust, sublime-package, swift, typescript, vim-plugin, vscode-extension
 
-
-
 ---
 
 ### 137. daliansky/Hackintosh
@@ -1036,8 +959,6 @@ Hackintosh长期维护模式EFI及安装教程
 
 **Topics**：apple, bigsur, bootloader, catalina, clover, efi, hackintool, hackintosh, highsierra, macos, mojave, monterey, opencore
 
-
-
 ---
 
 ### 138. opsnull/follow-me-install-kubernetes-cluster
@@ -1061,9 +982,6 @@ Hackintosh长期维护模式EFI及安装教程
 
 
 **Topics**：containerd, coredns, docker, docker-registry, efk, etcd, flanneld, harbor, kubernetes
-
-**中文Topics**：容器d, 核心域名, docker, docker 注册表, 埃夫克, etcd, 弗兰纳德, 港口, kubernetes
-
 
 ---
 
@@ -1091,8 +1009,6 @@ Examples of my Claude Code infrastructure with skill auto-activation, hooks, and
 
 **Topics**：-
 
-
-
 ---
 
 ### 140. oldratlee/useful-scripts
@@ -1118,8 +1034,6 @@ Examples of my Claude Code infrastructure with skill auto-activation, hooks, and
 
 
 **Topics**：bash, developers-everyday-life, java, option-parser, python, script, shell, show-busy-java-threads, show-duplicate-java-classes, terminal, useful-scripts
-
-
 
 ---
 
@@ -1147,8 +1061,6 @@ Padrões de commits
 
 **Topics**：commit, commits, git, iuricode, pattern
 
-
-
 ---
 
 ### 142. learnbyexample/Command-line-text-processing
@@ -1174,8 +1086,6 @@ Padrões de commits
 
 
 **Topics**：awk, command-line, ebook, grep, linux, perl, regex, ruby, sed, text-processing
-
-
 
 ---
 
@@ -1203,8 +1113,6 @@ Padrões de commits
 
 **Topics**：deception, docker, elk, honeypot, network-security, security, t-pot
 
-
-
 ---
 
 ### 144. Gogh-Co/Gogh
@@ -1230,8 +1138,6 @@ Gogh 是各种终端模拟器的配色方案集合，包括 Gnome Terminal、Pan
 
 
 **Topics**：bash, color-scheme, gnome-terminal, iterm2, linux, mint, pantheon-terminal, shell, terminal
-
-
 
 ---
 
@@ -1259,8 +1165,6 @@ A shell script to set up a macOS laptop for web and mobile development.
 
 **Topics**：-
 
-
-
 ---
 
 ### 146. alexanderepstein/Bash-Snippets
@@ -1286,8 +1190,6 @@ A collection of small bash scripts for heavy terminal users
 
 
 **Topics**：backup, bash, cheatsheet, currency-converter, encryption, movies, qrencode, recommendation-engine, stock-prices, url-shortner, weather, youtube-player
-
-
 
 ---
 
@@ -1315,8 +1217,6 @@ Docker Bench for Security 是一个脚本，用于检查在生产中部署 Docke
 
 **Topics**：-
 
-
-
 ---
 
 ### 148. sameersbn/docker-gitlab
@@ -1342,8 +1242,6 @@ Docker 化的 GitLab
 
 
 **Topics**：code-hosting, containers, docker, docker-image, git, gitlab, gitlab-ce
-
-
 
 ---
 
@@ -1371,8 +1269,6 @@ Caffe2 是一个轻量级、模块化、可扩展的深度学习框架。
 
 **Topics**：ai, artificial-intelligence, caffe2, deep-learning, deep-neural-networks, machine-learning, ml
 
-
-
 ---
 
 ### 150. awesome-lists/awesome-bash
@@ -1398,8 +1294,6 @@ A curated list of delightful Bash scripts and resources.
 
 
 **Topics**：awesome, awesome-list, bash
-
-
 
 ---
 
@@ -1427,8 +1321,6 @@ Run Windows apps such as Microsoft Office/Adobe in Linux (Ubuntu/Fedora) and GNO
 
 **Topics**：-
 
-
-
 ---
 
 ### 152. rebootuser/LinEnum
@@ -1454,8 +1346,6 @@ Scripted Local Linux Enumeration & Privilege Escalation Checks
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1483,8 +1373,6 @@ Testing TLS/SSL encryption anywhere on any port
 
 **Topics**：cipher, client-simulation, csv, ct, http-header, ipv6, json, kem, openssl, pqcrypto, quic, ssl, tls
 
-
-
 ---
 
 ### 154. conda-forge/miniforge
@@ -1511,8 +1399,6 @@ conda-forge 发行版。
 
 **Topics**：-
 
-
-
 ---
 
 ### 155. kenzok8/openwrt-packages
@@ -1536,9 +1422,6 @@ openwrt常用软件包
 
 
 **Topics**：alist, ddnsto, homeproxy, luci-app-adguardhome, luci-app-aliddns, luci-app-eqos, luci-app-gost, luci-app-homeproxy, luci-app-mihomo, luci-app-mosdns, luci-app-openclash, luci-app-passwall, luci-app-smartdns, luci-app-ssr-plus, luci-app-store, luci-theme-argon, luci-theme-atmaterial, mihomo, mosdns, passwall
-
-**中文Topics**：长大了, 丁斯托, 家庭代理, luci-应用程序-adguardhome, luci-app-aliddns, 轻应用程序等于, 露西应用程序 gost, luci 应用程序 homeproxy, 灯光应用程序 mihomo, luci-app-mosdns, luci-应用程序-openclash, luci-应用程序密码墙, luci-应用程序-smartdns, luci-app-ssr-plus, 灯光应用商店, 露西主题-氩, 露西主题材料, 米霍莫, 莫DNS, 通道墙
-
 
 ---
 
@@ -1566,8 +1449,6 @@ Apache Kafka 的 Dockerfile
 
 **Topics**：-
 
-
-
 ---
 
 ### 157. phusion/baseimage-docker
@@ -1593,8 +1474,6 @@ A minimal Ubuntu base image modified for Docker-friendliness
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1622,8 +1501,6 @@ A set of vim, zsh, git, and tmux configuration files.
 
 **Topics**：-
 
-
-
 ---
 
 ### 159. xdissent/ievms
@@ -1649,8 +1526,6 @@ Automated installation of the Microsoft IE App Compat virtual machines
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1678,8 +1553,6 @@ Automated installation of the Microsoft IE App Compat virtual machines
 
 **Topics**：api, aws, bash, ci, cloudera, devops, docker, gcp, git, github, hacktoberfest, hadoop, jenkins, kafka, kubernetes, linux, mysql, perl, postgresql, terraform
 
-
-
 ---
 
 ### 161. adobe-fonts/source-han-serif
@@ -1703,9 +1576,6 @@ Source Han Serif | 思源宋体 | 思源宋體 | 思源宋體 香港 | 源ノ明
 
 
 **Topics**：cff, cff2, cjk, font, opentype, otc, otf, source-han, variable-fonts
-
-**中文Topics**：cf, cff2, cjk, 字体, opentype, 场外交易, 奥特夫, 源汉, 可变字体
-
 
 ---
 
@@ -1733,8 +1603,6 @@ Docker“官方镜像”计划的主要真相来源
 
 **Topics**：-
 
-
-
 ---
 
 ### 163. rgcr/m-cli
@@ -1760,8 +1628,6 @@ Docker“官方镜像”计划的主要真相来源
 
 
 **Topics**：bash, cli, looking-for-maintainer, mac, macos, sh
-
-
 
 ---
 
@@ -1789,8 +1655,6 @@ Chromium 操作系统通用 Chroot 环境 (EOL)
 
 **Topics**：chromeos, chroot, crouton, debian, kali, linux, minecraft, shell, ubuntu
 
-
-
 ---
 
 ### 165. frankbria/ralph-claude-code
@@ -1816,8 +1680,6 @@ Autonomous AI development loop for Claude Code with intelligent exit detection
 
 
 **Topics**：ai, ai-agent, ai-agents, ai-development, ai-development-tools, claude-code, claude-code-cli, development-tools, development-workflow
-
-
 
 ---
 
@@ -1845,8 +1707,6 @@ Redpill Recovery (arpl-i18n)
 
 **Topics**：bootloader, dsm, redpill, synology
 
-
-
 ---
 
 ### 167. HyDE-Project/HyDE
@@ -1872,8 +1732,6 @@ HyDE，您的开发环境🖥️💻
 
 
 **Topics**：aesthetic, dark-mode, dynamic, hyde, hyprdots, light-mode, themes, unix-porn, wallpapers
-
-
 
 ---
 
@@ -1901,8 +1759,6 @@ DEPRECATED; see https://github.com/boot2docker/boot2docker/pull/1408
 
 **Topics**：-
 
-
-
 ---
 
 ### 169. nextcloud/docker
@@ -1929,8 +1785,6 @@ A community maintained docker micro-image for deploying Nextcloud on container p
 
 **Topics**：docker, docker-image, nextcloud, open-source
 
-
-
 ---
 
 ### 170. xiaoyaDev/xiaoya-alist
@@ -1954,8 +1808,6 @@ A community maintained docker micro-image for deploying Nextcloud on container p
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1983,8 +1835,6 @@ A community maintained docker micro-image for deploying Nextcloud on container p
 
 **Topics**：arch, archlinux, dolphin, dotfiles, dots, hypr, hyprdots, hyprland, installer, kitty, linux, modular, neofetch, rice, rofi, shell, swww, theme-switcher, waybar, zsh
 
-
-
 ---
 
 ### 172. xykt/IPQuality
@@ -2010,8 +1860,6 @@ IP质量检测脚本 - IP质量检查脚本
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2039,8 +1887,6 @@ Fish 的插件管理器
 
 **Topics**：fish, fish-plugin, plugin-manager
 
-
-
 ---
 
 ### 174. v1s1t0r1sh3r3/airgeddon
@@ -2066,8 +1912,6 @@ This is a multi-use bash script for Linux systems to audit wireless networks.
 
 
 **Topics**：aircrack, bash, beef, denial-of-service, enterprise, evil-twin, hacking, handshake, linux, multi-band, pentesting, pixie-dust, pmkid, security, sniffing, sslstrip, wep, wireless, wpa-wpa2-wpa3, wps
-
-
 
 ---
 
@@ -2095,8 +1939,6 @@ This is a multi-use bash script for Linux systems to audit wireless networks.
 
 **Topics**：bash, cli, command-line-tool, linux, macos, productivity, productivity-tools
 
-
-
 ---
 
 ### 176. geerlingguy/mac-dev-playbook
@@ -2122,8 +1964,6 @@ Mac setup and configuration via Ansible.
 
 
 **Topics**：ansible, automation, developer, homebrew, mac, macos, playbook, setup
-
-
 
 ---
 
@@ -2151,8 +1991,6 @@ Automated Redpill Loader
 
 **Topics**：-
 
-
-
 ---
 
 ### 178. babun/babun
@@ -2178,8 +2016,6 @@ Babun - 您一定会喜欢的 Windows shell！
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2207,8 +2043,6 @@ Armbian Linux 发行版的官方构建框架。该存储库包含从源代码编
 
 **Topics**：aarch64, arm, debian, firmware, framework, image, iso, kernel, kernel-compilation, kernel-hacking, lightweight, linux, linux-distribution, operating-system, u-boot, ubuntu, uefi, wsl2, x86
 
-
-
 ---
 
 ### 180. automazeio/ccpm
@@ -2234,8 +2068,6 @@ Project management skill system for Agents that uses GitHub Issues and Git workt
 
 
 **Topics**：ai-agents, ai-coding, claude, claude-code, project-management, vibe-coding
-
-
 
 ---
 
@@ -2263,8 +2095,6 @@ reconFTW 是一款旨在通过运行最佳工具集来执行扫描和查找漏�
 
 **Topics**：bug-bounty, bugbounty, bugbounty-tool, dns, hacking, nuclei, osint, penetration-testing, pentest, pentest-tool, pentesting, recon, reconnaissance, scanner, security, security-tools, subdomain, subdomain-enumeration, vulnerabilities
 
-
-
 ---
 
 ### 182. charlax/engineering-management
@@ -2290,8 +2120,6 @@ A collection of inspiring resources related to engineering management and tech l
 
 
 **Topics**：article, bias, culture, decisions, employee-handbook, engineering-management, leader, management
-
-
 
 ---
 
@@ -2319,8 +2147,6 @@ A huge collection of Rofi based custom Applets, Launchers & Powermenus.
 
 **Topics**：arch, archcraft, archcraft-os, archlinux, awesomewm, bspwm, fedora, i3wm, linux, openbox, qtile, rofi, rofi-config, rofi-drun, rofi-menus, rofi-scripts, rofi-theme, rofi-themes, ubuntu, xmonad
 
-
-
 ---
 
 ### 184. basecamp/omakub
@@ -2346,8 +2172,6 @@ Ubuntu 设置
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2375,8 +2199,6 @@ Openwrt for Nanopi R1S R2S R4S R5S 香橙派 R1 Plus 坚固编译销毁版与大
 
 **Topics**：nanopi, openwrt, r1s, r2s, r4s
 
-
-
 ---
 
 ### 186. hwdsl2/docker-ipsec-vpn-server
@@ -2402,8 +2224,6 @@ Docker image to run an IPsec VPN server, with IPsec/L2TP, Cisco IPsec and IKEv2.
 
 
 **Topics**：cisco-ipsec, docker, docker-compose, docker-image, encryption, ikev2, ipsec, l2tp, libreswan, linux, network, raspberry-pi, security, self-hosted, strongswan, vpn, vpn-client, vpn-server
-
-
 
 ---
 
@@ -2431,8 +2251,6 @@ Easy Docker setup for Stable Diffusion with user-friendly UI
 
 **Topics**：docker, docker-compse, gradio, pytorch, stable-diffusion
 
-
-
 ---
 
 ### 188. pivpn/pivpn
@@ -2458,8 +2276,6 @@ The Simplest VPN installer, designed for Raspberry Pi
 
 
 **Topics**：openvpn, openvpn-installer, pivpn, raspberry-pi, vpn-server, wireguard
-
-
 
 ---
 
@@ -2487,8 +2303,6 @@ Fast, light, simple Docker containers & Linux machines
 
 **Topics**：colima, docker, docker-desktop, lima, linux, mac, macos, utm, virtual-machine
 
-
-
 ---
 
 ### 190. nginx-proxy/acme-companion
@@ -2514,8 +2328,6 @@ Automated ACME SSL certificate generation for nginx-proxy
 
 
 **Topics**：acme, acme-protocol, acme-v2, buypass, docker, letsencrypt, nginx-proxy, ssl, zerossl
-
-
 
 ---
 
@@ -2543,8 +2355,6 @@ Rust explained using easy English
 
 **Topics**：-
 
-
-
 ---
 
 ### 192. longhorn/longhorn
@@ -2570,8 +2380,6 @@ Cloud-Native distributed storage built on and for Kubernetes
 
 
 **Topics**：cncf, distributed-systems, high-availability, k8s-sig-storage, kubernetes, longhorn, storage
-
-
 
 ---
 
@@ -2599,8 +2407,6 @@ Zsh 的附加完成定义。
 
 **Topics**：completion, shell, zsh, zsh-completions
 
-
-
 ---
 
 ### 194. Jeevan-kumar-Raj/Grokking-System-Design
@@ -2626,8 +2432,6 @@ Systems design is the process of defining the architecture, modules, interfaces,
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2655,8 +2459,6 @@ Bash script for installing V2Ray in operating systems such as Debian / CentOS / 
 
 **Topics**：installer, script, v2ray
 
-
-
 ---
 
 ### 196. zsh-users/antigen
@@ -2682,8 +2484,6 @@ zsh 的插件管理器。
 
 
 **Topics**：package-manager, plugin-manager, shell, zsh
-
-
 
 ---
 
@@ -2711,8 +2511,6 @@ Extensive ReVanced builder. Builds both modules and APKs. Updated daily.
 
 **Topics**：magisk, module, revanced
 
-
-
 ---
 
 ### 198. ohmybash/oh-my-bash
@@ -2738,8 +2536,6 @@ A delightful community-driven framework for managing your bash configuration, an
 
 
 **Topics**：bash-configuration, oh-my-bash, productivity, shell, terminal, theme
-
-
 
 ---
 
@@ -2767,8 +2563,6 @@ Linux 的像素完美图标主题
 
 **Topics**：icon-theme, icons, linux, papirus, papirus-icon-theme, papirus-theme, theme
 
-
-
 ---
 
 ### 200. xwmx/nb
@@ -2794,8 +2588,6 @@ CLI 和本地 Web 纯文本笔记、书签和归档，以及链接、标记、�
 
 
 **Topics**：archiving, bash, bookmark-manager, bookmarks, cli, command-line, git, knowledge-base, markdown, note-taking, notebook, notes, notes-app, pandoc, productivity, shell, sync, vim, vscode, zettelkasten
-
-
 
 ---
 

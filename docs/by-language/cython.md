@@ -1,7 +1,7 @@
 # 💻 Cython 热门项目
 
 > 使用 Cython 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **3** 个项目
 
@@ -33,8 +33,6 @@ TA-Lib 的 Python 包装器 (http://ta-lib.org/)。
 
 **Topics**：finance, pattern-recognition, python, quantitative-finance, ta-lib, technical-analysis
 
-
-
 ---
 
 ### 2. cython/cython
@@ -61,8 +59,6 @@ The most widely used Python to C compiler
 
 **Topics**：big-data, c, cpp, cpython, cpython-extensions, cython, performance, python
 
-
-
 ---
 
 ### 3. MagicStack/uvloop
@@ -88,8 +84,6 @@ Ultra fast asyncio event loop.
 
 
 **Topics**：async, async-await, async-python, asyncio, event-loop, high-performance, libuv, networking, python, python-3
-
-
 
 ---
 

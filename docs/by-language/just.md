@@ -1,7 +1,7 @@
 # 💻 Just 热门项目
 
 > 使用 Just 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2** 个项目
 
@@ -33,8 +33,6 @@ Bazzite 使台式电脑、手持设备、平板电脑和家庭影院电脑上的
 
 **Topics**：desktop, fedora-kinoite, fedora-linux, fedora-silverblue, gaming, htpc, legiongo, oci-image, operating-system, ostree, rog-ally, steam, steam-deck, valve
 
-
-
 ---
 
 ### 2. pop-os/cosmic-epoch
@@ -60,8 +58,6 @@ Next generation Cosmic desktop environment
 
 
 **Topics**：-
-
-
 
 ---
 

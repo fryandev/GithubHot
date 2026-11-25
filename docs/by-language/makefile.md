@@ -1,7 +1,7 @@
 # 💻 Makefile 热门项目
 
 > 使用 Makefile 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **21** 个项目
 
@@ -33,9 +33,6 @@ Standard Go Project Layout
 
 **Topics**：go, golang, project-structure, project-template, standards
 
-**中文Topics**：go, golang, 项目结构, 项目模板, 标准
-
-
 ---
 
 ### 2. jobbole/awesome-python-cn
@@ -59,9 +56,6 @@ Python资源大全中文版，包括：Web框架、网络爬虫、模板引擎�
 
 
 **Topics**：python
-
-**中文Topics**：python
-
 
 ---
 
@@ -89,9 +83,6 @@ Uber Go 风格指南。
 
 **Topics**：best-practices, go, golang, style-guide
 
-**中文Topics**：最佳实践, go, 戈兰, 风格指南
-
-
 ---
 
 ### 4. zh-google-styleguide/zh-google-styleguide
@@ -115,8 +106,6 @@ Google 开源项目风格指南 (中文版)
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -144,8 +133,6 @@ android安全相关资源合集
 
 **Topics**：android, awesome, awesome-list, list, security
 
-
-
 ---
 
 ### 6. score-spec/spec
@@ -171,8 +158,6 @@ The Score Specification provides a developer-centric and platform-agnostic Workl
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -200,8 +185,6 @@ Community maintained packages for OpenWrt. Documentation for submitting pull req
 
 **Topics**：hacktoberfest
 
-
-
 ---
 
 ### 8. motioneye-project/motioneyeos
@@ -227,8 +210,6 @@ A Video Surveillance OS For Single-board Computers
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -256,8 +237,6 @@ List of libraries, tools and APIs for web scraping and data processing.
 
 **Topics**：captcha-bypass, captcha-recaptcha, crawler, crawling, crawling-framework, crawling-python, crawling-tool, scraping, scraping-framework, scraping-python, scraping-tool, spider, web-scraping, webscraping
 
-
-
 ---
 
 ### 10. teaxyz/white-paper
@@ -283,8 +262,6 @@ how will the protocol work?
 
 
 **Topics**：white-paper
-
-
 
 ---
 
@@ -312,8 +289,6 @@ Corne 键盘，一种分体式键盘，带有 3x6 列交错键和 3 个拇指键
 
 **Topics**：ergonomic-keyboard, keyboard, mechanical-keyboard, split-keyboard
 
-
-
 ---
 
 ### 12. bitemyapp/learnhaskell
@@ -339,8 +314,6 @@ Learn Haskell
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -368,8 +341,6 @@ DeepSeek LLM：要有答案
 
 **Topics**：-
 
-
-
 ---
 
 ### 14. PostgresApp/PostgresApp
@@ -395,8 +366,6 @@ The easiest way to get started with PostgreSQL on the Mac
 
 
 **Topics**：postgis, postgres
-
-
 
 ---
 
@@ -424,8 +393,6 @@ ArchLinux based WSL Distribution. Supports multiple install.
 
 **Topics**：archlinux, uwp-apps, windows-10, windows-subsystem-linux, windows-terminal, wsl, wsldl
 
-
-
 ---
 
 ### 16. feiskyer/kubernetes-handbook
@@ -451,8 +418,6 @@ Kubernetes 手册（Kubernetes 指南） https://kubernetes.feisky.xyz
 
 
 **Topics**：books, cloud-native, containers, docker, gitbook, handbook, kubernetes, kubernetes-handbook, microservice, service-mesh
-
-
 
 ---
 
@@ -480,8 +445,6 @@ A cross-platform suite of tools for building and deploying software for iOS and 
 
 **Topics**：build-system, ios, linux, macos, makefile, perl, theos, windows
 
-
-
 ---
 
 ### 18. phpbrew/phpbrew
@@ -507,8 +470,6 @@ Brew & manage PHP versions in pure PHP at HOME
 
 
 **Topics**：php-versions, phpbrew
-
-
 
 ---
 
@@ -536,8 +497,6 @@ OpenTelemetry 规范
 
 **Topics**：opentelemetry
 
-
-
 ---
 
 ### 20. Naereen/badges
@@ -564,8 +523,6 @@ OpenTelemetry 规范
 
 **Topics**：awesome, badges, forthebadge, forthebadge-cc, markdown, markdown-cheatsheet, markup, meta-badge, pokemon, python, restructuredtext
 
-
-
 ---
 
 ### 21. joho/7XX-rfc
@@ -591,8 +548,6 @@ An RFC for a new series of HTTP status codes covering developer fouls.
 
 
 **Topics**：rfc, satire
-
-
 
 ---
 

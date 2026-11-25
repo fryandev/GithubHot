@@ -1,7 +1,7 @@
 # 💻 OCaml 热门项目
 
 > 使用 OCaml 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **10** 个项目
 
@@ -33,8 +33,6 @@ A static analyzer for Java, C, C++, and Objective-C
 
 **Topics**：c, code-quality, cpp, java, objective-c, static-analysis, static-code-analysis
 
-
-
 ---
 
 ### 2. semgrep/semgrep
@@ -60,8 +58,6 @@ Lightweight static analysis for many languages. Find bug variants with patterns 
 
 
 **Topics**：c, go, java, javascript, python, r2c, ruby, sast, semgrep, static-analysis, static-code-analysis, typescript
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Simple, fast & type safe code that leverages the JavaScript & OCaml ecosystems
 
 **Topics**：javascript, ocaml, programming-language, reason, reasonml
 
-
-
 ---
 
 ### 4. ocaml/ocaml
@@ -116,8 +110,6 @@ The core OCaml system: compilers, runtime system, base libraries
 
 
 **Topics**：compiler, functional-language, ocaml
-
-
 
 ---
 
@@ -145,8 +137,6 @@ python 的高性能类型检查。
 
 **Topics**：abstract-interpretation, code-quality, control-flow-analysis, ocaml, program-analysis, python, security, static-analysis, taint-analysis, type-check, typechecker
 
-
-
 ---
 
 ### 6. rocq-prover/rocq
@@ -172,8 +162,6 @@ Rocq Prover 是一款交互式定理证明器或证明助手。它提供了一�
 
 
 **Topics**：coq, dependent-types, proof-assistant, theorem-proving
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Google Drive 上的 FUSE 文件系统
 
 **Topics**：filesystem, fuse, google-drive, ocaml
 
-
-
 ---
 
 ### 8. janestreet/magic-trace
@@ -228,8 +214,6 @@ magic-trace 收集并显示进程正在执行的操作的高分辨率跟踪
 
 
 **Topics**：intel, introspection, performance-tools, profile, tracing, visualizer, x86
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Unison 文件同步器
 
 **Topics**：-
 
-
-
 ---
 
 ### 10. batsh-dev-team/Batsh
@@ -284,8 +266,6 @@ A language that compiles to Bash and Windows Batch
 
 
 **Topics**：-
-
-
 
 ---
 

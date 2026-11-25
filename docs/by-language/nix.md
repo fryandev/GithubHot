@@ -1,7 +1,7 @@
 # 💻 Nix 热门项目
 
 > 使用 Nix 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **3** 个项目
 
@@ -33,8 +33,6 @@ Nix 软件包集合和 NixOS
 
 **Topics**：hacktoberfest, linux, nix, nixos, nixpkgs
 
-
-
 ---
 
 ### 2. nix-community/home-manager
@@ -61,8 +59,6 @@ Manage a user environment using Nix  [maintainer=@khaneliman, @rycee]
 
 **Topics**：dotfiles, nix, nix-dotfiles, nixos, nixpkgs
 
-
-
 ---
 
 ### 3. nix-darwin/nix-darwin
@@ -88,8 +84,6 @@ Manage your macOS using Nix
 
 
 **Topics**：darwin, dotfiles, launchd, nix
-
-
 
 ---
 

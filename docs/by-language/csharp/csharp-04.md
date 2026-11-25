@@ -1,7 +1,7 @@
 # 💻 C# 热门项目 - 第 4 页
 
 > 使用 C# 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **367** 个项目
 （第 4/4 页）
@@ -33,8 +33,6 @@ A fast, fun and stimulating object to object Mapper
 
 **Topics**：c-sharp, codegenerator, fast, mapper, mapping
 
-
-
 ---
 
 ### 302. nomi-san/parsec-vdd
@@ -60,8 +58,6 @@ A fast, fun and stimulating object to object Mapper
 
 
 **Topics**：headless-display, idd, iddcx, indirect-display, parsec, parsec-client, parsec-cloud, parsec-vdd, vdd, virtual-display
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Stack Exchange的监控系统
 
 **Topics**：bosun, dotnet, elasticsearch, monitoring, orion, redis, sql
 
-
-
 ---
 
 ### 304. dotnet/docfx
@@ -116,8 +110,6 @@ Static site generator for .NET API documentation.
 
 
 **Topics**：api, csharp, documentation, dotnet, markdown, static-site-generator
-
-
 
 ---
 
@@ -145,8 +137,6 @@ The real PowerToys for Windows 11
 
 **Topics**：powertoys, windows11
 
-
-
 ---
 
 ### 306. Diorser/LiteMonitor
@@ -172,8 +162,6 @@ The real PowerToys for Windows 11
 
 
 **Topics**：cpu-monitor, fps-counter, hardware-monitor, lightweight, memory-cleaner, network-monitor, plugins, system-monitor, taskbar, web-server, windows
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Seatbelt 是一个 C# 项目，从进攻性和防御性安全角度执行许多�
 
 **Topics**：csharp, situational-awareness
 
-
-
 ---
 
 ### 308. dotnetcore/FreeSql
@@ -228,8 +214,6 @@ Seatbelt 是一个 C# 项目，从进攻性和防御性安全角度执行许多�
 
 
 **Topics**：access, clickhouse, codefirst, dameng, duckdb, firebird, gbase, hacktoberfest, highgo, kingbase, mysql, odbc, oracle, orm, postgresql, questdb, shentongdata, sqlite, sqlserver, xugu
-
-
 
 ---
 
@@ -257,8 +241,6 @@ WPF 应用程序的现代样式和控件
 
 **Topics**：csharp, desktop, fluent-design, windows, winui, wpf, xaml
 
-
-
 ---
 
 ### 310. grpc/grpc-dotnet
@@ -284,8 +266,6 @@ gRPC for .NET
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -313,8 +293,6 @@ Walk through an infinite, procedurally generated city
 
 **Topics**：procjam, unity, wavefunctioncollapse
 
-
-
 ---
 
 ### 312. dotnetcore/WTM
@@ -340,8 +318,6 @@ Use WTM to write .netcore app fast !!!
 
 
 **Topics**：aspnetcore, dotnetcore, element-ui, layui, layui-admin, mvc, mvvm, ncc, react, vue, wtm
-
-
 
 ---
 
@@ -369,8 +345,6 @@ ASP.NET Core 诊断包的企业健康检查
 
 **Topics**：-
 
-
-
 ---
 
 ### 314. inkle/ink
@@ -396,8 +370,6 @@ inkle 的开源脚本语言，用于编写交互式叙事。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -425,8 +397,6 @@ The best C# command line parser that brings standardized *nix getopt style, for 
 
 **Topics**：command-line, dotnet, dotnet-core
 
-
-
 ---
 
 ### 316. Stability-AI/StableSwarmUI
@@ -452,8 +422,6 @@ StableSwarmUI，模块化稳定扩散 Web 用户界面，重点是使 powertools
 
 
 **Topics**：ai, image-generation, stable-diffusion, stablediffusion, ui
-
-
 
 ---
 
@@ -481,8 +449,6 @@ Javascript Interpreter for .NET
 
 **Topics**：-
 
-
-
 ---
 
 ### 318. Cysharp/ZLinq
@@ -508,8 +474,6 @@ Zero allocation LINQ with LINQ to Span, LINQ to SIMD, and LINQ to Tree (FileSyst
 
 
 **Topics**：c-sharp, linq, unity
-
-
 
 ---
 
@@ -537,8 +501,6 @@ Unofficial Galaxy Buds Manager for Windows, macOS, Linux, and Android
 
 **Topics**：bluetooth, buds-live, buds-plus, buds-pro, earbuds, firmware, galaxy-buds, manager, reverse-engineering, rfcomm, samsung
 
-
-
 ---
 
 ### 320. mpvnet-player/mpv.net
@@ -564,8 +526,6 @@ Unofficial Galaxy Buds Manager for Windows, macOS, Linux, and Android
 
 
 **Topics**：audio-player, command-line, dotnet, ffmpeg, gui, javascript, libmpv, lua, media-player, mediainfo, mpv, music-player, terminal, video, video-player, windows, winforms, wpf, yt-dlp
-
-
 
 ---
 
@@ -593,8 +553,6 @@ luban是一个强大、优雅、稳定的游戏配置解决方案。luban是一�
 
 **Topics**：cocos2d-x, config, csv, datatable, excel, flatbuffers, game, godot, hybridclr, json, lua, msgpack, protobuf, unity, xls2json, xls2lua, xlsx2json, xlsx2lua, xml, yaml
 
-
-
 ---
 
 ### 322. Mzying2001/CefFlashBrowser
@@ -620,8 +578,6 @@ Flash浏览器 / Flash浏览器
 
 
 **Topics**：browser, cefsharp, csharp, flash, flash-player, swf, wpf
-
-
 
 ---
 
@@ -649,8 +605,6 @@ Microsoft Fluent UI Blazor 组件库。用于 ASP.NET Core Blazor 应用程序
 
 **Topics**：adaptive-ui, blazor, component-architecture, component-library, components, csharp, csharp-library, design-systems, development-tools, fluent, fluentui, front-end-framework, web-components, web-standards, webassembly
 
-
-
 ---
 
 ### 324. t1m0thyj/WinDynamicDesktop
@@ -676,8 +630,6 @@ Port of macOS Mojave Dynamic Desktop feature to Windows
 
 
 **Topics**：desktop, dynamic-desktop, lockscreen, wallpaper, wallpaper-changer, windows, windows-10, windows-11
-
-
 
 ---
 
@@ -705,8 +657,6 @@ TiXL 是一款用于创建实时运动图形的开源软件。
 
 **Topics**：animation, design, directx, directx-11, imgui, motion-design, realtime, realtime-rendering
 
-
-
 ---
 
 ### 326. Tyrrrz/CliWrap
@@ -732,8 +682,6 @@ Library for interacting with command-line interfaces
 
 
 **Topics**：cli, command-line, dotnet, dotnet-core, dotnet-standard, event-stream, pipe-stderr, pipe-stdin, pipe-stdout, piping, process, shell, stderr, stdin, stdout
-
-
 
 ---
 
@@ -761,8 +709,6 @@ Mica ForEveryone 是一款在 Windows 11 上为 Win32 应用程序的标题栏�
 
 **Topics**：acrylic, backdrop, mica, win32, windows, windows-11, xaml-islands
 
-
-
 ---
 
 ### 328. SebLague/Digital-Logic-Sim
@@ -786,8 +732,6 @@ Mica ForEveryone 是一款在 Windows 11 上为 Win32 应用程序的标题栏�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -815,8 +759,6 @@ Microsoft 开放 XML SDK
 
 **Topics**：docx, office, openxml-format, pptx
 
-
-
 ---
 
 ### 330. ivanpaulovich/clean-architecture-manga
@@ -843,8 +785,6 @@ Microsoft 开放 XML SDK
 
 **Topics**：clean-architecture, clean-code, cleanarchitecture, ddd-architecture, design-patterns, docker, domain-driven-design, dotnet-core, dotnet5, entity-framework-core, evolutionary-architecture, hexagonal-architecture, microservice, modular-applications, monorepo, onion-architecture, reactjs, solid-principles, tdd, webapi
 
-
-
 ---
 
 ### 331. Planshit/Tai
@@ -868,9 +808,6 @@ Microsoft 开放 XML SDK
 
 
 **Topics**：csharp, tai, wpf
-
-**中文Topics**：夏普, 这, wpf
-
 
 ---
 
@@ -898,8 +835,6 @@ A collection of some of the neat math and physics tricks that I've collected ove
 
 **Topics**：camera, kalman-filter, math, motion, neat, physics, unity, unity3d, utilities
 
-
-
 ---
 
 ### 333. rayenghanmi/RyTuneX
@@ -925,8 +860,6 @@ RyTuneX 是一款采用 WinUI 3 框架构建的尖端优化器，旨在增强 Wi
 
 
 **Topics**：customization-tool, debloat, disk-cleaner, gaming-optimization, optimization-tool, performance-tool, privacy-enhancer, productivity-tool, ram-cleaner, system-optimizer, system-tweaks, system-utility, windows, windows-optimization, windows-performance, windows10, windows11, winui
-
-
 
 ---
 
@@ -954,8 +887,6 @@ Bootstrap Blazor是一个基于Bootstrap和Blazor的企业级UI组件库。
 
 **Topics**：blazor, bootstrap, net10, net9, ui, wasm, webassembly
 
-
-
 ---
 
 ### 335. modelcontextprotocol/csharp-sdk
@@ -981,8 +912,6 @@ The official C# SDK for Model Context Protocol servers and clients. Maintained i
 
 
 **Topics**：csharp, dotnet, mcp, mcp-client, mcp-server, modelcontextprotocol
-
-
 
 ---
 
@@ -1010,8 +939,6 @@ The official C# SDK for Model Context Protocol servers and clients. Maintained i
 
 **Topics**：22h2, 23h2, debloat, debloater, debloating, gui, insider, insiders, optimization, sophia, sophiapp, tweaker, tweaking, windows, windows-10, windows-debloat, windows11
 
-
-
 ---
 
 ### 337. Code52/carnac
@@ -1037,8 +964,6 @@ A utility to give some insight into how you use your keyboard
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1066,8 +991,6 @@ Allows the Nintendo Switch Pro Controller, Joycons and SNES controller to be use
 
 **Topics**：bluetooth, cemu, cemu-emulator, cemuhook, cemuhook-motion-server, citra, dolphin-emu, driver, gyro, joycon, nintendo-switch, snes-controller, switch, xbox-controller, xinput, yuzu
 
-
-
 ---
 
 ### 339. BililiveRecorder/BililiveRecorder
@@ -1091,9 +1014,6 @@ Allows the Nintendo Switch Pro Controller, Joycons and SNES controller to be use
 
 
 **Topics**：bilibili, bilibili-live, dotnet-core, flv, stream, wpf
-
-**中文Topics**：胆汁, bilibili直播, dotnet核心, 电影, 溪流, 工作组
-
 
 ---
 
@@ -1121,8 +1041,6 @@ Cómo dar en un día tus primeros pasos en cada lenguaje de programación. Intro
 
 **Topics**：csharp, curso, dart, go, java, javascript, kotlin, php, programacion, python, rust, swift, typescript
 
-
-
 ---
 
 ### 341. indiff/qttabbar
@@ -1148,8 +1066,6 @@ QTTabBar是一个小工具，允许您在Windows资源管理器中使用选项�
 
 
 **Topics**：cpp, csharp, explorer, qttabbar, tab, windows, wpf
-
-
 
 ---
 
@@ -1177,8 +1093,6 @@ Use OCR in Windows quickly and easily with Text Grab. With optional background p
 
 **Topics**：dotnet, local-ai, msix, ocr, window-10, windows, windows-11, wpf
 
-
-
 ---
 
 ### 343. atom0s/Steamless
@@ -1204,8 +1118,6 @@ Steamless 是 SteamStub 变体的 DRM 删除程序。  Steamless 的目标是提
 
 
 **Topics**：csharp, drm, steam, steamstub-drm
-
-
 
 ---
 
@@ -1233,8 +1145,6 @@ Extensible tool for weaving .net assemblies
 
 **Topics**：-
 
-
-
 ---
 
 ### 345. microsoft/RulesEngine
@@ -1260,8 +1170,6 @@ A fast and reliable .NET Rules Engine with extensive Dynamic expression support
 
 
 **Topics**：dotnet, engine, expression-evaluator, nuget, rules, rules-engine, workflow
-
-
 
 ---
 
@@ -1289,8 +1197,6 @@ OptiKey - 全电脑控制和用眼睛说话
 
 **Topics**：aac, accessibility, accessible, als, assistive-technology, c-sharp, communication, disabilities, disabilty, eye-tracker, eye-tracking, eyes, eyetracking, mnd, optikey, screen-keyboard
 
-
-
 ---
 
 ### 347. IgorMundstein/WinMemoryCleaner
@@ -1316,8 +1222,6 @@ This free RAM cleaner uses native Windows features to optimize memory areas. It'
 
 
 **Topics**：cleaner, foss, gaming-performance, memory, memory-cache, memory-cleaner, memory-leak, memory-management, memory-manager, memory-monitoring, memory-optimization, memory-optimizer, ram, ram-cleaner, rammap, windows-optimization-tool
-
-
 
 ---
 
@@ -1345,8 +1249,6 @@ Unified Realtime/API framework for .NET platform and Unity.
 
 **Topics**：c-sharp, grpc, rpc, streaming, swagger, unity
 
-
-
 ---
 
 ### 349. GlitchEnzo/NuGetForUnity
@@ -1372,8 +1274,6 @@ Unity 的 NuGet 包管理器
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1401,8 +1301,6 @@ Zero encoding extreme performance binary serializer for C# and Unity.
 
 **Topics**：-
 
-
-
 ---
 
 ### 351. UnityCommunity/UnityLibrary
@@ -1428,8 +1326,6 @@ Zero encoding extreme performance binary serializer for C# and Unity.
 
 
 **Topics**：csharp, csharp-code, csharp-library, csharp-resources, csharp-script, forum, shader, shader-effects, shaders, snippets, unity, unity-3d, unity-communities, unity-library, unity-scripts, unity-tutorial, unity2d, unity3d, unity3d-plugin
-
-
 
 ---
 
@@ -1457,8 +1353,6 @@ Fluent URL builder and testable HTTP client for .NET
 
 **Topics**：c-sharp, dotnet, http, rest-client, url-builder
 
-
-
 ---
 
 ### 353. HMBSbige/NatTypeTester
@@ -1482,9 +1376,6 @@ Fluent URL builder and testable HTTP client for .NET
 
 
 **Topics**：nat, rfc3489, rfc5389, rfc5780, rfc8489, stun
-
-**中文Topics**：纳特, rfc3489, rfc5389, rfc5780, rfc8489, 击晕
-
 
 ---
 
@@ -1512,8 +1403,6 @@ Fluent URL builder and testable HTTP client for .NET
 
 **Topics**：-
 
-
-
 ---
 
 ### 355. microsoft/ApplicationInspector
@@ -1539,8 +1428,6 @@ A source code analyzer built for surfacing features of interest and other charac
 
 
 **Topics**：application-inspector, detection, security-scanner, security-tools, software-characterization, static-analysis
-
-
 
 ---
 
@@ -1568,8 +1455,6 @@ Jellyfin/Emby 的 MetaTube 插件
 
 **Topics**：auto-translation, dotnet, emby, emby-plugin, face-detection, jellyfin, jellyfin-plugin, metatube, synology
 
-
-
 ---
 
 ### 357. emoacht/Monitorian
@@ -1595,8 +1480,6 @@ A Windows desktop tool to adjust the brightness of multiple monitors with ease
 
 
 **Topics**：brightness, ddc-ci, display, luminance, monitor
-
-
 
 ---
 
@@ -1624,8 +1507,6 @@ A Windows desktop tool to adjust the brightness of multiple monitors with ease
 
 **Topics**：2fa, android, authenticator, c-sharp, hotp, material-design, material-you, motp, otp, steam, tfa, totp, two-factor-authentication, wear-os, wearos, xamarin, xamarin-android
 
-
-
 ---
 
 ### 359. testcontainers/testcontainers-dotnet
@@ -1651,8 +1532,6 @@ A library to support tests with throwaway instances of Docker containers for all
 
 
 **Topics**：automation, docker, dotnet, hacktoberfest, testcontainers, testcontainers-dotnet, testing
-
-
 
 ---
 
@@ -1680,8 +1559,6 @@ A bash inspired readline implementation for PowerShell
 
 **Topics**：-
 
-
-
 ---
 
 ### 361. Scighost/Starward
@@ -1707,8 +1584,6 @@ miHoYo 游戏启动器 - 米家游戏启动器
 
 
 **Topics**：genshin, genshin-impact, honkai, honkai-impact, star-rail, starrail, winui
-
-
 
 ---
 
@@ -1736,8 +1611,6 @@ Harden Windows Safely, Securely using Official Supported Microsoft methods and p
 
 **Topics**：1st-party-security, applicationcontrol, audit, bitlocker, compliance, defender, encryption, enterprise-security, firewall-configuration, harden, intune, operation-system-security, proactive, security, security-hardening, tpm2, wdac, windows, windows11, windowsdefender
 
-
-
 ---
 
 ### 363. khellang/Scrutor
@@ -1763,8 +1636,6 @@ Microsoft.Extensions.DependencyInjection 的程序集扫描和装饰扩展
 
 
 **Topics**：asp-net-core, assembly-scanning, convention-registration, conventions, decoration, decoration-extensions, dependency-injection, hacktoberfest, scanning, scrutor
-
-
 
 ---
 
@@ -1792,8 +1663,6 @@ Near-zero config .NET library that makes advanced application features like Task
 
 **Topics**：background-jobs, background-thread, background-worker, dotnet, dotnet-core, dotnetcore, hacktoberfest, mailing, queue, scheduled-jobs
 
-
-
 ---
 
 ### 365. pojala/electrino
@@ -1819,8 +1688,6 @@ Desktop runtime for apps built on web technologies, using the system's own web b
 
 
 **Topics**：desktop, electron, electronjs, javascript, macos, webkit
-
-
 
 ---
 
@@ -1848,8 +1715,6 @@ Open Source Visualized Route Tracing Tool for macOS, Windows, and Linux.
 
 **Topics**：network, network-analysis, traceroute, utility
 
-
-
 ---
 
 ### 367. k1tbyte/Wand-Enhancer
@@ -1875,9 +1740,6 @@ Wand (WeMod) 应用程序的高级用户体验和互操作性扩展
 
 
 **Topics**：csharp, wand, wand-enhancer, wand-pro, wemod, wpf
-
-**中文Topics**：夏普, 魔杖, 魔杖增强器, 魔杖专业版, 韦莫德, 工作组
-
 
 ---
 

@@ -1,7 +1,7 @@
 # 游戏开发 - 第 1 页
 
 > 游戏开发 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **216** 个项目
 （第 1/3 页）
@@ -33,9 +33,6 @@
 
 **Topics**：cli, cli-app, oh-my-zsh, oh-my-zsh-plugin, oh-my-zsh-theme, ohmyzsh, plugin-framework, plugins, productivity, shell, terminal, theme, themes, zsh, zsh-configuration
 
-**中文Topics**：cli, cli应用, oh-my-zsh, oh-my-zsh插件, oh-my-zsh主题, ohmyzsh, 插件框架, 插件, 生产力,  shell, 终端, 主题, 主题, zsh, zsh配置
-
-
 ---
 
 ### 2. f/prompts.chat
@@ -61,9 +58,6 @@ f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co
 
 
 **Topics**：ai, artificial-intelligence, awesome-list, chatgpt, chatgpt-prompts, claude, gemini, gpt, gpt-4, llm, machine-learning, nextjs, open-source, openai, prompt-engineering, prompts, prompts-chat, typescript
-
-**中文Topics**：ai, 人工智能, 精选列表, chatgpt, chatgpt提示词, claude, gemini, gpt, gpt-4, llm, 机器学习, nextjs, 开源, openai, 提示工程, 提示词, prompts-chat, typescript
-
 
 ---
 
@@ -91,9 +85,6 @@ Godot 引擎——多平台 2D 和 3D 游戏引擎。
 
 **Topics**：game-development, game-engine, gamedev, godot, godotengine, multi-platform, open-source
 
-**中文Topics**：游戏开发, 游戏引擎, 游戏开发, godot, godotengine, 多平台, 开源
-
-
 ---
 
 ### 4. msitarzewski/agency-agents
@@ -119,8 +110,6 @@ A complete AI agency at your fingertips - From frontend wizards to Reddit commun
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -148,9 +137,6 @@ Papers from the computer science community to read and discuss.
 
 **Topics**：awesome, computer-science, meetup, papers, programming, read-papers, theory
 
-**中文Topics**：精选, 计算机科学, 聚会, 论文, 编程, 读论文, 理论
-
-
 ---
 
 ### 6. mastodon/mastodon
@@ -176,9 +162,6 @@ Your self-hosted, globally interconnected microblogging community
 
 
 **Topics**：activity-stream, activitypub, docker, fediverse, mastodon, microblog, social-network, social-web, webfinger
-
-**中文Topics**：activity-stream, activitypub, docker, 联邦宇宙, mastodon, 微博客, 社交网络, 社交web, webfinger
-
 
 ---
 
@@ -206,9 +189,6 @@ A platform for community discussion. Free, open, simple.
 
 **Topics**：discourse, ember, forum, javascript, postgresql, rails, ruby
 
-**中文Topics**：discourse, ember, 论坛, javascript, postgresql, rails, ruby
-
-
 ---
 
 ### 8. bevyengine/bevy
@@ -234,9 +214,6 @@ A refreshingly simple data-driven game engine built in Rust
 
 
 **Topics**：bevy, game-development, game-engine, gamedev, open-source, rust
-
-**中文Topics**：bevy, 游戏开发, 游戏引擎, 游戏开发, 开源, rust
-
 
 ---
 
@@ -264,9 +241,6 @@ Phaser是一款有趣、免费且快速的2D游戏框架，用于为桌面和移
 
 **Topics**：canvas, discord-activities, facebook-instant-games, game-development, game-frameworks, gamedev, html5-game-development, javascript, phaser, phaser-development, phaserjs, webgl, youtube-playables
 
-**中文Topics**：canvas, discord活动, facebook即时游戏, 游戏开发, 游戏框架, 游戏开发, html5游戏开发, javascript, phaser, phaser开发, phaserjs, webgl, youtube-playables
-
-
 ---
 
 ### 10. sickn33/antigravity-awesome-skills
@@ -292,9 +266,6 @@ Installable GitHub library of 1,500+ agentic skills for Claude Code, Cursor, Cod
 
 
 **Topics**：agent-skills, agentic-skills, ai-agent-skills, ai-agents, ai-coding, ai-workflows, antigravity, antigravity-skills, claude-code, claude-code-skills, codex-cli, codex-skills, cursor, cursor-skills, developer-tools, gemini-cli, gemini-skills, kiro, mcp, skill-library
-
-**中文Topics**：agent技能, agentic技能, ai-agent技能, ai-agents, ai编程, ai工作流, antigravity, antigravity技能, claude-code, claude-code技能, codex-cli, codex技能, cursor, cursor技能, 开发者工具, gemini-cli, gemini技能, kiro, mcp, 技能库
-
 
 ---
 
@@ -322,9 +293,6 @@ remoteintech.company的数据来源——一个社区维护的远程友好型科
 
 **Topics**：distributed-companies, hacktoberfest, jobs-search, jobsearch, jobseeker, remote, remote-companies, remote-job, remote-work
 
-**中文Topics**：分布式公司, hacktoberfest, 求职, 求职, 求职者, 远程, 远程公司, 远程工作, 远程办公
-
-
 ---
 
 ### 12. paperless-ngx/paperless-ngx
@@ -350,9 +318,6 @@ A community-supported supercharged document management system: scan, index and a
 
 
 **Topics**：angular, archiving, django, dms, document-management, document-management-system, hacktoberfest, machine-learning, ocr, optical-character-recognition, pdf
-
-**中文Topics**：angular, 归档, django, dms, 文档管理, 文档管理系统, hacktoberfest, 机器学习, ocr, 光学字符识别, pdf
-
 
 ---
 
@@ -380,9 +345,6 @@ A community-maintained Python framework for creating mathematical animations.
 
 **Topics**：animations, hacktoberfest, manim, math, python
 
-**中文Topics**：动画, hacktoberfest, manim, 数学, python
-
-
 ---
 
 ### 14. github/awesome-copilot
@@ -408,9 +370,6 @@ Community-contributed instructions, agents, skills, and configurations to help y
 
 
 **Topics**：agent-skills, agents, ai, awesome, custom-agents, github-copilot, hacktoberfest, prompt-engineering
-
-**中文Topics**：agent-skills, agents, ai, awesome, custom-agents, github-copilot, hacktoberfest, 提示工程
-
 
 ---
 
@@ -438,9 +397,6 @@ This repository started out as a learning in public project for myself and has n
 
 **Topics**：ansible, backup, containers, devops, iac, kubernetes, networking, terraform
 
-**中文Topics**：安西布尔, backup, containers, devops, 爱克, kubernetes, 联网, 地形
-
-
 ---
 
 ### 16. stackblitz/bolt.new
@@ -466,8 +422,6 @@ Prompt, run, edit, and deploy full-stack web applications. -- bolt.new -- Help C
 
 
 **Topics**：ai-playground, anthropic, chatbot, webcontainers-api
-
-
 
 ---
 
@@ -495,8 +449,6 @@ Prompt, run, edit, and deploy full-stack web applications. -- bolt.new -- Help C
 
 **Topics**：best-practices, documentation, hacktoberfest, open-source, oss, tutorial
 
-
-
 ---
 
 ### 18. hesamsheikh/awesome-openclaw-usecases
@@ -522,8 +474,6 @@ OpenClaw 用例的社区集合，让生活变得更轻松。
 
 
 **Topics**：awesome-list, clawdbot, moltbot, openclaw, openclaw-plugin, openclaw-setup, openclaw-skills, usecase
-
-
 
 ---
 
@@ -551,8 +501,6 @@ Desktop/Android/HTML5/iOS Java game development framework
 
 **Topics**：2d, 3d, android, cross-platform, framework, game, game-development, game-engine, gamedev, html5, ios, java, libgdx, linux, macosx, windows
 
-
-
 ---
 
 ### 20. HumanSignal/labelImg
@@ -578,8 +526,6 @@ LabelImg 现在是 Label Studio 社区的一部分。 Tzutalin 创建的流行�
 
 
 **Topics**：annotations, deep-learning, detection, image-classification, imagenet, python2, python3, recognition, tools
-
-
 
 ---
 
@@ -607,8 +553,6 @@ Nuclei 是一款快速、可定制的漏洞扫描器，由全球安全社区提�
 
 **Topics**：attack-surface, cve-scanner, dast, hacktoberfest, nuclei-engine, security, security-scanner, subdomain-takeover, vulnerability-assessment, vulnerability-detection, vulnerability-scanner
 
-
-
 ---
 
 ### 22. OI-wiki/OI-wiki
@@ -634,9 +578,6 @@ Nuclei 是一款快速、可定制的漏洞扫描器，由全球安全社区提�
 
 
 **Topics**：acm-icpc, acm-icpc-handbook, algorithms, competitive-programming, data-structures, hacktoberfest, icpc, icpc-handbook, icpc-training, oi, oi-handbook, oi-training
-
-**中文Topics**：["acm-icpc", "acm-icpc-handbook", "algorithms", "competitive-programming", "data-structures", "hacktoberfest", "icpc", "icpc-handbook", "icpc-training", "oi", "oi-handbook", "oi-training"]
-
 
 ---
 
@@ -664,8 +605,6 @@ Proxmox VE Helper-Scripts（社区版）
 
 **Topics**：alpine, authentification, container, debian, docker, home-assistant, home-automation, homelab, homelab-setup, lxc, network, proxmox, proxmox-ve, scripts, security, self-hosted, self-hosting, smarthome, ubuntu, vm
 
-
-
 ---
 
 ### 24. syl20bnr/spacemacs
@@ -691,8 +630,6 @@ A community-driven Emacs distribution - The best editor is neither Emacs nor Vim
 
 
 **Topics**：community-driven, configuration, emacs, spacemacs, vim
-
-
 
 ---
 
@@ -720,8 +657,6 @@ KeePassXC 是 Windows 应用程序“KeePass Password Safe”的跨平台社区�
 
 **Topics**：cross-platform, hacktoberfest, keepass, keepassxc, linux, macos, password, password-manager, privacy, security, windows, yubikey
 
-
-
 ---
 
 ### 26. forem/forem
@@ -747,8 +682,6 @@ For empowering community 🌱
 
 
 **Topics**：community, discussion, feedback, hacktoberfest, open-source, rails, ruby
-
-
 
 ---
 
@@ -776,8 +709,6 @@ IntelliJ IDEA 和 IntelliJ 平台
 
 **Topics**：code-editor, ide, intellij, intellij-community, intellij-platform
 
-
-
 ---
 
 ### 28. VoltAgent/awesome-agent-skills
@@ -799,12 +730,10 @@ IntelliJ IDEA 和 IntelliJ 平台
 A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.
 
 **中文简介**：
-来自官方开发团队和社区的 1000 多种代理技能精选集合，与 Claude Code、Codex、Gemini CLI、Cursor 等兼容。
+来自官方开发团队和社区的 1000 多种agent skill精选集合，与 Claude Code、Codex、Gemini CLI、Cursor 等兼容。
 
 
 **Topics**：agent-skills, ai-agents, antigravity-skills, awesome, awesome-list, awesome-lists, claude-code, claude-code-skills, claude-skills, codex-skills, cursor-skills, gemini-skills, opencode-skills, skills
-
-
 
 ---
 
@@ -832,8 +761,6 @@ JARVIS，一个将LLM与机器学习社区联系起来的系统。论文：https
 
 **Topics**：deep-learning, platform, pytorch
 
-
-
 ---
 
 ### 30. GraphiteEditor/Graphite
@@ -859,9 +786,6 @@ Community-built comprehensive 2D content creation appplication for graphic desig
 
 
 **Topics**：2d-graphics, animation, art, creative-coding, design, graphic-design, graphics, graphics-editor, image-manipulation, image-processing, motion-design, motion-graphics, node-graph, photo-editor, procedural, procedural-drawing, procedural-generation, svg-editor, vector-graphics
-
-**中文Topics**：["2d-graphics", "animation", "art", "creative-coding", "design", "graphic-design", "graphics", "graphics-editor", "image-manipulation", "image-processing", "motion-design", "motion-graphics", "node-graph", "photo-editor", "procedural", "procedural-drawing", "procedural-generation", "svg-editor", "vector-graphics"]
-
 
 ---
 
@@ -889,8 +813,6 @@ Obsidian 的社区插件列表、主题列表和版本。
 
 **Topics**：obsidian, obsidian-md
 
-
-
 ---
 
 ### 32. PicoTrex/Awesome-Nano-Banana-images
@@ -916,8 +838,6 @@ A curated collection of fun and creative examples generated with Nano Banana & N
 
 
 **Topics**：awesome, gemini-2-5-flash-image, nano-banana
-
-
 
 ---
 
@@ -945,8 +865,6 @@ A curated collection of fun and creative examples generated with Nano Banana & N
 
 **Topics**：2d-game, 2d-game-engine, 3d, 3d-game, 3d-game-engine, game, game-development, game-engine, gamedev, gamemaker, gdevelop, hacktoberfest, html5, html5-game-engine, javascript, multiplayer, no-code, open-source, vibe-coding
 
-
-
 ---
 
 ### 34. Unity-Technologies/ml-agents
@@ -972,8 +890,6 @@ Unity 机器学习代理工具包 (ML-Agents) 是一个开源项目，它使游�
 
 
 **Topics**：deep-learning, deep-reinforcement-learning, machine-learning, neural-networks, reinforcement-learning, unity, unity3d
-
-
 
 ---
 
@@ -1001,8 +917,6 @@ Beautiful & consistent icon toolkit made by the community. Open-source project a
 
 **Topics**：feather-icons, figma, icons, react, svg, svg-icons, svgs, ui-components, ui-design, vue
 
-
-
 ---
 
 ### 36. microsoft/AirSim
@@ -1028,8 +942,6 @@ Open source simulator for autonomous vehicles built on Unreal Engine / Unity, fr
 
 
 **Topics**：ai, airsim, artificial-intelligence, autonomous-quadcoptor, autonomous-vehicles, computer-vision, control-systems, cross-platform, deep-reinforcement-learning, deeplearning, drones, pixhawk, platform-independent, research, self-driving-car, simulator, unreal-engine
-
-
 
 ---
 
@@ -1057,8 +969,6 @@ Community guide to securing and improving privacy on macOS.
 
 **Topics**：apple, disk-encryption, dnscrypt-proxy, macbook-configuration, macbook-security, macos, macos-security, macos-setup, osx, privacy, security
 
-
-
 ---
 
 ### 38. eooce/nodejs-argo
@@ -1082,9 +992,6 @@ nodejs-argo是一个强大的Argo隧道部署工具，专为PaaS平台和游戏�
 
 
 **Topics**：argo, cfip, trojan-ws-tls, tunnel, vless-ws-tls, vmess-ws-tls, xray
-
-**中文Topics**：阿尔戈, cfip, ws-tls木马, 隧道, vless-ws-tls, vmess-ws-tls, xray
-
 
 ---
 
@@ -1112,8 +1019,6 @@ GitHub 上社区策划的主题和集合页面
 
 **Topics**：collections, community-driven, explore, github, topics
 
-
-
 ---
 
 ### 40. Dujltqzv/Some-Many-Books
@@ -1137,8 +1042,6 @@ GitHub 上社区策划的主题和集合页面
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1166,8 +1069,6 @@ Ansible 剧本的一些入门示例，用于展示功能以及它们如何协同
 
 **Topics**：-
 
-
-
 ---
 
 ### 42. LunarVim/LunarVim
@@ -1193,8 +1094,6 @@ Ansible 剧本的一些入门示例，用于展示功能以及它们如何协同
 
 
 **Topics**：formatters, hacktoberfest, ide, linters, lua, lunarvim, neovim, neovim-config, neovim-configuration, neovim-lua, neovim-setup, nvim, snippets, vim, vimrc, vscode
-
-
 
 ---
 
@@ -1222,8 +1121,6 @@ A community-driven Ruby coding style guide
 
 **Topics**：rubocop, ruby, style-guide
 
-
-
 ---
 
 ### 44. youhunwl/TVAPP
@@ -1249,9 +1146,6 @@ A community-driven Ruby coding style guide
 
 
 **Topics**：android, android-tv, apk, app, tv, tv-box
-
-**中文Topics**：安卓, 安卓电视, 应用程序, 应用程序, 电视, 电视盒
-
 
 ---
 
@@ -1279,8 +1173,6 @@ Open Source real-time strategy game engine for early Westwood games such as Comm
 
 **Topics**：command-and-conquer, cross-platform, csharp, dotnet, dune-2000, engine, game, game-engine, hacktoberfest, openra, real-time-strategy, red-alert, rts, strategy-game-engine, tiberian-dawn
 
-
-
 ---
 
 ### 46. pyscript/pyscript
@@ -1306,8 +1198,6 @@ An open source platform for Python in the browser. https://pyscript.net Docs: ht
 
 
 **Topics**：html, javascript, python, wasm
-
-
 
 ---
 
@@ -1335,8 +1225,6 @@ Microsoft 社区 Windows 包管理器清单存储库
 
 **Topics**：hacktoberfest
 
-
-
 ---
 
 ### 48. raspberrypi/linux
@@ -1362,8 +1250,6 @@ Raspberry Pi 提供的内核构建的内核源代码树。与 Linux 内核无关
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1391,8 +1277,6 @@ Kubernetes 社区内容
 
 **Topics**：kubernetes
 
-
-
 ---
 
 ### 50. cloudwu/skynet
@@ -1418,8 +1302,6 @@ A lightweight online game framework
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1447,8 +1329,6 @@ React 社区的一个框架✨
 
 **Topics**：react, react-framework, umi, umijs
 
-
-
 ---
 
 ### 52. uvdesk/community-skeleton
@@ -1474,8 +1354,6 @@ UVdesk 开源社区帮助台是一款专为所有人设计的综合票务支持�
 
 
 **Topics**：agent-privilege, backbonejs, customer-support, docker-runtime, ecommerce-apps, ecommerce-apps-integration, freshdesk-alternative, knowledgebase, mailboxes, opensource, osticket-alternative, support-tickets, symfony4, ticketing-system, uvdesk, uvdesk-community, workflows, zendesk-alternative
-
-
 
 ---
 
@@ -1503,8 +1381,6 @@ Python 的复古游戏引擎
 
 **Topics**：game, game-development, game-engine, gamedev, graphics, html, opengl, pico-8, pixel-art, python, pyxel, retro-game, rust, tic-80, wasm, webgl
 
-
-
 ---
 
 ### 54. dotnet-architecture/eShopOnWeb
@@ -1530,8 +1406,6 @@ Sample ASP.NET Core 8.0 reference application, now community supported: https://
 
 
 **Topics**：architecture, asp-net-core, asp-net-core-mvc, clean-architecture, clean-code, ddd, ddd-architecture, ddd-patterns, ddd-sample, design-patterns, dotnetcore, ebook, efcore, microsoft, monolith, rest-api, software-architecture
-
-
 
 ---
 
@@ -1559,8 +1433,6 @@ Sample ASP.NET Core 8.0 reference application, now community supported: https://
 
 **Topics**：art, awesome, awesome-list, board-games, curated, design, frameworks, game-design, game-development, game-engine, game-jam, game-programming, gamedev, games, hacktoberfest, list
 
-
-
 ---
 
 ### 56. Bash-it/bash-it
@@ -1586,8 +1458,6 @@ A community Bash framework.
 
 
 **Topics**：bash, bash-alias, bash-completion, bash-configuration, bash-hacks, bash-prompt, productivity, shell, terminal, themes
-
-
 
 ---
 
@@ -1615,8 +1485,6 @@ This repo is the official home of .NET on GitHub. It's a great starting point to
 
 **Topics**：-
 
-
-
 ---
 
 ### 58. playframework/playframework
@@ -1642,8 +1510,6 @@ The Community Maintained High Velocity Web Framework For Java and Scala.
 
 
 **Topics**：framework, hacktoberfest, java, jvm, play, playframework, reactive, restful, scala, web-framework, webapps
-
-
 
 ---
 
@@ -1671,8 +1537,6 @@ A Q&A platform software for teams at any scales. Whether it's a community forum,
 
 **Topics**：community, forum, go, golang, hacktoberfest, q-and-a, question, react, typescript
 
-
-
 ---
 
 ### 60. projectdiscovery/nuclei-templates
@@ -1698,8 +1562,6 @@ Community curated list of templates for the nuclei engine to find security vulne
 
 
 **Topics**：bugbounty, exploit-development, exploits, fingerprint, hacktoberfest, nuclei, nuclei-checks, nuclei-templates, security, vulnerability-detection
-
-
 
 ---
 
@@ -1727,8 +1589,6 @@ Ruby 静态代码分析器和格式化程序，基于社区 Ruby 风格指南。
 
 **Topics**：code-formatter, hacktoberfest, linter, rubocop, ruby, static-code-analysis
 
-
-
 ---
 
 ### 62. public-api-lists/public-api-lists
@@ -1754,8 +1614,6 @@ A curated list of free public APIs across 48 categories — searchable, communit
 
 
 **Topics**：api, api-list, apis, awesome, awesome-list, beginner-friendly, collection, curated-list, developer-resources, developer-tools, free-api, hacktoberfest, json-api, list, open-data, open-source, public-api, public-apis, resource, rest-api
-
-
 
 ---
 
@@ -1783,8 +1641,6 @@ A curated list of free public APIs across 48 categories — searchable, communit
 
 **Topics**：android, app, cpp, cyclists, hacktoberfest, hikers, ios, java, maps, mobile, mobile-app, navigation, objective-c, offline, offline-maps, openstreetmap, privacy, routing, tourists, travelers
 
-
-
 ---
 
 ### 64. Unity-Technologies/UnityCsReference
@@ -1810,8 +1666,6 @@ Unity C# 参考源代码。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1839,8 +1693,6 @@ Unity C# 参考源代码。
 
 **Topics**：alfred, application-launcher, desktop, finder, flow-launcher, hacktoberfest, keyboard-launcher, launcher, launchy, listary, plugins, portable, productivity, productivity-tools, raycast, search, spotlight, windows, wox
 
-
-
 ---
 
 ### 66. lynx-family/lynx
@@ -1867,8 +1719,6 @@ Empower the Web community and invite more to build across platforms.
 
 **Topics**：cross-platform, lynx, lynxjs
 
-
-
 ---
 
 ### 67. JeffreySu/WeiXinMPSDK
@@ -1892,9 +1742,6 @@ Empower the Web community and invite more to build across platforms.
 
 
 **Topics**：c-sharp, cache, distributed-cache, dotnetcore, jssdk, memcached, net-core, net10, net8, netcore, nuget, officialaccounts, redis, sdk, senparc, tenpay, wechat, wechat-sdk, weixin, weixin-sdk
-
-**中文Topics**：升c, cache, 分布式缓存, dotnetcore, jssdk, 内存缓存, 网络核心, 网10, 网8, 网络核心, 努盖特, 官方账号, redis, sdk, 联合国公园研究中心, 财付通, 微信, 微信sdk, 微信, weixin-sdk
-
 
 ---
 
@@ -1922,8 +1769,6 @@ A dead simple 2D game engine for Go
 
 **Topics**：ebiten, ebitengine, game, game-2d, game-development, game-engine, game-engine-2d, game-library, gamedev, go, golang, golang-library
 
-
-
 ---
 
 ### 69. philipwalton/flexbugs
@@ -1949,8 +1794,6 @@ A community-curated list of flexbox issues and cross-browser workarounds for the
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1978,8 +1821,6 @@ Unity3D 客户端和 C# 服务器框架
 
 **Topics**：actor, c-sharp, dotnet, game, game-engine, meta, metaverse, mmo, mmorpg, server, unity, unity3d, web3
 
-
-
 ---
 
 ### 71. drduh/YubiKey-Guide
@@ -2005,8 +1846,6 @@ Community guide to using YubiKey for GnuPG and SSH - protect secrets with hardwa
 
 
 **Topics**：gnupg, gpg, gpg-agent, gpg-configuration, hardening, pgp, remote-access, rsa-cryptography, security, smartcard, ssh, yubikey
-
-
 
 ---
 
@@ -2034,8 +1873,6 @@ openFrameworks 是一个社区开发的跨平台工具包，用于 C++ 创意编
 
 **Topics**：android, audio, computer-vision, creative-coding, emscripten, graphics, ios, linux, opencv, openframeworks, opengl, osx, raspberry-pi, video, windows
 
-
-
 ---
 
 ### 73. PKU-YuanGroup/Open-Sora-Plan
@@ -2061,8 +1898,6 @@ This project aim to reproduce Sora (Open AI T2V model), we wish the open source 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2090,8 +1925,6 @@ Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codes
 
 **Topics**：feedback, github, github-actions, github-codespaces, github-discussions, github-enterprise, github-issues, github-mobile, github-packages, github-releases, github-sponsors
 
-
-
 ---
 
 ### 75. Tencent/xLua
@@ -2117,8 +1950,6 @@ xLua是C#（Unity、.Net、Mono）的lua编程解决方案，支持android、ios
 
 
 **Topics**：csharp, lua, unity, unity3d, xlua
-
-
 
 ---
 
@@ -2146,8 +1977,6 @@ Prometheus 社区 Helm 图表
 
 **Topics**：charts, helm, helm-charts, kubernetes, prometheus
 
-
-
 ---
 
 ### 77. ValueCell-ai/valuecell
@@ -2173,8 +2002,6 @@ ValueCell 是一个社区驱动的多代理金融应用平台。
 
 
 **Topics**：agentic-ai, agents, ai, assitant, crypto, equity, finance, investment, mcp, python, react, stock-market
-
-
 
 ---
 
@@ -2202,8 +2029,6 @@ Ethereum.org 是以太坊社区的主要在线资源。
 
 **Topics**：blockchain, chakra-ui, ethereum, nextjs, react, typescript, web3
 
-
-
 ---
 
 ### 79. PlayCover/PlayCover
@@ -2229,8 +2054,6 @@ PlayCover 的社区分叉
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2258,9 +2081,6 @@ Cocos 使用 Cocos Creator（一个免费、开源、跨平台的游戏引擎）
 
 **Topics**：3d, cocos, cocoscreator, engine, game-development, game-engine, gamedev, metal, mit-license, open-source, vulkan, webgl, webgl2, webgpu
 
-**中文Topics**：3d, 科科斯, 共同创造者, 引擎, 游戏开发, 游戏引擎, 游戏开发者, 金属, 我的执照, open-source, vulkan, webgl, 网页GL2, webgpu
-
-
 ---
 
 ### 81. QianMo/Game-Programmer-Study-Notes
@@ -2284,9 +2104,6 @@ Cocos 使用 Cocos Creator（一个免费、开源、跨平台的游戏引擎）
 
 
 **Topics**：blog, book, books, cg, ebook, ebooks, game-developing-notes, game-development, game-programmer, game-programming, gpu-programming, graphics, notes, real-time-rendering, realtime-rendering, rendering, shader, study-notes
-
-**中文Topics**：博客, 书, 图书, cg, 电子书, 电子书, 游戏开发笔记, 游戏开发, 游戏程序员, game-programming, GPU编程, 图形, 笔记, 实时渲染, 实时渲染, 渲染, 着色器, 学习笔记
-
 
 ---
 
@@ -2314,8 +2131,6 @@ Cocos 使用 Cocos Creator（一个免费、开源、跨平台的游戏引擎）
 
 **Topics**：android, bootstrap, donations, google-material, icons, material-design, svg, webfonts
 
-
-
 ---
 
 ### 83. Cysharp/UniTask
@@ -2341,8 +2156,6 @@ Provides an efficient allocation free async/await integration for Unity.
 
 
 **Topics**：coroutine, csharp, task, thread, unity
-
-
 
 ---
 
@@ -2370,8 +2183,6 @@ The largest Open-Source UI Library! Community-made and free to use. Made with ei
 
 **Topics**：community, css, tailwind, ui
 
-
-
 ---
 
 ### 85. flame-engine/flame
@@ -2397,8 +2208,6 @@ A Flutter based game engine.
 
 
 **Topics**：dart, flame, flutter, game, game-development, game-engine, gamedev, hacktoberfest
-
-
 
 ---
 
@@ -2426,8 +2235,6 @@ Unity MCP 充当 AI 助手和 Unity 编辑器之间的桥梁。为您提供 LLM 
 
 **Topics**：ai, ai-integration, anthropic, claude, copilot, cursor, game-development, gamedev, gemini, llm, mcp, model-context-protocol, openai, unity, unity3d, videogames
 
-
-
 ---
 
 ### 87. XINCGer/Unity3DTraining
@@ -2451,9 +2258,6 @@ Unity MCP 充当 AI 助手和 Unity 编辑器之间的桥梁。为您提供 LLM 
 
 
 **Topics**：unity3d
-
-**中文Topics**：统一三维
-
 
 ---
 
@@ -2481,8 +2285,6 @@ Dedicated to JavaScript and its awesome community since 2015
 
 **Topics**：community, custom-domains, dns, domain, free, github-pages, javascript, subdomain
 
-
-
 ---
 
 ### 89. Perfare/Il2CppDumper
@@ -2508,8 +2310,6 @@ Unity il2cpp逆向工程师
 
 
 **Topics**：il2cpp, reverse-engineering, unity, unity3d
-
-
 
 ---
 
@@ -2537,8 +2337,6 @@ JinYongLegend-like RPG Game Framework with full Modding support and 10+ hours pl
 
 **Topics**：game-development, jinyong, unity
 
-
-
 ---
 
 ### 91. lauris/awesome-scala
@@ -2564,8 +2362,6 @@ A community driven list of useful Scala libraries, frameworks and software.
 
 
 **Topics**：awesome, awesome-list, scala, scala-library, scalajs
-
-
 
 ---
 
@@ -2593,8 +2389,6 @@ Community managed domain list. Generate geosite.dat for V2Ray.
 
 **Topics**：geosite, v2ray
 
-
-
 ---
 
 ### 93. MariaDB/server
@@ -2620,8 +2414,6 @@ MariaDB 服务器是社区开发的 MySQL 服务器分支。 MariaDB 由原始 M
 
 
 **Topics**：amazon-web-services, database, fulltext-search, galera, geographical-information-system, innodb, json, mariadb, mysql, nearest-neighbor-search, rdbms, relational-databases, sql, storage-engine, vector-database
-
-
 
 ---
 
@@ -2649,9 +2441,6 @@ Community interface for generative AI
 
 **Topics**：frontend, ml, stability-ai, stable-diffusion
 
-**中文Topics**：前端, ml, 稳定性-ai, 稳定扩散
-
-
 ---
 
 ### 95. sebastianstarke/AI4Animation
@@ -2677,8 +2466,6 @@ Bringing Characters to Life with Computer Brains in Unity
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2706,8 +2493,6 @@ A very simple toon lit shader example, for you to learn writing custom lit shade
 
 **Topics**：character, hlsl, lit, outline, shader, toon, unity, urp
 
-
-
 ---
 
 ### 97. emacs-tw/awesome-emacs
@@ -2733,8 +2518,6 @@ A community driven list of useful Emacs packages, libraries and other items.
 
 
 **Topics**：awesome-list, emacs
-
-
 
 ---
 
@@ -2762,8 +2545,6 @@ A community driven list of useful Emacs packages, libraries and other items.
 
 **Topics**：3d, 3d-engine, engine, game-development, game-engine, gamedev, gui, rendering, rust, rust-lang
 
-
-
 ---
 
 ### 99. rocky-linux/rocky
@@ -2790,8 +2571,6 @@ Rocky Linux 是一个社区企业操作系统，旨在与企业 Linux 100% 兼�
 
 **Topics**：enterprise-linux, rocky
 
-
-
 ---
 
 ### 100. kata-containers/kata-containers
@@ -2817,8 +2596,6 @@ Kata Containers 是一个开源项目和社区，致力于构建轻量级虚拟�
 
 
 **Topics**：acrn, containers, cri, cri-o, docker, firecracker, k8s, kubernetes, kvm, oci, qemu, security, virtual-machine, virtualization
-
-
 
 ---
 

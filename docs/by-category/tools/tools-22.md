@@ -1,7 +1,7 @@
 # 工具 - 第 22 页
 
 > 工具 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2143** 个项目
 （第 22/22 页）
@@ -33,8 +33,6 @@ freedesktop.org 垃圾箱的命令行界面。
 
 **Topics**：linux, python, trashcan
 
-
-
 ---
 
 ### 2102. khellang/Scrutor
@@ -60,8 +58,6 @@ Microsoft.Extensions.DependencyInjection 的程序集扫描和装饰扩展
 
 
 **Topics**：asp-net-core, assembly-scanning, convention-registration, conventions, decoration, decoration-extensions, dependency-injection, hacktoberfest, scanning, scrutor
-
-
 
 ---
 
@@ -89,8 +85,6 @@ macOS command line utility to configure multi-display resolutions and arrangemen
 
 **Topics**：-
 
-
-
 ---
 
 ### 2104. codegangsta/gin
@@ -116,8 +110,6 @@ Go Web 服务器的实时重新加载实用程序
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Go Web 服务器的实时重新加载实用程序
 
 **Topics**：certificate, cryptography, encryption, jose, jwe, jws, jwt, mfa, oath, oauth, security, security-tools, ssh, sso, tls, totp, x509
 
-
-
 ---
 
 ### 2106. onejs/one
@@ -172,8 +162,6 @@ Go Web 服务器的实时重新加载实用程序
 
 
 **Topics**：local-first, react, react-native, vite
-
-
 
 ---
 
@@ -201,8 +189,6 @@ A full-featured utility for managing Windows Subsystem for Linux (WSL)
 
 **Topics**：bash, bash-on-windows, installer, utility, windows-subsystem-linux, wsl
 
-
-
 ---
 
 ### 2108. imazen/imageflow
@@ -228,8 +214,6 @@ Web 服务器的高性能图像处理。包括 imageflow_server、imageflow_tool
 
 
 **Topics**：image-compression, image-manipulation, image-server, imagemagick, lib, tool
-
-
 
 ---
 
@@ -257,8 +241,6 @@ A real browser preview inside your editor that you can debug.
 
 **Topics**：-
 
-
-
 ---
 
 ### 2110. vslavik/diff-pdf
@@ -284,8 +266,6 @@ A simple tool for visually comparing two PDF files
 
 
 **Topics**：pdf
-
-
 
 ---
 
@@ -313,8 +293,6 @@ Bash 行编辑器——用纯 Bash 编写的行编辑器，具有用于 Bash 交
 
 **Topics**：auto-complete, bash, bash-configuration, blesh, line-editor, syntax-highlighting, vim-mode
 
-
-
 ---
 
 ### 2112. jeffreytse/zsh-vi-mode
@@ -340,8 +318,6 @@ Bash 行编辑器——用纯 Bash 编写的行编辑器，具有用于 Bash 交
 
 
 **Topics**：antigen, awesome, clipboard, command-line-tool, keybinding, like, oh-my-zsh, productivity, shell, shell-scripts, surround, terminal, vi-keybinds, vim, zgen, zinit, zplug, zsh, zsh-plugin, zsh-plugins
-
-
 
 ---
 
@@ -369,8 +345,6 @@ HTTP 客户端。精神接班人的要求。
 
 **Topics**：-
 
-
-
 ---
 
 ### 2114. obgnail/typora_plugin
@@ -396,8 +370,6 @@ Typora 插件。功能增强工具| Typora 插件，功能增强工具
 
 
 **Topics**：electron, hijacking, markdown, nodejs, plugin, scripts, typora, typora-extension, typora-plugin
-
-
 
 ---
 
@@ -425,8 +397,6 @@ A terminal-based presentation tool with colors and effects.
 
 **Topics**：-
 
-
-
 ---
 
 ### 2116. Archeb/opentrace
@@ -452,8 +422,6 @@ Open Source Visualized Route Tracing Tool for macOS, Windows, and Linux.
 
 
 **Topics**：network, network-analysis, traceroute, utility
-
-
 
 ---
 
@@ -481,8 +449,6 @@ The ultimate set of SQLite extensions
 
 **Topics**：sqlite, sqlite-extension
 
-
-
 ---
 
 ### 2118. k1LoW/tbls
@@ -508,8 +474,6 @@ tbls 是一个 CI 友好的工具，用于记录数据库，用 Go 编写。
 
 
 **Topics**：bigquery, continuous-integration, database-document, database-schema, documentation-tool, dynamodb, er-diagram, excel, hacktoberfest, mariadb, markdown, mermaid, mysql, plantuml, postgresql, redshift, snowflake, spanner, sqlite, sqlserver
-
-
 
 ---
 
@@ -537,8 +501,6 @@ tbls 是一个 CI 友好的工具，用于记录数据库，用 Go 编写。
 
 **Topics**：dns, dns-client, doh
 
-
-
 ---
 
 ### 2120. fosslife/awesome-ricing
@@ -564,8 +526,6 @@ A curated list of awesome tools and technology to help you out with ricing on li
 
 
 **Topics**：arch-linux, awesome, awesome-list, cli-tool, linux, panel, rice, ricing, terminal-emulators, tiling, window-manager
-
-
 
 ---
 
@@ -593,8 +553,6 @@ Browser extension that generates API specs for any app or website
 
 **Topics**：api, chrome-extension, devtools, generator, openapi, openapi3, openapi31, specification
 
-
-
 ---
 
 ### 2122. awangdev/leet-code
@@ -620,8 +578,6 @@ Java LintCode/LeetCode 问题解决方案
 
 
 **Topics**：algorithm, dynamicprogramming, java, java-solution, leetcode, lintcode
-
-
 
 ---
 
@@ -649,9 +605,6 @@ macOS video editor built for AI
 
 **Topics**：ai-video, claude, macos, mcp, seedance2, swift, video-editor
 
-**中文Topics**：AI视频, claude, macos, mcp, seedance2, swift, 视频编辑器
-
-
 ---
 
 ### 2124. k1tbyte/Wand-Enhancer
@@ -677,9 +630,6 @@ Wand (WeMod) 应用程序的高级用户体验和互操作性扩展
 
 
 **Topics**：csharp, wand, wand-enhancer, wand-pro, wemod, wpf
-
-**中文Topics**：夏普, 魔杖, 魔杖增强器, 魔杖专业版, 韦莫德, 工作组
-
 
 ---
 
@@ -707,9 +657,6 @@ Structured multi-perspective deliberation for hard decisions. Run full councils,
 
 **Topics**：agent-skill, ai-agents, claude-code, codex, decision-making, deliberation, gemini-cli, llm-routing, multi-agent-systems, multi-llm, open-source, opencode, prompt-engineering, structured-debate
 
-**中文Topics**：代理技能, 人工智能代理, 克劳德·代码, codex, 决策, 商议, Gemini-cli, llm 路由, 多代理系统, 多LLM, 开源, 开放代码, 即时工程, 结构化辩论
-
-
 ---
 
 ### 2126. CoreBunch/Instatic
@@ -735,9 +682,6 @@ Webflow、Framer 和 WordPress 的开源替代品。代理自托管可视化 CMS
 
 
 **Topics**：cms, css, css-framework, page-builder, static, website
-
-**中文Topics**：管理系统, css, css 框架, 页面构建器, 静态, 网站
-
 
 ---
 
@@ -765,9 +709,6 @@ Fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code revi
 
 **Topics**：agent, agent-skills, code-review, code-review-assistant, harness, repository-level-context
 
-**中文Topics**：代理, 代理技能, 代码审查, 代码审查助理, 安全带, 存储库级别上下文
-
-
 ---
 
 ### 2128. zhaoxuya520/reverse-skill
@@ -792,8 +733,6 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 
 **Topics**：-
 
-
-
 ---
 
 ### 2129. cathrynlavery/diagram-design
@@ -815,12 +754,10 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 27 editorial diagram types for Claude Code. Self-contained HTML + SVG. No shadows, no Mermaid-slop.
 
 **中文简介**：
-Claude Code 的 27 种编辑图表类型。独立的 HTML + SVG。没有阴影，没有美人鱼的污迹。
+Claude Code 用的 27 种编辑级图表类型。独立的 HTML 与 SVG，没有阴影，也没有 Mermaid 那种千篇一律的观感。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -845,9 +782,6 @@ A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件�
 
 
 **Topics**：awesome, awesome-list, deepseek-harness, dsh, dsh-plugin
-
-**中文Topics**：awesome, awesome-list, deepseek-harness, dsh, dsh-plugin
-
 
 ---
 
@@ -875,9 +809,6 @@ DeepSeek Harness (DSH) Web UI 的插件和皮肤集合 - 任务板、git 图表�
 
 **Topics**：deepseek-harness, dsh, dsh-plugin, web-ui
 
-**中文Topics**：Deepseek 线束, dsh, dsh 插件, 网络用户界面
-
-
 ---
 
 ### 2132. akitaonrails/ai-memory
@@ -904,8 +835,6 @@ Solution for long term memory for agent coding CLIs and to facilitate handoff be
 
 **Topics**：-
 
-
-
 ---
 
 ### 2133. cursor/plugins
@@ -927,12 +856,10 @@ Solution for long term memory for agent coding CLIs and to facilitate handoff be
 Cursor plugin specification and official plugins
 
 **中文简介**：
-光标插件规范和官方插件
+Cursor 插件规范与官方插件
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -958,9 +885,6 @@ Cursor plugin specification and official plugins
 
 **Topics**：ai, cli, clickhouse, database, database-client, database-management, docker, gui, mcp, mongodb, mysql, postgresql, redis, rust, sql-server, sqlite, tauri, vue
 
-**中文Topics**：ai, cli, clickhouse, database, database-client, database-management, docker, gui, mcp, mongodb, mysql, postgresql, redis, rust, sql-server, sqlite, tauri, vue
-
-
 ---
 
 ### 2135. vorssaint/vorssaint-utils
@@ -984,9 +908,6 @@ Free and open-source macOS menu bar toolkit.
 
 
 **Topics**：alt-tab, app-uninstaller, appkit, finder, free, keep-awake, mac-os, menu-bar, menubar, open-source, swift, swift-ui, system-monitor, uninstaller, volume-mixer, window-switcher
-
-**中文Topics**：alt-tab, app-uninstaller, appkit, finder, free, keep-awake, mac-os, menu-bar, menubar, open-source, swift, swift-ui, system-monitor, uninstaller, volume-mixer, window-switcher
-
 
 ---
 
@@ -1012,9 +933,6 @@ Graphics Creation Tools
 
 **Topics**：3d, armorpaint, painting, texturing, tool
 
-**中文Topics**：3d, armorpaint, painting, texturing, tool
-
-
 ---
 
 ### 2137. Tencent/teamai-cli
@@ -1038,8 +956,6 @@ Make Every Team AI Native
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1065,9 +981,6 @@ Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harnes
 
 **Topics**：ai-agent, coding-agent, desktop-app, electron, global, i18n, local-first, mcp, pi, pi-agent, pi-desktop, plugins, react, rust, typescript
 
-**中文Topics**：ai-agent, coding-agent, desktop-app, electron, global, i18n, local-first, mcp, pi, pi-agent, pi-desktop, plugins, react, rust, typescript
-
-
 ---
 
 ### 2139. rehan-remade/universal-modder
@@ -1091,9 +1004,6 @@ Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod
 
 
 **Topics**：age-of-empires, claude-code, claude-code-plugin, fal, game-assets, game-modding, mcp, modding, reverse-engineering, tmodloader
-
-**中文Topics**：age-of-empires, claude-code, claude-code-plugin, fal, game-assets, game-modding, mcp, modding, reverse-engineering, tmodloader
-
 
 ---
 
@@ -1119,9 +1029,6 @@ Tool for automatic PS5 executables porting to Linux and Windows
 
 **Topics**：anyps5, dynamic-library, game-porting, ps5, ps5-tools, spir-v, vulkan
 
-**中文Topics**：anyps5, dynamic-library, game-porting, ps5, ps5-tools, spir-v, vulkan
-
-
 ---
 
 ### 2141. CopilotKit/OpenBot
@@ -1145,9 +1052,6 @@ Open-source AI coworkers that each get a computer of their own: a browser, files
 
 
 **Topics**：ag-ui, agent-governance, ai-agents, browser-automation, copilotkit, generative-ui, mcp
-
-**中文Topics**：ag-ui, agent-governance, ai-agents, browser-automation, copilotkit, generative-ui, mcp
-
 
 ---
 
@@ -1173,8 +1077,6 @@ Free, open-source, offline checks for traces of known mercenary spyware. Works o
 
 **Topics**：-
 
-
-
 ---
 
 ### 2143. huamidev/GestaltX
@@ -1198,8 +1100,6 @@ An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device prese
 
 
 **Topics**：-
-
-
 
 ---
 

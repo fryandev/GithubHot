@@ -1,7 +1,7 @@
 # 💻 EJS 热门项目
 
 > 使用 EJS 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1** 个项目
 
@@ -32,8 +32,6 @@
 
 
 **Topics**：awk, bash, chatgpt, cheatsheet, cheatsheets, css, golang, grep, markdown, python, reference, sed, snippets, vim
-
-
 
 ---
 

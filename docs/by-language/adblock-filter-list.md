@@ -1,7 +1,7 @@
 # 💻 Adblock Filter List 热门项目
 
 > 使用 Adblock Filter List 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **3** 个项目
 
@@ -33,8 +33,6 @@ uBlock Origin 和 uBlock Origin Lite 的过滤器列表
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. TG-Twilight/AWAvenue-Ads-Rule
@@ -58,9 +56,6 @@ uBlock Origin 和 uBlock Origin Lite 的过滤器列表
 
 
 **Topics**：adblock, adblock-list, adguard, adguard-blocklist, adguardhome, clash, dns, dnsmasq, filterlist, filters, mihomo, python, smartdns
-
-**中文Topics**：广告拦截, 广告拦截列表, 广告卫士, 广告防护阻止列表, 广告卫士之家, 冲突, 域名系统, 域名解析, 过滤列表, 过滤器, 米霍莫, python, 智能域名系统
-
 
 ---
 
@@ -87,8 +82,6 @@ AdGuard 内容拦截过滤器
 
 
 **Topics**：adblock, adguard, filter-list, open-source, ublock
-
-
 
 ---
 

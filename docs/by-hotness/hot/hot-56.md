@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 56 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 56/123 页）
@@ -33,8 +33,6 @@ A roadmap to learn Kubernetes from scratch (Beginner to Advanced level)
 
 **Topics**：k8s, kubernetes, kubernetes-cluster, kubernetes-deployment, kubernetes-learning, kubernetes-learning-apth, kubernetes-security, kubernetes-setup
 
-
-
 ---
 
 ### 5502. ai-dynamo/dynamo
@@ -60,8 +58,6 @@ A Datacenter Scale Distributed Inference Serving Framework
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ A tiling window manager based on binary space partitioning
 
 **Topics**：-
 
-
-
 ---
 
 ### 5504. zilliztech/deep-searcher
@@ -116,8 +110,6 @@ Open Source Deep Research Alternative to Reason and Search on Private Data. Writ
 
 
 **Topics**：agent, agentic-rag, claude, deep-research, deepseek, deepseek-r1, grok, grok3, llama4, llm, milvus, openai, qwen3, rag, reasoning-models, vector-database, zilliz
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Laravel 流明框架。
 
 **Topics**：framework, laravel, lumen
 
-
-
 ---
 
 ### 5506. NirDiamant/Prompt_Engineering
@@ -172,8 +162,6 @@ Laravel 流明框架。
 
 
 **Topics**：ai, chain-of-thought, chatgpt, claude, few-shot-learning, genai, generative-ai, gpt, in-context-learning, langchain, llm, llms, machine-learning, openai, prompt-engineering, prompting, python, tutorials
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Laravel 流明框架。
 
 **Topics**：antv, charts, data-visualisation, data-visualization, f2, grammar, html5-canvas, mobile, visualization
 
-
-
 ---
 
 ### 5508. plantuml-stdlib/C4-PlantUML
@@ -228,8 +214,6 @@ C4-PlantUML 结合了 PlantUML 和 C4 模型的优点，提供了一种描述和
 
 
 **Topics**：architecture, c4, c4model, diagram, graphviz, plantuml, uml
-
-
 
 ---
 
@@ -257,8 +241,6 @@ The Wren Programming Language. Wren is a small, fast, class-based concurrent scr
 
 **Topics**：bytecode, c, fibers, interpreter, language, scripting-languages, wren
 
-
-
 ---
 
 ### 5510. Richasy/Bili.Uwp
@@ -282,9 +264,6 @@ The Wren Programming Language. Wren is a small, fast, class-based concurrent scr
 
 
 **Topics**：bilibili, uwp
-
-**中文Topics**：胆汁, 超湿压
-
 
 ---
 
@@ -312,8 +291,6 @@ Distributed transaction solution in micro-service base on eventually consistency
 
 **Topics**：distributed-transactions, eventbus, kafka, microservices, outbox-pattern, rabbitmq, service-bus
 
-
-
 ---
 
 ### 5512. microsoft/MixedRealityToolkit-Unity
@@ -339,8 +316,6 @@ This repository is for the legacy Mixed Reality Toolkit (MRTK) v2.  For the late
 
 
 **Topics**：hololens, holotoolkit, holotoolkit-unity, mixed-reality, mixedrealitytoolkit, mixedrealitytoolkit-unity, mrtk, openvr, unity
-
-
 
 ---
 
@@ -368,8 +343,6 @@ This repository is for the legacy Mixed Reality Toolkit (MRTK) v2.  For the late
 
 **Topics**：framework, javascript, miniapp, mobile, pwa, rax, ssr, typescript, universal, web, weex
 
-
-
 ---
 
 ### 5514. xiaolai/regular-investing-in-box
@@ -395,8 +368,6 @@ This repository is for the legacy Mixed Reality Toolkit (MRTK) v2.  For the late
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -424,8 +395,6 @@ Web-based Traffic and Security Network Traffic Monitoring
 
 **Topics**：docker, ebpf, ipfix, kubernetes, netflow, network, ntopng, packet-analyser, packet-processing, realtime, sflow, snmp, traffic-monitoring
 
-
-
 ---
 
 ### 5516. krzysztofzablocki/Sourcery
@@ -451,8 +420,6 @@ Swift 元编程，停止编写样板代码。
 
 
 **Topics**：code-generation, codegen, codegenerator, ios, metaprogramming, swift, templates
-
-
 
 ---
 
@@ -480,8 +447,6 @@ This is literally a game framework, based on Unity game engine. It encapsulates 
 
 **Topics**：game-development, game-frameworks, game-modules, unity, unity3d
 
-
-
 ---
 
 ### 5518. nullclaw/nullclaw
@@ -507,8 +472,6 @@ Fastest, smallest, and fully autonomous AI assistant infrastructure written in Z
 
 
 **Topics**：ai, assistant, personal, zig
-
-
 
 ---
 
@@ -536,8 +499,6 @@ LMDeploy 是一个用于压缩、部署和服务 LLM 的工具包。
 
 **Topics**：codellama, cuda-kernels, deepspeed, fastertransformer, internlm, llama, llama2, llama3, llm, llm-inference, turbomind
 
-
-
 ---
 
 ### 5520. crewAIInc/crewAI-examples
@@ -563,8 +524,6 @@ A collection of examples that show how to use CrewAI framework to automate workf
 
 
 **Topics**：crewai, examples
-
-
 
 ---
 
@@ -592,8 +551,6 @@ A collection of examples that show how to use CrewAI framework to automate workf
 
 **Topics**：c, cpp, cross-platform, display, docker, embedded, graphics-library, gui, header-only, iot, iot-platform, mcu, microcontroller
 
-
-
 ---
 
 ### 5522. Platane/snk
@@ -619,8 +576,6 @@ A collection of examples that show how to use CrewAI framework to automate workf
 
 
 **Topics**：gif, github-actions, github-contribution-graph, github-contributions, github-profile-readme, snake-game, svg-animations
-
-
 
 ---
 
@@ -648,8 +603,6 @@ A multi-function Discord bot
 
 **Topics**：bot, chatbot, discord, discord-bot, fun, moderation, modular, music, python, trivia
 
-
-
 ---
 
 ### 5524. weaviate/Verba
@@ -675,8 +628,6 @@ Retrieval Augmented Generation (RAG) chatbot powered by Weaviate
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -704,8 +655,6 @@ One UI is all done with chatgpt web, midjourney, gpts,suno,luma,runway,viggle,fl
 
 **Topics**：chatgpt-ui, fal-ai, flux, gpts, ideogram, kling, luma, midjourney-ui, pika, realtime, riffusion, runway, sora-video, suno, veo3, viggle
 
-
-
 ---
 
 ### 5526. meirwah/awesome-workflow-engines
@@ -731,8 +680,6 @@ A curated list of awesome open source workflow engines
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -760,8 +707,6 @@ Build autonomous AI agents in Python.
 
 **Topics**：agent, agent-framework, autonomous-agent, autonomous-agents, claude, computer-use, llms, mcp, model-context-protocol, openai, openclaw, rag, reliability, ucp, universal-commerce-protocol
 
-
-
 ---
 
 ### 5528. DenverCoder1/github-readme-streak-stats
@@ -787,8 +732,6 @@ Build autonomous AI agents in Python.
 
 
 **Topics**：dynamic, github, github-profile, github-readme-stats, hacktoberfest, php, profile, profile-readme, readme, readme-stats, stats, streak
-
-
 
 ---
 
@@ -816,8 +759,6 @@ A custom ViewPager title strip which gives continuous feedback to the user when 
 
 **Topics**：android, smarttablayout, viewpager
 
-
-
 ---
 
 ### 5530. quantopian/pyfolio
@@ -843,8 +784,6 @@ Python 中的投资组合和风险分析
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -872,8 +811,6 @@ Yaegi 是另一位优雅的 Go 解释器
 
 **Topics**：go, golang, interpreter
 
-
-
 ---
 
 ### 5532. enhorse/java-interview
@@ -899,9 +836,6 @@ Java 开发人员面试问题与解答
 
 
 **Topics**：interview, interview-questions, java
-
-**中文Topics**：面试, 面试问题, java
-
 
 ---
 
@@ -929,8 +863,6 @@ A mostly reasonable approach to CSS and Sass.
 
 **Topics**：-
 
-
-
 ---
 
 ### 5534. relax/relax
@@ -956,8 +888,6 @@ New generation CMS on top of React, Redux and GraphQL
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -985,8 +915,6 @@ OpenMMLab 用于通用 3D 对象检测的下一代平台。
 
 **Topics**：3d-object-detection, object-detection, point-cloud, pytorch
 
-
-
 ---
 
 ### 5536. ValueCell-ai/ClawX
@@ -1012,8 +940,6 @@ ClawX 是一款桌面应用程序，为 OpenClaw AI 代理提供图形界面。�
 
 
 **Topics**：agent, agentic-ai, agents, ai, clawdbot, moltbot, openclaw, skill
-
-
 
 ---
 
@@ -1041,8 +967,6 @@ ClawX 是一款桌面应用程序，为 OpenClaw AI 代理提供图形界面。�
 
 **Topics**：agent-fleet, agent-swarm, claude-code, codex-cli, git-worktrees, multi-agent, orchestration, orchestrator, parallel-agents, parallel-coding, skills, tmux
 
-
-
 ---
 
 ### 5538. focus-creative-games/hybridclr
@@ -1068,8 +992,6 @@ HybridCLR是一个功能完整、零成本、高性能、低内存的Unity全平
 
 
 **Topics**：csharp, framework, hot, hot-update, hotfix, hotupdate, huatuo, il2cpp, ios, unity, update
-
-
 
 ---
 
@@ -1097,8 +1019,6 @@ A full-featured package manager and viewer for Android
 
 **Topics**：adb, android, apks, material-design, package-manager
 
-
-
 ---
 
 ### 5540. zilliztech/GPTCache
@@ -1124,8 +1044,6 @@ LLM 的语义缓存。与LangChain和llama_index完全集成。
 
 
 **Topics**：aigc, autogpt, babyagi, chatbot, chatgpt, chatgpt-api, dolly, gpt, langchain, llama, llama-index, llm, memcache, milvus, openai, redis, semantic-search, similarity-search, vector-search
-
-
 
 ---
 
@@ -1153,8 +1071,6 @@ LLM 的语义缓存。与LangChain和llama_index完全集成。
 
 **Topics**：command-line, dat, dat-node, dat-protocol
 
-
-
 ---
 
 ### 5542. jakejarvis/awesome-shodan-queries
@@ -1180,8 +1096,6 @@ LLM 的语义缓存。与LangChain和llama_index完全集成。
 
 
 **Topics**：awesome, awesome-list, cloud, dorks, hacking, infosec, internet-of-things, iot, network-infrastructure, penetration-testing, pentesting, security, security-scanner, security-tools, shodan, shodan-dorks
-
-
 
 ---
 
@@ -1209,9 +1123,6 @@ TypeScript 使用手册（中文版）翻译。 http://www.typescriptlang.org
 
 **Topics**：angular, angular2, javascript, javascript-typescript, react, ts, typescript, typescript-handbook, zh, zh-cn, zh-hans
 
-**中文Topics**：angular, 角度2, javascript, javascript 打字稿, react, ts, typescript, 打字稿手册, zh, zh-cn, zh-hans
-
-
 ---
 
 ### 5544. sindresorhus/Gifski
@@ -1237,8 +1148,6 @@ TypeScript 使用手册（中文版）翻译。 http://www.typescriptlang.org
 
 
 **Topics**：app, convert-videos, converter, gif, gif-animation, gifski, macos, macos-app, swift, swiftui, video
-
-
 
 ---
 
@@ -1266,8 +1175,6 @@ Golang 的包管理
 
 **Topics**：go, golang, package-management, semantic-versions
 
-
-
 ---
 
 ### 5546. fatih/color
@@ -1293,8 +1200,6 @@ Go (golang) 的颜色包
 
 
 **Topics**：ansi, color, coloring, go, golang
-
-
 
 ---
 
@@ -1322,8 +1227,6 @@ GUI application to analyze game files
 
 **Topics**：csharp, games, unity, unity3d
 
-
-
 ---
 
 ### 5548. mrousavy/react-native-mmkv
@@ -1349,8 +1252,6 @@ GUI application to analyze game files
 
 
 **Topics**：android, cpp, database, fast, ios, jni, jsi, localstorage, mmkv, native-module, nitro, react, react-native, storage, turbomodule
-
-
 
 ---
 
@@ -1378,8 +1279,6 @@ Collaborative office suite, end-to-end encrypted and open-source.
 
 **Topics**：chainpad, collaboration, collaborative-editing, cryptpad, e2ee, end-to-end-encryption, javascript, real-time
 
-
-
 ---
 
 ### 5550. open-mmlab/mmcv
@@ -1405,8 +1304,6 @@ OpenMMLab 计算机视觉基金会
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1434,8 +1331,6 @@ OpenMMLab 计算机视觉基金会
 
 **Topics**：buildroot, docker, hacktoberfest, hass, hassio-os, home-assistant, iot, nb, vvc
 
-
-
 ---
 
 ### 5552. nginx-proxy/acme-companion
@@ -1461,8 +1356,6 @@ Automated ACME SSL certificate generation for nginx-proxy
 
 
 **Topics**：acme, acme-protocol, acme-v2, buypass, docker, letsencrypt, nginx-proxy, ssl, zerossl
-
-
 
 ---
 
@@ -1490,8 +1383,6 @@ Send files and folders anywhere in the world without storing in cloud - any size
 
 **Topics**：blake3, encryption, file-transfer, hole-punching, open-source, p2p, privacy, quic, react, resumable, tauri
 
-
-
 ---
 
 ### 5554. uBlock-LLC/uBlock
@@ -1517,8 +1408,6 @@ uBlock：适用于 Chrome、Firefox 和 Safari 的快速、轻量且精简的拦
 
 
 **Topics**：adblock, blocker, chrome, extension, firefox, javascript, safari, safari-extension, ublock
-
-
 
 ---
 
@@ -1546,8 +1435,6 @@ iOS 7/8 风格的侧边菜单，带有视差效果。
 
 **Topics**：-
 
-
-
 ---
 
 ### 5556. Dhghomon/easy_rust
@@ -1573,8 +1460,6 @@ Rust explained using easy English
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1602,8 +1487,6 @@ Automated Adversary Emulation Platform
 
 **Topics**：adversary-emulation, caldera, cybersecurity, hacking, hacktoberfest, mitre, mitre-attack, mitre-corporation, red-team, security-automation, security-testing
 
-
-
 ---
 
 ### 5558. cross-rs/cross
@@ -1629,8 +1512,6 @@ Rust crate 的“零设置”交叉编译和“交叉测试”
 
 
 **Topics**：aarch64, arm, bsd, cargo, cross-compilation, cross-testing, linux, mips, powerpc, rust, s390x, sparc, windows, x86
-
-
 
 ---
 
@@ -1658,8 +1539,6 @@ The first GitHub Copilot, Codeium and ChatGPT Xcode Source Editor Extension
 
 **Topics**：chat, chatgpt, code-completion, code-generation, codeium, copilot, github-copilot, githubcopilot, macos, openai, tabby, xcode, xcode-extension, xcode-extensions
 
-
-
 ---
 
 ### 5560. jeequan/jeepay
@@ -1683,9 +1562,6 @@ Jeepay是一套适合互联网企业使用的开源支付系统，支持多渠�
 
 
 **Topics**：jeepay, xxpay
-
-**中文Topics**：吉宝, xx支付
-
 
 ---
 
@@ -1713,8 +1589,6 @@ Cloud-Native distributed storage built on and for Kubernetes
 
 **Topics**：cncf, distributed-systems, high-availability, k8s-sig-storage, kubernetes, longhorn, storage
 
-
-
 ---
 
 ### 5562. phpspec/prophecy
@@ -1740,8 +1614,6 @@ PHP 5.3+ 的高度固执己见的模拟框架
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1769,8 +1641,6 @@ A cross-platform library to access USB devices
 
 **Topics**：c, libusb, usb
 
-
-
 ---
 
 ### 5564. cortexlabs/cortex
@@ -1796,8 +1666,6 @@ Production infrastructure for machine learning at scale
 
 
 **Topics**：infrastructure, machine-learning
-
-
 
 ---
 
@@ -1825,8 +1693,6 @@ Production infrastructure for machine learning at scale
 
 **Topics**：chattts, tts
 
-
-
 ---
 
 ### 5566. std-microblock/chromatic
@@ -1852,8 +1718,6 @@ Chromium/V8 的通用修改器 | 广谱注入 Chromium/V8 的通用修改器
 
 
 **Topics**：cef, chromium, inject, plugin, v8
-
-
 
 ---
 
@@ -1881,8 +1745,6 @@ Synthesizing and manipulating 2048x1024 images with conditional GANs
 
 **Topics**：computer-graphics, computer-vision, deep-learning, deep-neural-networks, gan, generative-adversarial-network, image-to-image-translation, pix2pix, pytorch
 
-
-
 ---
 
 ### 5568. XavierXiao/Dreambooth-Stable-Diffusion
@@ -1908,8 +1770,6 @@ Implementation of Dreambooth (https://arxiv.org/abs/2208.12242) with Stable Diff
 
 
 **Topics**：pytorch, pytorch-lightning, stable-diffusion, text-to-image
-
-
 
 ---
 
@@ -1937,8 +1797,6 @@ Crow 是非常快速且易于使用的 C++ 微型 Web 框架（受到 Python Fla
 
 **Topics**：c-plus-plus, crow, header-only, webserver
 
-
-
 ---
 
 ### 5570. UnityTechnologies/open-project-1
@@ -1965,8 +1823,6 @@ Unity 开放项目 #1：Chop Chop
 
 **Topics**：game, open-source, unity
 
-
-
 ---
 
 ### 5571. mli/autocut
@@ -1990,8 +1846,6 @@ Unity 开放项目 #1：Chop Chop
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2019,8 +1873,6 @@ Lightweight Plain Text Editor for macOS
 
 **Topics**：cocoa, coteditor, editor, mac-app, macos, macos-app, swift, texteditor
 
-
-
 ---
 
 ### 5573. WenchaoD/FSPagerView
@@ -2046,8 +1898,6 @@ FSPagerView 是一个优雅的屏幕幻灯片库。对于制作Banner View、产
 
 
 **Topics**：banner, banner-slider, banner-view, infinite-scroll, ios, objective-c, pages, swift, uicollectionview, uicollectionviewlayout
-
-
 
 ---
 
@@ -2075,8 +1925,6 @@ Semantic Versioning Specification
 
 **Topics**：-
 
-
-
 ---
 
 ### 5575. AI4Finance-Foundation/FinRobot
@@ -2102,8 +1950,6 @@ FinRobot：使用LLM进行财务分析的开源 AI 代理平台 🚀 🚀 🚀
 
 
 **Topics**：aiagent, chatgpt, finance, fingpt, large-language-models, multimodal-deep-learning, prompt-engineering, robo-advisor
-
-
 
 ---
 
@@ -2131,8 +1977,6 @@ Rust 变更的 RFC
 
 **Topics**：rfc, rfc-process, rust
 
-
-
 ---
 
 ### 5577. ComicSparks/pikapika
@@ -2158,8 +2002,6 @@ A comic browser，support Android / iOS / MacOS / Windows / Linux.
 
 
 **Topics**：acg, android, bika, comic-books, cosplay, cross-platform, e-hentai, flutter, game, go, golang, hentai, ios, picacg, picacomic, r-18
-
-
 
 ---
 
@@ -2187,8 +2029,6 @@ Docker CLI
 
 **Topics**：cli, docker
 
-
-
 ---
 
 ### 5579. jobbole/awesome-c-cn
@@ -2212,8 +2052,6 @@ C 资源大全中文版，包括了：构建系统、编译器、数据库、加
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2241,8 +2079,6 @@ A curated selection of blog posts on Go
 
 **Topics**：blog-posts, go, golang, reading-list
 
-
-
 ---
 
 ### 5581. eclipse-che/che
@@ -2268,8 +2104,6 @@ Kubernetes based Cloud Development Environments for Enterprise Teams
 
 
 **Topics**：cloud, cloud-ide, containers, devtools, eclipse, ide, kubernetes
-
-
 
 ---
 
@@ -2297,8 +2131,6 @@ A web based file manager,web IDE / browser based code editor
 
 **Topics**：archive, collaboration, docx, file-browser, file-explorer, file-sharing, file-upload, filemanager, free-software, ide, markdown-editor, s3, text-editor, webdav, xlsx, zip
 
-
-
 ---
 
 ### 5583. ranaroussi/quantstats
@@ -2324,8 +2156,6 @@ Portfolio analytics for quants, written in Python
 
 
 **Topics**：algo-trading, algorithmic-trading, algotrading, finance, plotting, python, quant, quantitative-analysis, quantitative-finance, quantitative-trading, visualization
-
-
 
 ---
 
@@ -2353,8 +2183,6 @@ Rust bindings for writing safe and fast native Node.js modules.
 
 **Topics**：-
 
-
-
 ---
 
 ### 5585. WooooDyy/LLM-Agent-Paper-List
@@ -2380,8 +2208,6 @@ The paper list of the 86-page SCIS cover paper "The Rise and Potential of Large 
 
 
 **Topics**：agent, large-language-models, llm, nlp, survey
-
-
 
 ---
 
@@ -2409,8 +2235,6 @@ A MMOG engine of server.
 
 **Topics**：game-server, gameserver, kbengine, mmog-engine, mmorpg, server, unity3d, unrealengine
 
-
-
 ---
 
 ### 5587. evilstreak/markdown-js
@@ -2436,8 +2260,6 @@ JavaScript 的 Markdown 解析器
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2465,8 +2287,6 @@ An open source  cross-platform USB stack for embedded system
 
 **Topics**：embedded, midi, msc, tinyusb, usb, usb-cdc, usb-devices, usb-drive, usb-hid, usb-host, webusb
 
-
-
 ---
 
 ### 5589. rd2coding/Road2Coding
@@ -2490,8 +2310,6 @@ An open source  cross-platform USB stack for embedded system
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2517,8 +2335,6 @@ An open source  cross-platform USB stack for embedded system
 
 **Topics**：-
 
-
-
 ---
 
 ### 5591. Visualize-ML/Book1_Python-For-Beginners
@@ -2543,8 +2359,6 @@ Book_1_《编程不难》 | 鸢尾花书：从加减乘除到机器学习；请�
 
 **Topics**：-
 
-
-
 ---
 
 ### 5592. OpenFlutter/Flutter-Notebook
@@ -2568,9 +2382,6 @@ FlutterDemo合集，今天你fu了吗
 
 
 **Topics**：flutter, flutter-demo
-
-**中文Topics**：扑, 颤动演示
-
 
 ---
 
@@ -2598,8 +2409,6 @@ In-place editing with Twitter Bootstrap, jQuery UI or pure jQuery
 
 **Topics**：-
 
-
-
 ---
 
 ### 5594. facebook/litho
@@ -2625,8 +2434,6 @@ A declarative framework for building efficient UIs on Android.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2654,8 +2461,6 @@ A highly extensible Git implementation in pure Go.
 
 **Topics**：git, git-client, git-library, git-server, go-git, golang
 
-
-
 ---
 
 ### 5596. fangwei716/30-days-of-react-native
@@ -2681,8 +2486,6 @@ A highly extensible Git implementation in pure Go.
 
 
 **Topics**：ios, react-native
-
-
 
 ---
 
@@ -2710,8 +2513,6 @@ Disque 是一个分布式消息代理
 
 **Topics**：-
 
-
-
 ---
 
 ### 5598. folke/tokyonight.nvim
@@ -2737,8 +2538,6 @@ Disque 是一个分布式消息代理
 
 
 **Topics**：alacritty, alacritty-colorscheme, alacritty-theme, fish-shell, fish-theme, iterm2, iterm2-colors, kitty, kitty-themes, neovim, neovim-colorscheme, neovim-lua, neovim-theme, vim, vim-colorscheme, vim-theme
-
-
 
 ---
 
@@ -2766,8 +2565,6 @@ YADR - 你见过的最好的 vim、git、zsh 插件和最干净的 vimrc
 
 **Topics**：-
 
-
-
 ---
 
 ### 5600. gzu-liyujiang/AndroidPicker
@@ -2793,9 +2590,6 @@ YADR - 你见过的最好的 vim、git、zsh 插件和最干净的 vimrc
 
 
 **Topics**：address, addresspicker, calendarpicker, citypicker, colorpicker, datepicker, filepicker, imagepicker, numbpicker, optionpicker, picker, timepicker, wheelpicker, wheelview
-
-**中文Topics**：地址, 地址选择器, 日历选择器, 城市选择器, 颜色选择器, 日期选择器, 文件选择器, 图像选择器, 麻木器, 选项选择器, 拾取器, 时间选择器, 轮式挖掘机, 车轮视图
-
 
 ---
 

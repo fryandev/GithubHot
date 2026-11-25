@@ -1,7 +1,7 @@
 # 💻 C++ 热门项目 - 第 1 页
 
 > 使用 C++ 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **721** 个项目
 （第 1/8 页）
@@ -33,9 +33,6 @@ An Open Source Machine Learning Framework for Everyone
 
 **Topics**：deep-learning, deep-neural-networks, distributed, machine-learning, ml, neural-network, python, tensorflow
 
-**中文Topics**：深度学习, 深度神经网络, 分布式, 机器学习, ml, 神经网络, python, tensorflow
-
-
 ---
 
 ### 2. opencv/opencv
@@ -61,9 +58,6 @@ Open Source Computer Vision Library
 
 
 **Topics**：c-plus-plus, computer-vision, deep-learning, image-processing, opencv
-
-**中文Topics**：c-plus-plus, computer-vision, deep-learning, image-processing, opencv
-
 
 ---
 
@@ -91,9 +85,6 @@ A framework for building native applications using React
 
 **Topics**：android, app-framework, cross-platform, ios, mobile, mobile-development, react, react-native
 
-**中文Topics**：android, 应用框架, 跨平台, ios, 移动, 移动开发, react, react-native
-
-
 ---
 
 ### 4. godotengine/godot
@@ -119,9 +110,6 @@ Godot 引擎——多平台 2D 和 3D 游戏引擎。
 
 
 **Topics**：game-development, game-engine, gamedev, godot, godotengine, multi-platform, open-source
-
-**中文Topics**：游戏开发, 游戏引擎, 游戏开发, godot, godotengine, 多平台, 开源
-
 
 ---
 
@@ -149,9 +137,6 @@ Godot 引擎——多平台 2D 和 3D 游戏引擎。
 
 **Topics**：c-plus-plus, chrome, css, electron, html, javascript, nodejs, v8, works-with-codespaces
 
-**中文Topics**：c-plus-plus, chrome, css, electron, html, javascript, nodejs, v8, 兼容codespaces
-
-
 ---
 
 ### 6. bitcoin/bitcoin
@@ -177,9 +162,6 @@ Bitcoin Core 集成/暂存树。
 
 
 **Topics**：bitcoin, c-plus-plus, cryptocurrency, cryptography, p2p
-
-**中文Topics**：bitcoin, c-plus-plus, cryptocurrency, cryptography, p2p
-
 
 ---
 
@@ -207,9 +189,6 @@ LLM inference in C/C++
 
 **Topics**：ggml
 
-**中文Topics**：ggml
-
-
 ---
 
 ### 8. microsoft/terminal
@@ -235,9 +214,6 @@ The new Windows Terminal and the original Windows console host, all in the same 
 
 
 **Topics**：cmd, command-line, console, contributions-welcome, good-first-issue, hacktoberfest, terminal, windows, windows-console, windows-terminal, wsl
-
-**中文Topics**：cmd, command-line, console, contributions-welcome, good-first-issue, hacktoberfest, terminal, windows, windows-console, windows-terminal, wsl
-
 
 ---
 
@@ -265,9 +241,6 @@ Protocol Buffers - Google 的数据交换格式
 
 **Topics**：marshalling, protobuf, protobuf-runtime, protoc, protocol-buffers, protocol-compiler, rpc, serialization
 
-**中文Topics**：marshalling, protobuf, protobuf-runtime, protoc, protocol-buffers, protocol-compiler, rpc, 序列化
-
-
 ---
 
 ### 10. ocornut/imgui
@@ -293,9 +266,6 @@ Dear ImGui：一款零膨胀、依赖极少的 C++ 图形用户界面库
 
 
 **Topics**：api, cplusplus, framework, game-development, game-engine, gamedev, gui, imgui, immediate-gui, library, multi-platform, native, toolkit, tools, ui
-
-**中文Topics**：api, cplusplus, 框架, 游戏开发, 游戏引擎, gamedev, gui, imgui, immediate-gui, 库, 跨平台, native, 工具包, 工具, ui
-
 
 ---
 
@@ -323,9 +293,6 @@ Tesseract 开源 OCR 引擎（主仓库）
 
 **Topics**：hacktoberfest, lstm, machine-learning, ocr, ocr-engine, tesseract, tesseract-ocr
 
-**中文Topics**：hacktoberfest, lstm, 机器学习, ocr, ocr-engine, tesseract, tesseract-ocr
-
-
 ---
 
 ### 12. nomic-ai/gpt4all
@@ -351,9 +318,6 @@ GPT4All：在任何设备上运行本地 LLM。开源且可用于商业用途。
 
 
 **Topics**：ai-chat, llm-inference
-
-**中文Topics**：ai-chat, llm-inference
-
 
 ---
 
@@ -381,9 +345,6 @@ Truly independent web browser
 
 **Topics**：browser, browser-engine
 
-**中文Topics**：浏览器, browser-engine
-
-
 ---
 
 ### 14. grpc/grpc
@@ -409,8 +370,6 @@ C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -438,9 +397,6 @@ JSON for Modern C++
 
 **Topics**：bson, cbor, header-only, json, json-diff, json-merge-patch, json-parser, json-patch, json-pointer, json-serialization, messagepack, msgpack, rfc-6901, rfc-6902, rfc-7049, rfc-7159, rfc-8259, stl-containers, ubjson
 
-**中文Topics**：bson, cbor, header-only, json, json-diff, json-merge-patch, json解析器, json-patch, json-pointer, json序列化, messagepack, msgpack, rfc-6901, rfc-6902, rfc-7049, rfc-7159, rfc-8259, stl容器, ubjson
-
-
 ---
 
 ### 16. ClickHouse/ClickHouse
@@ -466,9 +422,6 @@ ClickHouse®是实时分析数据库管理系统。
 
 
 **Topics**：ai, analytics, big-data, clickhouse, cloud-native, cpp, database, dbms, distributed, embedded, hacktoberfest, lakehouse, mpp, olap, rust, self-hosted, sql
-
-**中文Topics**：ai, 分析, 大数据, clickhouse, 云原生, cpp, 数据库, dbms, 分布式, 嵌入式, hacktoberfest, 湖仓, mpp, olap, rust, 自托管, sql
-
 
 ---
 
@@ -496,9 +449,6 @@ Caffe：一个快速的开源深度学习框架
 
 **Topics**：deep-learning, machine-learning, vision
 
-**中文Topics**：深度学习, 机器学习, 视觉
-
-
 ---
 
 ### 18. ggml-org/whisper.cpp
@@ -524,9 +474,6 @@ OpenAI Whisper模型的C/C++移植版本。
 
 
 **Topics**：inference, openai, speech-recognition, speech-to-text, transformer, whisper
-
-**中文Topics**：推理, openai, 语音识别, 语音转文字, transformer, whisper
-
 
 ---
 
@@ -554,9 +501,6 @@ OpenAI Whisper模型的C/C++移植版本。
 
 **Topics**：analyzer, binary-analysis, c-plus-plus, cpp, cybersecurity, dark-mode, dear-imgui, disassembler, forensics, hacking, hacktoberfest, hex-editor, ips, linux, macos, multi-platform, pattern-language, reverse-engineering, static-analysis, windows
 
-**中文Topics**：分析器, 二进制分析, c-plus-plus, cpp, 网络安全, 深色模式, dear-imgui, 反汇编器, 取证, hacking, hacktoberfest, 十六进制编辑器, ips, linux, macos, 多平台, pattern-language, 逆向工程, 静态分析, windows
-
-
 ---
 
 ### 20. Light-City/CPlusPlusThings
@@ -580,9 +524,6 @@ C++那些事
 
 
 **Topics**：cplusplus, cpp, cpp11, cpp14
-
-**中文Topics**：cplusplus, .cpp, cpp11, 程序14
-
 
 ---
 
@@ -610,8 +551,6 @@ GoogleTest —— Google 测试与模拟框架。
 
 **Topics**：-
 
-
-
 ---
 
 ### 22. x64dbg/x64dbg
@@ -637,9 +576,6 @@ Windows开源用户模式调试器。针对逆向工程和恶意软件分析进�
 
 
 **Topics**：binary-analysis, ctf, cybersecurity, debugger, debugging, disassembler, dynamic-analysis, exploit-development, hacking, malware-analysis, offensive-security, oscp, program-analysis, reverse-engineering, security, security-tools, windows, x64, x86, x86-64
-
-**中文Topics**：二进制分析, ctf, 网络安全, 调试器, 调试, 反汇编器, 动态分析, 漏洞开发, 黑客, 恶意软件分析, 进攻性安全, oscp, 程序分析, 逆向工程, 安全, 安全工具, windows, x64, x86, x86-64
-
 
 ---
 
@@ -667,8 +603,6 @@ LevelDB 是 Google 开发的一款快速键值存储库，提供从字符串键�
 
 **Topics**：-
 
-
-
 ---
 
 ### 24. zhongyang219/TrafficMonitor
@@ -692,8 +626,6 @@ LevelDB 是 Google 开发的一款快速键值存储库，提供从字符串键�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -721,9 +653,6 @@ LevelDB 是 Google 开发的一款快速键值存储库，提供从字符串键�
 
 **Topics**：algorithm, c, cpp, data-structures, database, interview, interview-practice, interview-preparation, interview-questions, interviews, leetcode, operating-system, stl
 
-**中文Topics**：algorithm, c, cpp, data-structures, database, 面试, interview-practice, interview-preparation, interview-questions, interviews, leetcode, operating-system, stl
-
-
 ---
 
 ### 26. aseprite/aseprite
@@ -749,9 +678,6 @@ Animated sprite editor & pixel art tool (Windows, macOS, Linux)
 
 
 **Topics**：animated-sprites, animation, aseprite, c-plus-plus, cpp, draw, gif, graphics, pixel-art, pixel-editor, sprite-editor, sprites, spritesheet, tile-editor, tilemap-editor
-
-**中文Topics**：animated-sprites, animation, aseprite, c-plus-plus, cpp, draw, gif, graphics, pixel-art, pixel-editor, sprite-editor, sprites, spritesheet, tile-editor, tilemap-editor
-
 
 ---
 
@@ -779,9 +705,6 @@ aria2是一款轻量级多协议、多来源、跨平台命令行下载工具，
 
 **Topics**：bittorrent, cpp11, download, ftp, http, metalink, rpc, sftp
 
-**中文Topics**：bittorrent, cpp11, 下载, ftp, http, metalink, rpc, sftp
-
-
 ---
 
 ### 28. facebookresearch/faiss
@@ -807,8 +730,6 @@ A library for efficient similarity search and clustering of dense vectors.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -836,9 +757,6 @@ OpenPose：实时多人关键点检测库，用于身体、面部、手和脚的
 
 **Topics**：caffe, computer-vision, cpp, cvpr-2017, deep-learning, face, foot-estimation, hand-estimation, human-behavior-understanding, human-pose, human-pose-estimation, keypoint-detection, keypoints, machine-learning, multi-person, opencv, openpose, pose, pose-estimation, real-time
 
-**中文Topics**：caffe, 计算机视觉, cpp, cvpr-2017, 深度学习, face, 脚部估计, 手部估计, human-behavior-understanding, 人体姿态, human-pose-estimation, 关键点检测, keypoints, 机器学习, 多人, opencv, openpose, pose, pose-estimation, 实时
-
-
 ---
 
 ### 30. TheAlgorithms/C-Plus-Plus
@@ -864,9 +782,6 @@ Collection of various algorithms in mathematics, machine learning, computer scie
 
 
 **Topics**：algorithm, algorithm-competitions, algorithms-implemented, artificial-intelligence-algorithms, computer-science, cpp, data-structures, educational, instructor-materials, interview-preparation, interview-questions, machine-learning, machine-learning-algorithms, mathematics, search, sort
-
-**中文Topics**：算法, algorithm-competitions, algorithms-implemented, artificial-intelligence-algorithms, 计算机科学, cpp, 数据结构, 教育, instructor-materials, 面试准备, 面试题, 机器学习, machine-learning-algorithms, 数学, 搜索, 排序
-
 
 ---
 
@@ -894,9 +809,6 @@ qBittorrent BitTorrent 客户端
 
 **Topics**：bittorrent, bittorrent-client, c-plus-plus, crossplatform, torrent, torrent-client
 
-**中文Topics**：bittorrent, bittorrent-client, c-plus-plus, 跨平台, torrent, torrent-client
-
-
 ---
 
 ### 32. MarlinFirmware/Marlin
@@ -922,8 +834,6 @@ Marlin 是针对 RepRap 3D 打印机的固件，针对 8 位和 32 位微控制�
 
 
 **Topics**：3d-printing, arduino, atmel, avr, esp32, firmware, hacktoberfest, reprap, stmicro
-
-
 
 ---
 
@@ -951,9 +861,6 @@ Cross-platform, customizable ML solutions for live and streaming media.
 
 **Topics**：android, audio-processing, c-plus-plus, calculator, computer-vision, deep-learning, framework, graph-based, graph-framework, inference, machine-learning, mediapipe, mobile-development, perception, pipeline-framework, stream-processing, video-processing
 
-**中文Topics**：android, 音频处理, c-plus-plus, calculator, 计算机视觉, 深度学习, 框架, graph-based, graph-framework, 推理, 机器学习, mediapipe, 移动开发, 感知, pipeline-framework, 流处理, 视频处理
-
-
 ---
 
 ### 34. ArduPilot/ardupilot
@@ -979,8 +886,6 @@ ArduPlane、ArduCopter、ArduRover、ArduSub 源
 
 
 **Topics**：arducopter, ardupilot, arduplane, ardurover, ardusub, autopilot, auv, copter, drone, dronekit, mavlink, plane, robotics, ros, rov, rover, sub, uas, uav, ugv
-
-
 
 ---
 
@@ -1008,9 +913,6 @@ DuckDB是一款分析型进程内SQL数据库管理系统
 
 **Topics**：analytics, database, embedded-database, olap, sql
 
-**中文Topics**：分析, 数据库, 嵌入式数据库, olap, sql
-
-
 ---
 
 ### 36. telegramdesktop/tdesktop
@@ -1036,9 +938,6 @@ Telegram 桌面版即时通讯应用
 
 
 **Topics**：messenger, multi-platform, telegram, telegram-desktop, telegram-solution
-
-**中文Topics**：messenger, 多平台, telegram, telegram-desktop, telegram-solution
-
 
 ---
 
@@ -1066,9 +965,6 @@ A library that provides an embeddable, persistent key-value store for fast stora
 
 **Topics**：database, storage-engine
 
-**中文Topics**：数据库, 存储引擎
-
-
 ---
 
 ### 38. LizardByte/Sunshine
@@ -1094,9 +990,6 @@ Moonlight 的自托管游戏串流主机。
 
 
 **Topics**：cpp, docker, flathub-pkg, game-stream, game-streaming, game-streaming-server, geforce-experience, homebrew-pkg, maintainer-wanted, moonlight, pacman-pkg, remote-desktop, replicator-custom-issues, replicator-release-notifications, rtd, winget-pkg
-
-**中文Topics**：cpp, docker, flathub-pkg, game-stream, game-streaming, game-streaming-server, geforce-experience, homebrew-pkg, maintainer-wanted, moonlight, pacman-pkg, remote-desktop, replicator-custom-issues, replicator-release-notifications, rtd, winget-pkg
-
 
 ---
 
@@ -1124,8 +1017,6 @@ Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library
 
 **Topics**：distributed-systems, gbdt, gbm, gbrt, machine-learning, xgboost
 
-
-
 ---
 
 ### 40. ApolloAuto/apollo
@@ -1151,9 +1042,6 @@ An open autonomous driving platform
 
 
 **Topics**：apollo, autonomous-driving, autonomous-vehicles, autonomy, self-driving-car
-
-**中文Topics**：["apollo", "autonomous-driving", "autonomous-vehicles", "autonomy", "self-driving-car"]
-
 
 ---
 
@@ -1181,8 +1069,6 @@ FreeCAD 的官方源代码，一个免费的开源多平台 3D 参数化建模�
 
 **Topics**：3d, 3d-printing, architecture, bim, cad, cam, coin, engineering, fem, freecad, linux, macos, opencascade, windows
 
-
-
 ---
 
 ### 42. microsoft/calculator
@@ -1208,8 +1094,6 @@ Windows 计算器：Windows 附带的简单但功能强大的计算器
 
 
 **Topics**：cpp, csharp, uwp, windows, windows-10, windows-11, xaml
-
-
 
 ---
 
@@ -1237,9 +1121,6 @@ Hyprland 是一个独立、高度可定制、动态平铺的 Wayland 合成器�
 
 **Topics**：compositor, cpp26, wayland, wayland-compositor
 
-**中文Topics**：compositor, cpp26, wayland, wayland-compositor
-
-
 ---
 
 ### 44. facebook/folly
@@ -1265,8 +1146,6 @@ Facebook 开发和使用的开源 C++ 库。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1294,9 +1173,6 @@ Serenity 操作系统 🐞
 
 **Topics**：browser, c-plus-plus, desktop-environment, kernel, operating-system, os, unix
 
-**中文Topics**：browser, c-plus-plus, 桌面环境, 内核, 操作系统, os, unix
-
-
 ---
 
 ### 46. ariya/phantomjs
@@ -1322,9 +1198,6 @@ Scriptable Headless Browser
 
 
 **Topics**：automation, headless, headless-browser, phantomjs
-
-**中文Topics**：自动化, headless, headless-browser, 幻影
-
 
 ---
 
@@ -1352,9 +1225,6 @@ SRS 是一款简单、高效的实时媒体服务器，支持 RTMP、WebRTC、HL
 
 **Topics**：audio, c, c-plus-plus, dash, hevc, hls, live, live-streaming, low-latency, media-server, multimedia, prometheus-exporter, rtmp, server-side, srt, streaming, video, video-conferencing, video-streaming, webrtc
 
-**中文Topics**：声音的, c, c-加-加, 短跑, 乙肝病毒, 高斯, 居住, 直播, 低延迟, 媒体服务器, 多媒体, 普罗米修斯出口商, rtmp, 服务器端, srt, 流媒体, 视频, 视频会议, 视频流, 网络RTC
-
-
 ---
 
 ### 48. mongodb/mongo
@@ -1380,8 +1250,6 @@ MongoDB 数据库
 
 
 **Topics**：c-plus-plus, database, mongodb, nosql
-
-
 
 ---
 
@@ -1409,9 +1277,6 @@ Carbon Language 的主仓库：文档、设计、实现和相关工具。（注�
 
 **Topics**：carbon-lang, compiler, cpp, experimental, experimental-language, language, programming-language
 
-**中文Topics**：carbon-lang, 编译器, cpp, 实验性, experimental-language, 语言, 编程语言
-
-
 ---
 
 ### 50. gabime/spdlog
@@ -1437,8 +1302,6 @@ Fast C++ logging library.
 
 
 **Topics**：cpp, cpp11, header-only, logging, spdlog
-
-
 
 ---
 
@@ -1466,8 +1329,6 @@ Cloud-native high-performance edge/middle/service proxy
 
 **Topics**：cars, cats, cats-over-dogs, cncf, corgis, more-cats, nanoservices, rocket-ships
 
-
-
 ---
 
 ### 52. notepad-plus-plus/notepad-plus-plus
@@ -1493,8 +1354,6 @@ Notepad++ 官方存储库
 
 
 **Topics**：editor, notepad, notepad-official, windows
-
-
 
 ---
 
@@ -1522,9 +1381,6 @@ An MCP-based chatbot | 一个基于MCP的聊天机器人
 
 **Topics**：chatbot, esp32, mcp
 
-**中文Topics**：["chatbot", "esp32", "mcp"]
-
-
 ---
 
 ### 54. microsoft/WSL
@@ -1550,8 +1406,6 @@ Windows Subsystem for Linux
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1579,8 +1433,6 @@ Android实时显示控制软件
 
 **Topics**：android, qt
 
-
-
 ---
 
 ### 56. shadps4-emu/shadPS4
@@ -1606,8 +1458,6 @@ PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++
 
 
 **Topics**：cpp, cpp23, emulation, emulator, imgui, linux, macos, playstation4, ps4, sdl3, vulkan, windows
-
-
 
 ---
 
@@ -1635,8 +1485,6 @@ Arduino 的 ESP8266 核心
 
 **Topics**：-
 
-
-
 ---
 
 ### 58. aristocratos/btop
@@ -1662,8 +1510,6 @@ A monitor of resources
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1691,9 +1537,6 @@ Compatibility tool for Steam Play based on Wine and additional components
 
 **Topics**：proton
 
-**中文Topics**：proton
-
-
 ---
 
 ### 60. argotorg/solidity
@@ -1719,8 +1562,6 @@ Solidity，智能合约编程语言
 
 
 **Topics**：blockchain, cpp, ethereum, hacktoberfest, language, programming-language, smartcontracts, solidity
-
-
 
 ---
 
@@ -1748,8 +1589,6 @@ Powerful yet simple to use screenshot software :desktop_computer: :camera_flash:
 
 **Topics**：capture, cross-platform, free-software, gnu-linux, gui, hacktoberfest, image-editing, qt, screenshot
 
-
-
 ---
 
 ### 62. PX4/PX4-Autopilot
@@ -1775,8 +1614,6 @@ PX4自动驾驶仪软件
 
 
 **Topics**：autonomous, autopilot, avoidance, dds, drone, dronecode, drones, fixed-wing, mavlink, mavros, multicopter, pixhawk, px4, qgroundcontrol, ros, ros2, uas, uav, ugv
-
-
 
 ---
 
@@ -1804,9 +1641,6 @@ Share a single keyboard and mouse between multiple computers.
 
 **Topics**：keyboard, keyboard-emulation, mouse, mouse-emulation, network
 
-**中文Topics**：["keyboard", "keyboard-emulation", "mouse", "mouse-emulation", "network"]
-
-
 ---
 
 ### 64. emscripten-core/emscripten
@@ -1832,8 +1666,6 @@ Emscripten：LLVM 到 WebAssembly 编译器
 
 
 **Topics**：emscripten, hacktoberfest, wasm, webassembly
-
-
 
 ---
 
@@ -1861,9 +1693,6 @@ DeepSpeech 是一款开源嵌入式（离线、设备端）语音转文字引擎
 
 **Topics**：deep-learning, deepspeech, embedded, machine-learning, neural-networks, offline, on-device, speech-recognition, speech-to-text, tensorflow
 
-**中文Topics**：["deep-learning", "deepspeech", "embedded", "machine-learning", "neural-networks", "offline", "on-device", "speech-recognition", "speech-to-text", "tensorflow"]
-
-
 ---
 
 ### 66. dragonflydb/dragonfly
@@ -1889,8 +1718,6 @@ Redis 和 Memcached 的现代替代品
 
 
 **Topics**：cache, cpp, database, fibers, in-memory, in-memory-database, key-value, keydb, memcached, message-broker, multi-threading, nosql, redis, valkey, vector-search
-
-
 
 ---
 
@@ -1918,8 +1745,6 @@ PArallel分布式深度学习：来自工业实践的机器学习框架（『飞
 
 **Topics**：deep-learning, distributed-training, efficiency, machine-learning, neural-network, paddlepaddle, python, scalability
 
-
-
 ---
 
 ### 68. taichi-dev/taichi
@@ -1945,8 +1770,6 @@ Productive, portable, and performant GPU programming in Python.
 
 
 **Topics**：computer-graphics, differentiable-programming, gpu, gpu-programming, sparse-computation, taichi
-
-
 
 ---
 
@@ -1974,8 +1797,6 @@ FlatBuffers：内存高效的序列化库
 
 **Topics**：c, c-plus-plus, c-sharp, cross-platform, flatbuffers, go, grpc, java, javascript, json-parser, marshalling, mmap, protobuf, python, rpc, rust, serialization, serialization-library, typescript, zero-copy
 
-
-
 ---
 
 ### 70. v8/v8
@@ -2001,8 +1822,6 @@ V8 Git 仓库的官方镜像
 
 
 **Topics**：compiler, interpreter, javascript, javascript-engine, virtual-machine
-
-
 
 ---
 
@@ -2030,8 +1849,6 @@ FinceptTerminal 是一款现代金融应用程序，提供先进的市场分析�
 
 **Topics**：ai-agents, algorithmic-trading, bloomberg-terminal, cpp, finance, financial-markets, fintech, good-first-issue, investment, investment-research, machine-learning, opensource, python, qt, quantitative-finance, stock-market, trading
 
-
-
 ---
 
 ### 72. keepassxreboot/keepassxc
@@ -2057,8 +1874,6 @@ KeePassXC 是 Windows 应用程序“KeePass Password Safe”的跨平台社区�
 
 
 **Topics**：cross-platform, hacktoberfest, keepass, keepassxc, linux, macos, password, password-manager, privacy, security, windows, yubikey
-
-
 
 ---
 
@@ -2086,8 +1901,6 @@ Lightweight, Portable, Flexible Distributed/Mobile Deep Learning with Dynamic, M
 
 **Topics**：mxnet
 
-
-
 ---
 
 ### 74. changkun/modern-cpp-tutorial
@@ -2113,8 +1926,6 @@ Lightweight, Portable, Flexible Distributed/Mobile Deep Learning with Dynamic, M
 
 
 **Topics**：cpp, cpp-tutorial, cpp11, cpp14, cpp17, cpp20, modern-cpp
-
-
 
 ---
 
@@ -2142,9 +1953,6 @@ The open-source database for the realtime web.
 
 **Topics**：-
 
-**中文Topics**：[]
-
-
 ---
 
 ### 76. xbmc/xbmc
@@ -2170,8 +1978,6 @@ Kodi 是一款屡获殊荣的免费开源家庭影院/媒体中心软件和数�
 
 
 **Topics**：android, c-plus-plus, entertainment-hub, hacktoberfest, home-theater, ios, kodi, linux, macos, media-center, media-player, multimedia, python, windows-desktop, windows-uwp, xbmc, xml
-
-
 
 ---
 
@@ -2199,8 +2005,6 @@ ncnn是一个针对移动平台优化的高性能神经网络推理框架
 
 **Topics**：android, arm-neon, artificial-intelligence, caffe, darknet, deep-learning, high-preformance, inference, ios, keras, mlir, mxnet, ncnn, neural-network, onnx, pytorch, riscv, simd, tensorflow, vulkan
 
-
-
 ---
 
 ### 78. ml-explore/mlx
@@ -2226,9 +2030,6 @@ MLX：面向 Apple 芯片的数组框架
 
 
 **Topics**：mlx
-
-**中文Topics**：["mlx"]
-
 
 ---
 
@@ -2256,8 +2057,6 @@ Command & Conquer: Remastered Collection
 
 **Topics**：command-and-conquer, open-source, real-time-strategy, rts
 
-
-
 ---
 
 ### 80. cocos2d/cocos2d-x
@@ -2283,8 +2082,6 @@ Cocos2d-x 是一套开源、跨平台的游戏开发工具，被全球数百万�
 
 
 **Topics**：android, c-plus-plus, cocos2d, cocos2d-x, game-development, game-engine, gamedev, ios, linx, lua, metal, windows
-
-
 
 ---
 
@@ -2312,8 +2109,6 @@ WinGet 是 Windows 包管理器。该项目包括 CLI（命令行界面）、Pow
 
 **Topics**：command-line, package-manager, windows, winget
 
-
-
 ---
 
 ### 82. redis/RedisDesktopManager
@@ -2337,8 +2132,6 @@ WinGet 是 Windows 包管理器。该项目包括 CLI（命令行界面）、Pow
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2366,8 +2159,6 @@ A modern formatting library
 
 **Topics**：c-plus-plus, chrono, cpp, cross-platform, floating-point, formatting, multiplatform, output, performance, printf, ranges, unicode
 
-
-
 ---
 
 ### 84. espressif/arduino-esp32
@@ -2393,8 +2184,6 @@ Arduino core for the ESP32 family of SoCs
 
 
 **Topics**：arduino, esp-idf, esp32
-
-
 
 ---
 
@@ -2422,8 +2211,6 @@ DB Browser for SQLite (DB4S) 项目的官方主页。以前称为“SQLite 数�
 
 **Topics**：c-plus-plus, cross-platform, database, database-browser, database-gui, sqlite, sqlitebrowser
 
-
-
 ---
 
 ### 86. typesense/typesense
@@ -2449,8 +2236,6 @@ Algolia + Pinecone 的开源替代方案以及 ElasticSearch 的更易于使用�
 
 
 **Topics**：algolia, datastore, elasticsearch, enterprise-search, faceting, full-text-search, fuzzy-search, geosearch, in-memory, instantsearch, merchandising, pinecone, search, search-engine, semantic-search, similarity-search, site-search, synonyms, typo-tolerance, vector-search
-
-
 
 ---
 
@@ -2478,8 +2263,6 @@ SQL 支持的操作系统检测、监控和分析。
 
 **Topics**：hacktoberfest, intrusion-detection, monitoring, security, sql
 
-
-
 ---
 
 ### 88. ssloy/tinyrenderer
@@ -2505,8 +2288,6 @@ A brief computer graphics / rendering course
 
 
 **Topics**：3d, 3d-graphics, c-plus-plus, computer-graphics, cpp, engine, fun, graphics, images, learning, opengl, picture, pixels, rasterizer, rendering, rendering-engine, rendering-pipeline, shaders, software-rendering, tutorial
-
-
 
 ---
 
@@ -2534,8 +2315,6 @@ Distribute and run LLMs with a single file.
 
 **Topics**：cross-platform, gguf, llama-cpp, local-ai, local-inference, local-llm, open-source-ai, single-file-executable, speech-to-text
 
-
-
 ---
 
 ### 90. microsoft/onnxruntime
@@ -2561,8 +2340,6 @@ ONNX Runtime：跨平台、高性能机器学习推理和训练加速器
 
 
 **Topics**：ai-framework, deep-learning, hardware-acceleration, machine-learning, neural-networks, onnx, pytorch, scikit-learn, tensorflow
-
-
 
 ---
 
@@ -2590,8 +2367,6 @@ Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js 
 
 **Topics**：aarch64, arm64, avx2, avx512, c-plus-plus, clang, clang-cl, cpp11, gcc-compiler, json, json-parser, json-pointer, loongarch, loongarch64, neon, risc-v, simd, sse42, vs2019, x64
 
-
-
 ---
 
 ### 92. ceph/ceph
@@ -2617,8 +2392,6 @@ Ceph 是一个分布式对象、块和文件存储平台
 
 
 **Topics**：block-storage, cloud-storage, distributed-file-system, distributed-storage, erasure-coding, fuse, hdfs, high-performance, highly-available, iscsi, kubernetes, nfs, nvme-over-fabrics, object-store, posix, replication, s3, smb, software-defined-storage, storage
-
-
 
 ---
 
@@ -2646,9 +2419,6 @@ Ceph 是一个分布式对象、块和文件存储平台
 
 **Topics**：cpp, http-server, tinywebserver, webbench, webserver
 
-**中文Topics**：cpp, http服务器, tinywebserver, webbench, web服务器
-
-
 ---
 
 ### 94. MaaAssistantArknights/MaaAssistantArknights
@@ -2674,8 +2444,6 @@ Ceph 是一个分布式对象、块和文件存储平台
 
 
 **Topics**：arknights, computer-vision, maa
-
-
 
 ---
 
@@ -2703,8 +2471,6 @@ Open source simulator for autonomous vehicles built on Unreal Engine / Unity, fr
 
 **Topics**：ai, airsim, artificial-intelligence, autonomous-quadcoptor, autonomous-vehicles, computer-vision, control-systems, cross-platform, deep-reinforcement-learning, deeplearning, drones, pixhawk, platform-independent, research, self-driving-car, simulator, unreal-engine
 
-
-
 ---
 
 ### 96. catchorg/Catch2
@@ -2730,8 +2496,6 @@ A modern, C++-native, test framework for unit-tests, TDD and BDD - using C++14, 
 
 
 **Topics**：bdd, cpp, cpp14, framework, no-dependencies, tdd, test-framework, testing
-
-
 
 ---
 
@@ -2759,8 +2523,6 @@ LeetCode 问题的解决方案
 
 **Topics**：-
 
-
-
 ---
 
 ### 98. lightgbm-org/LightGBM
@@ -2786,8 +2548,6 @@ A fast, distributed, high performance gradient boosting (GBT, GBDT, GBRT, GBM or
 
 
 **Topics**：data-mining, decision-trees, distributed, gbdt, gbm, gbrt, gradient-boosting, kaggle, lightgbm, machine-learning, microsoft, parallel, python, r
-
-
 
 ---
 
@@ -2815,8 +2575,6 @@ Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi!
 
 **Topics**：esp32, esp8266, hacktoberfest, led, light
 
-
-
 ---
 
 ### 100. trojan-gfw/trojan
@@ -2842,8 +2600,6 @@ An unidentifiable mechanism that helps you bypass GFW.
 
 
 **Topics**：anticensorship, antisurveillance, bypass-gfw, censorship-circumvention, china, gfw, trojan
-
-
 
 ---
 

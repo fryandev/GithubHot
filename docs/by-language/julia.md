@@ -1,7 +1,7 @@
 # 💻 Julia 热门项目
 
 > 使用 Julia 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2** 个项目
 
@@ -33,9 +33,6 @@ Julia编程语言。
 
 **Topics**：hacktoberfest, hpc, julia, julia-language, julialang, machine-learning, numerical, programming-language, science, scientific
 
-**中文Topics**：hacktoberfest, hpc, julia, julia语言, julialang, 机器学习, 数值计算, 编程语言, 科学, 科学计算
-
-
 ---
 
 ### 2. FluxML/Flux.jl
@@ -61,8 +58,6 @@ Relax! Flux is the ML library that doesn't make you tensor
 
 
 **Topics**：data-science, deep-learning, flux, machine-learning, neural-networks, the-human-brain
-
-
 
 ---
 

@@ -1,7 +1,7 @@
 # ⭐⭐ 非常热门 - 第 15 页
 
 > ⭐⭐ 非常热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2006** 个项目
 （第 15/21 页）
@@ -33,8 +33,6 @@ bluetooth mesh chat, IRC vibes
 
 **Topics**：-
 
-
-
 ---
 
 ### 1402. Tencent/ncnn
@@ -60,8 +58,6 @@ ncnn是一个针对移动平台优化的高性能神经网络推理框架
 
 
 **Topics**：android, arm-neon, artificial-intelligence, caffe, darknet, deep-learning, high-preformance, inference, ios, keras, mlir, mxnet, ncnn, neural-network, onnx, pytorch, riscv, simd, tensorflow, vulkan
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Powerful menu bar manager for macOS
 
 **Topics**：macos, macos-app, menu-bar, menubar, menubar-app, status-bar, statusbar, swift, swiftui, utility
 
-
-
 ---
 
 ### 1404. RikkaApps/Shizuku
@@ -116,8 +110,6 @@ Using system APIs directly with adb/root privileges from normal apps through a J
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -145,8 +137,6 @@ A high quality UI Toolkit built on Vue.js 2.0
 
 **Topics**：components, css, design-systems, frontend, iview, javascript, ui-design, ui-kit, vue, vue-components
 
-
-
 ---
 
 ### 1406. tree-sitter/tree-sitter
@@ -172,8 +162,6 @@ An incremental parsing system for programming tools
 
 
 **Topics**：c, incremental, parser, parsing, rust, tree-sitter, wasm
-
-
 
 ---
 
@@ -201,8 +189,6 @@ A full-featured, hackable Next.js AI chatbot built by Vercel
 
 **Topics**：ai, chatgpt, nextjs, react, redis, shadcn-ui, vercel
 
-
-
 ---
 
 ### 1408. huggingface/open-r1
@@ -228,8 +214,6 @@ DeepSeek-R1全开放复刻
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -257,8 +241,6 @@ The easiest way to run WireGuard VPN + Web-based Admin UI.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1410. dwmkerr/hacker-laws
@@ -284,8 +266,6 @@ The easiest way to run WireGuard VPN + Web-based Admin UI.
 
 
 **Topics**：coding, computerscience, laws, principles
-
-
 
 ---
 
@@ -313,8 +293,6 @@ The easiest way to run WireGuard VPN + Web-based Admin UI.
 
 **Topics**：algorithms, data-structures, hacktoberfest, rust, rust-lang
 
-
-
 ---
 
 ### 1412. deepset-ai/haystack
@@ -340,8 +318,6 @@ Open-source AI orchestration framework for building context-engineered, producti
 
 
 **Topics**：agent, agents, ai, gemini, generative-ai, gpt-4, information-retrieval, large-language-models, llm, machine-learning, nlp, orchestration, python, pytorch, question-answering, rag, retrieval-augmented-generation, semantic-search, summarization, transformers
-
-
 
 ---
 
@@ -369,8 +345,6 @@ A curated list of awesome computer vision resources
 
 **Topics**：-
 
-
-
 ---
 
 ### 1414. kriasoft/react-starter-kit
@@ -396,8 +370,6 @@ Modern React starter kit with Bun, TypeScript, Tailwind CSS, tRPC, Stripe, and C
 
 
 **Topics**：better-auth, boilerplate, bun, cloudflare, cloudflare-workers, drizzle-orm, gcp, hono, neon, nodejs, react, saas, shadcn-ui, starter-kit, tailwindcss, tanstack-router, template, trpc, typescript, vite
-
-
 
 ---
 
@@ -425,8 +397,6 @@ PyTorch 的图神经网络库
 
 **Topics**：deep-learning, geometric-deep-learning, graph-convolutional-networks, graph-neural-networks, pytorch
 
-
-
 ---
 
 ### 1416. ente-io/ente
@@ -452,9 +422,6 @@ PyTorch 的图神经网络库
 
 
 **Topics**：2fa, android, authy, e2ee, encryption, end-to-end-encryption, flutter, golang, google-photos, google-photos-alternative, ios, opensource, photos, privacy, privacy-tools, typescript, zero-knowledge
-
-**中文Topics**：["2fa", "android", "authy", "e2ee", "encryption", "end-to-end-encryption", "flutter", "golang", "google-photos", "google-photos-alternative", "ios", "opensource", "photos", "privacy", "privacy-tools", "typescript", "zero-knowledge"]
-
 
 ---
 
@@ -482,8 +449,6 @@ gRPC的Go语言实现。基于 HTTP/2 的 RPC
 
 **Topics**：dogs-over-cats, giant-robots, go, golang, grpc, hacktoberfest, microservices, not-nanoservices, proto, rpc
 
-
-
 ---
 
 ### 1418. kavishdevar/librepods
@@ -509,8 +474,6 @@ AirPods 从苹果的生态系统中解放出来。
 
 
 **Topics**：accessiblity, airpods, android, battery-monitor, conversational-awareness, ear-detection, hearing-aid, hearing-aids, linux, reverse-engineering
-
-
 
 ---
 
@@ -538,8 +501,6 @@ completely free for everyone. Its build-in Flutter Dart.
 
 **Topics**：cross-platform, flutter, flutter-app, flutter-apps, flutter-demo, flutter-examples, flutter-material, flutter-ui, flutter-widget
 
-
-
 ---
 
 ### 1420. tayllan/awesome-algorithms
@@ -565,8 +526,6 @@ A curated list of awesome places to learn and/or practice algorithms.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -594,8 +553,6 @@ A curated list of awesome places to learn and/or practice algorithms.
 
 **Topics**：book, database, ddia, distributed-systems
 
-
-
 ---
 
 ### 1422. zhaoolee/ChromeAppHeroes
@@ -621,8 +578,6 @@ A curated list of awesome places to learn and/or practice algorithms.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -650,9 +605,6 @@ MLX：面向 Apple 芯片的数组框架
 
 **Topics**：mlx
 
-**中文Topics**：["mlx"]
-
-
 ---
 
 ### 1424. johnpapa/angular-styleguide
@@ -678,8 +630,6 @@ Angular 风格指南：Angular 开发团队通过良好实践提供一致性的�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -707,8 +657,6 @@ DeepTutor：代理原生、开源的个性化辅导。 https://deeptutor.info/�
 
 **Topics**：ai-agents, ai-tutor, clawdbot, cli-tool, deepresearch, interactive-learning, large-language-models, multi-agent-systems, rag
 
-
-
 ---
 
 ### 1426. cloudflare/pingora
@@ -734,9 +682,6 @@ A library for building fast, reliable and evolvable network services.
 
 
 **Topics**：-
-
-**中文Topics**：[]
-
 
 ---
 
@@ -764,9 +709,6 @@ A code-searching tool similar to ack, but faster.
 
 **Topics**：ag, c, command-line-tool, pcre, search-in-text, silver-searcher
 
-**中文Topics**：["ag", "c", "command-line-tool", "pcre", "search-in-text", "silver-searcher"]
-
-
 ---
 
 ### 1428. plausible/analytics
@@ -792,9 +734,6 @@ Open source, privacy-first web analytics. Lightweight, cookie-free Google Analyt
 
 
 **Topics**：analytics, analytics-dashboard, clickhouse, elixir, google-analytics, marketing, open-source-analytics, phoenix, plausible-analytics, postgresql, privacy, privacy-friendly, self-hosted, simple-analytics, statistics, tailwindcss, web-analytics, website-analytics, website-stats, website-tracking
-
-**中文Topics**：["analytics", "analytics-dashboard", "clickhouse", "elixir", "google-analytics", "marketing", "open-source-analytics", "phoenix", "plausible-analytics", "postgresql", "privacy", "privacy-friendly", "self-hosted", "simple-analytics", "statistics", "tailwindcss", "web-analytics", "website-analytics", "website-stats", "website-tracking"]
-
 
 ---
 
@@ -822,9 +761,6 @@ Monitor for any changes in your node.js application and automatically restart th
 
 **Topics**：node, nodemon, watch
 
-**中文Topics**：["node", "nodemon", "watch"]
-
-
 ---
 
 ### 1430. vuejs/vuepress
@@ -850,8 +786,6 @@ Monitor for any changes in your node.js application and automatically restart th
 
 
 **Topics**：blog-engine, docs-generator, seo, static-site-generator, vue, vuepress
-
-
 
 ---
 
@@ -879,8 +813,6 @@ Monitor for any changes in your node.js application and automatically restart th
 
 **Topics**：api-documentation, documentation-generator, documentation-tool, hacktoberfest, openapi, openapi-specification, openapi3, openapi31, reactjs, redoc, swagger
 
-
-
 ---
 
 ### 1432. LazyVim/LazyVim
@@ -906,9 +838,6 @@ Neovim config for the lazy
 
 
 **Topics**：neovim, neovim-conf, neovim-config, neovim-configuration, neovim-plugin, nvim
-
-**中文Topics**：["neovim", "neovim-conf", "neovim-config", "neovim-configuration", "neovim-plugin", "nvim"]
-
 
 ---
 
@@ -936,8 +865,6 @@ A command-line benchmarking tool
 
 **Topics**：benchmark, cli, command-line, rust, terminal, tool
 
-
-
 ---
 
 ### 1434. HarisIqbal88/PlotNeuralNet
@@ -964,8 +891,6 @@ Latex code for making neural networks diagrams
 
 **Topics**：deep-neural-networks, latex
 
-
-
 ---
 
 ### 1435. zergtant/pytorch-handbook
@@ -989,9 +914,6 @@ pytorch handbook是一本开源的书籍，目标是帮助那些希望和使用P
 
 
 **Topics**：deep-learning, machine-learning, neural-network, pytorch, pytorch-handbook, pytorch-tutorials
-
-**中文Topics**：深度学习, 机器学习, 神经网络, pytorch, pytorch 手册, pytorch 教程
-
 
 ---
 
@@ -1019,8 +941,6 @@ Build full-stack apps on your own infrastructure.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1437. microsoft/cascadia-code
@@ -1047,8 +967,6 @@ This is a fun, new monospaced font that includes programming ligatures and is de
 
 **Topics**：-
 
-
-
 ---
 
 ### 1438. fengdu78/deeplearning_ai_books
@@ -1072,9 +990,6 @@ deeplearning.ai（吴恩达老师的深度学习课程笔记及资源）
 
 
 **Topics**：deeplearning-ai
-
-**中文Topics**：深度学习人工智能
-
 
 ---
 
@@ -1102,8 +1017,6 @@ OpenAI GPT（生成式预训练变压器）训练的最小 PyTorch 重新实现
 
 **Topics**：-
 
-
-
 ---
 
 ### 1440. mdbootstrap/mdb-ui-kit
@@ -1129,8 +1042,6 @@ Bootstrap 5 和 Material Design UI 套件
 
 
 **Topics**：bootstrap, bootstrap-material, bootstrap-template, bootstrap-theme, bootstrap-themes, bootstrap-ui-kit, bootstrap5, css, framework, html, javascript, material, material-design, uikit
-
-
 
 ---
 
@@ -1158,8 +1069,6 @@ The fastest HTTP/2 Go Web Framework. New, modern and easy to learn. Fast develop
 
 **Topics**：dependency-injection, go, golang, http2, iris, mvc, sessions, web-framework, websocket
 
-
-
 ---
 
 ### 1442. PostgREST/postgrest
@@ -1185,8 +1094,6 @@ REST API for any Postgres database
 
 
 **Topics**：api, automatic-api, database, haskell, http, pg, pgsql, postgres, postgresql, postgrest, rest, server, sql
-
-
 
 ---
 
@@ -1214,9 +1121,6 @@ OpenFaaS —— 让无服务器函数变得简单
 
 **Topics**：docker, faas, functions, functions-as-a-service, gitops, golang, k8s, kubernetes, lambda, nodejs, paas, prometheus, serverless, serverless-functions
 
-**中文Topics**：["docker", "faas", "functions", "functions-as-a-service", "gitops", "golang", "k8s", "kubernetes", "lambda", "nodejs", "paas", "prometheus", "serverless", "serverless-functions"]
-
-
 ---
 
 ### 1444. rstacruz/nprogress
@@ -1242,9 +1146,6 @@ For slim progress bars like on YouTube, Medium, etc
 
 
 **Topics**：-
-
-**中文Topics**：[]
-
 
 ---
 
@@ -1272,9 +1173,6 @@ Google Workspace CLI —— 一个用于 Drive、Gmail、Calendar、Sheets、Doc
 
 **Topics**：agent-skills, ai-agent, automation, cli, discovery-api, gemini-cli-extension, google-admin, google-api, google-calendar, google-chat, google-docs, google-drive, google-sheets, google-workspace, oauth2, rust
 
-**中文Topics**：["agent-skills", "ai-agent", "automation", "cli", "discovery-api", "gemini-cli-extension", "google-admin", "google-api", "google-calendar", "google-chat", "google-docs", "google-drive", "google-sheets", "google-workspace", "oauth2", "rust"]
-
-
 ---
 
 ### 1446. doocs/source-code-hunter
@@ -1298,9 +1196,6 @@ Google Workspace CLI —— 一个用于 Drive、Gmail、Calendar、Sheets、Doc
 
 
 **Topics**：dubbo, mybatis, netty, redis, sourcecode-analysis, spring
-
-**中文Topics**：达博, 我的鞋, 网蒂, redis, 源代码分析, 春天
-
 
 ---
 
@@ -1328,8 +1223,6 @@ Go 的结构化、可插入日志记录。
 
 **Topics**：go, logging, logrus
 
-
-
 ---
 
 ### 1448. supermemoryai/supermemory
@@ -1355,8 +1248,6 @@ Memory engine and app that is extremely fast, scalable. The Memory API for the A
 
 
 **Topics**：agent-memory, ai-memory, cloudflare-kv, cloudflare-pages, cloudflare-workers, drizzle-orm, memory, postgres, remix, tailwindcss, typescript, vite
-
-
 
 ---
 
@@ -1384,8 +1275,6 @@ p5.j​​s 是一个客户端 JS 平台，使艺术家、设计师、学生和�
 
 **Topics**：art, creative-coding, design, education, graphics, html, javascript, learning, p5js, processing, sound
 
-
-
 ---
 
 ### 1450. hcengineering/platform
@@ -1412,9 +1301,6 @@ Huly —— 一站式项目管理平台（Linear、Jira、Slack、Notion、Motio
 
 **Topics**：applicant-tracking-system, chat-application, crm, crm-platform, hrms, human-resources, issue-management, issue-tracker, jira-alternative, project-management, qms, support, team-management, team-platform, wiki
 
-**中文Topics**：["applicant-tracking-system", "chat-application", "crm", "crm-platform", "hrms", "human-resources", "issue-management", "issue-tracker", "jira-alternative", "project-management", "qms", "support", "team-management", "team-platform", "wiki"]
-
-
 ---
 
 ### 1451. alibaba/flutter-go
@@ -1438,9 +1324,6 @@ flutter 开发者帮助 APP，包含 flutter 常用 140+ 组件的demo 演示与
 
 
 **Topics**：dart, flutter, flutter-demo, flutter-doc
-
-**中文Topics**：dart, 扑, 颤动演示, 颤动文档
-
 
 ---
 
@@ -1468,8 +1351,6 @@ Machine Learning Systems
 
 **Topics**：artificial-intelligence, cloud-ml, computer-systems, courseware, deep-learning, edge-machine-learning, embedded-ml, machine-learning, machine-learning-systems, mobile-ml, textbook, tinyml
 
-
-
 ---
 
 ### 1453. postgres/postgres
@@ -1495,8 +1376,6 @@ Mirror of the official PostgreSQL GIT repository. Note that this is just a *mirr
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1524,8 +1403,6 @@ Docker 备忘单
 
 **Topics**：cheet-sheet, docker
 
-
-
 ---
 
 ### 1455. RooCodeInc/Roo-Code
@@ -1551,8 +1428,6 @@ Roo Code 在代码编辑器中为您提供了整个 AI 代理开发团队。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1580,8 +1455,6 @@ Python Backtesting library for trading strategies
 
 **Topics**：backtesting, metaclass, python, trading
 
-
-
 ---
 
 ### 1457. maboloshi/github-chinese
@@ -1608,9 +1481,6 @@ GitHub 汉化插件，GitHub 中文化界面。
 
 **Topics**：github, greasyfork, macaque, tampermonkey, userscript, violentmonkey
 
-**中文Topics**：["github", "greasyfork", "macaque", "tampermonkey", "userscript", "violentmonkey"]
-
-
 ---
 
 ### 1458. Johnshall/Shadowrocket-ADBlock-Rules-Forever
@@ -1634,9 +1504,6 @@ GitHub 汉化插件，GitHub 中文化界面。
 
 
 **Topics**：adblock, gfw, proxy, shadowrocket, v2ray
-
-**中文Topics**：广告拦截, 防火墙, 代理, 暗影火箭, v2ray
-
 
 ---
 
@@ -1664,8 +1531,6 @@ LS 框架
 
 **Topics**：android, xposed
 
-
-
 ---
 
 ### 1460. wwebjs/whatsapp-web.js
@@ -1691,8 +1556,6 @@ A WhatsApp client library for NodeJS that connects through the WhatsApp Web brow
 
 
 **Topics**：api, bot, bot-api, hacktoberfest, whatsapp, whatsapp-api, whatsapp-bot, whatsapp-web, whatsapp-web-api
-
-
 
 ---
 
@@ -1720,9 +1583,6 @@ Next-generation ES module bundler
 
 **Topics**：-
 
-**中文Topics**：[]
-
-
 ---
 
 ### 1462. dapr/dapr
@@ -1748,8 +1608,6 @@ Dapr 是一个便携式运行时，用于跨云和边缘构建分布式应用程
 
 
 **Topics**：containers, event-driven, kubernetes, microservice, microservices, pubsub, serverless, sidecar, state-management
-
-
 
 ---
 
@@ -1777,8 +1635,6 @@ Dapr 是一个便携式运行时，用于跨云和边缘构建分布式应用程
 
 **Topics**：chatbot, chatgpt, foundation-models, gpt-4, instruction-tuning, llama, llama-2, llama2, llava, multi-modality, multimodal, vision-language-model, visual-language-learning
 
-
-
 ---
 
 ### 1464. electronicarts/CnC_Remastered_Collection
@@ -1804,8 +1660,6 @@ Command & Conquer: Remastered Collection
 
 
 **Topics**：command-and-conquer, open-source, real-time-strategy, rts
-
-
 
 ---
 
@@ -1833,8 +1687,6 @@ Command & Conquer: Remastered Collection
 
 **Topics**：dotnet, dotnet-core
 
-
-
 ---
 
 ### 1466. onlook-dev/onlook
@@ -1860,8 +1712,6 @@ The Cursor for Designers • An Open-Source AI-First Design tool • Visually bu
 
 
 **Topics**：ai, cursor, cursor-ai, design, design-to-code, drizzle, editor, figma, frontend, ide, low-code, nextjs, react, supabase, tailwindcss, typescript, ui, vibe-coding, vibecoding
-
-
 
 ---
 
@@ -1889,9 +1739,6 @@ A GPU-accelerated cross-platform terminal emulator and multiplexer written by @w
 
 **Topics**：rust, serial, serial-port, terminal, terminal-emulator, terminal-emulators
 
-**中文Topics**：["rust", "serial", "serial-port", "terminal", "terminal-emulator", "terminal-emulators"]
-
-
 ---
 
 ### 1468. langchain-ai/deepagents
@@ -1917,8 +1764,6 @@ The batteries-included agent harness.
 
 
 **Topics**：ai, deepagents, langchain, langgraph, python, typescript
-
-
 
 ---
 
@@ -1946,8 +1791,6 @@ ELT 管道和 AI 代理的开源数据移动 - 从 API、数据库和文件到�
 
 **Topics**：bigquery, change-data-capture, data, data-analysis, data-collection, data-engineering, data-integration, data-pipeline, elt, etl, java, mssql, mysql, pipeline, postgresql, python, redshift, s3, self-hosted, snowflake
 
-
-
 ---
 
 ### 1470. kovidgoyal/calibre
@@ -1973,8 +1816,6 @@ calibre 电子书管理器的官方源代码存储库
 
 
 **Topics**：calibre, ebook, ebook-formats, ebook-manager, ebook-reader, ebooks, epub, epub-generation, kindle, python
-
-
 
 ---
 
@@ -2002,8 +1843,6 @@ Collection of various algorithms in mathematics, machine learning, computer scie
 
 **Topics**：algorithm-challenges, algorithm-competitions, algorithms, c, community-driven, computer-science, data-structures, datastructures, education, educational, hacktoberfest, interview, interview-questions, learn-to-code, machine-learning, machine-learning-algorithms, mathematics, search, sort
 
-
-
 ---
 
 ### 1472. ranaroussi/yfinance
@@ -2029,8 +1868,6 @@ Download market data from Yahoo! Finance's API
 
 
 **Topics**：financial-data, fix-yahoo-finance, market-data, pandas, python, stock-data, yahoo-finance, yahoo-finance-api
-
-
 
 ---
 
@@ -2058,8 +1895,6 @@ Mastering Ethereum: 2nd Edition, by Andreas M. Antonopoulos, Gavin Wood, Carlo P
 
 **Topics**：blockchain, book, dapp, devp2p, embark, ethereum, oreilly, smart-contracts, solidity, token, truffle-framework, web3js
 
-
-
 ---
 
 ### 1474. openai/symphony
@@ -2085,8 +1920,6 @@ Symphony 将项目工作转变为孤立的、自主的实施运行，允许团�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2114,9 +1947,6 @@ Symphony 将项目工作转变为孤立的、自主的实施运行，允许团�
 
 **Topics**：android, f-droid, jetpack-compose, kotlin, material-design, youtube-dl, youtube-downloader, yt-dlp
 
-**中文Topics**：["android", "f-droid", "jetpack-compose", "kotlin", "material-design", "youtube-dl", "youtube-downloader", "yt-dlp"]
-
-
 ---
 
 ### 1476. radareorg/radare2
@@ -2142,8 +1972,6 @@ UNIX-like reverse engineering framework and command-line toolset
 
 
 **Topics**：binary-analysis, c, commandline, disassembler, forensics, hacktoberfest, malware-analysis, radare2, reverse-engineering, security
-
-
 
 ---
 
@@ -2171,9 +1999,6 @@ Google Chromium, sans integration with Google
 
 **Topics**：chromium, control, google-chromium, inox, iridium, privacy, transparency
 
-**中文Topics**：["chromium", "control", "google-chromium", "inox", "iridium", "privacy", "transparency"]
-
-
 ---
 
 ### 1478. node-red/node-red
@@ -2199,8 +2024,6 @@ Low-code programming for event-driven applications
 
 
 **Topics**：flow-based-programming, javascript, low-code, node-red, openjs-foundation, visual-programming
-
-
 
 ---
 
@@ -2228,8 +2051,6 @@ WinGet 是 Windows 包管理器。该项目包括 CLI（命令行界面）、Pow
 
 **Topics**：command-line, package-manager, windows, winget
 
-
-
 ---
 
 ### 1480. tobi/qmd
@@ -2255,9 +2076,6 @@ mini cli search engine for your docs, knowledge bases, meeting notes, whatever. 
 
 
 **Topics**：-
-
-**中文Topics**：[]
-
 
 ---
 
@@ -2285,8 +2103,6 @@ Javascript audio library for the modern web.
 
 **Topics**：audio, audio-library, howler, html5-audio, javascript, playback, volume, web-audio
 
-
-
 ---
 
 ### 1482. stretchr/testify
@@ -2312,8 +2128,6 @@ A toolkit with common assertions and mocks that plays nicely with the standard l
 
 
 **Topics**：assertions, go, golang, mocking, testify, testing, toolkit
-
-
 
 ---
 
@@ -2341,8 +2155,6 @@ A toolkit with common assertions and mocks that plays nicely with the standard l
 
 **Topics**：android, awesome, awesome-list, conferences, hackathon, react, students, udacity
 
-
-
 ---
 
 ### 1484. greensock/GSAP
@@ -2368,8 +2180,6 @@ GSAP（GreenSock 动画平台），现代 Web 的 JavaScript 动画库
 
 
 **Topics**：animation, gsap, javascript, javascript-library, scroll
-
-
 
 ---
 
@@ -2397,8 +2207,6 @@ For empowering community 🌱
 
 **Topics**：community, discussion, feedback, hacktoberfest, open-source, rails, ruby
 
-
-
 ---
 
 ### 1486. yudaocode/SpringBoot-Labs
@@ -2422,9 +2230,6 @@ For empowering community 🌱
 
 
 **Topics**：activemq, dubbo, kafka, rabbitmq, rocketmq, spring-boot, spring-cloud, spring-cloud-alibaba
-
-**中文Topics**：活跃的MQ, 达博, kafka, rabbitmq, 火箭MQ, 弹簧靴, 春云, spring-cloud-阿里巴巴
-
 
 ---
 
@@ -2452,8 +2257,6 @@ An open-source AI coding agent that lives in your terminal.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1488. Cinnamon/kotaemon
@@ -2479,8 +2282,6 @@ An open-source RAG-based tool for chatting with your documents.
 
 
 **Topics**：chatbot, llms, open-source, rag
-
-
 
 ---
 
@@ -2508,8 +2309,6 @@ Elegant reading of real-time and hottest news
 
 **Topics**：elegant, news
 
-
-
 ---
 
 ### 1490. PrefectHQ/fastmcp
@@ -2535,8 +2334,6 @@ Elegant reading of real-time and hottest news
 
 
 **Topics**：agents, fastmcp, llms, mcp, mcp-clients, mcp-servers, mcp-tools, model-context-protocol, python
-
-
 
 ---
 
@@ -2564,8 +2361,6 @@ Elegant reading of real-time and hottest news
 
 **Topics**：awesome, awesome-list, currency, date, edge-cases, falsehoods, geography, identity, internationalization, myths, names, phone-number, phone-numbers, postal-addresses, time, timezone, typography, unicode, unicode-characters, video-games
 
-
-
 ---
 
 ### 1492. DesignPatternsPHP/DesignPatternsPHP
@@ -2591,8 +2386,6 @@ PHP 8.x 中几种设计模式的示例代码
 
 
 **Topics**：code-examples, design-pattern, design-patterns, designpatternsphp, modern-php, oop, php, php8, phpunit
-
-
 
 ---
 
@@ -2620,8 +2413,6 @@ A Pocket-Sized MLLM for Ultra-Efficient Image and Video Understanding on Your Ph
 
 **Topics**：minicpm, minicpm-o, minicpm-v, multi-modal
 
-
-
 ---
 
 ### 1494. mack-a/v2ray-agent
@@ -2648,9 +2439,6 @@ Xray、Tuic、hysteria2、sing-box 八合一键脚本
 
 **Topics**：cloudflare, grpc-cloudflare, httpupgrade, hysteria2, nginx, reality, reality-grpc, shell, sing-box, trojan, trojan-grpc, tuic-v5, v2ray, vless, vmess, websockettlscdn-cloudflare-ip, xray, xray-core, xray-install, xtls-rprx-vision
 
-**中文Topics**：云耀, grpc-cloudflare, http升级, 歇斯底里2, nginx, 现实, 现实-grpc, shell, 唱盒, 特洛伊木马, grpc木马, 理解-v5, v2ray, 无价值, 虚拟消息, websockettlscdn-cloudflare-ip, X光, X射线核心, xray 安装, xtls-rprx-视觉
-
-
 ---
 
 ### 1495. liguodongiot/llm-action
@@ -2674,9 +2462,6 @@ Xray、Tuic、hysteria2、sing-box 八合一键脚本
 
 
 **Topics**：llm, llm-inference, llm-serving, llm-training, llmops
-
-**中文Topics**：llm, LLM推理, LLM服务, LLM培训, 莫普斯
-
 
 ---
 
@@ -2704,8 +2489,6 @@ A curated list of amazingly awesome open source sysadmin resources inspired by A
 
 **Topics**：-
 
-
-
 ---
 
 ### 1497. emberjs/ember.js
@@ -2731,8 +2514,6 @@ Ember.js - 用于创建雄心勃勃的 Web 应用程序的 JavaScript 框架
 
 
 **Topics**：ember, hacktoberfest, javascript, javascript-framework
-
-
 
 ---
 
@@ -2760,8 +2541,6 @@ FLUX.1 模型的官方推理存储库
 
 **Topics**：-
 
-
-
 ---
 
 ### 1499. vapor/vapor
@@ -2788,9 +2567,6 @@ FLUX.1 模型的官方推理存储库
 
 **Topics**：framework, http, http2, server, server-side-swift, swift, vapor, web-framework
 
-**中文Topics**：["framework", "http", "http2", "server", "server-side-swift", "swift", "vapor", "web-framework"]
-
-
 ---
 
 ### 1500. monicahq/monica
@@ -2816,8 +2592,6 @@ Personal CRM. Remember everything about your friends, family and business relati
 
 
 **Topics**：crm, family, friends, hacktoberfest, laravel, php, prm, social
-
-
 
 ---
 

@@ -1,7 +1,7 @@
 # 💻 Vue 热门项目 - 第 1 页
 
 > 使用 Vue 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **101** 个项目
 （第 1/2 页）
@@ -33,9 +33,6 @@
 
 **Topics**：admin, admin-dashboard, admin-template, axios, dashboard, desktop, element, element-ui, i18n, management-system, mock, tinymce, vue, vue-admin, vue-cli, vuex, webpack, webpack4, xlsx
 
-**中文Topics**：admin, admin-dashboard, admin-template, axios, dashboard, desktop, element, element-ui, i18n, management-system, mock, tinymce, vue, vue-admin, vue-cli, vuex, webpack, webpack4, xlsx
-
-
 ---
 
 ### 2. ElemeFE/element
@@ -61,9 +58,6 @@ Vue.js 2.0 Web UI 工具包
 
 
 **Topics**：components, element-ui, javascript, ui-kit, vue, vue-components, vuejs
-
-**中文Topics**：组件, element-ui, javascript, ui-kit, vue, vue-components, vuejs
-
 
 ---
 
@@ -91,9 +85,6 @@ Large single page application with 45 pages built on vue2 + vuex. 基于 vue2 + 
 
 **Topics**：es2015, flex, sass, vue, vue-router, vuex, webpack
 
-**中文Topics**：es2015, flex, sass, vue, vue-router, vuex, webpack
-
-
 ---
 
 ### 4. Chanzhaoyu/chatgpt-web
@@ -119,8 +110,6 @@ Large single page application with 45 pages built on vue2 + vuex. 基于 vue2 + 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -148,9 +137,6 @@ Collection of handy online tools for developers, with great UX.
 
 **Topics**：converter, developer-productivity, developer-tools, frontend, javascript, productivity, tool, tools, typescript, vuejs, website
 
-**中文Topics**：转换器, 开发者效率, 开发者工具, 前端, javascript, 效率, 工具, 工具, typescript, vuejs, 网站
-
-
 ---
 
 ### 6. vbenjs/vue-vben-admin
@@ -176,9 +162,6 @@ A modern vue admin panel built with Vue3, Shadcn UI, Vite, TypeScript, and Monor
 
 
 **Topics**：admin-template, ant-design, element-plus, monorepo, naive-ui, shadcn-ui, tsx, typescript, vben, vite, vite-template, vue-router, vue3, vuex
-
-**中文Topics**：admin-template, ant-design, element-plus, monorepo, naive-ui, shadcn-ui, tsx, typescript, vben, vite, vite-template, vue-router, vue3, vuex
-
 
 ---
 
@@ -206,9 +189,6 @@ A modern vue admin panel built with Vue3, Shadcn UI, Vite, TypeScript, and Monor
 
 **Topics**：electron, javascript, linux, mac, macos, music, music-player, netease-music, player, progressive-web-app, pwa, pwa-apps, vue, vue-cli, vue-router, vuex, web-music-player, windows
 
-**中文Topics**：electron, javascript, linux, mac, macos, 音乐, 音乐播放器, 网易云音乐, 播放器, progressive-web-app, pwa, pwa-apps, vue, vue-cli, vue-router, vuex, 网页音乐播放器, windows
-
-
 ---
 
 ### 8. requarks/wiki
@@ -234,8 +214,6 @@ Wiki.js | A modern and powerful wiki app built on Node.js
 
 
 **Topics**：cross-platform, documentation, git, markdown, nodejs, open-source, wiki
-
-
 
 ---
 
@@ -263,8 +241,6 @@ A high quality UI Toolkit built on Vue.js 2.0
 
 **Topics**：components, css, design-systems, frontend, iview, javascript, ui-design, ui-kit, vue, vue-components
 
-
-
 ---
 
 ### 10. lissy93/dashy
@@ -291,8 +267,6 @@ A high quality UI Toolkit built on Vue.js 2.0
 
 **Topics**：awesome, dashboard, docker, homelab, homepage, mit, nodejs, organization, productivity, pwa, self-hosted, startpage, vue
 
-
-
 ---
 
 ### 11. lin-xin/vue-manage-system
@@ -316,9 +290,6 @@ Vue3、Element Plus、typescript后台管理系统
 
 
 **Topics**：element-plus, pinia, typescript, vue
-
-**中文Topics**：element-plus, pinia, typescript, vue
-
 
 ---
 
@@ -346,8 +317,6 @@ Vue3、Element Plus、typescript后台管理系统
 
 **Topics**：ant, ant-design, antd, antd-vue, css, enterprise, frontend, react, ui, ui-design, vue, vue-antd, vue-antd-ui, vue3, vuecomponent
 
-
-
 ---
 
 ### 13. pure-admin/vue-pure-admin
@@ -371,9 +340,6 @@ Vue3、Element Plus、typescript后台管理系统
 
 
 **Topics**：admin, element-plus, esm, pinia, tailwindcss, typescript, vite, vue3
-
-**中文Topics**：行政, 元素加, 紧急服务管理, 豆子, 顺风CSS, typescript, vite, 视图3
-
 
 ---
 
@@ -401,8 +367,6 @@ A browser extension for automating your browser by connecting blocks
 
 **Topics**：automation, browser-automation, browser-extension, chrome-extension, firefox-extension, hacktoberfest, javascript, vue, workflow
 
-
-
 ---
 
 ### 15. zxwk1998/vue-admin-better
@@ -428,8 +392,6 @@ A browser extension for automating your browser by connecting blocks
 
 
 **Topics**：admin, admin-dashboard, admin-template, ant-design, ant-design-vue, axios, element, element-plus, element-ui, spring-boot, vite, vue, vue-admin, vue-cli, vue-element-admin, vue-template, vue3, vue3-admin, vue3-composition-api, vuejs
-
-
 
 ---
 
@@ -457,8 +419,6 @@ An Open Source YouTube app for privacy
 
 **Topics**：freetube, privacy, subscriptions, video, videos, youtube
 
-
-
 ---
 
 ### 17. iview/iview-admin
@@ -485,8 +445,6 @@ Vue 2.0 admin management system template based on iView
 
 **Topics**：admin, admin-template, axios, iview, vue, vue-admin, vue-cli, vuex, webpack2
 
-
-
 ---
 
 ### 18. ayangweb/BongoCat
@@ -511,9 +469,6 @@ Vue 2.0 admin management system template based on iView
 
 **Topics**：bongo-cat, bongocat, cross-platform, desktop-app, desktop-pet, linux, macos, pet, pet-project, rust, tauri, tauri-app, windows
 
-**中文Topics**：邦戈猫, 邦戈猫, 跨平台, 桌面应用程序, 桌面宠物, linux, macos, 宠物, 宠物项目, rust, 困难, tauri应用程序, windows
-
-
 ---
 
 ### 19. macrozheng/mall-admin-web
@@ -537,9 +492,6 @@ mall-admin-web是一个电商后台管理系统的前端项目，基于Vue 3+Ele
 
 
 **Topics**：axios, element-ui, v-charts, vue, vue-router, vuex
-
-**中文Topics**：轴, 元素UI, V 形图, vue, vue-路由器, 视图
-
 
 ---
 
@@ -567,8 +519,6 @@ Mobile UI Components based on Vue & WeUI
 
 **Topics**：ant, components, javascript, mobile-web, vue, vue-components, vue2, vux, web-app, wechat, weui
 
-
-
 ---
 
 ### 21. ElemeFE/mint-ui
@@ -594,8 +544,6 @@ Vue.js 的移动 UI 元素
 
 
 **Topics**：component, mobile, ui-kit, vue, vue-components
-
-
 
 ---
 
@@ -623,8 +571,6 @@ Tool for visualizing GitHub profiles
 
 **Topics**：github-api, javalin, kotlin, webapp
 
-
-
 ---
 
 ### 23. salomonelli/best-resume-ever
@@ -650,8 +596,6 @@ Tool for visualizing GitHub profiles
 
 
 **Topics**：cv, javascript, nodejs, pdf, resume, vue
-
-
 
 ---
 
@@ -679,8 +623,6 @@ A admin template based on vue + element-ui. 基于vue + element-ui的后台管�
 
 **Topics**：element-ui, less, vue, vue-cli, vue-router, vuex, webpack
 
-
-
 ---
 
 ### 25. Hunlongyu/ZY-Player
@@ -705,9 +647,6 @@ A admin template based on vue + element-ui. 基于vue + element-ui的后台管�
 
 **Topics**：electron, electron-app, electron-application, player, video, vue, zy-player, zyplayer
 
-**中文Topics**：电子, 电子应用程序, 电子应用, 玩家, 视频, vue, zy-播放器, 智玩家
-
-
 ---
 
 ### 26. algerkong/AlgerMusicPlayer
@@ -731,9 +670,6 @@ A admin template based on vue + element-ui. 基于vue + element-ui的后台管�
 
 
 **Topics**：alger, music, music-player
-
-**中文Topics**：阿尔及尔, 音乐, 音乐播放器
-
 
 ---
 
@@ -761,8 +697,6 @@ Next Generation Vue UI Component Library
 
 **Topics**：nuxt, nuxtjs, vue, vue-component, vue-components, vue-datatable, vue-datepicker, vue-grid, vue-library, vue-select, vue-table, vue-tree, vue-tree-table, vue-ui-components, vue3, vuejs
 
-
-
 ---
 
 ### 28. doocs/md
@@ -786,9 +720,6 @@ Next Generation Vue UI Component Library
 
 
 **Topics**：ai-bot, doocs, editor, llm, markdown, markdown-editor, tailwindcss, vite, vue, vue3, wechat, weixin
-
-**中文Topics**：机器人人工智能, 多克斯, 编辑, llm, 降价, Markdown 编辑器, 顺风CSS, vite, vue, 视图3, 微信, 微信
-
 
 ---
 
@@ -816,8 +747,6 @@ Vue3 + Pinia仿抖音，Vue在移动端的最佳实践。  模仿TikTok，Vue在
 
 **Topics**：douyin, js, tiktok, vue, vue3
 
-
-
 ---
 
 ### 30. thinkgem/jeesite
@@ -842,8 +771,6 @@ Vue3 + Pinia仿抖音，Vue在移动端的最佳实践。  模仿TikTok，Vue在
 
 **Topics**：-
 
-
-
 ---
 
 ### 31. weilanwl/coloruicss
@@ -867,9 +794,6 @@ Vue3 + Pinia仿抖音，Vue在移动端的最佳实践。  模仿TikTok，Vue在
 
 
 **Topics**：css, mp-weixin, scss, uniapp, vue, vue2
-
-**中文Topics**：css, mp-weixin, CSS, 统一应用程序, vue, vue2
-
 
 ---
 
@@ -897,8 +821,6 @@ Vue3 + Pinia仿抖音，Vue在移动端的最佳实践。  模仿TikTok，Vue在
 
 **Topics**：admin, ant-design, antd, antd-pro, css, dashboard, vue, vue-admin, vuex
 
-
-
 ---
 
 ### 33. chaitin/xray
@@ -922,9 +844,6 @@ Vue3 + Pinia仿抖音，Vue在移动端的最佳实践。  模仿TikTok，Vue在
 
 
 **Topics**：passive-vulnerability-scanner, poc, security, sqlinjection, vulnerability, vulnerability-scanner, xss
-
-**中文Topics**：被动漏洞扫描器, 波克, 安全, sql注入, 脆弱性, vulnerability-scanner, xss
-
 
 ---
 
@@ -952,8 +871,6 @@ Tiny RDM（Tiny Redis 桌面管理器） - 适用于 Mac、Windows 和 Linux 的
 
 **Topics**：go, golang, icon-pack, naive-ui, redis, redis-client, redis-desktop, redis-gui, redis-manager, redis-web, vue, wails, wails-app, web-view
 
-
-
 ---
 
 ### 35. epicmaxco/vuestic-admin
@@ -979,8 +896,6 @@ Vuestic Admin 是一款开源、即用型管理模板套件，专为快速开发
 
 
 **Topics**：admin-dashboard, admin-dashboard-ui, admin-panel, admin-template, admin-tools, admin-ui, dashboard, es6, ui-components, ui-kit, ui-kit-, vue, vue-components, vue-router, vue2, vuejs, vuex
-
-
 
 ---
 
@@ -1008,8 +923,6 @@ Vuestic Admin 是一款开源、即用型管理模板套件，专为快速开发
 
 **Topics**：analytics, bitly-alternative, cloudflare, hacktoberfest, link-shortener, nuxt, nuxthub, shadcn-ui, tailwindcss, url-shortener, web-analytics
 
-
-
 ---
 
 ### 37. bastienwirtz/homer
@@ -1036,8 +949,6 @@ A very simple static homepage for your server.
 
 **Topics**：dashboard, hacktoberfest, homepage, self-hosted, toolbox, vuejs
 
-
-
 ---
 
 ### 38. JakHuang/form-generator
@@ -1061,9 +972,6 @@ A very simple static homepage for your server.
 
 
 **Topics**：element-ui, form-designer, monaco-editor, vue, vue-jsx, vue-multipage, vue-render, vuejs
-
-**中文Topics**：元素UI, 表单设计器, 摩纳哥编辑, vue, vue-jsx, 多页视图, 视图渲染, vuejs
-
 
 ---
 
@@ -1091,8 +999,6 @@ The best IP Toolbox. Check your IP address & geolocation, test IP for WebRTC and
 
 **Topics**：awesome, censorship, dns, dnsleak, ip, ipinfo, leaks, myip, network, pingchecker, proxy, security, security-tools, speedtest, webrtc, whatismyip, whatismyipaddress, whois, whois-lookup
 
-
-
 ---
 
 ### 40. DataV-Team/DataV
@@ -1117,9 +1023,6 @@ Vue数据可视化组件库（类似阿里DataV，大屏数据展示），提供
 
 **Topics**：bi, datav, svg, vue
 
-**中文Topics**：双, 数据电视, svg, vue
-
-
 ---
 
 ### 41. crmeb/CRMEB
@@ -1143,9 +1046,6 @@ Vue数据可视化组件库（类似阿里DataV，大屏数据展示），提供
 
 
 **Topics**：b2c, form-create, ivewui, o2o, php, shop, thinkphp, vue, wechat, wechat-mini-program
-
-**中文Topics**：企业对消费者, 表单创建, 伊夫乌伊, 线上线下, php, shop, 思考PHP, vue, 微信, 微信小程序
-
 
 ---
 
@@ -1173,8 +1073,6 @@ PowerPoint-ist（/'pauəpɔintist/），一款在线演示应用程序，复制�
 
 **Topics**：ai, aippt, office, office-powerpoint, online-powerpoint, online-ppt, powerpoint, ppt, pptx, presentation, slide
 
-
-
 ---
 
 ### 43. vuematerial/vue-material
@@ -1200,8 +1098,6 @@ Vue.js 框架 - 采用 Material Design 的即用型 Vue 组件，永久免费。
 
 
 **Topics**：hacktoberfest, hacktoberfest2021, javascript, material, material-design, vue, vue-material
-
-
 
 ---
 
@@ -1229,8 +1125,6 @@ An alternative privacy-friendly YouTube frontend which is efficient by design.
 
 **Topics**：activej, dearrow, hacktoberfest, ipfs, java, newpipe, privacy, sponsorblock, videos, vuejs, youtube
 
-
-
 ---
 
 ### 45. buefy/buefy
@@ -1257,8 +1151,6 @@ Lightweight UI components for Vue.js based on Bulma
 
 **Topics**：bulma, components, vue, vue-admin, vue-bulma, vuejs
 
-
-
 ---
 
 ### 46. fenixsoft/awesome-fenix
@@ -1282,9 +1174,6 @@ Lightweight UI components for Vue.js based on Bulma
 
 
 **Topics**：architecture, cloud-native, istio, kubernetes, microservice, springcloud
-
-**中文Topics**：architecture, cloud-native, 对此, kubernetes, 微服务, 春云
-
 
 ---
 
@@ -1312,8 +1201,6 @@ V1 interface for Snapshot. Join us on Discord http://discord.snapshot.org
 
 **Topics**：-
 
-
-
 ---
 
 ### 48. HalseySpicy/Geeker-Admin
@@ -1339,8 +1226,6 @@ V1 interface for Snapshot. Join us on Discord http://discord.snapshot.org
 
 
 **Topics**：admin, axios, element-plus, element-ui, pinia, typescript, vue, vue-admin, vue-router, vue3, vue3-admin, vue3x
-
-
 
 ---
 
@@ -1368,8 +1253,6 @@ admin template based on vuejs2 and element.
 
 **Topics**：-
 
-
-
 ---
 
 ### 50. jiangrui1994/CloudSaver
@@ -1393,8 +1276,6 @@ admin template based on vuejs2 and element.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1422,8 +1303,6 @@ admin template based on vuejs2 and element.
 
 **Topics**：admin, element-plus, element-ui, vite, vite2, vue, vue-admin, vue-element-admin, vue-router, vue3, vue3-admin
 
-
-
 ---
 
 ### 52. ikuaitu/vue-fabric-editor
@@ -1449,8 +1328,6 @@ admin template based on vuejs2 and element.
 
 
 **Topics**：canvas-editor, design, design-editor, editor, fabricjs, image-editor, poster, svg-editor, vue-fabric
-
-
 
 ---
 
@@ -1478,8 +1355,6 @@ Vuejs 2.0 的材料设计 UI 库
 
 **Topics**：material, muse-ui, vue, vue2, vuejs2
 
-
-
 ---
 
 ### 54. BewlyBewly/BewlyBewly
@@ -1505,8 +1380,6 @@ Just make a few small changes to your Bilibili homepage. (English | 简体中文
 
 
 **Topics**：bilibili, browser-extension, chrome-extension, dark-mode, dark-theme
-
-
 
 ---
 
@@ -1534,8 +1407,6 @@ DiceBear 是一个面向设计师和开发人员的头像库。 🌍
 
 **Topics**：api, avataaars, avatar, avatar-placeholder, avatars, bottts, dicebear, figma, pixel-art
 
-
-
 ---
 
 ### 56. Yin-Hongwei/music-website
@@ -1561,8 +1432,6 @@ DiceBear 是一个面向设计师和开发人员的头像库。 🌍
 
 
 **Topics**：music-website, mvc, mybatis, mysql, spring-boot, ssm, typescript, vue, vue-spring-boot, vue-spring-boot-mybatis, vue3
-
-
 
 ---
 
@@ -1590,8 +1459,6 @@ DiceBear 是一个面向设计师和开发人员的头像库。 🌍
 
 **Topics**：covid-19
 
-
-
 ---
 
 ### 58. HuLaSpark/HuLa
@@ -1617,8 +1484,6 @@ DiceBear 是一个面向设计师和开发人员的头像库。 🌍
 
 
 **Topics**：chatbot, cross-platform, cross-platform-app, macos, mobile, rust, tauri, tsx, vue3, webview, windows, windows-10, windows-11
-
-
 
 ---
 
@@ -1646,9 +1511,6 @@ DiceBear 是一个面向设计师和开发人员的头像库。 🌍
 
 **Topics**：newbee-mall, newbee-mall-vue3, pinia, spring-boot, vant, vant3, vant4, vue, vue-example, vue-mall, vue-router4, vue3, vue3-demo, vuejs, vuejs3, vuex, vuex4
 
-**中文Topics**：新蜂商城, newbee商城view3, 豆子, Spring Boot, 优势, 凡特3, 凡特4, vue, vue示例, vue商城, vue-router4, 视图3, vue3-演示, vuejs, 呜呜3, 视图, vuex4
-
-
 ---
 
 ### 60. imsyy/home
@@ -1672,9 +1534,6 @@ DiceBear 是一个面向设计师和开发人员的头像库。 🌍
 
 
 **Topics**：home, homepage
-
-**中文Topics**：家, 主页
-
 
 ---
 
@@ -1702,8 +1561,6 @@ DiceBear 是一个面向设计师和开发人员的头像库。 🌍
 
 **Topics**：admin, axios, element-plus, eslint, pinia, pnpm, sass, template, typescript, vite, vue, vue-router
 
-
-
 ---
 
 ### 62. elunez/eladmin-web
@@ -1729,8 +1586,6 @@ eladmin jpa版本：接口源码，项目基于 Spring Boot 2.7.18 、 Spring Bo
 
 
 **Topics**：admin, eladmin, element-ui, vue
-
-
 
 ---
 
@@ -1758,8 +1613,6 @@ Status Page for monitoring your websites and applications with beautiful graphs,
 
 **Topics**：application-monitoring, docker, golang-plugin, monitoring, notifier, prometheus, prometheus-exporter, server-monitor, statping, status-page, statuspage, uptime, website-monitor
 
-
-
 ---
 
 ### 64. nuxt/ui
@@ -1785,8 +1638,6 @@ The Intuitive Vue UI Library powered by Reka UI & Tailwind CSS.
 
 
 **Topics**：components, nuxt, nuxt-module, reka-ui, tailwindcss, ui, vue
-
-
 
 ---
 
@@ -1814,8 +1665,6 @@ The Intuitive Vue UI Library powered by Reka UI & Tailwind CSS.
 
 **Topics**：admin, admin-dashboard, template, typescript, vue, vue-cli
 
-
-
 ---
 
 ### 66. ghosh/uiGradients
@@ -1841,8 +1690,6 @@ The Intuitive Vue UI Library powered by Reka UI & Tailwind CSS.
 
 
 **Topics**：css, design, gradients, javascript, vue
-
-
 
 ---
 
@@ -1870,8 +1717,6 @@ The Intuitive Vue UI Library powered by Reka UI & Tailwind CSS.
 
 **Topics**：icon-collections, icons, iconsets, searching, vite, vue3
 
-
-
 ---
 
 ### 68. hinesboy/mavonEditor
@@ -1898,8 +1743,6 @@ mavonEditor - 基于Vue的Markdown编辑器，支持多种个性化功能
 
 **Topics**：editor, html, javascript, markdown, vue, webpack
 
-
-
 ---
 
 ### 69. woai3c/visual-drag-demo
@@ -1923,8 +1766,6 @@ mavonEditor - 基于Vue的Markdown编辑器，支持多种个性化功能
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1952,8 +1793,6 @@ mavonEditor - 基于Vue的Markdown编辑器，支持多种个性化功能
 
 **Topics**：components, jd, nutui, typescript, vite, vue, vue-components, vue3
 
-
-
 ---
 
 ### 71. Moonvy/OpenPromptStudio
@@ -1979,8 +1818,6 @@ mavonEditor - 基于Vue的Markdown编辑器，支持多种个性化功能
 
 
 **Topics**：ai, aigc, open-prompt-studio, prompts
-
-
 
 ---
 
@@ -2008,8 +1845,6 @@ A visual form designer/generator base on Vue.js, make form development simple an
 
 **Topics**：-
 
-
-
 ---
 
 ### 73. luckjiawei/frpc-desktop
@@ -2036,8 +1871,6 @@ FRP跨平台桌面客户端，可视化配置，轻松实现内网穿透！
 
 **Topics**：desktop, electron, frp, frp-desktop, frp-linux, frp-macos, frp-window, frpc, javascript, tailwindcss, typescript, vite, vue
 
-
-
 ---
 
 ### 74. jekip/naive-ui-admin
@@ -2062,9 +1895,6 @@ Naive Ui Admin 是一款基于 Vue3、Vite3 和 TypeScript 的先进中后台解
 
 **Topics**：naive, naive-ui, naive-ui-admin, naive-ui-pro, vue3
 
-**中文Topics**：幼稚的, 天真的年轻, naive-ui-管理, naive-ui-pro, 视图3
-
-
 ---
 
 ### 75. wangyuan389/mall-cook
@@ -2088,8 +1918,6 @@ Naive Ui Admin 是一款基于 Vue3、Vite3 和 TypeScript 的先进中后台解
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2117,8 +1945,6 @@ The sleekest looking WEBUI for qBittorrent made with Vuejs!
 
 **Topics**：bittorrent, frontend, qbittorrent, torrent, vue3-typescript-vite, vuejs3, vuetify3, webui
 
-
-
 ---
 
 ### 77. unovue/reka-ui
@@ -2144,8 +1970,6 @@ An open-source UI component library for building high-quality, accessible design
 
 
 **Topics**：accessibility, accessible, component-library, design-system, headless, nuxt, primitives, radix-ui, reka-ui, ui, ui-components, ui-kit, vue, vue-component-library, vue-components, vue-radix
-
-
 
 ---
 
@@ -2173,8 +1997,6 @@ A nimble Mastodon web client
 
 **Topics**：mastodon, mastodon-client, nuxt-app
 
-
-
 ---
 
 ### 79. Daymychen/art-design-pro
@@ -2200,8 +2022,6 @@ A Vue 3 admin dashboard template using Vite + TypeScript + Element Plus | vue3 a
 
 
 **Topics**：admin-tempalte, art-design-pro, vite, vue-admin, vue-element-admin, vue3, vue3-admin
-
-
 
 ---
 
@@ -2229,8 +2049,6 @@ All-inclusive Python cheatsheet
 
 **Topics**：cheatsheet, python, python-basics, python-beginners, python-cheatsheet, quickbooks, reference
 
-
-
 ---
 
 ### 81. jolaleye/cssfx
@@ -2256,8 +2074,6 @@ All-inclusive Python cheatsheet
 
 
 **Topics**：animation, css, design, svg, vue
-
-
 
 ---
 
@@ -2285,8 +2101,6 @@ Vue.js 2 的新框架组件
 
 **Topics**：component, componets, framework, javascript, library, lusaxweb, vue, vue-components, vue2, vuejs, vuejs2, vuesax
 
-
-
 ---
 
 ### 83. xugaoyi/vuepress-theme-vdoing
@@ -2310,9 +2124,6 @@ Vue.js 2 的新框架组件
 
 
 **Topics**：actions, blog, blog-theme, deploy, javascript, markdown, theme, vue, vuepress, vuepress-blog, vuepress-plugin, vuepress-theme
-
-**中文Topics**：行动, 博客, 博客主题, 部署, javascript, 降价, 主题, vue, vuepress, vuepress 博客, vuepress-plugin, vuepress 主题
-
 
 ---
 
@@ -2340,8 +2151,6 @@ Vue.js 2 的新框架组件
 
 **Topics**：electron, kugou, linux, macos, moekoe, music, vue3, windows
 
-
-
 ---
 
 ### 85. varletjs/varlet
@@ -2368,8 +2177,6 @@ A Vue3 component library based on Material Design 2 and 3, supporting mobile and
 
 **Topics**：components, javascript, js, material, material-design, material-design-3, material-design-you, mobile, ts, typescript, ui, ui-kit, ui-library, vue, vue3, vuejs3
 
-
-
 ---
 
 ### 86. herozhou/vue-framework-wz
@@ -2393,9 +2200,6 @@ A Vue3 component library based on Material Design 2 and 3, supporting mobile and
 
 
 **Topics**：admin, admin-dashboard, admin-template, admin-tool, admin-ui, vue, vue-admin, vue-cli, vue-components, vue-demo, vue-framework-wz, vue-template, vue2, vuejs
-
-**中文Topics**：行政, 管理仪表板, 管理模板, 管理工具, admin-ui, vue, vue-管理, vue-cli, vue-组件, vue-演示, vue-框架-wz, vue-模板, vue2, vuejs
-
 
 ---
 
@@ -2423,8 +2227,6 @@ A Vue3 component library based on Material Design 2 and 3, supporting mobile and
 
 **Topics**：css-grid, generated-code, generated-layout, grid, grid-layout, grid-system, netlify, vue
 
-
-
 ---
 
 ### 88. yangjian102621/geekai
@@ -2448,9 +2250,6 @@ AI 助手全套开源解决方案，自带运营管理后台，开箱即用。�
 
 
 **Topics**：azure, chatgpt, dalle3, element-plus, go, midjourney, stable-diffusion
-
-**中文Topics**：azure, 聊天室, 达勒3, 元素加, go, 中途, 稳定扩散
-
 
 ---
 
@@ -2478,8 +2277,6 @@ A server, NAS navigation panel, Homepage, browser homepage. | 一个服务器、
 
 **Topics**：docker, gin, golang, homelab, homepage, nas, navigationpage, raspberry-pi, self-hosted, startpage, synology, vue3
 
-
-
 ---
 
 ### 90. apache/incubator-weex-ui
@@ -2505,9 +2302,6 @@ A server, NAS navigation panel, Homepage, browser homepage. | 一个服务器、
 
 
 **Topics**：mobile, ui-components, vue, weex
-
-**中文Topics**：移动的, ui组件, vue, 威克斯
-
 
 ---
 
@@ -2535,8 +2329,6 @@ A server, NAS navigation panel, Homepage, browser homepage. | 一个服务器、
 
 **Topics**：hacktoberfest, management, roadmap, soft-skills, teamlead
 
-
-
 ---
 
 ### 92. palxiao/poster-design
@@ -2561,9 +2353,6 @@ A server, NAS navigation panel, Homepage, browser homepage. | 一个服务器、
 
 **Topics**：canvas, design, image, moveable, nodejs, poster, puppeteer, vue3
 
-**中文Topics**：帆布, 设计, image, 活动, nodejs, 海报, 木偶师, 视图3
-
-
 ---
 
 ### 93. mescroll/mescroll
@@ -2587,9 +2376,6 @@ A server, NAS navigation panel, Homepage, browser homepage. | 一个服务器、
 
 
 **Topics**：bounce, css3, html5, iscroll, javascript, js-framework, nobounce, pull-refresh, pull-up-loading, vue
-
-**中文Topics**：弹跳, css3, html5, 滚动, javascript, js框架, 不反弹, 拉动刷新, 上拉加载, vue
-
 
 ---
 
@@ -2617,8 +2403,6 @@ A simple  picture clipping plugin for vue
 
 **Topics**：crop, cropper, javascript, vue, vue-cropper, vue2, vue3
 
-
-
 ---
 
 ### 95. ymm-tech/gods-pen
@@ -2644,8 +2428,6 @@ A simple  picture clipping plugin for vue
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2673,8 +2455,6 @@ A curated list of resources for devs and designers. Join me on devcord.com if yo
 
 **Topics**：bookmark, hacktoberfest, learn, learn-to-code, nuxt, resources
 
-
-
 ---
 
 ### 97. chatpire/chatgpt-web-share
@@ -2700,8 +2480,6 @@ ChatGPT Plus 共享方案。ChatGPT Plus / OpenAI API 共享方案。
 
 
 **Topics**：chatgpt, chatgpt-api, chatgpt-app, fastapi, gpt-4, vue
-
-
 
 ---
 
@@ -2729,8 +2507,6 @@ Easy to use, highly customizable Vue.js modal library.
 
 **Topics**：vue, vue-js-modal, vue-modal, vue-plugin, vuejs
 
-
-
 ---
 
 ### 99. vuejs/create-vue
@@ -2757,8 +2533,6 @@ Easy to use, highly customizable Vue.js modal library.
 
 **Topics**：vite, vue, vue3, vuejs
 
-
-
 ---
 
 ### 100. unovue/inspira-ui
@@ -2784,8 +2558,6 @@ Build beautiful website using Vue & Nuxt.
 
 
 **Topics**：components, nuxt, nuxt3, nuxtjs, shadcn-ui, shadcn-vue, tailwindcss, tailwindcss-v4, ui-components, ui-library, vue, vue3, vuejs, vuejs-components, vuejs3
-
-
 
 ---
 

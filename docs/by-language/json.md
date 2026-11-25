@@ -1,7 +1,7 @@
 # 💻 JSON 热门项目
 
 > 使用 JSON 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2** 个项目
 
@@ -33,8 +33,6 @@ MDN 上显示的 Web 技术的浏览器兼容性数据
 
 **Topics**：compat, compatibility, data, dataset, json
 
-
-
 ---
 
 ### 2. Fyrd/caniuse
@@ -60,8 +58,6 @@ Raw browser/feature support data from caniuse.com
 
 
 **Topics**：-
-
-
 
 ---
 

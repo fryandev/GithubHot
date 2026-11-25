@@ -1,7 +1,7 @@
 # Web 开发 - 第 1 页
 
 > Web 开发 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1214** 个项目
 （第 1/13 页）
@@ -33,9 +33,6 @@ The library for web and native user interfaces.
 
 **Topics**：declarative, frontend, javascript, library, react, ui
 
-**中文Topics**：声明式, 前端, javascript, 库, react, 用户界面
-
-
 ---
 
 ### 2. vuejs/vue
@@ -61,9 +58,6 @@ This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core
 
 
 **Topics**：framework, frontend, javascript, vue
-
-**中文Topics**：框架, 前端, javascript, vue
-
 
 ---
 
@@ -91,9 +85,6 @@ React 框架。
 
 **Topics**：blog, browser, compiler, components, hybrid, nextjs, node, react, server-rendering, ssg, static, static-site-generator, universal, vercel
 
-**中文Topics**：博客, 浏览器, 编译器, 组件, 混合, nextjs, node, react, 服务端渲染, ssg, 静态, 静态站点生成器, 通用, vercel
-
-
 ---
 
 ### 4. ant-design/ant-design
@@ -119,9 +110,6 @@ An enterprise-class UI design language and React UI library
 
 
 **Topics**：ant-design, antd, design-systems, react, typescript, ui-kit, ui-library
-
-**中文Topics**：ant-design, antd, 设计系统, react, typescript, ui-kit, ui库
-
 
 ---
 
@@ -149,9 +137,6 @@ A framework for building native applications using React
 
 **Topics**：android, app-framework, cross-platform, ios, mobile, mobile-development, react, react-native
 
-**中文Topics**：android, 应用框架, 跨平台, ios, 移动, 移动开发, react, react-native
-
-
 ---
 
 ### 6. mui/material-ui
@@ -177,9 +162,6 @@ Material UI：全面实现 Google Material Design 的 React 组件库。永久�
 
 
 **Topics**：design-system, material-design, material-ui, react, react-components
-
-**中文Topics**：设计系统, material-design, material-ui, react, react-components
-
 
 ---
 
@@ -207,9 +189,6 @@ Set up a modern web app by running one command.
 
 **Topics**：build-tools, react, zero-configuration
 
-**中文Topics**：build-tools, react, 零配置
-
-
 ---
 
 ### 8. angular/angular
@@ -235,9 +214,6 @@ Deliver web apps with confidence 🚀
 
 
 **Topics**：angular, javascript, pwa, typescript, web, web-framework, web-performance
-
-**中文Topics**：angular, javascript, pwa, typescript, web, web-framework, web性能
-
 
 ---
 
@@ -265,9 +241,6 @@ The most powerful and modular diffusion model GUI, api and backend with a graph/
 
 **Topics**：ai, comfy, comfyui, python, pytorch, stable-diffusion
 
-**中文Topics**：ai, comfy, comfyui, python, pytorch, stable-diffusion
-
-
 ---
 
 ### 10. django/django
@@ -293,9 +266,6 @@ The Web framework for perfectionists with deadlines.
 
 
 **Topics**：apps, django, framework, models, orm, python, templates, views, web
-
-**中文Topics**：apps, django, framework, models, orm, python, templates, views, web
-
 
 ---
 
@@ -323,8 +293,6 @@ A complete AI agency at your fingertips - From frontend wizards to Reddit commun
 
 **Topics**：-
 
-
-
 ---
 
 ### 12. PanJiaChen/vue-element-admin
@@ -350,9 +318,6 @@ A complete AI agency at your fingertips - From frontend wizards to Reddit commun
 
 
 **Topics**：admin, admin-dashboard, admin-template, axios, dashboard, desktop, element, element-ui, i18n, management-system, mock, tinymce, vue, vue-admin, vue-cli, vuex, webpack, webpack4, xlsx
-
-**中文Topics**：admin, admin-dashboard, admin-template, axios, dashboard, desktop, element, element-ui, i18n, management-system, mock, tinymce, vue, vue-admin, vue-cli, vuex, webpack, webpack4, xlsx
-
 
 ---
 
@@ -380,9 +345,6 @@ Laravel 是一个语法富有表现力、优雅精致的 Web 应用框架。我�
 
 **Topics**：framework, laravel, php
 
-**中文Topics**：framework, laravel, php
-
-
 ---
 
 ### 14. tauri-apps/tauri
@@ -408,9 +370,6 @@ Build smaller, faster, and more secure desktop and mobile applications with a we
 
 
 **Topics**：desktop-app, high-performance, mobile-app, native-app, rust, web-frontend, webview
-
-**中文Topics**：桌面应用, 高性能, 移动应用, 原生应用, rust, web前端, webview
-
 
 ---
 
@@ -438,9 +397,6 @@ Build smaller, faster, and more secure desktop and mobile applications with a we
 
 **Topics**：advanced-java, distributed-search-engine, distributed-systems, doocs, dubbo, elasticsearch, eureka, feign, high-availability, high-concurrency, hystrix, java, message-queue, microservices-architecture, redis, ribbon, rpc, spring-cloud, springcloud-config, zookeeper
 
-**中文Topics**：advanced-java, distributed-search-engine, distributed-systems, doocs, dubbo, elasticsearch, eureka, feign, high-availability, high-concurrency, hystrix, java, message-queue, microservices-architecture, redis, ribbon, rpc, spring-cloud, springcloud-config, zookeeper
-
-
 ---
 
 ### 16. fighting41love/funNLP
@@ -464,8 +420,6 @@ Build smaller, faster, and more secure desktop and mobile applications with a we
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -493,9 +447,6 @@ Fast, unopinionated, minimalist web framework for node.
 
 **Topics**：express, javascript, nodejs, server
 
-**中文Topics**：express, javascript, nodejs, server
-
-
 ---
 
 ### 18. gin-gonic/gin
@@ -521,9 +472,6 @@ Gin 是一个用 Go 编写的高性能 HTTP Web 框架。它提供类似 Martini
 
 
 **Topics**：framework, gin, go, middleware, performance, router, server
-
-**中文Topics**：framework, gin, go, middleware, performance, router, server
-
 
 ---
 
@@ -551,8 +499,6 @@ AngularJS —— 为 Web 应用增强的 HTML！
 
 **Topics**：-
 
-
-
 ---
 
 ### 20. pallets/flask
@@ -578,9 +524,6 @@ The Python micro framework for building web applications.
 
 
 **Topics**：flask, jinja, pallets, python, web-framework, werkzeug, wsgi
-
-**中文Topics**：flask, jinja, pallets, python, web-framework, werkzeug, wsgi
-
 
 ---
 
@@ -608,8 +551,6 @@ The Python micro framework for building web applications.
 
 **Topics**：-
 
-
-
 ---
 
 ### 22. vitejs/vite
@@ -635,9 +576,6 @@ Next generation frontend tooling. It's fast!
 
 
 **Topics**：build-tool, dev-server, frontend, hmr, vite
-
-**中文Topics**：build-tool, dev-server, frontend, hmr, vite
-
 
 ---
 
@@ -665,8 +603,6 @@ Next generation frontend tooling. It's fast!
 
 **Topics**：-
 
-
-
 ---
 
 ### 24. tonsky/FiraCode
@@ -692,9 +628,6 @@ Free monospaced font with programming ligatures
 
 
 **Topics**：font, ligatures, programming-ligatures
-
-**中文Topics**：字体, ligatures, programming-ligatures
-
 
 ---
 
@@ -722,8 +655,6 @@ Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)
 
 **Topics**：-
 
-
-
 ---
 
 ### 26. ruvnet/RuView
@@ -749,9 +680,6 @@ Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)
 
 
 **Topics**：awesome, claude, densepose, esp32, firmware, home-assistant, home-automation, iot, monitoring, networking, npm, pose-estimation, react, rf, self-learning, skills, spatial-intelligence, typescript, wifi, wifi-security
-
-**中文Topics**：awesome, claude, densepose, esp32, 固件, home-assistant, 家庭自动化, iot, 监控, networking, npm, pose-estimation, react, rf, self-learning, skills, spatial-intelligence, typescript, wifi, wifi-security
-
 
 ---
 
@@ -779,9 +707,6 @@ A collection of awesome things regarding React ecosystem
 
 **Topics**：awesome, awesome-list, javascript, react, react-apps, react-native, react-tutorial, samples, tutorial, typescript
 
-**中文Topics**：awesome, awesome-list, javascript, react, react-apps, react-native, react-tutorial, 示例, 教程, typescript
-
-
 ---
 
 ### 28. apache/spark
@@ -807,9 +732,6 @@ Apache Spark —— 用于大规模数据处理的统一分析引擎。
 
 
 **Topics**：big-data, java, jdbc, python, r, scala, spark, sql
-
-**中文Topics**：大数据, java, jdbc, python, r, scala, spark, sql
-
 
 ---
 
@@ -837,9 +759,6 @@ Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborat
 
 **Topics**：blog, confluence-alternative, content-management, content-services, documentation, flutter, note-taking, notion-alternative, project-management, task-management, team-collaboration, wiki
 
-**中文Topics**：博客, confluence-alternative, 内容管理, content-services, 文档, flutter, 笔记, notion-alternative, 项目管理, 任务管理, 团队协作, wiki
-
-
 ---
 
 ### 30. lydiahallie/javascript-questions
@@ -865,8 +784,6 @@ A long list of (advanced) JavaScript questions, and their explanations :sparkles
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -894,9 +811,6 @@ A long list of (advanced) JavaScript questions, and their explanations :sparkles
 
 **Topics**：awesome, awesome-list, javascript, list, node, nodejs
 
-**中文Topics**：awesome, awesome-list, javascript, list, node, nodejs
-
-
 ---
 
 ### 32. ElemeFE/element
@@ -922,9 +836,6 @@ Vue.js 2.0 Web UI 工具包
 
 
 **Topics**：components, element-ui, javascript, ui-kit, vue, vue-components, vuejs
-
-**中文Topics**：组件, element-ui, javascript, ui-kit, vue, vue-components, vuejs
-
 
 ---
 
@@ -952,8 +863,6 @@ React 的声明式路由库。
 
 **Topics**：-
 
-
-
 ---
 
 ### 34. gatsbyjs/gatsby
@@ -979,9 +888,6 @@ React-based framework with performance, scalability, and security built in.
 
 
 **Topics**：blog, compiler, gatsby, graphql, react, static-site-generator, web-app
-
-**中文Topics**：博客, 编译器, gatsby, graphql, react, 静态站点生成器, web应用
-
 
 ---
 
@@ -1009,8 +915,6 @@ Self-hosted AI workspace.
 
 **Topics**：-
 
-
-
 ---
 
 ### 36. nuxt/nuxt
@@ -1036,9 +940,6 @@ the full-stack Vue framework
 
 
 **Topics**：csr, framework, full-stack, hacktoberfest, hybrid, node, nuxt, server-rendering, ssg, ssr, static-site-generator, universal, vue
-
-**中文Topics**：csr, 框架, 全栈, hacktoberfest, 混合, node, nuxt, 服务端渲染, ssg, ssr, 静态站点生成器, 通用, vue
-
 
 ---
 
@@ -1066,9 +967,6 @@ An open-source framework for making universal native apps with React. Expo runs 
 
 **Topics**：android, app-framework, expo, framework, frontend, ios, javascript, mobile, native, native-apps, react, react-native, typescript, universal, web, web-framework
 
-**中文Topics**：android, app框架, expo, 框架, 前端, ios, javascript, 移动端, native, 原生应用, react, react-native, typescript, 通用, web, web框架
-
-
 ---
 
 ### 38. vuejs/core
@@ -1094,8 +992,6 @@ An open-source framework for making universal native apps with React. Expo runs 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1123,9 +1019,6 @@ The web framework for content-driven websites. ⭐️ Star to support our work!
 
 **Topics**：astro, blog, browser, components, hybrid, islands, node, server, static, static-site-generator, universal
 
-**中文Topics**：astro, 博客, 浏览器, 组件, 混合, islands, node, 服务端, 静态, 静态站点生成器, 通用
-
-
 ---
 
 ### 40. pocketbase/pocketbase
@@ -1151,9 +1044,6 @@ Open Source realtime backend in 1 file
 
 
 **Topics**：authentication, backend, golang, realtime
-
-**中文Topics**：认证, 后端, golang, 实时
-
 
 ---
 
@@ -1181,9 +1071,6 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 
 **Topics**：coolify, databases, deployment, docker, docker-compose, inertiajs, laravel, mariadb, mysql, nextjs, nodejs, php, postgres, redis, self-hosted, self-hosting, server, static-site, svelte, svelte5
 
-**中文Topics**：coolify, 数据库, 部署, docker, docker-compose, inertiajs, laravel, mariadb, mysql, nextjs, nodejs, php, postgres, redis, 自托管, 自托管, 服务器, 静态站点, svelte, svelte5
-
-
 ---
 
 ### 42. pmndrs/zustand
@@ -1209,9 +1096,6 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 
 
 **Topics**：hacktoberfest, hooks, react, react-context, reactjs, redux, state-management
-
-**中文Topics**：hacktoberfest, hooks, react, react-context, reactjs, redux, 状态管理
-
 
 ---
 
@@ -1239,9 +1123,6 @@ The Free Software Media System - Server Backend & API
 
 **Topics**：csharp, dotnet, hacktoberfest, jellyfin
 
-**中文Topics**：csharp, dotnet, hacktoberfest, jellyfin
-
-
 ---
 
 ### 44. sudheerj/reactjs-interview-questions
@@ -1267,9 +1148,6 @@ List of top 500 ReactJS Interview Questions & Answers....Coding exercise questio
 
 
 **Topics**：interview-preparation, interview-questions, javascript, javascript-applications, javascript-framework, javascript-interview-questions, react, react-interview-questions, react-native, react-router, react16, reactjs, redux
-
-**中文Topics**：面试准备, 面试问题, javascript, javascript应用, javascript框架, javascript面试题, react, react面试题, react-native, react-router, react16, reactjs, redux
-
 
 ---
 
@@ -1297,9 +1175,6 @@ RxJava – JVM的响应式扩展 – 一个使用可观察序列为Java虚拟机
 
 **Topics**：flow, java, reactive-streams, rxjava
 
-**中文Topics**：flow, java, reactive-streams, rxjava
-
-
 ---
 
 ### 46. bailicangdu/vue2-elm
@@ -1325,9 +1200,6 @@ Large single page application with 45 pages built on vue2 + vuex. 基于 vue2 + 
 
 
 **Topics**：es2015, flex, sass, vue, vue-router, vuex, webpack
-
-**中文Topics**：es2015, flex, sass, vue, vue-router, vuex, webpack
-
 
 ---
 
@@ -1355,9 +1227,6 @@ Full stack, modern web application template. Using FastAPI, React, SQLModel, Pos
 
 **Topics**：backend, chakra-ui, docker, fastapi, frontend, json, json-schema, jwt, letsencrypt, openapi, postgresql, python, react, sqlmodel, swagger, tanstack-query, tanstack-router, traefik, typescript
 
-**中文Topics**：后端, chakra-ui, docker, fastapi, 前端, json, json-schema, jwt, letsencrypt, openapi, postgresql, python, react, sqlmodel, swagger, tanstack-query, tanstack-router, traefik, typescript
-
-
 ---
 
 ### 48. TanStack/query
@@ -1383,9 +1252,6 @@ Full stack, modern web application template. Using FastAPI, React, SQLModel, Pos
 
 
 **Topics**：async, cache, data, fetch, graphql, hooks, query, react, rest, solid, stale, stale-while-revalidate, svelte, typescript, update, vue
-
-**中文Topics**：async, 缓存, 数据, fetch, graphql, hooks, query, react, rest, solid, stale, stale-while-revalidate, svelte, typescript, 更新, vue
-
 
 ---
 
@@ -1413,8 +1279,6 @@ Full stack, modern web application template. Using FastAPI, React, SQLModel, Pos
 
 **Topics**：component-library, element-plus, element-ui, vue, vue-components, vuejs
 
-
-
 ---
 
 ### 50. remotion-dev/remotion
@@ -1440,9 +1304,6 @@ Full stack, modern web application template. Using FastAPI, React, SQLModel, Pos
 
 
 **Topics**：javascript, react, video
-
-**中文Topics**：javascript, react, 视频
-
 
 ---
 
@@ -1470,9 +1331,6 @@ Manually curated collection of resources for frontend web developers.
 
 **Topics**：awesome, awesome-list, frontend, list
 
-**中文Topics**：awesome, awesome列表, 前端, 列表
-
-
 ---
 
 ### 52. typescript-cheatsheets/react
@@ -1498,9 +1356,6 @@ Cheatsheets for experienced React developers getting started with TypeScript
 
 
 **Topics**：cheatsheet, guide, react, typescript
-
-**中文Topics**：速查表, 指南, react, typescript
-
 
 ---
 
@@ -1528,9 +1383,6 @@ React组件与库精选列表。
 
 **Topics**：awesome, awesome-list, react, react-component, react-components
 
-**中文Topics**：awesome, awesome列表, react, react组件, react组件
-
-
 ---
 
 ### 54. laravel/framework
@@ -1556,9 +1408,6 @@ Laravel 是一个具有表达力、优雅语法的 Web 应用框架
 
 
 **Topics**：framework, laravel, php
-
-**中文Topics**：框架, laravel, php
-
 
 ---
 
@@ -1586,9 +1435,6 @@ Laravel 是一个具有表达力、优雅语法的 Web 应用框架
 
 **Topics**：javascript, material, material-components, material-design, material-theme, semantic, typescript, ui, ui-components, ui-design, ui-kit, ui-library, vue, vue-components, vue-material, vuejs, vuejs3, vuetify, vuetifyjs
 
-**中文Topics**：javascript, material, material组件, material-design, material主题, 语义化, typescript, ui, ui组件, ui设计, ui套件, ui库, vue, vue组件, vue-material, vuejs, vuejs3, vuetify, vuetifyjs
-
-
 ---
 
 ### 56. mmistakes/minimal-mistakes
@@ -1614,8 +1460,6 @@ Laravel 是一个具有表达力、优雅语法的 Web 应用框架
 
 
 **Topics**：algolia, algolia-search, github-pages, jekyll, jekyll-theme, lunr, ruby-gem, theme
-
-
 
 ---
 
@@ -1643,9 +1487,6 @@ Laravel 是一个具有表达力、优雅语法的 Web 应用框架
 
 **Topics**：flowable, mybatis-plus, mysql, redis, redisson, spring-security, springboot, vue
 
-**中文Topics**：flowable, mybatis-plus, mysql, redis, redisson, spring-security, springboot, vue
-
-
 ---
 
 ### 58. streamich/react-use
@@ -1671,8 +1512,6 @@ React Hooks — 👍
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1700,9 +1539,6 @@ React Hooks — 👍
 
 **Topics**：dx, form-builder, forms, react-hooks, react-native, reactjs, typescript, ux, validation
 
-**中文Topics**：dx, 表单构建器, 表单, react-hooks, react-native, reactjs, typescript, 用户体验, 验证
-
-
 ---
 
 ### 60. payloadcms/payload
@@ -1728,9 +1564,6 @@ Payload 是一个开源的全栈 Next.js 框架，赋予你即时后端超能力
 
 
 **Topics**：cms, content-management, content-management-system, express, graphql, headless, headless-cms, jamstack, javascript, mit-license, mongodb, nextjs, nodejs, open-source, payload, payloadcms, postgres, react, typescript
-
-**中文Topics**：cms, 内容管理, 内容管理系统, express, graphql, 无头, 无头cms, jamstack, javascript, mit许可证, mongodb, nextjs, nodejs, 开源, payload, payloadcms, postgres, react, typescript
-
 
 ---
 
@@ -1758,8 +1591,6 @@ Helping you select a JavaScript framework - Todo apps for React.js, Angular, Vue
 
 **Topics**：-
 
-
-
 ---
 
 ### 62. dcloudio/uni-app
@@ -1785,9 +1616,6 @@ A cross-platform framework using Vue.js
 
 
 **Topics**：android, cross-platform, crossplatform, hbuilderx, ios, javascript, miniprogram, uni, uni-app, uniapp, vue, vue3
-
-**中文Topics**：android, 跨平台, 跨平台, hbuilderx, ios, javascript, 小程序, uni, uni-app, uniapp, vue, vue3
-
 
 ---
 
@@ -1815,8 +1643,6 @@ LinkedIn 技能评估答案 2024 的完整参考（aws-lambda、rest-api、javas
 
 **Topics**：answers, assessment, english, exam, france, german, golang, hacktoberfest, hacktoberfest2020, hacktoberfest2021, hacktoberfest2022, hacktoberfest2023, hacktoberfest2024, hacktoberfest2025, linkedin, linkedin-questions, quiz, quiz-questions, skills
 
-
-
 ---
 
 ### 64. Chanzhaoyu/chatgpt-web
@@ -1842,8 +1668,6 @@ LinkedIn 技能评估答案 2024 的完整参考（aws-lambda、rest-api、javas
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1871,9 +1695,6 @@ React快速、表现力强的样式方案。服务端组件、客户端组件、
 
 **Topics**：css, css-in-js, react, reactnative, rsc, styled-components
 
-**中文Topics**：css, css-in-js, react, react-native, rsc, styled-components
-
-
 ---
 
 ### 66. vbenjs/vue-vben-admin
@@ -1899,9 +1720,6 @@ A modern vue admin panel built with Vue3, Shadcn UI, Vite, TypeScript, and Monor
 
 
 **Topics**：admin-template, ant-design, element-plus, monorepo, naive-ui, shadcn-ui, tsx, typescript, vben, vite, vite-template, vue-router, vue3, vuex
-
-**中文Topics**：admin-template, ant-design, element-plus, monorepo, naive-ui, shadcn-ui, tsx, typescript, vben, vite, vite-template, vue-router, vue3, vuex
-
 
 ---
 
@@ -1929,9 +1747,6 @@ A modern vue admin panel built with Vue3, Shadcn UI, Vite, TypeScript, and Monor
 
 **Topics**：javascript, jquery, nerv, nervjs, react, react-native, reactjs, taro, typescript, vue, vue3, wechat, wechat-mini-program, weixin, wxapp
 
-**中文Topics**：javascript, jquery, nerv, nervjs, react, react-native, reactjs, taro, typescript, vue, vue3, wechat, wechat-mini-program, weixin, wxapp
-
-
 ---
 
 ### 68. amruthpillai/reactive-resume
@@ -1957,9 +1772,6 @@ A one-of-a-kind resume builder that keeps your privacy in mind. Completely secur
 
 
 **Topics**：better-auth, hacktoberfest, react, resume, resume-builder, self-hosted, tailwindcss, tanstack-start
-
-**中文Topics**：better-auth, hacktoberfest, react, 简历, 简历生成器, 自托管, tailwindcss, tanstack-start
-
 
 ---
 
@@ -1987,9 +1799,6 @@ An open source collection of animated, interactive & fully customizable React co
 
 **Topics**：3d, animations, component-library, components, components-library, components-react, css-animations, javascript, react, react-components, reactjs, tailwind, tailwindcss, ui-components, ui-library, web
 
-**中文Topics**：3d, 动画, 组件库, 组件, components-library, react组件, css动画, javascript, react, react组件, reactjs, tailwind, tailwindcss, ui组件, ui库, web
-
-
 ---
 
 ### 70. airbnb/lottie-android
@@ -2015,9 +1824,6 @@ Render After Effects animations natively on Android and iOS, Web, and React Nati
 
 
 **Topics**：after-effects, airbnb, android, animation, lottie
-
-**中文Topics**：after-effects, airbnb, android, 动画, lottie
-
 
 ---
 
@@ -2045,9 +1851,6 @@ Angular 的 CLI 工具
 
 **Topics**：angular, angular-cli, cli, typescript
 
-**中文Topics**：["angular", "angular-cli", "cli", "typescript"]
-
-
 ---
 
 ### 72. gofiber/fiber
@@ -2073,9 +1876,6 @@ Angular 的 CLI 工具
 
 
 **Topics**：express, expressjs, fast, fiber, flexible, framework, friendly, go, golang, hacktoberfest, hacktoberfest2020, nodejs, performance, rest-api, web
-
-**中文Topics**：express, expressjs, 快速, fiber, 灵活, 框架, 友好, go, golang, hacktoberfest, hacktoberfest2020, nodejs, 性能, rest-api, web
-
 
 ---
 
@@ -2103,9 +1903,6 @@ The flexible backend for all your projects 🐰 Turn your DB into a headless CMS
 
 **Topics**：api, app, cms, composable, data-visualization, database, directus, graphql, headless-cms, javascript, mariadb, mssql, mysql, no-code, node, postgresql, sql, sqlite, typescript, vue
 
-**中文Topics**：api, app, cms, composable, data-visualization, database, directus, graphql, headless-cms, javascript, mariadb, mssql, mysql, no-code, node, postgresql, sql, sqlite, typescript, vue
-
-
 ---
 
 ### 74. lenve/vhr
@@ -2129,8 +1926,6 @@ The flexible backend for all your projects 🐰 Turn your DB into a headless CMS
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2158,9 +1953,6 @@ The flexible backend for all your projects 🐰 Turn your DB into a headless CMS
 
 **Topics**：components, dom, jsx, preact, react, vdom, virtual-dom
 
-**中文Topics**：组件, dom, jsx, preact, react, vdom, virtual-dom
-
-
 ---
 
 ### 76. jondot/awesome-react-native
@@ -2186,9 +1978,6 @@ Awesome React Native components, news, tools, and learning material!
 
 
 **Topics**：awesome-list, mobile, react, react-native
-
-**中文Topics**：awesome-list, mobile, react, react-native
-
 
 ---
 
@@ -2216,8 +2005,6 @@ Awesome React Native components, news, tools, and learning material!
 
 **Topics**：javascript, state-management, time-travel, vue, vuex
 
-
-
 ---
 
 ### 78. dmlc/xgboost
@@ -2243,8 +2030,6 @@ Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library
 
 
 **Topics**：distributed-systems, gbdt, gbm, gbrt, machine-learning, xgboost
-
-
 
 ---
 
@@ -2272,9 +2057,6 @@ React Flow | Svelte Flow —— 用于构建基于节点的 UI 的强大开源�
 
 **Topics**：flowchart, graph, javascript, node-based-ui, react, react-flow, svelte, svelte-flow, typescript, typescript-library, workflow
 
-**中文Topics**：flowchart, graph, javascript, node-based-ui, react, react-flow, svelte, svelte-flow, typescript, typescript-library, workflow
-
-
 ---
 
 ### 80. vadimdemedes/ink
@@ -2300,9 +2082,6 @@ React Flow | Svelte Flow —— 用于构建基于节点的 UI 的强大开源�
 
 
 **Topics**：cli, command-line, flexbox, interactive, javascript, react
-
-**中文Topics**：cli, 命令行, flexbox, 交互式, javascript, react
-
 
 ---
 
@@ -2330,9 +2109,6 @@ Node.js 的快速、低开销 Web 框架。
 
 **Topics**：hacktoberfest, nodejs, performance, speed, webframework
 
-**中文Topics**：hacktoberfest, nodejs, performance, speed, webframework
-
-
 ---
 
 ### 82. koajs/koa
@@ -2358,9 +2134,6 @@ Expressive middleware for node.js using ES2017 async functions
 
 
 **Topics**：koa
-
-**中文Topics**：koa
-
 
 ---
 
@@ -2388,9 +2161,6 @@ Spacedrive 是一款开源的跨平台文件资源管理器，由 Rust 编写的
 
 **Topics**：cross-platform, distributed-systems, encryption, file-manager, open-source, rust, storage, typescript
 
-**中文Topics**：跨平台, distributed-systems, 加密, file-manager, 开源, rust, 存储, typescript
-
-
 ---
 
 ### 84. explosion/spaCy
@@ -2416,9 +2186,6 @@ Spacedrive 是一款开源的跨平台文件资源管理器，由 Rust 编写的
 
 
 **Topics**：ai, artificial-intelligence, cython, data-science, deep-learning, entity-linking, machine-learning, named-entity-recognition, natural-language-processing, neural-network, neural-networks, nlp, nlp-library, python, spacy, text-classification, tokenization
-
-**中文Topics**：ai, artificial-intelligence, cython, 数据科学, 深度学习, entity-linking, 机器学习, named-entity-recognition, natural-language-processing, neural-network, neural-networks, nlp, nlp-library, python, spacy, 文本分类, 分词
-
 
 ---
 
@@ -2446,8 +2213,6 @@ Data science Python notebooks: Deep learning (TensorFlow, Theano, Caffe, Keras),
 
 **Topics**：aws, big-data, caffe, data-science, deep-learning, hadoop, kaggle, keras, machine-learning, mapreduce, matplotlib, numpy, pandas, python, scikit-learn, scipy, spark, tensorflow, theano
 
-
-
 ---
 
 ### 86. beego/beego
@@ -2473,9 +2238,6 @@ beego 是一个开源的高性能 Go 语言 Web 框架。
 
 
 **Topics**：beego, go
-
-**中文Topics**：beego, go
-
 
 ---
 
@@ -2503,9 +2265,6 @@ beego 是一个开源的高性能 Go 语言 Web 框架。
 
 **Topics**：react, react-applications, react-architecture-patterns, react-best-practice, react-guidelines, react-project-structure, react-typescript
 
-**中文Topics**：react, react-applications, react-architecture-patterns, react最佳实践, react-guidelines, react-project-structure, react-typescript
-
-
 ---
 
 ### 88. encode/django-rest-framework
@@ -2531,8 +2290,6 @@ Django 的 Web API。 🎸
 
 
 **Topics**：api, django, python, rest
-
-
 
 ---
 
@@ -2560,9 +2317,6 @@ The Frontend Stack for Agents & Generative UI. React + Angular.  Makers of the A
 
 **Topics**：agent, agent-native, agentic-ai, agents, ai, ai-agent, ai-assistant, assistant, assistant-chat-bots, copilot, copilot-chat, generative-ui, js, llm, nextjs, open-source, react, reactjs, ts, typescript
 
-**中文Topics**：agent, agent-native, agentic-ai, agents, ai, ai-agent, ai-assistant, 助手, assistant-chat-bots, copilot, copilot-chat, generative-ui, js, llm, nextjs, open-source, react, reactjs, ts, typescript
-
-
 ---
 
 ### 90. mouredev/Hello-Python
@@ -2588,9 +2342,6 @@ Curso para aprender el lenguaje de programación Python desde cero y para princi
 
 
 **Topics**：backend, chatgpt, chatgpt-api, fastapi, frontend, gpt-3, gpt-4, mongodb, openai, openai-api, python, python3, reflex, tutorial
-
-**中文Topics**：backend, chatgpt, chatgpt-api, fastapi, frontend, gpt-3, gpt-4, mongodb, openai, openai-api, python, python3, reflex, tutorial
-
 
 ---
 
@@ -2618,9 +2369,6 @@ A React Framework for building  internal tools, admin panels, dashboards & B2B a
 
 **Topics**：admin, admin-ui, ant-design, crud, developer-tools, frontend-framework, good-first-issue, graphql, hacktoberfest, headless, internal-tools, javascript, low-code, nestjs, nextjs, open-source-project, react, react-framework, react-hooks, typescript
 
-**中文Topics**：admin, admin-ui, ant-design, crud, 开发者工具, 前端框架, good-first-issue, graphql, hacktoberfest, headless, 内部工具, javascript, low-code, nestjs, nextjs, 开源项目, react, react-framework, react-hooks, typescript
-
-
 ---
 
 ### 92. jaredpalmer/formik
@@ -2646,9 +2394,6 @@ Build forms in React, without the tears 😭
 
 
 **Topics**：form, formik, forms, higher-order-component, hooks, react, react-hooks, react-native, render-props
-
-**中文Topics**：form, formik, forms, higher-order-component, hooks, react, react-hooks, react-native, render-props
-
 
 ---
 
@@ -2676,8 +2421,6 @@ Build forms in React, without the tears 😭
 
 **Topics**：-
 
-
-
 ---
 
 ### 94. Asabeneh/30-Days-Of-React
@@ -2703,8 +2446,6 @@ Build forms in React, without the tears 😭
 
 
 **Topics**：30dayofjavascript, challenge, css, html, html5, javascript, js, programming, react, react-router-dom, reactjs, redux, webdevelopment, website
-
-
 
 ---
 
@@ -2732,9 +2473,6 @@ Beautiful and accessible drag and drop for lists with React
 
 **Topics**：dnd, drag, drag-and-drop, react, reordering, sortable
 
-**中文Topics**：dnd, drag, 拖放, react, 重新排序, 可排序
-
-
 ---
 
 ### 96. react-boilerplate/react-boilerplate
@@ -2760,9 +2498,6 @@ Beautiful and accessible drag and drop for lists with React
 
 
 **Topics**：i18n, immer, offline-first, react, react-boilerplate, redux, redux-saga, scaffolding, styled-components, webpack4
-
-**中文Topics**：国际化, 总是, offline-first, react, react-boilerplate, 还原, redux-saga, 脚手架, 样式组件, 网页包4
-
 
 ---
 
@@ -2790,9 +2525,6 @@ Fast, disk space efficient package manager
 
 **Topics**：dependency-manager, install, javascript, modules, node, nodejs, npm, package-manager
 
-**中文Topics**：依赖管理器, install, javascript, 模块, node, nodejs, npm, 包管理器
-
-
 ---
 
 ### 98. mqyqingfeng/Blog
@@ -2816,9 +2548,6 @@ Fast, disk space efficient package manager
 
 
 **Topics**：advanced, blog, javascript
-
-**中文Topics**：先进, 博客, javascript
-
 
 ---
 
@@ -2846,8 +2575,6 @@ OpenTF 宣言表达了对 HashiCorp 将 Terraform 许可证从开源协议转为
 
 **Topics**：-
 
-
-
 ---
 
 ### 100. inkonchain/ink-kit
@@ -2873,8 +2600,6 @@ React component library for onchain applications - See README for modern alterna
 
 
 **Topics**：-
-
-
 
 ---
 

@@ -1,7 +1,7 @@
 # 💻 CMake 热门项目
 
 > 使用 CMake 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **5** 个项目
 
@@ -33,9 +33,6 @@ C++ Library Manager for Windows, Linux, and MacOS
 
 **Topics**：c, cmake, cplusplus, cpp, libraries, package-manager, packages, vcpkg, visual-studio, windows
 
-**中文Topics**：["c", "cmake", "cplusplus", "cpp", "库", "package-manager", "包", "vcpkg", "visual-studio", "windows"]
-
-
 ---
 
 ### 2. ttroy50/cmake-examples
@@ -61,8 +58,6 @@ Useful CMake Examples
 
 
 **Topics**：boost, catch, clang, clang-format, cmake, cpack, cpp, cppcheck, ctest, google-test, static-analysis, tutorial, unit-testing
-
-
 
 ---
 
@@ -90,8 +85,6 @@ Useful CMake Examples
 
 **Topics**：bootstrap, c, ccache, ci, clang-format, cmake, cmakelists, codecov, continuous-integration, coverage, cpp, dependency-manager, free, github-workflows, modern-cmake, modern-cmake-template, open-source, sanitizers, starter, template
 
-
-
 ---
 
 ### 4. ultralight-ux/Ultralight
@@ -118,8 +111,6 @@ Lightweight, high-performance HTML renderer for game and app developers.
 
 **Topics**：cross-platform, desktop-apps, directx-11, game-development, gamedev, games, gpu, html-renderer, linux, macos, metal, opengl, ultralight, webkit, windows
 
-
-
 ---
 
 ### 5. OpenMoonRay/openmoonray
@@ -145,8 +136,6 @@ MoonRay 是一款开源、屡获殊荣、最先进的生产路径跟踪渲染器
 
 
 **Topics**：-
-
-
 
 ---
 

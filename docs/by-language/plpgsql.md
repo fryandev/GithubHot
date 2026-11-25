@@ -1,7 +1,7 @@
 # 💻 PLpgSQL 热门项目
 
 > 使用 PLpgSQL 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **6** 个项目
 
@@ -31,8 +31,6 @@ SpringBlade 是一个由商业级项目升级优化而来的SpringCloud分布式
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. datacharmer/test_db
@@ -58,8 +56,6 @@ A sample MySQL database with an integrated test suite, used to test your applica
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -87,8 +83,6 @@ Node.js 的 SQLite3 绑定
 
 **Topics**：-
 
-
-
 ---
 
 ### 4. timescale/pgai
@@ -114,8 +108,6 @@ A suite of tools to develop RAG, semantic search, and other AI applications more
 
 
 **Topics**：ai, llm, postgresql, rag
-
-
 
 ---
 
@@ -143,8 +135,6 @@ A lightweight message queue. Like AWS SQS and RSMQ but on Postgres.
 
 **Topics**：message-queue
 
-
-
 ---
 
 ### 6. zombodb/zombodb
@@ -170,8 +160,6 @@ Making Postgres and Elasticsearch work together like it's 2023
 
 
 **Topics**：elasticsearch, postgres, postgresql, sql, text-search
-
-
 
 ---
 

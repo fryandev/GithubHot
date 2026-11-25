@@ -1,7 +1,7 @@
 # 💻 Java 热门项目 - 第 8 页
 
 > 使用 Java 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **798** 个项目
 （第 8/8 页）
@@ -33,8 +33,6 @@
 
 **Topics**：android, camera
 
-
-
 ---
 
 ### 702. cglib/cglib
@@ -60,8 +58,6 @@ cglib - 字节代码生成库是用于生成和转换 Java 字节代码的高级
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Brings the popular ruby faker gem to Java
 
 **Topics**：faker-gem, java, java-faker
 
-
-
 ---
 
 ### 704. zhanghai/Douya
@@ -116,8 +110,6 @@ Brings the popular ruby faker gem to Java
 
 
 **Topics**：android, android-application, douban, material-design
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Active record style SQLite persistence for Android
 
 **Topics**：-
 
-
-
 ---
 
 ### 706. Docile-Alligator/Infinity-For-Reddit
@@ -173,8 +163,6 @@ A Reddit client for Android
 
 **Topics**：android, java, reddit, reddit-client
 
-
-
 ---
 
 ### 707. zongzibinbin/MallChat
@@ -198,8 +186,6 @@ mallchat的后端项目，是一个既能购物又能聊天的电商系统。以
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -227,8 +213,6 @@ mallchat的后端项目，是一个既能购物又能聊天的电商系统。以
 
 **Topics**：coap, gateway, internet-of-things, iot, iot-platform, jwt, micorservice, modbus, mqtt, multitenant, nosql, opc-ua, real-time, rule-engine, thingsboard, token, tsl, websocket
 
-
-
 ---
 
 ### 709. remkop/picocli
@@ -254,8 +238,6 @@ Picocli 是一个现代框架，用于轻松构建功能强大、用户友好、
 
 
 **Topics**：annotations, ansi, ansi-colors, argument-parsing, autocomplete, bash-completion, cli, cli-framework, command-line, command-line-parser, commandline, completion, executable, git, graalvm, java, native-image, options-parsing, parser, subcommands
-
-
 
 ---
 
@@ -283,8 +265,6 @@ Android 的高级对话框解决方案
 
 **Topics**：android, bottom-sheet, dialog, java, kotlin
 
-
-
 ---
 
 ### 711. Ramotion/folding-cell-android
@@ -311,8 +291,6 @@ Android 的高级对话框解决方案
 
 **Topics**：android, component, java, library, material-design
 
-
-
 ---
 
 ### 712. rememberber/WePush
@@ -336,9 +314,6 @@ Android 的高级对话框解决方案
 
 
 **Topics**：gui, java, mail, message, push, send, sender, sms, swing, wechat, weixin
-
-**中文Topics**：gui, java, 邮件, 信息, 推, 发送, 发件人, 短信, 摇摆, 微信, 微信
-
 
 ---
 
@@ -366,8 +341,6 @@ Standalone Android widget for picking a single date from a calendar view.
 
 **Topics**：-
 
-
-
 ---
 
 ### 714. zfdang/Android-Touch-Helper
@@ -393,8 +366,6 @@ AdSkip — 用于自动跳过应用程序启动广告的 Android 助手
 
 
 **Topics**：accessibility, activity, ad, android, auto, click, screen, skip, splash, start, startup
-
-
 
 ---
 
@@ -422,8 +393,6 @@ Tagtraum Industries GCViewer 的分支。 Tagtraum于2008年停止开发，我�
 
 **Topics**：-
 
-
-
 ---
 
 ### 716. oracle/opengrok
@@ -449,8 +418,6 @@ OpenGrok 是一个快速且可用的源代码搜索和交叉引用引擎，用 J
 
 
 **Topics**：code, engine, java, maven, opengrok, search, source
-
-
 
 ---
 
@@ -478,8 +445,6 @@ Agent-ready RPA suite with out-of-the-box automation tools. Built for individual
 
 **Topics**：agent, ai, astron, automation, enterprise, iflytek-astron, llm, low-code, mcp, no-code, python, rpa
 
-
-
 ---
 
 ### 718. claritylab/lucida
@@ -505,8 +470,6 @@ Speech and Vision Based Intelligent Personal Assistant
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -534,8 +497,6 @@ Android library project for cropping images
 
 **Topics**：android-library, deprecated
 
-
-
 ---
 
 ### 720. mcxiaoke/packer-ng-plugin
@@ -559,9 +520,6 @@ Android library project for cropping images
 
 
 **Topics**：android, apk, gradle, java
-
-**中文Topics**：安卓, 应用程序, 梯度, java
-
 
 ---
 
@@ -589,8 +547,6 @@ dexked 为单个 Android 应用程序启用“上帝”模式。
 
 **Topics**：-
 
-
-
 ---
 
 ### 722. dromara/dynamic-tp
@@ -616,8 +572,6 @@ dexked 为单个 Android 应用程序启用“上帝”模式。
 
 
 **Topics**：apollo, consul, dubbo, dynamic-threadpool, grpc, java, micrometer, monitor, nacos, rocketmq, spring, springboot, springcloud, thread, threadpool, threadpoolexecutor, zookeeper
-
-
 
 ---
 
@@ -645,8 +599,6 @@ A cute widget of Switch Button for  you to create beautiful and friendly UI.
 
 **Topics**：android, switchbutton, widget
 
-
-
 ---
 
 ### 724. dreamhead/moco
@@ -672,8 +624,6 @@ Easy Setup Stub Server
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -701,8 +651,6 @@ Pick a date or time on Android in style
 
 **Topics**：android, android-library, material-design, picker
 
-
-
 ---
 
 ### 726. DingMouRen/LayoutManagerGroup
@@ -729,8 +677,6 @@ Pick a date or time on Android in style
 
 **Topics**：-
 
-
-
 ---
 
 ### 727. brianway/java-learning
@@ -754,9 +700,6 @@ Pick a date or time on Android in style
 
 
 **Topics**：java
-
-**中文Topics**：java
-
 
 ---
 
@@ -784,8 +727,6 @@ Customizable and privacy-conscious open-source keyboard
 
 **Topics**：-
 
-
-
 ---
 
 ### 729. alibaba/UltraViewPager
@@ -811,8 +752,6 @@ UltraViewPager 是 ViewPager 的扩展，可在单个 ViewPager 中提供多种�
 
 
 **Topics**：android, multi-page-switching, tangram, viewpager
-
-
 
 ---
 
@@ -840,8 +779,6 @@ Bring some 12 factor love to your mobile apps!
 
 **Topics**：-
 
-
-
 ---
 
 ### 731. evant/gradle-retrolambda
@@ -867,8 +804,6 @@ A gradle plugin for getting java lambda support in java 6, 7 and android
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -896,8 +831,6 @@ A small Android library allowing you to have a smooth and customizable horizonta
 
 **Topics**：-
 
-
-
 ---
 
 ### 733. deepjavalibrary/djl
@@ -923,8 +856,6 @@ Java 中与引擎无关的深度学习框架
 
 
 **Topics**：ai, autograd, deep-learning, deep-neural-networks, djl, java, machine-learning, ml, mxnet, neural-network, onnxruntime, pytorch, tensorflow
-
-
 
 ---
 
@@ -952,8 +883,6 @@ A SnapHelper that snaps a RecyclerView to an edge.
 
 **Topics**：android, recyclerview, snapping
 
-
-
 ---
 
 ### 735. Tencent/GT
@@ -979,8 +908,6 @@ GT（Great Tit）是一款便携式调试工具，可以随时随地在智能手
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1008,8 +935,6 @@ Java正在成长但不仅仅是Java。Java成长路线，但学到的不仅仅�
 
 **Topics**：-
 
-
-
 ---
 
 ### 737. apache/streampark
@@ -1036,8 +961,6 @@ Make stream processing easier! Easy-to-use streaming application development fra
 
 **Topics**：apache, development-framework, easy-to-use, etl-pipeline, operation-platform, streaming, streampark
 
-
-
 ---
 
 ### 738. JZ-Darkal/AndroidHttpCapture
@@ -1061,8 +984,6 @@ AndroidHttpCapture网络诊断工具 是一款Android手机抓包软件 主要�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1090,8 +1011,6 @@ Java运行时元数据分析
 
 **Topics**：-
 
-
-
 ---
 
 ### 740. ant-media/Ant-Media-Server
@@ -1118,8 +1037,6 @@ Ant 媒体服务器 — 超低延迟流媒体引擎，支持 WebRTC（~0.5s）�
 
 **Topics**：abr, android-sdk, ant-media, broadcast, cmaf, hls, ios-sdk, live-streaming, low-latency, media-server, open-source, recording, rtmp, rtsp, streaming, streaming-server, ultra-low-latency, video-streaming, webrtc
 
-
-
 ---
 
 ### 741. jeasonlzy/ImagePicker
@@ -1143,9 +1060,6 @@ Ant 媒体服务器 — 超低延迟流媒体引擎，支持 WebRTC（~0.5s）�
 
 
 **Topics**：image-picker, imagepicker
-
-**中文Topics**：图像选择器, 图像选择器
-
 
 ---
 
@@ -1173,8 +1087,6 @@ A machine learning software for extracting information from scholarly documents
 
 **Topics**：bibliographical-references, crf, deep-learning, fulltext, hamburger-to-cow, machine-learning, metadata, pdf, rnn, scientific-articles, transformers
 
-
-
 ---
 
 ### 743. discord-jda/JDA
@@ -1200,8 +1112,6 @@ Java wrapper for the popular chat & VOIP service: Discord https://discord.com
 
 
 **Topics**：api, api-wrapper, bot, bot-api, discord, discord-api, java, javadoc, jda, rest, rest-api, websocket
-
-
 
 ---
 
@@ -1229,8 +1139,6 @@ Maxwell 的守护进程，一个 mysql-to-json kafka 生产者
 
 **Topics**：-
 
-
-
 ---
 
 ### 745. jitsi/jitsi
@@ -1256,8 +1164,6 @@ Jitsi 是一个音频/视频和聊天通信器，支持 SIP、XMPP/Jabber、IRC 
 
 
 **Topics**：audio, chat, icq, instant-messaging, irc, jabber, java, jitsi, sip, video, xmpp, xmpp-client
-
-
 
 ---
 
@@ -1285,8 +1191,6 @@ Android 的动态 java 方法 AOP hook（Dexpose on ART 的延续），支持 5.
 
 **Topics**：android, aop, art, dexposed, epic, hook, xposed
 
-
-
 ---
 
 ### 747. linhaojun857/aurora
@@ -1311,9 +1215,6 @@ Android 的动态 java 方法 AOP hook（Dexpose on ART 的延续），支持 5.
 
 **Topics**：axios, blog, docker, elasticsearch, minio, mybatis-plus, mysql, nginx, pinia, quartz, rabbitmq, redis, springboot, vue, vue-router, vuex
 
-**中文Topics**：轴, 博客, docker, elasticsearch, 较小, mybatis-plus, mysql, nginx, 豆子, 石英, rabbitmq, redis, 弹簧靴, vue, vue-路由器, 视图
-
-
 ---
 
 ### 748. bingoogolapple/BGARefreshLayout-Android
@@ -1337,9 +1238,6 @@ Android 的动态 java 方法 AOP hook（Dexpose on ART 的延续），支持 5.
 
 
 **Topics**：refreshlayout
-
-**中文Topics**：刷新布局
-
 
 ---
 
@@ -1367,8 +1265,6 @@ JVM 的反应式流规范
 
 **Topics**：-
 
-
-
 ---
 
 ### 750. pytorch/serve
@@ -1394,8 +1290,6 @@ Serve, optimize and scale PyTorch models in production
 
 
 **Topics**：cpu, deep-learning, docker, gpu, kubernetes, machine-learning, metrics, mlops, optimization, pytorch, serving
-
-
 
 ---
 
@@ -1423,8 +1317,6 @@ Serve, optimize and scale PyTorch models in production
 
 **Topics**：-
 
-
-
 ---
 
 ### 752. Meituan-Dianping/Robust
@@ -1450,8 +1342,6 @@ Robust是一款高兼容性、高稳定性的Android HotFix解决方案。鲁棒
 
 
 **Topics**：android, dynamic, gradle, hotfix, hotpatch, reproguard, robust
-
-
 
 ---
 
@@ -1479,8 +1369,6 @@ Unofficial warp client for android
 
 **Topics**：-
 
-
-
 ---
 
 ### 754. nisrulz/android-tips-tricks
@@ -1506,8 +1394,6 @@ Unofficial warp client for android
 
 
 **Topics**：adb, android, android-developers, android-development, android-library, android-studio, cheatsheet, gradle, java, kotlin, material, performance, tips, tricks
-
-
 
 ---
 
@@ -1535,8 +1421,6 @@ Java 和本机 C++ 之间缺失的桥梁
 
 **Topics**：c, c-plus-plus, cpp, java, javacpp, jni, maven-plugin
 
-
-
 ---
 
 ### 756. nICEnnnnnnnLee/BilibiliDown
@@ -1561,9 +1445,6 @@ Java 和本机 C++ 之间缺失的桥梁
 
 **Topics**：bilibili, cookie, download-videos, java, video-downloader
 
-**中文Topics**：胆汁, 曲奇饼, 下载视频, java, 视频下载器
-
-
 ---
 
 ### 757. SplashCodes/JAViewer
@@ -1587,9 +1468,6 @@ Java 和本机 C++ 之间缺失的桥梁
 
 
 **Topics**：android, jav, java, javiewer
-
-**中文Topics**：安卓, 哈夫, java, 贾维耶
-
 
 ---
 
@@ -1617,8 +1495,6 @@ We are on codeberg.org now! https://codeberg.org/Freeyourgadget/Gadgetbridge -  
 
 **Topics**：amazfit, android-application, hplus, mi-band, pebble, pebble-smartwatch, sexy, teclast
 
-
-
 ---
 
 ### 759. andkulikov/Transitions-Everywhere
@@ -1645,8 +1521,6 @@ Jetpack 过渡库之上的一组额外过渡
 
 **Topics**：-
 
-
-
 ---
 
 ### 760. RedSpider1/concurrent
@@ -1670,8 +1544,6 @@ Jetpack 过渡库之上的一组额外过渡
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1699,8 +1571,6 @@ HyperOS 增强模块 - 让 HyperOS 再次伟大！
 
 **Topics**：xposed, xposed-module
 
-
-
 ---
 
 ### 762. romandanylyk/PageIndicatorView
@@ -1726,8 +1596,6 @@ Android ViewPager 的页面指示器
 
 
 **Topics**：android, pageindicatorview, viewpager, viewpager-indicator, viewpagerindicator
-
-
 
 ---
 
@@ -1755,8 +1623,6 @@ JVM 的光纤、通道和参与者
 
 **Topics**：actors, concurrency, fibers, java, jvm
 
-
-
 ---
 
 ### 764. go-lang-plugin-org/go-lang-idea-plugin
@@ -1782,8 +1648,6 @@ Google Go language IDE built using the IntelliJ Platform
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1811,8 +1675,6 @@ A library that gives depth to Views.
 
 **Topics**：-
 
-
-
 ---
 
 ### 766. M66B/FairEmail
@@ -1838,8 +1700,6 @@ Fully featured, open source, privacy friendly email app for Android
 
 
 **Topics**：android, app, email, privacy, security
-
-
 
 ---
 
@@ -1867,8 +1727,6 @@ Android 组件，从屏幕底部呈现可关闭的视图
 
 **Topics**：-
 
-
-
 ---
 
 ### 768. jgilfelt/chuck
@@ -1894,8 +1752,6 @@ An in-app HTTP inspector for Android OkHttp clients
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1923,8 +1779,6 @@ Decompiler from Java bytecode to Java, used in IntelliJ IDEA.
 
 **Topics**：decompiler, java, reverse-engineering
 
-
-
 ---
 
 ### 770. Ashok-Varma/BottomNavigation
@@ -1950,8 +1804,6 @@ This Library helps users to use Bottom Navigation Bar (A new pattern from google
 
 
 **Topics**：android, android-library, android-ui, bottombar, bottomnavigation, customizable, google-components, material-design
-
-
 
 ---
 
@@ -1979,8 +1831,6 @@ Android 虚拟机和反混淆器
 
 **Topics**：android, android-malware, dalvik, deobfuscation, deobfuscator, emulator, java, malware, malware-analysis, malware-analyzer, malware-research, optimization, reverse-engineer-apk, reverse-engineering, virtual-machine
 
-
-
 ---
 
 ### 772. s4kibs4mi/java-developer-roadmap
@@ -2006,8 +1856,6 @@ Roadmap to becoming a Java developer in 2026
 
 
 **Topics**：guidelines, java, jee, roadmap, software-architecture, software-development, software-engineering, spring-boot
-
-
 
 ---
 
@@ -2035,8 +1883,6 @@ Kodezi Chronos 是一种调试优先的语言模型，在 SWE-bench Lite 上实�
 
 **Topics**：artificial-intelligence, autonomous-debugging, benchmark, benchmark-report, bug-fixing, chronos, code, code-analysis, code-analysis-tool, code-debugger, code-understanding, debugging, developer-tools, kodezi, language-model, machine-learning, program-repair, software-engineering
 
-
-
 ---
 
 ### 774. LibrePDF/OpenPDF
@@ -2062,8 +1908,6 @@ OpenPDF 是一个开源 Java 库，用于创建、编辑、渲染和加密 PDF �
 
 
 **Topics**：flyingsaucer, itext, java, kotlin, openpdf, pdf, pdf-generation
-
-
 
 ---
 
@@ -2091,8 +1935,6 @@ CrateDB 是一个分布式且可扩展的 SQL 数据库，用于近乎实时地�
 
 **Topics**：analytics, big-data, cratedb, database, dbms, distributed, distributed-database, distributed-sql-database, elasticsearch, industrial-iot, iot, iot-analytics, iot-database, lucene, olap, postgresql, sql, time-series, tsdb, vector-database
 
-
-
 ---
 
 ### 776. AsamK/signal-cli
@@ -2118,8 +1960,6 @@ signal-cli 为 Signal Messenger 提供非官方命令行、JSON-RPC 和 dbus 接
 
 
 **Topics**：commandline, dbus, java, json-rpc, messaging, signal, signal-cli
-
-
 
 ---
 
@@ -2147,8 +1987,6 @@ A lightweight indicator like in nexus 5 launcher
 
 **Topics**：-
 
-
-
 ---
 
 ### 778. SPLWare/esProc
@@ -2174,8 +2012,6 @@ esProc SPL is a JVM-based programming language designed for structured data comp
 
 
 **Topics**：cluster-computing, database, dataset, esproc, java, sql
-
-
 
 ---
 
@@ -2203,8 +2039,6 @@ A TextView that automatically resizes text to fit perfectly within its bounds.
 
 **Topics**：-
 
-
-
 ---
 
 ### 780. alibaba/fastjson2
@@ -2230,8 +2064,6 @@ A TextView that automatically resizes text to fit perfectly within its bounds.
 
 
 **Topics**：android, big-data, deserialization, fastjson, fastjson2, graal, graalvm-native-image, high-performance, java, java-json, json, json-deserialization, json-parser, json-path, json-serialization, json-serializer, jsonb, serialization
-
-
 
 ---
 
@@ -2259,8 +2091,6 @@ Project Malmo 是一个建立在 Minecraft 之上的人工智能实验和研究�
 
 **Topics**：-
 
-
-
 ---
 
 ### 782. square/sqlbrite
@@ -2286,8 +2116,6 @@ SQLiteOpenHelper 的轻量级包装器，它将反应式流语义引入 SQL 操�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2315,8 +2143,6 @@ Cyber​​duck 是一款适用于 Mac 和 Windows 的自由 FTP、SFTP、WebDAV
 
 **Topics**：azure, backblaze-b2, cloudfront, cryptomator, cyberduck, dracoon, dropbox, ftp, google-drive, google-storage, hubic, irods, onedrive, onedrive-for-business, onedrive-storage, openstack-swift, s3, sftp, sharepoint, webdav
 
-
-
 ---
 
 ### 784. google/open-location-code
@@ -2342,8 +2168,6 @@ Open Location Code 是一个生成短代码（称为“加代码”）的库，�
 
 
 **Topics**：c, cplusplus, dart, geo, golang, gps, java, javascript, latitude, longitude, openlocationcode, pluscode, python, ruby, rust, street-address
-
-
 
 ---
 
@@ -2371,8 +2195,6 @@ Database for Android and JVM - first and fast, lightweight on-device vector data
 
 **Topics**：android, database, edge, embedded, java, kotlin, mobile, nosql, sqlite, sustainable, sync, vector
 
-
-
 ---
 
 ### 786. robinhood/ticker
@@ -2398,8 +2220,6 @@ An Android text view with scrolling text change animation
 
 
 **Topics**：android, android-animation, android-ui
-
-
 
 ---
 
@@ -2427,8 +2247,6 @@ Alibaba Dragonwell8 JDK
 
 **Topics**：dragonwell8, java, java8, jdk, lts, openjdk
 
-
-
 ---
 
 ### 788. apache/fory
@@ -2454,8 +2272,6 @@ A blazingly fast multi-language serialization framework for idiomatic domain obj
 
 
 **Topics**：compression, cpp, cross-language, encoding, fast, golang, hacktoberfest, java, javascript, jit, lightning, marshalling, multiple-language, persistence, python, rpc, rust, serialization, transfer, zero-copy
-
-
 
 ---
 
@@ -2483,8 +2299,6 @@ PDFsam，一款用于拆分、合并、混合、旋转 PDF 文件和提取页面
 
 **Topics**：combine, extract, java, javafx, merge, merge-pdf, merger, pdf, pdf-combiner, pdf-extractor, pdf-manipulation, pdf-merge, pdf-mix, pdf-rotate, pdf-split, rotate, split, split-pdf, splitter
 
-
-
 ---
 
 ### 790. ThirtyDegreesRay/OpenHub
@@ -2510,8 +2324,6 @@ An open source GitHub Android client app, faster and concise.
 
 
 **Topics**：android-client, github, github-android, github-client, openhub
-
-
 
 ---
 
@@ -2539,8 +2351,6 @@ A tool to select chunks from Minecraft worlds for deletion or export.
 
 **Topics**：chunks, delete, export, java-16, javafx, mca-file, mca-region, minecraft, minecraft-saves, minecraft-tool, minecraft-world
 
-
-
 ---
 
 ### 792. mouredev/hello-java
@@ -2566,8 +2376,6 @@ Curso para aprender el lenguaje de programación Java y Programación Orientada 
 
 
 **Topics**：curso, java, poo, programacion-orientada-a-objetos, tutorial
-
-
 
 ---
 
@@ -2595,8 +2403,6 @@ Zotero plugin to manage your attachments: automatically rename, move, and attach
 
 **Topics**：-
 
-
-
 ---
 
 ### 794. failsafe-lib/failsafe
@@ -2622,8 +2428,6 @@ JVM 的容错和弹性模式
 
 
 **Topics**：bulkhead, circuit-breaker, fallback, java, rate-limiter, resilience, resiliency-patterns, retry, timeout
-
-
 
 ---
 
@@ -2651,8 +2455,6 @@ My changes to LSPosed
 
 **Topics**：-
 
-
-
 ---
 
 ### 796. nining377/dolby_beta
@@ -2676,9 +2478,6 @@ My changes to LSPosed
 
 
 **Topics**：android, neteasecloudmusic, xposed
-
-**中文Topics**：安卓, neteasecloudmusic, xposed
-
 
 ---
 
@@ -2706,8 +2505,6 @@ Java LintCode/LeetCode 问题解决方案
 
 **Topics**：algorithm, dynamicprogramming, java, java-solution, leetcode, lintcode
 
-
-
 ---
 
 ### 798. simbasjungles/free-my-tv
@@ -2731,9 +2528,6 @@ A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One butto
 
 
 **Topics**：android-tv, claude-code, google-tv, home-screen, launcher, no-ads, open-source, samsung-tizen, tizen, tmdb, webos
-
-**中文Topics**：android-tv, claude-code, google-tv, home-screen, launcher, no-ads, open-source, samsung-tizen, tizen, tmdb, webos
-
 
 ---
 

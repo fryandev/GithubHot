@@ -1,7 +1,7 @@
 # 移动端 - 第 7 页
 
 > 移动端 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1119** 个项目
 （第 7/12 页）
@@ -33,8 +33,6 @@ JSON 的神奇数据建模框架 - 允许快速创建智能数据模型。您可
 
 **Topics**：-
 
-
-
 ---
 
 ### 602. LittleFriendsGroup/AndroidSdkSourceAnalysis
@@ -59,8 +57,6 @@ android sdk 源码解析——旨在帮助Android开发者更好的学习Android
 
 **Topics**：-
 
-
-
 ---
 
 ### 603. sdc-alibaba/SUI-Mobile
@@ -84,8 +80,6 @@ SUI Mobile (MSUI)是由阿里巴巴国际UED前端出品的移动端UI库，轻�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -113,8 +107,6 @@ A set of Kotlin extensions for Android app development.
 
 **Topics**：android, kotlin, kotlin-extensions
 
-
-
 ---
 
 ### 605. utkarshdalal/GameNative
@@ -140,8 +132,6 @@ Android 上集成 Steam、Epic、GOG 和 Amazon 的原生 PC 游戏
 
 
 **Topics**：gaming, mobile-gaming, pc-gaming, steam
-
-
 
 ---
 
@@ -169,8 +159,6 @@ Declarative API exposing platform native touch and gesture system to React Nativ
 
 **Topics**：gesture, javascript, react-native
 
-
-
 ---
 
 ### 607. wix/react-native-ui-lib
@@ -196,8 +184,6 @@ React Native 的 UI 组件库
 
 
 **Topics**：android, components, hacktoberfest, ios, react-native, tools, ui
-
-
 
 ---
 
@@ -225,8 +211,6 @@ Notes manager for macOS/iOS
 
 **Topics**：ios, macos, note-taking, notebook, notes-app, swift
 
-
-
 ---
 
 ### 609. CodingGay/BlackDex
@@ -252,8 +236,6 @@ BlackDex是一款Android解包（dexdump）工具，支持Android 5.0~12，无�
 
 
 **Topics**：android, android-unpack, blackbox, blackdex, dexdump, dump, dumpdex, shell, unpack, unpacker, unpacking
-
-
 
 ---
 
@@ -281,8 +263,6 @@ iOS 框架的增长速度与其文档的增长速度一样快
 
 **Topics**：cocoapods, ios, objective-c, ui
 
-
-
 ---
 
 ### 611. mozilla-mobile/fenix
@@ -308,8 +288,6 @@ iOS 框架的增长速度与其文档的增长速度一样快
 
 
 **Topics**：android, browser, firefox, mozilla
-
-
 
 ---
 
@@ -337,8 +315,6 @@ UITextField subclass with floating labels - inspired by Matt D. Smith's design: 
 
 **Topics**：carthage, floating-labels, forms, objective-c, pod, ui-components, uikit
 
-
-
 ---
 
 ### 613. yanzhenjie/AndPermission
@@ -364,8 +340,6 @@ UITextField subclass with floating labels - inspired by Matt D. Smith's design: 
 
 
 **Topics**：android-permission, permission, runtime-permission
-
-
 
 ---
 
@@ -393,8 +367,6 @@ UITextField subclass with floating labels - inspired by Matt D. Smith's design: 
 
 **Topics**：android, hacktoberfest, java, kotlin, mobile, mobile-app, nextcloud, open-source, opensource
 
-
-
 ---
 
 ### 615. markzhai/AndroidPerformanceMonitor
@@ -420,8 +392,6 @@ A transparent ui-block detection library for Android. (known as BlockCanary)
 
 
 **Topics**：android, anr, apm, blockcanary, detection-library, monitor, performance
-
-
 
 ---
 
@@ -449,8 +419,6 @@ Kotlin 的静态代码分析
 
 **Topics**：analysis, code-quality, codesmells, gradle-plugin, hacktoberfest, kotlin, lint, linter, static, static-analysis
 
-
-
 ---
 
 ### 617. yuuwill/1024app-android
@@ -474,8 +442,6 @@ Kotlin 的静态代码分析
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -503,8 +469,6 @@ A declarative Auto Layout DSL for Swift :iphone::triangular_ruler:
 
 **Topics**：-
 
-
-
 ---
 
 ### 619. KaringX/clashmi
@@ -530,8 +494,6 @@ Clash Mihomo 适用于 iOS/MacOS/Android/Windows/Linux
 
 
 **Topics**：clash, clashmi, mihomo
-
-
 
 ---
 
@@ -559,8 +521,6 @@ Android 版维塔米奥
 
 **Topics**：-
 
-
-
 ---
 
 ### 621. ACRA/acra
@@ -586,8 +546,6 @@ Android 应用程序崩溃报告
 
 
 **Topics**：acra, android, android-developers, crash-reports
-
-
 
 ---
 
@@ -615,8 +573,6 @@ Android-skin-support 是一个简单的 Android 动态皮肤框架，只需一�
 
 **Topics**：android, androidx, change, skin, skin-support, theme
 
-
-
 ---
 
 ### 623. Juanpe/About-SwiftUI
@@ -643,8 +599,6 @@ Gathering all info published, both by Apple and by others, about new framework S
 
 **Topics**：apple, articles, docs, hacktoberfest, learning, list, swift, swiftui, swiftui-tutorials, uikit, videos, wwdc
 
-
-
 ---
 
 ### 624. galaxy-s10/billd-desk
@@ -668,9 +622,6 @@ Gathering all info published, both by Apple and by others, about new framework S
 
 
 **Topics**：coturn, electron, flutter, nodejs, parsec, remote-desktop, rustdesk, socket-io, todesk, typescript, vue3, webrtc
-
-**中文Topics**：科图恩, 电子, 扑, nodejs, parsec, remote-desktop, rustdesk, 套接字io, 桌面, typescript, 视图3, 网络RTC
-
 
 ---
 
@@ -698,8 +649,6 @@ SwiftUI Mastodon 客户端
 
 **Topics**：ios, mastodon, swift, swiftui
 
-
-
 ---
 
 ### 626. antoniolg/androidmvp
@@ -725,8 +674,6 @@ MVP Android 示例
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -754,8 +701,6 @@ MVP Android 示例
 
 **Topics**：android, android-application, architecture, best-practices, clean-architecture, gradle, jetpack, kotlin, kotlin-coroutines, mvvm
 
-
-
 ---
 
 ### 628. google/agera
@@ -781,8 +726,6 @@ Android 的响应式编程
 
 
 **Topics**：agera, android, reactive
-
-
 
 ---
 
@@ -810,8 +753,6 @@ RichEditor for Android 是一款漂亮的 Android 富文本所见即所得编辑
 
 **Topics**：android, android-library, wysiwyg-editor
 
-
-
 ---
 
 ### 630. ikew0ng/SwipeBackLayout
@@ -837,8 +778,6 @@ An Android library that help you to build app with swipe back gesture.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -866,8 +805,6 @@ An Android library that help you to build app with swipe back gesture.
 
 **Topics**：ant-design, design-tool, editor, h5, mobile-page-maker, page-builder, page-editor, page-generator, page-maker, strapi, vue, vuejs, vuejs2, web-design, web-design-framework, webflow
 
-
-
 ---
 
 ### 632. d4rken-org/sdmaid-se
@@ -893,8 +830,6 @@ SD Maid 2/SE是Android最彻底的清理工具。
 
 
 **Topics**：android, cleaner, cleaner-app, filemanager, sdmaid, system-cleaner
-
-
 
 ---
 
@@ -922,8 +857,6 @@ A beautiful, slim Android ProgressBar.
 
 **Topics**：android, numberprogressbar, prgressbar
 
-
-
 ---
 
 ### 634. realm/jazzy
@@ -949,8 +882,6 @@ Swift 和 Objective-C 的深情文档
 
 
 **Topics**：ruby, sourcekit, sourcekitten, swift, xcode
-
-
 
 ---
 
@@ -978,8 +909,6 @@ Android权限框架，适配Android 16
 
 **Topics**：andpermission, android, androidpermissions, easypermission, permission, permission-android, permissions, permissionsdispatcher, permissionutils, permissionx, rxpermission, rxpermissions
 
-
-
 ---
 
 ### 636. chrisbanes/tivi
@@ -1005,8 +934,6 @@ Tivi 是一款电视节目跟踪 Android 应用程序，可连接到 trakt.tv
 
 
 **Topics**：android-application, jetpack-compose, kotlin, kotlin-coroutines, kotlin-multiplatform-mobile, trakt
-
-
 
 ---
 
@@ -1034,8 +961,6 @@ Flutter 启动时间线演示
 
 **Topics**：-
 
-
-
 ---
 
 ### 638. JackJiang2011/MobileIMSDK
@@ -1059,9 +984,6 @@ Flutter 启动时间线演示
 
 
 **Topics**：harmonyos-next, html5, im, netty, nio, push, socket, tcp, udp, uniapp, websocket
-
-**中文Topics**：Harmonyos-下一个, html5, 我是, 网蒂, 尼奥, 推, 插座, TCP协议, UDP协议, 统一应用程序, websocket
-
 
 ---
 
@@ -1089,8 +1011,6 @@ Flutter 启动时间线演示
 
 **Topics**：bootstrap, bootstrap-material-design, bootstrap5, material-design, responsive-design, ui-kit, uikit, web, webdesign
 
-
-
 ---
 
 ### 640. robolectric/robolectric
@@ -1116,8 +1036,6 @@ Android 单元测试框架
 
 
 **Topics**：android, java, robolectric, unit-testing
-
-
 
 ---
 
@@ -1145,8 +1063,6 @@ Flutter for Desktop 的实验性插件
 
 **Topics**：-
 
-
-
 ---
 
 ### 642. mik3y/usb-serial-for-android
@@ -1172,8 +1088,6 @@ Android USB host serial driver library for CDC, FTDI, Arduino and other devices.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1201,8 +1115,6 @@ A collection of Screens and attractive UIs built with Flutter ready to be used i
 
 **Topics**：dart, dartlang, flutter, flutter-apps, flutter-widget
 
-
-
 ---
 
 ### 644. snowdream/awesome-android
@@ -1228,8 +1140,6 @@ android libs from github or other websites
 
 
 **Topics**：android, android-libs
-
-
 
 ---
 
@@ -1257,8 +1167,6 @@ Apple xcodebuild 的扩展，可以更轻松地测试 iOS 和 macOS 应用程序
 
 **Topics**：-
 
-
-
 ---
 
 ### 646. iampawan/Flutter-UI-Kit
@@ -1284,8 +1192,6 @@ Flutter 应用程序用于在 UIKit 中收集 UI
 
 
 **Topics**：dart, flutter, uikit
-
-
 
 ---
 
@@ -1313,8 +1219,6 @@ This is an app for OS X that can (re)sign apps and bundle them into ipa files th
 
 **Topics**：-
 
-
-
 ---
 
 ### 648. mullvad/mullvadvpn-app
@@ -1340,8 +1244,6 @@ The Mullvad VPN client app for desktop and mobile
 
 
 **Topics**：electron, nodejs, openvpn, rust, vpn, wireguard
-
-
 
 ---
 
@@ -1369,8 +1271,6 @@ Haven 适合那些需要通过 Android 应用程序和设备传感器来保护�
 
 **Topics**：android, device-sensors, monitoring-service, prototype-android-application, sensor
 
-
-
 ---
 
 ### 650. donnemartin/dev-setup
@@ -1396,8 +1296,6 @@ macOS 开发环境设置：带有自动设置脚本的简单说明，适用于 V
 
 
 **Topics**：android-development, aws, bash, cli, cloud, elasticsearch, git, iterm2, linux, mac, macos, mongodb, mysql, nodejs, postgresql, python, redis, spark, sublime-text, vim
-
-
 
 ---
 
@@ -1425,8 +1323,6 @@ An amazing and convenient Android image slider.
 
 **Topics**：-
 
-
-
 ---
 
 ### 652. androidx/androidx
@@ -1452,8 +1348,6 @@ androidx 命名空间下的 Android Jetpack 扩展库的开发环境。与 AOSP 
 
 
 **Topics**：android, jetpack, library
-
-
 
 ---
 
@@ -1481,8 +1375,6 @@ Lightweight In App 购买了适用于 iOS 8.0+、tvOS 9.0+ 和 macOS 10.10+ 的 
 
 **Topics**：apple, iap, in-app-purchase, in-app-receipt, ios, macos, swift-3, swift-language, tvos
 
-
-
 ---
 
 ### 654. LFDT-web3j/web3j
@@ -1509,8 +1401,6 @@ Lightweight Java and Android library for integration with Ethereum clients
 
 **Topics**：android, blockchain, ether, ethereum, java, reactivex, rxjava, smart-contract-tools, smart-contracts, solidity
 
-
-
 ---
 
 ### 655. orion-lib/OrionTV
@@ -1534,8 +1424,6 @@ Lightweight Java and Android library for integration with Ethereum clients
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1563,8 +1451,6 @@ React+vite+redux+ant design+axios+less全家桶后台管理框架
 
 **Topics**：ant-design-pro, antd, babel, es6, es7, react, redux, vite
 
-
-
 ---
 
 ### 657. blinksh/blink
@@ -1590,8 +1476,6 @@ Blink Mobile Shell for iOS (Mosh based)
 
 
 **Topics**：ios, ipad, ipados, mobile, mosh, scp, sftp-client, shell, swift, terminal, vscode
-
-
 
 ---
 
@@ -1619,8 +1503,6 @@ Kotlin/Native 基础设施
 
 **Topics**：c, compiler, kotlin, llvm, objective-c
 
-
-
 ---
 
 ### 659. rey5137/material
@@ -1646,8 +1528,6 @@ A library to bring fully animated Material Design components to pre-Lolipop Andr
 
 
 **Topics**：android, java, material
-
-
 
 ---
 
@@ -1675,8 +1555,6 @@ A library to bring fully animated Material Design components to pre-Lolipop Andr
 
 **Topics**：-
 
-
-
 ---
 
 ### 661. likedan/Awesome-CoreML-Models
@@ -1703,8 +1581,6 @@ Core ML 的最大模型列表（适用于 iOS 11+）
 
 **Topics**：apple, awesome, awesome-list, caffe, caffemodel, core-ml, coreml, coreml-framework, coreml-model, coreml-models, coremltools, curated-list, download, ios, ios11, machine-learning, ml, model, models, tensorflow-models
 
-
-
 ---
 
 ### 662. 981011512/--
@@ -1728,8 +1604,6 @@ Core ML 的最大模型列表（适用于 iOS 11+）
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1757,8 +1631,6 @@ Android 实时滤镜相机和录像机以及图像编辑器与面部美容---包
 
 **Topics**：-
 
-
-
 ---
 
 ### 664. AhMyth/AhMyth-Android-RAT
@@ -1784,8 +1656,6 @@ Android 远程管理工具
 
 
 **Topics**：ahmyth, ahmyth-rat, android, android-rat, electron-app
-
-
 
 ---
 
@@ -1813,8 +1683,6 @@ Android CalendarView 的 Material Design 向后移植
 
 **Topics**：android, calendar, java, material
 
-
-
 ---
 
 ### 666. nalexn/clean-architecture-swiftui
@@ -1840,8 +1708,6 @@ SwiftUI sample app using Clean Architecture. Examples of working with SwiftData 
 
 
 **Topics**：architecture, clean-architecture, cleanarchitecture, demo, example-project, interactor, mvvm, sample, swift, swift-data, swift-testing, swiftdata, swiftui, swiftui-example, viewinspector
-
-
 
 ---
 
@@ -1869,8 +1735,6 @@ Barcode scanner library for Android, based on the ZXing decoder
 
 **Topics**：android-library, barcode-scanning, zxing-android
 
-
-
 ---
 
 ### 668. ReactiveX/RxKotlin
@@ -1896,8 +1760,6 @@ Kotlin 的 RxJava 绑定
 
 
 **Topics**：kotlin, rxjava
-
-
 
 ---
 
@@ -1925,8 +1787,6 @@ Android 异步网络和图像加载
 
 **Topics**：-
 
-
-
 ---
 
 ### 670. jd-opensource/nutui
@@ -1952,8 +1812,6 @@ Android 异步网络和图像加载
 
 
 **Topics**：components, jd, nutui, typescript, vite, vue, vue-components, vue3
-
-
 
 ---
 
@@ -1981,8 +1839,6 @@ Android 应用程序的逆向工程和渗透测试
 
 **Topics**：android, dalvik, dex, odex, pentesting, reverse-engineering
 
-
-
 ---
 
 ### 672. ReadYouApp/ReadYou
@@ -2009,8 +1865,6 @@ An Android RSS reader presented in Material You style.
 
 **Topics**：android, compose, f-droid, kotlin, material-design, material-design-3, material-ui, material-you, rss-reader
 
-
-
 ---
 
 ### 673. xufuji456/FFmpegAndroid
@@ -2034,9 +1888,6 @@ FFmpeg实现视频裁剪、水印、转码、编解码、转Gif动图；FFmpeg�
 
 
 **Topics**：audioeffect, ffmpeg, ffprobe, filter, gif, live, lyrics, mixer, rtmp, rtsp, screenshot, transcode, videoeditor, watermark, x264
-
-**中文Topics**：音效, ffmpeg, ff探针, 筛选, 动图, 居住, 歌词, 混合器, rtmp, 实时传输协议, 截屏, 转码, 视频编辑器, 水印, x264
-
 
 ---
 
@@ -2064,8 +1915,6 @@ React Native 的更好列表
 
 **Topics**：-
 
-
-
 ---
 
 ### 675. huri000/SwiftEntryKit
@@ -2091,8 +1940,6 @@ SwiftEntryKit 是一个 iOS 演示库。它可用于在 iOS 应用程序中轻�
 
 
 **Topics**：actionsheet, alert, alertviewcontroller, banner, dark-modes, entry, messages, modalview, notification, popup, swift, swift4, swiftentrykit, uialertcontroller, uiwindow
-
-
 
 ---
 
@@ -2120,8 +1967,6 @@ SQLDelight - 从 SQL 生成类型安全的 Kotlin API
 
 **Topics**：kotlin-multiplatform, sql, sqldelight
 
-
-
 ---
 
 ### 677. mamaral/Onboard
@@ -2147,8 +1992,6 @@ An iOS framework to easily create a beautiful and engaging onboarding experience
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2176,8 +2019,6 @@ iOS 项目包含一系列使用 Objective-C 开发的 iOS 应用程序演示；i
 
 **Topics**：animation, coreanimation, coregraphics, drawrect, gcd, ios-animation, ios-app, ios-demo, ios-ui, iosproject, nsoperation, nsthread, objective-c, runloop, runtime
 
-
-
 ---
 
 ### 679. pedrovgs/EffectiveAndroidUI
@@ -2203,8 +2044,6 @@ Sample project created to show some of the best Android practices to work in the
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2232,8 +2071,6 @@ Aprende a PROGRAMAR aplicaciones ANDROID en KOTLIN sin conocimientos previos
 
 **Topics**：android, curso, curso-android, kotlin, kotlin-android
 
-
-
 ---
 
 ### 681. CeuiLiSA/Pixiv-Shaft
@@ -2257,9 +2094,6 @@ Pixiv第三方Android客户端
 
 
 **Topics**：android-app, google-play, material-ui, pixiv
-
-**中文Topics**：android 应用程序, 谷歌播放, 材料用户界面, pixiv
-
 
 ---
 
@@ -2287,8 +2121,6 @@ FlutterShop 模板使使用 Flutter 开发电子商务应用程序变得更加�
 
 **Topics**：android, android-app, ecommerce, flutter, flutter-ecommerce, flutter-ecommerce-template, flutter-examples, flutter-shop-app, ios-app, shop, shop-app, shopapp
 
-
-
 ---
 
 ### 683. kif-framework/KIF
@@ -2314,8 +2146,6 @@ Keep It Function - iOS 功能测试框架
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2343,8 +2173,6 @@ An android library for section headers that stick to the top
 
 **Topics**：-
 
-
-
 ---
 
 ### 685. Swinject/Swinject
@@ -2370,8 +2198,6 @@ Dependency injection framework for Swift with iOS/macOS/Linux
 
 
 **Topics**：dependency-injection, di-container, inversion-of-control, ioc-container, ios, swift
-
-
 
 ---
 
@@ -2399,8 +2225,6 @@ Dependency injection framework for Swift with iOS/macOS/Linux
 
 **Topics**：fastjson, glide, okhttp, recyclerview, smartrefreshlayout, swipeback, zxing
 
-
-
 ---
 
 ### 687. forkingdog/FDFullscreenPopGesture
@@ -2426,8 +2250,6 @@ A UINavigationController's category to enable fullscreen pop gesture with iOS7+ 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2455,8 +2277,6 @@ An anti-bikeshedding Kotlin linter with built-in formatter
 
 **Topics**：kotlin, lint, linter
 
-
-
 ---
 
 ### 689. ZipArchive/ZipArchive
@@ -2482,8 +2302,6 @@ ZipArchive 是一个简单的实用程序类，用于在 iOS、macOS 和 tvOS �
 
 
 **Topics**：objective-c, objective-c-library, swift, swift-3, swift-library, unzipping-files, ziparchive
-
-
 
 ---
 
@@ -2511,8 +2329,6 @@ SwiftUI 和使用 MovieDB API 组合应用程序。使用自定义 Flux (Redux) 
 
 **Topics**：-
 
-
-
 ---
 
 ### 691. Kunzisoft/KeePassDX
@@ -2538,8 +2354,6 @@ Lightweight vault and password manager for Android, KeePassDX allows editing enc
 
 
 **Topics**：android, android-application, fingerprint, keepass, keepass-dx, keepassdx, material, material-design, password-manager, vault
-
-
 
 ---
 
@@ -2567,8 +2381,6 @@ Java 到 iOS Objective-C 的转换工具和运行时。
 
 **Topics**：-
 
-
-
 ---
 
 ### 693. SwipeCellKit/SwipeCellKit
@@ -2594,8 +2406,6 @@ Swipeable UITableViewCell/UICollectionViewCell based on the stock Mail.app, impl
 
 
 **Topics**：drag, ios, swift, swipe, tableview, uikit, uitableview, uitableviewcell
-
-
 
 ---
 
@@ -2623,8 +2433,6 @@ An Android NFC app for reading, writing, analyzing, etc. MIFARE Classic RFID tag
 
 **Topics**：android, android-nfc, mifare, mifare-classic, nfc, rfid, rfid-tags, security
 
-
-
 ---
 
 ### 695. amitshekhariitbhu/from-java-to-kotlin
@@ -2650,8 +2458,6 @@ From Java To Kotlin - Your Cheat Sheet For Java To Kotlin
 
 
 **Topics**：android, cheet-sheet, java, java-to-kotiln, kotlin, kotlin-android, kotlin-language
-
-
 
 ---
 
@@ -2679,8 +2485,6 @@ A small, lightweight, embeddable HTTP server for Mac OS X or iOS applications
 
 **Topics**：-
 
-
-
 ---
 
 ### 697. opendigg/awesome-github-android-ui
@@ -2706,9 +2510,6 @@ A small, lightweight, embeddable HTTP server for Mac OS X or iOS applications
 
 
 **Topics**：android-library, android-ui, awesome
-
-**中文Topics**：android 库, android-ui, 惊人的
-
 
 ---
 
@@ -2736,8 +2537,6 @@ Java implementation of a Disk-based LRU cache which specifically targets Android
 
 **Topics**：-
 
-
-
 ---
 
 ### 699. dm77/barcodescanner
@@ -2764,8 +2563,6 @@ Barcode Scanner Libraries for Android
 
 **Topics**：-
 
-
-
 ---
 
 ### 700. dmytrodanylyk/circular-progress-button
@@ -2791,8 +2588,6 @@ Android 圆形进度按钮
 
 
 **Topics**：-
-
-
 
 ---
 

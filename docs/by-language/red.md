@@ -1,7 +1,7 @@
 # 💻 Red 热门项目
 
 > 使用 Red 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1** 个项目
 
@@ -32,8 +32,6 @@ Red 是一种深受 Rebol 启发的下一代编程语言，但由于其本机代
 
 
 **Topics**：compiler, cross-platform, gui, interpreter, language, native, programming-language, reactive-programming, rebol, red, repl, scripting-language, toolchain
-
-
 
 ---
 

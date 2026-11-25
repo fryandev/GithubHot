@@ -1,7 +1,7 @@
 # 💻 TypeScript 热门项目 - 第 5 页
 
 > 使用 TypeScript 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1751** 个项目
 （第 5/18 页）
@@ -33,8 +33,6 @@
 
 **Topics**：eslint, eslint-plugin, eslintplugin, plugin, tslint, typescript
 
-
-
 ---
 
 ### 402. redis/node-redis
@@ -60,8 +58,6 @@ Redis Node.js 客户端
 
 
 **Topics**：node-redis, nodejs, redis, redis-client, redis-cluster
-
-
 
 ---
 
@@ -89,8 +85,6 @@ The instant on-demand atomic CSS engine.
 
 **Topics**：atomic-css, engine, unocss, vite-plugin, windicss
 
-
-
 ---
 
 ### 404. ustbhuangyi/better-scroll
@@ -116,8 +110,6 @@ The instant on-demand atomic CSS engine.
 
 
 **Topics**：better-performance, ios, iscroll, mobile-web, more-features, vue
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Modular and customizable Material Design UI components for the web
 
 **Topics**：css, javascript, material-components, material-design, web
 
-
-
 ---
 
 ### 406. railsware/upterm
@@ -172,8 +162,6 @@ A terminal emulator for the 21st century.
 
 
 **Topics**：console, electron, pty, react, shell, terminal, terminal-emulators, terminals, tty, typescript
-
-
 
 ---
 
@@ -201,9 +189,6 @@ Redux 选择器库
 
 **Topics**：memoized-selectors, redux
 
-**中文Topics**：记忆选择器, 还原
-
-
 ---
 
 ### 408. ikatyang/emoji-cheat-sheet
@@ -229,8 +214,6 @@ Markdown 版本的表情符号备忘单
 
 
 **Topics**：cheat-sheet, emoji, github, markdown
-
-
 
 ---
 
@@ -258,8 +241,6 @@ High-performance In-browser LLM Inference Engine
 
 **Topics**：chatgpt, deep-learning, language-model, llm, tvm, webgpu, webml
 
-
-
 ---
 
 ### 410. conventional-changelog/commitlint
@@ -285,8 +266,6 @@ High-performance In-browser LLM Inference Engine
 
 
 **Topics**：commit, conventions, git, lint
-
-
 
 ---
 
@@ -314,9 +293,6 @@ AdonisJS 是一个 TypeScript 优先的 Web 框架，用于构建 Web 应用程�
 
 **Topics**：core, framework, mvc-framework, nodejs, nodejs-framework, typescript, typescript-framework, web-framework
 
-**中文Topics**：核, 框架, MVC框架, nodejs, Nodejs 框架, typescript, 打字稿框架, 网络框架
-
-
 ---
 
 ### 412. JCodesMore/ai-website-cloner-template
@@ -342,8 +318,6 @@ Clone any website with one command using AI coding agents
 
 
 **Topics**：ai, ai-agents, ai-tools, automation, boilerplate, claude, claude-code, clone, developer-tools, nextjs, react, reverse-engineering, shadcn-ui, skills, tailwindcss, template, typescript, web-scraping, website-clone
-
-
 
 ---
 
@@ -371,8 +345,6 @@ Clone any website with one command using AI coding agents
 
 **Topics**：catppuccin, color-palette, color-scheme, customization, dark-theme, eye-candy, fancy, hacktoberfest, meta, pastel, soothing-dark-theme, soothing-pastel-theme, theme
 
-
-
 ---
 
 ### 414. mountain-loop/yaak
@@ -399,8 +371,6 @@ The most intuitive desktop API client. Organize and execute REST, GraphQL, WebSo
 
 **Topics**：bruno-alternative, graphql, grpc, http, http-client, insomnia-alternative, postman-alternative, sse, tauri, websocket
 
-
-
 ---
 
 ### 415. lyswhut/lx-music-mobile
@@ -425,9 +395,6 @@ The most intuitive desktop API client. Organize and execute REST, GraphQL, WebSo
 
 **Topics**：javascript, music-player, react-native-app
 
-**中文Topics**：javascript, 音乐播放器, 反应本机应用程序
-
-
 ---
 
 ### 416. richards199999/Thinking-Claude
@@ -449,12 +416,10 @@ The most intuitive desktop API client. Organize and execute REST, GraphQL, WebSo
 Let your Claude able to think
 
 **中文简介**：
-让你的克劳德能够思考
+让你的Claude能够思考
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -482,8 +447,6 @@ AI-powered development workspaces with reusable components, architectural clarit
 
 **Topics**：ai, collaboration, component-driven, composable, composable-architecture, distributed, front-end, javascript, micro-frontend, micro-services, monorepo, multirepo, multirepo-maintenance, node-js, polyrepo, react, service-oriented-architecture, typescript, vue
 
-
-
 ---
 
 ### 418. motion-canvas/motion-canvas
@@ -509,8 +472,6 @@ Visualize Your Ideas With Code
 
 
 **Topics**：animation, presentation, visualization
-
-
 
 ---
 
@@ -538,8 +499,6 @@ A lightweight Node.js private proxy registry
 
 **Topics**：docker, helm, helm-charts, javascript, kubernetes, nodejs, npm, pnpm, private-npm, registry, registry-proxy, sponsor, verdaccio, yarn
 
-
-
 ---
 
 ### 420. linkwarden/linkwarden
@@ -565,8 +524,6 @@ A lightweight Node.js private proxy registry
 
 
 **Topics**：bookmark, bookmark-manager, collaboration, nextjs, react-native, read-it-later, self-hosted, typescript
-
-
 
 ---
 
@@ -594,8 +551,6 @@ React 社区的一个框架✨
 
 **Topics**：react, react-framework, umi, umijs
 
-
-
 ---
 
 ### 422. alibaba/lowcode-engine
@@ -621,9 +576,6 @@ An enterprise-class low-code technology stack with scale-out design / 一套面�
 
 
 **Topics**：alibaba, low-code, lowcode
-
-**中文Topics**：阿里巴巴, 低代码, 低代码开发
-
 
 ---
 
@@ -651,8 +603,6 @@ Streaming music player that finds free music for you
 
 **Topics**：agent, ai, desktop-app, linux, mac, mcp, mcp-server, music, music-player, react, rust, spotify, streaming, tauri, typescript, windows
 
-
-
 ---
 
 ### 424. Nagi-ovo/gemini-voyager
@@ -678,8 +628,6 @@ An all-in-one enhancement suite for Google Gemini & AI Studio - timeline navigat
 
 
 **Topics**：ai-studio, bun, chat-management, chrome-extension, edge-addon, firefox-addons, gemini, safari-extension, vibe-coding
-
-
 
 ---
 
@@ -707,8 +655,6 @@ Get started quickly with Next.js, Postgres, Stripe, and shadcn/ui.
 
 **Topics**：nextjs, postgres, shadcn-ui, stripe
 
-
-
 ---
 
 ### 426. tanweai/pua
@@ -732,9 +678,6 @@ Get started quickly with Next.js, Postgres, Stripe, and shadcn/ui.
 
 
 **Topics**：agency, agent, pip, pua
-
-**中文Topics**：机构, 代理人, 点, 普阿
-
 
 ---
 
@@ -762,8 +705,6 @@ Get started quickly with Next.js, Postgres, Stripe, and shadcn/ui.
 
 **Topics**：framework, javascript, micro-frontend, micro-frontends, microfrontend, microfrontends, microservices
 
-
-
 ---
 
 ### 428. tradingview/lightweight-charts
@@ -789,8 +730,6 @@ Performant financial charts built with HTML5 canvas
 
 
 **Topics**：canvas, charting, charting-library, charts, finance, financial-charting-library, html5-charts, javascript, typescript
-
-
 
 ---
 
@@ -818,8 +757,6 @@ The world's #1 JavaScript library for rich text editing. Available for React, Vu
 
 **Topics**：contenteditable, editor, javascript, rich-text-editor, tinymce, wysiwyg, wysiwyg-editor, wysiwyg-html-editor
 
-
-
 ---
 
 ### 430. pascalorg/editor
@@ -845,8 +782,6 @@ Create and share 3D architectural projects.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -874,8 +809,6 @@ SubQuery 是一个开放、灵活、快速且通用的 web3 数据索引框架�
 
 **Topics**：-
 
-
-
 ---
 
 ### 432. graphql/graphiql
@@ -901,8 +834,6 @@ GraphiQL & the GraphQL LSP Reference Ecosystem for building browser & IDE tools.
 
 
 **Topics**：codemirror, graphiql, graphql, lsp-mode, lsp-server, monaco-editor, vscode
-
-
 
 ---
 
@@ -930,8 +861,6 @@ The Most Complete Angular UI Component Library
 
 **Topics**：angular, charts, components, datagrid, datatable, mit, typescript, ui
 
-
-
 ---
 
 ### 434. leon-ai/leon
@@ -957,8 +886,6 @@ The Most Complete Angular UI Component Library
 
 
 **Topics**：ai, ai-agent, ai-assistant, artificial-intelligence, assistant, automation, bot, chatbot, leon, nodejs, offline, personal-assistant, privacy, python, speech-recognition, speech-synthesis, speech-to-text, text-to-speech, virtual-assistant, voice-assistant
-
-
 
 ---
 
@@ -986,8 +913,6 @@ The Most Complete Angular UI Component Library
 
 **Topics**：chat, component, react-native
 
-
-
 ---
 
 ### 436. elysiajs/elysia
@@ -1013,8 +938,6 @@ Ergonomic Framework for Humans
 
 
 **Topics**：bun, framework, http, server, typescript, web
-
-
 
 ---
 
@@ -1042,9 +965,6 @@ Next generation testing framework powered by Vite.
 
 **Topics**：test, testing-tools, vite
 
-**中文Topics**：测试, 测试工具, vite
-
-
 ---
 
 ### 438. reduxjs/redux-thunk
@@ -1070,8 +990,6 @@ Redux 的 Thunk 中间件
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1099,8 +1017,6 @@ AWS 云开发套件是一个用于在代码中定义云基础设施的框架
 
 **Topics**：aws, cloud-infrastructure, hacktoberfest, infrastructure-as-code, typescript
 
-
-
 ---
 
 ### 440. redwoodjs/graphql
@@ -1124,9 +1040,6 @@ RedwoodGraphQL
 
 
 **Topics**：apollo, graphql, jamstack, prisma, react
-
-**中文Topics**：apollo, graphql, jamstack, prisma, react
-
 
 ---
 
@@ -1154,8 +1067,6 @@ A React component for building Web forms from JSON Schema.
 
 **Topics**：data-validation, forms, json, json-schema, react, ui, web
 
-
-
 ---
 
 ### 442. mswjs/msw
@@ -1181,9 +1092,6 @@ JavaScript 的行业标准 API 模拟。
 
 
 **Topics**：api, api-mocking, devtools, mock, mock-service-worker, mocking, mocking-framework, mocking-library, msw, mswjs, service-worker
-
-**中文Topics**：api, api模拟, 开发工具, 嘲笑, 模拟服务人员, 嘲笑, 模拟框架, 模拟库, 城市生活垃圾, 社会福利署, 服务工作者
-
 
 ---
 
@@ -1211,8 +1119,6 @@ A high-quality & reliable React Hooks library.   https://alibaba.github.io/hooks
 
 **Topics**：ahooks, hooks-library, react, react-hooks, umi-hooks
 
-
-
 ---
 
 ### 444. flatpickr/flatpickr
@@ -1238,8 +1144,6 @@ lightweight, powerful javascript datetimepicker with no dependencies
 
 
 **Topics**：date, datepicker, daterange, daterangepicker, datetime, datetime-picker, timepicker
-
-
 
 ---
 
@@ -1267,8 +1171,6 @@ lightweight, powerful javascript datetimepicker with no dependencies
 
 **Topics**：flexbox, pdf, react, renderer
 
-
-
 ---
 
 ### 446. javascript-obfuscator/javascript-obfuscator
@@ -1294,8 +1196,6 @@ A powerful obfuscator for JavaScript and Node.js
 
 
 **Topics**：browser, control-flow, cryptography, encoding, flattening, flow, javascript, javascript-obfuscator, js-obfuscator, literal, mangle, nodejs, obfuscate, obfuscation, obfuscator, protection, security, string, typescript, uglify
-
-
 
 ---
 
@@ -1323,8 +1223,6 @@ The modern toolkit for building drag and drop interfaces
 
 **Topics**：drag, drag-and-drop, draggable, droppable, react, sortable
 
-
-
 ---
 
 ### 448. dreamhunter2333/cloudflare_temp_email
@@ -1350,9 +1248,6 @@ CloudFlare免费临时域名邮箱，可免费收发邮件，支持附件，具�
 
 
 **Topics**：cloudflare-email, cloudflare-pages, cloudflare-workers, email, free
-
-**中文Topics**：Cloudflare Email, Cloudflare Pages, Cloudflare Workers, 邮件, 免费
-
 
 ---
 
@@ -1380,8 +1275,6 @@ Optimizing compiler for React
 
 **Topics**：best-practices, blockdom, compiler, hacktoberfest, memo, million, millionjs, optimization, optimize, performance, preact, react, react-hooks, react-optimize, renderer, rendering, virtual-dom
 
-
-
 ---
 
 ### 450. creativetimofficial/ui
@@ -1407,8 +1300,6 @@ Open-source components, blocks, and AI agents designed to speed up your workflow
 
 
 **Topics**：admin, blocks, creative-tim, creative-tim-blocks, creative-tim-ui, eleven-labs, shadcn, shadcn-ui, ui-blocks, vercel-deployment
-
-
 
 ---
 
@@ -1436,8 +1327,6 @@ Sass 让 CSS 变得有趣！
 
 **Topics**：-
 
-
-
 ---
 
 ### 452. linsa-io/linsa
@@ -1463,8 +1352,6 @@ Save. Share. Privately.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1492,8 +1379,6 @@ React 组件可有效渲染大型列表和表格数据
 
 **Topics**：-
 
-
-
 ---
 
 ### 454. C4illin/ConvertX
@@ -1519,8 +1404,6 @@ React 组件可有效渲染大型列表和表格数据
 
 
 **Topics**：bun, conversion, convert, converter, document-conversion, elysia, file-conversion, file-converter, hacktoberfest, pdf-converter, self-hosted, tailwindcss, typescript
-
-
 
 ---
 
@@ -1548,8 +1431,6 @@ VSCode个人知识管理与分享系统
 
 **Topics**：graph-visualisation, markdown, markdown-editor, note-taking, notes-app, personal-knowledge-base, pkm, vscode, zettelkasten
 
-
-
 ---
 
 ### 456. fuergaosi233/wechat-chatgpt
@@ -1575,8 +1456,6 @@ Use ChatGPT On Wechat via wechaty
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1604,8 +1483,6 @@ Notion-style WYSIWYG editor with AI-powered autocompletion.
 
 **Topics**：ai-sdk, chatgpt, nextjs, notion, openai, prosemirror, tiptap, vercel
 
-
-
 ---
 
 ### 458. ag-grid/ag-grid
@@ -1631,8 +1508,6 @@ The best JavaScript Data Table for building Enterprise Applications. Supports Re
 
 
 **Topics**：angular, angular-grid, angular-table, charting, datagrid, datatable, excel, filtering, grid, grouping, javascript-table, pagination, pivoting, react, react-grid, react-table, sorting, table, vue-table, vuejs
-
-
 
 ---
 
@@ -1660,8 +1535,6 @@ A collection of essential TypeScript types
 
 **Topics**：npm-package, types, typescript, typescript-definitions, utilities
 
-
-
 ---
 
 ### 460. amplication/amplication
@@ -1687,8 +1560,6 @@ Amplication 通过为开发人员创建黄金路径，为混乱的大规模软�
 
 
 **Topics**：api, code-generation, csharp, csharp-code, dotnet, dotnet-core, graphql, hacktoberfest, javascript, low-code, nestjs, nodejs, prisma, typescript, web
-
-
 
 ---
 
@@ -1716,8 +1587,6 @@ AI 编码代理的上下文窗口优化。沙盒工具输出，减少 98%。 15�
 
 **Topics**：antigravity, claude, claude-code, claude-code-hooks, claude-code-plugins, claude-code-skill, codex, codex-cli, context-mode, copilot, cursor-plugin, kiro, mcp, mcp-server, mcp-tools, openclaw, opencode, pi-agent, skills, zed-extension
 
-
-
 ---
 
 ### 462. Project-DARC/DARC
@@ -1743,8 +1612,6 @@ Decentralized Autonomous Regulated Company (DARC), a company virtual machine tha
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1772,8 +1639,6 @@ Create polished demo videos without editing skills. Mac/Windows/Linux
 
 **Topics**：electron, free, linux, macos, open-source, screen-recorder, screen-studio, windows
 
-
-
 ---
 
 ### 464. different-ai/openwork
@@ -1799,8 +1664,6 @@ Claude Cowork 的开源替代方案（由 opencode 提供支持）
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1828,8 +1691,6 @@ An emoji guide for your commit messages. 😜
 
 **Topics**：commits, emoji, gitmoji
 
-
-
 ---
 
 ### 466. Koenkk/zigbee2mqtt
@@ -1855,8 +1716,6 @@ Zigbee 🐝 到 MQTT 桥接器 🌉，摆脱您专有的 Zigbee 桥接器 🔨
 
 
 **Topics**：hacktoberfest
-
-
 
 ---
 
@@ -1884,8 +1743,6 @@ Omnivore 是一个完整的开源“稍后阅读”解决方案，适合喜欢�
 
 **Topics**：bookmarks, logseq, logseq-plugin, productivity, read-it-later, reader, reading
 
-
-
 ---
 
 ### 468. microsoft/data-formulator
@@ -1911,8 +1768,6 @@ Omnivore 是一个完整的开源“稍后阅读”解决方案，适合喜欢�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1940,8 +1795,6 @@ The javascript library for magical scroll interactions.
 
 **Topics**：-
 
-
-
 ---
 
 ### 470. botpress/botpress
@@ -1967,8 +1820,6 @@ The open-source hub to build & deploy GPT/LLM Agents ⚡️
 
 
 **Topics**：agent, ai, botpress, chatbot, chatgpt, gpt, gpt-4, langchain, llm, nlp, openai, prompt
-
-
 
 ---
 
@@ -1996,8 +1847,6 @@ A clean, elegant, beautiful and powerful admin template, based on Vue3, Vite7, T
 
 **Topics**：admin, admin-template, elegant, naive-ui, naive-ui-admin, pinia, typescript, unocss, vite8, vue, vue-admin, vue3
 
-
-
 ---
 
 ### 472. danielmiessler/Personal_AI_Infrastructure
@@ -2023,8 +1872,6 @@ Agentic AI Infrastructure for magnifying HUMAN capabilities.
 
 
 **Topics**：ai, augmentation, humans, productivity
-
-
 
 ---
 
@@ -2052,8 +1899,6 @@ Highcharts JS，JavaScript 图表框架
 
 **Topics**：-
 
-
-
 ---
 
 ### 474. udecode/plate
@@ -2079,8 +1924,6 @@ Rich-text editor with AI and shadcn/ui
 
 
 **Topics**：ai, mcp, react, shadcn-ui, slate, typescript, wysiwyg
-
-
 
 ---
 
@@ -2108,8 +1951,6 @@ Rich-text editor with AI and shadcn/ui
 
 **Topics**：digital-garden, networked-thought, obsidian, obsidian-md, quartz-ssg, static-site-generator
 
-
-
 ---
 
 ### 476. sindresorhus/ky
@@ -2135,8 +1976,6 @@ Rich-text editor with AI and shadcn/ui
 
 
 **Topics**：fetch, http-client, http-request, javascript, js, json, npm-package, request, rest, tiny, whatwg-fetch
-
-
 
 ---
 
@@ -2164,9 +2003,6 @@ Rich-text editor with AI and shadcn/ui
 
 **Topics**：agents, api, automation, browser-automation, crawler, crawling, data-extraction, no-code, nocode, playwright, robotic-process-automation, rpa, scraper, self-hosted, web-scraper, web-scraping, web-search, webscraping
 
-**中文Topics**：代理人, api, 自动化, 浏览器自动化, 爬行器, 爬行, 数据提取, 无代码, 无代码, playwright, 机器人流程自动化, rpa, 刮刀, 自托管, 网络爬虫, 网络抓取, 网络搜索, 网络抓取
-
-
 ---
 
 ### 478. ionic-team/capacitor
@@ -2192,8 +2028,6 @@ Build cross-platform Native Progressive Web Apps for iOS, Android, and the Web �
 
 
 **Topics**：android, capacitor, cordova, cross-platform, css, html, ionic, ios, java, javascript, pwa, swift
-
-
 
 ---
 
@@ -2221,8 +2055,6 @@ Evolution API 是一个开源 WhatsApp 集成 API
 
 **Topics**：chatbot, chatwoot, cloud-api, dify, evolution, n8n, openai, pusher, rabbitmq, typebot, whatsapp, whatsapp-api, whatsapp-bot
 
-
-
 ---
 
 ### 480. angular-ui/ui-router
@@ -2248,8 +2080,6 @@ AngularJS 中使用嵌套视图进行灵活路由的事实上的解决方案
 
 
 **Topics**：angularjs, javascript, router, routing, state-machine, state-tree, typescript, ui-router
-
-
 
 ---
 
@@ -2277,8 +2107,6 @@ React Native 的材料设计（Android 和 iOS）
 
 **Topics**：hacktoberfest, material-design, react-native, ui-kit
 
-
-
 ---
 
 ### 482. google-labs-code/design.md
@@ -2304,8 +2132,6 @@ A format specification for describing a visual identity to coding agents. DESIGN
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2333,8 +2159,6 @@ Cut and paste your surroundings using AR
 
 **Topics**：-
 
-
-
 ---
 
 ### 484. adobe/react-spectrum
@@ -2360,8 +2184,6 @@ A collection of libraries and tools that help you build adaptive, accessible, an
 
 
 **Topics**：accessibility, design-systems, react, react-components, ui-components, wai-aria
-
-
 
 ---
 
@@ -2389,8 +2211,6 @@ Free, simple, fast interactive diagrams for any GitHub repository
 
 **Topics**：ai, code, github, system-design
 
-
-
 ---
 
 ### 486. apitable/apitable
@@ -2416,8 +2236,6 @@ Free, simple, fast interactive diagrams for any GitHub repository
 
 
 **Topics**：admin-dashboard, airtable, airtable-alternative, api, automatic-api, embed, hacktoberfest, internal-tool, javascript, low-code, nestjs, nextjs, no-code, nocodb, notion, react, spreadsheet, spring, typescript
-
-
 
 ---
 
@@ -2445,8 +2263,6 @@ WebGL2 支持的可视化框架
 
 **Topics**：data-visualization, geospatial-analysis, javascript, maps, python, visualization, webgl
 
-
-
 ---
 
 ### 488. VSCodeVim/Vim
@@ -2472,8 +2288,6 @@ WebGL2 支持的可视化框架
 
 
 **Topics**：keybindings, typescript, vim, vscode, vscode-extension
-
-
 
 ---
 
@@ -2501,8 +2315,6 @@ ActivityPub 联合视频流平台直接在您的网络浏览器中使用 P2P
 
 **Topics**：activitypub, angular, decentralized, p2p, video
 
-
-
 ---
 
 ### 490. tremorlabs/tremor-npm
@@ -2528,8 +2340,6 @@ React 组件来构建图表和仪表板
 
 
 **Topics**：react-components, reactjs, tailwindcss, typescript, ui-system
-
-
 
 ---
 
@@ -2557,8 +2367,6 @@ JavaScript 图像裁剪器。
 
 **Topics**：cropper, cropperjs, image-cropper, image-processing, javascript
 
-
-
 ---
 
 ### 492. electron-userland/electron-builder
@@ -2584,8 +2392,6 @@ A complete solution to package and build a ready for distribution Electron app w
 
 
 **Topics**：appx, auto-update, builder, contributions-welcome, deb, distribution-electron, dmg, electron, electron-builder, electron-updater, help-wanted, linux, macos, msi, muon, nsis, pkg, rpm, snap, squirrel
-
-
 
 ---
 
@@ -2613,8 +2419,6 @@ A complete solution to package and build a ready for distribution Electron app w
 
 **Topics**：blockchain, ethereum, framework, hacktoberfest, javascript, smart-contract-tools, smart-contracts, solidity, truffle
 
-
-
 ---
 
 ### 494. open-metadata/OpenMetadata
@@ -2640,8 +2444,6 @@ The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for 
 
 
 **Topics**：context, context-layer, data-catalog, data-collaboration, data-contracts, data-discovery, data-governance, data-lineage, data-observability, data-profiling, data-quality, data-quality-checks, datadiscovery, dataengineering, dataquality, mcp, mcp-server, metadata, metadata-management, semantics
-
-
 
 ---
 
@@ -2669,8 +2471,6 @@ Trigger.dev – 构建和部署完全托管的人工智能代理和工作流程
 
 **Topics**：ai, ai-agent-framework, ai-agents, automation, background-jobs, mcp, mcp-server, nextjs, orchestration, scheduler, serverless, workflow-automation, workflows
 
-
-
 ---
 
 ### 496. wasp-lang/open-saas
@@ -2696,8 +2496,6 @@ A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: A
 
 
 **Topics**：ai, authentication, aws-s3, boilerplate, chatgpt, full-stack, google-auth, hacktoberfest, nodejs, open-source, openai-api, postgresql, prisma, react, saas, saas-boilerplate, saas-starter, saas-template, typesafe, typescript
-
-
 
 ---
 
@@ -2725,9 +2523,6 @@ Open-source AI coworker, with memory
 
 **Topics**：agents, agents-sdk, ai, ai-agents, ai-agents-automation, chatgpt, claude-code, claude-cowork, generative-ai, llm, multiagent, opeani, open-source, orchestration, productivity
 
-**中文Topics**：代理人, 代理sdk, ai, 人工智能代理, 人工智能代理自动化, 聊天室, 克劳德代码, 克劳德·科沃克, 生成式人工智能, llm, 多智能体, 游戏, open-source, 编排, 生产率
-
-
 ---
 
 ### 498. element-hq/element-web
@@ -2753,8 +2548,6 @@ A glossy Matrix collaboration client for the web.
 
 
 **Topics**：hacktoberfest, matrix
-
-
 
 ---
 
@@ -2782,8 +2575,6 @@ A glossy Matrix collaboration client for the web.
 
 **Topics**：nodejs, redis, redis-client, redis-cluster, redis-module, redis-sentinel, typescript
 
-
-
 ---
 
 ### 500. AndyMik90/Aperant
@@ -2809,8 +2600,6 @@ Autonomous multi-session AI coding
 
 
 **Topics**：-
-
-
 
 ---
 

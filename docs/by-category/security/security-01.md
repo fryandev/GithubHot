@@ -1,7 +1,7 @@
 # 安全 - 第 1 页
 
 > 安全 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **337** 个项目
 （第 1/4 页）
@@ -33,9 +33,6 @@ The agent harness performance optimization system. Skills, instincts, memory, se
 
 **Topics**：ai-agents, anthropic, claude, claude-code, developer-tools, llm, mcp, productivity
 
-**中文Topics**：ai智能体, anthropic, claude, claude-code, 开发者工具, llm, mcp, 生产力
-
-
 ---
 
 ### 2. Hack-with-Github/Awesome-Hacking
@@ -61,9 +58,6 @@ A collection of various awesome lists for hackers, pentesters and security resea
 
 
 **Topics**：android, awesome, bug-bounty, fuzzing, hacking, penetration-testing, pentesting-windows, reverse-engineering, security
-
-**中文Topics**：android, 精选, 漏洞赏金, 模糊测试, 黑客技术, 渗透测试, windows渗透测试, 逆向工程, 安全
-
 
 ---
 
@@ -91,9 +85,6 @@ A fast reverse proxy to help you expose a local server behind a NAT or firewall 
 
 **Topics**：expose, firewall, frp, go, http-proxy, nat, p2p, proxy, reverse-proxy, tunnel
 
-**中文Topics**：暴露, 防火墙, frp, go, http代理, nat, p2p, 代理, 反向代理, 隧道
-
-
 ---
 
 ### 4. danielmiessler/SecLists
@@ -119,8 +110,6 @@ SecLists 是安全测试人员的得力助手，汇集了安全评估中常用�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -148,9 +137,6 @@ Web 应用安全与渗透测试/CTF 中有用的 Payload 和绕过技术列表�
 
 **Topics**：bounty, bugbounty, bypass, cheatsheet, enumeration, hacking, hacktoberfest, methodology, payload, payloads, penetration-testing, pentest, privilege-escalation, redteam, security, vulnerability, web-application
 
-**中文Topics**：bounty, bugbounty, bypass, cheatsheet, enumeration, hacking, hacktoberfest, methodology, payload, payloads, penetration-testing, pentest, privilege-escalation, redteam, security, vulnerability, web-application
-
-
 ---
 
 ### 6. unionlabs/union
@@ -176,9 +162,6 @@ The trust-minimized, zero-knowledge bridging protocol, designed for censorship r
 
 
 **Topics**：astro, blockchain, cosmos, cosmwasm, ethereum, evm, golang, indexer, interoperability, move, nix, prover, relayer, rust, solidity, svelte, typescipt, typescript, zero-knowledge
-
-**中文Topics**：astro, 区块链, cosmos, cosmwasm, 以太坊, evm, golang, 索引器, 互操作性, move, nix, prover, relayer, rust, solidity, svelte, typescipt, typescript, 零知识
-
 
 ---
 
@@ -206,9 +189,6 @@ React-based framework with performance, scalability, and security built in.
 
 **Topics**：blog, compiler, gatsby, graphql, react, static-site-generator, web-app
 
-**中文Topics**：博客, 编译器, gatsby, graphql, react, 静态站点生成器, web应用
-
-
 ---
 
 ### 8. apache/airflow
@@ -234,9 +214,6 @@ Apache Airflow —— 一个以编程方式编写、调度和监控工作流的�
 
 
 **Topics**：airflow, apache, apache-airflow, automation, dag, data-engineering, data-integration, data-orchestrator, data-pipelines, data-science, elt, etl, machine-learning, mlops, orchestration, python, scheduler, workflow, workflow-engine, workflow-orchestration
-
-**中文Topics**：airflow, apache, apache-airflow, 自动化, dag, 数据工程, 数据集成, 数据编排器, 数据管道, 数据科学, elt, etl, 机器学习, mlops, 编排, python, 调度器, 工作流, 工作流引擎, 工作流编排
-
 
 ---
 
@@ -264,9 +241,6 @@ Appwrite®——为你的 Web、移动和 AI 应用提供完整的云基础设�
 
 **Topics**：android, appwrite, backend, backend-as-a-service, docker, firebase, flutter, hosting, ios, javascript, nextjs, react, react-native, reactnative, self-hosted, selfhosted, serverless, supabase, swift, web
 
-**中文Topics**：android, appwrite, 后端, backend-as-a-service, docker, firebase, flutter, 托管, ios, javascript, nextjs, react, react-native, reactnative, 自托管, selfhosted, 无服务器, supabase, swift, web
-
-
 ---
 
 ### 10. sickcodes/Docker-OSX
@@ -292,9 +266,6 @@ Run macOS VM in a Docker! Run near native OSX-KVM in Docker! X11 Forwarding! CI/
 
 
 **Topics**：container, docker, docker-osx, kvm, macos, os, osx, osx-kvm, x, x11
-
-**中文Topics**：container, docker, docker-osx, kvm, macos, os, osx, osx-kvm, x, x11
-
 
 ---
 
@@ -322,9 +293,6 @@ An interactive TLS-capable intercepting HTTP proxy for penetration testers and s
 
 **Topics**：debugging, http, http2, man-in-the-middle, mitmproxy, proxy, python, security, ssl, tls, websocket
 
-**中文Topics**：调试, http, http2, 中间人攻击, mitmproxy, 代理, python, 安全, ssl, tls, websocket
-
-
 ---
 
 ### 12. juspay/hyperswitch
@@ -350,9 +318,6 @@ Open source, composable payments platform | PCI compliant | SaaS and Self-host o
 
 
 **Topics**：adyen, beginner-friendly, featured, finance, fintech, hacktoberfest, high-performance, open-source, orchestration, payment, payment-gateway, payment-integration, payment-processing, payments, payments-platform, restful-api, rust, sdk, stripe, works-with-react
-
-**中文Topics**：adyen, 新手友好, 精选, 金融, 金融科技, hacktoberfest, 高性能, 开源, 编排, 支付, 支付网关, 支付集成, 支付处理, 支付, 支付平台, restful-api, rust, sdk, stripe, works-with-react
-
 
 ---
 
@@ -380,9 +345,6 @@ Enhanced ChatGPT Clone: Features Agents, MCP, DeepSeek, Anthropic, AWS, OpenAI, 
 
 **Topics**：ai, anthropic, artifacts, aws, azure, chatgpt, chatgpt-clone, claude, clone, deepseek, gemini, google, gpt-5, librechat, mcp, o1, openai, responses-api, vision, webui
 
-**中文Topics**：ai, anthropic, artifacts, aws, azure, chatgpt, chatgpt克隆, claude, 克隆, deepseek, gemini, google, gpt-5, librechat, mcp, o1, openai, responses-api, vision, webui
-
-
 ---
 
 ### 14. nanocoai/nanoclaw
@@ -408,8 +370,6 @@ OpenClaw 的轻量级替代品，在容器中运行以确保安全。连接到 W
 
 
 **Topics**：ai-agents, ai-assistant, claude-code, claude-skills, openclaw
-
-
 
 ---
 
@@ -437,9 +397,6 @@ The flexible backend for all your projects 🐰 Turn your DB into a headless CMS
 
 **Topics**：api, app, cms, composable, data-visualization, database, directus, graphql, headless-cms, javascript, mariadb, mssql, mysql, no-code, node, postgresql, sql, sqlite, typescript, vue
 
-**中文Topics**：api, app, cms, composable, data-visualization, database, directus, graphql, headless-cms, javascript, mariadb, mssql, mysql, no-code, node, postgresql, sql, sqlite, typescript, vue
-
-
 ---
 
 ### 16. ehang-io/nps
@@ -465,9 +422,6 @@ The flexible backend for all your projects 🐰 Turn your DB into a headless CMS
 
 
 **Topics**：dns, firewall, go, gzip, http, https, nat, nps, snnapy, socks, socks5, ssh, tcp, tunnel, udp
-
-**中文Topics**：dns, 防火墙, go, gzip, http, https, nat, nps, snnapy, socks, socks5, ssh, tcp, 隧道, udp
-
 
 ---
 
@@ -495,9 +449,6 @@ A tool for secrets management, encryption as a service, and privileged access ma
 
 **Topics**：go, secrets, vault
 
-**中文Topics**：go, secrets, vault
-
-
 ---
 
 ### 18. gchq/CyberChef
@@ -523,9 +474,6 @@ The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and
 
 
 **Topics**：compression, data-analysis, data-manipulation, encoding, encryption, hashing, parsing
-
-**中文Topics**：压缩, 数据分析, 数据操作, 编码, 加密, 哈希, 解析
-
 
 ---
 
@@ -553,8 +501,6 @@ The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and
 
 **Topics**：learning, shiro, spring-boot, spring-boot-learning, spring-cloud, spring-security, springboot
 
-
-
 ---
 
 ### 20. OWASP/CheatSheetSeries
@@ -580,9 +526,6 @@ OWASP 速查表系列旨在提供针对特定应用安全主题的高价值信�
 
 
 **Topics**：application-security, appsec, best-practices, cheatsheets, code, owasp, security
-
-**中文Topics**：应用安全, 应用安全, 最佳实践, 速查表, 代码, owasp, 安全
-
 
 ---
 
@@ -610,8 +553,6 @@ Composio 支持 1000 多个工具包、工具搜索、上下文管理、身份�
 
 **Topics**：agentic-ai, agents, ai, ai-agents, aiagents, developer-tools, function-calling, gpt-4, javascript, js, llm, llmops, mcp, python, remote-mcp-server, sse, typescript
 
-
-
 ---
 
 ### 22. projectdiscovery/nuclei
@@ -637,8 +578,6 @@ Nuclei 是一款快速、可定制的漏洞扫描器，由全球安全社区提�
 
 
 **Topics**：attack-surface, cve-scanner, dast, hacktoberfest, nuclei-engine, security, security-scanner, subdomain-takeover, vulnerability-assessment, vulnerability-detection, vulnerability-scanner
-
-
 
 ---
 
@@ -666,8 +605,6 @@ Web 身份验证。
 
 **Topics**：auth, authentication, csrf, jwt, nextauth, nextjs, nodejs, nuxt, nuxt-auth, oauth, oauth2, oidc, react, remix-auth, solid-auth, solidjs, sveltekit, web
 
-
-
 ---
 
 ### 24. The-Art-of-Hacking/h4cker
@@ -693,9 +630,6 @@ This repository is maintained by Omar Santos (@santosomar) and includes thousand
 
 
 **Topics**：ai, ai-security, artificial-intelligence, awesome-list, awesome-lists, cybersecurity, ethical-hacking, exploit, exploit-development, exploits, hacker, hackers, hacking, hacking-series, penetration-testing, training, vulnerability, vulnerability-assessment, vulnerability-identification, vulnerability-management
-
-**中文Topics**：["ai", "ai-security", "artificial-intelligence", "awesome-list", "awesome-lists", "cybersecurity", "ethical-hacking", "exploit", "exploit-development", "exploits", "hacker", "hackers", "hacking", "hacking-series", "penetration-testing", "training", "vulnerability", "vulnerability-assessment", "vulnerability-identification", "vulnerability-management"]
-
 
 ---
 
@@ -723,9 +657,6 @@ A collection of awesome penetration testing resources, tools and other shiny thi
 
 **Topics**：awesome, awesome-list
 
-**中文Topics**：["awesome", "awesome-list"]
-
-
 ---
 
 ### 26. better-auth/better-auth
@@ -752,8 +683,6 @@ The most comprehensive authentication framework
 
 **Topics**：authentication, iam, oauth, oauth2, oidc, sso, stripe, typescript
 
-
-
 ---
 
 ### 27. elunez/eladmin
@@ -777,9 +706,6 @@ eladmin jpa 版本：项目基于 Spring Boot 2.7.18、 Jpa、 Spring Security�
 
 
 **Topics**：admin, eladmin, element-ui, jpa, jwt, redis, spring-boot, spring-security, swagger2, vue
-
-**中文Topics**：行政, 埃尔阿敏, 元素UI, 杰帕, jwt, redis, 弹簧靴, 弹簧安全, 招摇2, vue
-
 
 ---
 
@@ -807,8 +733,6 @@ Flexible authentication solution for Rails with Warden.
 
 **Topics**：authentication, devise, rails, ruby
 
-
-
 ---
 
 ### 29. apache/shardingsphere
@@ -834,8 +758,6 @@ Empowering Data Intelligence with Distributed SQL for Sharding, Scalability, and
 
 
 **Topics**：bigdata, data-encryption, data-pipeline, database, database-cluster, database-gateway, database-middleware, distributed-database, distributed-sql-database, distributed-transaction, encrypt, mysql, postgresql, read-write-splitting, shard, sql
-
-
 
 ---
 
@@ -863,8 +785,6 @@ The Single Sign-On Multi-Factor portal for web apps, now OpenID Certified™
 
 **Topics**：2fa, authentication, docker, golang, kubernetes, ldap, mfa, multifactor, oauth2, openid-connect, passkeys, push-notifications, security, sso, sso-authentication, totp, two-factor, two-factor-authentication, webauthn, yubikey
 
-
-
 ---
 
 ### 31. cilium/cilium
@@ -890,8 +810,6 @@ eBPF-based Networking, Security, and Observability
 
 
 **Topics**：bpf, cncf, cni, containers, ebpf, k8s, kernel, kubernetes, kubernetes-networking, loadbalancing, monitoring, networking, observability, security, troubleshooting, xdp
-
-
 
 ---
 
@@ -919,8 +837,6 @@ FHEVM，用于将全同态加密（FHE）与区块链应用程序集成的全栈
 
 **Topics**：blockchain, fhe, privacy
 
-
-
 ---
 
 ### 33. gentilkiwi/mimikatz
@@ -946,8 +862,6 @@ A little tool to play with Windows security
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -975,8 +889,6 @@ Checklist of the most important security countermeasures when designing, testing
 
 **Topics**：api, jwt, oauth2, security
 
-
-
 ---
 
 ### 35. MobSF/Mobile-Security-Framework-MobSF
@@ -1002,8 +914,6 @@ Mobile Security Framework (MobSF) is an automated, all-in-one mobile application
 
 
 **Topics**：android-security, api-testing, apk, cwe, devsecops, dynamic-analysis, ios-security, malware-analysis, mastg, masvs, mobile-security, mobsf, mstg, owasp, rest, runtime-security, static-analysis, web-security, windows-mobile-security
-
-
 
 ---
 
@@ -1031,8 +941,6 @@ Node.js 的简单、不显眼的身份验证。
 
 **Topics**：express, nodejs, oauth, oauth2, openid, openid-connect, passport, saml
 
-
-
 ---
 
 ### 37. promptfoo/promptfoo
@@ -1058,8 +966,6 @@ Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanni
 
 
 **Topics**：ci, ci-cd, cicd, evaluation, evaluation-framework, llm, llm-eval, llm-evaluation, llm-evaluation-framework, llmops, pentesting, prompt-engineering, prompt-testing, prompts, rag, red-teaming, testing, vulnerability-scanners
-
-
 
 ---
 
@@ -1087,8 +993,6 @@ Community guide to securing and improving privacy on macOS.
 
 **Topics**：apple, disk-encryption, dnscrypt-proxy, macbook-configuration, macbook-security, macos, macos-security, macos-setup, osx, privacy, security
 
-
-
 ---
 
 ### 39. htr-tech/zphisher
@@ -1114,8 +1018,6 @@ An automated phishing tool with 30+ templates. This Tool is made for educational
 
 
 **Topics**：htr-tech, phisher, phishing, phishing-attacks, phishing-pages, zphisher
-
-
 
 ---
 
@@ -1143,8 +1045,6 @@ The authentication glue you need.
 
 **Topics**：authentication, authentik, authorization, kubernetes, oauth2, oauth2-client, oauth2-server, oidc, oidc-client, oidc-provider, proxy, reverse-proxy, saml, saml-idp, saml-sp, security, sso
 
-
-
 ---
 
 ### 41. slopus/happy
@@ -1170,8 +1070,6 @@ Codex 和 Claude Code 的移动和 Web 客户端，具有实时语音、加密�
 
 
 **Topics**：claude-code, claude-desktop, claude-mobile, codex, codex-cli, hacktoberfest
-
-
 
 ---
 
@@ -1199,8 +1097,6 @@ Codex 和 Claude Code 的移动和 Web 客户端，具有实时语音、加密�
 
 **Topics**：awesome, awesome-list, censorship, checklist, cybersecurity, defense, hacktoberfest, open-source, privacy, protection, security, security-tools, surveillance
 
-
-
 ---
 
 ### 43. FiloSottile/age
@@ -1226,8 +1122,6 @@ A simple, modern and secure encryption tool (and Go library) with small explicit
 
 
 **Topics**：age-encryption, built-at-rc
-
-
 
 ---
 
@@ -1255,8 +1149,6 @@ A simple, modern and secure encryption tool (and Go library) with small explicit
 
 **Topics**：artificial-intelligence, cipher, cpp, cryptography, ctf, ctf-tools, cyberchef-magic, decryption, deep-neural-network, encodings, encryptions, hacking, hacktoberfest, hashes, natural-language-processing, pentesting, python
 
-
-
 ---
 
 ### 45. chaitin/SafeLine
@@ -1282,8 +1174,6 @@ SafeLine 是一个自托管 WAF（Web 应用程序防火墙）/反向代理，�
 
 
 **Topics**：api-gateway, application-security, appsec, blueteam, bruteforce, captcha, cve, cybersecurity, firewall, hackers, http-flood, security, self-hosted, sql-injection, vulnerability, waf, web-application-firewall, web-security, websecurity, xss
-
-
 
 ---
 
@@ -1311,8 +1201,6 @@ Security Guide for Developers
 
 **Topics**：api, books, security, security-book, security-checklist
 
-
-
 ---
 
 ### 47. dromara/Sa-Token
@@ -1337,9 +1225,6 @@ Security Guide for Developers
 
 **Topics**：aouth2, authorization, java, springcloud, sso, token
 
-**中文Topics**：8月2日, 授权, java, 春云, sso, 代币
-
-
 ---
 
 ### 48. Dujltqzv/Some-Many-Books
@@ -1363,8 +1248,6 @@ Security Guide for Developers
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1392,8 +1275,6 @@ Apache Casbin：一个授权库，支持 ACL、RBAC、ABAC 等访问控制模型
 
 **Topics**：abac, access-control, acl, apache, auth, authentication, authn, authorization, authz, cas, casbin, iam, oauth, oidc, permission, rbac, saml, sso
 
-
-
 ---
 
 ### 50. SWE-agent/SWE-agent
@@ -1419,8 +1300,6 @@ SWE-agent 接收 GitHub 问题并尝试使用您选择的 LM 自动修复它。�
 
 
 **Topics**：agent, agent-based-model, ai, cybersecurity, developer-tools, llm, lms
-
-
 
 ---
 
@@ -1448,8 +1327,6 @@ Build the best interview map. The current content includes JS, network, browser 
 
 **Topics**：algorithms, blog, interview, javascript, react, vue
 
-
-
 ---
 
 ### 52. justauth/JustAuth
@@ -1473,9 +1350,6 @@ Build the best interview map. The current content includes JS, network, browser 
 
 
 **Topics**：googlelogin, justauth, oauth2, qqlogin, weixinlogin
-
-**中文Topics**：谷歌登录, 正义认证, oauth2, QQ登录, weixinlogin
-
 
 ---
 
@@ -1503,8 +1377,6 @@ Cross-platform GUI written in Rust using ADB to debloat non-rooted android devic
 
 **Topics**：adb, android, debloat, privacy
 
-
-
 ---
 
 ### 54. amark/gun
@@ -1530,8 +1402,6 @@ An open source cybersecurity protocol for syncing decentralized graph data.
 
 
 **Topics**：artificial-intelligence, big-data, blockchain, crdt, crypto, cryptography, dapp, database, decentralized, dweb, encryption, end-to-end, graph, machine-learning, metaverse, offline-first, p2p, protocol, realtime, web3
-
-
 
 ---
 
@@ -1559,8 +1429,6 @@ Fully autonomous AI Agents system capable of performing complex penetration test
 
 **Topics**：ai-agents, ai-security-tool, anthropic, autonomous-agents, golang, gpt, graphql, multi-agent-system, offensive-security, open-source, openai, penetration-testing, penetration-testing-tools, react, security-automation, security-testing, security-tools, self-hosted
 
-
-
 ---
 
 ### 56. wasp-lang/wasp
@@ -1586,8 +1454,6 @@ AI时代含电池全栈框架。使用声明性代码开发 JS/TS Web 应用程�
 
 
 **Topics**：javascript, node, open-source, prisma, react, wasp, web-app
-
-
 
 ---
 
@@ -1615,8 +1481,6 @@ A collection of hacking / penetration testing resources to make you better!
 
 **Topics**：buffer-overflow, ctf, exploit, hacking, malware, mitm, owasp, penetration-testing, privilege-escalation, privilege-escalation-linux, reverse-engineering, windows-privilege-escalation
 
-
-
 ---
 
 ### 58. fail2ban/fail2ban
@@ -1642,8 +1506,6 @@ Daemon to ban hosts that cause multiple authentication errors
 
 
 **Topics**：anti-bot, attack-prevention, ban-hosts, ban-management, bsd, fail2ban, gplv2, hids, ids, intrusion-detection, intrusion-prevention, ips, linux, loganalyzer, macos, monitoring, python, security, security-tools
-
-
 
 ---
 
@@ -1671,8 +1533,6 @@ Node.js 的 JsonWebToken 实现 http://self-issued.info/docs/draft-ietf-oauth-js
 
 **Topics**：-
 
-
-
 ---
 
 ### 60. tj/git-extras
@@ -1698,8 +1558,6 @@ GIT 实用程序——repo 摘要、repl、变更日志数量、作者提交百�
 
 
 **Topics**：git
-
-
 
 ---
 
@@ -1727,8 +1585,6 @@ Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider that int
 
 **Topics**：authorization, cloud, docker, federation, hacktoberfest, hydra, identity, oauth, oauth-provider, oauth2, oauth2-provider, oauth2-server, oidc, openid, openid-connect, openid-connect-provider, openid-provider, security, server, sso
 
-
-
 ---
 
 ### 62. wazuh/wazuh
@@ -1754,8 +1610,6 @@ Wazuh - 开源安全平台。针对端点和云工作负载的统一 XDR 和 SIE
 
 
 **Topics**：cloud-security, compliance, configuration-assessement, container-security, cybersecurity, file-integrity-monitoring, incident-response, infosec, log-analysis, malware-detection, pci-dss, security, security-audit, security-automation, security-hardening, security-tools, siem, vulnerability-detection, wazuh, xdr
-
-
 
 ---
 
@@ -1783,8 +1637,6 @@ A scalable overlay networking tool with a focus on performance, simplicity and s
 
 **Topics**：-
 
-
-
 ---
 
 ### 64. kgretzky/evilginx2
@@ -1810,8 +1662,6 @@ Standalone man-in-the-middle attack framework used for phishing login credential
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1839,9 +1689,6 @@ Affordable WiFi hacking platform for testing and learning
 
 **Topics**：arduino, attack, board, deauth, deauther, esp8266, hack, hacktoberfest, scanning, wifi
 
-**中文Topics**：阿尔杜伊诺, 攻击, 木板, 解除授权, 德奥瑟, esp8266, 黑客, 黑客啤酒节, 扫描, 无线上网
-
-
 ---
 
 ### 66. farhanashrafdev/90DaysOfCyberSecurity
@@ -1867,8 +1714,6 @@ This repository contains a 90-day cybersecurity study plan, along with resources
 
 
 **Topics**：communityexchange, cybersecurity, ethical-hacking, hacktoberfest, learn
-
-
 
 ---
 
@@ -1896,8 +1741,6 @@ Spring Security
 
 **Topics**：framework, java, security, spring, spring-framework
 
-
-
 ---
 
 ### 68. Hacker0x01/hacker101
@@ -1923,8 +1766,6 @@ Hacker101.com 的源代码 - 免费的在线网络和移动安全课程。
 
 
 **Topics**：clickjacking, csrf, education, hacker101, hackerone, hacking, mobile-security, security, session-fixation, sql-injection, unchecked-redirects, vulnerability, web-security, xss
-
-
 
 ---
 
@@ -1952,8 +1793,6 @@ Lynis - 适用于 Linux、macOS 和基于 UNIX 的系统的安全审核工具。
 
 **Topics**：auditing, compliance, devops, devops-tools, gdpr, hardening, hipaa, linux, pci-dss, security-audit, security-hardening, security-scanner, security-tools, security-vulnerability, shell, system-hardening, unix, vulnerability-assessment, vulnerability-detection, vulnerability-scanners
 
-
-
 ---
 
 ### 70. sbilly/awesome-security
@@ -1979,8 +1818,6 @@ A collection of awesome software, libraries, documents, books, resources and coo
 
 
 **Topics**：awesome-list, security
-
-
 
 ---
 
@@ -2008,8 +1845,6 @@ A reverse proxy that provides authentication with Google, Azure, OpenID Connect 
 
 **Topics**：cloud-infrastructure, hacktoberfest, oauth2-proxy, ssl, sso
 
-
-
 ---
 
 ### 72. Netflix/zuul
@@ -2035,8 +1870,6 @@ Zuul 是一种网关服务，提供动态路由、监控、弹性、安全性等
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2064,8 +1897,6 @@ Community curated list of templates for the nuclei engine to find security vulne
 
 **Topics**：bugbounty, exploit-development, exploits, fingerprint, hacktoberfest, nuclei, nuclei-checks, nuclei-templates, security, vulnerability-detection
 
-
-
 ---
 
 ### 74. OpenNHP/opennhp
@@ -2091,9 +1922,6 @@ A lightweight, cryptography-powered, open-source toolkit built to enforce Zero T
 
 
 **Topics**：cybersecurity, zero-trust, zero-trust-network-access, zero-trust-security
-
-**中文Topics**：网络安全, 零信任, 零信任网络访问, 零信任安全
-
 
 ---
 
@@ -2121,8 +1949,6 @@ A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: A
 
 **Topics**：ai, authentication, aws-s3, boilerplate, chatgpt, full-stack, google-auth, hacktoberfest, nodejs, open-source, openai-api, postgresql, prisma, react, saas, saas-boilerplate, saas-starter, saas-template, typesafe, typescript
 
-
-
 ---
 
 ### 76. cryptomator/cryptomator
@@ -2148,8 +1974,6 @@ Cryptomator for Windows, macOS, and Linux: Secure client-side encryption for you
 
 
 **Topics**：cloud-storage, crypto, cryptography, cryptomator, encryption, java, privacy, security
-
-
 
 ---
 
@@ -2177,9 +2001,6 @@ Prowler 是世界上使用最广泛的开源云安全平台，可在任何云环
 
 **Topics**：aws, azure, cis-benchmark, cloud, cloudsecurity, compliance, cspm, devsecops, forensics, gcp, gdpr, hacktoberfest, hardening, iam, multi-cloud, python, security, security-audit, security-hardening, security-tools
 
-**中文Topics**：aws, azure, 顺式基准, 云, 云安全, 遵守, cspm, 开发安全警察, 法医, gcp, 国内生产总值, 黑客啤酒节, 硬化, 我是, 多云, python, 安全, 安全审计, 安全强化, 安全工具
-
-
 ---
 
 ### 78. mukul975/Anthropic-Cybersecurity-Skills
@@ -2205,8 +2026,6 @@ AI 代理的 754 项结构化网络安全技能 · 映射到 5 个框架：MITRE
 
 
 **Topics**：ai-agents, claude-code, cloud-security, cybersecurity, devsecops, ethical-hacking, incident-response, infosec, llm, malware-analysis, mcp, mitre-attack, nist-csf, osint, penetration-testing, red-team, security, security-automation, threat-hunting, threat-intelligence
-
-
 
 ---
 
@@ -2234,8 +2053,6 @@ Automated Penetration Testing Agentic Framework Powered by Large Language Models
 
 **Topics**：large-language-models, llm, penetration-testing, python
 
-
-
 ---
 
 ### 80. OWASP/mastg
@@ -2261,8 +2078,6 @@ OWASP 移动应用程序安全测试指南 (MASTG) 是移动应用程序安全�
 
 
 **Topics**：android, android-application, compliancy-checklist, dynamic-analysis, hacking, ios, ios-app, mast, mastg, mobile-app, mobile-security, mstg, network-analysis, pentesting, reverse-engineering, reverse-enginnering, runtime-analysis, static-analysis, testing-cryptography
-
-
 
 ---
 
@@ -2290,8 +2105,6 @@ OWASP 移动应用程序安全测试指南 (MASTG) 是移动应用程序安全�
 
 **Topics**：fscan, scanner, scanning, sec, security, security-tools
 
-
-
 ---
 
 ### 82. casdoor/casdoor
@@ -2317,8 +2130,6 @@ An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent
 
 
 **Topics**：agent, agentic-ai, agi, ai-gateway, auth, authentication, iam, llm, mcp, mcp-gateway, mfa, oauth, oidc, openclaw, radius, saml, scim, single-sign-on, sso, webauthn
-
-
 
 ---
 
@@ -2346,8 +2157,6 @@ Auth0 / Firebase Auth / AWS Cognito 的开源替代品
 
 **Topics**：auth0, authentication, aws-cognito, email-password, email-password-login, firebase-auth, hacktoberfest, java, keycloak, login, oauth, password, passwordless, passwordless-authentication, passwordless-login, session-management, signin, social-login, supertokens
 
-
-
 ---
 
 ### 84. qazbnm456/awesome-web-security
@@ -2373,8 +2182,6 @@ Auth0 / Firebase Auth / AWS Cognito 的开源替代品
 
 
 **Topics**：awesome, awesome-list, list, penetration-testing, security, web, websecurity
-
-
 
 ---
 
@@ -2402,8 +2209,6 @@ How to improve NGINX performance, security, and other important things.
 
 **Topics**：best-practices, cheatsheet, hacks, handbook, http, https, nginx, nginx-configuration, nginx-proxy, notes, openresty, performance, reference, security, snippets, ssllabs, tengine
 
-
-
 ---
 
 ### 86. paascloud/paascloud-master
@@ -2427,9 +2232,6 @@ spring cloud + vue + oAuth2.0全家桶实战，前后端分离模拟商城，完
 
 
 **Topics**：oauth2, rocketmq, spring-cloud, springcloud, vuejs2
-
-**中文Topics**：oauth2, 火箭MQ, 春云, 春云, vuejs2
-
 
 ---
 
@@ -2457,8 +2259,6 @@ GTFOBins 是类 Unix 可执行文件的精选列表，可用于绕过配置错�
 
 **Topics**：binaries, bind-shell, blueteam, bypass, exfiltration, gtfobins, linux, post-exploitation, redteam, reverse-shell, unix
 
-
-
 ---
 
 ### 88. bytebase/bytebase
@@ -2484,8 +2284,6 @@ World's most advanced database DevSecOps solution for Developer, Security, DBA a
 
 
 **Topics**：cicd, data-masking, data-security, database-access, dbeaver, devsecops, flyway, gitops, liquibase, mongodb, mysql, oracle, pam, postgresql, schema-migrations, security, snowflake, sql-client, sqlserver, tidb
-
-
 
 ---
 
@@ -2513,9 +2311,6 @@ Headless cloud-native authentication and identity management written in Go. Scal
 
 **Topics**：hacktoberfest, identity, identity-management, login, profile-management, registration, user, user-management, user-profile, user-profiles, users
 
-**中文Topics**：黑客啤酒节, 身份, 身份管理, 登录, 档案管理, 登记, 用户, 用户管理, 用户资料, 用户资料, 用户
-
-
 ---
 
 ### 90. Manisso/fsociety
@@ -2541,8 +2336,6 @@ fsociety 黑客工具包 – 渗透测试框架
 
 
 **Topics**：brute-force-attacks, desktop, exploitation, finder, fsociety, fsociety-hacking, information-gathering, network, penetration-testing-framework, port-scanning, post-exploitation, python, web-hacking
-
-
 
 ---
 
@@ -2570,8 +2363,6 @@ Google 官方支持用于访问 Google API 的 Node.js 客户端库。包括对 
 
 **Topics**：client, client-library, google, google-api, nodejs
 
-
-
 ---
 
 ### 92. geldata/gel
@@ -2597,8 +2388,6 @@ Gel 通过现代数据模型、图形查询、身份验证和人工智能解决�
 
 
 **Topics**：database, edgedb, edgeql, gel, graph-relational, high-performance, relational-database
-
-
 
 ---
 
@@ -2626,8 +2415,6 @@ CrowdSec - 开源和参与式安全解决方案，提供针对恶意 IP 的众�
 
 **Topics**：attacks-prevention, detection, ids, ips, linux, protection, security, waf
 
-
-
 ---
 
 ### 94. evilsocket/opensnitch
@@ -2653,8 +2440,6 @@ OpenSnitch 是一个受 Little Snitch 启发的 GNU/Linux 交互式应用程序�
 
 
 **Topics**：application-firewall, data-breach, firewall, linux, networking, security
-
-
 
 ---
 
@@ -2682,8 +2467,6 @@ Deduplicating archiver with compression and authenticated encryption.
 
 **Topics**：backup, borgbackup, compression, deduplication, encryption, python, ssh
 
-
-
 ---
 
 ### 96. pennersr/django-allauth
@@ -2709,8 +2492,6 @@ Integrated set of Django applications addressing authentication, registration, a
 
 
 **Topics**：accounts, authentication, django, login, oauth2, openid-connect, passkeys, python, registration, saml, signup, social-login, two-factor-authentication, webauthn
-
-
 
 ---
 
@@ -2738,8 +2519,6 @@ IronClaw 是一款专注于隐私、安全性和可扩展性的代理操作系�
 
 **Topics**：codeact, openclaw, rlm, rust, wasm
 
-
-
 ---
 
 ### 98. kopia/kopia
@@ -2766,8 +2545,6 @@ Cross-platform backup tool for Windows, macOS & Linux with fast, incremental bac
 
 **Topics**：backup, cloud, deduplication, encryption, google-cloud-storage
 
-
-
 ---
 
 ### 99. zhoutaoo/SpringCloud
@@ -2791,9 +2568,6 @@ Opensabre是基于SpringCloud2023的微服务开发平台，整合了Spring Secu
 
 
 **Topics**：feign-client, jetcache, nacos, oauth2, sentinel, skywalking, spring-cloud-gateway, spring-security, springboot, springcloud
-
-**中文Topics**：假客户端, 喷射缓存, 纳科斯, oauth2, 哨兵, 空中漫步, 春季云网关, 弹簧安全, 弹簧靴, 春云
-
 
 ---
 
@@ -2820,8 +2594,6 @@ Fast subdomains enumeration tool for penetration testers
 
 
 **Topics**：-
-
-
 
 ---
 

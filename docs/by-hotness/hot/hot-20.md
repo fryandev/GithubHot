@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 20 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 20/123 页）
@@ -33,8 +33,6 @@ A fast, light-weight proxy for memcached and redis
 
 **Topics**：-
 
-
-
 ---
 
 ### 1902. originalankur/maptoposter
@@ -60,8 +58,6 @@ Transform your favorite cities into beautiful, minimalist designs. MapToPoster l
 
 
 **Topics**：design, maps, matplotlib-pyplot, openstreetmap, osmnx, poster, python, visualdesign
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Transform your favorite cities into beautiful, minimalist designs. MapToPoster l
 
 **Topics**：admin, ant-design, antd, antd-pro, css, dashboard, vue, vue-admin, vuex
 
-
-
 ---
 
 ### 1904. expo/create-react-native-app
@@ -116,8 +110,6 @@ Create React Native apps that run on iOS, Android, and web
 
 
 **Topics**：android, create-react-native-app, ios, javascript, react-native, react-native-app, react-native-web
-
-
 
 ---
 
@@ -145,8 +137,6 @@ This project is deprecated. Check my new project ChatHub:
 
 **Topics**：browser-extension, chatgpt, chrome-extension, firefox-addon
 
-
-
 ---
 
 ### 1906. revel/revel
@@ -172,8 +162,6 @@ A high productivity, full-stack web framework for the Go language.
 
 
 **Topics**：hacktoberfest, revel, web-application, web-application-framework, web-framework
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Inactive project – please visit https://themeshaper.com/block-themes/ to learn
 
 **Topics**：-
 
-
-
 ---
 
 ### 1908. myspaghetti/macos-virtualbox
@@ -228,8 +214,6 @@ Push-button installer of macOS Catalina, Mojave, and High Sierra guests in Virtu
 
 
 **Topics**：bash-script, macos, macos-installer, macos-virtual-machine, virtualbox, virtualbox-efi
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Andrew Ng 在 Coursera 上的深度学习专业课程。
 
 **Topics**：coursera, deep-learning
 
-
-
 ---
 
 ### 1910. openshift/origin
@@ -284,8 +266,6 @@ OpenShift 一致性测试套件
 
 
 **Topics**：caas, ci-cd, containers, continuous-delivery, continuous-deployment, continuous-integration, devops, go, kubernetes, openshift, openshift-origin, paas
-
-
 
 ---
 
@@ -313,8 +293,6 @@ Android虚拟引擎（商业版支持14.0）
 
 **Topics**：android, framework, plugin, plugin-manager
 
-
-
 ---
 
 ### 1912. josdejong/jsoneditor
@@ -340,8 +318,6 @@ A web-based tool to view, edit, format, and validate JSON
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -369,8 +345,6 @@ JavaScript 解析器/修饰器/压缩器/美化器工具包
 
 **Topics**：-
 
-
-
 ---
 
 ### 1914. openzfs/zfs
@@ -396,8 +370,6 @@ Linux 和 FreeBSD 上的 OpenZFS
 
 
 **Topics**：file-system, openzfs, system-software
-
-
 
 ---
 
@@ -425,8 +397,6 @@ Watches files and records, or triggers actions, when they change.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1916. matrix-org/synapse
@@ -452,8 +422,6 @@ Synapse：用 Python/Twisted 编写的 Matrix 主服务器。
 
 
 **Topics**：matrix-org, python
-
-
 
 ---
 
@@ -481,8 +449,6 @@ The 7-Zip derivative intended for the modern Windows experience
 
 **Topics**：cpp, file-compression, file-manager, windows-10, windows-11, windows-desktop, xaml-islands, xaml-winrt
 
-
-
 ---
 
 ### 1918. hehonghui/android-tech-frontier
@@ -507,9 +473,6 @@ The 7-Zip derivative intended for the modern Windows experience
 
 **Topics**：android-architecture, android-testing, dagger2, mvp, mvvm-architecture, rxjava
 
-**中文Topics**：android 架构, android-测试, 匕首2, 最有价值球员, mvvm架构, rxjava
-
-
 ---
 
 ### 1919. datawhalechina/llm-universe
@@ -533,9 +496,6 @@ The 7-Zip derivative intended for the modern Windows experience
 
 
 **Topics**：langchain, rag
-
-**中文Topics**：朗查恩, rag
-
 
 ---
 
@@ -563,8 +523,6 @@ Server-side Swift. The Perfect core toolset and framework for Swift Developers. 
 
 **Topics**：perfect, server-side-swift, swift, swift-framework, swift-perfect-community, web-application-framework
 
-
-
 ---
 
 ### 1921. google/guice
@@ -590,8 +548,6 @@ Guice（发音为“juice”）是由 Google 为您提供的 Java 11 及更高�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -619,8 +575,6 @@ A Library for Advanced Deep Time Series Models for General Time Series Analysis.
 
 **Topics**：deep-learning, time-series, time-series-analysis
 
-
-
 ---
 
 ### 1923. awslabs/git-secrets
@@ -646,8 +600,6 @@ Prevents you from committing secrets and credentials into git repositories
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -675,8 +627,6 @@ No clever tagline needed.
 
 **Topics**：android, app, hacktoberfest, java, kotlin, launcher, launcher3
 
-
-
 ---
 
 ### 1925. atelier-anchor/smiley-sans
@@ -700,9 +650,6 @@ No clever tagline needed.
 
 
 **Topics**：cjk, cjk-font, font, typeface
-
-**中文Topics**：cjk, 中日韩字体, 字体, 字体
-
 
 ---
 
@@ -730,8 +677,6 @@ AI-powered, vision-driven UI automation for every platform.
 
 **Topics**：ai, ai-test, browser-use, computer-use, gpt-operator, javascript, phone-use, testing
 
-
-
 ---
 
 ### 1927. nasa/openmct
@@ -757,8 +702,6 @@ A web based mission control framework.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -786,8 +729,6 @@ AnkiDroid：Android 上的 Anki 抽认卡。您实现超人信息保留的秘密
 
 **Topics**：android, anki, ankidroid, education, flashcards, kotlin, learning, srs
 
-
-
 ---
 
 ### 1929. leanote/leanote
@@ -813,8 +754,6 @@ Not Just A Notepad! (golang + mongodb) http://leanote.org
 
 
 **Topics**：evernote, leanote
-
-
 
 ---
 
@@ -842,8 +781,6 @@ A sample app for the Retrieval-Augmented Generation pattern running in Azure, us
 
 **Topics**：ai-azd-templates, azd-templates, azure, azure-ai-search, azurecognitivesearch, azureopenai, chatgpt, openai
 
-
-
 ---
 
 ### 1931. apache/beam
@@ -869,8 +806,6 @@ Apache Beam 是用于批处理和流数据处理的统一编程模型。
 
 
 **Topics**：batch, beam, big-data, golang, java, python, sql, streaming
-
-
 
 ---
 
@@ -898,8 +833,6 @@ A modern and customizable python UI-library based on Tkinter
 
 **Topics**：custom, dark-mode, dark-theme, dpi-scaling, frontend-app, gui, highdpi, macos, modern, modern-ui, python, python-ui, python3, tkinter, tkinter-gui, ui, ui-design, user-interface, windows, windows-11
 
-
-
 ---
 
 ### 1933. devicons/devicon
@@ -926,8 +859,6 @@ Set of icons representing programming languages, designing & development tools
 
 **Topics**：brands, devicon, font, hacktoberfest, icons, logos, stylesheet, svg
 
-
-
 ---
 
 ### 1934. hicccc77/WeFlow
@@ -951,9 +882,6 @@ WeFlow - 一个本地的微信聊天记录导出和年度报告应用
 
 
 **Topics**：annual-report, data-analysis, data-visualization, message, wechat
-
-**中文Topics**：年度报告, 数据分析, 数据可视化, 信息, 微信
-
 
 ---
 
@@ -981,8 +909,6 @@ Git 和 Github 实用教程
 
 **Topics**：git, git-commit, git-tutorial, github, github-config
 
-
-
 ---
 
 ### 1936. billryan/resume
@@ -1008,8 +934,6 @@ An elegant \LaTeX\ résumé template. 大陆镜像 https://gods.coding.net/p/res
 
 
 **Topics**：latex, resume
-
-
 
 ---
 
@@ -1037,8 +961,6 @@ Open source transactional distributed database. Linear scalability and proven fa
 
 **Topics**：cassandra, database, java
 
-
-
 ---
 
 ### 1938. sapientinc/HRM
@@ -1064,8 +986,6 @@ Hierarchical Reasoning Model Official Release
 
 
 **Topics**：brain-inspired-ai, deep-learning, large-language-models, reasoning
-
-
 
 ---
 
@@ -1093,8 +1013,6 @@ Sarama 是 Apache Kafka 的 Go 库。
 
 **Topics**：go, kafka, kafka-client
 
-
-
 ---
 
 ### 1940. SaschaWillems/Vulkan
@@ -1120,8 +1038,6 @@ Vulkan 图形 API 的 C++ 示例
 
 
 **Topics**：glsl, hlsl, slang, vulkan, vulkan-api
-
-
 
 ---
 
@@ -1149,8 +1065,6 @@ Build a full-featured administrative interface in ten minutes
 
 **Topics**：laravel-admin, model-form, model-grid, model-show, model-tree
 
-
-
 ---
 
 ### 1942. Tencent/omi
@@ -1176,8 +1090,6 @@ Web 组件框架 - WebComponent 框架
 
 
 **Topics**：components, css, custom-elements, html, javascript, js, jsx, omi, reactive-signal, shadow-dom, signal, signals, tailwind, tailwindcss, ts, tsx, typescript, web, web-components, webcomponents
-
-
 
 ---
 
@@ -1205,8 +1117,6 @@ Open-Source Chrome extension for AI-powered web automation. Run multi-agent work
 
 **Topics**：agent, ai, ai-agents, ai-tools, automation, browser, browser-automation, browser-use, chrome-extension, comet, dia, extension, manus, mariner, multi-agent, n8n, nano, opensource, playwright, web-automation
 
-
-
 ---
 
 ### 1944. markyun/markyun
@@ -1230,9 +1140,6 @@ Open-Source Chrome extension for AI-powered web automation. Run multi-agent work
 
 
 **Topics**：front-end, front-end-developer, front-end-interview-question
-
-**中文Topics**：前端, 前端开发人员, 前端面试问题
-
 
 ---
 
@@ -1260,9 +1167,6 @@ Node.js 的 PostgreSQL 客户端。
 
 **Topics**：libpq, node-postgres, postgres, postgresql, postgresql-driver
 
-**中文Topics**：库, 节点 postgres, postgres, postgresql, postgresql-driver
-
-
 ---
 
 ### 1946. Anankke/SSPanel-UIM
@@ -1288,8 +1192,6 @@ Multi-purpose proxy service management system
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1317,8 +1219,6 @@ Perfect Green Screen Keys
 
 **Topics**：-
 
-
-
 ---
 
 ### 1948. louischatriot/nedb
@@ -1344,8 +1244,6 @@ JavaScript 数据库，适用于 Node.js、nw.js、电子和浏览器
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1373,8 +1271,6 @@ Office Tool Plus 本地化项目。
 
 **Topics**：msoffice, msproject, office, office-365, office-tools, office365, visio
 
-
-
 ---
 
 ### 1950. Physical-Intelligence/openpi
@@ -1398,8 +1294,6 @@ Office Tool Plus 本地化项目。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1427,8 +1321,6 @@ fsociety 黑客工具包 – 渗透测试框架
 
 **Topics**：brute-force-attacks, desktop, exploitation, finder, fsociety, fsociety-hacking, information-gathering, network, penetration-testing-framework, port-scanning, post-exploitation, python, web-hacking
 
-
-
 ---
 
 ### 1952. lllyasviel/stable-diffusion-webui-forge
@@ -1452,8 +1344,6 @@ fsociety 黑客工具包 – 渗透测试框架
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1481,8 +1371,6 @@ A powerful HTTP client for Dart and Flutter, which supports global settings, Int
 
 **Topics**：adapter, cancellable, dart, dio, flutter, http, interceptor, middleware, network, timeout, transformer
 
-
-
 ---
 
 ### 1954. django-cms/django-cms
@@ -1508,8 +1396,6 @@ The easy-to-use and developer-friendly enterprise CMS powered by Django
 
 
 **Topics**：cms, django, django-cms, hacktoberfest, python, web
-
-
 
 ---
 
@@ -1537,8 +1423,6 @@ Access your entire server infrastructure from your local desktop
 
 **Topics**：bash, docker, filemanager, files, incus, java, javafx, k8s, kubernetes, lxd, networking, podman, sftp, ssh, tailscale, wsl
 
-
-
 ---
 
 ### 1956. hiteshchoudhary/chai-aur-react
@@ -1564,8 +1448,6 @@ youtube 上的 chai aur 反应系列
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1593,8 +1475,6 @@ Make JSON greppable!
 
 **Topics**：cli, json
 
-
-
 ---
 
 ### 1958. meshery/meshery
@@ -1620,8 +1500,6 @@ Meshery，云原生管理器
 
 
 **Topics**：cloud-native, cncf, control-plane, docker, gitops, golang, gsoc, hacktoberfest, infrastructure-as-code, internal-developer-platform, kanvas, kubernetes, kubernetes-operator, management-plane, meshery, opa, platform-engineering, reactjs, visualization, webassembly
-
-
 
 ---
 
@@ -1649,8 +1527,6 @@ A free book that talks about design patterns/techniques used while developing wi
 
 **Topics**：data-flow, dependency, injection, patterns, react
 
-
-
 ---
 
 ### 1960. ast-grep/ast-grep
@@ -1677,8 +1553,6 @@ A free book that talks about design patterns/techniques used while developing wi
 
 **Topics**：ast, babel, codemod, codereview, command-line, command-line-tool, grep, linter, refactoring, rust, search, static-analysis, structural-search, tree-sitter, typescript
 
-
-
 ---
 
 ### 1961. frank-lam/fullstack-tutorial
@@ -1702,9 +1576,6 @@ A free book that talks about design patterns/techniques used while developing wi
 
 
 **Topics**：computer-science, fullstack-developer, interview, java, java-interview, skill-tree
-
-**中文Topics**：计算机科学, 全栈开发人员, 面试, java, java面试, 技能树
-
 
 ---
 
@@ -1732,8 +1603,6 @@ A free book that talks about design patterns/techniques used while developing wi
 
 **Topics**：apache, awesome, awesome-list, dev-ops, htaccess, htaccess-snippets, list, snippets
 
-
-
 ---
 
 ### 1963. slimphp/Slim
@@ -1759,8 +1628,6 @@ Slim 是一个 PHP 微型框架，可帮助您快速编写简单但功能强大�
 
 
 **Topics**：framework, micro-framework, php, php-micro-framework, psr-15, psr-3, psr-7, slim, slim-framework
-
-
 
 ---
 
@@ -1788,8 +1655,6 @@ Structured Outputs
 
 **Topics**：cfg, generative-ai, json, llms, prompt-engineering, regex, structured-generation, symbolic-ai
 
-
-
 ---
 
 ### 1965. HubSpot/youmightnotneedjquery
@@ -1813,8 +1678,6 @@ Structured Outputs
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1842,8 +1705,6 @@ Google 官方支持用于访问 Google API 的 Node.js 客户端库。包括对 
 
 **Topics**：client, client-library, google, google-api, nodejs
 
-
-
 ---
 
 ### 1967. astral-sh/rye
@@ -1869,8 +1730,6 @@ a Hassle-Free Python Experience
 
 
 **Topics**：package-manager, packaging, python
-
-
 
 ---
 
@@ -1898,8 +1757,6 @@ C++11 的快速多生产者、多消费者无锁并发队列
 
 **Topics**：-
 
-
-
 ---
 
 ### 1969. opencart/opencart
@@ -1925,8 +1782,6 @@ A free shopping cart system. OpenCart is an open source PHP-based online e-comme
 
 
 **Topics**：cart, ecommerce-framework, html5, javascript, js, open-source, opencart, php, shopping, shopping-cart
-
-
 
 ---
 
@@ -1954,8 +1809,6 @@ Redux DevTools 扩展。
 
 **Topics**：debug, devtools, extension, javascript, redux
 
-
-
 ---
 
 ### 1971. kjw0612/awesome-deep-vision
@@ -1981,8 +1834,6 @@ A curated list of deep learning resources for computer vision
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2010,9 +1861,6 @@ A curated list of deep learning resources for computer vision
 
 **Topics**：anti-detection, bot-detection, chromedriver, chromium, e2e-testing, end-to-end-testing, playwright, pytest, python, python-scraper, selenium, selenium-python, seleniumbase, test-automation, web-automation, web-scraping, webdriver, webscraping
 
-**中文Topics**：反侦查, 机器人检测, 铬驱动程序, 铬, e2e测试, 端到端测试, playwright, pytest, python, 蟒蛇刮刀, 硒, 硒蟒蛇, 硒基, 测试自动化, 网络自动化, 网络抓取, 网络驱动程序, 网络抓取
-
-
 ---
 
 ### 1973. PrismJS/prism
@@ -2038,8 +1886,6 @@ Lightweight, robust, elegant syntax highlighting.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2067,8 +1913,6 @@ An open-source NLP research library, built on PyTorch.
 
 **Topics**：data-science, deep-learning, natural-language-processing, nlp, python, pytorch
 
-
-
 ---
 
 ### 1975. satnaing/shadcn-admin
@@ -2094,8 +1938,6 @@ Admin Dashboard UI built with Shadcn and Vite.
 
 
 **Topics**：admin-dashboard, admin-panel, dashboard, shadcn-admin, shadcn-ui
-
-
 
 ---
 
@@ -2123,8 +1965,6 @@ Windows 任务栏的一切集成。
 
 **Topics**：deskband, everything, everything-search, search-interface, taskbar, taskbar-application, toolbar, windows, windows-taskbar, wpf
 
-
-
 ---
 
 ### 1977. DNSCrypt/dnscrypt-proxy
@@ -2151,8 +1991,6 @@ dnscrypt-proxy 2 - 灵活的 DNS 代理，支持加密的 DNS 协议。
 
 **Topics**：anonymized, anonymized-dns, dns, dns-over-https, dnscrypt, dnscrypt-proxy, dnscrypt-proxy2, doh, oblivious-dns-over-https, oblivious-doh, odoh, proxy
 
-
-
 ---
 
 ### 1978. daniulive/SmarterStreaming
@@ -2176,9 +2014,6 @@ dnscrypt-proxy 2 - 灵活的 DNS 代理，支持加密的 DNS 协议。
 
 
 **Topics**：android-rtmp, gb28181, hevc, http-flv, ios-rtmp, linux, player, rtmp, rtmp-client, rtmp-h265, rtmp-player, rtmp-pusher, rtmpclient, rtsp, rtsp-player, rtsp-relay, rtsp-to-rtmp, rtspclient, windows-rtmp
-
-**中文Topics**：android-rtmp, 国标28181, 乙肝病毒, http-flv, ios-rtmp, linux, 玩家, rtmp, rtmp客户端, rtmp-h265, rtmp播放器, rtmp推送器, rtmp客户端, 实时传输协议, rtsp播放器, rtsp 中继, rtsp 转 rtmp, rtsp客户端, windows-rtmp
-
 
 ---
 
@@ -2206,8 +2041,6 @@ A curated list of awesome Flask resources and plugins
 
 **Topics**：awesome, flask, flask-resources
 
-
-
 ---
 
 ### 1980. szimek/signature_pad
@@ -2233,8 +2066,6 @@ HTML5 canvas based smooth signature drawing
 
 
 **Topics**：canvas, drawing, javascript, signature, signature-pad
-
-
 
 ---
 
@@ -2262,8 +2093,6 @@ AriaNg，一个现代 Web 前端，使 aria2 更易于使用。
 
 **Topics**：aria2, ariang, download, gui, html, javascript, ui, web, web-frontend, webui
 
-
-
 ---
 
 ### 1982. chrisbanes/Android-PullToRefresh
@@ -2289,8 +2118,6 @@ DEPRECATED
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2318,8 +2145,6 @@ Super Simple WYSIWYG Editor
 
 **Topics**：javascript, summernote, wysiwyg, wysiwyg-editor
 
-
-
 ---
 
 ### 1984. JustArchiNET/ArchiSteamFarm
@@ -2345,8 +2170,6 @@ C# 应用程序的主要目的是同时从多个帐户刷 Steam 卡。
 
 
 **Topics**：archisteamfarm, automation, c-sharp, cli, cli-app, crowdin, csharp, dotnet, hacktoberfest, linux, steam, steam-account, steam-api, steam-cards, steam-client, steam-games, steam-network, steambot, steamkit2, valve
-
-
 
 ---
 
@@ -2374,8 +2197,6 @@ C# 应用程序的主要目的是同时从多个帐户刷 Steam 卡。
 
 **Topics**：android, api, awesome, ios, web, windows
 
-
-
 ---
 
 ### 1986. facebook/flipper
@@ -2401,8 +2222,6 @@ A desktop debugging platform for mobile developers.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2430,8 +2249,6 @@ A desktop debugging platform for mobile developers.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1988. DrkSephy/es6-cheatsheet
@@ -2457,8 +2274,6 @@ ES2015 [ES6] 备忘单包含提示、技巧、最佳实践和代码片段
 
 
 **Topics**：cheatsheet, es6-javascript, javascript
-
-
 
 ---
 
@@ -2486,8 +2301,6 @@ Terminal UI library with rich, interactive widgets — written in Golang
 
 **Topics**：golang, terminal-based, user-interface
 
-
-
 ---
 
 ### 1990. larksuite/cli
@@ -2509,12 +2322,10 @@ Terminal UI library with rich, interactive widgets — written in Golang
 The official Lark/Feishu CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills.
 
 **中文简介**：
-Lark/飞书官方 CLI 工具，由 Larksuite 团队维护，专为人类和 AI 智能体打造。涵盖Messenger、Docs、Base、Sheets、Calendar、Mail、Tasks、Meetings等核心业务领域，拥有200多个命令和20多个AI代理技能。
+Lark/飞书官方 CLI 工具，由 Larksuite 团队维护，专为人类和 AI 智能体打造。涵盖Messenger、Docs、Base、Sheets、Calendar、Mail、Tasks、Meetings等核心业务领域，拥有200多个命令和20多个AIagent skill。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2542,8 +2353,6 @@ Style React fast with 100% parity on React Native, an optional UI kit, and optim
 
 **Topics**：atomic-css, css-in-js, optimizing-compiler, react, react-native, react-native-web, tailwind, typescript, ui, ui-components, vite, webpack
 
-
-
 ---
 
 ### 1992. YOURLS/YOURLS
@@ -2569,8 +2378,6 @@ Style React fast with 100% parity on React Native, an optional UI kit, and optim
 
 
 **Topics**：hacktoberfest, link-shortener, php, short-url, shorten-urls, shortener, url-shortener, urlshortener, yourls
-
-
 
 ---
 
@@ -2598,8 +2405,6 @@ A Compiler Writing Journey
 
 **Topics**：c, compiler, lexical-analysis, parsing
 
-
-
 ---
 
 ### 1994. geerlingguy/ansible-for-devops
@@ -2625,8 +2430,6 @@ Ansible for DevOps examples.
 
 
 **Topics**：amazon, ansible, aws, book, devops, docker, examples, jeff-geerling, kindle, kubernetes, leanpub, playbook, vagrant
-
-
 
 ---
 
@@ -2654,8 +2457,6 @@ one for all free music in china (chrome extension, also works for firefox)
 
 **Topics**：chrome-extension, music-player
 
-
-
 ---
 
 ### 1996. ComposioHQ/awesome-codex-skills
@@ -2682,8 +2483,6 @@ A curated list of practical Codex skills for automating workflows across the Cod
 
 **Topics**：awesome, awesome-lists, awesome-resources, codex, codex-cli, codex-skills, coding-agent-skills, coding-agents, gpt-5-1-codex, gpt-5-codex, llm, skills
 
-
-
 ---
 
 ### 1997. wangzhiwubigdata/God-Of-BigData
@@ -2707,9 +2506,6 @@ A curated list of practical Codex skills for automating workflows across the Cod
 
 
 **Topics**：azkaban, bigdata, flink, flume, hadoop, hbase, hdfs, hive, kafka, spark, zookeeper
-
-**中文Topics**：在那, 大数据, 大量, 水槽, 哈达普, 数据库, hdfs, 蜂巢, kafka, 火花, 动物园管理员
-
 
 ---
 
@@ -2737,8 +2533,6 @@ loralib 的代码，“LoRA：大型语言模型的低阶适应”的实现
 
 **Topics**：adaptation, deberta, deep-learning, gpt-2, gpt-3, language-model, lora, low-rank, pytorch, roberta
 
-
-
 ---
 
 ### 1999. openalpr/openalpr
@@ -2765,8 +2559,6 @@ Automatic License Plate Recognition library
 
 **Topics**：-
 
-
-
 ---
 
 ### 2000. bin456789/reinstall
@@ -2792,8 +2584,6 @@ Automatic License Plate Recognition library
 
 
 **Topics**：alpine, alpine-linux, boot, distro, linux, linux-distribution, liveos, netboot, netinst, netinstall, operating-systems, os, reinstall, shell-script, vps, windows
-
-
 
 ---
 

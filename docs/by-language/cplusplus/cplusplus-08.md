@@ -1,7 +1,7 @@
 # 💻 C++ 热门项目 - 第 8 页
 
 > 使用 C++ 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **721** 个项目
 （第 8/8 页）
@@ -33,8 +33,6 @@ DistroAV（以前称为 OBS-NDI）：OBS Studio 的 NDI 集成
 
 **Topics**：audio, av, avoip, ndi, ndi-tools, obs-ndi, obs-studio, obsndi, obsstudio, video
 
-
-
 ---
 
 ### 702. xxnuo/MTranServer
@@ -60,8 +58,6 @@ Offline translation model server with low resource consumption, fast speed, and 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Simplify your onnx model
 
 **Topics**：deep-learning, onnx, pytorch
 
-
-
 ---
 
 ### 704. CLIUtils/CLI11
@@ -116,8 +110,6 @@ CLI11 是 C++11 及更高版本的命令行解析器，它提供了丰富的功�
 
 
 **Topics**：cli, cli-parser, cpp11, no-dependencies
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Windows 版 3D Pinball 反编译 – Space Cadet
 
 **Topics**：-
 
-
-
 ---
 
 ### 706. OHF-Voice/piper1-gpl
@@ -172,8 +162,6 @@ Fast and local neural text-to-speech engine
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -201,8 +189,6 @@ projectM - 跨平台音乐可视化库。开源且与 Milkdrop 兼容。
 
 **Topics**：library, milkdrop, music, music-visualizer, visualizer
 
-
-
 ---
 
 ### 708. ic005k/OCAuxiliaryTools
@@ -228,8 +214,6 @@ OpenCore跨平台GUI管理工具（OCAT）
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -257,8 +241,6 @@ C++ 见解 - 用编译器的眼睛查看源代码
 
 **Topics**：ast, clang, cplusplus, cplusplus-11, cplusplus-14, cplusplus-17, cplusplus-20, cplusplus-23, cpp, cpp11, cpp14, cpp17, cpp20, cpp23, cpp26, llvm
 
-
-
 ---
 
 ### 710. apache/incubator-pagespeed-ngx
@@ -284,8 +266,6 @@ Nginx 自动 PageSpeed 优化模块
 
 
 **Topics**：pagespeed
-
-
 
 ---
 
@@ -313,8 +293,6 @@ C/C++ 性能分析器
 
 **Topics**：cpu-profiler, dynamic-instrumentation, etw, hooking, instrumentation, performance, profiler, sampling, visualizer
 
-
-
 ---
 
 ### 712. nuttyartist/notes
@@ -340,8 +318,6 @@ Fast and beautiful note-taking app written in C++. Write down your thoughts.
 
 
 **Topics**：c-plus-plus, cross-platform, gui, local-first, markdown, note-managment, note-taker, note-taking, note-taking-app, notes, personal-knowledge-base, productivity, qt, qt5, qt6
-
-
 
 ---
 
@@ -369,8 +345,6 @@ An OBS plugin for removing background in portrait images (video), making it easy
 
 **Topics**：background-segmentation, computer-vision, image-segmentation, libobs, mac-osx, obs, obs-plugin, obs-studio, obs-studio-plugin, obsproject, onnx, onnx-runtime, onnxruntime, onnxruntime-gpu, plugin, video-segmentation
 
-
-
 ---
 
 ### 714. PixlOne/logiops
@@ -396,8 +370,6 @@ An unofficial userspace driver for HID++ Logitech devices
 
 
 **Topics**：hid, linux, logitech, logitech-keyboards, logitech-mouse, mx-master, mx-master-mouse
-
-
 
 ---
 
@@ -425,8 +397,6 @@ Universal Unreal Engine VR Mod (4.8 - 5.4)
 
 **Topics**：cmkr, cpp, modding, pcvr, unreal, unreal-engine, virtual-reality, vr
 
-
-
 ---
 
 ### 716. PancakeTAS/lsfg-vk
@@ -452,8 +422,6 @@ Linux 上的无损缩放帧生成
 
 
 **Topics**：frame-generation, linux, losslessscaling, lsfg, steamdeck, vulkan
-
-
 
 ---
 
@@ -481,8 +449,6 @@ A full-featured utility for managing Windows Subsystem for Linux (WSL)
 
 **Topics**：bash, bash-on-windows, installer, utility, windows-subsystem-linux, wsl
 
-
-
 ---
 
 ### 718. vslavik/diff-pdf
@@ -508,8 +474,6 @@ A simple tool for visually comparing two PDF files
 
 
 **Topics**：pdf
-
-
 
 ---
 
@@ -537,8 +501,6 @@ Add custom effect to global system title bar, support win10 and win11.
 
 **Topics**：acrylic, aero, aeroglass, dwm, mica, win10, win11
 
-
-
 ---
 
 ### 720. boykopovar/AnyPS5
@@ -563,9 +525,6 @@ Tool for automatic PS5 executables porting to Linux and Windows
 
 **Topics**：anyps5, dynamic-library, game-porting, ps5, ps5-tools, spir-v, vulkan
 
-**中文Topics**：anyps5, dynamic-library, game-porting, ps5, ps5-tools, spir-v, vulkan
-
-
 ---
 
 ### 721. zortos293/Lichii
@@ -589,8 +548,6 @@ VERY experimental Nintendo Switch 2 emulator
 
 
 **Topics**：-
-
-
 
 ---
 

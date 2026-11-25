@@ -1,7 +1,7 @@
 # 数据库 - 第 1 页
 
 > 数据库 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **482** 个项目
 （第 1/5 页）
@@ -33,9 +33,6 @@ Postgres 开发平台。Supabase 为你提供专用的 Postgres 数据库，用�
 
 **Topics**：ai, alternative, auth, database, deno, embeddings, example, firebase, nextjs, oauth2, pgvector, postgis, postgres, postgresql, postgrest, realtime, supabase, vectors, websockets
 
-**中文Topics**：ai, alternative, 认证, database, deno, embeddings, 示例, firebase, nextjs, oauth2, pgvector, postgis, postgres, postgresql, postgrest, 实时, supabase, 向量, websockets
-
-
 ---
 
 ### 2. elastic/elasticsearch
@@ -61,9 +58,6 @@ Free and Open Source, Distributed, RESTful Search Engine
 
 
 **Topics**：elasticsearch, java, search-engine
-
-**中文Topics**：elasticsearch, java, search-engine
-
 
 ---
 
@@ -91,9 +85,6 @@ Linux、Jenkins、AWS、SRE、Prometheus、Docker、Python、Ansible、Git、Kub
 
 **Topics**：ansible, aws, azure, coding, containers, devops, docker, git, interview, interview-questions, kubernetes, linux, openstack, production-engineer, prometheus, python, sql, sre, terraform
 
-**中文Topics**：ansible, aws, azure, coding, containers, devops, docker, git, 面试, interview-questions, kubernetes, linux, openstack, production-engineer, prometheus, python, sql, sre, terraform
-
-
 ---
 
 ### 4. redis/redis
@@ -120,9 +111,6 @@ For developers, who are building real-time data-driven applications, Redis is th
 
 **Topics**：cache, caching, database, distributed-systems, in-memory, in-memory-database, json, key-value, key-value-store, message-broker, message-queue, no-sql, nosql, open-source, real-time, realtime, redis, time-series, vector-databases, vector-search
 
-**中文Topics**：cache, caching, 数据库, 分布式系统, in-memory, 内存数据库, json, key-value, key-value-store, 消息代理, 消息队列, no-sql, nosql, 开源, 实时, realtime, redis, 时序数据库, vector-databases, vector-search
-
-
 ---
 
 ### 5. fighting41love/funNLP
@@ -146,8 +134,6 @@ For developers, who are building real-time data-driven applications, Redis is th
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -175,9 +161,6 @@ The open and composable observability and data visualization platform. Visualize
 
 **Topics**：alerting, analytics, business-intelligence, dashboard, data-visualization, elasticsearch, go, grafana, hacktoberfest, influxdb, metrics, monitoring, mysql, postgres, prometheus
 
-**中文Topics**：告警, 分析, 商业智能, 仪表盘, 数据可视化, elasticsearch, go, grafana, hacktoberfest, influxdb, 指标, 监控, mysql, postgres, prometheus
-
-
 ---
 
 ### 7. prometheus/prometheus
@@ -203,9 +186,6 @@ Prometheus 监控系统和时序数据库。
 
 
 **Topics**：alerting, graphing, hacktoberfest, metrics, monitoring, prometheus, time-series
-
-**中文Topics**：告警, graphing, hacktoberfest, 指标, 监控, prometheus, 时序
-
 
 ---
 
@@ -233,9 +213,6 @@ AI 编程助手技能（Claude Code、Codex、OpenCode、Cursor、Gemini CLI 等
 
 **Topics**：antigravity, claude-code, codex, gemini, graphrag, knowledge-graph, leiden, openclaw, rag, skills, tree-sitter
 
-**中文Topics**：antigravity, claude-code, codex, gemini, graphrag, 知识图谱, leiden, openclaw, rag, 技能, tree-sitter
-
-
 ---
 
 ### 9. chinese-poetry/chinese-poetry
@@ -261,9 +238,6 @@ The most comprehensive database of Chinese poetry 🧶最全中华古诗词数�
 
 
 **Topics**：chinese, chinese-poetry, ci, json, poetry, tangshi
-
-**中文Topics**：中文, 中华诗词, 词, json, 诗词, 唐诗
-
 
 ---
 
@@ -291,9 +265,6 @@ Appwrite®——为你的 Web、移动和 AI 应用提供完整的云基础设�
 
 **Topics**：android, appwrite, backend, backend-as-a-service, docker, firebase, flutter, hosting, ios, javascript, nextjs, react, react-native, reactnative, self-hosted, selfhosted, serverless, supabase, swift, web
 
-**中文Topics**：android, appwrite, 后端, backend-as-a-service, docker, firebase, flutter, 托管, ios, javascript, nextjs, react, react-native, reactnative, 自托管, selfhosted, 无服务器, supabase, swift, web
-
-
 ---
 
 ### 11. coollabsio/coolify
@@ -319,9 +290,6 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 
 
 **Topics**：coolify, databases, deployment, docker, docker-compose, inertiajs, laravel, mariadb, mysql, nextjs, nodejs, php, postgres, redis, self-hosted, self-hosting, server, static-site, svelte, svelte5
-
-**中文Topics**：coolify, 数据库, 部署, docker, docker-compose, inertiajs, laravel, mariadb, mysql, nextjs, nodejs, php, postgres, redis, 自托管, 自托管, 服务器, 静态站点, svelte, svelte5
-
 
 ---
 
@@ -349,9 +317,6 @@ Ready-to-run cloud templates for RAG, AI pipelines, and enterprise search with l
 
 **Topics**：chatbot, hugging-face, llm, llm-local, llm-prompting, llm-security, llmops, machine-learning, open-ai, pathway, rag, real-time, retrieval-augmented-generation, vector-database, vector-index
 
-**中文Topics**：聊天机器人, hugging-face, llm, llm-local, llm提示, llm安全, llmops, 机器学习, open-ai, pathway, rag, 实时, 检索增强生成, 向量数据库, 向量索引
-
-
 ---
 
 ### 13. ClickHouse/ClickHouse
@@ -377,9 +342,6 @@ ClickHouse®是实时分析数据库管理系统。
 
 
 **Topics**：ai, analytics, big-data, clickhouse, cloud-native, cpp, database, dbms, distributed, embedded, hacktoberfest, lakehouse, mpp, olap, rust, self-hosted, sql
-
-**中文Topics**：ai, 分析, 大数据, clickhouse, 云原生, cpp, 数据库, dbms, 分布式, 嵌入式, hacktoberfest, 湖仓, mpp, olap, rust, 自托管, sql
-
 
 ---
 
@@ -407,9 +369,6 @@ Free universal database tool and SQL client
 
 **Topics**：ai, database, databricks, db2, dbeaver, erd, gui, java, jdbc, mysql, nosql, oracle, postgresql, redshift, snowflake, sql, sqlite, sqlserver
 
-**中文Topics**：ai, 数据库, databricks, db2, dbeaver, erd, gui, java, jdbc, mysql, nosql, oracle, postgresql, redshift, snowflake, sql, sqlite, sqlserver
-
-
 ---
 
 ### 15. fastapi/full-stack-fastapi-template
@@ -435,9 +394,6 @@ Full stack, modern web application template. Using FastAPI, React, SQLModel, Pos
 
 
 **Topics**：backend, chakra-ui, docker, fastapi, frontend, json, json-schema, jwt, letsencrypt, openapi, postgresql, python, react, sqlmodel, swagger, tanstack-query, tanstack-router, traefik, typescript
-
-**中文Topics**：后端, chakra-ui, docker, fastapi, 前端, json, json-schema, jwt, letsencrypt, openapi, postgresql, python, react, sqlmodel, swagger, tanstack-query, tanstack-router, traefik, typescript
-
 
 ---
 
@@ -465,9 +421,6 @@ Milvus 是一款高性能、云原生的向量数据库，专为可扩展的向�
 
 **Topics**：anns, cloud-native, diskann, distributed, embedding-database, embedding-similarity, embedding-store, faiss, golang, hnsw, image-search, llm, nearest-neighbor-search, rag, vector-database, vector-search, vector-similarity, vector-store
 
-**中文Topics**：anns, 云原生, diskann, 分布式, 嵌入数据库, 嵌入相似度, 嵌入存储, faiss, golang, hnsw, 图像搜索, llm, 最近邻搜索, rag, 向量数据库, 向量搜索, 向量相似度, 向量存储
-
-
 ---
 
 ### 17. prisma/prisma
@@ -493,9 +446,6 @@ Next-generation ORM for Node.js & TypeScript | PostgreSQL, MySQL, MariaDB, SQL S
 
 
 **Topics**：cockroachdb, database, javascript, mariadb, mongo, mongodb, mongodb-orm, mssql, mysql, nodejs, orm, postgres, postgresql, prisma, prisma-client, query-builder, sql-server, sqlite, sqlserver, typescript
-
-**中文Topics**：cockroachdb, 数据库, javascript, mariadb, mongo, mongodb, mongodb-orm, mssql, mysql, nodejs, orm, postgres, postgresql, prisma, prisma-client, 查询构建器, sql-server, sqlite, sqlserver, typescript
-
 
 ---
 
@@ -523,9 +473,6 @@ Platform to build admin panels, internal tools, and dashboards. Integrates with 
 
 **Topics**：admin-dashboard, admin-panels, app-builder, automation, crud, custom-internal, developer-tools, gui, gui-application, hacktoberfest, internal-tools, java, javascript, low-code, low-code-framework, react, self-hosted, typescript, webdevelopment, workflows
 
-**中文Topics**：管理后台, 管理面板, 应用构建器, 自动化, crud, custom-internal, 开发者工具, gui, gui应用, hacktoberfest, 内部工具, java, javascript, 低代码, 低代码框架, react, 自托管, typescript, web开发, 工作流
-
-
 ---
 
 ### 19. Ebazhanov/linkedin-skill-assessments-quizzes
@@ -551,8 +498,6 @@ LinkedIn 技能评估答案 2024 的完整参考（aws-lambda、rest-api、javas
 
 
 **Topics**：answers, assessment, english, exam, france, german, golang, hacktoberfest, hacktoberfest2020, hacktoberfest2021, hacktoberfest2022, hacktoberfest2023, hacktoberfest2024, hacktoberfest2025, linkedin, linkedin-questions, quiz, quiz-questions, skills
-
-
 
 ---
 
@@ -580,9 +525,6 @@ Automatic SQL injection and database takeover tool
 
 **Topics**：database, detection, exploitation, pentesting, python, sql-injection, sqlmap, takeover, vulnerability-scanner
 
-**中文Topics**：database, 检测, 漏洞利用, pentesting, python, sql-injection, sqlmap, takeover, vulnerability-scanner
-
-
 ---
 
 ### 21. typeorm/typeorm
@@ -608,9 +550,6 @@ TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB,
 
 
 **Topics**：active-record, cockroachdb, data-mapper, database, hacktoberfest, javascript, mariadb, mysql, orm, postgresql, sqlite, sqlserver, typeorm, typescript
-
-**中文Topics**：active-record, cockroachdb, data-mapper, database, hacktoberfest, javascript, mariadb, mysql, orm, postgresql, sqlite, sqlserver, typeorm, typescript
-
 
 ---
 
@@ -638,9 +577,6 @@ LLM API 管理 & 分发系统，支持 OpenAI、Azure、Anthropic Claude、Googl
 
 **Topics**：api, api-gateway, azure-openai-api, chatgpt, claude, ernie-bot, gemini, gpt, openai, openai-api, proxy
 
-**中文Topics**：api, api网关, azure-openai-api, 聊天室, claude, 厄尼·博特, gemini, gpt, openai, 开火, 代理人
-
-
 ---
 
 ### 23. duckdb/duckdb
@@ -666,9 +602,6 @@ DuckDB是一款分析型进程内SQL数据库管理系统
 
 
 **Topics**：analytics, database, embedded-database, olap, sql
-
-**中文Topics**：分析, 数据库, 嵌入式数据库, olap, sql
-
 
 ---
 
@@ -696,9 +629,6 @@ Free, simple, and intuitive online database diagram editor and SQL generator.
 
 **Topics**：database-schema, diagram-editor, editor, erd, erdiagram, indexeddb, javascript, mariadb, oracle-database, oracle-db, postgresql, react, sql, sql-server, sqlite, svg, tailwindcss
 
-**中文Topics**：database-schema, diagram-editor, editor, erd, erdiagram, indexeddb, javascript, mariadb, oracle-database, oracle-db, postgresql, react, sql, sql-server, sqlite, svg, tailwindcss
-
-
 ---
 
 ### 25. alibaba/canal
@@ -724,8 +654,6 @@ Free, simple, and intuitive online database diagram editor and SQL generator.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -753,8 +681,6 @@ JumpServer 是一个开源特权访问管理 (PAM) 平台，可通过 Web 浏览
 
 **Topics**：bastion-host, cyberark, django, jumpserver, pam, python, ssh-server, teleport, terminal
 
-
-
 ---
 
 ### 27. cockroachdb/cockroach
@@ -780,9 +706,6 @@ CockroachDB — 云原生分布式 SQL 数据库，专为高可用性、轻松�
 
 
 **Topics**：cockroachdb, database, distributed-database, go, hacktoberfest, sql
-
-**中文Topics**：cockroachdb, 数据库, 分布式数据库, go, hacktoberfest, sql
-
 
 ---
 
@@ -810,9 +733,6 @@ CockroachDB — 云原生分布式 SQL 数据库，专为高可用性、轻松�
 
 **Topics**：redis, redis-client, redis-cluster, redis-desktop-manager, redis-gui
 
-**中文Topics**：redis, redis-client, redis-cluster, redis-desktop-manager, redis-gui
-
-
 ---
 
 ### 29. mybatis/mybatis-3
@@ -838,8 +758,6 @@ Java 的 MyBatis SQL 映射器框架
 
 
 **Topics**：java, mybatis, sql
-
-
 
 ---
 
@@ -867,8 +785,6 @@ Feature-rich ORM for modern Node.js and TypeScript, it supports PostgreSQL (with
 
 **Topics**：db2-ibm-i, feature-rich, javascript, mariadb, microsoft-sql-server, mssql, mssql-server, mysql, nodejs, oracle-db, orm, postgresql, sequelize, snowflakedb, sql, sqlite, transactions, typescript
 
-
-
 ---
 
 ### 31. mongodb/mongo
@@ -894,8 +810,6 @@ MongoDB 数据库
 
 
 **Topics**：c-plus-plus, database, mongodb, nosql
-
-
 
 ---
 
@@ -923,9 +837,6 @@ Blazing fast, instant realtime GraphQL APIs on all your data with fine grained a
 
 **Topics**：access-control, api, automatic-api, bigquery, graphql, graphql-api, graphql-server, haskell, hasura, mongodb, postgres, rest-api, sql-server, subgraph, supergraph
 
-**中文Topics**：access-control, api, automatic-api, bigquery, graphql, graphql-api, graphql-server, haskell, hasura, mongodb, postgres, rest-api, sql-server, subgraph, supergraph
-
-
 ---
 
 ### 33. searxng/searxng
@@ -951,9 +862,6 @@ SearXNG 是一个免费的互联网元搜索引擎，聚合来自各种搜索服
 
 
 **Topics**：bing, brave, degoogle, duckduckgo, google, metasearch, privacy, python, qwant, search, search-engine, searx, searxng, startpage, yahoo
-
-**中文Topics**：bing, brave, degoogle, duckduckgo, google, 元搜索, 隐私, python, qwant, 搜索, search-engine, searx, searxng, startpage, yahoo
-
 
 ---
 
@@ -981,9 +889,6 @@ Qdrant - 面向下一代 AI 的高性能、大规模向量数据库和向量搜�
 
 **Topics**：ai-search, ai-search-engine, embeddings-similarity, hnsw, hybrid-search, image-search, knn-algorithm, machine-learning, mlops, nearest-neighbor-search, neural-network, neural-search, recommender-system, search, search-engine, search-engines, similarity-search, vector-database, vector-search, vector-search-engine
 
-**中文Topics**：ai-search, ai-search-engine, embeddings-similarity, hnsw, 混合搜索, 图像搜索, knn-algorithm, 机器学习, mlops, nearest-neighbor-search, 神经网络, neural-search, 推荐系统, 搜索, search-engine, search-engines, 相似性搜索, 向量数据库, 向量搜索, vector-search-engine
-
-
 ---
 
 ### 35. surrealdb/surrealdb
@@ -1009,9 +914,6 @@ A scalable, distributed, collaborative, document-graph database, for the realtim
 
 
 **Topics**：backend-as-a-service, cloud-database, database, database-as-a-service, developer-tools, devtools, distributed, distributed-database, document-database, graph-database, iot-database, nosql, realtime-database, serverless, sql, surreal, surrealdb, web
-
-**中文Topics**：backend-as-a-service, 云数据库, 数据库, database-as-a-service, 开发者工具, devtools, 分布式, 分布式数据库, 文档数据库, 图数据库, iot数据库, nosql, 实时数据库, serverless, sql, surreal, surrealdb, web
-
 
 ---
 
@@ -1039,8 +941,6 @@ Asynchronous image downloader with cache support as a UIImageView category
 
 **Topics**：cache, carthage, cocoapods, gif, heif, image, ios, jpeg, macos, objective-c, png, sdwebimage, swift, visionos, watchos, webp
 
-
-
 ---
 
 ### 37. Automattic/mongoose
@@ -1066,8 +966,6 @@ MongoDB 对象建模设计用于异步环境。
 
 
 **Topics**：mongo, mongodb, nodejs, odm, orm
-
-
 
 ---
 
@@ -1095,8 +993,6 @@ Redis 和 Memcached 的现代替代品
 
 **Topics**：cache, cpp, database, fibers, in-memory, in-memory-database, key-value, keydb, memcached, message-broker, multi-threading, nosql, redis, valkey, vector-search
 
-
-
 ---
 
 ### 39. elunez/eladmin
@@ -1120,9 +1016,6 @@ eladmin jpa 版本：项目基于 Spring Boot 2.7.18、 Jpa、 Spring Security�
 
 
 **Topics**：admin, eladmin, element-ui, jpa, jwt, redis, spring-boot, spring-security, swagger2, vue
-
-**中文Topics**：行政, 埃尔阿敏, 元素UI, 杰帕, jwt, redis, 弹簧靴, 弹簧安全, 招摇2, vue
-
 
 ---
 
@@ -1150,8 +1043,6 @@ Redisson：Valkey & Redis Java 客户端和实时数据平台。同步/异步/Rx
 
 **Topics**：cache, distributed, distributed-locks, executor, hibernate, java, json, lock, map, micronaut, quarkus, queue, redis, redis-client, scheduler, session, spring, tomcat, valkey, valkey-client
 
-
-
 ---
 
 ### 41. taosdata/TDengine
@@ -1177,8 +1068,6 @@ High-performance, scalable time-series database designed for Industrial IoT (IIo
 
 
 **Topics**：bigdata, cloud-native, cluster, connected-vehicles, database, distributed, financial-analysis, industrial-iot, iot, metrics, monitoring, scalability, sql, tdengine, time-series, time-series-database, tsdb
-
-
 
 ---
 
@@ -1206,8 +1095,6 @@ Empowering Data Intelligence with Distributed SQL for Sharding, Scalability, and
 
 **Topics**：bigdata, data-encryption, data-pipeline, database, database-cluster, database-gateway, database-middleware, distributed-database, distributed-sql-database, distributed-transaction, encrypt, mysql, postgresql, read-write-splitting, shard, sql
 
-
-
 ---
 
 ### 43. rethinkdb/rethinkdb
@@ -1233,9 +1120,6 @@ The open-source database for the realtime web.
 
 
 **Topics**：-
-
-**中文Topics**：[]
-
 
 ---
 
@@ -1263,8 +1147,6 @@ AI驱动的数据库工具和SQL客户端，最热门的GUI客户端，支持MyS
 
 **Topics**：ai, bi, chatgpt, clickhouse, clickhouse-client, database, datagrip, db2, dbeaver, gpt, hive, mysql, navicat, oracle, postgresql, redis, redis-client, sqlserver, text2sql
 
-
-
 ---
 
 ### 45. PostgREST/postgrest
@@ -1291,8 +1173,6 @@ REST API for any Postgres database
 
 **Topics**：api, automatic-api, database, haskell, http, pg, pgsql, postgres, postgresql, postgrest, rest, server, sql
 
-
-
 ---
 
 ### 46. doocs/source-code-hunter
@@ -1316,9 +1196,6 @@ REST API for any Postgres database
 
 
 **Topics**：dubbo, mybatis, netty, redis, sourcecode-analysis, spring
-
-**中文Topics**：达博, 我的鞋, 网蒂, redis, 源代码分析, 春天
-
 
 ---
 
@@ -1346,8 +1223,6 @@ Mirror of the official PostgreSQL GIT repository. Note that this is just a *mirr
 
 **Topics**：-
 
-
-
 ---
 
 ### 48. airbytehq/airbyte
@@ -1373,8 +1248,6 @@ ELT 管道和 AI 代理的开源数据移动 - 从 API、数据库和文件到�
 
 
 **Topics**：bigquery, change-data-capture, data, data-analysis, data-collection, data-engineering, data-integration, data-pipeline, elt, etl, java, mssql, mysql, pipeline, postgresql, python, redshift, s3, self-hosted, snowflake
-
-
 
 ---
 
@@ -1402,8 +1275,6 @@ OpenViking是一个专门为AI Agent（例如openclaw）设计的开源上下文
 
 **Topics**：agent, agentic-rag, ai-agents, clawbot, context-database, context-engineering, filesystem, llm, memory, openclaw, opencode, rag, skill
 
-
-
 ---
 
 ### 50. valkey-io/valkey
@@ -1430,8 +1301,6 @@ A flexible distributed key-value database that is optimized for caching and othe
 
 **Topics**：cache, database, key-value, key-value-store, nosql, redis, valkey, valkey-client
 
-
-
 ---
 
 ### 51. redis/RedisDesktopManager
@@ -1455,8 +1324,6 @@ A flexible distributed key-value database that is optimized for caching and othe
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1484,8 +1351,6 @@ A flexible distributed key-value database that is optimized for caching and othe
 
 **Topics**：indexeddb, javascript, localforage, localstorage, offline, storage, websql
 
-
-
 ---
 
 ### 53. sqlitebrowser/sqlitebrowser
@@ -1511,8 +1376,6 @@ DB Browser for SQLite (DB4S) 项目的官方主页。以前称为“SQLite 数�
 
 
 **Topics**：c-plus-plus, cross-platform, database, database-browser, database-gui, sqlite, sqlitebrowser
-
-
 
 ---
 
@@ -1540,8 +1403,6 @@ Algolia + Pinecone 的开源替代方案以及 ElasticSearch 的更易于使用�
 
 **Topics**：algolia, datastore, elasticsearch, enterprise-search, faceting, full-text-search, fuzzy-search, geosearch, in-memory, instantsearch, merchandising, pinecone, search, search-engine, semantic-search, similarity-search, site-search, synonyms, typo-tolerance, vector-search
 
-
-
 ---
 
 ### 55. CarGuo/GSYVideoPlayer
@@ -1568,8 +1429,6 @@ Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku
 
 **Topics**：16k, android, exoplayer, ffmpeg, gsy, ijkplayer, player, ssl, video, videocache
 
-
-
 ---
 
 ### 56. wistbean/learn_python3_spider
@@ -1593,9 +1452,6 @@ python爬虫教程系列、从0到1学习python爬虫，包括浏览器抓包，
 
 
 **Topics**：python-script, python-spider, python3
-
-**中文Topics**：python脚本, 蟒蛇蜘蛛, 蟒蛇3
-
 
 ---
 
@@ -1623,8 +1479,6 @@ python爬虫教程系列、从0到1学习python爬虫，包括浏览器抓包，
 
 **Topics**：agent, ai, data-visualization, database, llm, rag, sql, text-to-sql
 
-
-
 ---
 
 ### 58. osquery/osquery
@@ -1650,8 +1504,6 @@ SQL 支持的操作系统检测、监控和分析。
 
 
 **Topics**：hacktoberfest, intrusion-detection, monitoring, security, sql
-
-
 
 ---
 
@@ -1679,8 +1531,6 @@ Chat with your database or your datalake (SQL, CSV, parquet). PandasAI makes dat
 
 **Topics**：ai, csv, data, data-analysis, data-science, data-visualization, database, datalake, gpt-4, llm, pandas, sql, text-to-sql
 
-
-
 ---
 
 ### 60. redis/go-redis
@@ -1706,8 +1556,6 @@ Redis Go 客户端
 
 
 **Topics**：go, golang, redis, redis-client, redis-cluster
-
-
 
 ---
 
@@ -1735,8 +1583,6 @@ Modern and easy to use SQL client for MySQL, Postgres, SQLite, SQL Server, and m
 
 **Topics**：bigquery, cassandra, cockroachdb, database, electron, firebird, linux-app, mac-app, mariadb, mssql, mysql, postgresql, sql, sql-server, sqlite, windows-app
 
-
-
 ---
 
 ### 62. pubkey/rxdb
@@ -1763,8 +1609,6 @@ A fast, local first, reactive Database for JavaScript Applications https://rxdb.
 
 **Topics**：angular, browser-database, couchdb, crdt, database, firebase, graphql, indexeddb, ionic, local-first, localstorage, nodejs, nosql, postgres, pouchdb, react-native, realtime, realtime-database, rxdb, sqlite
 
-
-
 ---
 
 ### 63. macrozheng/mall-learning
@@ -1788,9 +1632,6 @@ mall学习教程，架构、业务、技术要点全方位解析。mall项目（
 
 
 **Topics**：docker, elasticsearch, mongodb, mybatis, mysql, rabbitmq, redis, springboot, springcloud
-
-**中文Topics**：docker, elasticsearch, mongodb, 我的鞋, mysql, rabbitmq, redis, 弹簧靴, 春云
-
 
 ---
 
@@ -1818,8 +1659,6 @@ A time-series database for high-performance real-time analytics packaged as a Po
 
 **Topics**：analytics, database, financial-analysis, hacktoberfest, iot, postgres, postgresql, sql, tigerdata, time-series, time-series-database, timescaledb, tsdb
 
-
-
 ---
 
 ### 65. prestodb/presto
@@ -1845,8 +1684,6 @@ The official home of the Presto distributed SQL query engine for big data
 
 
 **Topics**：big-data, data, hadoop, hive, java, lakehouse, presto, query, sql
-
-
 
 ---
 
@@ -1874,8 +1711,6 @@ Database diagrams editor that allows you to visualize and design your DB with a 
 
 **Topics**：database, db, db-migration, editor, erd, mariadb, mssql, mysql, postgresql, react, react-flow, schema-migrations, sql, sqlite, typescript, visualization, xyflow
 
-
-
 ---
 
 ### 67. vitessio/vitess
@@ -1901,8 +1736,6 @@ Vitess是一个用于MySQL水平扩展的数据库集群系统。
 
 
 **Topics**：cncf, database-cluster, kubernetes, mysql, shard, vitess
-
-
 
 ---
 
@@ -1930,8 +1763,6 @@ Sends your logs to files, sockets, inboxes, databases and various web services
 
 **Topics**：hacktoberfest, logger, logging, php, psr-3
 
-
-
 ---
 
 ### 69. typicode/lowdb
@@ -1957,8 +1788,6 @@ Simple and fast JSON database
 
 
 **Topics**：database, electron, embeddable, embedded-database, javascript, json, localstorage, lodash, nodejs, storage
-
-
 
 ---
 
@@ -1986,8 +1815,6 @@ high-performance graph database for real-time use cases
 
 **Topics**：database, distributed, go, knowledge-graph
 
-
-
 ---
 
 ### 71. gofr-dev/gofr
@@ -2013,8 +1840,6 @@ An opinionated GoLang framework for accelerated microservice development. Built 
 
 
 **Topics**：framework, go, go-framework, golang, golang-framework, grpc, grpc-go, grpc-golang, hacktoberfest, http-server, logging, metrics, microservice, microservice-framework, opentelemetry, performance, rest-api, server, tracing, web-framework
-
-
 
 ---
 
@@ -2042,8 +1867,6 @@ Neon：无服务器 Postgres。我们将存储和计算分开，以提供自动�
 
 **Topics**：database, postgres, postgresql, rust, serverless
 
-
-
 ---
 
 ### 73. knex/knex
@@ -2069,8 +1892,6 @@ A query builder for PostgreSQL, MySQL, CockroachDB, SQL Server, SQLite3 and Orac
 
 
 **Topics**：javascript, knex, mysql, postgresql, sql, sqlite3
-
-
 
 ---
 
@@ -2098,8 +1919,6 @@ Azure 数据 SQL 示例 - 官方 Microsoft GitHub 存储库，包含 SQL Server�
 
 **Topics**：-
 
-
-
 ---
 
 ### 75. marimo-team/marimo
@@ -2126,8 +1945,6 @@ Python 的反应式笔记本 — 运行可重复的实验，使用 SQL 查询，
 
 **Topics**：artificial-intelligence, dag, data-science, data-visualization, dataflow, developer-tools, machine-learning, notebooks, pipeline, python, reactive, sql, web-app
 
-
-
 ---
 
 ### 76. Dujltqzv/Some-Many-Books
@@ -2151,8 +1968,6 @@ Python 的反应式笔记本 — 运行可重复的实验，使用 SQL 查询，
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2180,8 +1995,6 @@ Python 的反应式笔记本 — 运行可重复的实验，使用 SQL 查询，
 
 **Topics**：backend, database, graph, index, infrastructure, rust, search, search-engine, search-server, server
 
-
-
 ---
 
 ### 78. mysqljs/mysql
@@ -2207,8 +2020,6 @@ A pure node.js JavaScript Client implementing the MySQL protocol.
 
 
 **Topics**：javascript, mysql, nodejs
-
-
 
 ---
 
@@ -2236,8 +2047,6 @@ A pure node.js JavaScript Client implementing the MySQL protocol.
 
 **Topics**：analyzer, easysearch, elasticsearch, ik-analysis, java, opensearch
 
-
-
 ---
 
 ### 80. bitwarden/server
@@ -2263,8 +2072,6 @@ Bitwarden 基础设施/后端（API、数据库、Docker 等）。
 
 
 **Topics**：api, aspnet, aspnetcore, bitwarden, csharp, docker, dotnet, dotnet-core, signalr, sql, sql-server
-
-
 
 ---
 
@@ -2292,8 +2099,6 @@ Machine Learning、Deep Learning、PostgreSQL、Distributed System、Node.Js、G
 
 **Topics**：awesome, deep-learning, distributed-computing, distributed-database, distributed-systems, go, machine-learning, postgresql
 
-
-
 ---
 
 ### 82. labring/sealos
@@ -2319,8 +2124,6 @@ Sealos 是一个基于 Kubernetes 构建的人工智能原生云操作系统，�
 
 
 **Topics**：cloudos, container, docker, golang, install, ipvs, kubeadm, kubernetes, kubernetes-ha
-
-
 
 ---
 
@@ -2348,8 +2151,6 @@ Database migrations. CLI and Golang library.
 
 **Topics**：aws-s3, cassandra, database, databases, go, golang, google-cloud-spanner, google-cloud-storage, hacktoberfest, mariadb, migration, migrations, mongodb, mysql, neo4j, postgres, spanner, sql, sqlite
 
-
-
 ---
 
 ### 84. apache/doris
@@ -2375,8 +2176,6 @@ Apache Doris 是一个易于使用、高性能和统一的分析数据库。
 
 
 **Topics**：agent, ai, bigquery, database, dbt, delta-lake, hudi, iceberg, lakehouse, observability, olap, paimon, query-engine, real-time, redshift, snowflake, spark, sql
-
-
 
 ---
 
@@ -2404,8 +2203,6 @@ Turso 是一个进程内 SQL 数据库，与 SQLite 兼容。
 
 **Topics**：database, embedded-database, sql, sqlite3, webassembly
 
-
-
 ---
 
 ### 86. geektutu/7days-golang
@@ -2432,9 +2229,6 @@ Turso 是一个进程内 SQL 数据库，与 SQLite 兼容。
 
 **Topics**：golang, learning, scratch, starter-project
 
-**中文Topics**：golang, 学习, 初学者项目, 入门项目
-
-
 ---
 
 ### 87. macrozheng/mall-swarm
@@ -2458,9 +2252,6 @@ mall-swarm是一套微服务商城系统，采用了 Spring Cloud Alibaba、Spri
 
 
 **Topics**：docker, elasticsearch, java, k8s, kubernetes, mongodb, mybatis, mysql, rabbitmq, redis, spring-boot, spring-cloud, springboot, springcloud
-
-**中文Topics**：docker, elasticsearch, java, k8s, kubernetes, mongodb, 我的鞋, mysql, rabbitmq, redis, 弹簧靴, 春云, 弹簧靴, springcloud
-
 
 ---
 
@@ -2488,8 +2279,6 @@ DeepSeek-适用于您终端的原生 AI 编码代理。围绕前缀缓存稳定�
 
 **Topics**：agent, agent-framework, ai-agent, ai-coding, cli, coding-agent, deepseek, developer-tools, ink, llm, prompt-caching, r1, terminal, tool-use, tui, typescript
 
-
-
 ---
 
 ### 89. openobserve/openobserve
@@ -2516,8 +2305,6 @@ Open source observability platform for logs, metrics, traces, frontend monitorin
 
 **Topics**：analytics, apm, datadog, elasticsearch, grafana, jaeger, kibana, log-analytics, log-management, log-search, logs, metrics, monitoring, observability, openobserve, opentelemetry, prometheus, rust-lang, splunk, traces
 
-
-
 ---
 
 ### 90. zhisheng17/flink-learning
@@ -2541,9 +2328,6 @@ flink learning blog. http://www.54tianzhisheng.cn/  含 Flink 入门、概念、
 
 
 **Topics**：clickhouse, elasticsearch, flink, hbase, influxdb, kafka, loki, mysql, opentsdb, rabbitmq, redis, rocketmq, spark, stream-processing, streaming
-
-**中文Topics**：点击屋, elasticsearch, 大量, 数据库, 流入数据库, kafka, loki, mysql, 开放式数据库, rabbitmq, redis, 火箭MQ, 火花, 流处理, 流媒体
-
 
 ---
 
@@ -2571,8 +2355,6 @@ Redis Node.js 客户端
 
 **Topics**：node-redis, nodejs, redis, redis-client, redis-cluster
 
-
-
 ---
 
 ### 92. tikv/tikv
@@ -2598,8 +2380,6 @@ Distributed transactional key-value database, originally created to complement T
 
 
 **Topics**：cncf, consensus, distributed-transactions, hacktoberfest, key-value, raft, rocksdb, rust, tidb, tikv
-
-
 
 ---
 
@@ -2627,8 +2407,6 @@ Distributed transactional key-value database, originally created to complement T
 
 **Topics**：calibre, ebook, ebook-manager, epub, mobi
 
-
-
 ---
 
 ### 94. realm/realm-swift
@@ -2654,8 +2432,6 @@ Realm 是一个移动数据库：Core Data 和 SQLite 的替代品
 
 
 **Topics**：database, ios, mobile, mobile-database, objective-c, realtime, swift, sync, threadsafe
-
-
 
 ---
 
@@ -2683,8 +2459,6 @@ Realm 是一个移动数据库：Core Data 和 SQLite 的替代品
 
 **Topics**：couchdb, database, hacktoberfest, javascript, pouchdb
 
-
-
 ---
 
 ### 96. VictoriaMetrics/VictoriaMetrics
@@ -2710,8 +2484,6 @@ VictoriaMetrics：快速、经济高效的监控解决方案和时间序列数�
 
 
 **Topics**：database, grafana, graphite, influxdb, kubernetes, monitoring, observability, opentelemetry, opentsdb, prometheus, promql, thanos, tsdb
-
-
 
 ---
 
@@ -2739,8 +2511,6 @@ VictoriaMetrics：快速、经济高效的监控解决方案和时间序列数�
 
 **Topics**：filebeat, heartbeat, metricbeat, packetbeat, winlogbeat
 
-
-
 ---
 
 ### 98. dotnet/efcore
@@ -2766,8 +2536,6 @@ EF Core 是适用于 .NET 的现代对象数据库映射器。它支持 LINQ 查
 
 
 **Topics**：aspnet-product, c-sharp, database, dotnet-core, dotnet-framework, dotnet-standard, entity-framework, hacktoberfest, orm
-
-
 
 ---
 
@@ -2795,8 +2563,6 @@ EF Core 是适用于 .NET 的现代对象数据库映射器。它支持 LINQ 查
 
 **Topics**：async, await, mariadb, mysql, postgres, postgresql, rust, sql, sqlite
 
-
-
 ---
 
 ### 100. sqlc-dev/sqlc
@@ -2822,8 +2588,6 @@ Generate type-safe code from SQL
 
 
 **Topics**：code-generator, go, kotlin, mysql, orm, postgresql, python, sql, sqlite
-
-
 
 ---
 

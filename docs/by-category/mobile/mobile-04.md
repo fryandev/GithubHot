@@ -1,7 +1,7 @@
 # 移动端 - 第 4 页
 
 > 移动端 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1119** 个项目
 （第 4/12 页）
@@ -33,8 +33,6 @@ React Native 的最佳 Swiper 组件。
 
 **Topics**：react, react-native, swipe
 
-
-
 ---
 
 ### 302. meliorence/react-native-snap-carousel
@@ -60,8 +58,6 @@ React Native 的 Swiper/carousel 组件具有预览、多种布局、视差图�
 
 
 **Topics**：advanced-effects, carousel, flatlist-based, infinite-scroll, parallax-effect, swiper
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Swift 中优雅的 iOS 表单生成器
 
 **Topics**：carthage, cocoapods, forms, hacktoberfest, ios, ios-forms, ios-ui, swift, swift-library, uitableview, validations
 
-
-
 ---
 
 ### 304. amnezia-vpn/amnezia-client
@@ -116,8 +110,6 @@ Amnezia VPN 客户端（桌面+移动）
 
 
 **Topics**：cloak, gfw, ikev2, openvpn, shadowsocks, vpn, vpn-client, vpn-server, wireguard
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Audio synthesis, processing, & analysis platform for iOS, macOS and tvOS
 
 **Topics**：audio, audiokit, ios, macos, midi, music, playground, swift, swift-playgrounds, tvos
 
-
-
 ---
 
 ### 306. community/community
@@ -172,8 +162,6 @@ Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codes
 
 
 **Topics**：feedback, github, github-actions, github-codespaces, github-discussions, github-enterprise, github-issues, github-mobile, github-packages, github-releases, github-sponsors
-
-
 
 ---
 
@@ -201,8 +189,6 @@ xLua是C#（Unity、.Net、Mono）的lua编程解决方案，支持android、ios
 
 **Topics**：csharp, lua, unity, unity3d, xlua
 
-
-
 ---
 
 ### 308. HugoBlox/kit
@@ -228,8 +214,6 @@ xLua是C#（Unity、.Net、Mono）的lua编程解决方案，支持android、ios
 
 
 **Topics**：academic, blog, documentation-tool, github-pages, hugo, hugo-theme, hugoblox, jupyter, landing-page, netlify, page-builder, personal-website, portfolio, r, rmarkdown, rstudio, static-site-generator, vercel, website-builder, website-template
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Open-Source Android Apps
 
 **Topics**：-
 
-
-
 ---
 
 ### 310. webdriverio/webdriverio
@@ -284,8 +266,6 @@ Node.js 的下一代浏览器和移动自动化测试框架
 
 
 **Topics**：automation, cucumber, devtools, jasmine, javascript, mocha, node, performance, performance-test, test, webdriver, webdriverio
-
-
 
 ---
 
@@ -313,8 +293,6 @@ Node.js 的下一代浏览器和移动自动化测试框架
 
 **Topics**：android, android-application, android-architecture, android-library, architectural, architecture, arms, butterknife, dagger2, model-view-presenter, mvp, mvp-android, mvp-architecture, mvp-library, mvp-pattern, mvparms, presenter, retrofit2, rxjava, wiki-documentation
 
-
-
 ---
 
 ### 312. opa334/Dopamine
@@ -340,8 +318,6 @@ Dopamine 是 iOS 15 和 16 的半自由越狱工具
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -369,8 +345,6 @@ A free, secure and open source app for Android to manage your 2-step verificatio
 
 **Topics**：2fa, android, authenticator, encryption, fingerprint, hotp, otp, secure, totp
 
-
-
 ---
 
 ### 314. WenchaoD/FSCalendar
@@ -396,8 +370,6 @@ A fully customizable iOS calendar library, compatible with Objective-C and Swift
 
 
 **Topics**：calendar, carthage, cocoapods, ios, library, objective-c, swift
-
-
 
 ---
 
@@ -425,8 +397,6 @@ iOS面试题;iOS面试题集锦（附答案）
 
 **Topics**：-
 
-
-
 ---
 
 ### 316. newlinedotco/FlappySwift
@@ -452,8 +422,6 @@ swift implementation of flappy bird. More at fullstackedu.com
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -481,8 +449,6 @@ A declarative API to handle Android runtime permissions.
 
 **Topics**：android, java, kotlin, permission, permission-android, permissions, permissions-android
 
-
-
 ---
 
 ### 318. Heapy/awesome-kotlin
@@ -508,8 +474,6 @@ A curated list of awesome Kotlin related stuff Inspired by awesome-java.
 
 
 **Topics**：hacktoberfest, kotlin, kotlin-android, kotlin-extensions, kotlin-language, kotlin-library
-
-
 
 ---
 
@@ -537,8 +501,6 @@ Ultra Pull to Refresh for Android. Support all the views.
 
 **Topics**：-
 
-
-
 ---
 
 ### 320. facebook/facebook-ios-sdk
@@ -564,8 +526,6 @@ Used to integrate the Facebook Platform with your iOS & tvOS apps.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -593,8 +553,6 @@ A curated list of awesome iOS UI/UX libraries
 
 **Topics**：-
 
-
-
 ---
 
 ### 322. krzyzanowskim/CryptoSwift
@@ -620,8 +578,6 @@ CryptoSwift 是一个不断增长的、用 Swift 实现的标准和安全加密�
 
 
 **Topics**：aes, aes-gcm, cipher, commoncrypto, cryptography, cryptoswift, digest, hmac, hmac-authentication, md5, sha1, sha3, swift
-
-
 
 ---
 
@@ -649,8 +605,6 @@ Civ V 的开源 Android/桌面重制版
 
 **Topics**：4x, 4x-strategy-game, android, civ, civilization, civilization-v, game, itch, libgdx, strategy-game
 
-
-
 ---
 
 ### 324. jwtk/jjwt
@@ -676,8 +630,6 @@ Java JWT：适用于 Java 和 Android 的 JSON Web 令牌
 
 
 **Topics**：hacktoberfest, jackson, java, java-jwt, jjwt, json, jwe, jwk, jwk-thumbprint, jwk-thumbprint-uri, jwkset, jws, jwt, jwt-auth, jwt-authentication, jwt-bearer-tokens, jwt-claims, jwt-server, jwt-token, jwt-tokens
-
-
 
 ---
 
@@ -705,8 +657,6 @@ Make a cool intro for your Android app.
 
 **Topics**：appintro, custom-slides, hacktoberfest, material-design, slide, slide-policy
 
-
-
 ---
 
 ### 326. libre-tube/LibreTube
@@ -732,8 +682,6 @@ An alternative frontend for YouTube, for Android.
 
 
 **Topics**：android, kotlin, material-design-3-expressive, privacy, youtube
-
-
 
 ---
 
@@ -761,8 +709,6 @@ RestKit 是一个用于在 iOS 和 OS X 上使用和建模 RESTful Web 资源的
 
 **Topics**：-
 
-
-
 ---
 
 ### 328. software-mansion/react-native-reanimated
@@ -788,8 +734,6 @@ React Native 的动画库重新实现
 
 
 **Topics**：animation, gesture, javascript, multithreading, react-native, react-native-reanimated, react-native-worklets, worklets
-
-
 
 ---
 
@@ -817,8 +761,6 @@ Translation plugin for IntelliJ-based IDEs/Android Studio.
 
 **Topics**：android-studio, deveco-studio, intellij, intellij-plugin, jetbrains-ides, plugin, translate, translate-plugin, translation
 
-
-
 ---
 
 ### 330. Ramotion/animated-tab-bar
@@ -844,8 +786,6 @@ Translation plugin for IntelliJ-based IDEs/Android Studio.
 
 
 **Topics**：animation, ios, library, material-design, swift, ui
-
-
 
 ---
 
@@ -873,8 +813,6 @@ Android 和 Compose Multiplatform 的图像加载。
 
 **Topics**：android, androidx, compose, compose-multiplatform, coroutines, image-loader, images, kotlin, kotlin-coroutines, okio
 
-
-
 ---
 
 ### 332. welldone-software/why-did-you-render
@@ -900,8 +838,6 @@ Why-Did-you-render 由 Welldone Software 猴子补丁 React 以通知您可能�
 
 
 **Topics**：component, hooks-tracking, performance, pure, purecomponent, react, react-native, render, tool, update
-
-
 
 ---
 
@@ -929,8 +865,6 @@ jQuery 移动框架
 
 **Topics**：-
 
-
-
 ---
 
 ### 334. WebKit/WebKit
@@ -956,8 +890,6 @@ WebKit 项目的主页，Safari、Mail、App Store 以及 macOS、iOS 和 Linux 
 
 
 **Topics**：browser, gtk, ios, javascript, macos, web, webkit
-
-
 
 ---
 
@@ -985,8 +917,6 @@ Removed according to regulations.
 
 **Topics**：-
 
-
-
 ---
 
 ### 336. hussien89aa/AndroidTutorialForBeginners
@@ -1012,8 +942,6 @@ Step by step to build Android apps using Android Studio
 
 
 **Topics**：android, android-tutorial
-
-
 
 ---
 
@@ -1041,8 +969,6 @@ Step by step to build Android apps using Android Studio
 
 **Topics**：database, hacktoberfest, persistence, react, react-native, reactive, rxjs
 
-
-
 ---
 
 ### 338. futurice/ios-good-practices
@@ -1068,8 +994,6 @@ Futurice 开发人员提出的 iOS 开发好主意。
 
 
 **Topics**：apple, architecture, best-practices, good-practices, ios, objective-c, provisioning-profiles, swift, xcode
-
-
 
 ---
 
@@ -1097,8 +1021,6 @@ android java和javascript桥接，灵感来自微信webview jsbridge
 
 **Topics**：-
 
-
-
 ---
 
 ### 340. pocoproject/poco
@@ -1124,8 +1046,6 @@ POCO C++ 库是功能强大的跨平台 C++ 库，用于构建在桌面、服务
 
 
 **Topics**：c-plus-plus, configuration, cross-platform, database-access, http-client, http-server, json, logging, mongodb-client, networking, poco, redis-client, sql, xml
-
-
 
 ---
 
@@ -1153,8 +1073,6 @@ This project is based on the scripting capabilities of several excellent iOS pro
 
 **Topics**：jsbox, loon, nobyda, quantumultx, shadowrocket, surge
 
-
-
 ---
 
 ### 342. YoKeyword/Fragmentation
@@ -1180,8 +1098,6 @@ This project is based on the scripting capabilities of several excellent iOS pro
 
 
 **Topics**：activity-fragment, fragment, swipeback
-
-
 
 ---
 
@@ -1209,8 +1125,6 @@ This library provides a simple way to add a draggable sliding up panel (populari
 
 **Topics**：-
 
-
-
 ---
 
 ### 344. bilibili/DanmakuFlameMaster
@@ -1235,8 +1149,6 @@ Android开源弹幕引擎·烈焰弹幕使 ～
 
 **Topics**：-
 
-
-
 ---
 
 ### 345. Notsfsssf/pixez-flutter
@@ -1260,9 +1172,6 @@ Android开源弹幕引擎·烈焰弹幕使 ～
 
 
 **Topics**：android, flutter, ios, pixez, pixiv
-
-**中文Topics**：安卓, 扑, ios, 通过撒尿, pixiv
-
 
 ---
 
@@ -1290,8 +1199,6 @@ Android library to observe scroll events on scrollable views.
 
 **Topics**：android, android-library, android-ui, material-design
 
-
-
 ---
 
 ### 347. stephencelis/SQLite.swift
@@ -1317,8 +1224,6 @@ SQLite3 上的类型安全、Swift 语言层。
 
 
 **Topics**：sqlite, swift
-
-
 
 ---
 
@@ -1346,8 +1251,6 @@ Kotlin 多平台音乐下载器，支持 Spotify / Gaana / Youtube Music / Jio S
 
 **Topics**：album-downloader, albums, android, app, desktop, gaana, gaana-downloader, metadata, mp3, music, music-downloader, playlist-downloader, song-downloader, soundcloud, spotify, spotify-downloader, youtube, youtube-downloader, youtube-music
 
-
-
 ---
 
 ### 349. mwaterfall/MWPhotoBrowser
@@ -1373,8 +1276,6 @@ A simple iOS photo and video browser with grid view, captions and selections.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1402,8 +1303,6 @@ Enabling the Windows Subsystem for Linux to include support for Wayland and X se
 
 **Topics**：-
 
-
-
 ---
 
 ### 351. tbruyelle/RxPermissions
@@ -1429,8 +1328,6 @@ Android runtime permissions powered by RxJava2
 
 
 **Topics**：android, android-permissions, rxjava
-
-
 
 ---
 
@@ -1458,8 +1355,6 @@ Android filters based on OpenGL (idea from GPUImage for iOS)
 
 **Topics**：android, gpuimage, java, opengl
 
-
-
 ---
 
 ### 353. ReactNativeNews/React-Native-Apps
@@ -1485,8 +1380,6 @@ Curated List of Open Source React Native Apps.  Curation curtesy of
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1514,8 +1407,6 @@ Swift 编程语言的包管理器
 
 **Topics**：-
 
-
-
 ---
 
 ### 355. facebook/hermes
@@ -1541,8 +1432,6 @@ A JavaScript engine optimized for running React Native.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1570,8 +1459,6 @@ Waydroid 使用基于容器的方法在 Ubuntu 等常规 GNU/Linux 系统上启�
 
 **Topics**：android, linux
 
-
-
 ---
 
 ### 357. ZCShou/GoGoGo
@@ -1596,9 +1483,6 @@ Waydroid 使用基于容器的方法在 Ubuntu 等常规 GNU/Linux 系统上启�
 
 **Topics**：android, fake-gps, fake-locations, java, joystick, map, mock-location, mock-locations, mockgps, virtual-location
 
-**中文Topics**：安卓, 假GPS, 假地点, java, 操纵杆, 地图, 模拟地点, 模拟地点, 模拟GPS, 虚拟位置
-
-
 ---
 
 ### 358. GcsSloop/AndroidNote
@@ -1622,9 +1506,6 @@ Waydroid 使用基于容器的方法在 Ubuntu 等常规 GNU/Linux 系统上启�
 
 
 **Topics**：android, android-studio, custom-view, gcssloop, notes
-
-**中文Topics**：安卓, android-studio, 自定义视图, 循环, 笔记
-
 
 ---
 
@@ -1652,8 +1533,6 @@ A logger with a small, extensible API which provides utility on top of Android's
 
 **Topics**：-
 
-
-
 ---
 
 ### 360. TelegramMessenger/Telegram-iOS
@@ -1679,8 +1558,6 @@ Telegram-iOS版
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1708,8 +1585,6 @@ C 语言的 KMS 模拟器（目前在 Linux 上运行，包括 Android、FreeBSD
 
 **Topics**：-
 
-
-
 ---
 
 ### 362. simplex-chat/simplex-chat
@@ -1735,8 +1610,6 @@ SimpleX - 第一个无需任何类型的用户标识符即可运行的消息传�
 
 
 **Topics**：chat, double-ratchet, e2ee, encryption, haskell, messaging, privacy, protocol, security
-
-
 
 ---
 
@@ -1764,8 +1637,6 @@ Views and Drawable for displaying animated GIFs on Android
 
 **Topics**：android, animated-gifs, drawable, gif, hacktoberfest
 
-
-
 ---
 
 ### 364. flame-engine/flame
@@ -1791,8 +1662,6 @@ A Flutter based game engine.
 
 
 **Topics**：dart, flame, flutter, game, game-development, game-engine, gamedev, hacktoberfest
-
-
 
 ---
 
@@ -1820,8 +1689,6 @@ A simple and beautiful chart lib used in Piner and CoinsMan for iOS
 
 **Topics**：-
 
-
-
 ---
 
 ### 366. akveo/react-native-ui-kitten
@@ -1847,8 +1714,6 @@ A simple and beautiful chart lib used in Piner and CoinsMan for iOS
 
 
 **Topics**：react, react-native, ui-kit
-
-
 
 ---
 
@@ -1876,8 +1741,6 @@ This is a library with components of Android L to you use in android 2.2
 
 **Topics**：android, material-design
 
-
-
 ---
 
 ### 368. huanghaibin-dev/CalendarView
@@ -1903,8 +1766,6 @@ RecyclerView? ListView or ViewGroup? No, it's Canvas! Ultra performance and free
 
 
 **Topics**：android, calendar, calendar-api, calendar-component, calendar-view, calendar-widget, calendarview
-
-
 
 ---
 
@@ -1932,8 +1793,6 @@ Qt 绑定 Go (Golang)，支持 Windows / macOS / Linux / FreeBSD / Android / iOS
 
 **Topics**：android, asteroidos, cross-platform-gui, felgo, freebsd, go, golang, gui-framework, ios, javascript, linux, macos, qt, raspberry-pi, sailfish-os, ubuntu-touch, webassembly, windows
 
-
-
 ---
 
 ### 370. googlesamples/easypermissions
@@ -1959,8 +1818,6 @@ Simplify Android M system permissions
 
 
 **Topics**：android, android-library, permissions
-
-
 
 ---
 
@@ -1988,8 +1845,6 @@ A Minecraft: Java Edition Launcher for Android and iOS based on Boardwalk. Succe
 
 **Topics**：minecraft, minecraft-launcher
 
-
-
 ---
 
 ### 372. perwendel/spark
@@ -2015,8 +1870,6 @@ A simple expressive web framework for java. Spark has a kotlin DSL https://githu
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2044,8 +1897,6 @@ An Android transformation library providing a variety of image transformations f
 
 **Topics**：android, android-library, glide, image-processing, java, kotlin
 
-
-
 ---
 
 ### 374. ptmt/react-native-macos
@@ -2071,8 +1922,6 @@ An Android transformation library providing a variety of image transformations f
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2100,8 +1949,6 @@ The first declarative React Native router
 
 **Topics**：-
 
-
-
 ---
 
 ### 376. JakeWharton/ActionBarSherlock
@@ -2127,8 +1974,6 @@ The first declarative React Native router
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2156,8 +2001,6 @@ AgentWeb是一个基于Android WebView的强大库。
 
 **Topics**：agentweb-android-webview, android-webview, cookie, hybrid, webview, webview-agentweb-web, wechat-pay
 
-
-
 ---
 
 ### 378. kivy/python-for-android
@@ -2183,8 +2026,6 @@ Turn your Python application into an Android APK
 
 
 **Topics**：android, apk, kivy, packaging, python
-
-
 
 ---
 
@@ -2212,9 +2053,6 @@ Turn your Python application into an Android APK
 
 **Topics**：android, dart, flutter, ios
 
-**中文Topics**：安卓, dart, 扑动, ios
-
-
 ---
 
 ### 380. Freelander/Android_Data
@@ -2240,8 +2078,6 @@ Some Android learning materials, hoping to help you learn Android development.
 
 
 **Topics**：android, android-library, android-studio, android-tools, animations, apps, awesome, google-android, material-design, open-source-project
-
-
 
 ---
 
@@ -2269,8 +2105,6 @@ The standalone app based on official debugger of React Native, and includes Reac
 
 **Topics**：debugger, electron, react-devtools, react-native, redux-devtools-extension
 
-
-
 ---
 
 ### 382. iSoron/uhabits
@@ -2296,8 +2130,6 @@ Loop Habit Tracker，一款用于创建和保持长期积极习惯的移动应�
 
 
 **Topics**：android, habit-tracker, habits, java, kotlin, streak
-
-
 
 ---
 
@@ -2325,8 +2157,6 @@ android安全相关资源合集
 
 **Topics**：android, awesome, awesome-list, list, security
 
-
-
 ---
 
 ### 384. n1nj4sec/pupy
@@ -2352,8 +2182,6 @@ Pupy 是一个用 python 和 C 编写的开源、跨平台（Windows、Linux、O
 
 
 **Topics**：android, backdoor, linux, mac-os, meterpreter, payload, pentesting, post-exploitation, pupy, python, rat, reflective-injection, remote-access, remote-admin-tool, reverse-shell, shell, windows
-
-
 
 ---
 
@@ -2381,8 +2209,6 @@ Pupy 是一个用 python 和 C 编写的开源、跨平台（Windows、Linux、O
 
 **Topics**：image-picker, picker, react-native
 
-
-
 ---
 
 ### 386. square/dagger
@@ -2408,8 +2234,6 @@ A fast dependency injector for Android and Java.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2437,8 +2261,6 @@ React Native 跨平台 WebView
 
 **Topics**：-
 
-
-
 ---
 
 ### 388. DImuthuUpe/AndroidPdfViewer
@@ -2464,8 +2286,6 @@ Android view for displaying PDFs rendered with PdfiumAndroid
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2493,8 +2313,6 @@ Used to integrate Android apps with Facebook Platform.
 
 **Topics**：-
 
-
-
 ---
 
 ### 390. hiteshchoudhary/apihub
@@ -2520,8 +2338,6 @@ Your own API Hub to learn and master API interaction. Ideal for frontend, mobile
 
 
 **Topics**：api, backend, backend-api, frontend, mobile-development
-
-
 
 ---
 
@@ -2549,8 +2365,6 @@ Powerful text framework for iOS to display and edit rich text.
 
 **Topics**：-
 
-
-
 ---
 
 ### 392. juce-framework/JUCE
@@ -2576,8 +2390,6 @@ JUCE是一个开源的跨平台C++应用框架，适用于桌面和移动应用�
 
 
 **Topics**：aax, au, audio, audiounit, auv3, c-plus-plus, cpp, framework, juce, plugin, vst, vst3
-
-
 
 ---
 
@@ -2605,8 +2417,6 @@ Open source real-time translation app for Android that runs locally
 
 **Topics**：android, android-app, bluetooth-le, mobile-app, nllb, offline, onnx, onnxruntime, realtime-translator, sentencepiece, transformers, translation, translator, whisper
 
-
-
 ---
 
 ### 394. mrousavy/react-native-vision-camera
@@ -2632,8 +2442,6 @@ Open source real-time translation app for Android that runs locally
 
 
 **Topics**：android, barcode, camera, instagram, ios, javascript, jsi, library, ml, native, qr, qrcode, react, react-native, react-native-camera, scanner, snapchat, typescript, vision, worklet
-
-
 
 ---
 
@@ -2661,8 +2469,6 @@ CodePush 的 React Native 模块
 
 **Topics**：code-push, codepush, react-native
 
-
-
 ---
 
 ### 396. devhubapp/devhub
@@ -2688,8 +2494,6 @@ TweetDeck for GitHub - 过滤问题、活动和通知 - Web、移动和桌面，
 
 
 **Topics**：android, cross-platform, desktop, devhub, electron, github, github-api, graphql, hacktoberfest, ios, javascript, macos, notifications, react, react-native, react-native-web, redux, typescript, web, windows
-
-
 
 ---
 
@@ -2717,8 +2521,6 @@ Keybase Go 库、客户端、服务、OS X、iOS、Android、Electron
 
 **Topics**：chat, end-to-end-encryption, go, kbfs, keybase, pgp, react, react-native
 
-
-
 ---
 
 ### 398. square/moshi
@@ -2744,8 +2546,6 @@ A modern JSON library for Kotlin and Java.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2773,8 +2573,6 @@ TodoMVC for Flutter
 
 **Topics**：dart, flutter, redux
 
-
-
 ---
 
 ### 400. unoplatform/uno
@@ -2800,8 +2598,6 @@ Open-source platform for building cross-platform native Mobile, Web, Desktop and
 
 
 **Topics**：android, c-sharp, cross-platform, csharp, dotnet, hacktoberfest, linux, macos, mono, mvvm, roslyn, uno, uno-platform, uwp, wasm, webassembly, windows, winui, xamarin, xaml
-
-
 
 ---
 

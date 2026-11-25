@@ -1,7 +1,7 @@
 # 💻 Go Template 热门项目
 
 > 使用 Go Template 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2** 个项目
 
@@ -33,8 +33,6 @@ Bitnami Helm 图表
 
 **Topics**：bitnami, charts, helm, helm-charts, kubernetes, vmware
 
-
-
 ---
 
 ### 2. zabbix/zabbix
@@ -60,8 +58,6 @@ Real-time monitoring of IT components and services, such as networks, servers, V
 
 
 **Topics**：alerting, application-monitoring, metrics, monitoring, network-monitoring, zabbix
-
-
 
 ---
 

@@ -1,7 +1,7 @@
 # 💻 Lua 热门项目
 
 > 使用 Lua 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **72** 个项目
 
@@ -33,8 +33,6 @@ A launch point for your personal nvim configuration
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. Kong/kong
@@ -60,9 +58,6 @@ A launch point for your personal nvim configuration
 
 
 **Topics**：ai, ai-gateway, api-gateway, api-management, apis, artificial-intelligence, cloud-native, devops, kubernetes, kubernetes-ingress, kubernetes-ingress-controller, llm-gateway, llm-ops, mcp, mcp-gateway, microservice, microservices, openai-proxy, reverse-proxy, serverless
-
-**中文Topics**：ai, ai网关, api网关, api管理, apis, 人工智能, 云原生, devops, kubernetes, kubernetes入口, kubernetes入口控制器, llm网关, llm运维, mcp, mcp网关, 微服务, 微服务, openai代理, 反向代理, 无服务器
-
 
 ---
 
@@ -90,8 +85,6 @@ Image Super-Resolution for Anime-Style Art
 
 **Topics**：super-resolution, torch, waifu2x
 
-
-
 ---
 
 ### 4. NvChad/NvChad
@@ -117,8 +110,6 @@ Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhan
 
 
 **Topics**：dotfiles, hacktoberfest, ide, lua, neovim, neovim-config, neovim-configuration, neovim-dotfiles, neovim-lua, neovim-setup, nvchad, nvim, nvim-configs, open-source, rice, ricing, vim, vimrc, vscode
-
-
 
 ---
 
@@ -146,8 +137,6 @@ An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more format
 
 **Topics**：cbz, djvu, djvu-reflow, ebook, ebook-reader, eink, epub, ereader, fb2, kindle, kobo, luajit, opds, pdf, pdf-reflow, pocketbook, reader, reflow, remarkable-tablet, ubuntu-touch
 
-
-
 ---
 
 ### 6. LazyVim/LazyVim
@@ -173,9 +162,6 @@ Neovim config for the lazy
 
 
 **Topics**：neovim, neovim-conf, neovim-config, neovim-configuration, neovim-plugin, nvim
-
-**中文Topics**：["neovim", "neovim-conf", "neovim-config", "neovim-configuration", "neovim-plugin", "nvim"]
-
 
 ---
 
@@ -203,8 +189,6 @@ Torch implementation of neural style algorithm
 
 **Topics**：-
 
-
-
 ---
 
 ### 8. folke/lazy.nvim
@@ -230,8 +214,6 @@ Torch implementation of neural style algorithm
 
 
 **Topics**：neovim, neovim-plugin, nvim, package-manager, plugin-manager
-
-
 
 ---
 
@@ -259,8 +241,6 @@ Torch implementation of neural style algorithm
 
 **Topics**：formatters, hacktoberfest, ide, linters, lua, lunarvim, neovim, neovim-config, neovim-configuration, neovim-lua, neovim-setup, nvim, snippets, vim, vimrc, vscode
 
-
-
 ---
 
 ### 10. nvim-telescope/telescope.nvim
@@ -286,8 +266,6 @@ Find, Filter, Preview, Pick. All lua, all the time.
 
 
 **Topics**：lua, neovim, neovim-plugin, nvim, nvim-lua
-
-
 
 ---
 
@@ -315,8 +293,6 @@ The Cloud-Native API Gateway and AI Gateway
 
 **Topics**：ai-gateway, api, api-gateway, api-management, apisix, cloud-native, devops, iot, kubernetes, kubernetes-ingress, loadbalancing, luajit, microservices, nginx, reverse-proxy, serverless
 
-
-
 ---
 
 ### 12. cmusatyalab/openface
@@ -343,8 +319,6 @@ Face recognition with deep neural networks.
 
 **Topics**：deep-learning, face-recognition, facenet
 
-
-
 ---
 
 ### 13. iDvel/rime-ice
@@ -368,9 +342,6 @@ Rime 配置：雾凇拼音 | 长期维护的简体词库
 
 
 **Topics**：rime, rime-config, rime-custom, rime-schema, rime-squirrel, rime-weasel
-
-**中文Topics**：雾凇, 雾凇配置, 雾凇定制, 韵律, 霜松鼠, 雾凇黄鼠狼
-
 
 ---
 
@@ -398,8 +369,6 @@ Use your Neovim like using Cursor AI IDE!
 
 **Topics**：-
 
-
-
 ---
 
 ### 15. neovim/nvim-lspconfig
@@ -425,8 +394,6 @@ Nvim LSP 的快速入门配置
 
 
 **Topics**：language-server, language-server-protocol, lsp, neovim, nvim, plugin, vim
-
-
 
 ---
 
@@ -454,8 +421,6 @@ AstroNvim 是一个美观且功能丰富的 neovim 配置，可扩展且易于�
 
 **Topics**：astronvim, astrovim, hacktoberfest, ide, lua, neovim, neovim-config, neovim-configuration, neovim-dotfiles, neovim-lua, neovim-lua-plugin, neovim-plugin, neovim-plugins, neovim-setup, nvim, vim
 
-
-
 ---
 
 ### 17. karpathy/char-rnn
@@ -481,8 +446,6 @@ Torch 中字符级语言模型的多层递归神经网络（LSTM、GRU、RNN）
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -510,8 +473,6 @@ Software that can generate photos from paintings,  turn horses into zebras,  per
 
 **Topics**：computer-graphics, computer-vision, cyclegan, deep-learning, gan, gans, generative-adversarial-network, image-generation, image-manipulation, pix2pix, torch
 
-
-
 ---
 
 ### 19. Sjj1024/PakePlus-Android
@@ -538,8 +499,6 @@ Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M w
 
 **Topics**：build, pacbao, pack, pake, pakeplus, tauri, tauri2
 
-
-
 ---
 
 ### 20. Openwrt-Passwall/openwrt-passwall
@@ -563,8 +522,6 @@ Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M w
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -592,8 +549,6 @@ Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M w
 
 **Topics**：build, build-tool, c, c-plus-plus, cmake, cross-toolchains, linux, lua, makefile, objective-c, package-manager, tbox, visual-studio, wdk, xmake
 
-
-
 ---
 
 ### 22. phillipi/pix2pix
@@ -619,8 +574,6 @@ Image-to-image translation with conditional adversarial nets
 
 
 **Topics**：computer-graphics, computer-vision, dcgan, deep-learning, gan, generative-adversarial-network, image-generation, image-manipulation, image-to-image-translation, pix2pix
-
-
 
 ---
 
@@ -648,8 +601,6 @@ Portable package manager for Neovim that runs everywhere Neovim runs. Easily ins
 
 **Topics**：lua, mason, neovim, neovim-plugin, nvim, nvim-lsp-installer, nvim-plugin, package, package-manager, packages
 
-
-
 ---
 
 ### 24. hrsh7th/nvim-cmp
@@ -676,8 +627,6 @@ A completion plugin for neovim coded in Lua.
 
 **Topics**：nvim-cmp
 
-
-
 ---
 
 ### 25. ThePrimeagen/harpoon
@@ -701,8 +650,6 @@ A completion plugin for neovim coded in Lua.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -730,8 +677,6 @@ Library of 45+ independent Lua modules improving Neovim experience with minimal 
 
 **Topics**：lua, mini-nvim, neovim, neovim-plugin
 
-
-
 ---
 
 ### 27. nvim-tree/nvim-tree.lua
@@ -757,8 +702,6 @@ A file explorer tree for neovim written in lua
 
 
 **Topics**：file-explorer, lua, neovim
-
-
 
 ---
 
@@ -786,8 +729,6 @@ Web-based Traffic and Security Network Traffic Monitoring
 
 **Topics**：docker, ebpf, ipfix, kubernetes, netflow, network, ntopng, packet-analyser, packet-processing, realtime, sflow, snmp, traffic-monitoring
 
-
-
 ---
 
 ### 29. folke/tokyonight.nvim
@@ -813,8 +754,6 @@ Web-based Traffic and Security Network Traffic Monitoring
 
 
 **Topics**：alacritty, alacritty-colorscheme, alacritty-theme, fish-shell, fish-theme, iterm2, iterm2-colors, kitty, kitty-themes, neovim, neovim-colorscheme, neovim-lua, neovim-theme, vim, vim-colorscheme, vim-theme
-
-
 
 ---
 
@@ -842,8 +781,6 @@ A blazing fast and easy to configure neovim statusline plugin written in pure lu
 
 **Topics**：lua, lualine, neovim, neovim-lua, neovim-plugin, neovim-statusline, nvim, statusline
 
-
-
 ---
 
 ### 31. rxi/lite
@@ -869,8 +806,6 @@ A lightweight text editor written in Lua
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -898,8 +833,6 @@ My personal dotfiles
 
 **Topics**：-
 
-
-
 ---
 
 ### 33. wbthomason/packer.nvim
@@ -925,8 +858,6 @@ Neovim 的受使用包启发的插件管理器。使用本机包，支持 Luaroc
 
 
 **Topics**：lua, neovim, neovim-plugin, nvim, package-manager, packer, plugin-manager
-
-
 
 ---
 
@@ -954,8 +885,6 @@ Offline build planner for Path of Exile.
 
 **Topics**：pathofbuilding, pathofexile, pob, poe
 
-
-
 ---
 
 ### 35. folke/snacks.nvim
@@ -981,8 +910,6 @@ Offline build planner for Path of Exile.
 
 
 **Topics**：neovim-plugin
-
-
 
 ---
 
@@ -1010,8 +937,6 @@ Docker + 我的世界 = Dockercraft
 
 **Topics**：-
 
-
-
 ---
 
 ### 37. catppuccin/nvim
@@ -1037,8 +962,6 @@ Docker + 我的世界 = Dockercraft
 
 
 **Topics**：catppuccin, colorscheme, hacktoberfest, lua, neovim, neovim-colorscheme, neovim-lua, neovim-plugin, neovim-theme, nvim, theme, vim, vim-theme
-
-
 
 ---
 
@@ -1066,8 +989,6 @@ awesome window manager
 
 **Topics**：awesomewm, c, hacktoberfest, lua, window-manager, xorg
 
-
-
 ---
 
 ### 39. nvim-neorg/neorg
@@ -1093,8 +1014,6 @@ Modernity meets insane extensibility. The future of organizing your life in Neov
 
 
 **Topics**：lua, neorg, neovim, neovim-plugin, nvim, org-mode, organization
-
-
 
 ---
 
@@ -1122,8 +1041,6 @@ Modernity meets insane extensibility. The future of organizing your life in Neov
 
 **Topics**：lua, neovim, neovim-lua, neovim-plugin
 
-
-
 ---
 
 ### 41. mfussenegger/nvim-dap
@@ -1149,8 +1066,6 @@ Neovim 的调试适配器协议客户端实现
 
 
 **Topics**：debug-adapter-protocol, debugger, neovim, neovim-plugin
-
-
 
 ---
 
@@ -1178,8 +1093,6 @@ Git integration for buffers
 
 **Topics**：git, lua, neovim, neovim-lua-plugin, neovim-plugin, nvim
 
-
-
 ---
 
 ### 43. alexazhou/VeryNginx
@@ -1205,8 +1118,6 @@ Git integration for buffers
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1234,8 +1145,6 @@ Git integration for buffers
 
 **Topics**：acp, agent, agent-client-protocol, anthropic, claude-code, copilot, deepseek, gemini, google-gemini, llm, neovim, nvim, ollama, openai, plugin
 
-
-
 ---
 
 ### 45. folke/trouble.nvim
@@ -1261,8 +1170,6 @@ Git integration for buffers
 
 
 **Topics**：lua, neovim, neovim-lsp, neovim-lua, neovim-plugin
-
-
 
 ---
 
@@ -1290,8 +1197,6 @@ Git integration for buffers
 
 **Topics**：hacktoberfest, hacktoberfest2022, neovim, neovim-config, neovim-dotfiles, nvim, nvim-plugin, nvimrc
 
-
-
 ---
 
 ### 47. stevearc/oil.nvim
@@ -1317,8 +1222,6 @@ Neovim 文件浏览器：像缓冲区一样编辑文件系统
 
 
 **Topics**：neovim, neovim-plugin, nvim, nvim-plugin
-
-
 
 ---
 
@@ -1346,8 +1249,6 @@ Performant, batteries-included completion plugin for Neovim
 
 **Topics**：neovim, neovim-lua-plugin, neovim-plugin
 
-
-
 ---
 
 ### 49. lsyncd/lsyncd
@@ -1373,8 +1274,6 @@ Lsyncd（实时同步守护进程）将本地目录与远程目标同步
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1402,8 +1301,6 @@ A lightweight text editor written in Lua
 
 **Topics**：c, code, code-editor, editor, lite-xl, lua, sdl2, text-editor
 
-
-
 ---
 
 ### 51. rebelot/kanagawa.nvim
@@ -1429,8 +1326,6 @@ NeoVim 深色配色方案的灵感源自葛饰北斋名画的颜色。
 
 
 **Topics**：lsp, lua, neovim, neovim-colorscheme, neovim-theme, nvim, syntax-highlighting, terminal-colors, theme, tree-sitter-highlight
-
-
 
 ---
 
@@ -1458,8 +1353,6 @@ Obsidian 🤝 Neovim
 
 **Topics**：neovim, neovim-lua, neovim-plugin, nvim, nvim-cmp
 
-
-
 ---
 
 ### 53. liuzhuang13/DenseNet
@@ -1485,8 +1378,6 @@ Densely Connected Convolutional Networks, In CVPR 2017 (Best Paper Award).
 
 
 **Topics**：deep-learning
-
-
 
 ---
 
@@ -1514,8 +1405,6 @@ Densely Connected Convolutional Networks, In CVPR 2017 (Best Paper Award).
 
 **Topics**：neovim, neovim-lua-plugin, neovim-plugin, neovim-ui
 
-
-
 ---
 
 ### 55. nvim-neo-tree/neo-tree.nvim
@@ -1541,8 +1430,6 @@ Neovim 插件用于管理文件系统和其他树状结构。
 
 
 **Topics**：file-explorer, lua, neovim, plugin
-
-
 
 ---
 
@@ -1570,8 +1457,6 @@ Single tabpage interface for easily cycling through diffs for all modified files
 
 **Topics**：diff, git, neovim, neovim-lua, neovim-lua-plugin, neovim-plugin
 
-
-
 ---
 
 ### 57. NeogitOrg/neogit
@@ -1597,8 +1482,6 @@ Neovim 的交互式且强大的 Git 界面，灵感来自 Magit
 
 
 **Topics**：git, lua, neovim
-
-
 
 ---
 
@@ -1626,8 +1509,6 @@ A neovim lua plugin to help easily manage multiple terminal windows
 
 **Topics**：lua, neovim, plugin, terminal
 
-
-
 ---
 
 ### 59. stevearc/conform.nvim
@@ -1653,8 +1534,6 @@ Lightweight yet powerful formatter plugin for Neovim
 
 
 **Topics**：neovim, neovim-plugin, nvim, nvim-plugin
-
-
 
 ---
 
@@ -1682,8 +1561,6 @@ Feedforward style transfer
 
 **Topics**：-
 
-
-
 ---
 
 ### 61. jdhao/nvim-config
@@ -1709,8 +1586,6 @@ A modern Neovim configuration with full battery for Python, Lua, C++, Markdown, 
 
 
 **Topics**：neovim, neovim-conf, neovim-config, neovim-configuration, neovim-dotfiles, nvim, nvim-config, nvim-configuration
-
-
 
 ---
 
@@ -1738,8 +1613,6 @@ Neovim 的缩进指南
 
 **Topics**：hacktoberfest, indentation, neovim, neovim-plugin, vim, vim-plugin
 
-
-
 ---
 
 ### 63. Mintimate/oh-my-rime
@@ -1765,8 +1638,6 @@ Mintimate 的 Rime 简单配置模板。
 
 
 **Topics**：fcitx5, ibus, rime, squirrel, weasel
-
-
 
 ---
 
@@ -1794,8 +1665,6 @@ Neovim AI 代理做得对
 
 **Topics**：-
 
-
-
 ---
 
 ### 65. CorsixTH/CorsixTH
@@ -1821,8 +1690,6 @@ Open source clone of Theme Hospital
 
 
 **Topics**：game, opensource, remake, strategy-game, theme-hospital
-
-
 
 ---
 
@@ -1850,8 +1717,6 @@ Open source clone of Theme Hospital
 
 **Topics**：comment, comment-plugin, hacktoberfest, lua, neovim, neovim-lua, neovim-plugin, nvim, plugin, treesitter
 
-
-
 ---
 
 ### 67. LuaLS/lua-language-server
@@ -1877,8 +1742,6 @@ A language server that offers Lua language support - programmed in Lua
 
 
 **Topics**：hacktoberfest, language-server, lpeg, lpeglabel, lsp, lsp-server, lua
-
-
 
 ---
 
@@ -1906,8 +1769,6 @@ Improve viewing Markdown in Neovim
 
 **Topics**：lua, markdown, neovim, neovim-plugin, nvim, nvim-plugin
 
-
-
 ---
 
 ### 69. L3MON4D3/LuaSnip
@@ -1933,8 +1794,6 @@ Snippet Engine for Neovim written in Lua.
 
 
 **Topics**：lua, neovim, snippet-engine, snippets
-
-
 
 ---
 
@@ -1962,8 +1821,6 @@ vim-be-good 是一个 nvim 插件，旨在让您更好地进行 Vim 动作。
 
 **Topics**：-
 
-
-
 ---
 
 ### 71. ibhagwan/fzf-lua
@@ -1990,8 +1847,6 @@ Improved fzf.vim written in lua
 
 **Topics**：fzf, lua, neovim, neovim-plugin, nvim, nvim-plugin
 
-
-
 ---
 
 ### 72. akinsho/bufferline.nvim
@@ -2017,8 +1872,6 @@ Neovim 的时髦缓冲线
 
 
 **Topics**：bufferline, lua, neovim, neovim-plugin, nvim, vim
-
-
 
 ---
 

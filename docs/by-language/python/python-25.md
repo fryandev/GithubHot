@@ -1,7 +1,7 @@
 # 💻 Python 热门项目 - 第 25 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2507** 个项目
 （第 25/26 页）
@@ -33,8 +33,6 @@ A community-driven way to read and chat with AI bots - powered by chatGPT.
 
 **Topics**：ai, chatgpt, crawler, daily-news, embedding, gpt-35-turbo, hot-news, openai, prompt, reader, scraper, slack-bot
 
-
-
 ---
 
 ### 2402. microsoft/AI-System
@@ -60,8 +58,6 @@ System for AI Education Resource.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ A fast inference library for running LLMs locally on modern consumer-class GPUs
 
 **Topics**：-
 
-
-
 ---
 
 ### 2404. joblib/joblib
@@ -116,8 +110,6 @@ Computing with Python functions.
 
 
 **Topics**：caching, memoization, multiprocessing, parallel-computing, python, threading
-
-
 
 ---
 
@@ -145,8 +137,6 @@ A generic JSON document store with sharing and synchronisation capabilities.
 
 **Topics**：api, decentralisation, http, storage, web
 
-
-
 ---
 
 ### 2406. CLUEbenchmark/CLUE
@@ -172,8 +162,6 @@ A generic JSON document store with sharing and synchronisation capabilities.
 
 
 **Topics**：albert, benchmark, bert, chinese, chineseglue, corpus, dataset, glue, language-model, nlu, pretrained-models, pytorch, roberta, tensorflow, transformers
-
-
 
 ---
 
@@ -201,8 +189,6 @@ my_first_calculator.py
 
 **Topics**：-
 
-
-
 ---
 
 ### 2408. facebookresearch/flow_matching
@@ -228,8 +214,6 @@ A PyTorch library for implementing flow matching algorithms, featuring continuou
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Prometheus-based Kubernetes Resource Recommendations
 
 **Topics**：cost-control, cost-saving, finops, kubectl, kubernetes, metrics, monitoring, prometheus, rightsizing, vpa
 
-
-
 ---
 
 ### 2410. yaronzz/Tidal-Media-Downloader
@@ -285,8 +267,6 @@ Download 'TIDAL' Music On Windows/Linux/MacOs (PYTHON/C#)
 
 **Topics**：downloader, music, tidal
 
-
-
 ---
 
 ### 2411. nv-tlabs/GET3D
@@ -310,8 +290,6 @@ Download 'TIDAL' Music On Windows/Linux/MacOs (PYTHON/C#)
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -339,8 +317,6 @@ NeuralProphet：一个简单的预测包
 
 **Topics**：artificial-intelligence, autoregression, deep-learning, fbprophet, forecast, forecasting, forecasting-algorithm, forecasting-model, machine-learning, neural, neural-network, neuralprophet, prediction, prophet, python, pytorch, seasonality, time-series, timeseries, trend
 
-
-
 ---
 
 ### 2413. modelscope/ms-agent
@@ -366,8 +342,6 @@ MS-Agent：一个轻量级框架，支持复杂任务的代理执行
 
 
 **Topics**：agentic-insight, agentic-search, chat-bot, code-generation, deep-research, memory
-
-
 
 ---
 
@@ -395,8 +369,6 @@ GLM-4.5：代理、推理和编码 (ARC) 基础模型
 
 **Topics**：agent, glm, llm, moe, reasoning-language-models
 
-
-
 ---
 
 ### 2415. salesforce/Merlion
@@ -422,8 +394,6 @@ Merlion：时间序列智能的机器学习框架
 
 
 **Topics**：anomaly-detection, automl, benchmarking, ensemble-learning, forecasting, machine-learning, time-series
-
-
 
 ---
 
@@ -451,8 +421,6 @@ A fast multimodal LLM for real-time voice
 
 **Topics**：ai, llm, slm, speech
 
-
-
 ---
 
 ### 2417. jupyterlab/jupyter-ai
@@ -479,8 +447,6 @@ An open source extension that connects AI agents to computational notebooks in J
 
 **Topics**：acp, agents, jupyter, jupyterlab, jupyterlab-extension
 
-
-
 ---
 
 ### 2418. LLMBook-zh/LLMBook-zh.github.io
@@ -504,9 +470,6 @@ An open source extension that connects AI agents to computational notebooks in J
 
 
 **Topics**：artificial-intelligence, deep-learning, deep-neural-networks, deep-reinforcement-learning, fine-tuning, language-model, large-language-models, natural-language-processing, nlp, pretrained-models
-
-**中文Topics**：人工智能, 深度学习, 深度神经网络, 深度强化学习, 微调, 语言模型, 大语言模型, 自然语言处理, nlp, 预训练模型
-
 
 ---
 
@@ -534,8 +497,6 @@ Easily turn large sets of image urls to an image dataset. Can download, resize a
 
 **Topics**：big-data, dataset, deep-learning, download-images, image, image-dataset, multimodal
 
-
-
 ---
 
 ### 2420. truefoundry/cognita
@@ -561,8 +522,6 @@ RAG（检索增强生成）框架，用于构建 TrueFoundry 生产的模块化�
 
 
 **Topics**：agent, ai, application, data, deep-learning, fine-tuning, framework, generative-ai, llm, llm-ops, llmops, machine-learning, mlops, model-deployment, python, rag, retrieval-augmented-generation, typescript
-
-
 
 ---
 
@@ -590,8 +549,6 @@ Latent Consistency Models: Synthesizing High-Resolution Images with Few-Step Inf
 
 **Topics**：-
 
-
-
 ---
 
 ### 2422. unionai-oss/pandera
@@ -617,8 +574,6 @@ A light-weight, flexible, and expressive statistical data testing library
 
 
 **Topics**：assertions, data-assertions, data-check, data-cleaning, data-processing, data-validation, data-verification, dataframe-schema, dataframes, hypothesis-testing, pandas, pandas-dataframe, pandas-validation, pandas-validator, schema, testing, testing-tools, validation
-
-
 
 ---
 
@@ -646,8 +601,6 @@ Python 图形语法
 
 **Topics**：data-analysis, grammar, graphics, plotting, python
 
-
-
 ---
 
 ### 2424. spulec/freezegun
@@ -673,8 +626,6 @@ Let your Python tests travel through time
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -702,8 +653,6 @@ Like Vercel, but open source and for all languages.
 
 **Topics**：continuous-deployment, deployment, django, fastapi, flask, github, nextjs, nodejs, php, python, vercel
 
-
-
 ---
 
 ### 2426. rocky/python-uncompyle6
@@ -729,8 +678,6 @@ A cross-version Python bytecode decompiler
 
 
 **Topics**：bytecode, decompiler, python
-
-
 
 ---
 
@@ -758,8 +705,6 @@ General technology for enabling AI capabilities w/ LLMs and MLLMs
 
 **Topics**：agi, gpt, language-model, llm, lm, lmops, nlp, pretraining, prompt, promptist, x-prompt
 
-
-
 ---
 
 ### 2428. runhey/OnmyojiAutoScript
@@ -785,8 +730,6 @@ Onmyoji Auto Script | 阴阳师脚本
 
 
 **Topics**：oas, onmyoji, script
-
-
 
 ---
 
@@ -814,8 +757,6 @@ Noise supression using deep filtering
 
 **Topics**：audio, deep-learning, noise-suppression, pytorch, rust, speech, speech-enhancement
 
-
-
 ---
 
 ### 2430. denuitt1/mhr-cfw
@@ -841,8 +782,6 @@ A Domain-Fronting Relay that routes traffic though GAS (Google Apps Script) and 
 
 
 **Topics**：cloudflare-workers, domain-fronting, dpi, dpi-bypass, google-apps-script, http, mitm, proxy, sni
-
-
 
 ---
 
@@ -870,8 +809,6 @@ A Domain-Fronting Relay that routes traffic though GAS (Google Apps Script) and 
 
 **Topics**：human-animation, image-animatioln, video-generation
 
-
-
 ---
 
 ### 2432. deepseek-ai/Engram
@@ -897,8 +834,6 @@ Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Languag
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -926,8 +861,6 @@ Sacred 是一款帮助您配置、组织、记录和重现 IDSIA 开发的实验
 
 **Topics**：infrastructure, machine-learning, mongodb, python, reproducibility, reproducible-research, reproducible-science
 
-
-
 ---
 
 ### 2434. jendrikseipp/vulture
@@ -953,8 +886,6 @@ Find dead Python code
 
 
 **Topics**：dead-code-removal, python
-
-
 
 ---
 
@@ -982,8 +913,6 @@ reverse engineering Gemini's SynthID detection
 
 **Topics**：-
 
-
-
 ---
 
 ### 2436. showlab/Tune-A-Video
@@ -1009,8 +938,6 @@ reverse engineering Gemini's SynthID detection
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1038,8 +965,6 @@ Perf monitoring CLI tool for Apple Silicon
 
 **Topics**：apple-silicon, cli, cpu, gpu, m1, macos
 
-
-
 ---
 
 ### 2438. dreamgaussian/dreamgaussian
@@ -1065,8 +990,6 @@ Perf monitoring CLI tool for Apple Silicon
 
 
 **Topics**：image-to-3d, text-to-3d
-
-
 
 ---
 
@@ -1094,8 +1017,6 @@ UnDetected-Chromedriver 的后继者。为网络自动化、网络抓取、机�
 
 **Topics**：-
 
-
-
 ---
 
 ### 2440. antgroup/echomimic
@@ -1121,8 +1042,6 @@ UnDetected-Chromedriver 的后继者。为网络自动化、网络抓取、机�
 
 
 **Topics**：aaai2025, audio-driven-portrait-animations, audio-driven-talking-face, human-animation, talking-face-generation, talking-head
-
-
 
 ---
 
@@ -1150,8 +1069,6 @@ UnDetected-Chromedriver 的后继者。为网络自动化、网络抓取、机�
 
 **Topics**：cli, cli-utilities, json, python, session-manager, teamocil, terminal, tmux, tmuxinator, yaml
 
-
-
 ---
 
 ### 2442. getsentry/responses
@@ -1177,8 +1094,6 @@ A utility for mocking out the Python Requests library.
 
 
 **Topics**：tag-production
-
-
 
 ---
 
@@ -1206,8 +1121,6 @@ Diaphora，最先进的免费开源程序比较工具。
 
 **Topics**：-
 
-
-
 ---
 
 ### 2444. gptme/gptme
@@ -1233,8 +1146,6 @@ Your agent in your terminal, equipped with local tools: writes code, uses the te
 
 
 **Topics**：agent, agents, ai-agents, ai-assistant, anthropic, chatbot, chatgpt, cli, code-generation, llamacpp, llm, llm-agent, llm-apps, openai, openrouter, rag
-
-
 
 ---
 
@@ -1262,8 +1173,6 @@ Nginx UI 允许您无需 cli 即可访问和修改 nginx 配置文件。
 
 **Topics**：docker-compose, flask, nginx, nginx-configuration, nginx-docker, python, ui
 
-
-
 ---
 
 ### 2446. initialcommit-com/git-sim
@@ -1289,8 +1198,6 @@ Visually simulate Git operations in your own repos with a single terminal comman
 
 
 **Topics**：git, gitpython, manim, opencv, python, python3, visualization
-
-
 
 ---
 
@@ -1318,8 +1225,6 @@ piko 补丁的 Apk 构建
 
 **Topics**：morphe
 
-
-
 ---
 
 ### 2448. ssrajadh/sentrysearch
@@ -1345,8 +1250,6 @@ Semantic search over videos using Gemini Embedding 2 or Qwen3-VL.
 
 
 **Topics**：chromadb, dashcam, gemini, gemini-embedding-2, mp4, qwen3-vl, search, search-engine, semantic-search, tesla, video
-
-
 
 ---
 
@@ -1374,8 +1277,6 @@ Zotero 的 PDF2zh | Zotero PDF中文翻译插件
 
 **Topics**：-
 
-
-
 ---
 
 ### 2450. joanrod/star-vector
@@ -1401,8 +1302,6 @@ StarVector 是 SVG 生成的基础模型，它将矢量化转换为代码生成�
 
 
 **Topics**：llm, multimodal-large-language-models, svg, vlm
-
-
 
 ---
 
@@ -1430,8 +1329,6 @@ HunyuanVideo-1.5：领先的轻量级视频生成模型
 
 **Topics**：image-to-video, text-to-video, video-generation
 
-
-
 ---
 
 ### 2452. Ulauncher/Ulauncher
@@ -1457,8 +1354,6 @@ Feature rich application Launcher for Linux
 
 
 **Topics**：gtk, launcher, linux, python
-
-
 
 ---
 
@@ -1486,8 +1381,6 @@ Feature rich application Launcher for Linux
 
 **Topics**：video-editing, video-generation
 
-
-
 ---
 
 ### 2454. anudeepND/whitelist
@@ -1513,8 +1406,6 @@ A simple tool to add commonly white listed domains to your Pi-Hole setup.
 
 
 **Topics**：ad-blocker, adblock, adblocker, adguard, adguardhome, customization, docker-installation, pi-hole, pi-hole-setup, pihole, python3, raspberry-pi, shell, slickdeals, whitelist
-
-
 
 ---
 
@@ -1542,8 +1433,6 @@ Logitech Options+ 的轻量级、开源、完全本地替代方案，用于重�
 
 **Topics**：automation, controler, free, linux, linux-app, logi, logitech, logitech-options, macos, macos-app, mouse, mouse-remapping, mx-master, mx-master-3s, mx-master-4, open-source, productivity, python
 
-
-
 ---
 
 ### 2456. wookayin/gpustat
@@ -1570,8 +1459,6 @@ Logitech Options+ 的轻量级、开源、完全本地替代方案，用于重�
 
 **Topics**：command-line, gpu, gpustat, monitoring, nvidia-smi, python
 
-
-
 ---
 
 ### 2457. SakuraLLM/SakuraLLM
@@ -1595,8 +1482,6 @@ Logitech Options+ 的轻量级、开源、完全本地替代方案，用于重�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1624,8 +1509,6 @@ Python 的配置管理 ⚙
 
 **Topics**：12factorapp, app-config, config, configuration, configuration-management, django, django-configuration, django-extension, dynaconf, environment-configuration, environment-variables, fastapi, flask, flask-configuration, flask-extension, hacktoberfest, python, settings, vault, yaml
 
-
-
 ---
 
 ### 2459. lucidrains/deep-daze
@@ -1651,8 +1534,6 @@ Simple command line tool for text to image generation using OpenAI's CLIP and Si
 
 
 **Topics**：artificial-intelligence, deep-learning, implicit-neural-representation, multi-modality, siren, text-to-image, transformers
-
-
 
 ---
 
@@ -1680,8 +1561,6 @@ Simple command line tool for text to image generation using OpenAI's CLIP and Si
 
 **Topics**：google-drive, unlimited
 
-
-
 ---
 
 ### 2461. mljar/mercury
@@ -1707,8 +1586,6 @@ Create web apps from Python notebooks
 
 
 **Topics**：data-science, data-visualization, jupyter, jupyter-lab, jupyter-notebook, mercury, mljar-mercury, notebook, notebook-application, notebook-jupyter, notebook-publish, notebook-web, notebooks-jupyter, python
-
-
 
 ---
 
@@ -1736,8 +1613,6 @@ MemoryBear 为AI配备类似人类的记忆能力
 
 **Topics**：-
 
-
-
 ---
 
 ### 2463. skyzh/tiny-llm
@@ -1763,8 +1638,6 @@ A course of learning LLM inference serving on Apple Silicon for systems engineer
 
 
 **Topics**：course, large-language-model, llm, python, qwen, qwen2, serving, vllm
-
-
 
 ---
 
@@ -1792,8 +1665,6 @@ freedesktop.org 垃圾箱的命令行界面。
 
 **Topics**：linux, python, trashcan
 
-
-
 ---
 
 ### 2465. swaggyP36000/TrollStore-IPAs
@@ -1819,8 +1690,6 @@ A collection of IPA files from many different sources, for TrollStore!
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1848,8 +1717,6 @@ A cross platform package to do curses-like operations, plus higher level APIs an
 
 **Topics**：ascii-art, console, cross-platform, curses, python, terminal, tui
 
-
-
 ---
 
 ### 2467. pydantic/logfire
@@ -1875,8 +1742,6 @@ AI observability platform for production LLM and agent systems.
 
 
 **Topics**：agent-observability, ai, ai-observability, ai-tools, evals, fastapi, llm-observability, logging, metrics, observability, openai, opentelemetry, pydantic, pydantic-ai, python, trace
-
-
 
 ---
 
@@ -1904,8 +1769,6 @@ improved colored diff
 
 **Topics**：-
 
-
-
 ---
 
 ### 2469. Lxtharia/minegrub-theme
@@ -1931,8 +1794,6 @@ Minecraft 风格的 Grub 主题！
 
 
 **Topics**：grub-theme, grub-themes, grub2, grub2-theme, grub2-themes, minecraft
-
-
 
 ---
 
@@ -1960,8 +1821,6 @@ PS2 封面合集
 
 **Topics**：aethersx2, cover, covers, download, downloader, pcsx2, ps2, retroarch
 
-
-
 ---
 
 ### 2471. vinayak-mehta/present
@@ -1987,8 +1846,6 @@ A terminal-based presentation tool with colors and effects.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2016,8 +1873,6 @@ Simple, elegant, Pythonic functional programming.
 
 **Topics**：coconut, compiler, functional, functional-language, functional-programming, language, programming-language, python, xonsh, xontrib
 
-
-
 ---
 
 ### 2473. dry-python/returns
@@ -2043,8 +1898,6 @@ Make your functions return something meaningful, typed, and safe!
 
 
 **Topics**：dry-python, fp, functional-programming, hacktoberfest, mypy, mypy-plugins, mypy-stubs, python, python3, railway-oriented-programming, type-safety
-
-
 
 ---
 
@@ -2072,8 +1925,6 @@ A user friendly TUI for SQL databases. Written in python. Supports SQL server, M
 
 **Topics**：cockroachdb, command-line-tool, duckdb, mariadb, mysql, oracle, postgresql, python, sql, sqlite, ssh, tui, turso
 
-
-
 ---
 
 ### 2475. blinker-iot/blinker-py
@@ -2099,8 +1950,6 @@ Blinker python library for hardware. Works with Raspberry Pi, Banan Pi, Linux de
 
 
 **Topics**：ble, blinker, embedded, hardware, linux, mqtt, respberry-pi, websocket, wifi, windows
-
-
 
 ---
 
@@ -2128,8 +1977,6 @@ Installs the latest UMU/GE-Proton and Non Steam Launchers under 1 Proton prefix 
 
 **Topics**：deck, machine, nonsteam, steam
 
-
-
 ---
 
 ### 2477. unicity-astrid/rfcs
@@ -2156,8 +2003,6 @@ Astrid 代理运行时的 RFC
 
 **Topics**：-
 
-
-
 ---
 
 ### 2478. K-Dense-AI/scientific-agent-skills
@@ -2179,12 +2024,10 @@ Astrid 代理运行时的 RFC
 Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 160,000+ scientists worldwide. 140 ready-to-use skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.
 
 **中文简介**：
-将任何人工智能代理变成人工智能科学家。排名第一的科学代理技能库，全球有 160,000 多名科学家使用。 140 种即用型技能以及 100 多个涵盖生物学、化学、医学和药物发现的科学数据库。与 Cursor、Claude Code、Codex、Antigravity 和开放代理技能标准兼容。
+将任何人工智能代理变成人工智能科学家。排名第一的科学agent skill库，全球有 160,000 多名科学家使用。 140 种即用型技能以及 100 多个涵盖生物学、化学、医学和药物发现的科学数据库。与 Cursor、Claude Code、Codex、Antigravity 和开放agent skill标准兼容。
 
 
 **Topics**：agent-skills, ai-scientist, bioinformatics, chemoinformatics, claude, claude-skills, claudecode, clinical-research, computational-biology, data-analysis, drug-discovery, genomics, materials-science, metabolomics, proteomics, scientific-computing, scientific-visualization
-
-
 
 ---
 
@@ -2207,12 +2050,10 @@ Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science,
 Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, and security risks.
 
 **中文简介**：
-AI 代理技能的安全扫描器。检测漏洞、恶意模式和安全风险。
+AI agent skill的安全扫描器。检测漏洞、恶意模式和安全风险。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2240,9 +2081,6 @@ Omnigent是一个开源的AI智能体框架及元调度工具：可协调Claude 
 
 **Topics**：agent-framework, agent-governance, agent-orchestration, agents, ai, ai-agent, ai-agents, claude-code, codex, coding-agents, developer-tools, llm, ml, multi-agent, python, sandbox
 
-**中文Topics**：代理框架, 代理治理, 代理编排, 代理程序, ai, AI代理, 多个AI代理, Claude代码, codex, 编码代理, 开发者工具, llm, ml, 多代理系统, python, 沙箱环境
-
-
 ---
 
 ### 2481. baidu/Unlimited-OCR
@@ -2268,8 +2106,6 @@ Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2297,9 +2133,6 @@ AI时代的伯克希尔：基于Claude Code/Codex的价值投资研究框架。�
 
 **Topics**：ai, ai-agent, anthropic, berkshire-hathaway, charlie-munger, china-stock, claude, claude-code, financial-analysis, fintech, fundamental-analysis, investment, investment-research, llm, mcp, portfolio-management, stock-analysis, stock-market, value-investing, warren-buffett
 
-**中文Topics**：ai, 人工智能代理, anthropic, 巴克希尔·哈撒韦, 查理·芒格, 中国股市, claude, 克劳德代码, 财务分析, 金融科技, 基本面分析, 投资, 投资研究, llm, mcp, 投资组合管理, 股票分析, 股市, 价值投资, 沃伦·巴菲特
-
-
 ---
 
 ### 2483. deepseek-ai/DeepSpec
@@ -2326,8 +2159,6 @@ DeepSpec：用于训练和评估推测解码算法的端到端代码库
 
 **Topics**：-
 
-
-
 ---
 
 ### 2484. x4gKing/X4G
@@ -2352,8 +2183,6 @@ DeepSpec：用于训练和评估推测解码算法的端到端代码库
 
 **Topics**：-
 
-
-
 ---
 
 ### 2485. bradautomates/claude-video
@@ -2375,12 +2204,10 @@ DeepSpec：用于训练和评估推测解码算法的端到端代码库
 Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.
 
 **中文简介**：
-让克劳德能够观看任何视频。 /watch 下载、提取帧、转录，然后将其全部交给 Claude。
+让Claude能够观看任何视频。 /watch 下载、提取帧、转录，然后将其全部交给 Claude。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2405,8 +2232,6 @@ Give Claude the ability to watch any video. /watch downloads, extracts frames, t
 
 
 **Topics**：agent, agent-memory, ai-agent, book, coding-agent, context-engineering, large-language-models, llm, mcp, multi-agent, multimodal, rag, reinforcement-learning
-
-
 
 ---
 
@@ -2434,9 +2259,6 @@ A skill for your coding agent to stop it from burying the answer. ADHD-friendly 
 
 **Topics**：adhd, claude-, claude-code-plugin, claude-skills, developer-tools, productivity
 
-**中文Topics**：多动症, claude-, 克劳德代码插件, 克劳德技能, 开发人员工具, 生产率
-
-
 ---
 
 ### 2488. andrewyng/openworker
@@ -2460,8 +2282,6 @@ A skill for your coding agent to stop it from burying the answer. ADHD-friendly 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2489,9 +2309,6 @@ Lightweight loop engineering state kernel for long-running AI agent teams. Agent
 
 **Topics**：agent-control-plane, agent-ops, ai-agents, codex, long-running-agents, loop-engineering, loopx, workflow-automation
 
-**中文Topics**：代理控制平面, 代理操作, 人工智能代理, codex, 长期运行代理, 循环工程, 循环x, 工作流程自动化
-
-
 ---
 
 ### 2490. guillaumemeyer/watermarks-remover
@@ -2517,9 +2334,6 @@ Strip multi-vendor AI provenance marks: Unicode text hygiene, statistical rewrit
 
 
 **Topics**：agent-skill, ai, c2pa, claude, provenance, synthid, watermark
-
-**中文Topics**：代理技能, ai, c2pa, claude, 出处, 合成体, 水印
-
 
 ---
 
@@ -2547,9 +2361,6 @@ Graph-Native Infrastructure for Context and Accountable AI Systems
 
 **Topics**：agent-memory, ai, ai-governance, ai-infrastructure, artificial-intelligence, context-engineering, context-graphs, data-engineering, decision-intelligence, developer-tools, explainable-ai, generative-ai, graph-rag, knowledge-graph, llm, ontology, provenance, python, reasoning, semantic-search
 
-**中文Topics**：代理记忆, ai, 人工智能治理, 人工智能基础设施, 人工智能, 情境工程, 上下文图, 数据工程, 决策智能, 开发人员工具, 可解释的人工智能, 生成式人工智能, 图形抹布, 知识图, llm, 本体论, 出处, python, 推理, 语义搜索
-
-
 ---
 
 ### 2492. awesome-dsh-plugin/awesome-dsh-plugin
@@ -2573,9 +2384,6 @@ A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件�
 
 
 **Topics**：awesome, awesome-list, deepseek-harness, dsh, dsh-plugin
-
-**中文Topics**：awesome, awesome-list, deepseek-harness, dsh, dsh-plugin
-
 
 ---
 
@@ -2603,9 +2411,6 @@ A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件�
 
 **Topics**：cactus, gemini, gemma, llm, on-device-ai
 
-**中文Topics**：仙人掌, gemini, 杰玛, llm, 设备上的人工智能
-
-
 ---
 
 ### 2494. Tencent/AI-Infra-Guard
@@ -2632,9 +2437,6 @@ A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skil
 
 **Topics**：agent, agent-security, ai-infra, ai-red-teaming, ai-security, llm, llm-evaluation, llm-jailbreak, llm-security, mcp-scan, openclaw-security, prompt-injection, prompt-security, scanner, security, security-tools, skill-scanner, skills-security, vulnerability
 
-**中文Topics**：代理, 代理安全, 人工智能基础设施, ai-红队, 人工智能安全, llm, llm-评估, llm-越狱, LLM-安全, mcp 扫描, openclaw-安全, 提示注入, 提示安全, 扫描仪, 安全, 安全工具, 技能扫描仪, 技能安全, 脆弱性
-
-
 ---
 
 ### 2495. sapientinc/PRAXIST
@@ -2658,8 +2460,6 @@ Autonomous research system for measurable, computer-executable research.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2685,9 +2485,6 @@ Non-autoregressive System 1 decision engine. Typed choice, score and yes/no deci
 
 **Topics**：calibration, classification, decision-model, huggingface, jev, modernbert, multilingual, nlp, python, pytorch, routing, typed-decisions, zero-shot
 
-**中文Topics**：calibration, classification, decision-model, huggingface, jev, modernbert, multilingual, nlp, python, pytorch, routing, typed-decisions, zero-shot
-
-
 ---
 
 ### 2497. browser-use/jev-ultrafast
@@ -2711,8 +2508,6 @@ Fastest and cheapest web agent
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2738,9 +2533,6 @@ Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and
 
 **Topics**：decision-model, jev, qwen3
 
-**中文Topics**：decision-model, jev, qwen3
-
-
 ---
 
 ### 2499. TencentCloud/Octop
@@ -2765,9 +2557,6 @@ A smarter, self-hosted AI assistant — multi-user, multi-agent.
 
 **Topics**：agent, agentic-ai, ai, ai-agent, ai-agents, local-first, long-term-memory
 
-**中文Topics**：agent, agentic-ai, ai, ai-agent, ai-agents, local-first, long-term-memory
-
-
 ---
 
 ### 2500. rehan-remade/universal-modder
@@ -2791,9 +2580,6 @@ Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod
 
 
 **Topics**：age-of-empires, claude-code, claude-code-plugin, fal, game-assets, game-modding, mcp, modding, reverse-engineering, tmodloader
-
-**中文Topics**：age-of-empires, claude-code, claude-code-plugin, fal, game-assets, game-modding, mcp, modding, reverse-engineering, tmodloader
-
 
 ---
 

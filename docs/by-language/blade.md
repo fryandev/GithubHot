@@ -1,7 +1,7 @@
 # 💻 Blade 热门项目
 
 > 使用 Blade 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **3** 个项目
 
@@ -33,9 +33,6 @@ Laravel 是一个语法富有表现力、优雅精致的 Web 应用框架。我�
 
 **Topics**：framework, laravel, php
 
-**中文Topics**：framework, laravel, php
-
-
 ---
 
 ### 2. krayin/laravel-crm
@@ -62,8 +59,6 @@ Free & Opensource Laravel CRM solution for SMEs and Enterprises for complete cus
 
 **Topics**：cloud, cloudhosting, crm, crm-multi-tenant-saas, crm-platform, hacktoberfest, laravel, laravel-application, laravel-crm, laravel-framework, laravel-package, opensource, opensource-crm, opensource-crm-framework, php, vue, vuejs
 
-
-
 ---
 
 ### 3. lsky-org/lsky-pro
@@ -89,8 +84,6 @@ Free & Opensource Laravel CRM solution for SMEs and Enterprises for complete cus
 
 
 **Topics**：cloud, image-store, images, laravel, lsky, mdui, photo-album, php, picture
-
-
 
 ---
 

@@ -1,7 +1,7 @@
 # 💻 Solidity 热门项目
 
 > 使用 Solidity 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **6** 个项目
 
@@ -33,8 +33,6 @@ OpenZeppelin Contracts 是一个用于安全智能合约开发的库。
 
 **Topics**：ethereum, evm, security, smart-contracts, solidity
 
-
-
 ---
 
 ### 2. AmazingAng/WTF-Solidity
@@ -60,9 +58,6 @@ WTF Solidity 极简入门教程，供小白们使用。 Now supports English! �
 
 
 **Topics**：airdrop, auction, blockchain, dapp, dapps, erc20, erc721, ethereum, merkle-tree, nft, open-source, signature-verification, smart-contracts, solidity, solidity-contracts, tutorial-code, web3
-
-**中文Topics**：空投, 拍卖, blockchain, 去中心化应用程序, dapps, erc20, erc721, 以太坊, 默克尔树, nft, open-source, 签名验证, 智能合约, 坚固性, 实体合约, 教程代码, web3
-
 
 ---
 
@@ -90,8 +85,6 @@ Solidity 合约实现基于哈希的后量子签名
 
 **Topics**：-
 
-
-
 ---
 
 ### 4. SunWeb3Sec/DeFiHackLabs
@@ -117,8 +110,6 @@ Reproduce DeFi hacked incidents using Foundry.
 
 
 **Topics**：defi, ethereum, foundry, solidity, web3
-
-
 
 ---
 
@@ -146,8 +137,6 @@ Dapp learning project for developers at all stages. Becoming and cultivating sov
 
 **Topics**：blockchain, dapp, ethereum
 
-
-
 ---
 
 ### 6. transmissions11/solmate
@@ -173,8 +162,6 @@ Modern, opinionated, and gas optimized building blocks for smart contract develo
 
 
 **Topics**：-
-
-
 
 ---
 

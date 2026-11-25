@@ -1,7 +1,7 @@
 # 💻 Shell 热门项目 - 第 4 页
 
 > 使用 Shell 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **338** 个项目
 （第 4/4 页）
@@ -33,8 +33,6 @@ Inspect a command's effects before modifying your live system
 
 **Topics**：administration, containers, shell, tools, virtualization
 
-
-
 ---
 
 ### 302. Security-Onion-Solutions/securityonion
@@ -60,8 +58,6 @@ Security Onion 是一个免费开放的平台，用于威胁搜寻、企业安�
 
 
 **Topics**：case-management, cyber-security, endpoint-security, information-security, intrusion-detection-system, monitoring, network-security, security, security-tools, threat-hunting
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Security Onion 是一个免费开放的平台，用于威胁搜寻、企业安�
 
 **Topics**：-
 
-
-
 ---
 
 ### 304. mlocati/docker-php-extension-installer
@@ -116,8 +110,6 @@ Easily install PHP extensions in Docker containers
 
 
 **Topics**：docker, extension, install, php
-
-
 
 ---
 
@@ -145,8 +137,6 @@ A curated list about Audio Visualization.
 
 **Topics**：-
 
-
-
 ---
 
 ### 306. pirate/wireguard-docs
@@ -172,8 +162,6 @@ A curated list about Audio Visualization.
 
 
 **Topics**：internet, kernel-module, linux, mesh-networking, nat, networking, security, tunnel, tuntap, udp, vpn, vpn-solution, wireguard
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Install, run and deploy your own decentralized AI agent service
 
 **Topics**：agentic-ai, agentic-framework, ai, ai-agents, chatbot, decentralized, ethereum, hacktoberfest, hacktoberfest-accepted, machine-learning, mcp, ml, web3
 
-
-
 ---
 
 ### 308. tianon/gosu
@@ -228,8 +214,6 @@ Simple Go-based setuid+setgid+setgroups+exec
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Nginx 阻止恶意机器人、垃圾邮件引用阻止程序、漏洞扫描程�
 
 **Topics**：adware, bot-blocker, bots, gambling-filter, malware, nginx, nginx-server, porn-filter, referer-blocker, referrer-spam, scanners, spam-blocker, spam-filtering, spam-prevention, spam-protection, spam-referers, spam-referrer-blocker, spambot-security, spyware, vulnerability-scanners
 
-
-
 ---
 
 ### 310. dtcooper/raspotify
@@ -284,8 +266,6 @@ A Spotify Connect client that mostly Just Works™
 
 
 **Topics**：librespot, raspberry-pi, raspbian, spotify, spotify-connect
-
-
 
 ---
 
@@ -313,8 +293,6 @@ A Spotify Connect client that mostly Just Works™
 
 **Topics**：agent-skills, agentic-coding, ai-coding, chinese, claude-code, code-review, cursor, gemini-cli, kiro, mcp, npm-package, prompt-engineering, skills, superpowers, tdd, trae
 
-
-
 ---
 
 ### 312. Dammyjay93/interface-design
@@ -336,12 +314,10 @@ A Spotify Connect client that mostly Just Works™
 Design engineering for Claude Code. Craft, memory, and enforcement for consistent UI.
 
 **中文简介**：
-克劳德代码的设计工程。一致的 UI 的工艺、记忆和执行。
+Claude Code的设计工程。一致的 UI 的工艺、记忆和执行。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -366,9 +342,6 @@ Design engineering for Claude Code. Craft, memory, and enforcement for consisten
 
 
 **Topics**：openclaw, openclaw-skills
-
-**中文Topics**：开爪, 开爪技能
-
 
 ---
 
@@ -396,8 +369,6 @@ The dynamic infrastructure framework for everybody! Distribute the workload of m
 
 **Topics**：axiom, bug-bounty, dnsgen, dnsx, ffuf, gau, gowitness, hacking-vps, httprobe, httpx, masscan, massdns, meg, nmap, nuclei, shuffledns, subfinder, tmux
 
-
-
 ---
 
 ### 315. jedi4ever/veewee
@@ -423,8 +394,6 @@ Easing the building of vagrant boxes
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -452,9 +421,6 @@ Warcraft III Peon voice notifications (+ more!) for Claude Code, Codex, IDEs, an
 
 **Topics**：ai, ai-engineering, antigravity, claude-code, codex, cursor, opencode, terminal
 
-**中文Topics**：ai, 人工智能工程, 反重力, 克劳德代码, codex, cursor, opencode, 终端
-
-
 ---
 
 ### 317. wfxr/forgit
@@ -480,8 +446,6 @@ Warcraft III Peon voice notifications (+ more!) for Claude Code, Codex, IDEs, an
 
 
 **Topics**：bash, cli, fish, fzf, git, zsh, zsh-plugin
-
-
 
 ---
 
@@ -509,8 +473,6 @@ A full-featured & carefully designed adaptive prompt for Bash & Zsh
 
 **Topics**：bash, linux-shell, powerline, prompt, prompt-toolkit, prompt-tuning, shell-prompt, shell-theme, zsh
 
-
-
 ---
 
 ### 319. jpetazzo/pipework
@@ -536,8 +498,6 @@ Software-Defined Networking tools for LXC (LinuX Containers)
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -565,8 +525,6 @@ SVG 精选列表。
 
 **Topics**：awesome-list, svg
 
-
-
 ---
 
 ### 321. PaperMC/Folia
@@ -592,8 +550,6 @@ Fork of Paper 将区域化多线程添加到专用服务器。
 
 
 **Topics**：bukkit, craftbukkit, java, minecraft, minecraft-api, minecraft-multithreading, minecraft-performance, minecraft-server, multithreading, paper-fork, papermc
-
-
 
 ---
 
@@ -621,8 +577,6 @@ BSPWM environment with 18 themes. With a theme selector to change on the fly.
 
 **Topics**：alacritty, archlinux, bspwm, bspwm-themes, dotfiles, eww, hyprland, jgmenu, linux, nvim-config, onedark, picom, polybar, polybar-scripts, polybar-themes, rice, rofi, rofi-theme, unixporn, window-manager
 
-
-
 ---
 
 ### 323. samsesh/SocialBox-Termux
@@ -648,8 +602,6 @@ SocialBox 是一个暴力攻击框架 [Facebook、Gmail、Instagram、Twitter]�
 
 
 **Topics**：android, brute-force, bruteforce, bruteforce-attack-framework, bruteforce-attacks, cracking, facebook, hack, hacking, hacking-tool, hacking-tools, instagram, kali-linux, linux, socialbox-termux, terminal, termux, termux-hacking, thelinuxchoice, twitter
-
-
 
 ---
 
@@ -677,8 +629,6 @@ For automated installation of Hyprland on Arch Linux or any Arch Linux-based dis
 
 **Topics**：archlinux, hyprland, installer, rice, rofi, rofi-config, rofi-themes, rofi-wayland, swww, wallust, waybar, waybar-themes
 
-
-
 ---
 
 ### 325. Aloxaf/fzf-tab
@@ -704,8 +654,6 @@ Replace zsh's default completion selection menu with fzf!
 
 
 **Topics**：completion, fzf, shell, tmux, zsh, zsh-plugin
-
-
 
 ---
 
@@ -733,8 +681,6 @@ Kaitai Struct：用于在 C++ / C# / Go / Java / JavaScript / Lua / Nim / Perl /
 
 **Topics**：c-plus-plus, cpp, csharp, declarative-language, file-format, go, golang, graphviz, java, javascript, lua, nim, perl, php, protocol-analyser, python, reverse-engineering, ruby, rust
 
-
-
 ---
 
 ### 327. Gictorbit/photoshopCClinux
@@ -760,8 +706,6 @@ Photoshop CC v19  installer for Gnu/Linux
 
 
 **Topics**：adobe-photoshop, arch, bash, gictor, gictorbit, gimp, gnome, gnu-linux, inkscape, installer-script, linux, photoshop, photoshop-cc, photoshop-installation, playonlinux, shell-script, ubuntu, wine, winehq, winetricks
-
-
 
 ---
 
@@ -789,8 +733,6 @@ Photoshop CC v19  installer for Gnu/Linux
 
 **Topics**：package-manager, plugin-manager, zinit, zinit-annex, zsh, zsh-configuration, zsh-plugin
 
-
-
 ---
 
 ### 329. unifi-utilities/unifi-common
@@ -816,8 +758,6 @@ UniFi 通用 - on_boot.d
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -845,8 +785,6 @@ Get the password of the wifi you're on (bash)
 
 **Topics**：-
 
-
-
 ---
 
 ### 331. zimfw/zimfw
@@ -872,8 +810,6 @@ Zim 框架：Zsh 配置框架，具有超快的速度和模块化扩展。
 
 
 **Topics**：framework, zim, zimfw, zsh, zsh-configuration, zsh-plugin-manager
-
-
 
 ---
 
@@ -901,8 +837,6 @@ Grub2 的现代设计主题
 
 **Topics**：-
 
-
-
 ---
 
 ### 333. just-containers/s6-overlay
@@ -928,8 +862,6 @@ s6 overlay for containers (includes execline, s6-linux-utils & a custom init)
 
 
 **Topics**：containers, docker
-
-
 
 ---
 
@@ -957,8 +889,6 @@ A raspberrypi distro to display a full page browser on boot
 
 **Topics**：-
 
-
-
 ---
 
 ### 335. qw3rtman/git-fire
@@ -984,8 +914,6 @@ A raspberrypi distro to display a full page browser on boot
 
 
 **Topics**：emergency, git
-
-
 
 ---
 
@@ -1013,8 +941,6 @@ Bash 行编辑器——用纯 Bash 编写的行编辑器，具有用于 Bash 交
 
 **Topics**：auto-complete, bash, bash-configuration, blesh, line-editor, syntax-highlighting, vim-mode
 
-
-
 ---
 
 ### 337. jeffreytse/zsh-vi-mode
@@ -1041,8 +967,6 @@ Bash 行编辑器——用纯 Bash 编写的行编辑器，具有用于 Bash 交
 
 **Topics**：antigen, awesome, clipboard, command-line-tool, keybinding, like, oh-my-zsh, productivity, shell, shell-scripts, surround, terminal, vi-keybinds, vim, zgen, zinit, zplug, zsh, zsh-plugin, zsh-plugins
 
-
-
 ---
 
 ### 338. 0xNyk/council-of-high-intelligence
@@ -1068,9 +992,6 @@ Structured multi-perspective deliberation for hard decisions. Run full councils,
 
 
 **Topics**：agent-skill, ai-agents, claude-code, codex, decision-making, deliberation, gemini-cli, llm-routing, multi-agent-systems, multi-llm, open-source, opencode, prompt-engineering, structured-debate
-
-**中文Topics**：代理技能, 人工智能代理, 克劳德·代码, codex, 决策, 商议, Gemini-cli, llm 路由, 多代理系统, 多LLM, 开源, 开放代码, 即时工程, 结构化辩论
-
 
 ---
 

@@ -1,7 +1,7 @@
 # 💻 C# 热门项目 - 第 3 页
 
 > 使用 C# 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **367** 个项目
 （第 3/4 页）
@@ -33,8 +33,6 @@
 
 **Topics**：ant-design, ant-design-blazor, antd, blazor, blazor-components, blazor-server, blazor-webassembly, dotnet, hacktoberfest, wasm, webassembly
 
-
-
 ---
 
 ### 202. MessagePack-CSharp/MessagePack-CSharp
@@ -60,8 +58,6 @@ Extremely Fast MessagePack Serializer for C#(.NET, .NET Core, Unity, Xamarin). /
 
 
 **Topics**：c-sharp, lz4, messagepack, msgpack, serialization, serializer, unity, xamarin
-
-
 
 ---
 
@@ -89,9 +85,6 @@ Xray、V2ray、木马程序、NaiveProxy、Trojan-Go、ShadowsocksR（SSR）、S
 
 **Topics**：ipv6, mtproto-proxy, mtproto-tls, naiveproxy, proxy, shadowrocket, shadowsocks, shadowsocks-libev, shadowsocksr, ssr, ssr-tls-caddy, trojan, trojan-go, v2ray, v2ray-tls, v2rayng, vpn, websocket-tls, windows-v2ray, xray
 
-**中文Topics**：ipv6, mtproto-proxy, mtproto-tls, naiveproxy, proxy, shadowrocket, shadowsocks, shadowsocks-libev, shadowsocksr, ssr, ssr-tls-caddy, 特洛伊木马, trojan-go, v2ray, v2ray-tls, v2rayng, vpn, websocket-tls, windows-v2ray, xray
-
-
 ---
 
 ### 204. naudio/NAudio
@@ -117,8 +110,6 @@ Audio and MIDI library for .NET
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -146,8 +137,6 @@ Audio and MIDI library for .NET
 
 **Topics**：clickhouse, mongodb, mysql, oralce, orm, postgresql, sqlite, sqlsever
 
-
-
 ---
 
 ### 206. louthy/language-ext
@@ -173,8 +162,6 @@ C# 纯函数式编程框架 - 来获取声明式编程吧！
 
 
 **Topics**：ad-hoc-polymorphism, applicative, bcl, c-sharp, f-sharp, functional-languages, functional-programming, functor, higher-kinded-types, immutable-collections, immutable-types, language-ext, lenses, monad, monad-transformers, monads, monoid, records, semigroup, structural-equality
-
-
 
 ---
 
@@ -202,8 +189,6 @@ Thoughtfully architected, obscenely fast, thoroughly enjoyable web services for 
 
 **Topics**：c-sharp, csv, framework, high-performance, json, mq, net-framework, netcore, soap, web, webservices, xml
 
-
-
 ---
 
 ### 208. thebookisclosed/ViVe
@@ -229,8 +214,6 @@ C# 库和控制台应用程序，用于使用 Windows 10 版本 2004 及更高�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -258,8 +241,6 @@ OpenCV wrapper for .NET
 
 **Topics**：computer-vision, dotnet, dotnetstandard, image-processing, machine-learning, native-bindings, nuget, nuget-packages, opencv, opencvsharp, wrapper
 
-
-
 ---
 
 ### 210. STranslate/STranslate
@@ -285,8 +266,6 @@ A ready-to-go translation ocr tool developed with WPF/WPF 开发的一款即用�
 
 
 **Topics**：ocr, plugin, stranslate, translate, wpf
-
-
 
 ---
 
@@ -314,8 +293,6 @@ Unity 中的第一人称多人射击游戏示例项目
 
 **Topics**：-
 
-
-
 ---
 
 ### 212. danielgerlag/workflow-core
@@ -341,8 +318,6 @@ Lightweight workflow engine for .NET Standard
 
 
 **Topics**：hacktoberfest, saga, saga-transactions, workflow, workflow-engine
-
-
 
 ---
 
@@ -370,8 +345,6 @@ Microsoft 构建引擎 (MSBuild) 是 .NET 和 Visual Studio 的构建平台。
 
 **Topics**：build, hacktoberfest, help-wanted, microsoft, msbuild, visual-studio
 
-
-
 ---
 
 ### 214. devlooped/moq
@@ -397,8 +370,6 @@ The most popular and friendly mocking framework for .NET
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -426,8 +397,6 @@ SharpKeys 是一种管理注册表项的实用程序，允许 Windows 将一个�
 
 **Topics**：keyboard, keyboard-mapping, remap, utilities
 
-
-
 ---
 
 ### 216. builtbybel/FlyOOBE
@@ -453,8 +422,6 @@ Fly through your Windows 11 setup 🐝
 
 
 **Topics**：belim, fly-oo-bee, flyby11, flyoobe, flyoobe-fly-oobe-fly-oobe-flyoobe
-
-
 
 ---
 
@@ -482,8 +449,6 @@ Fast persistent recoverable log and key-value store + cache, in C# and C++.
 
 **Topics**：concurrent, hash-table, indexing, key-value-store, library, logging, multi-threaded, persistent, recoverable
 
-
-
 ---
 
 ### 218. Live-Charts/Live-Charts
@@ -509,8 +474,6 @@ Simple, flexible, interactive & powerful charts, maps and gauges for .Net
 
 
 **Topics**：chart, data-visualization, maps, uwp, winforms, wpf
-
-
 
 ---
 
@@ -538,8 +501,6 @@ Aspire 是用于代码优先、可扩展、可观察的开发和部署的工具�
 
 **Topics**：cloud, dotnet, hacktoberfest, python, typescript
 
-
-
 ---
 
 ### 220. MirrorNetworking/Mirror
@@ -565,8 +526,6 @@ Aspire 是用于代码优先、可扩展、可观察的开发和部署的工具�
 
 
 **Topics**：games, hlapi, kcp, libuv, mirror, mmo, mmorpg, mmos, networking, tcp, telepathy, udp, ummorpg, unet, unity
-
-
 
 ---
 
@@ -594,8 +553,6 @@ Swagger tools for documenting API's built on ASP.NET Core
 
 **Topics**：-
 
-
-
 ---
 
 ### 222. dotnet-state-machine/stateless
@@ -621,8 +578,6 @@ A simple library for creating state machines in C# code
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -650,8 +605,6 @@ A library for patching, replacing and decorating .NET and Mono methods during ru
 
 **Topics**：cil, csharp, detour, detours, dotnet, monkey-patching, mono, non-destructive, patcher, runtime, unity
 
-
-
 ---
 
 ### 224. graphql-dotnet/graphql-dotnet
@@ -677,8 +630,6 @@ GraphQL for .NET
 
 
 **Topics**：api, dotnet-core, graphiql, graphql, graphql-dotnet
-
-
 
 ---
 
@@ -706,8 +657,6 @@ s&box 是一款现代游戏引擎，基于 Valve 的 Source 2 和最新的 .NET 
 
 **Topics**：gamedev, sbox, source2
 
-
-
 ---
 
 ### 226. andrewmd5/Borderless-Gaming
@@ -733,8 +682,6 @@ Play your favorite games in a borderless window; no more time consuming alt-tabs
 
 
 **Topics**：borderless, c-sharp, directx, games, steam
-
-
 
 ---
 
@@ -762,8 +709,6 @@ Machine learning, computer vision, statistics and general scientific computing f
 
 **Topics**：c-sharp, computer-vision, ffmpeg, framework, image-processing, machine-learning, neural-network, nuget, statistics, support-vector-machines, unity3d, visual-studio
 
-
-
 ---
 
 ### 228. immense/Remotely
@@ -790,8 +735,6 @@ A remote control and remote scripting solution, built with .NET 8, Blazor, and S
 
 **Topics**：-
 
-
-
 ---
 
 ### 229. anjoy8/Blog.Core
@@ -815,9 +758,6 @@ A remote control and remote scripting solution, built with .NET 8, Blazor, and S
 
 
 **Topics**：aop, autofac, automapper, cors, dependency-injection, dto, ioc, jwt, net7, netcore, netcore-vue, netcore-webapi, rbac, rbac-roles, redis, repository, sqlsugar, sqlsugarcore, swagger, t4
-
-**中文Topics**：奥普, 自动法, 自动文件夹, 科尔斯, 依赖注入, dto, 国际奥委会, jwt, 网7, 网络核心, netcore-vue, netcore-webapi, 受体巴克, rbac角色, redis, 存储库, sqlsugar, sqlsugarcore, 昂首阔步, t4
-
 
 ---
 
@@ -843,8 +783,6 @@ A remote control and remote scripting solution, built with .NET 8, Blazor, and S
 
 **Topics**：-
 
-
-
 ---
 
 ### 231. LorisYounger/VPet
@@ -868,9 +806,6 @@ A remote control and remote scripting solution, built with .NET 8, Blazor, and S
 
 
 **Topics**：desktop-pet, wpf
-
-**中文Topics**：桌面宠物, 工作组
-
 
 ---
 
@@ -898,8 +833,6 @@ Northwind Traders 是一个使用 ASP.NET Core 和 Entity Framework Core 构建�
 
 **Topics**：aspnet-core, clean-architecture, code-first, entity-framework-core, northwind-database
 
-
-
 ---
 
 ### 233. Prowlarr/Prowlarr
@@ -926,9 +859,6 @@ Prowlarr 是一个索引器管理器/代理，构建在流行的 *arr .net/react
 
 **Topics**：hacktoberfest, indexer, nzb, radarr, sonarr, torrent
 
-**中文Topics**：黑客啤酒节, 索引器, 新西兰银行, 雷达, 声纳, 激流
-
-
 ---
 
 ### 234. Orbmu2k/nvidiaProfileInspector
@@ -952,8 +882,6 @@ Prowlarr 是一个索引器管理器/代理，构建在流行的 *arr .net/react
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -979,8 +907,6 @@ Prowlarr 是一个索引器管理器/代理，构建在流行的 *arr .net/react
 
 **Topics**：-
 
-
-
 ---
 
 ### 236. shadowsocksr-backup/shadowsocksr-csharp
@@ -1004,8 +930,6 @@ Prowlarr 是一个索引器管理器/代理，构建在流行的 *arr .net/react
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1033,8 +957,6 @@ OfficeCLI 是第一个也是最好的 Office 套件，专为 AI 代理构建，�
 
 **Topics**：agent, ai, cli, office, openclaw, skills
 
-
-
 ---
 
 ### 238. ClosedXML/ClosedXML
@@ -1060,8 +982,6 @@ ClosedXML 是一个用于读取、操作和写入 Excel 2007+（.xlsx、.xlsm）
 
 
 **Topics**：closedxml, excel, hacktoberfest, hacktoberfest2020, openxml, xlsm, xlsx
-
-
 
 ---
 
@@ -1089,8 +1009,6 @@ Automate SSL/TLS certificates on Windows with ease
 
 **Topics**：acme, acme-v2, certificates, cli, csharp, exchange, iis, rds, windows, winrm
 
-
-
 ---
 
 ### 240. ChilliCream/graphql-platform
@@ -1116,8 +1034,6 @@ Welcome to the home of the Hot Chocolate GraphQL server for .NET, the Strawberry
 
 
 **Topics**：asp-net, asp-net-core, c-sharp, dataloader, dotnet, dotnet-core, facebook, graphql, graphql-client, graphql-dotnet, graphql-fusion, graphql-gateway, graphql-ide, graphql-parser, graphql-server, graphql-syntax, greendonut, hotchocolate, resolver, strawberryshake
-
-
 
 ---
 
@@ -1145,8 +1061,6 @@ Render particle effect in UnityUI(uGUI). Maskable, sortable, and no extra Camera
 
 **Topics**：component, effects, particle, particle-system, ugui, ui, unity, unity3d
 
-
-
 ---
 
 ### 242. canton7/SyncTrayzor
@@ -1172,8 +1086,6 @@ Windows 托盘实用程序/文件系统观察程序/Syncthing 启动程序
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1201,8 +1113,6 @@ Git 的虚拟文件系统：在企业规模启用 Git
 
 **Topics**：-
 
-
-
 ---
 
 ### 244. PhilippC/keepass2android
@@ -1228,8 +1138,6 @@ Password manager app for Android
 
 
 **Topics**：android, keepass, keepass2, keepass2android, password-manager
-
-
 
 ---
 
@@ -1257,8 +1165,6 @@ KurrentDB 是一个专为现代软件应用程序和事件驱动架构而设计�
 
 **Topics**：cqrs, database, event-sourcing, event-store, eventsourcing, eventstore
 
-
-
 ---
 
 ### 246. Shane32/QRCoder
@@ -1284,8 +1190,6 @@ A pure C# Open Source QR Code implementation
 
 
 **Topics**：barcode, c-sharp, csharp, girocode, qrcode, qrcode-generator, qrcoder-generator, swissqrcode
-
-
 
 ---
 
@@ -1313,8 +1217,6 @@ DPI 感知鼠标在屏幕上移动
 
 **Topics**：-
 
-
-
 ---
 
 ### 248. JoshClose/CsvHelper
@@ -1340,8 +1242,6 @@ Library to help reading and writing CSV files
 
 
 **Topics**：hacktoberfest
-
-
 
 ---
 
@@ -1369,8 +1269,6 @@ A simple, cross platform, modulith ecommerce system built on .NET
 
 **Topics**：angularjs, aspnetcore, cross-platform, csharp, dotnet, ecommerce, entity-framework-core, hacktoberfest, modular, modulith, shopping-cart
 
-
-
 ---
 
 ### 250. 1Remote/1Remote
@@ -1396,8 +1294,6 @@ One Remote Access Manager to Rule Them All
 
 
 **Topics**：rdp, remote-control, remote-desktop, sftp, ssh, vnc, windows, windows-app, wpf-application
-
-
 
 ---
 
@@ -1425,8 +1321,6 @@ MQTTnet 是一个用于基于 MQTT 通信的高性能 .NET 库。它提供了 MQ
 
 **Topics**：anycpu, broker, communication, csharp, iot, iot-framework, iot-platform, mqtt, mqtt-broker, mqtt-client, mqtt-protocol, mqtt-server, net, netcore, netframework, nuget, tcp, tls, uwp
 
-
-
 ---
 
 ### 252. pythonnet/pythonnet
@@ -1452,8 +1346,6 @@ Python for .NET 是一个包，它为 Python 程序员提供了与 .NET 公共�
 
 
 **Topics**：clr, csharp, dotnet, ffi, hacktoberfest, mono, python, pythonnet
-
-
 
 ---
 
@@ -1481,8 +1373,6 @@ Context-aware AI assistant for your desktop. Ready to respond intelligently, sea
 
 **Topics**：ai, ai-agents, ai-assistant, avalonia, claude, deepseek, desktop-app, flow-state, gemini, hermes-agent, mcp, openai, openclaw, personal
 
-
-
 ---
 
 ### 254. VeriorPies/ParrelSync
@@ -1508,8 +1398,6 @@ Context-aware AI assistant for your desktop. Ready to respond intelligently, sea
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1537,8 +1425,6 @@ Canonical actor model implementation for .NET with local + distributed actors in
 
 **Topics**：actor, actor-model, akka, akkadotnet, c-sharp, cluster, concurrency, distributed-programming, dotnet, reactive
 
-
-
 ---
 
 ### 256. NickvisionApps/Parabolic
@@ -1565,8 +1451,6 @@ Download web video and audio
 
 **Topics**：csharp, downloader, flathub, gnome, gtk4, libadwaita, music, videos, windows, windowsappsdk, winui3, youtube, youtube-dl, yt-dlp
 
-
-
 ---
 
 ### 257. k8gege/Ladon
@@ -1590,9 +1474,6 @@ Ladon大型内网渗透扫描器，PowerShell、Cobalt Strike插件、内存加�
 
 
 **Topics**：brute-force, exp, exploit, getshell, hack, hacking, ipscanner, ladon, netscan, password, pentest, poc, portscan, scanner, security, security-scanner, security-tools, tools
-
-**中文Topics**：brute-force, 经验值, 开发, 获取shell, 黑客, 黑客攻击, ip扫描仪, 谷仓, 网络扫描, 密码, 渗透测试, 波克, 端口扫描, 扫描器, 安全, 安全扫描仪, 安全工具, 工具
-
 
 ---
 
@@ -1620,8 +1501,6 @@ Windows 上《炉石传说》的套牌追踪器和套牌管理器
 
 **Topics**：c-sharp, deck-tracker, game, hdt, hearthsim, hearthstone, hearthstone-deck-tracker, overlay, wpf
 
-
-
 ---
 
 ### 259. FastEndpoints/FastEndpoints
@@ -1647,8 +1526,6 @@ A light-weight REST API development framework for ASP.NET 8 and newer.
 
 
 **Topics**：aspnet, fastendpoints, minimal-api, repr-pattern, vertical-slice-architecture, web-api
-
-
 
 ---
 
@@ -1676,8 +1553,6 @@ Protocol Buffers library for idiomatic .NET
 
 **Topics**：-
 
-
-
 ---
 
 ### 261. liangxiegame/QFramework
@@ -1703,8 +1578,6 @@ Godot/Unity3D系统设计架构
 
 
 **Topics**：frameworks, game-dev, godot, godot-addon, godot-engine, godot-plugin, godot4, godotengine, qframework, u3d, unity, unity-3d, unity-asset, unity-editor, unity-framework, unity-scripts, unity2d, unity3d, unity3d-framework, unity3d-plugin
-
-
 
 ---
 
@@ -1732,8 +1605,6 @@ A server-side library for sending Push Notifications to iOS (iPhone/iPad APNS), 
 
 **Topics**：-
 
-
-
 ---
 
 ### 263. praeclarum/sqlite-net
@@ -1759,8 +1630,6 @@ Simple, powerful, cross-platform SQLite client and ORM for .NET
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1788,8 +1657,6 @@ Docker images and test runners that replicate the live AWS Lambda environment
 
 **Topics**：-
 
-
-
 ---
 
 ### 265. dotnetcore/Util
@@ -1813,9 +1680,6 @@ Util是一个.Net平台下的应用框架，旨在提升中小团队的开发能
 
 
 **Topics**：angular, aspnetcore, dotnetcore, efcore, framework, ng-zorro, taghelper
-
-**中文Topics**：angular, ASPNET核心, 点网核心, 埃弗科雷, 框架, 奥夫佐罗, 标签助手
-
 
 ---
 
@@ -1843,8 +1707,6 @@ Windows Forms 是一个用于构建 Windows 桌面应用程序的 .NET UI 框架
 
 **Topics**：desktop, hacktoberfest, help-wanted, windows-forms, winforms
 
-
-
 ---
 
 ### 267. mono/SkiaSharp
@@ -1871,8 +1733,6 @@ SkiaSharp 是基于 Google 的 Skia 图形库的 .NET 平台跨平台 2D 图形 
 
 **Topics**：android, cross-platform, dot-net, dotnet, graphics, hacktoberfest, ios, macos, skia, skiasharp, windows, xamarin
 
-
-
 ---
 
 ### 268. hanmin0822/MisakaTranslator
@@ -1896,9 +1756,6 @@ SkiaSharp 是基于 Google 的 Skia 图形库的 .NET 平台跨平台 2D 图形 
 
 
 **Topics**：comic, csharp, galgame, manga, manga-reader, translate, translator, visual-novel
-
-**中文Topics**：漫画, 夏普, 加尔游戏, 漫画, 漫画阅读器, 翻译, 翻译者, 视觉小说
-
 
 ---
 
@@ -1926,8 +1783,6 @@ SkiaSharp 是基于 Google 的 Skia 图形库的 .NET 平台跨平台 2D 图形 
 
 **Topics**：angle-bracket, anglesharp, c-sharp, dom, hacktoberfest, html, library, linq, parser
 
-
-
 ---
 
 ### 270. dorssel/usbipd-win
@@ -1953,8 +1808,6 @@ Windows software for sharing locally connected USB devices to other machines, in
 
 
 **Topics**：hyper-v, usb, usbip, usbip-win, usbipd, windows, wsl, wsl2
-
-
 
 ---
 
@@ -1982,8 +1835,6 @@ Trying to tame the three-headed dog.
 
 **Topics**：kerberos
 
-
-
 ---
 
 ### 272. gerardog/gsudo
@@ -2009,8 +1860,6 @@ Windows 版须藤
 
 
 **Topics**：command-line, elevate, elevated-commands, elevated-permissions, powershell, runas, sudo, sudo-for-windows, terminal, uac, windows, wsl
-
-
 
 ---
 
@@ -2038,8 +1887,6 @@ Beautiful, interactive charts, maps, and gauges. One API for every .NET UI frame
 
 **Topics**：-
 
-
-
 ---
 
 ### 274. kwsch/PKHeX
@@ -2065,8 +1912,6 @@ Pokémon Save File Editor
 
 
 **Topics**：class-library, converter, csharp, database, nintendo-hacking, pkhex, pokemon, save-editor, validator, winforms
-
-
 
 ---
 
@@ -2094,8 +1939,6 @@ Windows 版电报
 
 **Topics**：mtproto, secret-chats, telegram, tgcalls, unigram, universal, uwp, windows
 
-
-
 ---
 
 ### 276. rmcrackan/Libation
@@ -2121,8 +1964,6 @@ Libation: Liberate your Library
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2150,8 +1991,6 @@ Emby Server 是一款个人媒体服务器，几乎所有设备上都有应用�
 
 **Topics**：-
 
-
-
 ---
 
 ### 278. QianMo/Unity-Design-Pattern
@@ -2177,8 +2016,6 @@ Emby Server 是一款个人媒体服务器，几乎所有设备上都有应用�
 
 
 **Topics**：bridge-pattern, command-pattern, csharp-design-patterns, csharp-resources, design-pattern, design-patterns, facade-pattern, factory-pattern, game-development, game-programming, game-programming-pattern, iterator-pattern, mediator-pattern, memento-pattern, pool-pattern, singleton-pattern, unity, unity-design-pattern, unity3d, visitor-pattern
-
-
 
 ---
 
@@ -2206,8 +2043,6 @@ Flexible and versatile OAuth 2.0/OpenID Connect stack for .NET
 
 **Topics**：aspnetcore, dotnet, oauth2, openidconnect
 
-
-
 ---
 
 ### 280. xoofx/markdig
@@ -2233,8 +2068,6 @@ A fast, powerful, CommonMark compliant, extensible Markdown processor for .NET
 
 
 **Topics**：commonmark, commonmark-parsing, csharp, dotnet, dotnetcore, gfm, markdown, markdown-flavors, markdown-parser, markdown-processor, markdown-to-html
-
-
 
 ---
 
@@ -2262,8 +2095,6 @@ Tye 是一款使微服务和分布式应用程序的开发、测试和部署变�
 
 **Topics**：-
 
-
-
 ---
 
 ### 282. Lidarr/Lidarr
@@ -2289,8 +2120,6 @@ Looks and smells like Sonarr but made for music.
 
 
 **Topics**：hacktoberfest, music, nzb, torrent
-
-
 
 ---
 
@@ -2318,8 +2147,6 @@ Greenshot for Windows - for more information look here:
 
 **Topics**：hacktoberfest, hacktoberfest2021
 
-
-
 ---
 
 ### 284. sourcegit-scm/sourcegit
@@ -2346,8 +2173,6 @@ Windows/macOS/Linux GUI client for GIT users
 
 **Topics**：cross-platform, git, git-gui, gui
 
-
-
 ---
 
 ### 285. SpaceTimee/Sheas-Cealer
@@ -2371,9 +2196,6 @@ Just Ceal It (可用于无代理合法抵御网络监听和开展网络研究)
 
 
 **Topics**：cealer, sheas, sni, tool
-
-**中文Topics**：密封剂, 站着, 斯尼, 工具
-
 
 ---
 
@@ -2401,8 +2223,6 @@ Just Ceal It (可用于无代理合法抵御网络监听和开展网络研究)
 
 **Topics**：csharp, malware-protection, uac-authorization, windows, wpf
 
-
-
 ---
 
 ### 287. ramjke/Translumo
@@ -2428,8 +2248,6 @@ Advanced real-time screen translator for games, hardcoded subtitles in videos, s
 
 
 **Topics**：autotranslate, easyocr, game-translation, mlnet, ocr, translation
-
-
 
 ---
 
@@ -2457,8 +2275,6 @@ Unity 的属性扩展
 
 **Topics**：attributes, extension, naughty, unity3d, unity3d-editor, unity3d-plugin
 
-
-
 ---
 
 ### 289. builtbybel/Bloatynosy
@@ -2484,8 +2300,6 @@ The Bloaty and the Nosy: No Bloat, No Problem!
 
 
 **Topics**：bloatynosy, debloat, windows-10, windows-11
-
-
 
 ---
 
@@ -2513,8 +2327,6 @@ Windows下的冲突客户端，支持Mihomo
 
 **Topics**：-
 
-
-
 ---
 
 ### 291. cmliu/SubsCheck-Win-GUI
@@ -2540,8 +2352,6 @@ SubsCheck 为Windows 用户设计的GUI 程序界面。
 
 
 **Topics**：proxypool
-
-
 
 ---
 
@@ -2569,8 +2379,6 @@ Covenant 是一个面向红队成员的协作 .NET C2 框架。
 
 **Topics**：c2, covenant, dotnet, dotnet-core, red-team
 
-
-
 ---
 
 ### 293. autofac/Autofac
@@ -2596,8 +2404,6 @@ An addictive .NET IoC container
 
 
 **Topics**：autofac, c-sharp, dependency-injection, ioc-container, netcore, netstandard
-
-
 
 ---
 
@@ -2625,8 +2431,6 @@ Lightweight and fast library written in C# for reading Microsoft Excel files
 
 **Topics**：csharp, dotnet, excel, parser, xls, xlsb, xlsx
 
-
-
 ---
 
 ### 295. Ponderfly/GoogleTranslateIpCheck
@@ -2650,8 +2454,6 @@ Lightweight and fast library written in C# for reading Microsoft Excel files
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2679,8 +2481,6 @@ Share and collaborate by syncing with any Git repository instantly. Linux, macOS
 
 **Topics**：collaboration, cross-platform, dropbox, git, git-lfs, gnome, linux, privacy, self-hosted, sharing, sparkleshare, sync, version-control
 
-
-
 ---
 
 ### 297. microsoft/perfview
@@ -2706,9 +2506,6 @@ PerfView 是一个 CPU 和内存性能分析工具
 
 
 **Topics**：dotnet, dotnet-core, performance, performance-analysis, windows
-
-**中文Topics**：点网, dotnet 核心, 性能, 绩效分析, windows
-
 
 ---
 
@@ -2736,8 +2533,6 @@ xUnit.net 是一个免费、开源、以社区为中心的 .NET 单元测试工�
 
 **Topics**：c-sharp, dotnet, unit-testing, xunit
 
-
-
 ---
 
 ### 299. dotnet/Silk.NET
@@ -2764,8 +2559,6 @@ The high-speed OpenGL, OpenCL, OpenAL, OpenXR, GLFW, SDL, Vulkan, Assimp, WebGPU
 
 **Topics**：3d, audio, csharp, game-development, glfw, graphics, graphics-library, haptics, native, openal, opencl, opengl, scientific-visualization, silk, vulkan, webgpu, wgpu
 
-
-
 ---
 
 ### 300. sshnet/SSH.NET
@@ -2791,8 +2584,6 @@ SSH.NET 是一个针对 .NET 的 Secure Shell (SSH) 库，针对并行性进行�
 
 
 **Topics**：network, scp, sftp, ssh
-
-
 
 ---
 

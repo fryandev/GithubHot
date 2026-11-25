@@ -1,7 +1,7 @@
 # 💻 Mojo 热门项目
 
 > 使用 Mojo 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1** 个项目
 
@@ -32,9 +32,6 @@ Modular 平台（包含 MAX 和 Mojo）
 
 
 **Topics**：ai, language, machine-learning, max, modular, mojo, programming-language
-
-**中文Topics**：["ai", "language", "machine-learning", "max", "modular", "mojo", "programming-language"]
-
 
 ---
 

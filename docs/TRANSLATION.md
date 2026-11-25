@@ -1,6 +1,6 @@
 # 🌐 翻译工作流说明
 
-本文档说明 GithubHot 项目中英文内容（项目简介、Topics）的批量翻译流程。
+本文档说明 GithubHot 项目中英文项目简介的批量翻译流程。
 
 当前系统使用 **多后端自动翻译器**（`deep_translator.GoogleTranslator` + `googletrans`）通过 CLI 一键执行，替代了早期的人工 Agent 分批翻译流程。
 
@@ -9,10 +9,11 @@
 ## 一、设计原则
 
 1. **保留原文 + 添加译文**：英文原文和中文译文同时保留在数据库中
-2. **技术专有名词不翻译**：`python`、`api`、`react`、`docker`、`kubernetes`、`llm`、`mcp` 等保持英文
-3. **中文原文智能识别**：如果项目简介本身就是中文，则直接保留，不做"翻译"
-4. **多线程并行**：默认 5 线程并发，充分利用免费翻译接口的吞吐量
-5. **自动降级**：主译器（Google）限流或失败时，自动切换到备选译器（googletrans）
+2. **专有名词修正**：机翻产出的错误译名（`克劳德代码`、`美人鱼`、`编码剂`、`线束` 等）按 `TERM_FIXES` 换成正确写法，`python`、`api`、`mcp` 这类名词保持英文
+3. **Topics 不翻译**：GitHub topics 是标识符，保留英文原文
+4. **中文原文智能识别**：如果项目简介本身就是中文，则直接保留，不做"翻译"
+5. **多线程并行**：默认 5 线程并发，充分利用免费翻译接口的吞吐量
+6. **自动降级**：主译器（Google）限流或失败时，自动切换到备选译器（googletrans）
 
 ---
 
@@ -45,27 +46,37 @@
 - **MLX 本地模型**（推荐）：基于 `mlx_lm.server` 启动本地 API 服务，翻译质量最佳，无网络/速率限制。需预先启动服务：`mlx_lm.server --model ~/mlx-env/models/Hy-MT2-7B-4bit --host 0.0.0.0 --port 8080`
 - **线程安全**：Google 后端每次调用创建独立实例；MLX 后端使用线程锁保证单线程调用
 - **字符截断**：单条文本上限约 4000 字符，超长自动截断
-- **Topics 白名单**：`TECH_KEYWORDS` 集合包含 120+ 技术专有名词，命中时不翻译
+- **Topics 处理**：GitHub topics 是标识符（`ai-agents`、`claude-skill` 这类带连字符的短标识），整体保留英文原文，不再送进翻译接口
 
-### 2.2 技术名词白名单（节选）
+### 2.2 误译修正表 `TERM_FIXES`
+
+机翻引擎不认识产品名和行话，会把 `Claude` 译成「克劳德」、`Mermaid` 译成「美人鱼」、`agent skills` 译成「座席技能」。翻译结果返回后按下面的表逐条替换，长词排在短词之前：
 
 ```python
-TECH_KEYWORDS = {
-    "python", "javascript", "typescript", "java", "go", "rust", "c++",
-    "react", "vue", "angular", "docker", "kubernetes", "k8s",
-    "aws", "gcp", "azure", "git", "github", "linux", "nginx",
-    "tensorflow", "pytorch", "api", "rest", "graphql", "grpc",
-    "json", "xml", "yaml", "cli", "gui", "sdk", "ide",
-    "ai", "ml", "llm", "nlp", "cv", "ocr", "rag",
-    "blockchain", "web3", "gpu", "cpu", "wasm",
-    "oauth", "jwt", "crud", "mvc", "orm",
-    "ui", "ux", "webpack", "vite", "jest", "pytest",
-    "prometheus", "grafana", "kafka", "rabbitmq",
-    "openai", "anthropic", "claude", "gpt", "gemini",
-    "huggingface", "mcp", "copilot", "cursor",
-    "open-source", "oss", ...
-}
+TERM_FIXES = [
+    ("克劳德·代码", "Claude Code"),
+    ("克劳德代码", "Claude Code"),
+    ("克劳德密码", "Claude Code"),
+    ("克劳德技能", "Claude skill"),
+    ("克劳德", "Claude"),
+    ("美人鱼-替代品", "Mermaid 替代方案"),
+    ("美人鱼的污迹", "Mermaid 风格"),
+    ("美人鱼", "Mermaid"),
+    ("编码剂线束", "coding agent harness"),
+    ("编码代理线束", "coding agent harness"),
+    ("编码剂", "coding agent"),
+    ("座席技能", "agent skill"),
+    ("代理技能", "agent skill"),
+    ("座席", "agent"),
+    ("浏览器线束", "浏览器 harness"),
+    ("代理线束", "agent harness"),
+    ("线束工程", "harness 工程"),
+    ("线束构建器", "harness 构建器"),
+    ("开源线束", "开源 harness"),
+]
 ```
+
+`线束` 只在上述固定搭配里替换，`WireViz` 的「电缆和线束」保持原样。
 
 ---
 
@@ -109,6 +120,14 @@ PYTHONPATH=src python -m github_hot.cli translate --workers 10
 PYTHONPATH=src python -m github_hot.cli translate --workers 3  # 降低速率避免限流
 ```
 
+### 3.4 修正已有译文中的误译
+
+```bash
+PYTHONPATH=src python -m github_hot.cli fix-translations
+```
+
+该命令按 `TERM_FIXES` 修正全部已有 `description_zh`，并清空历史遗留的 `topics_zh`，不需要联网。
+
 ---
 
 ## 四、补录场景的翻译
@@ -121,7 +140,7 @@ PYTHONPATH=src python -m github_hot.cli translate --workers 3  # 降低速率避
 |---|---|
 | **Trend 补录** | `backfill-trends` 将外部趋势榜单中的新项目录入数据库 |
 | **手动新增** | 通过 `fetch` 或 `fetch-graphql` 抓取了新的仓库 |
-| **翻译质量修复** | 发现大量错误翻译（如 "法学硕士" → "LLM"），清空 `description_zh` 后重翻 |
+| **翻译质量修复** | 发现系统性误译时先执行 `fix-translations`；术语表覆盖不到时清空 `description_zh` 重翻 |
 
 ### 4.2 补录后完整刷新流程
 
@@ -165,61 +184,20 @@ WHERE description_zh IS NULL
 
 ## 六、常见问题修复
 
-### 6.1 批量修复错误翻译
+### 6.1 批量修正已有译文
 
-当发现某个术语被系统性误译时（如 "LLM" → "法学硕士"），可直接 SQL 修复：
-
-```bash
-PYTHONPATH=src python3 -c "
-from github_hot.database import Database
-db = Database()
-
-# 统计受影响项目
-count = db.conn.execute('''
-    SELECT COUNT(*) FROM projects
-    WHERE description_zh LIKE '%法学硕士%'
-       OR topics_zh LIKE '%法学硕士%'
-''').fetchone()[0]
-print(f'受影响项目: {count}')
-
-# 执行替换
-db.conn.execute('''
-    UPDATE projects
-    SET description_zh = REPLACE(description_zh, '法学硕士', 'LLM'),
-        topics_zh = REPLACE(topics_zh, '法学硕士', 'LLM')
-    WHERE description_zh LIKE '%法学硕士%'
-       OR topics_zh LIKE '%法学硕士%'
-''')
-db.conn.commit()
-
-# 重新生成文档
-import subprocess
-subprocess.run(['PYTHONPATH=src', 'python', '-m', 'github_hot.cli', 'generate'])
-"
-```
-
-### 6.2 添加新的技术名词到白名单
-
-编辑 `src/github_hot/translator.py` 中的 `TECH_KEYWORDS` 集合，添加新名词后：
+`fix-translations` 把库里所有 `description_zh` 过一遍 `TERM_FIXES`，替换掉已知的错误译名，同时清空历史遗留的 `topics_zh`：
 
 ```bash
-# 清空受影响项目的翻译，让下次 translate 命令自动重翻
-PYTHONPATH=src python3 -c "
-from github_hot.database import Database
-db = Database()
-db.conn.execute(\"\"
-    UPDATE projects
-    SET description_zh = NULL, topics_zh = NULL
-    WHERE topics LIKE '%新名词%'
-       OR description LIKE '%新名词%'
-\"\")
-db.conn.commit()
-print('已清空，执行 translate 命令重新翻译')
-"
-
-PYTHONPATH=src python -m github_hot.cli translate
+PYTHONPATH=src python -m github_hot.cli fix-translations
 PYTHONPATH=src python -m github_hot.cli generate
 ```
+
+### 6.2 补充新的误译词条
+
+发现新的系统性误译时，把「错误写法 → 正确写法」加进 `src/github_hot/translator.py` 的 `TERM_FIXES`。长词必须排在短词之前，否则会被短词提前命中（`克劳德代码` 要先于 `克劳德`）。加完后执行 `fix-translations` 修正存量数据，之后新翻译的内容会自动套用同一张表。
+
+替换表只放不会与其他含义冲突的词条。像 `线束`（也被用作电缆线束）、`代币`（也被用作区块链代币）这类有正常含义的词，只写固定搭配，不做单字替换。
 
 ---
 
@@ -247,16 +225,16 @@ ORDER BY RANDOM()
 LIMIT 10;
 ```
 
-### 7.3 检查 Topics 翻译
+### 7.3 检查残留的旧话题译文
 
 ```sql
-SELECT full_name, topics, topics_zh
+SELECT full_name, topics_zh
 FROM projects
-WHERE topics_zh != ''
-  AND topics != topics_zh
-ORDER BY RANDOM()
+WHERE topics_zh IS NOT NULL AND topics_zh != ''
 LIMIT 10;
 ```
+
+正常结果为空。若仍有数据，执行 `fix-translations` 清空。
 
 ---
 

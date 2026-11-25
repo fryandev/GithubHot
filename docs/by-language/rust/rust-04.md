@@ -1,7 +1,7 @@
 # 💻 Rust 热门项目 - 第 4 页
 
 > 使用 Rust 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **544** 个项目
 （第 4/6 页）
@@ -33,8 +33,6 @@
 
 **Topics**：ccze, colorizer, colors, file, follow, grc, highlighter, less, log, log-file, logfile, syntax-highlighting, tail
 
-
-
 ---
 
 ### 302. youki-dev/youki
@@ -60,8 +58,6 @@ A container runtime written in Rust
 
 
 **Topics**：containers, docker, kubernetes, oci, rust
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Friendly and fast tool for sending HTTP requests
 
 **Topics**：api-testing, cli, developer-tools, http-client, rust, terminal
 
-
-
 ---
 
 ### 304. cantino/mcfly
@@ -116,8 +110,6 @@ Fly through your shell history. Great Scott!
 
 
 **Topics**：history, rust, search, shell
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Fly through your shell history. Great Scott!
 
 **Topics**：3d, cube, cubeworld, game, gfx-rs, multiplayer, procedural-generation, rpg, rust, terrain, voxel
 
-
-
 ---
 
 ### 306. prefix-dev/pixi
@@ -172,8 +162,6 @@ Powerful system-level package manager for Linux, macOS and Windows written in Ru
 
 
 **Topics**：conda, conda-environment, conda-packages, package-management, package-manager, package-manager-tool, python-virtual-environment, rust, rust-lang
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Rust 的应用程序级别跟踪。
 
 **Topics**：diagnostics, logging, logging-and-metrics, logging-facade, logging-library, rust, rust-lang, tracing
 
-
-
 ---
 
 ### 308. NVIDIA/OpenShell
@@ -228,8 +214,6 @@ OpenShell 是自主 AI 代理的安全、私有运行时。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -257,8 +241,6 @@ A CLI tool to convert your codebase into a single LLM prompt with source tree, p
 
 **Topics**：ai, chatgpt, claude, cli, command-line, command-line-tool, gpt, llm, prompt, prompt-engineering, prompt-generator, prompt-toolkit, rust
 
-
-
 ---
 
 ### 310. parcel-bundler/lightningcss
@@ -285,8 +267,6 @@ An extremely fast CSS parser, transformer, bundler, and minifier written in Rust
 
 **Topics**：build-tool, compiler, css, minifier, parser, rust
 
-
-
 ---
 
 ### 311. 1jehuang/jcode
@@ -308,12 +288,10 @@ An extremely fast CSS parser, transformer, bundler, and minifier written in Rust
 Coding Agent Harness
 
 **中文简介**：
-编码剂线束
+coding agent harness
 
 
 **Topics**：ai, claude, cli, coding-agent, llm, mcp, openai, rust, terminal, tui
-
-
 
 ---
 
@@ -341,8 +319,6 @@ Open Source Spotify client library
 
 **Topics**：librespot, rust, spotify, spotify-connect
 
-
-
 ---
 
 ### 313. EmbarkStudios/rust-gpu
@@ -368,8 +344,6 @@ Open Source Spotify client library
 
 
 **Topics**：gpu-programming, rust, shaders
-
-
 
 ---
 
@@ -397,8 +371,6 @@ Fast, collaborative live terminal sharing over the web
 
 **Topics**：collaborative, rust, share, ssh, terminal, tty, web
 
-
-
 ---
 
 ### 315. wasm-bindgen/wasm-pack
@@ -424,8 +396,6 @@ Fast, collaborative live terminal sharing over the web
 
 
 **Topics**：cli, npm, package, registry, rust, rust-wasm, wasm
-
-
 
 ---
 
@@ -453,8 +423,6 @@ Improve keyboard comfort and usability with advanced customization
 
 **Topics**：cross-platform, interception-driver, keyboard, keyboard-layout, linux, macos, mouse, mouse-emulation, rust, windows
 
-
-
 ---
 
 ### 317. mullvad/mullvadvpn-app
@@ -480,8 +448,6 @@ The Mullvad VPN client app for desktop and mobile
 
 
 **Topics**：electron, nodejs, openvpn, rust, vpn, wireguard
-
-
 
 ---
 
@@ -509,8 +475,6 @@ Rust 中的用户空间 WireGuard® 实现
 
 **Topics**：cloudflare, rust, wireguard
 
-
-
 ---
 
 ### 319. sinelaw/fresh
@@ -536,8 +500,6 @@ Terminal based IDE & text editor: easy, powerful and fast
 
 
 **Topics**：ide, terminal-based, text-editor
-
-
 
 ---
 
@@ -565,8 +527,6 @@ A minimal, secure Python interpreter written in Rust for use by AI
 
 **Topics**：-
 
-
-
 ---
 
 ### 321. unicity-astrid/astrid
@@ -592,8 +552,6 @@ An operating system for AI agents.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -621,8 +579,6 @@ Like jq, but for HTML.
 
 **Topics**：-
 
-
-
 ---
 
 ### 323. rust-windowing/winit
@@ -648,8 +604,6 @@ Window handling library in pure Rust
 
 
 **Topics**：android, gui, ios, macos, rust, rust-lang, wasm, wayland, windowing, windows, x11
-
-
 
 ---
 
@@ -677,8 +631,6 @@ Window handling library in pure Rust
 
 **Topics**：blockchain, coral, rust, smart-contracts, solana
 
-
-
 ---
 
 ### 325. cachix/devenv
@@ -704,8 +656,6 @@ Fast, Declarative, Reproducible, and Composable Developer Environments using Nix
 
 
 **Topics**：developer-tools, devenv, nix
-
-
 
 ---
 
@@ -733,8 +683,6 @@ Fast, Declarative, Reproducible, and Composable Developer Environments using Nix
 
 **Topics**：cli, encryption, file-sharing, file-upload, firefox-send, hacktoberfest, rust
 
-
-
 ---
 
 ### 327. taikoxyz/taiko-mono
@@ -760,8 +708,6 @@ Taiko Alethia based rollup protocol 🥁
 
 
 **Topics**：based, ethereum, layer2, rollup, taiko, zk
-
-
 
 ---
 
@@ -789,8 +735,6 @@ Open Lakehouse Format for Multimodal AI. Convert from Parquet in 2 lines of code
 
 **Topics**：apache-arrow, computer-vision, data-analysis, data-analytics, data-centric, data-format, data-science, dataops, deep-learning, duckdb, embeddings, llms, machine-learning, mlops, python, rust
 
-
-
 ---
 
 ### 329. lucasgelfond/zerobrew
@@ -816,8 +760,6 @@ A 5-20x faster experimental Homebrew alternative
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -845,8 +787,6 @@ Fully transparent SSH, HTTPS, Kubernetes, MySQL and Postgres bastion/PAM that do
 
 **Topics**：bastion, bastion-host, https, https-proxy, infrastructure, kubectl, kubernetes, mysql, mysql-proxy, pam, postgresql-proxy, privileged-access-management, proxy, rust, ssh, ssh-server
 
-
-
 ---
 
 ### 331. erebe/wstunnel
@@ -872,8 +812,6 @@ Tunnel all your traffic over Websocket or HTTP2 - Bypass firewalls/DPI - Static 
 
 
 **Topics**：http2, reverse-tunnel, socks, socks5, socks5-proxy, tcp-tunnel, transparent-proxy, tunneling, udp-tunnel, websocket, wireguard, wireguard-tunnel
-
-
 
 ---
 
@@ -901,8 +839,6 @@ A secure embedded operating system for microcontrollers
 
 **Topics**：arm, cortex-m, embedded, iot, kernel, mcu, microcontroller, operating-system, risc-v, rust, secure-operating-system, tock
 
-
-
 ---
 
 ### 333. agrinman/tunnelto
@@ -928,8 +864,6 @@ Expose your local web server to the internet with a public URL.
 
 
 **Topics**：async-io, expose, localhost, rust, tunnel
-
-
 
 ---
 
@@ -957,8 +891,6 @@ Intuitive find & replace CLI (sed alternative)
 
 **Topics**：cli, command-line, regex, rust, terminal, text-processing
 
-
-
 ---
 
 ### 335. facebook/sapling
@@ -984,8 +916,6 @@ A Scalable, User-Friendly Source Control System.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1013,8 +943,6 @@ Build & ship backends without writing any infrastructure files.
 
 **Topics**：baas, deployment, devops, framework, paas, rust, rust-lang, web, web-framework
 
-
-
 ---
 
 ### 337. raphamorim/rio
@@ -1040,8 +968,6 @@ A hardware-accelerated GPU terminal emulator focusing to run in desktops and bro
 
 
 **Topics**：gpu-acceleration, rio, rio-terminal, rust, rust-lang, terminal, terminal-emulator, terminal-emulators, terminal-ui, vte, wgpu
-
-
 
 ---
 
@@ -1069,8 +995,6 @@ Rust 和 C++ 之间的安全互操作
 
 **Topics**：-
 
-
-
 ---
 
 ### 339. postgresml/postgresml
@@ -1096,8 +1020,6 @@ Postgres 带有用于 ML/AI 应用程序的 GPU。
 
 
 **Topics**：ai, ann, approximate-nearest-neighbor-search, artificial-intelligence, classification, clustering, embeddings, forecasting, knn, llm, machine-learning, ml, postgres, rag, regression, sql, vector-database
-
-
 
 ---
 
@@ -1125,8 +1047,6 @@ A Spotify player in the terminal with full feature parity
 
 **Topics**：cli, music, music-player, player, rust, spotify, spotify-api, spotify-tui, terminal, terminal-based, tui, vim
 
-
-
 ---
 
 ### 341. watchexec/watchexec
@@ -1153,8 +1073,6 @@ Executes commands in response to file modifications
 
 **Topics**：command-line, developer-tools, file-watchers, linux, macos, rust, windows
 
-
-
 ---
 
 ### 342. waditu/czsc
@@ -1178,9 +1096,6 @@ Executes commands in response to file modifications
 
 
 **Topics**：czsc, quant, tushare
-
-**中文Topics**：你好, 定量, 图共享
-
 
 ---
 
@@ -1208,8 +1123,6 @@ Code for "Zero To Production In Rust", a book on API development using Rust.
 
 **Topics**：book, rust
 
-
-
 ---
 
 ### 344. fujiapple852/trippy
@@ -1235,8 +1148,6 @@ A network diagnostic tool
 
 
 **Topics**：cli, command-line-interface, command-line-tool, dns, icmp, linux, macos, mtr, netbsd, network, networking, ping, ratatui, rust, rustlang, tool, traceroute, tui, tui-rs, windows
-
-
 
 ---
 
@@ -1264,8 +1175,6 @@ libp2p 网络堆栈的 Rust 实现。
 
 **Topics**：decentralization, libp2p, networking, peer-to-peer, rust
 
-
-
 ---
 
 ### 346. skim-rs/skim
@@ -1291,8 +1200,6 @@ Rust 中的模糊查找器！
 
 
 **Topics**：fuzzyfinder, rust, skim
-
-
 
 ---
 
@@ -1320,8 +1227,6 @@ Python 的快速类型检查器和语言服务器
 
 **Topics**：code-quality, contributions-welcome, good-first-issue, hacktoberfest, ide, language-server, lsp, python, rust, type-check, type-checker, typecheck, typechecker, types, typing
 
-
-
 ---
 
 ### 348. katanemo/plano
@@ -1347,8 +1252,6 @@ Plano 是适用于代理应用程序的 AI 原生代理和数据平面，具有�
 
 
 **Topics**：ai-gateway, ai-gateway-support, envoy, envoyproxy, gateway, generative-ai, llm-gateway, llm-inference, llm-proxy, llm-routing, llmops, llms, openai, prompt, proxy, proxy-server, routing
-
-
 
 ---
 
@@ -1376,8 +1279,6 @@ Rust 的创意编码框架。
 
 **Topics**：creative-coding
 
-
-
 ---
 
 ### 350. Universal-Debloater-Alliance/universal-android-debloater-next-generation
@@ -1403,8 +1304,6 @@ Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devic
 
 
 **Topics**：adb, android, bloatware-list, bloatware-removal, debloat, debloater, debloating, privacy
-
-
 
 ---
 
@@ -1432,8 +1331,6 @@ The live data layer for apps and AI agents. Create up-to-the-second views into y
 
 **Topics**：cdc, data-mesh, data-store, database, distributed-systems, kafka, materialized-view, mysql, operational-data-store, postgresql, postgresql-dialect, rust, sql, sql-server, stream-processing, streaming, streaming-data
 
-
-
 ---
 
 ### 352. GreptimeTeam/greptimedb
@@ -1459,8 +1356,6 @@ The open-source Observability 2.0 database. One engine for metrics, logs, and tr
 
 
 **Topics**：ai-observability, analytics, cloud-native, database, distributed, greptimedb, logs, metrics, monitoring, object-storage, observability, observability-database, opentelemetry, prometheus, promql, rust, sql, traces, wide-events
-
-
 
 ---
 
@@ -1488,8 +1383,6 @@ Cross-platform ncurses Spotify client written in Rust, inspired by ncmpc and the
 
 **Topics**：-
 
-
-
 ---
 
 ### 354. ogham/dog
@@ -1515,8 +1408,6 @@ A command-line DNS client.
 
 
 **Topics**：client, command-line, dns, rust
-
-
 
 ---
 
@@ -1544,8 +1435,6 @@ Rust 中级中间表示的解释器
 
 **Topics**：-
 
-
-
 ---
 
 ### 356. agentcodee/cursor-free-everyday
@@ -1569,8 +1458,6 @@ Rust 中级中间表示的解释器
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1598,8 +1485,6 @@ Makepad 是 Rust 的创意软件开发平台，可编译为 wasm/webGL、osx/met
 
 **Topics**：-
 
-
-
 ---
 
 ### 358. spinframework/spin
@@ -1625,8 +1510,6 @@ Spin 是一款开源开发人员工具，用于构建和运行由 WebAssembly �
 
 
 **Topics**：serverless, spin, webassembly
-
-
 
 ---
 
@@ -1654,8 +1537,6 @@ Spin 是一款开源开发人员工具，用于构建和运行由 WebAssembly �
 
 **Topics**：agents, ai, container, docker, linux, macos, mcp, nodejs, orchestration, rust, sandbox, sandboxing, security, self-hosted, typescript, virtualization, vm, windows
 
-
-
 ---
 
 ### 360. dtolnay/anyhow
@@ -1681,8 +1562,6 @@ Flexible concrete Error type built on std::error::Error
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1710,8 +1589,6 @@ Bear 是一个为 clang 工具生成编译数据库的工具。
 
 **Topics**：build-system, build-tool, clang, compilation-database
 
-
-
 ---
 
 ### 362. TencentCloud/CubeSandbox
@@ -1737,8 +1614,6 @@ Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.
 
 
 **Topics**：agents, container, sandbox
-
-
 
 ---
 
@@ -1766,8 +1641,6 @@ Rust 中的零成本异步编程
 
 **Topics**：async-foundations
 
-
-
 ---
 
 ### 364. signalapp/libsignal
@@ -1794,8 +1667,6 @@ Home to the Signal Protocol as well as other cryptographic primitives which make
 
 **Topics**：-
 
-
-
 ---
 
 ### 365. evcxr/evcxr
@@ -1819,8 +1690,6 @@ Home to the Signal Protocol as well as other cryptographic primitives which make
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1848,8 +1717,6 @@ Light LDAP implementation
 
 **Topics**：authentication, ldap, opaque, rust, security, wasm, web-assembly
 
-
-
 ---
 
 ### 367. image-rs/image
@@ -1875,8 +1742,6 @@ Encoding and decoding images in Rust
 
 
 **Topics**：decoding-images, pixel, rust
-
-
 
 ---
 
@@ -1904,8 +1769,6 @@ Raster to Vector Graphics Converter
 
 **Topics**：image-procesing, rust, svg
 
-
-
 ---
 
 ### 369. cloud-hypervisor/cloud-hypervisor
@@ -1931,8 +1794,6 @@ A Virtual Machine Monitor for modern Cloud workloads. Features include CPU, memo
 
 
 **Topics**：cloud-workloads, kvm, rust-vmm, virtualization
-
-
 
 ---
 
@@ -1960,8 +1821,6 @@ A Virtual Machine Monitor for modern Cloud workloads. Features include CPU, memo
 
 **Topics**：ai, ggml, llm, ml, rust
 
-
-
 ---
 
 ### 371. iron/iron
@@ -1987,8 +1846,6 @@ Rust 的可扩展并发 Web 框架
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2016,8 +1873,6 @@ CLI to manage emails
 
 **Topics**：cli, client, email, gpg, himalaya, imap, notmuch, pgp, pimalaya, rust, sendmail, smtp, terminal
 
-
-
 ---
 
 ### 373. tealdeer-rs/tealdeer
@@ -2043,8 +1898,6 @@ Rust 中 tldr 的快速实现。
 
 
 **Topics**：hacktoberfest, rust, tldr
-
-
 
 ---
 
@@ -2072,8 +1925,6 @@ A command-line tool to generate, analyze, convert and manipulate colors
 
 **Topics**：cli, color-converter, color-space, colors, command-line, rust, terminal, tool
 
-
-
 ---
 
 ### 375. graphql-rust/juniper
@@ -2099,8 +1950,6 @@ Rust 的 GraphQL 服务器库
 
 
 **Topics**：cargo, graphql, rust, rust-library, web
-
-
 
 ---
 
@@ -2128,8 +1977,6 @@ The Decentralized and Scaled Blockchain
 
 **Topics**：-
 
-
-
 ---
 
 ### 377. indygreg/PyOxidizer
@@ -2155,8 +2002,6 @@ A modern Python application packaging and distribution tool
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2184,8 +2029,6 @@ Rust 的强类型 JSON 库
 
 **Topics**：json, rust, serde
 
-
-
 ---
 
 ### 379. Nukesor/pueue
@@ -2211,8 +2054,6 @@ Rust 的强类型 JSON 库
 
 
 **Topics**：command-line, command-line-tool, daemon, hacktoberfest, queue-manager, queue-tasks, rust, shell-queue
-
-
 
 ---
 
@@ -2240,8 +2081,6 @@ Learn to write Rust procedural macros  [Rust Latam conference, Montevideo Ur
 
 **Topics**：-
 
-
-
 ---
 
 ### 381. utilForever/game-developer-roadmap
@@ -2267,8 +2106,6 @@ Roadmap to becoming a game developer in 2022
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2296,8 +2133,6 @@ A modern replacement for ps written in Rust
 
 **Topics**：cli, process, rust
 
-
-
 ---
 
 ### 383. serenity-rs/serenity
@@ -2323,8 +2158,6 @@ A Rust library for the Discord API.
 
 
 **Topics**：discord, discord-api, hacktoberfest, rust
-
-
 
 ---
 
@@ -2352,8 +2185,6 @@ Mimblewimble 协议的最小实现。
 
 **Topics**：cryptocurrency, cryptography, grin, mimblewimble, rust, zero-knowledge-proofs
 
-
-
 ---
 
 ### 385. fschutt/azul
@@ -2379,8 +2210,6 @@ Desktop GUI Framework
 
 
 **Topics**：c, cpp, desktop, desktop-gui-framework, gui, gui-framework, gui-library, opengl, rust
-
-
 
 ---
 
@@ -2408,8 +2237,6 @@ Automatically generates Rust FFI bindings to C (and some C++) libraries.
 
 **Topics**：bindings, codegen, ffi
 
-
-
 ---
 
 ### 387. spaceandtimefdn/sxt-proof-of-sql
@@ -2435,8 +2262,6 @@ Space and Time | Proof of SQL
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2464,8 +2289,6 @@ High-performance data engine for AI and multimodal workloads. Process images, au
 
 **Topics**：ai-engineering, ai-pipeline, arrow, artificial-intelligence, big-data, data-engineering, distributed, distributed-computing, distributed-systems, embeddings, etl, huggingface, iceberg, machine-learning, multimodal, parquet, python, ray, rust
 
-
-
 ---
 
 ### 389. flamegraph-rs/flamegraph
@@ -2491,8 +2314,6 @@ Rust 项目和其他一切的简单火焰图，无需 Perl 或管道 <3
 
 
 **Topics**：flamegraphs, perf, profiling
-
-
 
 ---
 
@@ -2520,8 +2341,6 @@ A very fast, portable and hackable fuzzy finder.
 
 **Topics**：cli, command-line-tool, fuzzy, fuzzy-finder, fuzzy-matching, fuzzy-search, fuzzyfinder, grep, rust, television, terminal, tui, tv
 
-
-
 ---
 
 ### 391. PyO3/maturin
@@ -2547,8 +2366,6 @@ Build and publish crates with pyo3, cffi and uniffi bindings as well as rust bin
 
 
 **Topics**：cffi, cpython, cross-compile, hacktoberfest, manylinux, packaging, pyo3, pypi, pypy, python, uniffi, wheels
-
-
 
 ---
 
@@ -2576,8 +2393,6 @@ Apache OpenDAL：一层，所有存储。
 
 **Topics**：azblob, gcs, hacktoberfest, redis, rust, s3, storage
 
-
-
 ---
 
 ### 393. ynqa/jnv
@@ -2603,8 +2418,6 @@ Interactive JSON filter using jq
 
 
 **Topics**：autocomplete, cli, command-line, interactive, jq, json, kubernetes, prompt, rust
-
-
 
 ---
 
@@ -2632,8 +2445,6 @@ Interactive JSON filter using jq
 
 **Topics**：dx11, dx12, gfx, gpu, graphics, graphics-apis, metal, opengl, rust, vulkan
 
-
-
 ---
 
 ### 395. Byron/dua-cli
@@ -2659,8 +2470,6 @@ View disk space usage and delete unwanted data, fast.
 
 
 **Topics**：cleaner, disk, efficient, fast, space-use, terminal-based
-
-
 
 ---
 
@@ -2688,8 +2497,6 @@ WebAssembly 系统接口
 
 **Topics**：http, os, wasi, webassembly
 
-
-
 ---
 
 ### 397. hickory-dns/hickory-dns
@@ -2715,8 +2522,6 @@ A Rust based DNS client, server, and resolver
 
 
 **Topics**：dns, dns-client, dns-server, dnssec, dynamic-dns, hickory-dns, rust, rust-lang, trust-dns
-
-
 
 ---
 
@@ -2744,8 +2549,6 @@ It's sudo, for Windows
 
 **Topics**：sudo, windows, windows-11
 
-
-
 ---
 
 ### 399. tensorflow/rust
@@ -2772,8 +2575,6 @@ TensorFlow 的 Rust 语言绑定
 
 **Topics**：machine-learning, rust, tensorflow
 
-
-
 ---
 
 ### 400. biliup/biliup
@@ -2797,9 +2598,6 @@ TensorFlow 的 Rust 语言绑定
 
 
 **Topics**：bilibili, douyin, douyu, huya, twitch, youtube
-
-**中文Topics**：胆汁, douyin, 斗鱼, 快点, 抽搐, youtube
-
 
 ---
 

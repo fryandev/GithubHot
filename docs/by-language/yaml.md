@@ -1,7 +1,7 @@
 # 💻 YAML 热门项目
 
 > 使用 YAML 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1** 个项目
 
@@ -32,8 +32,6 @@ GTFOBins 是类 Unix 可执行文件的精选列表，可用于绕过配置错�
 
 
 **Topics**：binaries, bind-shell, blueteam, bypass, exfiltration, gtfobins, linux, post-exploitation, redteam, reverse-shell, unix
-
-
 
 ---
 

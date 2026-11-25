@@ -1,7 +1,7 @@
 # 💻 JavaScript 热门项目 - 第 12 页
 
 > 使用 JavaScript 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1823** 个项目
 （第 12/19 页）
@@ -33,8 +33,6 @@ A test-driven approach to assessing JS skills
 
 **Topics**：-
 
-
-
 ---
 
 ### 1102. aheckmann/gm
@@ -60,8 +58,6 @@ GraphicsMagick 节点
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ GraphicsMagick 节点
 
 **Topics**：apollo, graphql, react, redux, ssr
 
-
-
 ---
 
 ### 1104. yyhsong/iDataV
@@ -116,8 +110,6 @@ GraphicsMagick 节点
 
 
 **Topics**：antv, data-visualization, datav, echarts, large-screen-data-visualization, sugar
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Tiny vanilla JS plugin to display large data sets easily
 
 **Topics**：listview, performance, scroller
 
-
-
 ---
 
 ### 1106. grab/cursor-talk-to-figma-mcp
@@ -168,12 +158,10 @@ Tiny vanilla JS plugin to display large data sets easily
 TalkToFigma: MCP integration between AI Agent (Cursor, Claude Code) and Figma, allowing Agentic AI to communicate with Figma for reading designs and modifying them programmatically.
 
 **中文简介**：
-TalkToFigma：AI Agent（光标、Claude Code）和 Figma 之间的 MCP 集成，允许 Agentic AI 与 Figma 通信，以读取设计并以编程方式修改它们。
+TalkToFigma：AI agent（Cursor、Claude Code）与 Figma 之间的 MCP 集成，让 Agentic AI 与 Figma 通信，读取设计并以编程方式修改。
 
 
 **Topics**：agent, agentic, agentic-ai, ai, ai-agents, automation, cursor, design, figma, generative-ai, llm, llms, mcp, model-context-protocol
-
-
 
 ---
 
@@ -201,8 +189,6 @@ architecture-free neural network library for node.js and the browser
 
 **Topics**：-
 
-
-
 ---
 
 ### 1108. ml5js/ml5-library
@@ -228,8 +214,6 @@ Friendly machine learning for the web! 🤖
 
 
 **Topics**：deep-learning, imagenet, javascript, lstm, machine-learning, neural-network, p5js, p5xjs
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Ultra lightweight, usable, beautiful autocomplete with zero dependencies.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1110. reactjs/react-router-tutorial
@@ -282,8 +264,6 @@ Ultra lightweight, usable, beautiful autocomplete with zero dependencies.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -311,8 +291,6 @@ Ultra lightweight, usable, beautiful autocomplete with zero dependencies.
 
 **Topics**：dogs-over-cats, qrcode, react, wifi, wificard
 
-
-
 ---
 
 ### 1112. InternLM/MindSearch
@@ -338,8 +316,6 @@ Ultra lightweight, usable, beautiful autocomplete with zero dependencies.
 
 
 **Topics**：ai-search-engine, gpt, llm, llms, multi-agent-systems, perplexity-ai, search, searchgpt, transformer, web-search
-
-
 
 ---
 
@@ -367,8 +343,6 @@ Exploits locked/password protected computers over USB, drops persistent WebSocke
 
 **Topics**：-
 
-
-
 ---
 
 ### 1114. graphite-project/graphite-web
@@ -394,8 +368,6 @@ A highly scalable real-time graphing system
 
 
 **Topics**：django, graphite, graphite-components, graphite-web, metrics, python, time-series
-
-
 
 ---
 
@@ -423,8 +395,6 @@ A highly scalable real-time graphing system
 
 **Topics**：charts, d3, graph, javascript, rickshaw, svg
 
-
-
 ---
 
 ### 1116. reactjs/react-rails
@@ -450,8 +420,6 @@ Integrate React.js with Rails views and controllers, the asset pipeline, or webp
 
 
 **Topics**：jsx, rails, react, react-rails, ruby, sprockets, webpacker
-
-
 
 ---
 
@@ -479,8 +447,6 @@ Sublime Text 的超简约 UI 主题
 
 **Topics**：color-scheme, flavor, spacegray, spacegray-eighties, spacegray-light, sublime-text, theme, ui-theme
 
-
-
 ---
 
 ### 1118. tiff/wysihtml5
@@ -506,8 +472,6 @@ Open source rich text editor based on HTML5 and the progressive-enhancement appr
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -535,8 +499,6 @@ the elegant TypeScript UI framework
 
 **Topics**：-
 
-
-
 ---
 
 ### 1120. FormidableLabs/radium
@@ -562,8 +524,6 @@ A toolchain for React component styling.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -591,8 +551,6 @@ Code and walkthrough labs to set up serverless applications for Wild Rydes works
 
 **Topics**：aws, lambda, serverless, tutorial
 
-
-
 ---
 
 ### 1122. duxianwei520/react
@@ -618,8 +576,6 @@ React+vite+redux+ant design+axios+less全家桶后台管理框架
 
 
 **Topics**：ant-design-pro, antd, babel, es6, es7, react, redux, vite
-
-
 
 ---
 
@@ -647,8 +603,6 @@ js2flowchart - 一个可视化库，可将任何 JavaScript 代码转换为漂�
 
 **Topics**：ast, es6, flowchart, javascript, learning, scheme, svg, svg-flowchart, visualisation
 
-
-
 ---
 
 ### 1124. ipfs/ipfs-desktop
@@ -674,8 +628,6 @@ An unobtrusive and user-friendly desktop application for IPFS on Windows, Mac an
 
 
 **Topics**：desktop, dweb, ipfs, ipfs-desktop, ipfs-gui, ipns, menubar, p2p, pinning, protocol, unixfs
-
-
 
 ---
 
@@ -703,8 +655,6 @@ Bella is best
 
 **Topics**：-
 
-
-
 ---
 
 ### 1126. cv-cat/Spider_XHS
@@ -728,8 +678,6 @@ Bella is best
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -757,8 +705,6 @@ Yeoman generator for an Angular app with an Express server
 
 **Topics**：angular, babel, full-stack, javascript, mongodb, pug, sass, sequelize, typescript, yeoman, yeoman-generator
 
-
-
 ---
 
 ### 1128. imfunniee/gitfolio
@@ -784,8 +730,6 @@ Yeoman generator for an Angular app with an Express server
 
 
 **Topics**：awesome, blog, github, node, personal-website, showcase, theme
-
-
 
 ---
 
@@ -813,8 +757,6 @@ Open Source Javascript Gantt
 
 **Topics**：frappe-gantt, gantt, gantt-chart, ganttjs, javascript-gantt
 
-
-
 ---
 
 ### 1130. sbstjn/timesheet.js
@@ -840,8 +782,6 @@ HTML5 和 CSS3 时间表的 JavaScript 库
 
 
 **Topics**：chart, charting-library, css, html, javascript, library, timesheet, visualization
-
-
 
 ---
 
@@ -869,8 +809,6 @@ Express 的简单会话中间件
 
 **Topics**：expressjs, javascript, middleware, nodejs, session
 
-
-
 ---
 
 ### 1132. ciderapp/Cider
@@ -896,8 +834,6 @@ Express 的简单会话中间件
 
 
 **Topics**：apple-music, applemusic, cider, electron
-
-
 
 ---
 
@@ -925,8 +861,6 @@ JavaScript YAML 解析器和转储器。非常快。
 
 **Topics**：-
 
-
-
 ---
 
 ### 1134. RubyLouvre/avalon
@@ -952,8 +886,6 @@ an elegant efficient express mvvm framework
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -981,8 +913,6 @@ A vanilla JS customisable select box/text input plugin ⚡️
 
 **Topics**：choice, choices, choicesjs, dropdown-menus, inputs, javascript, options, select, select-multiple, select-one, select2, selectbox, vanilla-js
 
-
-
 ---
 
 ### 1136. adrianhajdin/project_mern_memories
@@ -1009,8 +939,6 @@ This is a code repository for the corresponding video tutorial. Using React, Nod
 
 **Topics**：expressjs, mongodb, nodejs, reactjs, redux
 
-
-
 ---
 
 ### 1137. Data-Camp/WeApp_Demos
@@ -1034,9 +962,6 @@ This is a code repository for the corresponding video tutorial. Using React, Nod
 
 
 **Topics**：demo, demo-app, demos, javascript, wechat-mini-program, wxml, wxss
-
-**中文Topics**：演示, 演示应用程序, 演示, javascript, 微信小程序, wxml, 西西
-
 
 ---
 
@@ -1064,8 +989,6 @@ Google map library for react that allows rendering components as markers :tada:
 
 **Topics**：component, google, map, maps, react
 
-
-
 ---
 
 ### 1139. victornpb/undiscord
@@ -1091,8 +1014,6 @@ Undiscord - 删除 Discord 服务器/频道或 DM 中的所有消息（简单快
 
 
 **Topics**：browser-extension, bulk-operation, delete-multiple, discord, discord-channel, discordapp, greasemonkey, greasymonkey-userscript, tampermonkey, userscript
-
-
 
 ---
 
@@ -1120,8 +1041,6 @@ Entire React code base explanation by visual block schemes (Stack version)
 
 **Topics**：debugging, fiber, flow, hood, javascript, reactjs, reconciliation, scheme, stack, virtualdom, visualization, webdevelopment
 
-
-
 ---
 
 ### 1141. cssinjs/jss
@@ -1147,8 +1066,6 @@ JSS 是一个 CSS 创作工具，它使用 JavaScript 作为宿主语言。
 
 
 **Topics**：components, css, css-in-js, cssinjs, js, jss, stylesheets
-
-
 
 ---
 
@@ -1176,8 +1093,6 @@ A web tool to explore the ASTs generated by various parsers.
 
 **Topics**：ast, ast-explorer, babel, javascript, jscodeshift, parser, postcss
 
-
-
 ---
 
 ### 1143. fex-team/kityminder
@@ -1201,8 +1116,6 @@ A web tool to explore the ASTs generated by various parsers.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1230,8 +1143,6 @@ AngularJS 的 Yeoman 生成器
 
 **Topics**：-
 
-
-
 ---
 
 ### 1145. ducksboard/gridster.js
@@ -1257,8 +1168,6 @@ gridster.js 是一个 jQuery 插件，可以从跨多列的元素构建直观的
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1286,8 +1195,6 @@ Vue.js 的简单、轻量级基于模型的验证
 
 **Topics**：javascript, validation, vue, vuejs, vuelidate
 
-
-
 ---
 
 ### 1147. jquery/sizzle
@@ -1313,8 +1220,6 @@ A sizzlin' hot selector engine.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1342,8 +1247,6 @@ An interactive guide to the game theory of cooperation
 
 **Topics**：-
 
-
-
 ---
 
 ### 1149. stdlib-js/stdlib
@@ -1369,8 +1272,6 @@ An interactive guide to the game theory of cooperation
 
 
 **Topics**：javascript, js, library, math, mathematics, node, node-js, nodejs, numerical, numerical-computing, science, scientific, scientific-computing, standard, statistics, stats, stdlib, typescript, utilities, utils
-
-
 
 ---
 
@@ -1398,8 +1299,6 @@ Rails 引擎可帮助您构建超级灵活的管理仪表板。
 
 **Topics**：admin-dashboard, rails, ruby
 
-
-
 ---
 
 ### 1151. choojs/choo
@@ -1425,8 +1324,6 @@ Rails 引擎可帮助您构建超级灵活的管理仪表板。
 
 
 **Topics**：choo, dom, interface, minimal, modular, ui, unidirectional, vanilla
-
-
 
 ---
 
@@ -1454,8 +1351,6 @@ Gate One 是一款基于 HTML5 的终端模拟器和 SSH 客户端
 
 **Topics**：-
 
-
-
 ---
 
 ### 1153. bfirsh/jsnes
@@ -1481,8 +1376,6 @@ JavaScript NES 模拟器。
 
 
 **Topics**：6502, emulation, emulator, javascript, nes
-
-
 
 ---
 
@@ -1510,8 +1403,6 @@ JavaScript NES 模拟器。
 
 **Topics**：batch-processing, claude, content-extraction, data-collection, firecrawl, firecrawl-ai, javascript-rendering, llm-tools, mcp, mcp-server, model-context-protocol, search-api, web-crawler, web-scraping
 
-
-
 ---
 
 ### 1155. sindresorhus/query-string
@@ -1537,8 +1428,6 @@ Parse and stringify URL query strings
 
 
 **Topics**：npm-package, parse, query-string, stringify, url, urlsearchparams
-
-
 
 ---
 
@@ -1566,8 +1455,6 @@ Plupload 是用于构建文件上传器的 JavaScript API。它支持多个文�
 
 **Topics**：file-upload, file-utility, plupload
 
-
-
 ---
 
 ### 1157. beakerbrowser/beaker
@@ -1593,8 +1480,6 @@ An experimental peer-to-peer Web browser
 
 
 **Topics**：beaker, browser, decentralized, electron, hypercore, hyperdrive, hyperspace, p2p, web
-
-
 
 ---
 
@@ -1622,8 +1507,6 @@ JSON5——人类的 JSON
 
 **Topics**：json, json5
 
-
-
 ---
 
 ### 1159. sigalor/whatsapp-web-reveng
@@ -1649,8 +1532,6 @@ Reverse engineering WhatsApp Web.
 
 
 **Topics**：encryption, node, reverse-engineering, whatsapp, whatsapp-web
-
-
 
 ---
 
@@ -1678,8 +1559,6 @@ Reverse engineering WhatsApp Web.
 
 **Topics**：digital-signature, document-signing, docusign-alternative, docusign-free, e-signature, electronic-signature, electronic-signatures, esign, esignature, hacktoberfest, javascript, legaltech, mongodb, nodejs, open-source, pdf-sign, pdf-signature, reactjs, self-hosted, sign-pdf-files
 
-
-
 ---
 
 ### 1161. pomber/didact
@@ -1705,8 +1584,6 @@ A DIY guide to build your own React
 
 
 **Topics**：diy-guide, javascript, jsx, react, react-internals
-
-
 
 ---
 
@@ -1734,8 +1611,6 @@ QQNT插件加载器：LiteLoaderQQNT —— 轻量·简洁·开源·福瑞
 
 **Topics**：-
 
-
-
 ---
 
 ### 1163. techfort/LokiJS
@@ -1761,8 +1636,6 @@ javascript 可嵌入/内存数据库
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1790,8 +1663,6 @@ Bootstrap 3 的 AngularJS 1.2+ 本机指令。
 
 **Topics**：-
 
-
-
 ---
 
 ### 1165. Huibq/keep-alive
@@ -1815,8 +1686,6 @@ Bootstrap 3 的 AngularJS 1.2+ 本机指令。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1844,8 +1713,6 @@ Free and Open Source messaging and emailing app that combines common web applica
 
 **Topics**：custom-services, discord, email, facebook-workplace, gmail, hangouts, hipchat, icloud, inbox, linux, macos, messenger, microsoft-teams, outlook, skype, slack, telegram, tweetdeck, whatsapp, windows
 
-
-
 ---
 
 ### 1167. meanjs/mean
@@ -1871,8 +1738,6 @@ MEAN.JS - 使用 MongoDB、Express、AngularJS 和 Node.js 的全栈 JavaScript 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1900,8 +1765,6 @@ Web 应用程序的多窗口布局管理器
 
 **Topics**：drag-and-drop, golden-layout, javascript, layout, typescript, ui-components
 
-
-
 ---
 
 ### 1169. axa-group/nlp.js
@@ -1927,8 +1790,6 @@ An NLP library for building bots, with entity extraction, sentiment analysis, au
 
 
 **Topics**：bot, bots, chatbot, classifier, conversational-ai, entity-extraction, hacktoberfest, javascript, natural-language-processing, nlp, nlu, nodejs, sentiment-analysis
-
-
 
 ---
 
@@ -1956,8 +1817,6 @@ CloudMapper 可帮助您分析您的 Amazon Web Services (AWS) 环境。
 
 **Topics**：aws, cytoscape, diagram, security
 
-
-
 ---
 
 ### 1171. jwilber/roughViz
@@ -1983,8 +1842,6 @@ Reusable JavaScript library for creating sketchy/hand-drawn styled charts in the
 
 
 **Topics**：charting-library, d3v5, dashboard, data-science, data-visualization, visualization
-
-
 
 ---
 
@@ -2012,8 +1869,6 @@ Reusable JavaScript library for creating sketchy/hand-drawn styled charts in the
 
 **Topics**：artificial-intelligence, computer-vision, deep-learning, deep-neural-networks, machine-learning, natural-language-processing, robotics
 
-
-
 ---
 
 ### 1173. fabiospampinato/cash
@@ -2039,8 +1894,6 @@ An absurdly small jQuery alternative for modern browsers.
 
 
 **Topics**：cash, dom, javascript, jquery, jquery-alternative, modern-browsers, selector, small, tiny, typescript
-
-
 
 ---
 
@@ -2068,8 +1921,6 @@ An absurdly small jQuery alternative for modern browsers.
 
 **Topics**：design, editor, home-page, homepage, landing, landing-page, landing-pages, landingpage, landings, page-editor, react, site, template, templates
 
-
-
 ---
 
 ### 1175. tiagozip/cap
@@ -2095,8 +1946,6 @@ Free, open-source and self-hosted CAPTCHA alternative to reCAPTCHA. Privacy-firs
 
 
 **Topics**：anti-abuse, anti-bot, anti-scraper, antispam, captcha, defense, javascript, proof-of-work
-
-
 
 ---
 
@@ -2124,8 +1973,6 @@ Anti-Adblock Killer helps you keep your Ad-Blocker active, when you visit a webs
 
 **Topics**：-
 
-
-
 ---
 
 ### 1177. pdone/lx-music-source
@@ -2149,9 +1996,6 @@ Anti-Adblock Killer helps you keep your Ad-Blocker active, when you visit a webs
 
 
 **Topics**：lx-music, lx-music-desktop, lx-music-mobile
-
-**中文Topics**：lx-music, lx-music-desktop, lx-music-mobile
-
 
 ---
 
@@ -2179,8 +2023,6 @@ Barcode generation library written in JavaScript that works in both the browser 
 
 **Topics**：barcode, barcode-generator, es2015, es6, javascript
 
-
-
 ---
 
 ### 1179. AutoPiano/AutoPiano
@@ -2206,8 +2048,6 @@ Barcode generation library written in JavaScript that works in both the browser 
 
 
 **Topics**：anti-996, audio-player, entertainment, instruments, music, piano, relax
-
-
 
 ---
 
@@ -2235,8 +2075,6 @@ Load CSS asynchronously
 
 **Topics**：-
 
-
-
 ---
 
 ### 1181. mongo-express/mongo-express
@@ -2262,8 +2100,6 @@ Web-based MongoDB admin interface, written with Node.js and Express
 
 
 **Topics**：express-middleware, gui, hacktoberfest, hacktoberfest2020, javascript, mongodb, standalone
-
-
 
 ---
 
@@ -2291,8 +2127,6 @@ WebGL point cloud viewer for large datasets
 
 **Topics**：-
 
-
-
 ---
 
 ### 1183. DavidAnson/markdownlint
@@ -2318,8 +2152,6 @@ A Node.js style checker and lint tool for Markdown/CommonMark files.
 
 
 **Topics**：commonmark, lint, markdown, nodejs
-
-
 
 ---
 
@@ -2347,8 +2179,6 @@ A Node.js style checker and lint tool for Markdown/CommonMark files.
 
 **Topics**：brunch, build-automation, javascript, pipeline, workflow
 
-
-
 ---
 
 ### 1185. dontbesilent2025/dbskill
@@ -2374,8 +2204,6 @@ dontbesilent 的商业诊断 Skills
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2403,8 +2231,6 @@ A list of /uses pages detailing developer setups, gear, software and configs.
 
 **Topics**：hacktoberfest
 
-
-
 ---
 
 ### 1187. zxlie/FeHelper
@@ -2430,8 +2256,6 @@ A list of /uses pages detailing developer setups, gear, software and configs.
 
 
 **Topics**：chatgpt, chrome-extension, code-beautify, code-compress, color-transfer, crontab, fehelper, firefox-addon, image-base64, json, json-format, markdown-html, microsoft-edge, microsoft-edge-extension, qrcode, qrcode-decoder, qrcode-generator, web-fehelper
-
-
 
 ---
 
@@ -2459,8 +2283,6 @@ Finally, a "back to top" button that behaves like a real elevator.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1189. matthew-andrews/isomorphic-fetch
@@ -2486,8 +2308,6 @@ Isomorphic WHATWG Fetch API, for Node & Browserify
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2515,8 +2335,6 @@ Isomorphic WHATWG Fetch API, for Node & Browserify
 
 **Topics**：angular, frontend, laravel, push-notifications, spa, sqlite, webhook
 
-
-
 ---
 
 ### 1191. cporter202/API-mega-list
@@ -2542,8 +2360,6 @@ This GitHub repo is a powerhouse collection of APIs you can start using immediat
 
 
 **Topics**：ai-tools, api, api-collection, api-directory, api-list, apify, artificial-intelligence, automation, awesome-list, data-collection, developer-resources, developer-tools, ecommerce, lead-generation, mcp, open-source, public-apis, real-estate, social-media, web-scraping
-
-
 
 ---
 
@@ -2571,8 +2387,6 @@ Image tracking, Location Based AR, Marker tracking. All on the Web.
 
 **Topics**：aframe, ar, augmented-reality, hacktoberfest, hacktoberfest2020, threejs, webar
 
-
-
 ---
 
 ### 1193. jdorn/json-editor
@@ -2599,8 +2413,6 @@ JSON Schema Based Editor
 
 **Topics**：-
 
-
-
 ---
 
 ### 1194. reach/router
@@ -2624,8 +2436,6 @@ JSON Schema Based Editor
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2653,8 +2463,6 @@ The smallest, simplest and fastest JavaScript pixel-level image comparison libra
 
 **Topics**：diff, image-comparison, testing-tools
 
-
-
 ---
 
 ### 1196. sindresorhus/fkill-cli
@@ -2680,8 +2488,6 @@ Fabulously kill processes. Cross-platform.
 
 
 **Topics**：cli, cli-app, cross-platform, fabulous, javascript, kill, nodejs, process, unicorns
-
-
 
 ---
 
@@ -2709,8 +2515,6 @@ Fabulously kill processes. Cross-platform.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1198. google/lovefield
@@ -2736,8 +2540,6 @@ Lovefield 是一个用于网络应用程序的关系数据库。用 JavaScript �
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2765,8 +2567,6 @@ Lovefield 是一个用于网络应用程序的关系数据库。用 JavaScript �
 
 **Topics**：-
 
-
-
 ---
 
 ### 1200. jo-inc/camofox-browser
@@ -2792,8 +2592,6 @@ Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and
 
 
 **Topics**：ai-agent, anti-bot, antidetect-browser, automation, bot-detection, browser-automation, cloudflare-bypass, headless-browser, javascript, nodejs, playwright, puppeteer, scraping, stealth-browser, web-scraping
-
-
 
 ---
 

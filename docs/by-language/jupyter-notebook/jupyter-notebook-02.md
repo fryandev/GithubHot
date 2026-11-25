@@ -1,7 +1,7 @@
 # 💻 Jupyter Notebook 热门项目 - 第 2 页
 
 > 使用 Jupyter Notebook 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **342** 个项目
 （第 2/4 页）
@@ -33,9 +33,6 @@ The "Python Machine Learning (1st edition)"  book code repository and info resou
 
 **Topics**：data-mining, data-science, logistic-regression, machine-learning, machine-learning-algorithms, neural-network, python, scikit-learn
 
-**中文Topics**：数据挖掘, 数据科学, 逻辑回归, 机器学习, 机器学习算法, 神经网络, python, scikit-learn
-
-
 ---
 
 ### 102. KindXiaoming/pykan
@@ -61,8 +58,6 @@ Kolmogorov Arnold Networks
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -90,8 +85,6 @@ A hands-on introduction to video technology: image, video, codec (av1, vp9, h265
 
 **Topics**：adaptive-streaming, arithmetic-coding, audio, av1, bitstream, codec, compression, dash, ffmpeg, frame-types, guide, h264, h265, handson, hls, learning, tutorial, video, video-codec, vp9
 
-
-
 ---
 
 ### 104. tensorflow/examples
@@ -117,8 +110,6 @@ TensorFlow 示例
 
 
 **Topics**：tensorflow, tensorflow-examples
-
-
 
 ---
 
@@ -146,8 +137,6 @@ Your new Mentor for Data Science E-Learning.
 
 **Topics**：business-intelligence, computer-vision, data-science, datascience, guide, guidelines, hacktoberfest, learning, learning-python, machine-learning, machine-vision, nlp, path, python, scikit-learn, statistics, study, studypath, tensorflow, virgilio
 
-
-
 ---
 
 ### 106. chenyuntc/pytorch-book
@@ -173,8 +162,6 @@ PyTorch 教程和有趣的项目，包括神经谈话、神经风格、诗歌写
 
 
 **Topics**：autograd, caption, charrnn, deep-learning, gan, image-classification, jupyter-notebook, neural-style, neuraltalk, nn, pytorch, pytorch-tutorials, pytorch-tutorials-cn, tensor, tensorboard, visdom
-
-
 
 ---
 
@@ -202,8 +189,6 @@ A multi-voice TTS system trained with an emphasis on quality
 
 **Topics**：-
 
-
-
 ---
 
 ### 108. datawhalechina/easy-rl
@@ -227,9 +212,6 @@ A multi-voice TTS system trained with an emphasis on quality
 
 
 **Topics**：a3c, ddpg, deep-reinforcement-learning, double-dqn, dqn, dueling-dqn, easy-rl, imitation-learning, policy-gradient, ppo, q-learning, reinforcement-learning, sarsa, td3
-
-**中文Topics**：a3c, ddpg, deep-reinforcement-learning, double-dqn, dqn, dueling-dqn, easy-rl, imitation-learning, policy-gradient, ppo, q-learning, reinforcement-learning, sarsa, td3
-
 
 ---
 
@@ -257,8 +239,6 @@ Learn ML engineering for free in 4 months! Register here 👇🏼
 
 **Topics**：course, deployment, docker, fastapi, kubernetes, machine-learning, pytorch, tensorflow
 
-
-
 ---
 
 ### 110. alphacep/vosk-api
@@ -284,9 +264,6 @@ Offline speech recognition API for Android, iOS, Raspberry Pi and servers with P
 
 
 **Topics**：android, asr, deep-learning, deep-neural-networks, deepspeech, google-speech-to-text, ios, kaldi, offline, privacy, python, raspberry-pi, speaker-identification, speaker-verification, speech-recognition, speech-to-text, speech-to-text-android, stt, voice-recognition, vosk
-
-**中文Topics**：安卓, 阿斯鲁, 深度学习, 深度神经网络, 深度语音, 谷歌语音转文本, ios, 留下来, 离线, 隐私, python, 树莓派, 说话人识别, 说话人验证, 语音识别, 语音转文本, 语音转文本 android, 时间, 语音识别, 蜡
-
 
 ---
 
@@ -314,8 +291,6 @@ StableLM：稳定性人工智能语言模型
 
 **Topics**：-
 
-
-
 ---
 
 ### 112. GoogleCloudPlatform/python-docs-samples
@@ -341,8 +316,6 @@ cloud.google.com 上使用的代码示例
 
 
 **Topics**：python, samples
-
-
 
 ---
 
@@ -370,8 +343,6 @@ llama3 实现一次一个矩阵乘法
 
 **Topics**：-
 
-
-
 ---
 
 ### 114. GoogleCloudPlatform/training-data-analyst
@@ -397,8 +368,6 @@ GCP 培训课程的实验室和演示 (http://cloud.google.com/training)。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -426,8 +395,6 @@ The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery 🧑�
 
 **Topics**：-
 
-
-
 ---
 
 ### 116. cs231n/cs231n.github.io
@@ -453,8 +420,6 @@ Public facing notes page
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -482,8 +447,6 @@ High-Resolution Image Synthesis with Latent Diffusion Models
 
 **Topics**：-
 
-
-
 ---
 
 ### 118. jpmorganchase/python-training
@@ -509,8 +472,6 @@ Python training for business analysts and traders
 
 
 **Topics**：banking, binder, binder-ready, cib, data-science, finance, jpmorgan, jupyter, jupyterlab, python
-
-
 
 ---
 
@@ -538,8 +499,6 @@ PRML algorithms implemented in Python
 
 **Topics**：jupyter, notebook, prml, python
 
-
-
 ---
 
 ### 120. yidao620c/python3-cookbook
@@ -566,8 +525,6 @@ PRML algorithms implemented in Python
 
 **Topics**：python, python3, python3-cookbook, readthedocs
 
-
-
 ---
 
 ### 121. leisurelicht/wtfpython-cn
@@ -591,8 +548,6 @@ wtfpython的中文翻译/持续🚧.../ 能力有限，欢迎帮我改进翻译
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -620,8 +575,6 @@ Dive into this repository, a comprehensive resource covering Data Structures, Al
 
 **Topics**：algorithms, aptitude, collaborate, computer-network, cpp, data-structures, dbms, dsa, hacktoberfest, interview-questions, interviewbit-solutions, java, jupyter-notebook, learn, leetcode, leetcode-solutions, operating-system, python, readme, sql
 
-
-
 ---
 
 ### 123. Kulbear/deep-learning-coursera
@@ -648,8 +601,6 @@ Andrew Ng 在 Coursera 上的深度学习专业课程。
 
 **Topics**：coursera, deep-learning
 
-
-
 ---
 
 ### 124. datawhalechina/llm-universe
@@ -673,9 +624,6 @@ Andrew Ng 在 Coursera 上的深度学习专业课程。
 
 
 **Topics**：langchain, rag
-
-**中文Topics**：朗查恩, rag
-
 
 ---
 
@@ -703,8 +651,6 @@ TensorFlow Tutorials with YouTube Videos
 
 **Topics**：deep-learning, machine-learning, neural-network, python-notebook, reinforcement-learning, tensorflow, tutorial, youtube
 
-
-
 ---
 
 ### 126. MITDeepLearning/introtodeeplearning
@@ -730,9 +676,6 @@ MIT 6.S191 实验室材料：深度学习简介
 
 
 **Topics**：computer-vision, deep-learning, deep-reinforcement-learning, deeplearning, jupyter-notebooks, mit, music-generation, neural-networks, pytorch, pytorch-tutorial, tensorflow, tensorflow-tutorials
-
-**中文Topics**：计算机视觉, 深度学习, 深度强化学习, 深度学习, jupyter笔记本, 和, 音乐一代, 神经网络, pytorch, pytorch 教程, tensorflow, 张量流教程
-
 
 ---
 
@@ -760,8 +703,6 @@ DINOv2 自监督学习方法的 PyTorch 代码和模型。
 
 **Topics**：-
 
-
-
 ---
 
 ### 128. google-research/vision_transformer
@@ -785,8 +726,6 @@ DINOv2 自监督学习方法的 PyTorch 代码和模型。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -814,8 +753,6 @@ Repo 伴随我掌握 LLM 工程课程
 
 **Topics**：-
 
-
-
 ---
 
 ### 130. fastai/numerical-linear-algebra
@@ -841,8 +778,6 @@ fast.ai 计算线性代数课程的免费 Jupyter 笔记本在线教科书
 
 
 **Topics**：algorithms, data-science, deep-learning, linear-algebra, machine-learning, numpy, python
-
-
 
 ---
 
@@ -870,8 +805,6 @@ Notebooks and code for the book "Introduction to Machine Learning with Python"
 
 **Topics**：-
 
-
-
 ---
 
 ### 132. hxu296/leetcode-company-wise-problems-2022
@@ -897,8 +830,6 @@ Leetcode Premium 上提供了公司明智问题的列表。公司目录中的每
 
 
 **Topics**：amazon-interview, facebook-interview, google-interview, interview, leetcode, leetcode-company-questions, microsoft-interview
-
-
 
 ---
 
@@ -926,8 +857,6 @@ YSDA 自然语言处理课程
 
 **Topics**：-
 
-
-
 ---
 
 ### 134. Vaibhavs10/insanely-fast-whisper
@@ -951,8 +880,6 @@ YSDA 自然语言处理课程
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -980,8 +907,6 @@ Russell 和 Norvig 的《人工智能 - 一种现代方法》中的算法的 Pyt
 
 **Topics**：-
 
-
-
 ---
 
 ### 136. NielsRogge/Transformers-Tutorials
@@ -1008,8 +933,6 @@ This repository contains demos I made with the Transformers library by HuggingFa
 
 **Topics**：bert, gpt-2, layoutlm, pytorch, transformers, vision-transformer
 
-
-
 ---
 
 ### 137. xianhu/LearnPython
@@ -1033,9 +956,6 @@ This repository contains demos I made with the Transformers library by HuggingFa
 
 
 **Topics**：learning-python, python, python-flask, python-requests
-
-**中文Topics**：学习Python, python, 蟒蛇烧瓶, python 请求
-
 
 ---
 
@@ -1063,8 +983,6 @@ My blogs and code for machine learning. http://cnblogs.com/pinard
 
 **Topics**：algorithms, machinelearning, reinforcementlearning, scikit-learn
 
-
-
 ---
 
 ### 139. HugoBlox/hugo-theme-academic-cv
@@ -1090,8 +1008,6 @@ My blogs and code for machine learning. http://cnblogs.com/pinard
 
 
 **Topics**：academic, academic-website, blog-engine, blogdown, digital-garden, hugo, hugo-academic, hugo-site, hugo-theme, netlify, obsidian, personal-website, portfolio-template, portfolio-website, resume-builder, resume-template, rmarkdown, roamresearch, rstudio, website-generation
-
-
 
 ---
 
@@ -1119,8 +1035,6 @@ Solve puzzles. Learn CUDA.
 
 **Topics**：cuda, machine-learning, puzzles
 
-
-
 ---
 
 ### 141. tensorflow/docs
@@ -1146,8 +1060,6 @@ TensorFlow 文档
 
 
 **Topics**：deep-learning, deep-neural-networks, documentation, machine-learning, tensorflow, tensorflow-examples, tensorflow-tutorials
-
-
 
 ---
 
@@ -1175,8 +1087,6 @@ Gathers machine learning and deep learning models for Stock forecasting includin
 
 **Topics**：deep-learning, deep-learning-stock, evolution-strategies, learning-agents, lstm, lstm-sequence, monte-carlo, monte-carlo-markov-chain, seq2seq, stock-market, stock-prediction-models, stock-price-forecasting, stock-price-prediction, strategy-agent, trading-bot
 
-
-
 ---
 
 ### 143. langgptai/LangGPT
@@ -1202,8 +1112,6 @@ LangGPT：让每个人都成为快速专家！ 🚀 📌 格式化提示词（St
 
 
 **Topics**：chatgpt, claude, deeplearning, doubao, framework, gemini, gpt-4, gpt3-prompts, langgpt, meta-prompting, prompt, prompt-engineering, qwen, structured-prompts
-
-
 
 ---
 
@@ -1231,8 +1139,6 @@ Tutorials, assignments, and competitions for MIT Deep Learning related courses.
 
 **Topics**：artificial-intelligence, data-science, deep-learning, deep-reinforcement-learning, deep-rl, deeplearning, jupyter-notebooks, machine-learning, mit, neural-networks, segmentation, self-driving-cars, tensorflow, tensorflow-tutorials
 
-
-
 ---
 
 ### 145. facebookresearch/seamless_communication
@@ -1258,8 +1164,6 @@ Foundational Models for State-of-the-Art Speech and Text Translation
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1287,8 +1191,6 @@ Draw pretty maps from OpenStreetMap data! Built with osmnx +matplotlib + shapely
 
 **Topics**：cartography, generative-art, jupyter-notebook, maps, matplotlib, openstreetmap, python
 
-
-
 ---
 
 ### 147. bmild/nerf
@@ -1314,8 +1216,6 @@ NeRF（神经辐射场）代码发布
 
 
 **Topics**：nerf, neural-radiance-fields
-
-
 
 ---
 
@@ -1343,8 +1243,6 @@ Dopamine is a research framework for fast prototyping of reinforcement learning 
 
 **Topics**：ai, google, ml, rl, tensorflow
 
-
-
 ---
 
 ### 149. salesforce/LAVIS
@@ -1371,8 +1269,6 @@ LAVIS - 语言视觉智能一站式图书馆
 
 **Topics**：deep-learning, deep-learning-library, image-captioning, multimodal-datasets, multimodal-deep-learning, salesforce, vision-and-language, vision-framework, vision-language-pretraining, vision-language-transformer, visual-question-anwsering
 
-
-
 ---
 
 ### 150. fengdu78/Data-Science-Notes
@@ -1396,8 +1292,6 @@ LAVIS - 语言视觉智能一站式图书馆
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1425,8 +1319,6 @@ Notebooks for learning deep learning
 
 **Topics**：-
 
-
-
 ---
 
 ### 152. udacity/deep-learning-v2-pytorch
@@ -1452,8 +1344,6 @@ Projects and exercises for the latest Deep Learning ND program https://www.udaci
 
 
 **Topics**：convolutional-networks, deep-learning, neural-network, pytorch, recurrent-networks, sentiment-analysis, style-transfer
-
-
 
 ---
 
@@ -1481,8 +1371,6 @@ Build your neural network easy and fast, 莫烦Python中文教学
 
 **Topics**：autoencoder, batch, batch-normalization, classification, cnn, dqn, dropout, gan, generative-adversarial-network, machine-learning, neural-network, python, pytorch, pytorch-tutorial, pytorch-tutorials, regression, reinforcement-learning, rnn, tutorial
 
-
-
 ---
 
 ### 154. udlbook/udlbook
@@ -1508,8 +1396,6 @@ Understanding Deep Learning - Simon J.D. Prince
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1537,8 +1423,6 @@ Python toolkit for quantitative finance
 
 **Topics**：derivatives, goldman-sachs, gs-quant, risk-management, trading-strategies
 
-
-
 ---
 
 ### 156. greyhatguy007/Machine-Learning-Specialization-Coursera
@@ -1564,8 +1448,6 @@ Python toolkit for quantitative finance
 
 
 **Topics**：andrew-ng, andrew-ng-machine-learning, coursera, coursera-assignment, coursera-specialization, decision-trees, deep-learning, linear-regression, logistic-regression, machine-learning, mooc, neural-network, python, recommendation-system, solutions, supervised-machine-learning, tensorflow, unsupervised-learning, unsupervised-machine-learning
-
-
 
 ---
 
@@ -1593,8 +1475,6 @@ Bonus materials, exercises, and example projects for our Python tutorials
 
 **Topics**：-
 
-
-
 ---
 
 ### 158. mistralai/mistral-inference
@@ -1620,8 +1500,6 @@ Official inference library for Mistral models
 
 
 **Topics**：llm, llm-inference, mistralai
-
-
 
 ---
 
@@ -1649,8 +1527,6 @@ A Python Automated Machine Learning tool that optimizes machine learning pipelin
 
 **Topics**：adsp, ag066833, aiml, alzheimer, alzheimers, automated-machine-learning, automation, automl, data-science, feature-engineering, gradient-boosting, hyperparameter-optimization, machine-learning, model-selection, nia, parameter-tuning, python, random-forest, scikit-learn, u01ag066833
 
-
-
 ---
 
 ### 160. artidoro/qlora
@@ -1676,8 +1552,6 @@ QLoRA：量化 LLM 的高效微调
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1705,8 +1579,6 @@ My continuously updated Machine Learning, Probabilistic Models and Deep Learning
 
 **Topics**：-
 
-
-
 ---
 
 ### 162. Visualize-ML/Book4_Power-of-Matrix
@@ -1730,9 +1602,6 @@ Book_4_《矩阵力量》 |   鸢尾花书：从加减乘除到机器学习；�
 
 
 **Topics**：linear, linear-algebra, machine-learning, mathematics, matrix, matrix-factorization
-
-**中文Topics**：线性, 线性代数, 机器学习, 数学, 矩阵, 矩阵分解
-
 
 ---
 
@@ -1760,8 +1629,6 @@ Book_4_《矩阵力量》 |   鸢尾花书：从加减乘除到机器学习；�
 
 **Topics**：dataset-analysis, deep-learning, gantts, glow-tts, melgan, multiband-melgan, python, pytorch, speaker-encoder, speech, tacotron, tacotron2, tensorflow2, text-to-speech, tts, vocoder
 
-
-
 ---
 
 ### 164. Baiyuetribe/paper2gui
@@ -1788,8 +1655,6 @@ Convert AI papers to GUI，Make it easy and convenient for everyone to use artif
 
 **Topics**：animegan2, codeformer-gui, dain, dain-gui, gfpgan, huoshan-tts, microsoft-tts, ncnn, ncnn-model, noveria, realcugan-gui, realcugan-pro, realesrganv2-gu, rife-gui, stable-diffusion, waifu2x-gui
 
-
-
 ---
 
 ### 165. apachecn/Interview
@@ -1813,9 +1678,6 @@ Interview = 简历指南 + 算法题 + 八股文 + 源码分析
 
 
 **Topics**：interview, kaggle, leetcode, machine-learning, python
-
-**中文Topics**：面试, 卡格尔, 力扣, 机器学习, python
-
 
 ---
 
@@ -1843,8 +1705,6 @@ DINOv3 的参考 PyTorch 实现和模型
 
 **Topics**：-
 
-
-
 ---
 
 ### 167. onnx/models
@@ -1870,8 +1730,6 @@ ONNX 格式的预先训练的最先进模型的集合
 
 
 **Topics**：deep-learning, download, models, onnx, pretrained
-
-
 
 ---
 
@@ -1899,8 +1757,6 @@ Neural building blocks for speaker diarization: speech activity detection, speak
 
 **Topics**：overlapped-speech-detection, pretrained-models, pytorch, speaker-change-detection, speaker-diarization, speaker-embedding, speaker-recognition, speaker-verification, speech-activity-detection, speech-processing, voice-activity-detection
 
-
-
 ---
 
 ### 169. microsoft/computervision-recipes
@@ -1926,8 +1782,6 @@ Best Practices, code samples, and documentation for Computer Vision.
 
 
 **Topics**：artificial-intelligence, azure, computer-vision, convolutional-neural-networks, data-science, deep-learning, image-classification, image-processing, jupyter-notebook, kubernetes, machine-learning, microsoft, object-detection, operationalization, python, similarity, tutorial
-
-
 
 ---
 
@@ -1955,8 +1809,6 @@ Best Practices, code samples, and documentation for Computer Vision.
 
 **Topics**：cnn, colab, colab-notebook, computer-vision, deep-learning, deep-neural-networks, fourier, fourier-convolutions, fourier-transform, gan, generative-adversarial-network, generative-adversarial-networks, high-resolution, image-inpainting, inpainting, inpainting-algorithm, inpainting-methods, pytorch
 
-
-
 ---
 
 ### 171. cocodataset/cocoapi
@@ -1982,8 +1834,6 @@ COCO API - 数据集@ http://cocodataset.org/
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2011,8 +1861,6 @@ A collection of tutorials on state-of-the-art computer vision models and techniq
 
 **Topics**：automatic-labeling-system, computer-vision, deep-learning, deep-neural-networks, google-colab, image-classification, image-segmentation, machine-learning, object-detection, open-vocabulary-detection, open-vocabulary-segmentation, paligemma, pytorch, qwen, tutorial, vlm, yolov5, yolov8, zero-shot-classification, zero-shot-detection
 
-
-
 ---
 
 ### 173. graviraja/MLOps-Basics
@@ -2036,8 +1884,6 @@ A collection of tutorials on state-of-the-art computer vision models and techniq
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2065,8 +1911,6 @@ Repo for the Complete Agentic AI Engineering Course
 
 **Topics**：-
 
-
-
 ---
 
 ### 175. TencentARC/PhotoMaker
@@ -2093,8 +1937,6 @@ PhotoMaker [CVPR 2024]
 
 **Topics**：-
 
-
-
 ---
 
 ### 176. langchain-ai/rag-from-scratch
@@ -2118,8 +1960,6 @@ PhotoMaker [CVPR 2024]
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2147,8 +1987,6 @@ Channel 9 Python 初学者课程的示例代码
 
 **Topics**：-
 
-
-
 ---
 
 ### 178. susanli2016/Machine-Learning-with-Python
@@ -2174,8 +2012,6 @@ Python code for common Machine Learning Algorithms
 
 
 **Topics**：decision-trees, hierarchical-clustering, kmeans-clustering, knn-classification, lda, linear-regression, logistic-regression, naive-bayes-classifier, pca, polynomial-regression, random-forest, svm, svr, xgboost-algorithm
-
-
 
 ---
 
@@ -2203,8 +2039,6 @@ The "Python Machine Learning (2nd edition)" book code repository and info resour
 
 **Topics**：data-science, deep-learning, machine-learning, python, scikit-learn, tensorflow
 
-
-
 ---
 
 ### 180. blue-yonder/tsfresh
@@ -2231,8 +2065,6 @@ Automatic extraction of relevant features from time series:
 
 **Topics**：data-science, feature-extraction, time-series
 
-
-
 ---
 
 ### 181. lijin-THU/notes-python
@@ -2256,9 +2088,6 @@ Automatic extraction of relevant features from time series:
 
 
 **Topics**：anaconda, matplotlib, numpy, python, scipy, theano
-
-**中文Topics**：蟒蛇, 绘图库, numpy, python, scipy, 西亚诺
-
 
 ---
 
@@ -2286,8 +2115,6 @@ All course materials for the Zero to Mastery Machine Learning and Data Science c
 
 **Topics**：data-science, deep-learning, machine-learning
 
-
-
 ---
 
 ### 183. modelscope/facechain
@@ -2314,8 +2141,6 @@ FaceChain 是一个用于生成数字孪生的深度学习工具链。
 
 **Topics**：-
 
-
-
 ---
 
 ### 184. mshumer/gpt-prompt-engineer
@@ -2339,8 +2164,6 @@ FaceChain 是一个用于生成数字孪生的深度学习工具链。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2368,8 +2191,6 @@ tensorflow2中文教程，持续更新(当前版本:tensorflow2.0)，标签：te
 
 **Topics**：-
 
-
-
 ---
 
 ### 186. NVIDIA/cosmos
@@ -2395,8 +2216,6 @@ NVIDIA Cosmos 是一个包含世界模型、数据集和工具的开放平台，
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2424,8 +2243,6 @@ H2O 是一个开源、分布式、快速且可扩展的机器学习平台：深�
 
 **Topics**：automl, big-data, data-science, deep-learning, distributed, ensemble-learning, gbm, gpu, h2o, h2o-automl, hadoop, java, machine-learning, naive-bayes, opensource, pca, python, r, random-forest, spark
 
-
-
 ---
 
 ### 188. WillKoehrsen/Data-Analysis
@@ -2451,8 +2268,6 @@ Data Science Using Python
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2480,8 +2295,6 @@ This repo is meant to serve as a guide for Machine Learning/AI technical intervi
 
 **Topics**：agentic, ai, ai-agents, ai-engineering, deep-learning, interview, interview-practice, interview-preparation, interviews, machine-learning, machine-learning-algorithms, scalable-applications, system-design
 
-
-
 ---
 
 ### 190. OpenBMB/MiniCPM
@@ -2507,8 +2320,6 @@ MiniCPM5-1B：SOTA 1B 设备上LLM，小巧但功能强大。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2536,8 +2347,6 @@ Recipes for using Python's pandas library
 
 **Topics**：-
 
-
-
 ---
 
 ### 192. gkamradt/langchain-tutorials
@@ -2563,8 +2372,6 @@ LangChain库概述及教程
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2592,8 +2399,6 @@ Image restoration with neural networks but without learning.
 
 **Topics**：-
 
-
-
 ---
 
 ### 194. MrMimic/data-scientist-roadmap
@@ -2619,8 +2424,6 @@ Toturials coming with the "data science roadmap" picture.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2648,8 +2451,6 @@ this repository accompanies the book "Grokking Deep Learning"
 
 **Topics**：-
 
-
-
 ---
 
 ### 196. Atcold/NYU-DLSP20
@@ -2675,8 +2476,6 @@ NYU Deep Learning Spring 2020
 
 
 **Topics**：deep-learning, jupyter-notebook, neural-nets, pytorch
-
-
 
 ---
 
@@ -2704,8 +2503,6 @@ T81-558：Keras - 深度神经网络的应用@华盛顿大学圣路易斯分校
 
 **Topics**：convolutional-neural-networks, deeplearning, gan, keras, machine-learning, neural-network, tensorflow
 
-
-
 ---
 
 ### 198. huggingface/smol-course
@@ -2731,8 +2528,6 @@ A course on aligning smol models.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2760,8 +2555,6 @@ All course materials for the Zero to Mastery Deep Learning with TensorFlow cours
 
 **Topics**：curriculum, deep-learning, deep-neural-networks, tensorflow, tensorflow-course, tensorflow-tutorials, tensorflow2
 
-
-
 ---
 
 ### 200. fastai/course-v3
@@ -2787,8 +2580,6 @@ course.fast.ai 第三版
 
 
 **Topics**：data-science, deep-learning, fastai, machine-learning, machine-learning-courses, mooc, pytorch
-
-
 
 ---
 

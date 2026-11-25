@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 87 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 87/123 页）
@@ -33,8 +33,6 @@ Traverses array structures and object graphs to enumerate all referenced objects
 
 **Topics**：-
 
-
-
 ---
 
 ### 8602. ml-explore/mlx-lm
@@ -60,8 +58,6 @@ Run LLMs with MLX
 
 
 **Topics**：llms, mlx
-
-
 
 ---
 
@@ -89,8 +85,6 @@ An arbitrary face-swapping framework on images and videos with one single traine
 
 **Topics**：deepfacelab, deepfakes, face, faceswap, gan, image-manipulation, pytorch, swap, video
 
-
-
 ---
 
 ### 8604. dotnet/MQTTnet
@@ -116,8 +110,6 @@ MQTTnet 是一个用于基于 MQTT 通信的高性能 .NET 库。它提供了 MQ
 
 
 **Topics**：anycpu, broker, communication, csharp, iot, iot-framework, iot-platform, mqtt, mqtt-broker, mqtt-client, mqtt-protocol, mqtt-server, net, netcore, netframework, nuget, tcp, tls, uwp
-
-
 
 ---
 
@@ -145,8 +137,6 @@ MQTTnet 是一个用于基于 MQTT 通信的高性能 .NET 库。它提供了 MQ
 
 **Topics**：china, docker, helm, istio, k8s, kubernetes, mac, windows
 
-
-
 ---
 
 ### 8606. jquery-ui-bootstrap/jquery-ui-bootstrap
@@ -172,8 +162,6 @@ A jQuery UI theme based on Twitter Bootstrap
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -201,8 +189,6 @@ The Network Execution Tool
 
 **Topics**：active-directory, hacking, infosec, infosectools, networks, pentest, pentest-tool, pentest-tools, pentesting, python, python3, red-team, security, security-tools, windows
 
-
-
 ---
 
 ### 8608. mattpocock/sandcastle
@@ -228,8 +214,6 @@ Orchestrate sandboxed coding agents in TypeScript with sandcastle.run()
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -257,8 +241,6 @@ An implementation of the sliding menu found in various iOS apps.
 
 **Topics**：-
 
-
-
 ---
 
 ### 8610. hadyang/interview
@@ -282,9 +264,6 @@ Java 笔试、面试 知识整理
 
 
 **Topics**：android, gitbook, java, pdf
-
-**中文Topics**：安卓, 吉特书, java, pdf
-
 
 ---
 
@@ -312,8 +291,6 @@ Open-source engine for Heroes of Might and Magic III
 
 **Topics**：android, c-plus-plus, cmake, cpp, game, ios, linux, macos, sdl2, windows
 
-
-
 ---
 
 ### 8612. memovai/mimiclaw
@@ -339,8 +316,6 @@ MimiClaw：在 5 美元的芯片上运行 OpenClaw。无操作系统（Linux）�
 
 
 **Topics**：ai, assistant, clawdbot, edge-ai-agents, memory, openclaw
-
-
 
 ---
 
@@ -368,8 +343,6 @@ Ruby on Rails 的授权 Gem。
 
 **Topics**：authorization, cancancan, rails
 
-
-
 ---
 
 ### 8614. jacobeisenstein/gt-nlp-class
@@ -395,8 +368,6 @@ Course materials for Georgia Tech CS 4650 and 7650, "Natural Language"
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -424,8 +395,6 @@ The repository contains the list of awesome✨ & cool web development beginner-f
 
 **Topics**：css, hacktoberfest, hacktoberfest-accepted, hacktoberfest2024, html, html-css-javascript, javascript, miniprojects, projects-list, webdev, webdeveloper, webdevelopment, webdevelopmentprojects, webdevprojects
 
-
-
 ---
 
 ### 8616. ardatan/graphql-tools
@@ -451,8 +420,6 @@ The repository contains the list of awesome✨ & cool web development beginner-f
 
 
 **Topics**：graphql, graphql-api, graphql-js, graphql-schema, javascript, mock, schema-language, schema-stitching, typescript
-
-
 
 ---
 
@@ -480,8 +447,6 @@ Python tools for geographic data
 
 **Topics**：geoparquet, geospatial, pandas, python, spatial
 
-
-
 ---
 
 ### 8618. techchipnet/CamPhish
@@ -507,8 +472,6 @@ Grab cam shots & GPS location from target's phone front camera or PC webcam just
 
 
 **Topics**：android-hacking, camera-hacking, gps, gps-location, gps-tracking, hack, hacking, kali-linux, penetration-testing, techchip, termux
-
-
 
 ---
 
@@ -536,8 +499,6 @@ Grab cam shots & GPS location from target's phone front camera or PC webcam just
 
 **Topics**：neumorphic-design, neumorphic-ui, neumorphism, soft-ui
 
-
-
 ---
 
 ### 8620. LeiWang1999/FPGA
@@ -561,9 +522,6 @@ Grab cam shots & GPS location from target's phone front camera or PC webcam just
 
 
 **Topics**：fpga, pynq, verilog, vivado, xilinx
-
-**中文Topics**：fpga, 平克, verilog, 活的, 赛灵思
-
 
 ---
 
@@ -591,8 +549,6 @@ An enhanced, animated, customizable Modal for React Native.
 
 **Topics**：android, animated, animation, backdrop, ios, modal, react, react-native
 
-
-
 ---
 
 ### 8622. achannarasappa/ticker
@@ -618,8 +574,6 @@ Track stocks, crypto, and derivatives prices and positions in real time from you
 
 
 **Topics**：bitcoin, crypto-trading, cryptocurrencies, derivatives, financial-markets, golang, golang-application, stock-market, stock-positions, stocks, stocks-app, terminal, terminal-app, ticker, trading, trading-software, tui
-
-
 
 ---
 
@@ -647,8 +601,6 @@ Track stocks, crypto, and derivatives prices and positions in real time from you
 
 **Topics**：bundler, javascript, react-native
 
-
-
 ---
 
 ### 8624. LSPosed/LSPosed.github.io
@@ -672,8 +624,6 @@ Track stocks, crypto, and derivatives prices and positions in real time from you
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -701,8 +651,6 @@ ZIO——一个类型安全、可组合的库，用于 Scala 中的异步和并�
 
 **Topics**：asynchronicity, asynchronous, asynchronous-programming, concurrency, concurrent, concurrent-data-structure, concurrent-programming, effects, functional-programming, promises, queues, scala, stm, streams, zio
 
-
-
 ---
 
 ### 8626. Tianxiaomo/pytorch-YOLOv4
@@ -728,8 +676,6 @@ YOLOv4 的 PyTorch、ONNX 和 TensorRT 实现
 
 
 **Topics**：darknet2onnx, darknet2pytorch, onnx, pytorch, pytorch-yolov4, tensorrt, yolov3, yolov4, yolov4-tiny
-
-
 
 ---
 
@@ -757,8 +703,6 @@ Hermes Agent 的本机 Web 工作区 — 聊天、终端、内存、技能、检
 
 **Topics**：agent-ui, ai-workspace, hackathon, hermes-agent, nous-research, react, typescript
 
-
-
 ---
 
 ### 8628. cubefs/cubefs
@@ -784,8 +728,6 @@ cloud-native distributed storage
 
 
 **Topics**：ai-native-storage, cloud-native-storage, cloud-storage, cncf, data-orchestration, distributed-file-system, distributed-storage, erasure-coding, fuse, hybrid-cloud, kubernetes, object-storage
-
-
 
 ---
 
@@ -813,8 +755,6 @@ A React-inspired view framework for iOS.
 
 **Topics**：-
 
-
-
 ---
 
 ### 8630. xugaoyi/vuepress-theme-vdoing
@@ -838,9 +778,6 @@ A React-inspired view framework for iOS.
 
 
 **Topics**：actions, blog, blog-theme, deploy, javascript, markdown, theme, vue, vuepress, vuepress-blog, vuepress-plugin, vuepress-theme
-
-**中文Topics**：行动, 博客, 博客主题, 部署, javascript, 降价, 主题, vue, vuepress, vuepress 博客, vuepress-plugin, vuepress 主题
-
 
 ---
 
@@ -868,8 +805,6 @@ Tutorials and programming exercises for learning Q# and quantum computing
 
 **Topics**：coding-kata, hacktoberfest, qsharp, quantum-computing, quantum-programming, tutorial-exercises, tutorials
 
-
-
 ---
 
 ### 8632. permissionlesstech/bitchat-android
@@ -895,8 +830,6 @@ bluetooth mesh chat, IRC vibes
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -924,8 +857,6 @@ A Cloud Native traffic orchestration system
 
 **Topics**：api-gateway, cloud-native, distributed-systems, etcd, gateway, go, golang, http, kubernetes, load-balancer, mesh, microservice, microservices, proxy-server, raft, reverse-proxy, service-mesh, sidecar, traffic
 
-
-
 ---
 
 ### 8634. scenee/FloatingPanel
@@ -951,8 +882,6 @@ A clean and easy-to-use floating panel UI component for iOS
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -980,8 +909,6 @@ A digital logic designer and circuit simulator.
 
 **Topics**：circuit, digital-circuits, education, logic, logic-gates, logisim, simulator
 
-
-
 ---
 
 ### 8636. piotrkulpinski/openalternative
@@ -1007,8 +934,6 @@ Curated list of open source alternatives to proprietary software.
 
 
 **Topics**：alternatives, awesome, awesome-list, curated-list, foss, free-software, open-source, open-source-alternatives, software-alternatives
-
-
 
 ---
 
@@ -1036,8 +961,6 @@ Elder driver Xposed Framework.
 
 **Topics**：android, android-framework, android-pie, art-hooking-framework, edxposed-framework, hacktoberfest, hooking-framework, magisk, magisk-module, meowcat, riru, riru-module, sandhook, xposed, xposed-framework, xposed-module, xposedbridge, xposedmodule, yahfa
 
-
-
 ---
 
 ### 8638. koenbok/Framer
@@ -1064,8 +987,6 @@ Framer - 设计一切
 
 **Topics**：-
 
-
-
 ---
 
 ### 8639. linuxhsj/openclaw-zero-token
@@ -1087,12 +1008,10 @@ Framer - 设计一切
 OpenClaw: Use All Major AI Models NO API Token! Claude/ChatGPT/Gemini/DeepSeek/Doubao/Grok/Qwen/Manus/Kimi
 
 **中文简介**：
-OpenClaw：使用所有主要 AI 模型，无需 API 令牌！克劳德/ChatGPT/Gemini/DeepSeek/豆宝/Grok/Qwen/Manus/Kimi
+OpenClaw：使用所有主要 AI 模型，无需 API 令牌！Claude/ChatGPT/Gemini/DeepSeek/豆宝/Grok/Qwen/Manus/Kimi
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1120,8 +1039,6 @@ MiniOB 是一个紧凑的数据库，可帮助开发人员了解数据库的基�
 
 **Topics**：classroom, cplusplus, database, education, hackertoberfest, learn-to-database, mini-database, training
 
-
-
 ---
 
 ### 8641. loiane/javascript-datastructures-algorithms
@@ -1147,9 +1064,6 @@ MiniOB 是一个紧凑的数据库，可帮助开发人员了解数据库的基�
 
 
 **Topics**：algorithm, avl-tree, binary-tree, data-structures, deque, dictionary, dijkstra-algorithm, graph, graph-algorithms, javascript-algorithms, linked-list, priority-queue, queue, quicksort, set, sorting-algorithms, stack, tree, typescript, typescript-algorithms
-
-**中文Topics**：算法, avl树, 二叉树, data-structures, 所以, 字典, Dijkstra算法, 图形, 图算法, javascript 算法, 链表, 优先队列, 队列, 快速排序, 放, 排序算法, 堆, 树, typescript, 打字稿算法
-
 
 ---
 
@@ -1177,8 +1091,6 @@ Dendrite 是用 Go 编写的第二代 Matrix 家庭服务器！
 
 **Topics**：dendrite, golang, hacktoberfest, matrix, matrix-homeserver, matrix-org
 
-
-
 ---
 
 ### 8643. gluonfield/enchanted
@@ -1204,8 +1116,6 @@ Enchanted 是一款 iOS 和 macOS 应用程序，用于使用 Ollama 与私有�
 
 
 **Topics**：ios, large-language-model, llama, llama2, llm, mistral, ollama, ollama-app, swift
-
-
 
 ---
 
@@ -1233,8 +1143,6 @@ Claude Code 的 n8n 技能组可构建完美的 n8n 工作流程
 
 **Topics**：ai-agents, n8n, workflow-automation
 
-
-
 ---
 
 ### 8645. graffle-js/graffle
@@ -1260,8 +1168,6 @@ Simple GraphQL Client for JavaScript. Minimal. Extensible. Type Safe. Runs every
 
 
 **Topics**：graphql, graphql-client, lightweight, nodejs, typescript
-
-
 
 ---
 
@@ -1289,8 +1195,6 @@ LoopBack 可以轻松构建需要复杂集成的现代 API 应用程序。
 
 **Topics**：api, dependency-injection, framework, hacktoberfest, ioc, loopback, nodejs, openapi, repository, rest, service-proxy, strongloop, swagger, typescript
 
-
-
 ---
 
 ### 8647. p-e-w/maybe
@@ -1316,8 +1220,6 @@ LoopBack 可以轻松构建需要复杂集成的现代 API 应用程序。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1345,8 +1247,6 @@ Go 中的 Slack API
 
 **Topics**：go, golang, slack
 
-
-
 ---
 
 ### 8649. firebase/firebase-js-sdk
@@ -1372,8 +1272,6 @@ Firebase JavaScript SDK
 
 
 **Topics**：firebase, firebase-auth, firebase-authentication, firebase-cloud-messaging, firebase-database, firebase-db, firebase-messaging, firebase-realtime-database, firebase-storage, javascript, real-time, typescript
-
-
 
 ---
 
@@ -1401,8 +1299,6 @@ Firebase JavaScript SDK
 
 **Topics**：android-flutter, android-ios, dart, flutter, flutter-app, flutter-apps, flutter-examples, flutter-plugin, flutter-ui, flutter-widget
 
-
-
 ---
 
 ### 8651. markqvist/Reticulum
@@ -1428,8 +1324,6 @@ The cryptography-based networking stack for building unstoppable networks with L
 
 
 **Topics**：lora, mesh, mesh-networks, network, networking-stack, packet-radio, reticulum, rns
-
-
 
 ---
 
@@ -1457,8 +1351,6 @@ jPlayer：用于 jQuery 的 HTML5 音频和视频
 
 **Topics**：-
 
-
-
 ---
 
 ### 8653. git-ftp/git-ftp
@@ -1484,8 +1376,6 @@ Uses Git to upload only changed files to FTP servers.
 
 
 **Topics**：deploy, ftp, git, git-ftp, shell, sync, upload
-
-
 
 ---
 
@@ -1513,8 +1403,6 @@ Annotate and review coding agent plans and code diffs visually, share with your 
 
 **Topics**：agents, claude-code, code-review, codex, obsidian, opencode, pi-mono, plan-mode, skills
 
-
-
 ---
 
 ### 8655. dagrejs/dagre
@@ -1540,8 +1428,6 @@ JavaScript 的定向图形布局
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1569,8 +1455,6 @@ Optimized primitives for collective multi-GPU communication
 
 **Topics**：communications, cpp, cuda, deep-learning, gpu, nvidia
 
-
-
 ---
 
 ### 8657. DocsHome/microservices
@@ -1596,8 +1480,6 @@ Microservices from Design to Deployment 中文版 《微服务：从设计到部
 
 
 **Topics**：api-gateway, book, chinese, chinese-translation, cloud, ebook, ipc, microservice, microservices, nginx, translation
-
-
 
 ---
 
@@ -1625,8 +1507,6 @@ Python for .NET 是一个包，它为 Python 程序员提供了与 .NET 公共�
 
 **Topics**：clr, csharp, dotnet, ffi, hacktoberfest, mono, python, pythonnet
 
-
-
 ---
 
 ### 8659. android/topeka
@@ -1652,8 +1532,6 @@ A fun to play quiz that showcases material design on Android
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1681,8 +1559,6 @@ A Material 3 YouTube Music client for Android
 
 **Topics**：android, innertube, material-design, materialyou, music, music-player, youtube, youtube-music
 
-
-
 ---
 
 ### 8661. marmelroy/PhoneNumberKit
@@ -1708,8 +1584,6 @@ A Swift framework for parsing, formatting and validating international phone num
 
 
 **Topics**：contacts, formatting, google-libphonenumber, parsing, phone-number, swift, validation
-
-
 
 ---
 
@@ -1737,8 +1611,6 @@ Gorgonia 是一个有助于促进 Go 机器学习的库。
 
 **Topics**：artificial-intelligence, automatic-differentiation, computation-graph, deep-learning, deep-neural-networks, deeplearning, differentiation, go, golang, gorgonia, gradient-descent, graph-computation, hacktoberfest, machine-learning, neural-network, symbolic-differentiation
 
-
-
 ---
 
 ### 8663. walidshaari/Kubernetes-Certified-Administrator
@@ -1764,8 +1636,6 @@ Online resources that will help you prepare for taking the CNCF CKA  2020 "Kuber
 
 
 **Topics**：certification, certification-exam, cka, ckad, cncf, exam, exam-objectives, k8s, kubernetes, kubernetes-certified-administrator, kubernetes-cluster, kubernetes-native
-
-
 
 ---
 
@@ -1793,8 +1663,6 @@ An advanced barcode-scanner written in JavaScript
 
 **Topics**：-
 
-
-
 ---
 
 ### 8665. satya164/react-native-tab-view
@@ -1820,8 +1688,6 @@ React Native 的跨平台选项卡视图组件
 
 
 **Topics**：hacktoberfest, pager-component, react-native, swipe, swipeview, tabbar, tabs
-
-
 
 ---
 
@@ -1849,8 +1715,6 @@ KCon 是由知道创宇团队提供支持的著名黑客大会。
 
 **Topics**：-
 
-
-
 ---
 
 ### 8667. linkedin/css-blocks
@@ -1876,8 +1740,6 @@ High performance, maintainable stylesheets.
 
 
 **Topics**：css, css-modules, sass
-
-
 
 ---
 
@@ -1905,8 +1767,6 @@ The automatic work journal. Privately turns your screen into a timeline of what 
 
 **Topics**：ai, chatgpt, claude, gemini, llm, lmstudio, ollama, productivity, productivity-tools, swift, time, timeline
 
-
-
 ---
 
 ### 8669. jeremyevans/sequel
@@ -1932,8 +1792,6 @@ Sequel: The Database Toolkit for Ruby
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1961,8 +1819,6 @@ MlFinLab 通过提供可重复、可解释且易于使用的工具，帮助想�
 
 **Topics**：algorithmic-trading, finance, financial-machine-learning, investing, machine-learning, portfolio-management, portfolio-optimization, python, quantitative-finance, research, trading
 
-
-
 ---
 
 ### 8671. haraka/Haraka
@@ -1988,8 +1844,6 @@ A fast, highly extensible, and event driven SMTP server
 
 
 **Topics**：dkim, haraka, javascript, mta, nodejs, smtp, spf
-
-
 
 ---
 
@@ -2017,8 +1871,6 @@ Template for Obsidian community plugins with build configuration and development
 
 **Topics**：obsidian, obsidian-md, obsidian-plugin, plugin
 
-
-
 ---
 
 ### 8673. r0oth3x49/udemy-dl
@@ -2044,8 +1896,6 @@ A cross-platform python based utility to download courses from udemy for persona
 
 
 **Topics**：cross-platform, download-subtitles, downloader, linux, macos, python, skip-captions, udemy, udemy-dl, vtt-to-srt, windows
-
-
 
 ---
 
@@ -2073,8 +1923,6 @@ This repository contains opportunities for you to apply to more than 400 product
 
 **Topics**：appliances, ecommerce, edtech, electronics, engineering, faang, fintech, hacktoberfest, hacktoberfest-2024, it, jobs, non-tech, notjustfaang, notjusttech, opportunities, sde, semiconductor
 
-
-
 ---
 
 ### 8675. tmate-io/tmate
@@ -2101,8 +1949,6 @@ Instant Terminal Sharing
 
 **Topics**：-
 
-
-
 ---
 
 ### 8676. karpathy/ng-video-lecture
@@ -2126,8 +1972,6 @@ Instant Terminal Sharing
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2155,8 +1999,6 @@ Python算法交易库
 
 **Topics**：-
 
-
-
 ---
 
 ### 8678. vi3k6i5/flashtext
@@ -2182,8 +2024,6 @@ Extract Keywords from sentence or Replace keywords in sentences.
 
 
 **Topics**：data-extraction, keyword-extraction, nlp, search-in-text, word2vec
-
-
 
 ---
 
@@ -2211,8 +2051,6 @@ Extract Keywords from sentence or Replace keywords in sentences.
 
 **Topics**：git, go, hacktoberfest
 
-
-
 ---
 
 ### 8680. expressjs/body-parser
@@ -2238,8 +2076,6 @@ Node.js 主体解析中间件
 
 
 **Topics**：body, expressjs, javascript, json, middleware, nodejs, parser, urlencoded
-
-
 
 ---
 
@@ -2267,8 +2103,6 @@ DuckDuckGo Android 应用程序
 
 **Topics**：android, duckduckgo, duckduckgo-android, hacktoberfest, translations
 
-
-
 ---
 
 ### 8682. Sylinko/Everywhere
@@ -2294,8 +2128,6 @@ Context-aware AI assistant for your desktop. Ready to respond intelligently, sea
 
 
 **Topics**：ai, ai-agents, ai-assistant, avalonia, claude, deepseek, desktop-app, flow-state, gemini, hermes-agent, mcp, openai, openclaw, personal
-
-
 
 ---
 
@@ -2323,8 +2155,6 @@ A small framework to split app into small parts
 
 **Topics**：android, cross-platform, hotfix, ios, plugin
 
-
-
 ---
 
 ### 8684. coze-dev/coze-loop
@@ -2350,8 +2180,6 @@ Next-generation AI Agent Optimization Platform: Cozeloop addresses challenges in
 
 
 **Topics**：agent, agent-evaluation, agent-observability, agentops, ai, coze, eino, evaluation, langchain, llm-observability, llmops, monitoring, observability, open-source, openai, playground, prompt-management
-
-
 
 ---
 
@@ -2379,9 +2207,6 @@ A permissioned implementation of Ethereum supporting data privacy
 
 **Topics**：blockchain, consensus, eea, enterprise-ethereum, enterprise-ethereum-client, ethereum, go, goquorum, ledger, privacy, protocols-team-goquorum, quorum
 
-**中文Topics**：blockchain, consensus, 欧洲经济区, 企业以太坊, 企业以太坊客户端, 以太坊, go, 戈库鲁姆, 分类帐, 隐私, 协议团队 goquorum, 法定人数
-
-
 ---
 
 ### 8686. 5ec1cff/TrickyStore
@@ -2405,8 +2230,6 @@ A permissioned implementation of Ethereum supporting data privacy
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2434,8 +2257,6 @@ A permissioned implementation of Ethereum supporting data privacy
 
 **Topics**：anonymous, lesspass, password, password-manager, passwords, privacy, self-hosted
 
-
-
 ---
 
 ### 8688. business-science/ai-data-science-team
@@ -2461,8 +2282,6 @@ An AI-powered data science team of agents to help you perform common data scienc
 
 
 **Topics**：agents, ai, ai-engineer, ai-engineering, copilot, data-science, data-scientist, generative-ai, gpt, machine-learning, ml-engineer, ml-engineering, openai
-
-
 
 ---
 
@@ -2490,8 +2309,6 @@ Open-source localization engineering tools. Connects to Lingo.dev localization e
 
 **Topics**：i18n, javascript, react, react-native, typescript
 
-
-
 ---
 
 ### 8690. sadmann7/skateshop
@@ -2517,8 +2334,6 @@ An open source e-commerce skateshop build with everything new in Next.js.
 
 
 **Topics**：drizzle-orm, nextjs, open-source, shadcn-ui, stripe
-
-
 
 ---
 
@@ -2546,8 +2361,6 @@ Learn where some of the network sysctl variables fit into the Linux/Kernel netwo
 
 **Topics**：kernel, linux, network, performance, sysctl, tcp
 
-
-
 ---
 
 ### 8692. jlord/git-it-electron
@@ -2573,8 +2386,6 @@ Learn where some of the network sysctl variables fit into the Linux/Kernel netwo
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2602,8 +2413,6 @@ Learn where some of the network sysctl variables fit into the Linux/Kernel netwo
 
 **Topics**：-
 
-
-
 ---
 
 ### 8694. martin-ger/esp_wifi_repeater
@@ -2630,8 +2439,6 @@ A full functional WiFi NAT Router (and now also a WiFi Repeater)
 
 **Topics**：acls, esp8266, firewall, l2-bridge, nat, range-extender, repeater, router, sniffer, wireshark
 
-
-
 ---
 
 ### 8695. bililive-go/bililive-go
@@ -2655,9 +2462,6 @@ A full functional WiFi NAT Router (and now also a WiFi Repeater)
 
 
 **Topics**：bilibili, douyu, ffmpeg, golang, longzhu, twitchtv, zhanqi
-
-**中文Topics**：胆汁, 斗鱼, ffmpeg, 戈兰, 龙珠, 抽搐电视, zhanqi
-
 
 ---
 
@@ -2685,8 +2489,6 @@ Fastest enterprise AI gateway (50x faster than LiteLLM) with adaptive load balan
 
 **Topics**：ai-gateway, gateway, gateway-services, generative-ai, guardrails, llm, llm-cost, llm-gateway, llm-observability, llmops, load-balancing, mcp-client, mcp-gateway, mcp-server, model-router, token-management
 
-
-
 ---
 
 ### 8697. LongSoft/UEFITool
@@ -2712,8 +2514,6 @@ UEFI 固件图像查看器和编辑器
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2741,8 +2541,6 @@ A modern platform for visual, flexible, and extensible graph-based investigation
 
 **Topics**：investigation, osint, python, recon
 
-
-
 ---
 
 ### 8699. akkadotnet/akka.net
@@ -2769,8 +2567,6 @@ Canonical actor model implementation for .NET with local + distributed actors in
 
 **Topics**：actor, actor-model, akka, akkadotnet, c-sharp, cluster, concurrency, distributed-programming, dotnet, reactive
 
-
-
 ---
 
 ### 8700. twostraws/ControlRoom
@@ -2796,8 +2592,6 @@ A macOS app to control the Xcode Simulator.
 
 
 **Topics**：macos, simctl, simulator, swift, swiftui, xcode
-
-
 
 ---
 

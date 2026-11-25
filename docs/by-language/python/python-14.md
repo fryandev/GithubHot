@@ -1,7 +1,7 @@
 # 💻 Python 热门项目 - 第 14 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2507** 个项目
 （第 14/26 页）
@@ -33,8 +33,6 @@ Nginx 配置静态分析器
 
 **Topics**：-
 
-
-
 ---
 
 ### 1302. nebuly-ai/optimate
@@ -60,8 +58,6 @@ A collection of libraries to optimise AI model performances
 
 
 **Topics**：ai, analytics, artificial-intelligence, deeplearning, large-language-models, llm
-
-
 
 ---
 
@@ -89,8 +85,6 @@ More relighting!
 
 **Topics**：-
 
-
-
 ---
 
 ### 1304. vietnh1009/ASCII-generator
@@ -116,8 +110,6 @@ ASCII 生成器（图像到文本、图像到图像、视频到视频）
 
 
 **Topics**：ascii, ascii-art, ascii-generator, character-ascii, cv2, opencv, pil, python, python3
-
-
 
 ---
 
@@ -145,8 +137,6 @@ The backtesting engine that gives you an unfair advantage. Run thousands of trad
 
 **Topics**：algorithmic-trading, algorithmic-traiding, backtesting, cryptocurrency, data-science, data-visualization, finance, machine-learning, portfolio-optimization, quantitative-analysis, quantitative-finance, time-series, trading, trading-strategies
 
-
-
 ---
 
 ### 1306. lanpa/tensorboardX
@@ -172,8 +162,6 @@ pytorch 的张量板（以及 chainer、mxnet、numpy，...）
 
 
 **Topics**：machine-learning, numpy, pytorch, tensorboard, visualization
-
-
 
 ---
 
@@ -201,8 +189,6 @@ PySlowFast：来自 FAIR 的视频理解代码库，用于再现最先进的视�
 
 **Topics**：-
 
-
-
 ---
 
 ### 1308. PyCQA/bandit
@@ -229,8 +215,6 @@ Bandit 是一款旨在查找 Python 代码中常见安全问题的工具。
 
 **Topics**：bandit, linter, python, security, security-scanner, security-tools, static-code-analysis
 
-
-
 ---
 
 ### 1309. DA-southampton/NLP_ability
@@ -254,8 +238,6 @@ Bandit 是一款旨在查找 Python 代码中常见安全问题的工具。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -283,8 +265,6 @@ Ajenti 核心和库存插件
 
 **Topics**：administration, ajenti, angular, javascript, linux, panel, python
 
-
-
 ---
 
 ### 1311. MiroMindAI/MiroThinker
@@ -310,8 +290,6 @@ MiroThinker 是一款针对复杂研究和预测任务进行优化的深度研�
 
 
 **Topics**：agent, agent-framework, browsecomp, deep-research, futurex, gaia, hle, research-agent, search-agent, xbench
-
-
 
 ---
 
@@ -339,8 +317,6 @@ Official code implementation of General OCR Theory:  Towards OCR-2.0 via a Unifi
 
 **Topics**：-
 
-
-
 ---
 
 ### 1313. jd/tenacity
@@ -366,8 +342,6 @@ Python 重试库
 
 
 **Topics**：failure, hacktoberfest, python, retry, retry-library
-
-
 
 ---
 
@@ -395,8 +369,6 @@ One webpage for every book ever published!
 
 **Topics**：books, hacktoberfest, internet-archive, library-catalogue, open-source
 
-
-
 ---
 
 ### 1315. stanfordnlp/stanza
@@ -422,8 +394,6 @@ Stanford NLP Python library for tokenization, sentence segmentation, NER, and pa
 
 
 **Topics**：artificial-intelligence, corenlp, deep-learning, machine-learning, named-entity-recognition, natural-language-processing, nlp, python, pytorch, universal-dependencies
-
-
 
 ---
 
@@ -451,8 +421,6 @@ TensorFlow 神经机器翻译教程
 
 **Topics**：-
 
-
-
 ---
 
 ### 1317. rootphantomer/Blasting_dictionary
@@ -476,8 +444,6 @@ TensorFlow 神经机器翻译教程
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -505,8 +471,6 @@ Everything about Web Application Firewalls (WAFs) from Security Standpoint! 🔥
 
 **Topics**：awesome, awesome-list, bypass-waf, firewall, infosec, security, waf, waf-bypass, waf-detection, waf-fingerprints, waf-test, waf-testing, web-application-firewall
 
-
-
 ---
 
 ### 1319. Sygil-Dev/sygil-webui
@@ -532,8 +496,6 @@ Stable Diffusion web UI
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -561,8 +523,6 @@ Reverse engineered API of Microsoft's Bing Chat AI
 
 **Topics**：bing-ai, binggpt, chatgpt, edge, edgegpt, gpt, reverse-engineering
 
-
-
 ---
 
 ### 1321. SkyworkAI/SkyReels-V2
@@ -588,8 +548,6 @@ SkyReels-V2：无限长度胶片生成模型
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -617,8 +575,6 @@ Light, flexible and extensible ASGI framework | Built to scale
 
 **Topics**：api, asgi, asyncio, litestar, litestar-api, litestar-framework, msgspec, openapi, pydantic, python, rapidoc, redoc, rest, starlite, swagger
 
-
-
 ---
 
 ### 1323. NVlabs/SPADE
@@ -644,8 +600,6 @@ Semantic Image Synthesis with SPADE
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -673,8 +627,6 @@ Python 中的分布式异步超参数优化
 
 **Topics**：hacktoberfest
 
-
-
 ---
 
 ### 1325. wzpan/wukong-robot
@@ -698,9 +650,6 @@ Python 中的分布式异步超参数优化
 
 
 **Topics**：ai, alexa, amazon-echo, anyq, asr, bci, chatgpt, google-home, gpt3, homeassistant, muse, openai, raspeberry-pi, snowboy, speaker, tts, unit
-
-**中文Topics**：ai, 亚历克斯, 亚马逊回声, 任何q, 阿斯鲁, 脑机接口, 聊天室, 谷歌主页, gpt3, 家庭助理, muse, openai, raspeberry-pi, snowboy, 扬声器, 语音合成, 单元
-
 
 ---
 
@@ -728,8 +677,6 @@ SANA：使用线性扩散变压器进行高效高分辨率图像合成
 
 **Topics**：diffusion, dit, linear-transformer, nvfp4, pytorch, reinforcement-learning, sana, system-algorithm-deisgn, text-to-image-generation, text-to-video, transformers, video-generation, world-models
 
-
-
 ---
 
 ### 1327. inventree/InvenTree
@@ -755,8 +702,6 @@ Open Source Inventory Management System
 
 
 **Topics**：django, hacktoberfest, python
-
-
 
 ---
 
@@ -784,8 +729,6 @@ Lighter web automation with Python
 
 **Topics**：chrome, firefox, helium, python, python3, selenium, selenium-python, web-automation, web-scraping, webdriver
 
-
-
 ---
 
 ### 1329. facebookresearch/dino
@@ -811,8 +754,6 @@ PyTorch code for Vision Transformers training with the Self-Supervised learning 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -840,8 +781,6 @@ Microsoft VALL-E X 零样本 TTS 模型的开源实现。演示位于 https://pl
 
 **Topics**：emotional-speech, gpt, text-to-speech, transformer-architecture, tts, vall-e, voice-clone
 
-
-
 ---
 
 ### 1331. bottlesdevs/Bottles
@@ -867,8 +806,6 @@ Run Windows software and games on Linux
 
 
 **Topics**：bottles, bottles-versioning, dxvk, games, gaming, gtk4, libadwaita, linux, msi, proton, python, wine, wine-prefixes, wineprefix, wineprefix-manager
-
-
 
 ---
 
@@ -896,8 +833,6 @@ Boson AI 的文本音频基础模型
 
 **Topics**：-
 
-
-
 ---
 
 ### 1333. zhiyiYo/PyQt-Fluent-Widgets
@@ -923,8 +858,6 @@ A fluent design widgets library based on C++ Qt/PyQt/PySide. Make Qt Great Again
 
 
 **Topics**：custom, fluent, fluent-design, fluentui, gui, modern, pyqt5, pyqt6, pyside2, pyside6, python, qt, qt5, qt6, software, ui, widgets, win11, winui, winui3
-
-
 
 ---
 
@@ -952,8 +885,6 @@ CLI 工具和 python 库，可将流行的命令行工具、文件类型和常�
 
 **Topics**：bash, bash-scripting, cli, command-line, command-line-interface, command-line-tool, convert, json, linux, parsers, python, python-library, scripting, serialize, shell-scripting, yaml
 
-
-
 ---
 
 ### 1335. LiheYoung/Depth-Anything
@@ -979,8 +910,6 @@ CLI 工具和 python 库，可将流行的命令行工具、文件类型和常�
 
 
 **Topics**：depth-estimation, image-synthesis, metric-depth-estimation, monocular-depth-estimation
-
-
 
 ---
 
@@ -1008,8 +937,6 @@ NVIDIA Isaac GR00T N1.7 - 通用机器人的基础模型。
 
 **Topics**：-
 
-
-
 ---
 
 ### 1337. EleutherAI/gpt-neox
@@ -1035,8 +962,6 @@ An implementation of model parallel autoregressive transformers on GPUs, based o
 
 
 **Topics**：deepspeed-library, gpt-3, language-model, transformers
-
-
 
 ---
 
@@ -1064,8 +989,6 @@ Official Matplotlib cheat sheets
 
 **Topics**：cheatsheet, matplotlib, python
 
-
-
 ---
 
 ### 1339. JerBouma/FinanceDatabase
@@ -1091,8 +1014,6 @@ This is a database of 300.000+ symbols containing Equities, ETFs, Funds, Indices
 
 
 **Topics**：analysis, cryptocurrencies, currencies, database, equities, etfs, finance, financials, fundamental-analysis, fundamentals, funds, futures, indices, moneymarkets, openbb, python, sector-analysis, stock-data, stock-market
-
-
 
 ---
 
@@ -1120,8 +1041,6 @@ This is a database of 300.000+ symbols containing Equities, ETFs, Funds, Indices
 
 **Topics**：data-analysis, data-science, machine-learning, python, statistics
 
-
-
 ---
 
 ### 1341. cluic/wxauto
@@ -1145,9 +1064,6 @@ Windows版本微信客户端（非网页版）自动化，可实现简单的发�
 
 
 **Topics**：automatic, python, rpa, wechat, weixin
-
-**中文Topics**：automatic, python, rpa, 微信, 微信
-
 
 ---
 
@@ -1175,8 +1091,6 @@ Leveraging BERT and c-TF-IDF to create easily interpretable topics.
 
 **Topics**：bert, ldavis, machine-learning, nlp, sentence-embeddings, topic, topic-modeling, topic-modelling, topic-models, transformers
 
-
-
 ---
 
 ### 1343. jazzband/pip-tools
@@ -1202,8 +1116,6 @@ A set of tools to keep your pinned Python dependencies fresh.
 
 
 **Topics**：hashes, lockfile, packaging, pip, pip-compile, pip-tools, python, requirements, setuptools
-
-
 
 ---
 
@@ -1231,8 +1143,6 @@ Python Koans - 通过 TDD 学习 Python
 
 **Topics**：koans, python
 
-
-
 ---
 
 ### 1345. aws-samples/aws-cdk-examples
@@ -1258,8 +1168,6 @@ Example projects using the AWS CDK
 
 
 **Topics**：cdk, cdk-examples
-
-
 
 ---
 
@@ -1287,8 +1195,6 @@ Translate darknet to tensorflow. Load trained weights, retrain/fine-tune using t
 
 **Topics**：convolutional-networks, convolutional-neural-networks, darknet, deep-learning, deep-neural-networks, graph, image-processing, machine-learning, mobile-development, object-detection, real-time, tensorflow
 
-
-
 ---
 
 ### 1347. alteryx/featuretools
@@ -1314,8 +1220,6 @@ An open source python library for automated feature engineering
 
 
 **Topics**：automated-feature-engineering, automated-machine-learning, automl, data-science, feature-engineering, machine-learning, python, scikit-learn
-
-
 
 ---
 
@@ -1343,8 +1247,6 @@ NewsBlur 是一款个人新闻阅读器，可让人们聚集在一起谈论世�
 
 **Topics**：android, elasticsearch, feed-reader, ios, mongodb, postgresql, python, redis, rss, rss-reader
 
-
-
 ---
 
 ### 1349. myshell-ai/MeloTTS
@@ -1370,8 +1272,6 @@ MyShell.ai 提供的高质量多语言文本转语音库。支持英语、西班
 
 
 **Topics**：chinese, english, french, japanese, korean, multilingual, spanish, text-to-speech, tts
-
-
 
 ---
 
@@ -1399,8 +1299,6 @@ RF-DETR是Roboflow开发的实时目标检测和分割模型架构，SOTA on COC
 
 **Topics**：computer-vision, detr, instance-segmentation, machine-learning, object-detection, rf-detr, sota
 
-
-
 ---
 
 ### 1351. feast-dev/feast
@@ -1426,8 +1324,6 @@ AI/ML 的开源特征库
 
 
 **Topics**：big-data, data-engineering, data-quality, data-science, feature-store, features, machine-learning, ml, mlops, python
-
-
 
 ---
 
@@ -1455,8 +1351,6 @@ Open Source Deep Research Alternative to Reason and Search on Private Data. Writ
 
 **Topics**：agent, agentic-rag, claude, deep-research, deepseek, deepseek-r1, grok, grok3, llama4, llm, milvus, openai, qwen3, rag, reasoning-models, vector-database, zilliz
 
-
-
 ---
 
 ### 1353. xiaolai/regular-investing-in-box
@@ -1482,8 +1376,6 @@ Open Source Deep Research Alternative to Reason and Search on Private Data. Writ
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1511,8 +1403,6 @@ LMDeploy 是一个用于压缩、部署和服务 LLM 的工具包。
 
 **Topics**：codellama, cuda-kernels, deepspeed, fastertransformer, internlm, llama, llama2, llama3, llm, llm-inference, turbomind
 
-
-
 ---
 
 ### 1355. Cog-Creators/Red-DiscordBot
@@ -1538,8 +1428,6 @@ A multi-function Discord bot
 
 
 **Topics**：bot, chatbot, discord, discord-bot, fun, moderation, modular, music, python, trivia
-
-
 
 ---
 
@@ -1567,8 +1455,6 @@ Retrieval Augmented Generation (RAG) chatbot powered by Weaviate
 
 **Topics**：-
 
-
-
 ---
 
 ### 1357. Upsonic/Upsonic
@@ -1594,8 +1480,6 @@ Build autonomous AI agents in Python.
 
 
 **Topics**：agent, agent-framework, autonomous-agent, autonomous-agents, claude, computer-use, llms, mcp, model-context-protocol, openai, openclaw, rag, reliability, ucp, universal-commerce-protocol
-
-
 
 ---
 
@@ -1623,8 +1507,6 @@ OpenMMLab 用于通用 3D 对象检测的下一代平台。
 
 **Topics**：3d-object-detection, object-detection, point-cloud, pytorch
 
-
-
 ---
 
 ### 1359. zilliztech/GPTCache
@@ -1650,8 +1532,6 @@ LLM 的语义缓存。与LangChain和llama_index完全集成。
 
 
 **Topics**：aigc, autogpt, babyagi, chatbot, chatgpt, chatgpt-api, dolly, gpt, langchain, llama, llama-index, llm, memcache, milvus, openai, redis, semantic-search, similarity-search, vector-search
-
-
 
 ---
 
@@ -1679,8 +1559,6 @@ OpenMMLab 计算机视觉基金会
 
 **Topics**：-
 
-
-
 ---
 
 ### 1361. home-assistant/operating-system
@@ -1706,8 +1584,6 @@ OpenMMLab 计算机视觉基金会
 
 
 **Topics**：buildroot, docker, hacktoberfest, hass, hassio-os, home-assistant, iot, nb, vvc
-
-
 
 ---
 
@@ -1735,8 +1611,6 @@ Automated Adversary Emulation Platform
 
 **Topics**：adversary-emulation, caldera, cybersecurity, hacking, hacktoberfest, mitre, mitre-attack, mitre-corporation, red-team, security-automation, security-testing
 
-
-
 ---
 
 ### 1363. jianchang512/ChatTTS-ui
@@ -1762,8 +1636,6 @@ Automated Adversary Emulation Platform
 
 
 **Topics**：chattts, tts
-
-
 
 ---
 
@@ -1791,8 +1663,6 @@ Synthesizing and manipulating 2048x1024 images with conditional GANs
 
 **Topics**：computer-graphics, computer-vision, deep-learning, deep-neural-networks, gan, generative-adversarial-network, image-to-image-translation, pix2pix, pytorch
 
-
-
 ---
 
 ### 1365. mli/autocut
@@ -1816,8 +1686,6 @@ Synthesizing and manipulating 2048x1024 images with conditional GANs
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1845,8 +1713,6 @@ Portfolio analytics for quants, written in Python
 
 **Topics**：algo-trading, algorithmic-trading, algotrading, finance, plotting, python, quant, quantitative-analysis, quantitative-finance, quantitative-trading, visualization
 
-
-
 ---
 
 ### 1367. jamwithai/production-agentic-rag-course
@@ -1870,8 +1736,6 @@ Portfolio analytics for quants, written in Python
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1899,8 +1763,6 @@ Pythonic AI 生成图像和视频
 
 **Topics**：-
 
-
-
 ---
 
 ### 1369. openai/universe
@@ -1926,8 +1788,6 @@ Universe：一个软件平台，用于测量和训练人工智能在全球范围
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1955,8 +1815,6 @@ A extendable, replaceable Python algorithmic backtest && trading framework suppo
 
 **Topics**：backtest, finance, futures, python, quant, ricequant, rqalpha, stock, ta-lib, trading
 
-
-
 ---
 
 ### 1371. burnash/gspread
@@ -1982,8 +1840,6 @@ Google 表格 Python API
 
 
 **Topics**：google-sheets, google-sheets-api, google-sheets-api-v4, gspread, spreadsheet, spreadsheets
-
-
 
 ---
 
@@ -2011,8 +1867,6 @@ Open Vision Agents by Stream. Build voice and vision agents quickly with any mod
 
 **Topics**：agentic-ai, agents, ai, ai-agents, realtime, stt, tts, video-agents, video-ai, vision-ai, voice-ai
 
-
-
 ---
 
 ### 1373. RayVentura/ShortGPT
@@ -2038,8 +1892,6 @@ Open Vision Agents by Stream. Build voice and vision agents quickly with any mod
 
 
 **Topics**：ai, artificial-intelligence, automation, autonomous-agents, content, gpt-4, openai, python, video, video-editing
-
-
 
 ---
 
@@ -2067,8 +1919,6 @@ Background Remover lets you Remove Background from images and video using AI wit
 
 **Topics**：ai, background-removal, background-remover, backgroundremover, photo-editing, python, pytorch, remove-background, remove-background-image, remove-background-video, removebackground, video, video-editing
 
-
-
 ---
 
 ### 1375. ACL4SSR/ACL4SSR
@@ -2092,9 +1942,6 @@ SSR 去广告ACL规则/SS完整GFWList规则/Clash规则碎片，Telegram频道�
 
 
 **Topics**：acl, acl4ssr, clash, gfwlist
-
-**中文Topics**：访问控制列表, acl4ssr, 冲突, GFW列表
-
 
 ---
 
@@ -2122,8 +1969,6 @@ Create *beautiful* command-line interfaces with Python
 
 **Topics**：-
 
-
-
 ---
 
 ### 1377. lucidrains/PaLM-rlhf-pytorch
@@ -2149,8 +1994,6 @@ Implementation of RLHF (Reinforcement Learning with Human Feedback) on top of th
 
 
 **Topics**：artificial-intelligence, attention-mechanisms, deep-learning, human-feedback, reinforcement-learning, transformers
-
-
 
 ---
 
@@ -2178,8 +2021,6 @@ Efficiently computes derivatives of NumPy code.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1379. kohya-ss/sd-scripts
@@ -2203,8 +2044,6 @@ Efficiently computes derivatives of NumPy code.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2232,8 +2071,6 @@ This is a python API which allows you to get the transcript/subtitles for a give
 
 **Topics**：asr, captions, cli, python, subtitle, subtitles, transcript, transcripts, translating-transcripts, youtube, youtube-api, youtube-asr, youtube-captions, youtube-subtitles, youtube-transcript, youtube-transcripts, youtube-video
 
-
-
 ---
 
 ### 1381. carson-katri/dream-textures
@@ -2259,8 +2096,6 @@ Blender 内置稳定扩散
 
 
 **Topics**：ai, blender, blender-addon, image-generation, stable-diffusion
-
-
 
 ---
 
@@ -2288,8 +2123,6 @@ Celery分布式任务队列的实时监控和Web管理
 
 **Topics**：administration, asynchronous, celery, monitoring, python, rabbitmq, redis, task-queue, workers
 
-
-
 ---
 
 ### 1383. SciPhi-AI/R2R
@@ -2315,8 +2148,6 @@ SoTA 生产就绪的人工智能检索系统。使用 RESTful API 的代理检�
 
 
 **Topics**：artificial-intelligence, large-language-models, python, question-answering, rag, retrieval-augmented-generation, retrieval-systems, search
-
-
 
 ---
 
@@ -2344,8 +2175,6 @@ Python 中的音频指纹识别和识别
 
 **Topics**：-
 
-
-
 ---
 
 ### 1385. Maciek-roboblog/Claude-Code-Usage-Monitor
@@ -2367,12 +2196,10 @@ Python 中的音频指纹识别和识别
 Real-time Claude Code usage monitor with predictions and warnings
 
 **中文简介**：
-实时克劳德代码使用情况监控，具有预测和警告
+实时Claude Code使用情况监控，具有预测和警告
 
 
 **Topics**：ai, analytics, claude, claude-code, claude-usage, limits, monitoring, terminal, usage-tracking
-
-
 
 ---
 
@@ -2400,8 +2227,6 @@ A curated list of data science blogs
 
 **Topics**：data-science, machine-learning
 
-
-
 ---
 
 ### 1387. Lightricks/LTX-2
@@ -2427,8 +2252,6 @@ LTX-2 音视频生成模型的官方 Python 推理和 LoRA 训练包。
 
 
 **Topics**：generative-ai, ltx, ltx-2
-
-
 
 ---
 
@@ -2456,8 +2279,6 @@ LTX-2 音视频生成模型的官方 Python 推理和 LoRA 训练包。
 
 **Topics**：algorithms, artificial-intelligence, machine-learning, machine-learning-algorithms, python
 
-
-
 ---
 
 ### 1389. OpenTalker/video-retalking
@@ -2483,8 +2304,6 @@ LTX-2 音视频生成模型的官方 Python 推理和 LoRA 训练包。
 
 
 **Topics**：lip-synchronization, siggraph-asia-2022, talking-head-videos, video-editing
-
-
 
 ---
 
@@ -2512,8 +2331,6 @@ TensorFlow 上的神经网络训练接口，注重速度 + 灵活性
 
 **Topics**：deep-learning, machine-learning, neural-networks, reinforcement-learning, tensorflow
 
-
-
 ---
 
 ### 1391. frenck/awesome-home-assistant
@@ -2540,8 +2357,6 @@ A curated list of amazingly awesome Home Assistant resources.
 
 **Topics**：awesome, awesome-list, diy, hassio-repository, home-assistant, home-assistant-card, home-assistant-config, home-assistant-dashboard, home-assistant-integration, home-automation, homeassistant, homeassistant-config, homeautomation, internet-of-things, smarthome
 
-
-
 ---
 
 ### 1392. anthropics/claude-agent-sdk-python
@@ -2565,8 +2380,6 @@ A curated list of amazingly awesome Home Assistant resources.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2594,8 +2407,6 @@ A fast PostgreSQL Database Client Library for Python/asyncio.
 
 **Topics**：async-programming, async-python, asyncio, database-driver, high-performance, postgresql, python, python-3
 
-
-
 ---
 
 ### 1394. QwenLM/Qwen-Image
@@ -2622,8 +2433,6 @@ Qwen-Image是一个强大的图像生成基础模型，能够进行复杂的文�
 
 **Topics**：-
 
-
-
 ---
 
 ### 1395. EstrellaXD/Auto_Bangumi
@@ -2647,9 +2456,6 @@ AutoBangumi - 全自动追番工具
 
 
 **Topics**：anime, auto-downloader, docker, python, qbittorrent, rss-parser
-
-**中文Topics**：日本动画片, 自动下载器, docker, python, qbittorrent, RSS 解析器
-
 
 ---
 
@@ -2677,8 +2483,6 @@ High-Quality Voice Cloning TTS for 600+ Languages
 
 **Topics**：-
 
-
-
 ---
 
 ### 1397. Mailu/Mailu
@@ -2704,8 +2508,6 @@ Insular 电子邮件分发 - 作为 Docker 镜像的邮件服务器
 
 
 **Topics**：dkim, dmarc, docker, docker-compose, email, fetchmail, imap, letsencrypt, mail, mailserver, pop3, smtp, webmail
-
-
 
 ---
 
@@ -2733,8 +2535,6 @@ Flexible and powerful framework for managing multiple AI agents and handling com
 
 **Topics**：agentic-ai, agents, ai-agents, ai-agents-framework, anthropic, anthropic-claude, aws, aws-bedrock, aws-cdk, aws-lambda, chatbot, framework, generative-ai, machine-learning, openai, openaiapi, orchestrator, python, serverless, typescript
 
-
-
 ---
 
 ### 1399. openai/guided-diffusion
@@ -2758,8 +2558,6 @@ Flexible and powerful framework for managing multiple AI agents and handling com
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2786,8 +2584,6 @@ Scan, index, and archive all of your paper documents
 
 
 **Topics**：archiving, documents, ocr, paper, search
-
-
 
 ---
 

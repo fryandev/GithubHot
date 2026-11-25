@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 75 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 75/123 页）
@@ -33,8 +33,6 @@ Tailwind CSS 的 Prettier 插件，可根据我们推荐的类顺序自动对类
 
 **Topics**：-
 
-
-
 ---
 
 ### 7402. LumaTeam/Luma3DS
@@ -60,8 +58,6 @@ Nintendo 3DS "Custom Firmware"
 
 
 **Topics**：3ds, custom-firmware, homebrew, nintendo-3ds
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Nintendo 3DS "Custom Firmware"
 
 **Topics**：brunch, build-automation, javascript, pipeline, workflow
 
-
-
 ---
 
 ### 7404. prometheus/blackbox_exporter
@@ -116,8 +110,6 @@ Blackbox prober exporter
 
 
 **Topics**：blackbox-exporter, icmp, prometheus, prometheus-exporter
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Windows内存黑客库
 
 **Topics**：-
 
-
-
 ---
 
 ### 7406. shuttle-hq/shuttle
@@ -172,8 +162,6 @@ Build & ship backends without writing any infrastructure files.
 
 
 **Topics**：baas, deployment, devops, framework, paas, rust, rust-lang, web, web-framework
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Browser MCP is a Model Context Provider (MCP) server that allows AI applications
 
 **Topics**：browser-automation, browser-extension, claude, cursor, mcp, mcp-server
 
-
-
 ---
 
 ### 7408. meituan/YOLOv6
@@ -228,8 +214,6 @@ YOLOv6：专用于工业应用的单级目标检测框架。
 
 
 **Topics**：object-detection, pytorch, yolo
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Main website for The Odin Project
 
 **Topics**：curriculum, odin, ruby, ruby-on-rails, theodinproject
 
-
-
 ---
 
 ### 7410. anomalyco/openauth
@@ -284,8 +266,6 @@ Main website for The Odin Project
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -313,8 +293,6 @@ A curated list of various bug bounty tools
 
 **Topics**：awesome, awesome-list, bugbounty, security-tools, tools, web-security
 
-
-
 ---
 
 ### 7412. python/peps
@@ -340,8 +318,6 @@ Python 增强建议
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -369,8 +345,6 @@ dontbesilent 的商业诊断 Skills
 
 **Topics**：-
 
-
-
 ---
 
 ### 7414. wesbos/awesome-uses
@@ -396,8 +370,6 @@ A list of /uses pages detailing developer setups, gear, software and configs.
 
 
 **Topics**：hacktoberfest
-
-
 
 ---
 
@@ -425,8 +397,6 @@ a pyenv plugin to manage virtualenv (a.k.a. python-virtualenv)
 
 **Topics**：-
 
-
-
 ---
 
 ### 7416. raphamorim/rio
@@ -452,8 +422,6 @@ A hardware-accelerated GPU terminal emulator focusing to run in desktops and bro
 
 
 **Topics**：gpu-acceleration, rio, rio-terminal, rust, rust-lang, terminal, terminal-emulator, terminal-emulators, terminal-ui, vte, wgpu
-
-
 
 ---
 
@@ -481,8 +449,6 @@ Provide all my solutions and explanations in Chinese for all the Leetcode coding
 
 **Topics**：alogrithms, array, coding-practices, data-structures, interview-questions, leetcode, leetcode-solutions, sort
 
-
-
 ---
 
 ### 7418. qiyuangong/leetcode
@@ -508,8 +474,6 @@ Leetcode 的 Python 和 JAVA 解决方案
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -537,8 +501,6 @@ AutoRecon 是一种多线程网络侦察工具，可自动执行服务枚举。
 
 **Topics**：-
 
-
-
 ---
 
 ### 7420. michenriksen/gitrob
@@ -564,8 +526,6 @@ GitHub 组织的侦察工具
 
 
 **Topics**：github-api, golang, osint, security
-
-
 
 ---
 
@@ -593,8 +553,6 @@ GitHub 组织的侦察工具
 
 **Topics**：chatgpt, chrome-extension, code-beautify, code-compress, color-transfer, crontab, fehelper, firefox-addon, image-base64, json, json-format, markdown-html, microsoft-edge, microsoft-edge-extension, qrcode, qrcode-decoder, qrcode-generator, web-fehelper
 
-
-
 ---
 
 ### 7422. zq2599/blog_demos
@@ -618,9 +576,6 @@ CSDN博客专家程序员欣宸的github，这里有六百多篇原创文章的�
 
 
 **Topics**：docker, docker-java, docker-jib, flink, java, jenkins, kubernetes, kubernetes-java, kubernetes-jenkins-maven, spring, spring-cloud, spring-cloud-kubernetes, springboot
-
-**中文Topics**：docker, docker-java, 码头工人吉布, 大量, java, jenkins, kubernetes, Kubernetes Java, kubernetes-jenkins-maven, 春天, 春云, spring-cloud-kubernetes, 弹簧靴
-
 
 ---
 
@@ -648,8 +603,6 @@ Social engineering tool [Access Webcam & Microphone  & Location Finder] With {Py
 
 **Topics**：hack, hacking-tool, social-engeneering-toolkit, social-engineering, social-engineering-attacks
 
-
-
 ---
 
 ### 7424. Loyalsoldier/geoip
@@ -675,8 +628,6 @@ Social engineering tool [Access Webcam & Microphone  & Location Finder] With {Py
 
 
 **Topics**：anticensorship, clash, geoip, gfw, hysteria, ipv4, ipv6, leaf, maxmind, mihomo, nginx, proxy, quantumultx, routing, shadowrocket, sing-box, surge, trojan-go, v2ray, xray
-
-
 
 ---
 
@@ -704,8 +655,6 @@ Simple, but flexible HTTP client library, with support for multiple backends.
 
 **Topics**：-
 
-
-
 ---
 
 ### 7426. Snailclimb/guide-rpc-framework
@@ -731,8 +680,6 @@ A custom RPC framework implemented by Netty+Kyro+Zookeeper.（一款基于 Netty
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -760,8 +707,6 @@ Android 圆形进度按钮
 
 **Topics**：-
 
-
-
 ---
 
 ### 7428. leminlimez/Nugget
@@ -787,8 +732,6 @@ Unlock the fullest potential of your device
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -816,8 +759,6 @@ Implementation of a bulletproof node.js API 🛡️
 
 **Topics**：agendajs, boilerplate, express, javascript, mongodb, mongoose, node, nodejs, typedi, typescript
 
-
-
 ---
 
 ### 7430. ResearchKit/ResearchKit
@@ -843,8 +784,6 @@ ResearchKit 是一个开源软件框架，可以轻松创建用于医学研究�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -872,8 +811,6 @@ Brython（浏览器Python）是在浏览器中运行的Python 3的实现
 
 **Topics**：-
 
-
-
 ---
 
 ### 7432. creativetimofficial/david-ai
@@ -899,8 +836,6 @@ David AI 是一个免费的开源集合，由使用 Tailwind CSS 构建的可定
 
 
 **Topics**：ai, ai-framework, angular-landing-page, dashboard, dynamic-components, kits, tailwind-admin, tailwind-css, tailwind-css-template, tailwind-starter-kit, tailwindcss, tailwindcss-extension, tailwindcss-starter-kit, tailwindcss-starter-project
-
-
 
 ---
 
@@ -928,8 +863,6 @@ A framework agnostic, multi-gateway payment processing library for PHP 5.6+
 
 **Topics**：-
 
-
-
 ---
 
 ### 7434. niderhoff/nlp-datasets
@@ -955,8 +888,6 @@ Alphabetical list of free/public domain datasets with text data for use in Natur
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -984,8 +915,6 @@ A menu which can ... BOOM! - Android
 
 **Topics**：animation, boom, menu
 
-
-
 ---
 
 ### 7436. tholman/elevator.js
@@ -1011,8 +940,6 @@ Finally, a "back to top" button that behaves like a real elevator.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1040,8 +967,6 @@ The purpose of this PSR is to provide a set of common interfaces for HTTP messag
 
 **Topics**：http, php, php-fig, psr
 
-
-
 ---
 
 ### 7438. authzed/spicedb
@@ -1067,8 +992,6 @@ Open Source, Google Zanzibar-inspired database for scalably storing and querying
 
 
 **Topics**：abac, acl, authorization, ciam, cloud-native, database, distributed-systems, entitlements, fga, fine-grained-access-control, fine-grained-authorization, kubernetes, permissions, rbac, rebac, security, security-tools, zanzibar
-
-
 
 ---
 
@@ -1096,8 +1019,6 @@ Optimized UI components for Firebase
 
 **Topics**：android, firebase, ui
 
-
-
 ---
 
 ### 7440. pytransitions/transitions
@@ -1123,8 +1044,6 @@ Python 中的轻量级、面向对象的有限状态机实现，具有许多扩�
 
 
 **Topics**：hierarchical-state-machine, nested-states, python, state-diagram, state-machine
-
-
 
 ---
 
@@ -1152,8 +1071,6 @@ Python 中的轻量级、面向对象的有限状态机实现，具有许多扩�
 
 **Topics**：chat, irc, irc-client, ircv3, javascript, nodejs, thelounge, vuejs, web
 
-
-
 ---
 
 ### 7442. johnno1962/injectionforxcode
@@ -1179,8 +1096,6 @@ Objective-C 和 Swift 的运行时代码注入
 
 
 **Topics**：xcode-plugin, xcodebuild
-
-
 
 ---
 
@@ -1208,8 +1123,6 @@ A suite of utilities for converting to and working with CSV, the king of tabular
 
 **Topics**：-
 
-
-
 ---
 
 ### 7444. jekip/naive-ui-admin
@@ -1233,9 +1146,6 @@ Naive Ui Admin 是一款基于 Vue3、Vite3 和 TypeScript 的先进中后台解
 
 
 **Topics**：naive, naive-ui, naive-ui-admin, naive-ui-pro, vue3
-
-**中文Topics**：幼稚的, 天真的年轻, naive-ui-管理, naive-ui-pro, 视图3
-
 
 ---
 
@@ -1263,8 +1173,6 @@ Isomorphic WHATWG Fetch API, for Node & Browserify
 
 **Topics**：-
 
-
-
 ---
 
 ### 7446. philipl/pifs
@@ -1290,8 +1198,6 @@ Isomorphic WHATWG Fetch API, for Node & Browserify
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1319,8 +1225,6 @@ Isomorphic WHATWG Fetch API, for Node & Browserify
 
 **Topics**：angular, frontend, laravel, push-notifications, spa, sqlite, webhook
 
-
-
 ---
 
 ### 7448. cporter202/API-mega-list
@@ -1346,8 +1250,6 @@ This GitHub repo is a powerhouse collection of APIs you can start using immediat
 
 
 **Topics**：ai-tools, api, api-collection, api-directory, api-list, apify, artificial-intelligence, automation, awesome-list, data-collection, developer-resources, developer-tools, ecommerce, lead-generation, mcp, open-source, public-apis, real-estate, social-media, web-scraping
-
-
 
 ---
 
@@ -1375,8 +1277,6 @@ VimR — Swift 中适用于 macOS 的 Neovim GUI
 
 **Topics**：cocoa, macos, neovim, neovim-clients, neovim-experience, neovim-guis, objective-c, swift, vim
 
-
-
 ---
 
 ### 7450. itchyny/lightline.vim
@@ -1402,8 +1302,6 @@ A light and configurable statusline/tabline plugin for Vim
 
 
 **Topics**：lightline, statusline, vim, vim-plugin
-
-
 
 ---
 
@@ -1431,8 +1329,6 @@ Rust 和 C++ 之间的安全互操作
 
 **Topics**：-
 
-
-
 ---
 
 ### 7452. Sky24n/flutter_wanandroid
@@ -1458,8 +1354,6 @@ Rust 和 C++ 之间的安全互操作
 
 
 **Topics**：bloc, flutter, rxdart, wanandroid
-
-
 
 ---
 
@@ -1487,8 +1381,6 @@ Go (golang) 中的游戏服务器框架
 
 **Topics**：game-framework, game-server, go, golang, leaf
 
-
-
 ---
 
 ### 7454. AR-js-org/AR.js
@@ -1514,8 +1406,6 @@ Image tracking, Location Based AR, Marker tracking. All on the Web.
 
 
 **Topics**：aframe, ar, augmented-reality, hacktoberfest, hacktoberfest2020, threejs, webar
-
-
 
 ---
 
@@ -1543,8 +1433,6 @@ Postgres 带有用于 ML/AI 应用程序的 GPU。
 
 **Topics**：ai, ann, approximate-nearest-neighbor-search, artificial-intelligence, classification, clustering, embeddings, forecasting, knn, llm, machine-learning, ml, postgres, rag, regression, sql, vector-database
 
-
-
 ---
 
 ### 7456. Meituan-Dianping/SQLAdvisor
@@ -1568,8 +1456,6 @@ Postgres 带有用于 ML/AI 应用程序的 GPU。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1597,8 +1483,6 @@ Accepted as [NeurIPS 2024] Spotlight Presentation Paper
 
 **Topics**：-
 
-
-
 ---
 
 ### 7458. windiest/Front-end-tutorial
@@ -1624,8 +1508,6 @@ Accepted as [NeurIPS 2024] Spotlight Presentation Paper
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1653,8 +1535,6 @@ Accepted as [NeurIPS 2024] Spotlight Presentation Paper
 
 **Topics**：-
 
-
-
 ---
 
 ### 7460. peng-zhihui/HDMI-PI
@@ -1678,8 +1558,6 @@ Accepted as [NeurIPS 2024] Spotlight Presentation Paper
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1707,8 +1585,6 @@ macOS 和 iOS 文件存档器
 
 **Topics**：7zip, archiver, compression, extraction, ios, ipados, keka, macos, osx, rar, zip, zstd
 
-
-
 ---
 
 ### 7462. hooke007/mpv_PlayKit
@@ -1732,9 +1608,6 @@ macOS 和 iOS 文件存档器
 
 
 **Topics**：mpv, mpv-config, mpv-player, mpv-script, mpv-shader, vapoursynth
-
-**中文Topics**：多用途车, mpv 配置, mpv-player, mpv脚本, mpv着色器, 蒸气合成器
-
 
 ---
 
@@ -1762,8 +1635,6 @@ Safely store secrets in Git/Mercurial/Subversion
 
 **Topics**：-
 
-
-
 ---
 
 ### 7464. kristopolous/BOOTSTRA.386
@@ -1789,8 +1660,6 @@ A vintage 1980s DOS inspired Twitter Bootstrap theme
 
 
 **Topics**：bootstrap-theme, css, msdos
-
-
 
 ---
 
@@ -1818,8 +1687,6 @@ iOS 和 tvOS 多模拟器前端，支持各种 Atari、Bandai、NEC、Nintendo�
 
 **Topics**：atari, catalyst, emulation, emulator, game, gameboy, gameboyadvance, genesis, ios, macos, n64, nes, nintendo, objective-c, playstation, retrogaming, sega, snes, swift, tvos
 
-
-
 ---
 
 ### 7466. aome510/spotify-player
@@ -1845,8 +1712,6 @@ A Spotify player in the terminal with full feature parity
 
 
 **Topics**：cli, music, music-player, player, rust, spotify, spotify-api, spotify-tui, terminal, terminal-based, tui, vim
-
-
 
 ---
 
@@ -1874,8 +1739,6 @@ Swagger tools for documenting API's built on ASP.NET Core
 
 **Topics**：-
 
-
-
 ---
 
 ### 7468. charmbracelet/huh
@@ -1901,8 +1764,6 @@ Build terminal forms and prompts 🤷🏻‍♀️
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1930,8 +1791,6 @@ This is the new home of the original DDD Sample app (previously hosted at sf.net
 
 **Topics**：-
 
-
-
 ---
 
 ### 7470. PyPortfolio/PyPortfolioOpt
@@ -1958,8 +1817,6 @@ python 中的金融投资组合优化，包括经典有效前沿、Black-Litterm
 
 **Topics**：algorithmic-trading, covariance, efficient-frontier, finance, financial-analysis, investing, investment, investment-analysis, portfolio-management, portfolio-optimization, python, quantitative-finance
 
-
-
 ---
 
 ### 7471. Tencent/lemon-cleaner
@@ -1984,8 +1841,6 @@ python 中的金融投资组合优化，包括经典有效前沿、Black-Litterm
 
 **Topics**：-
 
-
-
 ---
 
 ### 7472. wangyuan389/mall-cook
@@ -2009,8 +1864,6 @@ python 中的金融投资组合优化，包括经典有效前沿、Black-Litterm
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2038,8 +1891,6 @@ JSON Schema Based Editor
 
 **Topics**：-
 
-
-
 ---
 
 ### 7474. Bypass007/Emergency-Response-Notes
@@ -2063,8 +1914,6 @@ JSON Schema Based Editor
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2092,8 +1941,6 @@ A curation of awesome portfolio website ideas for developers and designers to dr
 
 **Topics**：blog, css, designers, developer-jobs, developer-portfolio, devfolio, ideas, inspiration, javascript, nextjs, personal-website, portfolio, portfolio-ideas, portfolio-website, react, reactjs, resume, styled-components, tailwindcss, typescript
 
-
-
 ---
 
 ### 7476. karpathy/neuraltalk2
@@ -2119,8 +1966,6 @@ Torch 中的高效图像字幕代码在 GPU 上运行
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2148,8 +1993,6 @@ Git integration for buffers
 
 **Topics**：git, lua, neovim, neovim-lua-plugin, neovim-plugin, nvim
 
-
-
 ---
 
 ### 7478. reach/router
@@ -2173,8 +2016,6 @@ Git integration for buffers
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2202,8 +2043,6 @@ Standard Open Arm 100
 
 **Topics**：-
 
-
-
 ---
 
 ### 7480. opengapps/opengapps
@@ -2229,8 +2068,6 @@ Open GApps 项目的主要存储库
 
 
 **Topics**：android, apk, gapps, open, opengapps, opensource, xda
-
-
 
 ---
 
@@ -2258,8 +2095,6 @@ Create beautiful JavaScript charts with one line of Ruby
 
 **Topics**：chartjs, charts, google-charts, highcharts, visualization
 
-
-
 ---
 
 ### 7482. golang/mobile
@@ -2285,8 +2120,6 @@ Create beautiful JavaScript charts with one line of Ruby
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2314,8 +2147,6 @@ Java library to create bots using Telegram Bots API
 
 **Topics**：java, java-library, jitpack, maven, polling, spring-boot, telegram, telegram-bot, telegram-bots-api, webhook
 
-
-
 ---
 
 ### 7484. SpiderLabs/Responder
@@ -2341,8 +2172,6 @@ Responder 是一款 LLMNR、NBT-NS 和 MDNS 投毒者，内置 HTTP/SMB/MSSQL/FT
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2370,8 +2199,6 @@ Arnold Schwarzenegger based programming language
 
 **Topics**：-
 
-
-
 ---
 
 ### 7486. watchexec/watchexec
@@ -2397,8 +2224,6 @@ Executes commands in response to file modifications
 
 
 **Topics**：command-line, developer-tools, file-watchers, linux, macos, rust, windows
-
-
 
 ---
 
@@ -2426,8 +2251,6 @@ Desktop shell for wayland compositors built with Quickshell & GO, optimized for 
 
 **Topics**：dwl, go, hyprland, labwc, mangowc, niri, quickshell, sway, theme, tiling-window-manager, wayland
 
-
-
 ---
 
 ### 7488. mapbox/pixelmatch
@@ -2453,8 +2276,6 @@ The smallest, simplest and fastest JavaScript pixel-level image comparison libra
 
 
 **Topics**：diff, image-comparison, testing-tools
-
-
 
 ---
 
@@ -2482,8 +2303,6 @@ The smallest, simplest and fastest JavaScript pixel-level image comparison libra
 
 **Topics**：-
 
-
-
 ---
 
 ### 7490. b-ryan/powerline-shell
@@ -2509,8 +2328,6 @@ A beautiful and useful prompt for your shell
 
 
 **Topics**：bash, color-scheme, developer-tools, fish, powerline, python, shell, theme, zsh
-
-
 
 ---
 
@@ -2538,8 +2355,6 @@ Fabulously kill processes. Cross-platform.
 
 **Topics**：cli, cli-app, cross-platform, fabulous, javascript, kill, nodejs, process, unicorns
 
-
-
 ---
 
 ### 7492. palera1n/palera1n
@@ -2565,8 +2380,6 @@ Jailbreak for A8 through A11, T2 devices, on iOS/iPadOS/tvOS 15.0, bridgeOS 5.0 
 
 
 **Topics**：checkm8, checkra1n, ios, iphone, jailbreak
-
-
 
 ---
 
@@ -2594,8 +2407,6 @@ The best-in-class HTTP Debugger for macOS. Capture HTTP/HTTPS from macOS, iOS, A
 
 **Topics**：debugging-tool, ios, macos, proxy, proxy-server, proxyman, web-debugging-proxy
 
-
-
 ---
 
 ### 7494. retorquere/zotero-better-bibtex
@@ -2621,8 +2432,6 @@ Make Zotero effective for us LaTeX holdouts
 
 
 **Topics**：bib, biblatex, bibtex, citation-keys, latex, zotero
-
-
 
 ---
 
@@ -2650,8 +2459,6 @@ NeuralTalk 是一个 Python+numpy 项目，用于学习用句子描述图像的�
 
 **Topics**：-
 
-
-
 ---
 
 ### 7496. shidenggui/easyquotation
@@ -2675,8 +2482,6 @@ NeuralTalk 是一个 Python+numpy 项目，用于学习用句子描述图像的�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2704,8 +2509,6 @@ NeuralTalk 是一个 Python+numpy 项目，用于学习用句子描述图像的�
 
 **Topics**：-
 
-
-
 ---
 
 ### 7498. dimitri/pgloader
@@ -2731,8 +2534,6 @@ Migrate to PostgreSQL in a single command!
 
 
 **Topics**：clozure-cl, common-lisp, csv, database, dbase, ixf, migration, mssql, mysql, pgloader, postgresql, sbcl, sqlite
-
-
 
 ---
 
@@ -2760,8 +2561,6 @@ Go OAuth2
 
 **Topics**：go, golang, oauth2, oauth2-client
 
-
-
 ---
 
 ### 7500. rapid7/metasploitable3
@@ -2787,8 +2586,6 @@ Metasploitable3 是一个从头开始构建的虚拟机，存在大量安全漏�
 
 
 **Topics**：-
-
-
 
 ---
 

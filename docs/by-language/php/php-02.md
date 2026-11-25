@@ -1,7 +1,7 @@
 # 💻 PHP 热门项目 - 第 2 页
 
 > 使用 PHP 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **322** 个项目
 （第 2/4 页）
@@ -33,8 +33,6 @@ Instant Upgrades and Automated Refactoring of any PHP 5.3+ code
 
 **Topics**：ast, automated-upgrades, instant-upgrades, php, rector, upgrade
 
-
-
 ---
 
 ### 102. PHPOffice/PHPWord
@@ -60,8 +58,6 @@ A pure PHP library for reading and writing word processing documents
 
 
 **Topics**：doc, docx, html, libreoffice-writer, msword, odt, office, pdf, php, rtf
-
-
 
 ---
 
@@ -89,8 +85,6 @@ A pure PHP library for reading and writing word processing documents
 
 **Topics**：backup, docker, nextcloud, restore
 
-
-
 ---
 
 ### 104. doctrine/lexer
@@ -117,8 +111,6 @@ Base library for a lexer that can be used in Top-Down, Recursive Descent Parsers
 
 **Topics**：-
 
-
-
 ---
 
 ### 105. doctrine/instantiator
@@ -142,8 +134,6 @@ Base library for a lexer that can be used in Top-Down, Recursive Descent Parsers
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -171,8 +161,6 @@ A RESTful API package for the Laravel and Lumen frameworks.
 
 **Topics**：-
 
-
-
 ---
 
 ### 107. DenverCoder1/readme-typing-svg
@@ -198,8 +186,6 @@ A RESTful API package for the Laravel and Lumen frameworks.
 
 
 **Topics**：animation, dynamic, github, hacktoberfest, php, profile-readme, readme, svg, typing
-
-
 
 ---
 
@@ -227,8 +213,6 @@ Docker - 初学者 |中级|先进的
 
 **Topics**：advance, beginners, docker, dockerenteprise, dockerfile, dockernetworking, dockerstorage, hacktoberfest, intermediate, kubernetes
 
-
-
 ---
 
 ### 109. DevinVinson/WordPress-Plugin-Boilerplate
@@ -255,8 +239,6 @@ Docker - 初学者 |中级|先进的
 
 **Topics**：-
 
-
-
 ---
 
 ### 110. php-fig/log
@@ -280,8 +262,6 @@ Docker - 初学者 |中级|先进的
 
 
 **Topics**：psr-3
-
-
 
 ---
 
@@ -309,8 +289,6 @@ The RSS feed for websites missing it
 
 **Topics**：atom-feed, hacktoberfest, json-feed, php, rss, rss-bridge, rss-feed, unlicense
 
-
-
 ---
 
 ### 112. swiftmailer/swiftmailer
@@ -336,8 +314,6 @@ Comprehensive mailing tools for PHP
 
 
 **Topics**：email, emails, mailer, php
-
-
 
 ---
 
@@ -365,8 +341,6 @@ Open Source Invoicing Solution for Individuals & Businesses
 
 **Topics**：invoices, javascript, laravel, laravel-framework, payment, php, vue
 
-
-
 ---
 
 ### 114. FriendsOfPHP/Goutte
@@ -392,8 +366,6 @@ Goutte，一个简单的 PHP Web Scraper
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -421,8 +393,6 @@ Joomla! 之家！内容管理系统
 
 **Topics**：cms, content-management, hacktoberfest, joomla, multilingual-websites, php, php-cms, website-builder
 
-
-
 ---
 
 ### 116. bobthecow/psysh
@@ -448,8 +418,6 @@ PHP 的 REPL
 
 
 **Topics**：cli, php, psysh, repl, shell
-
-
 
 ---
 
@@ -477,8 +445,6 @@ Unopim 是一个基于 Laravel 的免费开源产品信息管理 (PIM) 系统，
 
 **Topics**：laravel, open-source, opensource, php, pim, product, product-information-management, product-management, pxm
 
-
-
 ---
 
 ### 118. symfony/console
@@ -504,8 +470,6 @@ Eases the creation of beautiful and testable command line interfaces
 
 
 **Topics**：cli, command-line, component, console, php, symfony, symfony-component, terminal
-
-
 
 ---
 
@@ -533,8 +497,6 @@ Laravel 电子商务包，适用于超快速的在线商店、可扩展的市场
 
 **Topics**：aimeos, b2b, e-commerce, ecommerce, ecommerce-framework, ecommerce-platform, graphql, json-api, laravel, laravel-application, laravel-ecommerce, laravel-package, marketplace, multi-tenant, multivendor-ecommerce, opensource, php, shop, shop-application, vuejs
 
-
-
 ---
 
 ### 120. php-fig/container
@@ -558,8 +520,6 @@ Laravel 电子商务包，适用于超快速的在线商店、可扩展的市场
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -587,8 +547,6 @@ Twig，灵活、快速且安全的 PHP 模板语言
 
 **Topics**：php, template-engine, template-language, templating, twig
 
-
-
 ---
 
 ### 122. reactphp/reactphp
@@ -615,8 +573,6 @@ PHP 的事件驱动、非阻塞 I/O。
 
 **Topics**：php, reactphp
 
-
-
 ---
 
 ### 123. top-think/think
@@ -640,9 +596,6 @@ ThinkPHP Framework ——二十年匠心的高性能PHP框架
 
 
 **Topics**：framework, orm, route, template, thinkphp
-
-**中文Topics**：框架, orm, 路线, 模板, 思考PHP
-
 
 ---
 
@@ -670,8 +623,6 @@ An Application dashboard and launcher
 
 **Topics**：application-dashboard, bookmark, couchpotato, dashboard, emby, heimdall, homepage, htpc, landing, landingpage, muximux, nginx, nzbget, organizr, plex, radarr, sabnzbd, server, sonarr, startpage
 
-
-
 ---
 
 ### 125. PrivateBin/PrivateBin
@@ -698,8 +649,6 @@ A minimalist, open source online pastebin where the server has zero knowledge of
 
 **Topics**：crypto, cryptography, encrypted, hacktoberfest, one-time, paste, pastebin, php, security, self-destroy, self-hosted, self-hosting
 
-
-
 ---
 
 ### 126. phpDocumentor/ReflectionDocBlock
@@ -723,8 +672,6 @@ A minimalist, open source online pastebin where the server has zero knowledge of
 
 
 **Topics**：docblocks
-
-
 
 ---
 
@@ -752,8 +699,6 @@ Library that provides collection, processing, and rendering functionality for PH
 
 **Topics**：-
 
-
-
 ---
 
 ### 128. roundcube/roundcubemail
@@ -779,8 +724,6 @@ Roundcube Webmail 套件
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -808,8 +751,6 @@ The most advanced frontend drag & drop page builder. Create high-end, pixel perf
 
 **Topics**：editor-shared
 
-
-
 ---
 
 ### 130. phpDocumentor/TypeResolver
@@ -835,8 +776,6 @@ A PSR-5 based resolver of Class names, Types and Structural Element Names
 
 
 **Topics**：typeresolver
-
-
 
 ---
 
@@ -864,8 +803,6 @@ Modern open-source time-tracking app
 
 **Topics**：laravel, self-hosted, time-tracker, time-tracking, timetracker, timetracking, timetrackingapp, vue
 
-
-
 ---
 
 ### 132. openemr/openemr
@@ -891,8 +828,6 @@ The most popular open source electronic health records and medical practice mana
 
 
 **Topics**：ehr, emr, fhir, global-health, health, healthcare, hit, international, linux, medical, medical-informatics, medical-information, medical-records, openemr, osx, php, practice-management, proprietary-counterparts, sponsors, windows
-
-
 
 ---
 
@@ -920,8 +855,6 @@ A flexible and feature-complete Redis/Valkey client for PHP.
 
 **Topics**：php, predis, redis, redis-cluster, redis-sentinel
 
-
-
 ---
 
 ### 134. phpDocumentor/ReflectionCommon
@@ -945,8 +878,6 @@ A flexible and feature-complete Redis/Valkey client for PHP.
 
 
 **Topics**：hacktoberfest
-
-
 
 ---
 
@@ -974,8 +905,6 @@ Defines an object-oriented layer for the HTTP specification
 
 **Topics**：component, php, symfony, symfony-component
 
-
-
 ---
 
 ### 136. myclabs/DeepCopy
@@ -1001,8 +930,6 @@ Create deep copies (clones) of your objects
 
 
 **Topics**：clone, clone-deep
-
-
 
 ---
 
@@ -1030,8 +957,6 @@ A MongoDB based Eloquent model and Query builder for Laravel (Moloquent)
 
 **Topics**：eloquent, laravel, laravel-framework, moloquent, mongo, mongodb, orm, php
 
-
-
 ---
 
 ### 138. vrana/adminer
@@ -1057,8 +982,6 @@ Database management in a single PHP file
 
 
 **Topics**：database, mssql, mysql, php, postgresql, sqlite
-
-
 
 ---
 
@@ -1086,8 +1009,6 @@ HumHub 是一个开源企业社交网络。易于安装、使用直观，并且�
 
 **Topics**：awesome, enterprise-social-networks, humhub, ldap, php, social-network, social-networking, social-networks, yii2
 
-
-
 ---
 
 ### 140. laravel/lumen
@@ -1113,8 +1034,6 @@ Laravel 流明框架。
 
 
 **Topics**：framework, laravel, lumen
-
-
 
 ---
 
@@ -1142,8 +1061,6 @@ Laravel 流明框架。
 
 **Topics**：dynamic, github, github-profile, github-readme-stats, hacktoberfest, php, profile, profile-readme, readme, readme-stats, stats, streak
 
-
-
 ---
 
 ### 142. phpspec/prophecy
@@ -1169,8 +1086,6 @@ PHP 5.3+ 的高度固执己见的模拟框架
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1198,8 +1113,6 @@ A web based file manager,web IDE / browser based code editor
 
 **Topics**：archive, collaboration, docx, file-browser, file-explorer, file-sharing, file-upload, filemanager, free-software, ide, markdown-editor, s3, text-editor, webdav, xlsx, zip
 
-
-
 ---
 
 ### 144. SuiteCRM/SuiteCRM
@@ -1225,8 +1138,6 @@ SuiteCRM - 面向全球的开源 CRM
 
 
 **Topics**：accounts, agplv3, cases, contacts, contracts, crm, documents, leads, multi-currency, multi-language-support, opportunities, php, portal, quotes, reports, suitecrm, workflow
-
-
 
 ---
 
@@ -1254,8 +1165,6 @@ MISP（核心软件）——开源威胁情报与共享平台
 
 **Topics**：cti, cybersecurity, fraud-detection, fraud-management, fraud-prevention, information-exchange, information-security, information-sharing, intelligence, malware-analysis, misp, security, stix, threat-analysis, threat-hunting, threat-intel, threat-intelligence, threat-intelligence-platform, threat-sharing, threatintel
 
-
-
 ---
 
 ### 146. symfony/event-dispatcher
@@ -1281,8 +1190,6 @@ Provides tools that allow your application components to communicate with each o
 
 
 **Topics**：component, php, symfony, symfony-component
-
-
 
 ---
 
@@ -1310,8 +1217,6 @@ Provides tools that allow your application components to communicate with each o
 
 **Topics**：amqp, annotation, aop, attributes, coroutine, dependency-injection, framework, grpc, hyperf, json-rpc, microservice, microservices, opentracing, php, psr-14, psr-15, psr-7, swoole, swow, websocket
 
-
-
 ---
 
 ### 148. chriskacerguis/codeigniter-restserver
@@ -1337,8 +1242,6 @@ CodeIgniter 的完全 RESTful 服务器实现，使用一个库、一个配置�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1366,8 +1269,6 @@ Open Source PHP Framework (originally from EllisLab)
 
 **Topics**：codeigniter, codeigniter4, framework-php, hacktoberfest, php, php-framework, php8
 
-
-
 ---
 
 ### 150. barryvdh/laravel-dompdf
@@ -1393,8 +1294,6 @@ Laravel 的 DOMPDF 包装器
 
 
 **Topics**：hacktoberfest, laravel, pdf
-
-
 
 ---
 
@@ -1422,8 +1321,6 @@ Wallos：开源、可自托管的个人订阅跟踪器。可视化您的经常�
 
 **Topics**：budgeting, docker, finance, php, self-hosted, subscription-tracker
 
-
-
 ---
 
 ### 152. symfony/finder
@@ -1449,8 +1346,6 @@ Finds files and directories via an intuitive fluent interface
 
 
 **Topics**：component, php, symfony, symfony-component
-
-
 
 ---
 
@@ -1478,8 +1373,6 @@ PHP 5.x 支持 random_bytes() 和 random_int()
 
 **Topics**：csprng, php, php5, polyfill, random, random-bytes, random-generation, random-int, randomization, randomness, secure, secure-by-default
 
-
-
 ---
 
 ### 154. librenms/librenms
@@ -1505,8 +1398,6 @@ Community-based GPL-licensed network monitoring system
 
 
 **Topics**：hacktoberfest, laravel, librenms, monitoring, network, php, rrd, snmp
-
-
 
 ---
 
@@ -1534,8 +1425,6 @@ Single-file PHP file manager, browser and manage your files efficiently and easi
 
 **Topics**：code-editor, file-browser, file-explorer, file-management-system, file-manager, file-upload, filemanager, folder-viewer, ftp-client, online-ide, php, tinyfilemanager, url-upload, web-file-storage, zero-configuration
 
-
-
 ---
 
 ### 156. lcobucci/jwt
@@ -1561,8 +1450,6 @@ A simple library to work with JSON Web Token and JSON Web Signature
 
 
 **Topics**：hacktoberfest, jwt, php, tokens
-
-
 
 ---
 
@@ -1590,8 +1477,6 @@ Provides a structured process for converting a Request into a Response
 
 **Topics**：component, php, symfony, symfony-component
 
-
-
 ---
 
 ### 158. glpi-project/glpi
@@ -1617,8 +1502,6 @@ GLPI 是一个免费的资产和 IT 管理软件包、数据中心管理、ITIL 
 
 
 **Topics**：asset-manager, assets-management, cmdb, data-center, dcim, glpi, hacktoberfest, helpdesk, impact-analysis, inventory, itam, itil, itsm, license-management, ticketing
-
-
 
 ---
 
@@ -1646,8 +1529,6 @@ Photo Sharing. For Everyone.
 
 **Topics**：activitypub, federation, fediverse, laravel, pixelfed, social-network
 
-
-
 ---
 
 ### 160. thephpleague/oauth2-server
@@ -1674,9 +1555,6 @@ A spec compliant, secure by default PHP OAuth 2.0 Server
 
 **Topics**：oauth, oauth2, oauth2-server, php
 
-**中文Topics**：oauth, oauth2, oauth2-服务器, php
-
-
 ---
 
 ### 161. php-fig/simple-cache
@@ -1700,8 +1578,6 @@ A spec compliant, secure by default PHP OAuth 2.0 Server
 
 
 **Topics**：hacktoberfest, php
-
-
 
 ---
 
@@ -1729,8 +1605,6 @@ Dotrine 缓存组件
 
 **Topics**：-
 
-
-
 ---
 
 ### 163. symfony/thanks
@@ -1756,8 +1630,6 @@ Give thanks (in the form of a GitHub ★) to your fellow PHP package maintainers
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1785,8 +1657,6 @@ WordPress boilerplate with Composer and Git, easier configuration, and an improv
 
 **Topics**：bedrock, composer, php, wordpress, wordpress-boilerplate, wordpress-composer, wordpress-starter, wp-composer, wp-packages
 
-
-
 ---
 
 ### 165. the-benchmarker/web-frameworks
@@ -1812,8 +1682,6 @@ Which is the fastest web framework?
 
 
 **Topics**：benchmark, framework, http, measurement, performance, standard, web
-
-
 
 ---
 
@@ -1841,8 +1709,6 @@ A curated list of resources for learning about application security
 
 **Topics**：application-security, curated, owasp, reading-list, security, security-experts
 
-
-
 ---
 
 ### 167. mledoze/countries
@@ -1868,8 +1734,6 @@ JSON、YAML、CSV 和 XML 格式的世界国家/地区。欢迎任何帮助！
 
 
 **Topics**：countries, csv, geojson, json, php, topojson, xml, yaml
-
-
 
 ---
 
@@ -1897,8 +1761,6 @@ Simple forum software for building great communities.
 
 **Topics**：community, flarum, forum, hacktoberfest, javascript, laravel, php
 
-
-
 ---
 
 ### 169. guzzle/promises
@@ -1924,8 +1786,6 @@ Promises/A+ library for PHP with synchronous support
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1953,8 +1813,6 @@ Symfony polyfill for the Mbstring extension
 
 **Topics**：compatibility, component, javascript, mbstring, polyfill, portable, shim, symfony, symfony-component, symfony-polyfill
 
-
-
 ---
 
 ### 171. Audi-1/sqli-labs
@@ -1980,8 +1838,6 @@ SQLI 实验室用于测试基于错误、基于盲布尔、基于时间的测试
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2009,8 +1865,6 @@ Assertions to validate method input/output with nice error messages.
 
 **Topics**：-
 
-
-
 ---
 
 ### 173. aws/aws-sdk-php
@@ -2036,8 +1890,6 @@ Official repository of the AWS SDK for PHP (@awsforphp)
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2065,8 +1917,6 @@ Utility class for timing
 
 **Topics**：-
 
-
-
 ---
 
 ### 175. yiisoft/yii
@@ -2092,8 +1942,6 @@ Yii PHP 框架 1.1.x
 
 
 **Topics**：hacktoberfest, php, php-framework, yii1
-
-
 
 ---
 
@@ -2121,8 +1969,6 @@ pfSense 的主存储库
 
 **Topics**：firewall, freebsd, pfsense
 
-
-
 ---
 
 ### 177. sebastianbergmann/diff
@@ -2148,8 +1994,6 @@ Diff implementation
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2177,8 +2021,6 @@ Laravel 5 基于角色的权限
 
 **Topics**：-
 
-
-
 ---
 
 ### 179. symfony/routing
@@ -2204,8 +2046,6 @@ Maps an HTTP request to a set of configuration variables
 
 
 **Topics**：component, php, router, routing, symfony, symfony-component, uri, url
-
-
 
 ---
 
@@ -2233,8 +2073,6 @@ Laravel 样板项目 - https://laravel-boilerplate.com
 
 **Topics**：boilerplate, laravel, laravel-boilerplate, php, skeleton, starter-project
 
-
-
 ---
 
 ### 181. laravel/tinker
@@ -2260,8 +2098,6 @@ Powerful REPL for the Laravel framework.
 
 
 **Topics**：laravel, psysh, repl, tinker
-
-
 
 ---
 
@@ -2289,8 +2125,6 @@ Associate files with Eloquent models
 
 **Topics**：eloquent, hacktoberfest, images, laravel, media, php, upload
 
-
-
 ---
 
 ### 183. symfony/process
@@ -2316,8 +2150,6 @@ Executes commands in sub-processes
 
 
 **Topics**：component, php, symfony, symfony-component
-
-
 
 ---
 
@@ -2345,8 +2177,6 @@ ZoneMinder 是一款免费、开源的闭路电视软件应用程序，专为 Li
 
 **Topics**：cctv, distributed, h264, h265, scalable, video, vms, zmninja, zoneminder
 
-
-
 ---
 
 ### 185. symfony/var-dumper
@@ -2372,8 +2202,6 @@ Provides mechanisms for walking through any arbitrary PHP variable
 
 
 **Topics**：component, debug, dump, php, symfony, symfony-component
-
-
 
 ---
 
@@ -2401,8 +2229,6 @@ openmediavault 是基于 Debian Linux 的下一代网络附加存储 (NAS) 解�
 
 **Topics**：debian, nas
 
-
-
 ---
 
 ### 187. sebastianbergmann/php-file-iterator
@@ -2428,8 +2254,6 @@ FilterIterator 实现，根据后缀、前缀和其他排除条件列表过滤�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2457,8 +2281,6 @@ Laravel 中的模块管理
 
 **Topics**：architecture, hacktoberfest, laravel, laravel-modules, php
 
-
-
 ---
 
 ### 189. v2board/v2board
@@ -2484,8 +2306,6 @@ Laravel 中的模块管理
 
 
 **Topics**：hysteria, panel, shadowsocks, sspanel, trojan, v2board, v2panel, v2ray, vless
-
-
 
 ---
 
@@ -2513,8 +2333,6 @@ Component for reading phar.io manifest information from a PHP Archive (PHAR)
 
 **Topics**：-
 
-
-
 ---
 
 ### 191. phar-io/version
@@ -2540,8 +2358,6 @@ Library for handling version information and constraints
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2569,8 +2385,6 @@ Converts CSS selectors to XPath expressions
 
 **Topics**：component, php, symfony, symfony-component
 
-
-
 ---
 
 ### 193. fideloper/TrustedProxy
@@ -2596,8 +2410,6 @@ Laravel 代理包，用于在负载均衡器或其他中介后面处理会话。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2625,8 +2437,6 @@ Asynchronous WebSocket server
 
 **Topics**：async, php, ratchet, websocket, websockets
 
-
-
 ---
 
 ### 195. sebastianbergmann/php-text-template
@@ -2652,8 +2462,6 @@ A simple template engine.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2681,8 +2489,6 @@ A simple template engine.
 
 **Topics**：-
 
-
-
 ---
 
 ### 197. thephpleague/omnipay
@@ -2708,8 +2514,6 @@ A framework agnostic, multi-gateway payment processing library for PHP 5.6+
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2737,8 +2541,6 @@ The purpose of this PSR is to provide a set of common interfaces for HTTP messag
 
 **Topics**：http, php, php-fig, psr
 
-
-
 ---
 
 ### 199. aonez/Keka
@@ -2765,8 +2567,6 @@ macOS 和 iOS 文件存档器
 
 **Topics**：7zip, archiver, compression, extraction, ios, ipados, keka, macos, osx, rar, zip, zstd
 
-
-
 ---
 
 ### 200. botman/botman
@@ -2792,8 +2592,6 @@ A framework agnostic PHP library to build chat bots
 
 
 **Topics**：bot, bot-framework, botman, chatbot, chatbot-framework, php
-
-
 
 ---
 

@@ -1,7 +1,7 @@
 # 💻 Rust 热门项目 - 第 3 页
 
 > 使用 Rust 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **544** 个项目
 （第 3/6 页）
@@ -33,8 +33,6 @@ TensorZero 是一个开源 LLMOps 平台，统一了 LLM 网关、可观测性�
 
 **Topics**：ai, ai-engineering, anthropic, artificial-intelligence, deep-learning, genai, generative-ai, gpt, large-language-models, llama, llm, llmops, llms, machine-learning, ml, ml-engineering, mlops, openai, python, rust
 
-
-
 ---
 
 ### 202. longbridge/gpui-component
@@ -60,8 +58,6 @@ Rust GUI 组件，用于使用 GPUI 构建出色的跨平台桌面应用程序�
 
 
 **Topics**：desktop-application, gpui, rust, uikit
-
-
 
 ---
 
@@ -89,8 +85,6 @@ A highly customizable Changelog Generator that follows Conventional Commit speci
 
 **Topics**：changelog, changelog-generator, commit, conventional-changelog, conventional-commit, conventional-commits, generator, git, git-cliff, hacktoberfest, keepachangelog, rust, semver
 
-
-
 ---
 
 ### 204. o2sh/onefetch
@@ -116,8 +110,6 @@ Command-line Git information tool
 
 
 **Topics**：cli, command-line, command-line-interface, git, rust, tool
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Command-line Git information tool
 
 **Topics**：bert, gpt, language-model, natural-language-processing, natural-language-understanding, nlp, transformers
 
-
-
 ---
 
 ### 206. imsnif/bandwhich
@@ -172,8 +162,6 @@ Terminal bandwidth utilization tool
 
 
 **Topics**：bandwidth, cli, dashboard, networking
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Git 的惯用、精简、快速且安全的纯 Rust 实现
 
 **Topics**：blazingly-fast, built-with-rust, cli, git, version-control
 
-
-
 ---
 
 ### 208. bootandy/dust
@@ -228,8 +214,6 @@ rust 中 du 的更直观版本
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -257,8 +241,6 @@ A self-paced course to learn Rust, one exercise at a time.
 
 **Topics**：exercises, learning-by-doing, rust
 
-
-
 ---
 
 ### 210. quickwit-oss/quickwit
@@ -284,8 +266,6 @@ Cloud-native search engine for observability. An open-source alternative to Data
 
 
 **Topics**：big-data, cloud-native, cloud-storage, distributed-tracing, log-management, logs, open-source, rust, search-engine, tantivy
-
-
 
 ---
 
@@ -313,8 +293,6 @@ Visualize, query, and stream to train on multimodal robotics data.
 
 **Topics**：computer-vision, cpp, multimodal, python, robotics, rust, visualization
 
-
-
 ---
 
 ### 212. paritytech/substrate
@@ -340,8 +318,6 @@ Substrate：区块链创新者的平台
 
 
 **Topics**：blockchain, client, node, parity, polkadot, substrate
-
-
 
 ---
 
@@ -369,8 +345,6 @@ Sketch and take handwritten notes.
 
 **Topics**：drawing, gtk, gtk-rs, gtk4, gtk4-rs, hacktoberfest, handwriting, infinite-canvas, notes, notes-app, pdf, rust, wacom-tablet
 
-
-
 ---
 
 ### 214. ekzhang/bore
@@ -396,8 +370,6 @@ Sketch and take handwritten notes.
 
 
 **Topics**：cli, localhost, networking, proxy, rust, self-hosted, tcp, tunnel
-
-
 
 ---
 
@@ -425,8 +397,6 @@ Apache DataFusion SQL 查询引擎
 
 **Topics**：arrow, big-data, dataframe, datafusion, olap, python, query-engine, rust, sql
 
-
-
 ---
 
 ### 216. serde-rs/serde
@@ -452,8 +422,6 @@ Rust 的序列化框架
 
 
 **Topics**：derive, no-std, rust, serde
-
-
 
 ---
 
@@ -481,8 +449,6 @@ Rust 的序列化框架
 
 **Topics**：-
 
-
-
 ---
 
 ### 218. aptos-labs/aptos-core
@@ -508,8 +474,6 @@ Aptos 是一个 Layer 1 区块链，旨在通过更好的技术和用户体验�
 
 
 **Topics**：aptos, blockchain, blockchain-network, move, smart-contracts
-
-
 
 ---
 
@@ -537,8 +501,6 @@ Aptos 是一个 Layer 1 区块链，旨在通过更好的技术和用户体验�
 
 **Topics**：account-manager, ai, antigravity, codebuddy, codex, cursor, github-copilot, kiro, windsurf
 
-
-
 ---
 
 ### 220. pkgxdev/pkgx
@@ -564,8 +526,6 @@ Run Anything
 
 
 **Topics**：environment-manager, package-manager, package-runner
-
-
 
 ---
 
@@ -593,8 +553,6 @@ Rust 解析器组合器框架
 
 **Topics**：byte-array, grammar, nom, parse, parser, parser-combinators, rust
 
-
-
 ---
 
 ### 222. fdehau/tui-rs
@@ -620,8 +578,6 @@ Build terminal user interfaces and dashboards using Rust
 
 
 **Topics**：dashboard, rust, terminal, tui
-
-
 
 ---
 
@@ -649,8 +605,6 @@ Modern embedded framework, using Rust and async.
 
 **Topics**：async, drivers, embedded, executor, hal, rust
 
-
-
 ---
 
 ### 224. seanmonstar/warp
@@ -676,8 +630,6 @@ A super-easy, composable, web server framework for warp speeds.
 
 
 **Topics**：framework, http, rust, server
-
-
 
 ---
 
@@ -705,8 +657,6 @@ Spotify 守护进程
 
 **Topics**：daemon, linux, rust, spotify, spotifyd
 
-
-
 ---
 
 ### 226. QuipNetwork/hashsigs-rs
@@ -732,8 +682,6 @@ Rust 中基于哈希的后量子签名
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -761,8 +709,6 @@ Incremental engine for long horizon agents 🌟 Star if you like it!
 
 **Topics**：agentic-data-framework, ai, ai-agents, change-data-capture, codebase-intelligence, context-engineering, data-engineering, data-indexing, data-processing, etl, help-wanted, indexing, knowledge-graph, llm, long-horizon-agent, python, rag, real-time, rust, semantic-search
 
-
-
 ---
 
 ### 228. Automattic/harper
@@ -789,8 +735,6 @@ Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
 
 **Topics**：chrome-extension, developer-tools, english-language, grammar-checker, nodejs, react, rust, svelte, webassembly
 
-
-
 ---
 
 ### 229. messense/aliyundrive-webdav
@@ -814,9 +758,6 @@ Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
 
 
 **Topics**：aliyundrive, aliyundrive-client, luci-app, openwrt-package, webdav-server
-
-**中文Topics**：aliyundrive, aliyundrive-客户端, 灯应用程序, openwrt 包, webdav 服务器
-
 
 ---
 
@@ -844,8 +785,6 @@ PRQL 是一种用于转换数据的现代语言 - 一种简单、强大、流水
 
 **Topics**：data, pipeline, sql
 
-
-
 ---
 
 ### 231. BurntSushi/xsv
@@ -871,8 +810,6 @@ A fast CSV command line toolkit written in Rust.
 
 
 **Topics**：cli, command-line, csv, rust
-
-
 
 ---
 
@@ -900,8 +837,6 @@ All-in-one LLM CLI tool featuring Shell Assistant, Chat-REPL, RAG, AI Tools & Ag
 
 **Topics**：ai, ai-agents, chatbot, claude, cli, function-calling, gemini, llm, ollama, openai, rag, rust, shell, webui
 
-
-
 ---
 
 ### 233. sigoden/dufs
@@ -927,8 +862,6 @@ A file server that supports static serving, uploading, searching, accessing cont
 
 
 **Topics**：cloud-disk, command-line, file-sharing, file-upload-server, rust, static-server, webdav, webdav-server
-
-
 
 ---
 
@@ -956,8 +889,6 @@ Facilitating high-level interactions between Wasm modules and JavaScript
 
 **Topics**：binding-generator, javascript, rust, rust-wasm, wasm
 
-
-
 ---
 
 ### 235. hatoo/oha
@@ -983,8 +914,6 @@ Ohayou(おはよう)，HTTP 负载生成器，灵感来自 rakyll/hey 和 tui �
 
 
 **Topics**：benchmark, cli, command-line, http, http2, load-generator, load-testing, rust, tui
-
-
 
 ---
 
@@ -1012,8 +941,6 @@ Ohayou(おはよう)，HTTP 负载生成器，灵感来自 rakyll/hey 和 tui �
 
 **Topics**：database, hacktoberfest, loco, mariadb, mysql, orm, postgres, rust, sql, sqlite, sqlx, tokio
 
-
-
 ---
 
 ### 237. sharkdp/hexyl
@@ -1039,8 +966,6 @@ A command-line hex viewer
 
 
 **Topics**：binary-data, command-line, hexadecimal, rust, tool
-
-
 
 ---
 
@@ -1068,8 +993,6 @@ Data Agent Ready Warehouse : One for  Analytics, Search, AI, Python Sandbox.  �
 
 **Topics**：ai, bigdata, cloud-native, database, elasticsearch, geospatial, lakehouse, olap, rust, serverless, snowflake, sql, vector-database, vector-search
 
-
-
 ---
 
 ### 239. linebender/druid
@@ -1095,8 +1018,6 @@ A data-first Rust-native UI design toolkit.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1124,9 +1045,6 @@ An operating system designed for hosting containers
 
 **Topics**：containers, linux, operating-system, rust
 
-**中文Topics**：容器, linux, 操作系统, rust
-
-
 ---
 
 ### 241. BloopAI/bloop
@@ -1152,8 +1070,6 @@ bloop 是一个用 Rust 编写的快速代码搜索引擎。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1181,8 +1097,6 @@ Event streaming platform for agentic AI. Continuously ingest, transform, and ser
 
 **Topics**：apache-iceberg, data-engineering, database, etl-pipeline, event-streaming, kafka, materialized-view, postgresql, rust, stream-processing, webhook
 
-
-
 ---
 
 ### 243. actix/actix
@@ -1208,8 +1122,6 @@ Rust 的 Actor 框架。
 
 
 **Topics**：actix, actor, actor-model, concurrency, hacktoberfest, rust
-
-
 
 ---
 
@@ -1237,8 +1149,6 @@ Rust 的 Actor 框架。
 
 **Topics**：binary-size, cargo, containers, lto, no-std, rust, strip, upx, wasm
 
-
-
 ---
 
 ### 245. run-llama/liteparse
@@ -1264,8 +1174,6 @@ A fast, helpful, and open-source document parser
 
 
 **Topics**：document-ocr, document-processing, ocr, ocr-recognition, pdf, pdf-parser, text-extraction
-
-
 
 ---
 
@@ -1293,8 +1201,6 @@ A fast, helpful, and open-source document parser
 
 **Topics**：3d, 3d-engine, engine, game-development, game-engine, gamedev, gui, rendering, rust, rust-lang
 
-
-
 ---
 
 ### 247. phiresky/ripgrep-all
@@ -1320,8 +1226,6 @@ rga：ripgrep，还可以搜索 PDF、电子书、Office 文档、zip、tar.gz �
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1349,8 +1253,6 @@ Kata Containers 是一个开源项目和社区，致力于构建轻量级虚拟�
 
 **Topics**：acrn, containers, cri, cri-o, docker, firecracker, k8s, kubernetes, kvm, oci, qemu, security, virtual-machine, virtualization
 
-
-
 ---
 
 ### 249. ccfddl/ccf-deadlines
@@ -1376,8 +1278,6 @@ Kata Containers 是一个开源项目和社区，致力于构建轻量级虚拟�
 
 
 **Topics**：artificial-intelligence, blockchain-technology, ccf-rankings, computer-systems, conf-deadline, data-management, deadline, networked-systems, security-systems, social-computing, software-engineering
-
-
 
 ---
 
@@ -1405,8 +1305,6 @@ Use your tablet as graphic tablet/touch screen on your computer.
 
 **Topics**：android, android-application, app, browser, ffmpeg, hardware-acceleration, ipados, linux, multi-touch, remote-desktop, rust, screen-mirroring, stylus, tablet, touch-screen, uinput, wayland, webapp, x11, xdg-desktop-portal
 
-
-
 ---
 
 ### 251. jpochyla/psst
@@ -1432,8 +1330,6 @@ Fast and multi-platform Spotify client with native GUI
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1461,8 +1357,6 @@ Check if an email address exists without sending any email, written in Rust. Com
 
 **Topics**：email, email-validation, email-validation-api, email-verification, email-verification-api, email-verifier, hacktoberfest
 
-
-
 ---
 
 ### 253. spacejam/sled
@@ -1488,8 +1382,6 @@ Beta 版嵌入式数据库的香槟
 
 
 **Topics**：b-plus-tree, b-tree, concurrent, crash-testing, database, embedded-kv, formal-methods, fuzzing, high-performance, incredibly-spicy, kv, lock-free, log-structured, orm, persistence, rust, sled, tree
-
-
 
 ---
 
@@ -1517,8 +1409,6 @@ Video stabilization using gyroscope data
 
 **Topics**：fpv, gopro, gpu, gpu-computing, gyroscope, insta360, rolling-shutter-undistortion, rust, sony-alpha-cameras, stabilization, video, video-processing
 
-
-
 ---
 
 ### 255. loco-rs/loco
@@ -1544,8 +1434,6 @@ Video stabilization using gyroscope data
 
 
 **Topics**：api, axum, rust, rust-lang
-
-
 
 ---
 
@@ -1573,8 +1461,6 @@ Simple, Elastic-quality search for Postgres
 
 **Topics**：aggregations, analytics, bm25, database, elasticsearch, full-text-search, htap, hybrid-search, olap, postgresql, real-time-analytics, similarity-search, sparse-vector, sql
 
-
-
 ---
 
 ### 257. fastrepl/anarlog
@@ -1600,8 +1486,6 @@ Open source Granola AI Alternative
 
 
 **Topics**：local-first, notetaking, open-source, react, rust, tauri, typescript
-
-
 
 ---
 
@@ -1629,8 +1513,6 @@ AI enabled pair programmer for Claude, GPT, O Series, Grok, Deepseek, Gemini and
 
 **Topics**：ai-pair-programming, ai-workflows, artifical-intelligense, claude-3-7-sonnet, claude-4, claude-4-sonnet, cli-assistant, command-line, grok, llm, multi-agent-reinforcement-learning, open-router, open-source-claude-code, openai, qwen, shell
 
-
-
 ---
 
 ### 259. awslabs/llrt
@@ -1656,8 +1538,6 @@ LLRT（低延迟运行时）是一种实验性的轻量级 JavaScript 运行时�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1685,8 +1565,6 @@ Open Video Downloader - 一个用于 youtube-dl 的跨平台 GUI，使用 Rust �
 
 **Topics**：cross-platform-gui, downloader, tailwind, tauri, vue, youtube, youtube-dl, youtube-dl-gui, ytdl
 
-
-
 ---
 
 ### 261. n0-computer/iroh
@@ -1712,8 +1590,6 @@ IP 地址中断，请改为拨号键。 Rust 中的模块化网络堆栈。
 
 
 **Topics**：does-anyone-read-these, holepunching, memes, multipath, p2p, quic, realtime, rust, tags, tagsoftags
-
-
 
 ---
 
@@ -1741,8 +1617,6 @@ Rust 中的并发编程工具
 
 **Topics**：concurrency, data-structures, lock-free, parallelism, rust, synchronization, threads
 
-
-
 ---
 
 ### 263. Morganamilo/paru
@@ -1768,8 +1642,6 @@ Feature packed AUR helper
 
 
 **Topics**：arch, archlinux, aur-helper, hacktoberfest, pacman, paru, pkgbuild, yaourt, yay
-
-
 
 ---
 
@@ -1797,8 +1669,6 @@ Polkadot节点实现
 
 **Topics**：blockchain, client, node, parity, polkadot, rust
 
-
-
 ---
 
 ### 265. openethereum/parity-ethereum
@@ -1824,8 +1694,6 @@ The fast, light, and robust client for Ethereum-like networks.
 
 
 **Topics**：blockchain, client, ethereum, node, rust
-
-
 
 ---
 
@@ -1853,8 +1721,6 @@ A polyglot document intelligence framework with a Rust core. Extract text, metad
 
 **Topics**：bun, csharp, document-intelligence, elixir, ffi, golang, java, metadata-extraction, node, pdf-extraction, pdfium, php, python, rag, ruby, rust, table-extraction, tesseract, text-extraction, wasm
 
-
-
 ---
 
 ### 267. amethyst/amethyst
@@ -1880,8 +1746,6 @@ Data-oriented and data-driven game engine written in Rust
 
 
 **Topics**：engine, game-engine, gamedev, hacktoberfest, rust
-
-
 
 ---
 
@@ -1909,8 +1773,6 @@ WebSocket 的命令行客户端，例如 ws:// 的 netcat（或curl），具有�
 
 **Topics**：cli, command-line, command-line-tool, curl, netcat, proxy, rfc-6455, socat, websocket-client, websocket-server, websockets
 
-
-
 ---
 
 ### 269. pretzelhammer/rust-blog
@@ -1936,8 +1798,6 @@ Educational blog posts for Rust beginners
 
 
 **Topics**：blog, blogging, rust, rust-lang
-
-
 
 ---
 
@@ -1965,8 +1825,6 @@ Modular, contributor-friendly and blazing-fast implementation of the Ethereum pr
 
 **Topics**：blockchain, contributor-friendly, distributed-systems, ethereum, execution-layer, modular, p2p, rust
 
-
-
 ---
 
 ### 271. BoundaryML/baml
@@ -1992,8 +1850,6 @@ The AI framework that adds the engineering to prompt engineering (Python/TS/Ruby
 
 
 **Topics**：baml, boundaryml, guardrails, llm, llm-playground, playground, prompt, prompt-config, prompt-templates, structured-data, structured-generation, structured-output, vscode
-
-
 
 ---
 
@@ -2021,8 +1877,6 @@ A Datacenter Scale Distributed Inference Serving Framework
 
 **Topics**：-
 
-
-
 ---
 
 ### 273. cross-rs/cross
@@ -2048,8 +1902,6 @@ Rust crate 的“零设置”交叉编译和“交叉测试”
 
 
 **Topics**：aarch64, arm, bsd, cargo, cross-compilation, cross-testing, linux, mips, powerpc, rust, s390x, sparc, windows, x86
-
-
 
 ---
 
@@ -2077,8 +1929,6 @@ Rust bindings for writing safe and fast native Node.js modules.
 
 **Topics**：-
 
-
-
 ---
 
 ### 275. mfontanini/presenterm
@@ -2104,8 +1954,6 @@ Markdown 终端幻灯片工具
 
 
 **Topics**：cli, markdown, markdown-slides, presentation, rust, slides, slideshow, terminal
-
-
 
 ---
 
@@ -2133,8 +1981,6 @@ An experimental next-generation Electron-based text editor
 
 **Topics**：-
 
-
-
 ---
 
 ### 277. 0xPlaygrounds/rig
@@ -2160,8 +2006,6 @@ An experimental next-generation Electron-based text editor
 
 
 **Topics**：agent, ai, artificial-intelligence, automation, generative-ai, large-language-model, llm, llmops, rust, scalable-ai
-
-
 
 ---
 
@@ -2189,8 +2033,6 @@ Transportation planning and traffic simulation software for creating cities frie
 
 **Topics**：game, openstreetmap, seattle, simulation, traffic-simulation
 
-
-
 ---
 
 ### 279. epi052/feroxbuster
@@ -2216,8 +2058,6 @@ A fast, simple, recursive content discovery tool written in Rust.
 
 
 **Topics**：content-discovery, enumeration, hacktoberfest, pentest, pentesting-tool, rust, url-bruteforcer, web
-
-
 
 ---
 
@@ -2245,8 +2085,6 @@ A work-in-progress, open-source, multi-player city simulation game.
 
 **Topics**：actor-model, city, game, rust, simulation
 
-
-
 ---
 
 ### 281. rustls/rustls
@@ -2272,8 +2110,6 @@ Rust 中的现代 TLS 库
 
 
 **Topics**：cryptography, rust, ssl, tls
-
-
 
 ---
 
@@ -2301,8 +2137,6 @@ Stream VR games from your PC to your headset via Wi-Fi
 
 **Topics**：oculus-go, oculus-quest, pcvr, steamvr, vr
 
-
-
 ---
 
 ### 283. matter-labs/zksync
@@ -2328,8 +2162,6 @@ zkSync：以太坊的去信任扩展和隐私引擎
 
 
 **Topics**：team-core
-
-
 
 ---
 
@@ -2357,8 +2189,6 @@ Empowering everyone to host fast and efficient Minecraft servers.
 
 **Topics**：docker, game-server, gamedev, minecraft, minecraft-bedrock-edition, minecraft-protocol, minecraft-server, networking, rust, server
 
-
-
 ---
 
 ### 285. pemistahl/grex
@@ -2384,8 +2214,6 @@ A command-line tool and Rust library with Python bindings for generating regular
 
 
 **Topics**：cli, command-line-tool, python, python-library, regex, regex-pattern, regexp, regular-expression, regular-expressions, rust, rust-cli, rust-crate, rust-library, terminal, tool
-
-
 
 ---
 
@@ -2413,8 +2241,6 @@ Rust 工具链安装程序
 
 **Topics**：hacktoberfest, rust, rustlang, toolchain
 
-
-
 ---
 
 ### 287. napi-rs/napi-rs
@@ -2440,8 +2266,6 @@ A framework for building compiled Node.js add-ons in Rust via Node-API
 
 
 **Topics**：javascript, napi, napi-rs, node, node-api, nodejs, rust
-
-
 
 ---
 
@@ -2469,8 +2293,6 @@ Format Rust code
 
 **Topics**：codeformatter, formatter, rust, rustfmt
 
-
-
 ---
 
 ### 289. mozilla/sccache
@@ -2496,8 +2318,6 @@ Sccache 是一个类似 ccache 的工具。它用作编译器包装器并尽可�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2525,8 +2345,6 @@ A beautiful, private, local-first personal finance tracker. Investments, net wor
 
 **Topics**：macos-app, portfolio-tracker, self-hosted, tauri-app
 
-
-
 ---
 
 ### 291. svenstaro/miniserve
@@ -2552,8 +2370,6 @@ A beautiful, private, local-first personal finance tracker. Investments, net wor
 
 
 **Topics**：cli, command-line, command-line-tool, http-server, serve, server, static-files
-
-
 
 ---
 
@@ -2581,8 +2397,6 @@ Boa 是一个用 Rust 编写的嵌入式 Javascript 引擎。
 
 **Topics**：ecmascript, hacktoberfest, interpreter, javascript, javascript-engine, javascript-interpreter, parser, runtime, rust, rust-crate, wasm, webassembly
 
-
-
 ---
 
 ### 293. datahaven-xyz/datahaven
@@ -2608,8 +2422,6 @@ An EVM compatible Substrate chain, powered by StorageHub and secured by EigenLay
 
 
 **Topics**：ai-agents, blockchain, decentralized, eigenlayer, eigenlayer-avs, ethereum, privacy, storage
-
-
 
 ---
 
@@ -2637,8 +2449,6 @@ Rust 的金属 I/O 库。
 
 **Topics**：asynchronous, networking, non-blocking, rust
 
-
-
 ---
 
 ### 295. ProvableHQ/snarkOS
@@ -2664,8 +2474,6 @@ ZK应用的去中心化操作系统
 
 
 **Topics**：aleo, blockchain, cryptography, rust, zero-knowledge, zksnarks
-
-
 
 ---
 
@@ -2693,8 +2501,6 @@ Fast, flexible LLM inference
 
 **Topics**：llm, rust, uqff
 
-
-
 ---
 
 ### 297. j178/prek
@@ -2720,8 +2526,6 @@ Fast, flexible LLM inference
 
 
 **Topics**：git, git-hooks, pre-commit
-
-
 
 ---
 
@@ -2749,8 +2553,6 @@ Rust 分布式 SQL 数据库，作为教育项目编写
 
 **Topics**：database, distributed, mvcc, raft, rust, sql
 
-
-
 ---
 
 ### 299. mre/idiomatic-rust
@@ -2777,8 +2579,6 @@ Rust 分布式 SQL 数据库，作为教育项目编写
 
 **Topics**：ergonomics, idiomatic, idiomatic-rust, rust
 
-
-
 ---
 
 ### 300. dmtrKovalenko/fff
@@ -2804,8 +2604,6 @@ The fastest and the most accurate file search toolkit for AI agents, Neovim, Rus
 
 
 **Topics**：filesearch, lua, neovim, neovim-plugin, rust
-
-
 
 ---
 

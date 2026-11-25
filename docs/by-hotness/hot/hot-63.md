@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 63 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 63/123 页）
@@ -33,8 +33,6 @@
 
 **Topics**：book, python, python3, skills
 
-
-
 ---
 
 ### 6202. jsonmodel/jsonmodel
@@ -61,8 +59,6 @@ JSON 的神奇数据建模框架 - 允许快速创建智能数据模型。您可
 
 **Topics**：-
 
-
-
 ---
 
 ### 6203. lcdevelop/ChatBotCourse
@@ -86,8 +82,6 @@ JSON 的神奇数据建模框架 - 允许快速创建智能数据模型。您可
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -113,9 +107,6 @@ JSON 的神奇数据建模框架 - 允许快速创建智能数据模型。您可
 
 **Topics**：cpp, cppserver, epoll, server, socket
 
-**中文Topics**：程序文件, 程序服务器, epoll, 服务器, 插座
-
-
 ---
 
 ### 6205. dunwu/linux-tutorial
@@ -139,9 +130,6 @@ JSON 的神奇数据建模框架 - 允许快速创建智能数据模型。您可
 
 
 **Topics**：docker, git, linux, python, shell, vim
-
-**中文Topics**：docker, git, linux, python, shell, 维姆
-
 
 ---
 
@@ -169,8 +157,6 @@ A network filesystem client to connect to SSH servers
 
 **Topics**：-
 
-
-
 ---
 
 ### 6207. LaravelDaily/laravel-tips
@@ -196,8 +182,6 @@ Laravel 的精彩技巧
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -225,8 +209,6 @@ StarCoder之家：微调和推理！
 
 **Topics**：-
 
-
-
 ---
 
 ### 6209. espeak-ng/espeak-ng
@@ -252,8 +234,6 @@ eSpeak NG 是一款开源语音合成器，支持一百多种语言和口音。
 
 
 **Topics**：android, espeak, espeak-ng, speech-synthesis, text-to-speech
-
-
 
 ---
 
@@ -281,8 +261,6 @@ The Reactive Extensions for .NET
 
 **Topics**：-
 
-
-
 ---
 
 ### 6211. mengxi-ream/read-frog
@@ -308,8 +286,6 @@ The Reactive Extensions for .NET
 
 
 **Topics**：browser-extension, chinese, chrome-extension, deepseek, english, english-learning, gpt, immersive-translate, japanese, language-learning, llm, openai, react, translate, wxt
-
-
 
 ---
 
@@ -337,8 +313,6 @@ Various helper class
 
 **Topics**：chm, common, cookiehelper, excelhelpers, help, helper, httphelper, javascript, jsonhelper, mongodbhelper, net, npoi, page, pdf, regexhelper, sessionhelper, sqlhelper, tool, utility, xmlhelper
 
-
-
 ---
 
 ### 6213. TechXueXi/TechXueXi
@@ -362,9 +336,6 @@ Various helper class
 
 
 **Topics**：auto-xxqg, docker, qiang-guo, qiangguo, xuexi, xuexi-qiangguo, xuexiqiangguo, xxqg
-
-**中文Topics**：自动xxqg, docker, qiang-guo, qiangguo, xuexi, xuexi-qiangguo, xuexiqiangguo, xxqg
-
 
 ---
 
@@ -392,8 +363,6 @@ Various helper class
 
 **Topics**：speech, speech-recognition, speech-to-text, voice
 
-
-
 ---
 
 ### 6215. zumerlab/snapdom
@@ -419,8 +388,6 @@ High-performance engine for capturing, modifying, and converting DOM elements in
 
 
 **Topics**：capture-screenshots, clone, dom, js, screenshot
-
-
 
 ---
 
@@ -448,8 +415,6 @@ OS.js - JavaScript Web 桌面平台
 
 **Topics**：cloud-platform, desktop, javascript, osjs, web-desktop
 
-
-
 ---
 
 ### 6217. cambecc/earth
@@ -475,8 +440,6 @@ a project to visualize global weather conditions
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -504,8 +467,6 @@ Express.js 网站
 
 **Topics**：express, expressjs, javascript, nodejs, website
 
-
-
 ---
 
 ### 6219. opentoonz/opentoonz
@@ -531,8 +492,6 @@ OpenToonz - 一款开源的全功能2D动画创作软件
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -560,8 +519,6 @@ Kubernetes controller for GitHub Actions self-hosted runners
 
 **Topics**：github-actions, kubernetes, operator
 
-
-
 ---
 
 ### 6221. lllyasviel/Omost
@@ -587,8 +544,6 @@ Your image is almost there!
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -616,8 +571,6 @@ All the open source AI Agents hosted on the oTTomator Live Agent Studio platform
 
 **Topics**：-
 
-
-
 ---
 
 ### 6223. cloneofsimo/lora
@@ -644,8 +597,6 @@ Using Low-rank adaptation to quickly fine-tune diffusion models.
 
 **Topics**：diffusion, dreambooth, fine-tuning, lora, stable-diffusion
 
-
-
 ---
 
 ### 6224. SuperMonster003/AutoJs6
@@ -669,9 +620,6 @@ Using Low-rank adaptation to quickly fine-tune diffusion models.
 
 
 **Topics**：android, autojs, autojs6, automated-tool, automation, javascript
-
-**中文Topics**：安卓, 车, 自动js6, 自动化工具, 自动化, javascript
-
 
 ---
 
@@ -699,8 +647,6 @@ An SQL-friendly ORM for Node.js
 
 **Topics**：-
 
-
-
 ---
 
 ### 6226. bartobri/no-more-secrets
@@ -726,8 +672,6 @@ A command line tool that recreates the famous data decryption effect seen in the
 
 
 **Topics**：effect, hacker, matrix, movie, sneakers, terminal
-
-
 
 ---
 
@@ -755,8 +699,6 @@ A command line tool that recreates the famous data decryption effect seen in the
 
 **Topics**：bible, book, guide, handbook, how-to, learning, list, reference, script, shell, shellscripts
 
-
-
 ---
 
 ### 6228. yanfeizhang/coder-kung-fu
@@ -780,8 +722,6 @@ A command line tool that recreates the famous data decryption effect seen in the
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -809,8 +749,6 @@ Simplistic interactive filtering tool
 
 **Topics**：-
 
-
-
 ---
 
 ### 6230. larsenwork/monoid
@@ -836,8 +774,6 @@ Customisable coding font with alternates, ligatures and contextual positioning. 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -865,8 +801,6 @@ A Python scikit for building and analyzing recommender systems
 
 **Topics**：factorization, machine-learning, matrix, recommendation, recommender, svd, systems
 
-
-
 ---
 
 ### 6232. tModLoader/tModLoader
@@ -892,8 +826,6 @@ A mod to make and play Terraria mods. Supports Terraria 1.4 (and earlier) instal
 
 
 **Topics**：api, game, steam, terraria, terraria-modding-api, tml, tmodloader
-
-
 
 ---
 
@@ -921,8 +853,6 @@ JSON、TOML、YAML、XML、INI、HCL、KDL、CSV的统一查询、转换、修�
 
 **Topics**：cli, config, configuration, data-processing, data-structures, data-wrangling, devops-tools, go, golang, hcl2, json, json-processing, parser, query, selector, toml, update, xml, yaml, yaml-processor
 
-
-
 ---
 
 ### 6234. tsconfig/bases
@@ -948,8 +878,6 @@ Hosts TSConfigs to extend in a TypeScript app, tuned to a particular runtime env
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -977,8 +905,6 @@ Elegant Facebook Messenger desktop app
 
 **Topics**：app, caprine, chat, electron, electron-app, facebook, facebook-messenger, macos, macos-app, messenger, nodejs
 
-
-
 ---
 
 ### 6236. naver/dust3r
@@ -1004,8 +930,6 @@ DUSt3R：几何 3D 视觉变得简单
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1033,8 +957,6 @@ Enhanced version of Asus's router firmware (Asuswrt) (legacy code base)
 
 **Topics**：asus-routers, asuswrt-merlin, firmware
 
-
-
 ---
 
 ### 6238. PixiEditor/PixiEditor
@@ -1060,8 +982,6 @@ PixiEditor 是一款满足您所有 2D 需求的通用编辑器
 
 
 **Topics**：2d, avaloniaui, csharp, dotnet-core, dotnetcore, editor, game-development, graphics, graphics-editor, linux-desktop, painting, pixel-art, pixi, procedural-drawing, procedural-generation, raster-graphics, sprites, tabs, vector-graphics
-
-
 
 ---
 
@@ -1089,8 +1009,6 @@ Photo Sharing. For Everyone.
 
 **Topics**：activitypub, federation, fediverse, laravel, pixelfed, social-network
 
-
-
 ---
 
 ### 6240. windingwind/zotero-better-notes
@@ -1116,8 +1034,6 @@ Everything about note management. All in Zotero.
 
 
 **Topics**：addon, knowledge, markdown, mindmap, note, notes, obsidian, obsidian-md, plugin, zotero, zotero-addon, zotero-plugin, zotero7
-
-
 
 ---
 
@@ -1145,8 +1061,6 @@ Status Page for monitoring your websites and applications with beautiful graphs,
 
 **Topics**：application-monitoring, docker, golang-plugin, monitoring, notifier, prometheus, prometheus-exporter, server-monitor, statping, status-page, statuspage, uptime, website-monitor
 
-
-
 ---
 
 ### 6242. flyteorg/flyte
@@ -1172,8 +1086,6 @@ Dynamic, resilient AI orchestration. Coordinate data, models, and compute as you
 
 
 **Topics**：agentic, ai-agents, ai-development-tools, data-analysis, data-science, declarative, fine-tuning, flyte, golang, grpc, hacktoberfest, kubernetes, llm, machine-learning, mlops, orchestration-engine, production, python, scale, workflow
-
-
 
 ---
 
@@ -1201,8 +1113,6 @@ Consul 负载均衡变得简单
 
 **Topics**：consul, docker, go, golang, load-balancer, vault
 
-
-
 ---
 
 ### 6244. jquery/esprima
@@ -1229,8 +1139,6 @@ ECMAScript parsing infrastructure for multipurpose analysis
 
 **Topics**：ast, ecmascript, esprima, javascript, parser, parsing
 
-
-
 ---
 
 ### 6245. LittleFriendsGroup/AndroidSdkSourceAnalysis
@@ -1254,8 +1162,6 @@ android sdk 源码解析——旨在帮助Android开发者更好的学习Android
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1283,8 +1189,6 @@ Shattered Pixel Dungeon 是一款开源的传统 Roguelike 地下城探索游戏
 
 **Topics**：android, game, game-development, ios, java, libgdx
 
-
-
 ---
 
 ### 6247. wei/pull
@@ -1310,8 +1214,6 @@ Shattered Pixel Dungeon 是一款开源的传统 Roguelike 地下城探索游戏
 
 
 **Topics**：fork, forks-insight, hacktoberfest, probot, probot-app, probot-apps, pull, repository-management, reviewer, reviewers, sync, trigger, upstream, upstreams
-
-
 
 ---
 
@@ -1339,8 +1241,6 @@ Documentation on how to access and use the Quick, Draw! Dataset.
 
 **Topics**：dataset, quickdraw-dataset
 
-
-
 ---
 
 ### 6249. apache/pinot
@@ -1366,8 +1266,6 @@ Apache Pinot - 实时分布式 OLAP 数据存储
 
 
 **Topics**：java
-
-
 
 ---
 
@@ -1395,8 +1293,6 @@ Lightweight operating system using Node.js as userspace
 
 **Topics**：javascript, nodejs, nodeos, operating-system
 
-
-
 ---
 
 ### 6251. yuantuo666/baiduwp-php
@@ -1423,8 +1319,6 @@ A tool to get the download link of the Baidu netdisk / 一个获取百度网盘�
 
 **Topics**：baidunetdisk, baiduyun, php
 
-
-
 ---
 
 ### 6252. sdc-alibaba/SUI-Mobile
@@ -1449,8 +1343,6 @@ SUI Mobile (MSUI)是由阿里巴巴国际UED前端出品的移动端UI库，轻�
 
 **Topics**：-
 
-
-
 ---
 
 ### 6253. zhanglei-workspace/shopping-management-system
@@ -1474,9 +1366,6 @@ SUI Mobile (MSUI)是由阿里巴巴国际UED前端出品的移动端UI库，轻�
 
 
 **Topics**：java, maven, mybatis, spring, spring-mvc
-
-**中文Topics**：java, 行家, 我的鞋, 春天, Spring MVC
-
 
 ---
 
@@ -1504,9 +1393,6 @@ Java 中 JSON 包的参考实现。
 
 **Topics**：hackoberfest2023, hacktoberfest, java, json, public-domain
 
-**中文Topics**：黑客节2023, hacktoberfest, java, json, 公共领域
-
-
 ---
 
 ### 6255. msgpack/msgpack
@@ -1533,8 +1419,6 @@ MessagePack 是一个极其高效的对象序列化库。它类似于 JSON，但
 
 **Topics**：-
 
-
-
 ---
 
 ### 6256. farzaa/clicky
@@ -1558,8 +1442,6 @@ MessagePack 是一个极其高效的对象序列化库。它类似于 JSON，但
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1587,8 +1469,6 @@ A set of Kotlin extensions for Android app development.
 
 **Topics**：android, kotlin, kotlin-extensions
 
-
-
 ---
 
 ### 6258. marshmallow-code/marshmallow
@@ -1614,8 +1494,6 @@ A lightweight library for converting complex objects to and from simple Python d
 
 
 **Topics**：deserialization, marshalling, python, schema, serde, serialization, validation
-
-
 
 ---
 
@@ -1643,8 +1521,6 @@ An app for manga and anime
 
 **Topics**：android, anime, manga
 
-
-
 ---
 
 ### 6260. nissl-lab/npoi
@@ -1670,8 +1546,6 @@ a .NET library that can read/write Office formats without Microsoft Office insta
 
 
 **Topics**：biff, dotnetcore, excel, office-file-api, openxml, poi, word
-
-
 
 ---
 
@@ -1699,8 +1573,6 @@ A library to generate LaTeX expression from Python code.
 
 **Topics**：-
 
-
-
 ---
 
 ### 6262. FederatedAI/FATE
@@ -1726,8 +1598,6 @@ An Industrial Grade Federated Learning Framework
 
 
 **Topics**：algorithm, fate, federated-learning, machine-learning, privacy-preserving
-
-
 
 ---
 
@@ -1755,8 +1625,6 @@ Large World Model -- Modeling Text and Video with Millions Context
 
 **Topics**：-
 
-
-
 ---
 
 ### 6264. careercup/ctci
@@ -1782,8 +1650,6 @@ Cracking the Coding Interview, 5th Edition
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1811,8 +1677,6 @@ Android 上集成 Steam、Epic、GOG 和 Amazon 的原生 PC 游戏
 
 **Topics**：gaming, mobile-gaming, pc-gaming, steam
 
-
-
 ---
 
 ### 6266. thephpleague/oauth2-server
@@ -1838,9 +1702,6 @@ A spec compliant, secure by default PHP OAuth 2.0 Server
 
 
 **Topics**：oauth, oauth2, oauth2-server, php
-
-**中文Topics**：oauth, oauth2, oauth2-服务器, php
-
 
 ---
 
@@ -1868,8 +1729,6 @@ Broadcast, Presence, and Postgres Changes via WebSockets
 
 **Topics**：cdc, change-data-capture, crdt, distributed-systems, elixir, phoenix, phoenix-framework, postgres, postgresql, pubsub, realtime
 
-
-
 ---
 
 ### 6268. software-mansion/react-native-gesture-handler
@@ -1896,8 +1755,6 @@ Declarative API exposing platform native touch and gesture system to React Nativ
 
 **Topics**：gesture, javascript, react-native
 
-
-
 ---
 
 ### 6269. php-fig/simple-cache
@@ -1922,8 +1779,6 @@ Declarative API exposing platform native touch and gesture system to React Nativ
 
 **Topics**：hacktoberfest, php
 
-
-
 ---
 
 ### 6270. TalkingData/iview-weapp
@@ -1947,9 +1802,6 @@ Declarative API exposing platform native touch and gesture system to React Nativ
 
 
 **Topics**：components, iview, ui-design, ui-kit, weapp, wechat, weixin
-
-**中文Topics**：成分, 看法, 用户界面设计, 游泳套件, 应用程序, 微信, 微信
-
 
 ---
 
@@ -1977,8 +1829,6 @@ Jsonnet - 数据模板语言
 
 **Topics**：config, configuration, functional, json, jsonnet
 
-
-
 ---
 
 ### 6272. smacke/ffsubsync
@@ -2004,8 +1854,6 @@ Automagically synchronize subtitles with video.
 
 
 **Topics**：alignment, audio, caption, captions, fast-fourier-transform, ffmpeg, fft, speech-detection, srt, srt-subtitles, string-alignment, subtitle, subtitles, sync, synchronization, vad, video, vlc, vlc-media-player, voice-activity-detection
-
-
 
 ---
 
@@ -2033,8 +1881,6 @@ Rich, real-time user experiences with server-rendered HTML
 
 **Topics**：-
 
-
-
 ---
 
 ### 6274. datawhalechina/so-large-lm
@@ -2058,8 +1904,6 @@ Rich, real-time user experiences with server-rendered HTML
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2087,8 +1931,6 @@ The GitHub ToolKit for developing GitHub Actions.
 
 **Topics**：-
 
-
-
 ---
 
 ### 6276. a-ghorbani/pocketpal-ai
@@ -2114,8 +1956,6 @@ An app that brings language models directly to your phone.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2143,8 +1983,6 @@ syzkaller 是一个无监督的覆盖引导内核模糊器
 
 **Topics**：fuzz-testing, fuzzer, fuzzing, kernel, linux, security, security-tools, security-vulnerability, testing
 
-
-
 ---
 
 ### 6278. keyvanakbary/learning-notes
@@ -2170,8 +2008,6 @@ Notes on books I read, talks I watch, articles I study, and papers I love
 
 
 **Topics**：book-notes
-
-
 
 ---
 
@@ -2199,8 +2035,6 @@ Notes on books I read, talks I watch, articles I study, and papers I love
 
 **Topics**：cli, command-line, command-line-tool, http-server, serve, server, static-files
 
-
-
 ---
 
 ### 6280. alvarcarto/url-to-pdf-api
@@ -2226,8 +2060,6 @@ Web page PDF/PNG rendering done right. Self-hosted service for rendering receipt
 
 
 **Topics**：chrome, headless, headless-chrome, heroku, heroku-button, html, invoice, pdf, puppeteer, receipt
-
-
 
 ---
 
@@ -2255,8 +2087,6 @@ Dotrine 缓存组件
 
 **Topics**：-
 
-
-
 ---
 
 ### 6282. xamarin/Xamarin.Forms
@@ -2282,8 +2112,6 @@ Xamarin.Forms is no longer supported. Migrate your apps to .NET MAUI.
 
 
 **Topics**：cross-platform, hacktoberfest, microsoft, user-interface, xamarin, xamarin-forms
-
-
 
 ---
 
@@ -2311,8 +2139,6 @@ Espaço para a divulgação de vagas para desenvolvedores backend via issues do 
 
 **Topics**：backend, backend-br, backend-jobs, brasil, emprego, empregos, hiring, jobs, remote-jobs, trabalho-remoto, vagas, vagas-para-desenvolvedores
 
-
-
 ---
 
 ### 6284. boa-dev/boa
@@ -2338,8 +2164,6 @@ Boa 是一个用 Rust 编写的嵌入式 Javascript 引擎。
 
 
 **Topics**：ecmascript, hacktoberfest, interpreter, javascript, javascript-engine, javascript-interpreter, parser, runtime, rust, rust-crate, wasm, webassembly
-
-
 
 ---
 
@@ -2367,8 +2191,6 @@ A handy guide to financial support for open source
 
 **Topics**：community, content, documentation, funding, lists, money, sponsorships
 
-
-
 ---
 
 ### 6286. vercel/styled-jsx
@@ -2394,8 +2216,6 @@ Full CSS support for JSX without compromises
 
 
 **Topics**：css, css-in-js, dynamic-styles, jsx, react, shadow-dom
-
-
 
 ---
 
@@ -2423,8 +2243,6 @@ React Native 的 UI 组件库
 
 **Topics**：android, components, hacktoberfest, ios, react-native, tools, ui
 
-
-
 ---
 
 ### 6288. CompVis/taming-transformers
@@ -2450,8 +2268,6 @@ Taming Transformers for High-Resolution Image Synthesis
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2479,8 +2295,6 @@ A Smart, Automatic, Fast and Lightweight Web Scraper for Python
 
 **Topics**：ai, artificial-intelligence, automation, crawler, machine-learning, python, scrape, scraper, scraping, web-scraping, webautomation, webscraping
 
-
-
 ---
 
 ### 6290. datahaven-xyz/datahaven
@@ -2507,8 +2321,6 @@ An EVM compatible Substrate chain, powered by StorageHub and secured by EigenLay
 
 **Topics**：ai-agents, blockchain, decentralized, eigenlayer, eigenlayer-avs, ethereum, privacy, storage
 
-
-
 ---
 
 ### 6291. lanyulei/ferry
@@ -2532,8 +2344,6 @@ An EVM compatible Substrate chain, powered by StorageHub and secured by EigenLay
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2561,8 +2371,6 @@ Flexible I/O Tester
 
 **Topics**：-
 
-
-
 ---
 
 ### 6293. stitchesjs/stitches
@@ -2588,8 +2396,6 @@ Flexible I/O Tester
 
 
 **Topics**：css, css-framework, css-in-js, react, stitches
-
-
 
 ---
 
@@ -2617,8 +2423,6 @@ A service for your website that makes it surprisingly easy to collaborate in rea
 
 **Topics**：-
 
-
-
 ---
 
 ### 6295. pa7/heatmap.js
@@ -2644,8 +2448,6 @@ A service for your website that makes it surprisingly easy to collaborate in rea
 
 
 **Topics**：angularjs, canvas, data-visualization, dataviz, density-visualization, google-maps, heat-maps, heatmap, heatmaps, interactive, javascript, leaflet, leaflet-plugins, openlayers, visualization
-
-
 
 ---
 
@@ -2673,8 +2475,6 @@ U8glib library for monochrome displays, version 2
 
 **Topics**：arduino, display, embedded-systems, font, lcd, microcontroller, monochrome-displays, oled, u8g2
 
-
-
 ---
 
 ### 6297. kien/ctrlp.vim
@@ -2700,8 +2500,6 @@ Fuzzy file, buffer, mru, tag, etc finder.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2729,8 +2527,6 @@ OpenCompass 是一个 LLM 评估平台，支持各种模型（Llama3、Mistral�
 
 **Topics**：benchmark, chatgpt, evaluation, large-language-model, llama2, llama3, llm, openai
 
-
-
 ---
 
 ### 6299. glushchenko/fsnotes
@@ -2757,8 +2553,6 @@ Notes manager for macOS/iOS
 
 **Topics**：ios, macos, note-taking, notebook, notes-app, swift
 
-
-
 ---
 
 ### 6300. symfony/thanks
@@ -2784,8 +2578,6 @@ Give thanks (in the form of a GitHub ★) to your fellow PHP package maintainers
 
 
 **Topics**：-
-
-
 
 ---
 

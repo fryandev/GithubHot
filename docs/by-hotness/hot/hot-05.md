@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 5 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 5/123 页）
@@ -33,8 +33,6 @@ Machine Learning、Deep Learning、PostgreSQL、Distributed System、Node.Js、G
 
 **Topics**：awesome, deep-learning, distributed-computing, distributed-database, distributed-systems, go, machine-learning, postgresql
 
-
-
 ---
 
 ### 402. Tencent/MMKV
@@ -61,8 +59,6 @@ An efficient, small mobile key-value storage framework developed by WeChat. Work
 
 **Topics**：android, flutter, golang, ios, key-value, kotlin, macos, ohos, python, swift, tvos, visionos, watchos, wechat, windows
 
-
-
 ---
 
 ### 403. DuGuQiuBai/Java
@@ -86,8 +82,6 @@ An efficient, small mobile key-value storage framework developed by WeChat. Work
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -115,9 +109,6 @@ An efficient, small mobile key-value storage framework developed by WeChat. Work
 
 **Topics**：google, hideandsec, osint
 
-**中文Topics**：谷歌, 隐藏和安全, 奥森特
-
-
 ---
 
 ### 405. lss233/kirara-ai
@@ -143,9 +134,6 @@ An efficient, small mobile key-value storage framework developed by WeChat. Work
 
 
 **Topics**：bard, bot, chatglm-6b, chatgpt, deepseek, discord, ernie, go-cqhttp, grok, mirai, new-bing, ollama, openai, poe, qq, qqbot, sydney, telegram, wechat, xinghuo
-
-**中文Topics**：诗人, 机器人, chatglm-6b, 聊天室, 深度搜索, 不和谐, 厄尼, go-cqhttp, 格罗克, 未来, 新宾, 成为, openai, 爱伦坡, qq, QQ机器人, 悉尼, 电报, 微信, xinghuo
-
 
 ---
 
@@ -173,8 +161,6 @@ An efficient, small mobile key-value storage framework developed by WeChat. Work
 
 **Topics**：aur, cmake, cpp, cpp17, debian, plugin, qt5, qv2ray, qv2ray-plugins, ssr, trojan, trojan-go, v2fly, v2ray
 
-
-
 ---
 
 ### 407. segment-boneyard/nightmare
@@ -200,8 +186,6 @@ A high-level browser automation library.
 
 
 **Topics**：browser, chrome, electron, headless-chrome, phantomjs
-
-
 
 ---
 
@@ -229,8 +213,6 @@ Sealos 是一个基于 Kubernetes 构建的人工智能原生云操作系统，�
 
 **Topics**：cloudos, container, docker, golang, install, ipvs, kubeadm, kubernetes, kubernetes-ha
 
-
-
 ---
 
 ### 409. leaningtech/webvm
@@ -256,8 +238,6 @@ Web 虚拟机
 
 
 **Topics**：cheerp, cheerpx, cpp, lwip, repl, tailscale, vm, wasm, webassembly, webvm, xterm-js
-
-
 
 ---
 
@@ -285,8 +265,6 @@ Web 虚拟机
 
 **Topics**：javascript, reactjs, testing
 
-
-
 ---
 
 ### 411. golangci/golangci-lint
@@ -312,9 +290,6 @@ Go 的快速 linter 运行程序
 
 
 **Topics**：ci, go, golang, golangci-lint, linter
-
-**中文Topics**：词, go, 戈兰, 戈朗吉林特, 棉绒
-
 
 ---
 
@@ -342,8 +317,6 @@ Markdown for the component era
 
 **Topics**：jsx, markdown, mdx, react, remark, unified, vue
 
-
-
 ---
 
 ### 413. actions/starter-workflows
@@ -369,8 +342,6 @@ Accelerating new GitHub Actions workflows
 
 
 **Topics**：actions
-
-
 
 ---
 
@@ -398,8 +369,6 @@ Vue.js 的移动 UI 元素
 
 **Topics**：component, mobile, ui-kit, vue, vue-components
 
-
-
 ---
 
 ### 415. kubernetes-retired/dashboard
@@ -425,8 +394,6 @@ General-purpose web UI for Kubernetes clusters
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -454,8 +421,6 @@ Collection of malware source code for a variety of platforms in an array of diff
 
 **Topics**：malware, malware-detection, malware-development, malware-research
 
-
-
 ---
 
 ### 417. facebookexperimental/Recoil
@@ -481,8 +446,6 @@ Recoil 是 React 应用程序的实验性状态管理库。它提供了一些单
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -510,8 +473,6 @@ Recoil 是 React 应用程序的实验性状态管理库。它提供了一些单
 
 **Topics**：dns-proxy, encryption-proxy, http, http-proxy, https-proxy, kcptun, reverse-proxy, socket, socks5, socks5-proxy, ss-proxy, tcp, tcp-proxy, tls, tls-proxy, transparent-proxy, udp, udp-proxy, upstream-proxies, websocket-proxy
 
-
-
 ---
 
 ### 419. transitive-bullshit/agentic
@@ -537,8 +498,6 @@ Your API ⇒ Paid MCP. Instantly.
 
 
 **Topics**：agents, ai, llms, openai
-
-
 
 ---
 
@@ -566,8 +525,6 @@ Hydra Launcher 是一个开源游戏平台，旨在成为您所需的单一工�
 
 **Topics**：-
 
-
-
 ---
 
 ### 421. KlingAIResearch/LivePortrait
@@ -593,8 +550,6 @@ Bring portraits to life!
 
 
 **Topics**：face-animation, image-animation, video-editing, video-generation
-
-
 
 ---
 
@@ -622,8 +577,6 @@ TuShare是一款爬取中概股历史数据的工具
 
 **Topics**：finance, fintech, pandas, python, realtime-quotes-data, stock-data, stock-market, tushare
 
-
-
 ---
 
 ### 423. Atmosphere-NX/Atmosphere
@@ -649,8 +602,6 @@ Atmosphère 是一款正在开发中的 Nintendo Switch 定制固件。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -678,8 +629,6 @@ Impacket 是用于处理网络协议的 Python 类的集合。
 
 **Topics**：dcerpc, dcom, impacket, kerberos, msrpc, netbios, pass-the-hash, python, smb, wmi
 
-
-
 ---
 
 ### 425. apache/dolphinscheduler
@@ -705,8 +654,6 @@ Apache DolphinScheduler 是现代数据编排平台。以低代码敏捷创建�
 
 
 **Topics**：airflow, azkaban, cloud-native, data-pipelines, job-scheduler, orchestration, powerful-data-pipelines, task-scheduler, workflow, workflow-orchestration, workflow-schedule
-
-
 
 ---
 
@@ -734,8 +681,6 @@ Apache DolphinScheduler 是现代数据编排平台。以低代码敏捷创建�
 
 **Topics**：-
 
-
-
 ---
 
 ### 427. docker-mailserver/docker-mailserver
@@ -761,8 +706,6 @@ Production-ready fullstack but simple mail server (SMTP, IMAP, LDAP, Antispam, A
 
 
 **Topics**：antispam, antivirus, container, docker, dovecot, fail2ban, imap, kubernetes, ldap, mail, mailserver, postfix, rspamd, smtp
-
-
 
 ---
 
@@ -790,8 +733,6 @@ C++11 和 Python 之间的无缝操作
 
 **Topics**：bindings, python
 
-
-
 ---
 
 ### 429. rubocop/ruby-style-guide
@@ -817,8 +758,6 @@ A community-driven Ruby coding style guide
 
 
 **Topics**：rubocop, ruby, style-guide
-
-
 
 ---
 
@@ -846,9 +785,6 @@ Python SDK for Agent AI Observability, Monitoring and Evaluation Framework. Incl
 
 **Topics**：agentic-ai, agentic-ai-development, agentneo, agents, ai-agent-monitoring, ai-application-debugging, ai-evaluation-tools, ai-performance-optimization, ai-tool-interaction-monitoring, llm-testing, llm-tracing, llmops
 
-**中文Topics**：代理人工智能, 代理人工智能开发, 代理人, 代理人, 人工智能代理监控, 人工智能应用程序调试, 人工智能评估工具, 人工智能性能优化, 人工智能工具交互监控, LM测试, lm-追踪, 莫普斯
-
-
 ---
 
 ### 431. JetBrains/compose-multiplatform
@@ -875,8 +811,6 @@ Compose Multiplatform 是 Kotlin 的现代 UI 框架，使构建高性能且美�
 
 **Topics**：android, awt, compose, declarative-ui, desktop, gui, ios, javascript, kotlin, multiplatform, reactive, swing, ui, wasm, web, webassembly
 
-
-
 ---
 
 ### 432. putyy/res-downloader
@@ -900,9 +834,6 @@ Compose Multiplatform 是 Kotlin 的现代 UI 框架，使构建高性能且美�
 
 
 **Topics**：douyin, kuaishou, res-downloader, wechat, wechat-video, xiaohongshu
-
-**中文Topics**：douyin, 魁首, 资源下载器, 微信, 微信视频, xiaohongshu
-
 
 ---
 
@@ -930,9 +861,6 @@ Computer Vision Annotation Tool (CVAT) is a leading platform for building high-q
 
 **Topics**：annotation, annotation-tool, annotations, boundingbox, computer-vision, computer-vision-annotation, dataset, deep-learning, image-annotation, image-classification, image-labeling, image-labelling-tool, imagenet, labeling, labeling-tool, object-detection, pytorch, semantic-segmentation, tensorflow, video-annotation
 
-**中文Topics**：注解, 注释工具, 注释, 边界框, 计算机视觉, 计算机视觉注释, 数据集, 深度学习, 图像注释, 图像分类, 图像标记, 图像标记工具, imagenet, 标签, 标签工具, 物体检测, pytorch, 语义分割, tensorflow, 视频注释
-
-
 ---
 
 ### 434. lllyasviel/style2paints
@@ -958,8 +886,6 @@ sketch + style = paints :art: (TOG2018/SIGGRAPH2018ASIA)
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -987,8 +913,6 @@ Google 的通用 Java、C++ 和 JavaScript 库，用于解析、格式化和验�
 
 **Topics**：-
 
-
-
 ---
 
 ### 436. plotly/plotly.js
@@ -1014,8 +938,6 @@ Plotly 和 Dash 背后的开源 JavaScript 图表库
 
 
 **Topics**：charting-library, charts, d3, data-visualization, plotly, plotly-dash, regl, visualization, webgl
-
-
 
 ---
 
@@ -1043,9 +965,6 @@ Plotly 和 Dash 背后的开源 JavaScript 图表库
 
 **Topics**：android, android-tv, apk, app, tv, tv-box
 
-**中文Topics**：安卓, 安卓电视, 应用程序, 应用程序, 电视, 电视盒
-
-
 ---
 
 ### 438. google-gemini/cookbook
@@ -1071,8 +990,6 @@ Examples and guides for using the Gemini API
 
 
 **Topics**：gemini, gemini-api
-
-
 
 ---
 
@@ -1100,8 +1017,6 @@ Best DDoS Attack Script  Python3, (Cyber / DDos) Attack With 56 Methods
 
 **Topics**：amazon-bypass, attack, auto-proxy, bypass, cloudflare, cloudflare-bypass, ddos, ddos-attack-script, ddos-attack-tools, ddos-attacks, ddos-script, ddos-tool, ddosguard-bypass, dos, flood, hacking-tool, layer4, minecraftbot, ovh-bypass
 
-
-
 ---
 
 ### 440. liabru/matter-js
@@ -1127,8 +1042,6 @@ a 2D rigid body physics engine for the web ▲● ■
 
 
 **Topics**：canvas, javascript, physics, physics-engine, rigid-bodies, web
-
-
 
 ---
 
@@ -1156,8 +1069,6 @@ A collection of awesome readme templates to display on your profile
 
 **Topics**：-
 
-
-
 ---
 
 ### 442. tusen-ai/naive-ui
@@ -1183,8 +1094,6 @@ Vue 3 组件库。相当完整。主题可定制。使用 TypeScript。快速地
 
 
 **Topics**：component-library, ui-components, vue, vue-typescript, vue3-components
-
-
 
 ---
 
@@ -1212,8 +1121,6 @@ Jupyter 交互式笔记本
 
 **Topics**：closember, jupyter, jupyter-notebook, notebook
 
-
-
 ---
 
 ### 444. UFund-Me/Qbot
@@ -1239,8 +1146,6 @@ Jupyter 交互式笔记本
 
 
 **Topics**：backtest, bitcoin, blockchain, deep-learning, fintech, funds, machine-learning, pytrade, qlib, quant-trade, quant-trader, quantitative-finance, quantitative-trading, quantization, strategies, trade-bot, trademarks
-
-
 
 ---
 
@@ -1268,8 +1173,6 @@ AngularJS 的材料设计
 
 **Topics**：angularjs, angularjs-material, javascript, lts, material-design
 
-
-
 ---
 
 ### 446. wkentaro/labelme
@@ -1295,8 +1198,6 @@ Image annotation with Python. Supports polygon, rectangle, circle, line, point, 
 
 
 **Topics**：annotations, classification, computer-vision, deep-learning, image-annotation, instance-segmentation, python, semantic-segmentation, video-annotation
-
-
 
 ---
 
@@ -1324,9 +1225,6 @@ XAML 和 WPF 中的 Google Material Design，适用于 C# 和 VB.Net。
 
 **Topics**：c-sharp, design, dragablz, hacktoberfest, hacktoberfest2020, material, material-design, theme, wpf, xaml
 
-**中文Topics**：升c, 设计, 德拉加布尔兹, 黑客啤酒节, 黑客啤酒节2020, 材料, 材料设计, 主题, 工作组, 数据文件
-
-
 ---
 
 ### 448. mayooear/ai-pdf-chatbot-langchain
@@ -1352,8 +1250,6 @@ AI PDF chatbot agent built with LangChain & LangGraph
 
 
 **Topics**：agents, ai, chatbot, langchain, langgraph, nextjs, openai, pdf, typescript
-
-
 
 ---
 
@@ -1381,9 +1277,6 @@ AI PDF chatbot agent built with LangChain & LangGraph
 
 **Topics**：c, cpp, golang, java, linux, network, python, tcp
 
-**中文Topics**：c, 程序文件, 戈兰, java, linux, 网络, python, TCP协议
-
-
 ---
 
 ### 450. 0x192/universal-android-debloater
@@ -1409,8 +1302,6 @@ Cross-platform GUI written in Rust using ADB to debloat non-rooted android devic
 
 
 **Topics**：adb, android, debloat, privacy
-
-
 
 ---
 
@@ -1438,8 +1329,6 @@ Yoga 是一个针对 Web 标准的嵌入式布局引擎。
 
 **Topics**：-
 
-
-
 ---
 
 ### 452. anthropics/claude-quickstarts
@@ -1465,8 +1354,6 @@ A collection of projects designed to help developers quickly get started with bu
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1494,8 +1381,6 @@ Premium hand-crafted icons built by Ionic, for Ionic apps and web apps everywher
 
 **Topics**：icon-pack, icons, iconset, ionic, ionicons, stenciljs, webcomponents
 
-
-
 ---
 
 ### 454. USTC-Resource/USTC-Course
@@ -1519,9 +1404,6 @@ Premium hand-crafted icons built by Ionic, for Ionic apps and web apps everywher
 
 
 **Topics**：computer-science, course, share, ustc
-
-**中文Topics**：计算机科学, 课程, 分享, 多于
-
 
 ---
 
@@ -1549,8 +1431,6 @@ Find, Filter, Preview, Pick. All lua, all the time.
 
 **Topics**：lua, neovim, neovim-plugin, nvim, nvim-lua
 
-
-
 ---
 
 ### 456. OpenRA/OpenRA
@@ -1576,8 +1456,6 @@ Open Source real-time strategy game engine for early Westwood games such as Comm
 
 
 **Topics**：command-and-conquer, cross-platform, csharp, dotnet, dune-2000, engine, game, game-engine, hacktoberfest, openra, real-time-strategy, red-alert, rts, strategy-game-engine, tiberian-dawn
-
-
 
 ---
 
@@ -1605,8 +1483,6 @@ Must-read papers on graph neural networks (GNN)
 
 **Topics**：gnn, paper-list
 
-
-
 ---
 
 ### 458. ntdevlabs/tiny11builder
@@ -1632,8 +1508,6 @@ Scripts to build a trimmed-down Windows 11 image.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1661,8 +1535,6 @@ historical code from reddit.com
 
 **Topics**：javascript, python, reddit
 
-
-
 ---
 
 ### 460. agentscope-ai/QwenPaw
@@ -1688,8 +1560,6 @@ Your Personal AI Assistant; easy to install, deploy on your own machine or on th
 
 
 **Topics**：agent, agentscope, agentscope-runtime, llm-tools, llms, skills
-
-
 
 ---
 
@@ -1717,8 +1587,6 @@ Your Personal AI Assistant; easy to install, deploy on your own machine or on th
 
 **Topics**：cpp, hacktoberfest, iot, iot-device, iot-edge, microcontroller, microsoft-for-beginners, python, raspberry-pi, rpi
 
-
-
 ---
 
 ### 462. xi-editor/xi-editor
@@ -1744,8 +1612,6 @@ A modern editor with a backend written in Rust.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1773,8 +1639,6 @@ Free and Open Source Reverse Engineering Platform powered by rizin
 
 **Topics**：cutter, debugger, gui, reverse-engineering, security
 
-
-
 ---
 
 ### 464. state-spaces/mamba
@@ -1800,8 +1664,6 @@ Mamba SSM architecture
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1829,8 +1691,6 @@ Open-source Agent Operating System
 
 **Topics**：agent-framework, ai-agents, llm, mcp, open-source, openclaw, operating-system, rust
 
-
-
 ---
 
 ### 466. sanic-org/sanic
@@ -1856,8 +1716,6 @@ Open-source Agent Operating System
 
 
 **Topics**：api-server, asgi, asyncio, framework, python, sanic, web, web-framework, web-server
-
-
 
 ---
 
@@ -1885,8 +1743,6 @@ Translate the video from one language to another and embed dubbing & subtitles.
 
 **Topics**：speech-to-text, text-to-speech, video-transition
 
-
-
 ---
 
 ### 468. datawhalechina/leedl-tutorial
@@ -1910,9 +1766,6 @@ Translate the video from one language to another and embed dubbing & subtitles.
 
 
 **Topics**：bert, chatgpt, cnn, deep-learning, diffusion, gan, leedl-tutorial, machine-learning, network-compression, pruning, reinforcement-learning, rnn, self-attention, transfer-learning, transformer, tutorial
-
-**中文Topics**：bert, chatgpt, cnn, deep-learning, diffusion, gan, leedl-tutorial, machine-learning, network-compression, pruning, reinforcement-learning, rnn, self-attention, transfer-learning, transformer, tutorial
-
 
 ---
 
@@ -1940,8 +1793,6 @@ Face recognition using Tensorflow
 
 **Topics**：computer-vision, deep-learning, face-detection, face-recognition, facenet, mtcnn, tensorflow
 
-
-
 ---
 
 ### 470. deepseek-ai/Janus
@@ -1967,8 +1818,6 @@ Janus 系列：统一多模态理解和生成模型
 
 
 **Topics**：any-to-any, foundation-models, llm, multimodal, unified-model, vision-language-pretraining
-
-
 
 ---
 
@@ -1996,8 +1845,6 @@ Typer，构建出色的 CLI。易于编码。基于 Python 类型提示。
 
 **Topics**：cli, click, python, python3, shell, terminal, typehints, typer
 
-
-
 ---
 
 ### 472. amark/gun
@@ -2023,8 +1870,6 @@ An open source cybersecurity protocol for syncing decentralized graph data.
 
 
 **Topics**：artificial-intelligence, big-data, blockchain, crdt, crypto, cryptography, dapp, database, decentralized, dweb, encryption, end-to-end, graph, machine-learning, metaverse, offline-first, p2p, protocol, realtime, web3
-
-
 
 ---
 
@@ -2052,8 +1897,6 @@ Flexbox for Android
 
 **Topics**：android, android-library, flexbox
 
-
-
 ---
 
 ### 474. golang-migrate/migrate
@@ -2079,8 +1922,6 @@ Database migrations. CLI and Golang library.
 
 
 **Topics**：aws-s3, cassandra, database, databases, go, golang, google-cloud-spanner, google-cloud-storage, hacktoberfest, mariadb, migration, migrations, mongodb, mysql, neo4j, postgres, spanner, sql, sqlite
-
-
 
 ---
 
@@ -2108,8 +1949,6 @@ MBProgressHUD + 自定义
 
 **Topics**：-
 
-
-
 ---
 
 ### 476. tirth8205/code-review-graph
@@ -2135,8 +1974,6 @@ MCP 和 CLI 的本地优先代码智能图。构建代码库的持久地图，�
 
 
 **Topics**：ai-coding, claude, claude-code, code-review, graphrag, incremental, knowledge-graph, llm, mcp, python, static-analysis, tree-sitter
-
-
 
 ---
 
@@ -2164,8 +2001,6 @@ Fully autonomous AI Agents system capable of performing complex penetration test
 
 **Topics**：ai-agents, ai-security-tool, anthropic, autonomous-agents, golang, gpt, graphql, multi-agent-system, offensive-security, open-source, openai, penetration-testing, penetration-testing-tools, react, security-automation, security-testing, security-tools, self-hosted
 
-
-
 ---
 
 ### 478. MetaMask/metamask-extension
@@ -2191,8 +2026,6 @@ Fully autonomous AI Agents system capable of performing complex penetration test
 
 
 **Topics**：brave, chrome, dapp, dapp-developers, edge, ethereum, extension, firefox, opera
-
-
 
 ---
 
@@ -2220,8 +2053,6 @@ JupyterLab 计算环境。
 
 **Topics**：jupyter, jupyterlab
 
-
-
 ---
 
 ### 480. resend/react-email
@@ -2247,8 +2078,6 @@ JupyterLab 计算环境。
 
 
 **Topics**：email, hacktoberfest
-
-
 
 ---
 
@@ -2276,8 +2105,6 @@ Remove large amounts of unwanted applications quickly.
 
 **Topics**：application-manager, application-uninstaller, bloatware, bulk-actions, bulk-uninstall, cleaner, debloat, disk-space, inno-setup, msi, nsis, portableapps, software-management, unattended-uninstall, uninstall, uninstaller, windows, windows-10, windows-forms
 
-
-
 ---
 
 ### 482. nondanee/UnblockNeteaseMusic
@@ -2303,8 +2130,6 @@ Revive unavailable songs for Netease Cloud Music
 
 
 **Topics**：netease-cloud-music, proxy-server, unblocker
-
-
 
 ---
 
@@ -2332,8 +2157,6 @@ Application Kernel for Containers
 
 **Topics**：containers, docker, kernel, kubernetes, linux, oci, sandbox
 
-
-
 ---
 
 ### 484. rocksdanister/lively
@@ -2359,8 +2182,6 @@ Free and open-source software that allows users to set animated desktop wallpape
 
 
 **Topics**：csharp, desktop, desktop-wallpaper, dynamic-desktop, dynamic-wallpaper, fluent-design, live-wallpaper, screensavers, wallpaper, wallpaper-app, wallpaper-changer, wallpaper-engine, wallpaperengine, wallpapers, widgets, windows-10, windows-11, windows-app, winui, winui3
-
-
 
 ---
 
@@ -2388,8 +2209,6 @@ Private AI platform for agents, assistants and enterprise search. Built-in Agent
 
 **Topics**：agent-builder, agents, ai, chatgpt, docsgpt, hacktoberfest, hacktoberfest2025, information-retrieval, language-model, llm, machine-learning, natural-language-processing, python, pytorch, rag, react, search, semantic-search, transformers
 
-
-
 ---
 
 ### 486. oblador/react-native-vector-icons
@@ -2415,8 +2234,6 @@ React Native 的可定制图标，支持图像源和完整样式。
 
 
 **Topics**：icon, icon-pack, react-native, ui
-
-
 
 ---
 
@@ -2444,8 +2261,6 @@ Swift Featured Projects in brain Mapping
 
 **Topics**：swift, swift-programming-language
 
-
-
 ---
 
 ### 488. twitter/typeahead.js
@@ -2471,8 +2286,6 @@ typeahead.js 是一个快速且功能齐全的自动完成库
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2500,8 +2313,6 @@ TensorFlow.js 的预训练模型
 
 **Topics**：-
 
-
-
 ---
 
 ### 490. pyscript/pyscript
@@ -2527,8 +2338,6 @@ An open source platform for Python in the browser. https://pyscript.net Docs: ht
 
 
 **Topics**：html, javascript, python, wasm
-
-
 
 ---
 
@@ -2556,8 +2365,6 @@ Run Windows Subsystem For Android on your Windows 10 and Windows 11 PC using pre
 
 **Topics**：android, android-emulator, google-apps, kernelsu, magisk, magiskonwsa, magiskonwsalocal, subsystem, windows, windows-10, windows-11, windows-subsystem-android, windows-subsystem-for-android, windows10, windowssubsystemforandroid, wsa, wsa-root, wsa-with-gapps-and-magisk, wsapatch
 
-
-
 ---
 
 ### 492. dailydotdev/daily
@@ -2583,8 +2390,6 @@ daily.dev 是一个供开发者共同学习、协作和成长的专业网络 �
 
 
 **Topics**：ai, chrome-extension, community, developer-portal, developer-tools, edge-extension, firefox-addon, professional-networking, pwa, search-engine, social-network, webapp
-
-
 
 ---
 
@@ -2612,8 +2417,6 @@ Weighs the soul of incoming HTTP requests to stop AI crawlers
 
 **Topics**：defense, security
 
-
-
 ---
 
 ### 494. flipperdevices/flipperzero-firmware
@@ -2639,8 +2442,6 @@ Flipper Zero固件源代码
 
 
 **Topics**：armv7m, ble, firmware, flipper, flipperzero, infrared, nfc, onewire, rfid, stm32, subghz
-
-
 
 ---
 
@@ -2668,8 +2469,6 @@ Daemon for easy but powerful stats aggregation
 
 **Topics**：graphite, javascript, metrics, nodejs, statsd
 
-
-
 ---
 
 ### 496. kubesphere/kubesphere
@@ -2695,8 +2494,6 @@ The container platform tailored for Kubernetes multi-cloud, datacenter, and edge
 
 
 **Topics**：agent-skills, ai, cloud-native, cncf, devops, ebpf, hacktoberfest, kubernetes, kubesphere, llm, multi-cluster, multi-tenancy, observability, servicemesh, skills, skills-sh, skillsmp
-
-
 
 ---
 
@@ -2724,8 +2521,6 @@ JavaScript 的跨浏览器 QRCode 生成器
 
 **Topics**：-
 
-
-
 ---
 
 ### 498. keploy/keploy
@@ -2751,8 +2546,6 @@ Open-source platform for creating safe, isolated production sandboxes for API, i
 
 
 **Topics**：agentic-ai, ai-testing-tool, api-testing, code-quality, mock, mock-data-generator, mock-framework, test-automation, test-automation-framework, test-generation, testing, testing-library, testing-tool, testing-tools
-
-
 
 ---
 
@@ -2780,8 +2573,6 @@ Tool for visualizing GitHub profiles
 
 **Topics**：github-api, javalin, kotlin, webapp
 
-
-
 ---
 
 ### 500. RunaCapital/awesome-oss-alternatives
@@ -2807,8 +2598,6 @@ Awesome list of open-source startup alternatives to well-known SaaS products �
 
 
 **Topics**：alternatives, awesome, awesome-list, list, open-source, python, resources, saas, startups, unicorns
-
-
 
 ---
 

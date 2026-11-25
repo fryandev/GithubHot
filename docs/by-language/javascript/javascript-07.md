@@ -1,7 +1,7 @@
 # 💻 JavaScript 热门项目 - 第 7 页
 
 > 使用 JavaScript 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1823** 个项目
 （第 7/19 页）
@@ -33,8 +33,6 @@ modest natural-language processing
 
 **Topics**：named-entity-recognition, nlp, part-of-speech
 
-
-
 ---
 
 ### 602. atomiks/tippyjs
@@ -61,8 +59,6 @@ Tooltip, popover, dropdown, and menu library
 
 **Topics**：combobox, dropdown, menu, popover, popup, tooltip
 
-
-
 ---
 
 ### 603. Semporia/TikTok-Unlock
@@ -87,9 +83,6 @@ TikTok 無需拔卡解鎖最新支援  iPhone &iPad 、TikTok&TikTok TestFlight�
 
 **Topics**：tiktok, tiktok-unlock, unlock
 
-**中文Topics**：抖音, 勾选解锁, 开锁
-
-
 ---
 
 ### 604. 1c7/Crash-Course-Computer-Science-Chinese
@@ -113,9 +106,6 @@ TikTok 無需拔卡解鎖最新支援  iPhone &iPad 、TikTok&TikTok TestFlight�
 
 
 **Topics**：computer-science, crash-course, cs
-
-**中文Topics**：计算机科学, 速成班, cs
-
 
 ---
 
@@ -143,8 +133,6 @@ ESLint 的 React 特定 linting 规则
 
 **Topics**：development, ecmascript, eslint, javascript, lint, react
 
-
-
 ---
 
 ### 606. kefranabg/readme-md-generator
@@ -170,8 +158,6 @@ ESLint 的 React 特定 linting 规则
 
 
 **Topics**：cli, generator, readme, readme-badges, readme-generator, readme-md, readme-template
-
-
 
 ---
 
@@ -199,8 +185,6 @@ Nodejs 的基于生成器的终极流量控制优点（支持 thunk、promise �
 
 **Topics**：-
 
-
-
 ---
 
 ### 608. HashLips/hashlips_art_engine
@@ -226,8 +210,6 @@ HashLips Art Engine 是一种用于根据提供的图层创建多个不同的艺
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -255,8 +237,6 @@ JavaScript 和 TypeScript 的协议缓冲区。
 
 **Topics**：javascript, protobuf, protocol-buffers, serialization, typescript
 
-
-
 ---
 
 ### 610. Matt-Esch/virtual-dom
@@ -282,8 +262,6 @@ A Virtual DOM and diffing algorithm
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -311,8 +289,6 @@ yargs 是乐观主义者的现代海盗主题继承者。
 
 **Topics**：-
 
-
-
 ---
 
 ### 612. be5invis/Sarasa-Gothic
@@ -338,9 +314,6 @@ Sarasa Gothic / 更纱黑体 / 更紗黑體 / 更紗ゴシック / 사라사 고
 
 
 **Topics**：font, typeface
-
-**中文Topics**：字体, 字体
-
 
 ---
 
@@ -368,8 +341,6 @@ Expressive, robust, feature-rich CSS language built for nodejs
 
 **Topics**：css, preprocessor, styl, stylus
 
-
-
 ---
 
 ### 614. thedevs-network/kutt
@@ -395,8 +366,6 @@ Free Modern URL Shortener.
 
 
 **Topics**：link-shortener, shorten-urls, shortener, url-shortener, urlshortener
-
-
 
 ---
 
@@ -424,8 +393,6 @@ A mighty CSS linter that helps you avoid errors and enforce conventions.
 
 **Topics**：css, enforce-conventions, lint, linter, postcss
 
-
-
 ---
 
 ### 616. VerbalExpressions/JSVerbalExpressions
@@ -451,8 +418,6 @@ JavaScript 正则表达式变得简单
 
 
 **Topics**：javascript-regular-expressions, verbalexpressions
-
-
 
 ---
 
@@ -480,8 +445,6 @@ Why-Did-you-render 由 Welldone Software 猴子补丁 React 以通知您可能�
 
 **Topics**：component, hooks-tracking, performance, pure, purecomponent, react, react-native, render, tool, update
 
-
-
 ---
 
 ### 618. jaredreich/pell
@@ -507,8 +470,6 @@ Why-Did-you-render 由 Welldone Software 猴子补丁 React 以通知您可能�
 
 
 **Topics**：contenteditable, editor, javascript, rich-text-editor, text-editing, text-editor, wysiwyg, wysiwyg-editor
-
-
 
 ---
 
@@ -536,8 +497,6 @@ Why-Did-you-render 由 Welldone Software 猴子补丁 React 以通知您可能�
 
 **Topics**：electron, gui, mac, redis, redis-cluster, redis-desktop-manager, redis-gui, redis-sentinel
 
-
-
 ---
 
 ### 620. acornjs/acorn
@@ -563,8 +522,6 @@ A small, fast, JavaScript-based JavaScript parser
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -592,8 +549,6 @@ jQuery 移动框架
 
 **Topics**：-
 
-
-
 ---
 
 ### 622. debug-js/debug
@@ -619,8 +574,6 @@ A tiny JavaScript debugging utility modelled after Node.js core's debugging tech
 
 
 **Topics**：browser, debug, debugging, javascript, logging, node, node-js
-
-
 
 ---
 
@@ -648,8 +601,6 @@ WebKit 项目的主页，Safari、Mail、App Store 以及 macOS、iOS 和 Linux 
 
 **Topics**：browser, gtk, ios, javascript, macos, web, webkit
 
-
-
 ---
 
 ### 624. chjj/blessed
@@ -675,8 +626,6 @@ Node.js 的高级终端接口库。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -704,8 +653,6 @@ Node.js 的高级终端接口库。
 
 **Topics**：database, hacktoberfest, persistence, react, react-native, reactive, rxjs
 
-
-
 ---
 
 ### 626. swagger-api/swagger-editor
@@ -731,8 +678,6 @@ Swagger Editor
 
 
 **Topics**：hacktoberfest, open-source, openapi-specification, openapi3, openapi31, rest, rest-api, swagger, swagger-editor, swagger-oss, swagger-ui
-
-
 
 ---
 
@@ -760,8 +705,6 @@ Knockout 可以更轻松地使用 JavaScript 创建丰富的响应式 UI
 
 **Topics**：data-binding, javascript, knockout, mvvm
 
-
-
 ---
 
 ### 628. ruanyf/webpack-demos
@@ -787,8 +730,6 @@ Webpack 的简单演示集合
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -816,8 +757,6 @@ Free Open Source ERP CRM Software Accounting Invoicing | Node.Js React
 
 **Topics**：accounting, accounting-software, crm, crm-platform, crm-system, e-commerce, ecommerce, erp, erp-application, erp-software, invoice, invoice-software, invoicing, invoicing-application, invoicing-software, mern-project, mern-stack, mongoose, open-source-crm, open-source-erp
 
-
-
 ---
 
 ### 630. OffcierCia/DeFi-Developer-Road-Map
@@ -843,8 +782,6 @@ DeFi 开发者路线图是一本精心策划的开发者手册，其中包括用
 
 
 **Topics**：awesome, awesome-list, blockchain, curated-list, defi, ethereum, knowledge-base, roadmap, smart-contracts, solidity
-
-
 
 ---
 
@@ -872,8 +809,6 @@ This project is based on the scripting capabilities of several excellent iOS pro
 
 **Topics**：jsbox, loon, nobyda, quantumultx, shadowrocket, surge
 
-
-
 ---
 
 ### 632. Shopify/dashing
@@ -899,8 +834,6 @@ The exceptionally handsome dashboard framework in Ruby and Coffeescript.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -928,8 +861,6 @@ Simple, powerful online communities.
 
 **Topics**：expo, flowtype, graphql, nodejs, react, reactjs, rethinkdb, styled-components
 
-
-
 ---
 
 ### 634. mathjax/MathJax
@@ -955,8 +886,6 @@ Beautiful and accessible math in all browsers
 
 
 **Topics**：accessibility, asciimath-notation, css, html, javascript, latex, mathematics, mathjax, mathml, svg, typography
-
-
 
 ---
 
@@ -984,8 +913,6 @@ Simplifies creation of HTML files to serve your webpack bundles
 
 **Topics**：html-webpack-plugin, webpack
 
-
-
 ---
 
 ### 636. wangrongding/wechat-bot
@@ -1009,9 +936,6 @@ Simplifies creation of HTML files to serve your webpack bundles
 
 
 **Topics**：chatgpt, openai, wechat, wechatbot, wechaty
-
-**中文Topics**：聊天室, openai, 微信, 微信机器人, 微信
-
 
 ---
 
@@ -1039,8 +963,6 @@ History.js 优雅地支持所有浏览器中的 HTML5 History/State API（pushSt
 
 **Topics**：hashchange, html5-history, html5-history-api, javascript, polyfill
 
-
-
 ---
 
 ### 638. javve/list.js
@@ -1066,8 +988,6 @@ The perfect library for adding search, sort, filters and flexibility to tables, 
 
 
 **Topics**：easy-to-use, filters, flexibility, fuzzy-search, javascript, pagination, search, sort
-
-
 
 ---
 
@@ -1095,8 +1015,6 @@ H5 页面制作器、H5 编辑器、LowCode。让H5像搭积木一样简单。 |
 
 **Topics**：antd, drag-and-drop, h5, h5-builder, h5-dooring, h5-editor, javascript, low-code, low-code-framework, low-code-platform, lowcode, miniprogram, page-builder, page-factory, react, react-dnd, react-router, site-generator, typescript, visual-design
 
-
-
 ---
 
 ### 640. RelaxedJS/ReLaXed
@@ -1122,8 +1040,6 @@ Create PDF documents using web technologies
 
 
 **Topics**：chromium, converter, html, pdf-document, pug, scss
-
-
 
 ---
 
@@ -1151,8 +1067,6 @@ Your personal intelligence agent. Watches the world from multiple data sources a
 
 **Topics**：ai, intelligence, osint
 
-
-
 ---
 
 ### 642. foliojs/pdfkit
@@ -1178,8 +1092,6 @@ A JavaScript PDF generation library for Node and the browser
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1207,8 +1119,6 @@ Node canvas 是 Cairo 支持的 NodeJS Canvas 实现。
 
 **Topics**：-
 
-
-
 ---
 
 ### 644. jxnblk/mdx-deck
@@ -1234,8 +1144,6 @@ Node canvas 是 Cairo 支持的 NodeJS Canvas 实现。
 
 
 **Topics**：deck, gatsby, gatsby-theme, gatsbyjs, keynote, markdown, mdx, mdx-deck, presentation, presentation-deck, react, reactjs, slides, theme-ui, zero-config
-
-
 
 ---
 
@@ -1263,8 +1171,6 @@ The aim for this project is to create the worlds best and hottest interface to i
 
 **Topics**：-
 
-
-
 ---
 
 ### 646. reactstrap/reactstrap
@@ -1290,8 +1196,6 @@ Simple React Bootstrap 5 components
 
 
 **Topics**：bootstrap, components, hacktoberfest, javascript, react, reactstrap, ui
-
-
 
 ---
 
@@ -1319,8 +1223,6 @@ A standalone version of the readability lib
 
 **Topics**：-
 
-
-
 ---
 
 ### 648. mobz/elasticsearch-head
@@ -1346,8 +1248,6 @@ A web front end for an elastic search cluster
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1375,8 +1275,6 @@ A JavaScript engine optimized for running React Native.
 
 **Topics**：-
 
-
-
 ---
 
 ### 650. clauderic/react-sortable-hoc
@@ -1402,8 +1300,6 @@ A set of higher-order components to turn any list into an animated, accessible a
 
 
 **Topics**：drag-and-drop, dragging, front-end, grid, higher-order-component, javascript, react, sortable, sorting
-
-
 
 ---
 
@@ -1431,8 +1327,6 @@ A set of higher-order components to turn any list into an animated, accessible a
 
 **Topics**：api, capsule, docker, koa, launchpad, nasa, nodejs, rest-api, restful-api, rocket, space, space-program, spacex, spacex-api, starlink
 
-
-
 ---
 
 ### 652. tariqbuilds/linux-dash
@@ -1458,8 +1352,6 @@ A beautiful web dashboard for Linux
 
 
 **Topics**：dashboard, linux, linux-dash, monitoring, server, ui, web
-
-
 
 ---
 
@@ -1487,8 +1379,6 @@ A beautiful web dashboard for Linux
 
 **Topics**：isomorphic, javascript, parallel, preact, react, typescript, universal, webpack
 
-
-
 ---
 
 ### 654. pixeltris/TwitchAdSolutions
@@ -1512,8 +1402,6 @@ A beautiful web dashboard for Linux
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1541,8 +1429,6 @@ Create, read and edit .zip files with Javascript
 
 **Topics**：javascript, zip
 
-
-
 ---
 
 ### 656. peachananr/onepage-scroll
@@ -1568,8 +1454,6 @@ Create an Apple-like one page scroller website (iPhone 5S website) with One Page
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1597,8 +1481,6 @@ Program for determining types of files for Windows, Linux and MacOS.
 
 **Topics**：binary-analysis, debugger, detect, detector, disassembler, elf, entropy, hacktoberfest, hacktoberfest2023, mach-o, macho, malware-analysis, malware-research, packer, pentest, program-analysis, reverse-engineering, scanner, static-analysis, unpacker
 
-
-
 ---
 
 ### 658. pagekit/vue-resource
@@ -1624,8 +1506,6 @@ Vue.js 的 HTTP 客户端
 
 
 **Topics**：http-client, javascript, vue, vue-resource
-
-
 
 ---
 
@@ -1653,8 +1533,6 @@ Simple HTML5 drag-drop zone with React.js.
 
 **Topics**：drag-and-drop, file, file-upload, react
 
-
-
 ---
 
 ### 660. imakewebthings/waypoints
@@ -1680,8 +1558,6 @@ Waypoints 是一个库，可以让您在滚动到某个元素时轻松执行函�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1709,8 +1585,6 @@ general natural language facilities for node
 
 **Topics**：-
 
-
-
 ---
 
 ### 662. restify/node-restify
@@ -1736,8 +1610,6 @@ Node.js REST 开发的未来
 
 
 **Topics**：rest-api, restify, server
-
-
 
 ---
 
@@ -1765,8 +1637,6 @@ Integrating ChatGPT into your browser deeply, everything you need is here
 
 **Topics**：browser-extension, chatgpt, chrome-extension, edge-extension, firefox-addon, firefox-extension, safari-extension
 
-
-
 ---
 
 ### 664. sdelements/lets-chat
@@ -1792,8 +1662,6 @@ Self-hosted chat app for small teams
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1821,8 +1689,6 @@ Give your pages some headroom. Hide your header until you need it
 
 **Topics**：-
 
-
-
 ---
 
 ### 666. ShareDropio/sharedrop
@@ -1848,8 +1714,6 @@ Easy P2P file transfer powered by WebRTC - inspired by Apple AirDrop
 
 
 **Topics**：ember, ember-cli, file-sharing, javascript, peer-to-peer, webrtc
-
-
 
 ---
 
@@ -1877,8 +1741,6 @@ RESTful Web API 文档生成器。
 
 **Topics**：-
 
-
-
 ---
 
 ### 668. haltu/muuri
@@ -1904,8 +1766,6 @@ Infinite responsive, sortable, filterable and draggable layouts
 
 
 **Topics**：bin-packing, dnd, drag-and-drop, draggable, filter, grid, layout, muuri, sort
-
-
 
 ---
 
@@ -1933,8 +1793,6 @@ Infinite responsive, sortable, filterable and draggable layouts
 
 **Topics**：performance, prefetch, prefetcher, speed, web-performance
 
-
-
 ---
 
 ### 670. layui/layer
@@ -1958,9 +1816,6 @@ Infinite responsive, sortable, filterable and draggable layouts
 
 
 **Topics**：alert, confirm, dialog, layer, layui, tips
-
-**中文Topics**：警报, 确认, 对话, 层, layui, 尖端
-
 
 ---
 
@@ -1988,8 +1843,6 @@ Dedicated to JavaScript and its awesome community since 2015
 
 **Topics**：community, custom-domains, dns, domain, free, github-pages, javascript, subdomain
 
-
-
 ---
 
 ### 672. bigcalendar/react-big-calendar
@@ -2015,8 +1868,6 @@ gcal/outlook 之类的日历组件
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2044,8 +1895,6 @@ UAParser.js - 用于用户代理检测的基本 Web 开发工具。检测浏览�
 
 **Topics**：analytics, bot-detection, browser-detection, client-hints, device-detection, mobile-detection, user-agent, user-agent-parser
 
-
-
 ---
 
 ### 674. ptmt/react-native-macos
@@ -2071,8 +1920,6 @@ UAParser.js - 用于用户代理检测的基本 Web 开发工具。检测浏览�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2100,8 +1947,6 @@ Use React, Redux, Immutable to code Tetris. 🎮
 
 **Topics**：immutable, react, redux, tetris
 
-
-
 ---
 
 ### 676. angular/protractor
@@ -2127,9 +1972,6 @@ Angular 应用程序的 E2E 测试框架
 
 
 **Topics**：angular, end-to-end, javascript, node, protractor, selenium, test, webdriver
-
-**中文Topics**：angular, 端到端, javascript, node, 量角器, 硒, 测试, 网络驱动程序
-
 
 ---
 
@@ -2157,8 +1999,6 @@ Angular 应用程序的 E2E 测试框架
 
 **Topics**：developer-folio, developer-portfolio, hacktoberfest, portfolio, portfolio-site, portfolio-template, portfolio-website, portfolios, react, reactjs, reactjs-template, template
 
-
-
 ---
 
 ### 678. aksonov/react-native-router-flux
@@ -2184,8 +2024,6 @@ The first declarative React Native router
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2213,8 +2051,6 @@ RegExr 是一个基于 HTML/JS 的工具，用于创建、测试和学习正则�
 
 **Topics**：-
 
-
-
 ---
 
 ### 680. Kristories/awesome-guidelines
@@ -2240,8 +2076,6 @@ Programming style, best practices, and coding conventions.
 
 
 **Topics**：awesome, awesome-guidelines, awesome-list, code-quality, coding-conventions, guidelines, hacktoberfest, style-conventions, style-guide
-
-
 
 ---
 
@@ -2269,8 +2103,6 @@ Vamos 转换器或巴西 em uma API？
 
 **Topics**：-
 
-
-
 ---
 
 ### 682. seajs/seajs
@@ -2296,8 +2128,6 @@ Web 模块加载器
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2325,8 +2155,6 @@ Vanilla JavaScript plugin for lazyloading images
 
 **Topics**：-
 
-
-
 ---
 
 ### 684. sparksuite/simplemde-markdown-editor
@@ -2352,8 +2180,6 @@ A simple, beautiful, and embeddable JavaScript Markdown editor. Delightful editi
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2381,8 +2207,6 @@ CodiMD - 所有平台上的实时协作降价笔记。
 
 **Topics**：codimd, collaboration, hackmd, markdown, notes, realtime
 
-
-
 ---
 
 ### 686. ryanburgess/engineer-manager
@@ -2408,8 +2232,6 @@ A list of engineering manager resource links.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2437,8 +2259,6 @@ The standalone app based on official debugger of React Native, and includes Reac
 
 **Topics**：debugger, electron, react-devtools, react-native, redux-devtools-extension
 
-
-
 ---
 
 ### 688. litten/hexo-theme-yilia
@@ -2464,8 +2284,6 @@ The standalone app based on official debugger of React Native, and includes Reac
 
 
 **Topics**：hexo, hexo-theme, hexo-theme-yilia
-
-
 
 ---
 
@@ -2493,8 +2311,6 @@ An easy 1-click way to create beautiful artwork on your PC using AI, with no tec
 
 **Topics**：art, diffusion, generative-art, gui, stable
 
-
-
 ---
 
 ### 690. bpmn-io/bpmn-js
@@ -2520,8 +2336,6 @@ BPMN 2.0 渲染工具包和 Web 建模器。
 
 
 **Topics**：bpmn, bpmn-js, browser, hacktoberfest, javascript, modeler, toolkit
-
-
 
 ---
 
@@ -2549,8 +2363,6 @@ LuCI - OpenWrt 配置界面
 
 **Topics**：-
 
-
-
 ---
 
 ### 692. FredrikNoren/ungit
@@ -2577,8 +2389,6 @@ The easiest way to use git. On any platform. Anywhere.
 
 **Topics**：git, javascript, nodejs, ui, ungit
 
-
-
 ---
 
 ### 693. tumobi/nideshop-mini-program
@@ -2602,9 +2412,6 @@ NideShop：基于Node.js+MySQL开发的开源微信小程序商城（微信小�
 
 
 **Topics**：b2c, cart, min-program, nideshop, nodejs, shop, shopping, thinkjs, weapp, wechat-app
-
-**中文Topics**：企业对消费者, 大车, 最小程序, 尼德商店, nodejs, 店铺, 购物, 思维, 应用程序, 微信应用程序
-
 
 ---
 
@@ -2632,8 +2439,6 @@ NideShop：基于Node.js+MySQL开发的开源微信小程序商城（微信小�
 
 **Topics**：bittorrent, electron, hacktoberfest, javascript, linux, macos, nodejs, p2p, streaming, webrtc, webtorrent, windows
 
-
-
 ---
 
 ### 695. rawgraphs/rawgraphs-app
@@ -2659,8 +2464,6 @@ A web interface to create custom vector-based visualizations on top of RAWGraphs
 
 
 **Topics**：d3js, data, data-visualization, ddj, design, rawgraphs, svg, vector-graphics, visualization
-
-
 
 ---
 
@@ -2688,8 +2491,6 @@ React 的国际化做得很好。使用 i18next i18n 生态系统。
 
 **Topics**：i18n, i18next, internationalization, react, react-native, ssr, translation
 
-
-
 ---
 
 ### 697. eduardolundgren/tracking.js
@@ -2715,8 +2516,6 @@ A modern approach for Computer Vision on the web
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2744,8 +2543,6 @@ PairDrop：跨平台传输文件。无需设置，无需注册。
 
 **Topics**：file-sharing, indexeddb, nodejs, pwa, webrtc, websockets
 
-
-
 ---
 
 ### 699. reactide/reactide
@@ -2772,8 +2569,6 @@ Reactide 是第一个用于 React Web 应用程序开发的专用 IDE。
 
 **Topics**：desktop-app, devtools, electron, javascript, node, nodejs, react, reactide, redux
 
-
-
 ---
 
 ### 700. hiteshchoudhary/apihub
@@ -2799,8 +2594,6 @@ Your own API Hub to learn and master API interaction. Ideal for frontend, mobile
 
 
 **Topics**：api, backend, backend-api, frontend, mobile-development
-
-
 
 ---
 

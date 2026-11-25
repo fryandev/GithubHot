@@ -1,7 +1,7 @@
 # 工具 - 第 8 页
 
 > 工具 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2143** 个项目
 （第 8/22 页）
@@ -33,8 +33,6 @@ Open source Old School RuneScape client
 
 **Topics**：oldschool-runescape, osrs, runescape
 
-
-
 ---
 
 ### 702. tadata-org/fastapi_mcp
@@ -60,8 +58,6 @@ Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth!
 
 
 **Topics**：ai, authentication, authorization, claude, cursor, fastapi, llm, mcp, mcp-server, mcp-servers, modelcontextprotocol, openapi, windsurf
-
-
 
 ---
 
@@ -89,8 +85,6 @@ A tool for generating code based on a GraphQL schema and GraphQL operations (que
 
 **Topics**：android, angular, code-generator, codegen, csharp, graphql, graphql-schema, java, react, resolvers, schema, the-guild, typescript
 
-
-
 ---
 
 ### 704. nodejs/node-gyp
@@ -116,8 +110,6 @@ Node.js 原生插件构建工具
 
 
 **Topics**：gyp, node, node-addon, node-gyp, nodejs
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Open source annotation tool for machine learning practitioners.
 
 **Topics**：annotation-tool, data-labeling, dataset, datasets, machine-learning, natural-language-processing, nuxt, nuxtjs, python, text-annotation, vue, vuejs
 
-
-
 ---
 
 ### 706. alibaba/vlayout
@@ -172,8 +162,6 @@ vlayout项目是RecyclerView的一个强大的LayoutManager扩展，它为Recycl
 
 
 **Topics**：android, layout, layout-manager, layoutmanager, recyclerview-multi-type, tangram
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Streamlink 是一个 CLI 实用程序，它将来自各种服务的视频流传�
 
 **Topics**：cli, livestream, python, streaming, streaming-services, streamlink, twitch, vlc
 
-
-
 ---
 
 ### 708. deployphp/deployer
@@ -228,8 +214,6 @@ PHP 部署工具，支持开箱即用的流行框架
 
 
 **Topics**：deploy, deployment, php, provision, tool
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Motion design editor for the web
 
 **Topics**：animation, devtools, generative-art, motion-design, r3f, threejs
 
-
-
 ---
 
 ### 710. icloud-photos-downloader/icloud_photos_downloader
@@ -284,8 +266,6 @@ A command-line tool to download photos from iCloud
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -313,8 +293,6 @@ Redis 的 PHP 扩展
 
 **Topics**：cluster, keydb, php, redis, redis-cluster, valkey
 
-
-
 ---
 
 ### 712. espnet/espnet
@@ -340,8 +318,6 @@ End-to-End Speech Processing Toolkit
 
 
 **Topics**：chainer, deep-learning, end-to-end, kaldi, machine-translation, pytorch, singing-voice-synthesis, speaker-diarization, speech-enhancement, speech-recognition, speech-separation, speech-synthesis, speech-translation, spoken-language-understanding, text-to-speech, voice-conversion
-
-
 
 ---
 
@@ -369,9 +345,6 @@ A collection of services with great free tiers for developers on a budget. Spons
 
 **Topics**：free, list, paas, saas
 
-**中文Topics**：自由的, 列表, paas, saas
-
-
 ---
 
 ### 714. ksky521/nodeppt
@@ -397,8 +370,6 @@ This is probably the best web presentation tool so far!
 
 
 **Topics**：animation, css3, html-presentation, html5, javascript, javascript-library, keynote, markdown, markdown-it, posthtml, ppt, presentation, slides, slideshow, webpack, webslide
-
-
 
 ---
 
@@ -426,8 +397,6 @@ chat log tool, easily use your own chat data. 聊天记录工具，轻松使用�
 
 **Topics**：chat, chatlog, database, key, redteam, wechat
 
-
-
 ---
 
 ### 716. benoitc/gunicorn
@@ -453,8 +422,6 @@ Gunicorn 'Green Unicorn' 是一个用于 UNIX、快速客户端和睡眠应用�
 
 
 **Topics**：http, http-server, python, wsgi, wsgi-server
-
-
 
 ---
 
@@ -482,8 +449,6 @@ Gunicorn 'Green Unicorn' 是一个用于 UNIX、快速客户端和睡眠应用�
 
 **Topics**：-
 
-
-
 ---
 
 ### 718. superset-sh/superset
@@ -509,8 +474,6 @@ AI 代理时代的代码编辑器 - 在您的机器上运行 Claude Code、Codex
 
 
 **Topics**：agentic-ai, ai-agents, claude-code, cli, codex, coding-agents, cursor-agent, desktop-app, developer-tools, electron, git-worktree, llm, mcp, opencode, orchestration, parallel-agents, terminal, tui, vibe-coding, worktrees
-
-
 
 ---
 
@@ -538,8 +501,6 @@ Tooltip, popover, dropdown, and menu library
 
 **Topics**：combobox, dropdown, menu, popover, popup, tooltip
 
-
-
 ---
 
 ### 720. baldurk/renderdoc
@@ -565,8 +526,6 @@ RenderDoc 是一个独立的图形调试工具。
 
 
 **Topics**：d3d11, d3d12, debugger, direct3d, directx, graphics, graphics-programming, opengl, renderdoc, vulkan, vulkan-api
-
-
 
 ---
 
@@ -594,8 +553,6 @@ OpenAI ChatGPT, GPT-5, GPT-Image-1, Whisper API clients for Go
 
 **Topics**：chatgpt, chatgpt-api, dall-e, go, golang, gpt-4, gpt-5, gpt-5-api, openai, openai-whisper, streaming-api
 
-
-
 ---
 
 ### 722. jsx-eslint/eslint-plugin-react
@@ -621,8 +578,6 @@ ESLint 的 React 特定 linting 规则
 
 
 **Topics**：development, ecmascript, eslint, javascript, lint, react
-
-
 
 ---
 
@@ -650,8 +605,6 @@ GitHub Copilot CLI 将 Copilot 编码代理的强大功能直接带到您的终�
 
 **Topics**：-
 
-
-
 ---
 
 ### 724. kefranabg/readme-md-generator
@@ -677,8 +630,6 @@ GitHub Copilot CLI 将 Copilot 编码代理的强大功能直接带到您的终�
 
 
 **Topics**：cli, generator, readme, readme-badges, readme-generator, readme-md, readme-template
-
-
 
 ---
 
@@ -706,8 +657,6 @@ Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Gro
 
 **Topics**：-
 
-
-
 ---
 
 ### 726. reduxjs/redux-toolkit
@@ -733,8 +682,6 @@ The official, opinionated, batteries-included toolset for efficient Redux develo
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -762,8 +709,6 @@ HashLips Art Engine 是一种用于根据提供的图层创建多个不同的艺
 
 **Topics**：-
 
-
-
 ---
 
 ### 728. restsharp/RestSharp
@@ -789,8 +734,6 @@ Simple REST and HTTP API Client for .NET
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -818,8 +761,6 @@ Translation plugin for IntelliJ-based IDEs/Android Studio.
 
 **Topics**：android-studio, deveco-studio, intellij, intellij-plugin, jetbrains-ides, plugin, translate, translate-plugin, translation
 
-
-
 ---
 
 ### 730. hadolint/hadolint
@@ -845,8 +786,6 @@ Dockerfile linter，验证内联 bash，用 Haskell 编写
 
 
 **Topics**：docker, dockerfile, dockerfile-linter, haskell, linter, shellcheck, static-analysis
-
-
 
 ---
 
@@ -874,8 +813,6 @@ A Terminal Client for MySQL with AutoCompletion and Syntax Highlighting.
 
 **Topics**：auto-completion, database, mycli, mysql, python, syntax-highlighting
 
-
-
 ---
 
 ### 732. stylelint/stylelint
@@ -901,8 +838,6 @@ A mighty CSS linter that helps you avoid errors and enforce conventions.
 
 
 **Topics**：css, enforce-conventions, lint, linter, postcss
-
-
 
 ---
 
@@ -930,8 +865,6 @@ A mighty CSS linter that helps you avoid errors and enforce conventions.
 
 **Topics**：contenteditable, editor, javascript, rich-text-editor, text-editing, text-editor, wysiwyg, wysiwyg-editor
 
-
-
 ---
 
 ### 734. justcallmekoko/ESP32Marauder
@@ -957,8 +890,6 @@ A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32
 
 
 **Topics**：arduino, beacon, bluetooth, command-line, deauth, deauthentication, deauthentication-attack, defensive, esp32, esp32-s2, esp8266, espressif, firmware, flipper-zero, flipperzero, iot, offensive, scanner, spammer, wifi
-
-
 
 ---
 
@@ -986,8 +917,6 @@ A tiny JavaScript debugging utility modelled after Node.js core's debugging tech
 
 **Topics**：browser, debug, debugging, javascript, logging, node, node-js
 
-
-
 ---
 
 ### 736. Doriandarko/claude-engineer
@@ -1013,8 +942,6 @@ Claude Engineer 是一个交互式命令行界面 (CLI)，它利用 Anthropic �
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1042,8 +969,6 @@ Garnet 是 Microsoft Research 的远程缓存存储，提供强大的性能（�
 
 **Topics**：cache, cache-storage, cluster, concurrent, hash-table, key-value, larger-than-memory, low-latency, persistent, remote, scalable, store
 
-
-
 ---
 
 ### 738. go-resty/resty
@@ -1069,8 +994,6 @@ Simple HTTP, REST, and SSE client library for Go
 
 
 **Topics**：backoff, circuit-breaker, curl-command, digest-authentication, go, go-library, go-resty, golang, golang-library, hacktoberfest, http-client, http-trace, load-balancer, middleware, redirects, rest-client, retry, service-discovery, srv-record, sse-client
-
-
 
 ---
 
@@ -1098,8 +1021,6 @@ Performance analysis tools based on Linux perf_events (aka perf) and ftrace
 
 **Topics**：-
 
-
-
 ---
 
 ### 740. github/copilot.vim
@@ -1125,8 +1046,6 @@ GitHub Copilot 的 Neovim 插件
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1154,8 +1073,6 @@ Clipboard manager with advanced features
 
 **Topics**：clipboard, clipboard-manager, copyq, cross-platform, scripting, tray
 
-
-
 ---
 
 ### 742. KalyanKS-NLP/llm-engineer-toolkit
@@ -1181,8 +1098,6 @@ A curated list of  120+ LLM libraries category wise.
 
 
 **Topics**：ai-engineer, generative-ai, large-language-models, llm-engineer, llms
-
-
 
 ---
 
@@ -1210,8 +1125,6 @@ Swagger Editor
 
 **Topics**：hacktoberfest, open-source, openapi-specification, openapi3, openapi31, rest, rest-api, swagger, swagger-editor, swagger-oss, swagger-ui
 
-
-
 ---
 
 ### 744. microsoft/vscode-copilot-chat
@@ -1237,8 +1150,6 @@ VS Code 的 Copilot 聊天扩展
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1266,8 +1177,6 @@ The ultimate training toolkit for finetuning diffusion models
 
 **Topics**：-
 
-
-
 ---
 
 ### 746. apache/jmeter
@@ -1293,8 +1202,6 @@ Apache JMeter 开源负载测试工具，用于分析和测量各种服务的性
 
 
 **Topics**：java, performance, test
-
-
 
 ---
 
@@ -1322,8 +1229,6 @@ DeFi 开发者路线图是一本精心策划的开发者手册，其中包括用
 
 **Topics**：awesome, awesome-list, blockchain, curated-list, defi, ethereum, knowledge-base, roadmap, smart-contracts, solidity
 
-
-
 ---
 
 ### 748. NobyDa/Script
@@ -1349,8 +1254,6 @@ This project is based on the scripting capabilities of several excellent iOS pro
 
 
 **Topics**：jsbox, loon, nobyda, quantumultx, shadowrocket, surge
-
-
 
 ---
 
@@ -1378,8 +1281,6 @@ Simplifies creation of HTML files to serve your webpack bundles
 
 **Topics**：html-webpack-plugin, webpack
 
-
-
 ---
 
 ### 750. Vanessa219/vditor
@@ -1405,8 +1306,6 @@ Simplifies creation of HTML files to serve your webpack bundles
 
 
 **Topics**：commonmark, editor, gfm, lute, markdown, md, react, rich-text, typescript, typora, vue, wysiwyg
-
-
 
 ---
 
@@ -1434,8 +1333,6 @@ Python toolkit for quantitative finance
 
 **Topics**：derivatives, goldman-sachs, gs-quant, risk-management, trading-strategies
 
-
-
 ---
 
 ### 752. browserstate/history.js
@@ -1461,8 +1358,6 @@ History.js 优雅地支持所有浏览器中的 HTML5 History/State API（pushSt
 
 
 **Topics**：hashchange, html5-history, html5-history-api, javascript, polyfill
-
-
 
 ---
 
@@ -1490,8 +1385,6 @@ SeaTunnel是一个多模态、高性能、分布式、海量数据集成工具�
 
 **Topics**：apache, batch, cdc, change-data-capture, data-ingestion, data-integration, elt, embeddings, high-performance, llm, multimodal, offline, real-time, streaming
 
-
-
 ---
 
 ### 754. NVIDIA/cuda-samples
@@ -1517,8 +1410,6 @@ Samples for CUDA Developers which demonstrates features in CUDA Toolkit
 
 
 **Topics**：cuda, cuda-driver-api, cuda-kernels, cuda-opengl
-
-
 
 ---
 
@@ -1546,8 +1437,6 @@ H5 页面制作器、H5 编辑器、LowCode。让H5像搭积木一样简单。 |
 
 **Topics**：antd, drag-and-drop, h5, h5-builder, h5-dooring, h5-editor, javascript, low-code, low-code-framework, low-code-platform, lowcode, miniprogram, page-builder, page-factory, react, react-dnd, react-router, site-generator, typescript, visual-design
 
-
-
 ---
 
 ### 756. OpenFeign/feign
@@ -1573,8 +1462,6 @@ Feign 使编写 java http 客户端变得更容易
 
 
 **Topics**：http-client, interface, java, jax-rs, okhttp3, slf4j
-
-
 
 ---
 
@@ -1602,8 +1489,6 @@ The modern API client that lives in your terminal.
 
 **Topics**：automation, cli, developer-tools, http, python, rest, rest-api, rest-client, ssh, terminal, textual, tui
 
-
-
 ---
 
 ### 758. orhun/git-cliff
@@ -1629,8 +1514,6 @@ A highly customizable Changelog Generator that follows Conventional Commit speci
 
 
 **Topics**：changelog, changelog-generator, commit, conventional-changelog, conventional-commit, conventional-commits, generator, git, git-cliff, hacktoberfest, keepachangelog, rust, semver
-
-
 
 ---
 
@@ -1658,8 +1541,6 @@ An open source multi-tool for exploring and publishing data
 
 **Topics**：asgi, automatic-api, csv, datasets, datasette, datasette-io, docker, json, python, sql, sqlite
 
-
-
 ---
 
 ### 760. facebookincubator/SocketRocket
@@ -1685,8 +1566,6 @@ A conforming Objective-C WebSocket client library.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1714,8 +1593,6 @@ Command-line Git information tool
 
 **Topics**：cli, command-line, command-line-interface, git, rust, tool
 
-
-
 ---
 
 ### 762. googleapis/google-api-python-client
@@ -1741,8 +1618,6 @@ Command-line Git information tool
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1770,8 +1645,6 @@ Kedro 是一个用于生产就绪数据科学的工具箱。它使用软件工�
 
 **Topics**：agentic-ai, agentic-workflow, data-pipelines, hacktoberfest, kedro, machine-learning, machine-learning-engineering, mlops, python
 
-
-
 ---
 
 ### 764. Milkdown/milkdown
@@ -1797,8 +1670,6 @@ Kedro 是一个用于生产就绪数据科学的工具箱。它使用软件工�
 
 
 **Topics**：editor, gfm, javascript, markdown, markdown-editor, milkdown, prosemirror, remarkjs, rich-text-editor, typescript, wysiwyg, wysiwyg-editor
-
-
 
 ---
 
@@ -1826,8 +1697,6 @@ kubernetes 的官方 Python 客户端库
 
 **Topics**：client-python, k8s, k8s-sig-api-machinery, kubernetes, library
 
-
-
 ---
 
 ### 766. thoughtbot/paperclip
@@ -1853,8 +1722,6 @@ ActiveRecord 的轻松文件附件管理
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1882,8 +1749,6 @@ Terminal bandwidth utilization tool
 
 **Topics**：bandwidth, cli, dashboard, networking
 
-
-
 ---
 
 ### 768. NorthwoodsSoftware/GoJS
@@ -1909,8 +1774,6 @@ JavaScript diagramming library for interactive flowcharts, org charts, design to
 
 
 **Topics**：canvas, chart, charts, data-visualization, diagram, es6, es6-modules, flowchart, gojs, graph, html, interactive-diagrams, javascript, javascript-library, layout, orgchart, svg, typescript, typescript-library, visualization
-
-
 
 ---
 
@@ -1938,8 +1801,6 @@ JavaScript diagramming library for interactive flowcharts, org charts, design to
 
 **Topics**：monitoring, monitoring-tool, system
 
-
-
 ---
 
 ### 770. peachananr/onepage-scroll
@@ -1965,8 +1826,6 @@ Create an Apple-like one page scroller website (iPhone 5S website) with One Page
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1994,8 +1853,6 @@ A Python Automated Machine Learning tool that optimizes machine learning pipelin
 
 **Topics**：adsp, ag066833, aiml, alzheimer, alzheimers, automated-machine-learning, automation, automl, data-science, feature-engineering, gradient-boosting, hyperparameter-optimization, machine-learning, model-selection, nia, parameter-tuning, python, random-forest, scikit-learn, u01ag066833
 
-
-
 ---
 
 ### 772. We5ter/Scanners-Box
@@ -2021,8 +1878,6 @@ A powerful and open-source toolkit for hackers and security automation - 安全�
 
 
 **Topics**：apk-analysis, binary-analysis, code-analyzer, devsecops, exploitation-framework, hacker-tools, information-security, malware-analysis, penetration-testing, pentesting-tools, privacy-compliance, redteam-tools, security-audit, security-automation, smart-contracts, static-analysis, vulnerability-scanners, wifi-hacking, wifi-security
-
-
 
 ---
 
@@ -2050,8 +1905,6 @@ A logger with a small, extensible API which provides utility on top of Android's
 
 **Topics**：-
 
-
-
 ---
 
 ### 774. jaredpalmer/tsdx
@@ -2077,8 +1930,6 @@ Zero-config CLI for TypeScript package development
 
 
 **Topics**：bundling, jest, npm, packaging, react, react-dom, rollup, typescript, yarn
-
-
 
 ---
 
@@ -2106,8 +1957,6 @@ The best IP Toolbox. Check your IP address & geolocation, test IP for WebRTC and
 
 **Topics**：awesome, censorship, dns, dnsleak, ip, ipinfo, leaks, myip, network, pingchecker, proxy, security, security-tools, speedtest, webrtc, whatismyip, whatismyipaddress, whois, whois-lookup
 
-
-
 ---
 
 ### 776. pagekit/vue-resource
@@ -2133,8 +1982,6 @@ Vue.js 的 HTTP 客户端
 
 
 **Topics**：http-client, javascript, vue, vue-resource
-
-
 
 ---
 
@@ -2162,8 +2009,6 @@ Cross Platform Terminal UI toolkit for .NET
 
 **Topics**：console, console-application, cross-platform, csharp, curses, dotnet, terminal, terminal-based, terminal-ui, tui
 
-
-
 ---
 
 ### 778. 0x4m4/hexstrike-ai
@@ -2190,8 +2035,6 @@ HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Cl
 
 **Topics**：0x4m4, ai, ai-agents, ai-cybersecurity, ai-hacking, ai-penetration-testing, ai-security-tool, artificial-intelligence, ctf-tools, generative-ai, hexstrike, kali-linux, kali-tools, llm, llm-integration, mcp, mcp-server, mcp-tools, pentesting, pentesting-tools
 
-
-
 ---
 
 ### 779. taojy123/KeymouseGo
@@ -2215,9 +2058,6 @@ HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Cl
 
 
 **Topics**：automate, keyboard, mouse, python, simulation
-
-**中文Topics**：自动化, 键盘, 老鼠, python, 模拟
-
 
 ---
 
@@ -2245,8 +2085,6 @@ HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Cl
 
 **Topics**：ai-agent, ai-coding-agent, anthropic, bun, claude, cli, coding-assistant, llm, mcp, multi-provider, openai, rust, terminal, tui, typescript
 
-
-
 ---
 
 ### 781. nitrojs/nitro
@@ -2272,8 +2110,6 @@ Next Generation Server Toolkit. Create web servers with everything you need and 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2301,8 +2137,6 @@ Toonflow是一站式AI短剧开源工具，将小说、剧本快速转化为动�
 
 **Topics**：ai, ai-content-creation, ai-tool, ai-video-generation, automation, content-generation, desktop-app, electron, generative-ai, image-generation, llm, nodejs, shorts, text-to-video, typescript, video-generation, vite, vue3
 
-
-
 ---
 
 ### 783. mawww/kakoune
@@ -2328,8 +2162,6 @@ mawww 的实验，旨在打造更好的代码编辑器
 
 
 **Topics**：c-plus-plus, console-application, kakoune, modal-editing, text-editor, vim
-
-
 
 ---
 
@@ -2357,8 +2189,6 @@ concurrent, cache-efficient, and Dockerfile-agnostic builder toolkit
 
 **Topics**：builder, buildkit, cloud-native, containers, docker, dockerfile, go, golang, oci, oci-image
 
-
-
 ---
 
 ### 785. gleitz/howdoi
@@ -2384,8 +2214,6 @@ instant coding answers via the command line
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2413,8 +2241,6 @@ Some setup scripts for security research tools.
 
 **Topics**：-
 
-
-
 ---
 
 ### 787. maaslalani/slides
@@ -2440,8 +2266,6 @@ Terminal based presentation tool
 
 
 **Topics**：markdown, presentation, slides, terminal
-
-
 
 ---
 
@@ -2469,8 +2293,6 @@ Unity MCP 充当 AI 助手和 Unity 编辑器之间的桥梁。为您提供 LLM 
 
 **Topics**：ai, ai-integration, anthropic, claude, copilot, cursor, game-development, gamedev, gemini, llm, mcp, model-context-protocol, openai, unity, unity3d, videogames
 
-
-
 ---
 
 ### 789. fossasia/visdom
@@ -2496,8 +2318,6 @@ A flexible tool for creating, organizing, and sharing visualizations of live, ri
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2525,8 +2345,6 @@ A configuration as code language with rich validation and tooling.
 
 **Topics**：config, configuration, data, functional, java, json, kotlin, language, object-oriented, pkl, programming-language, properties, propertylist, validation, xml, yaml
 
-
-
 ---
 
 ### 791. super-linter/super-linter
@@ -2552,8 +2370,6 @@ Combination of multiple linters to run as a GitHub Action or standalone
 
 
 **Topics**：actions, ci, code-quality, code-quality-analyzer, linter, quality-check, super-linter
-
-
 
 ---
 
@@ -2581,8 +2397,6 @@ A modern JavaScript utility library that's 2-3 times faster and up to 97% smalle
 
 **Topics**：-
 
-
-
 ---
 
 ### 793. ekzhang/bore
@@ -2608,8 +2422,6 @@ A modern JavaScript utility library that's 2-3 times faster and up to 97% smalle
 
 
 **Topics**：cli, localhost, networking, proxy, rust, self-hosted, tcp, tunnel
-
-
 
 ---
 
@@ -2637,8 +2449,6 @@ CLI for common Playwright actions. Record and generate Playwright code, inspect 
 
 **Topics**：playwright
 
-
-
 ---
 
 ### 795. modelcontextprotocol/inspector
@@ -2664,8 +2474,6 @@ MCP服务器可视化测试工具
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2693,8 +2501,6 @@ MCP服务器可视化测试工具
 
 **Topics**：-
 
-
-
 ---
 
 ### 797. filecxx/FileCentipede
@@ -2720,8 +2526,6 @@ Cross-platform internet upload/download manager for HTTP(S), FTP(S), SSH, magnet
 
 
 **Topics**：bittorrent-client, bt, download, download-manager, download-videos, ftp-client, http-client, libtorrent, m3u8, magnet, qt, remote-download, ssh-client, stream-downloader, torrent, transmission, video-downloader, webdav-client
-
-
 
 ---
 
@@ -2749,8 +2553,6 @@ UAParser.js - 用于用户代理检测的基本 Web 开发工具。检测浏览�
 
 **Topics**：analytics, bot-detection, browser-detection, client-hints, device-detection, mobile-detection, user-agent, user-agent-parser
 
-
-
 ---
 
 ### 799. pressly/goose
@@ -2777,8 +2579,6 @@ A database migration tool. Supports SQL migrations and Go functions.
 
 **Topics**：database, database-migrations, go, golang, migration, migrations, mysql, postgres, postgresql, schema, sql, sqlite
 
-
-
 ---
 
 ### 800. yzhao062/anomaly-detection-resources
@@ -2804,8 +2604,6 @@ Anomaly detection related books, papers, videos, and toolboxes. Last update late
 
 
 **Topics**：anomaly-detection, awesome, awesome-list, data-mining, fraud, fraud-detection, graph-neural-networks, large-language-models, llm, machine-learning, outlier, outlier-detection, outlier-ensembles, time-series-analysis, unsupervised-learning, vlm, vlms
-
-
 
 ---
 

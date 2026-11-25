@@ -1,7 +1,7 @@
 # 💻 PowerShell 热门项目
 
 > 使用 PowerShell 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **39** 个项目
 
@@ -33,8 +33,6 @@ Chris Titus Tech 的 Windows 实用工具——安装程序、系统调优、修
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. Raphire/Win11Debloat
@@ -60,9 +58,6 @@ A simple, lightweight PowerShell script that allows you to remove pre-installed 
 
 
 **Topics**：automated, bloatware, bloatware-removal, cleanup, cli, debloat, debloater, interactive, optimize, powershell, powershell-script, privacy, ps1, registry-tweaks, tweaks, windows, windows-10, windows-11, windows10, windows11
-
-**中文Topics**：自动化, 臃肿软件, 臃肿软件移除, 清理, cli, 精简, 精简工具, 交互式, 优化, powershell, powershell脚本, 隐私, ps1, 注册表调整, 调整, windows, windows-10, windows-11, windows10, windows11
-
 
 ---
 
@@ -90,9 +85,6 @@ Windows 下美观的控制台模拟器套件
 
 **Topics**：c-plus-plus, cmder, color-scheme, command-line, conemu, mintty, portable, powershell, shell, ssh-agent, windows
 
-**中文Topics**：["c-plus-plus", "cmder", "color-scheme", "command-line", "conemu", "mintty", "portable", "powershell", "shell", "ssh-agent", "windows"]
-
-
 ---
 
 ### 4. dotnet/core
@@ -118,8 +110,6 @@ Windows 下美观的控制台模拟器套件
 
 
 **Topics**：dotnet, dotnet-core
-
-
 
 ---
 
@@ -147,8 +137,6 @@ A command-line installer for Windows.
 
 **Topics**：installer, powershell, scoop, windows
 
-
-
 ---
 
 ### 6. SpotX-Official/SpotX
@@ -174,8 +162,6 @@ SpotX 修补程序用于修补桌面版 Spotify
 
 
 **Topics**：adblock, spotify, spotify-ad-blocker, spotify-ad-free, spotify-adblocker, spotify-ads, spotify-desktop, spotify-desktop-client, spotify-no-ads, spotify-no-update, spotify-windows, windows
-
-
 
 ---
 
@@ -203,8 +189,6 @@ Script to remove Windows 10 bloatware.
 
 **Topics**：appxpackages, bloatware, bloatware-removal, button, debloat, debloater, gui, interactive, powershell, prompt, ps1, scheduled-tasks, silent, sysprep, windows-10, windows10
 
-
-
 ---
 
 ### 8. ntdevlabs/tiny11builder
@@ -230,8 +214,6 @@ Scripts to build a trimmed-down Windows 11 image.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -259,8 +241,6 @@ PowerSploit - PowerShell 后利用框架
 
 **Topics**：-
 
-
-
 ---
 
 ### 10. actions/runner-images
@@ -286,8 +266,6 @@ GitHub Actions 跑步者图像
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -315,8 +293,6 @@ Office Tool Plus 本地化项目。
 
 **Topics**：msoffice, msproject, office, office-365, office-tools, office365, visio
 
-
-
 ---
 
 ### 12. jenkinsci/docker
@@ -342,8 +318,6 @@ Docker 官方 jenkins 仓库
 
 
 **Topics**：docker, hacktoberfest, jenkins
-
-
 
 ---
 
@@ -371,8 +345,6 @@ Nishang - 用于红队、渗透测试和进攻性安全的进攻性 PowerShell�
 
 **Topics**：activedirectory, hacking, infosec, nishang, penetration-testing, powershell, red-team, redteam, security
 
-
-
 ---
 
 ### 14. SpecterOps/BloodHound-Legacy
@@ -398,8 +370,6 @@ Six Degrees of Domain Admin
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -427,8 +397,6 @@ Force Remove Copilot, Recall and More in Windows 11
 
 **Topics**：ai, bloatware, bloatware-removal, copilot, debloat, generative-ai, image-creator, optimizer, powershell, privacy, recall, rewrite, security, windows
 
-
-
 ---
 
 ### 16. EmpireProject/Empire
@@ -454,8 +422,6 @@ Empire 是一个 PowerShell 和 Python 后开发代理。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -483,8 +449,6 @@ A collection of software installations scripts for Windows systems that allows y
 
 **Topics**：flare, malware-analysis, reverse-engineering
 
-
-
 ---
 
 ### 18. farag2/Sophia-Script-for-Windows
@@ -510,8 +474,6 @@ A collection of software installations scripts for Windows systems that allows y
 
 
 **Topics**：24h2, 25h2, debloat, debloater, debloating, gui, ltsc, powershell, script, sophia, sophia-script, tweak, tweaker, tweaks, windows, windows-10, windows-11, windows-debloat
-
-
 
 ---
 
@@ -539,8 +501,6 @@ Blazor 已移至 https://github.com/dotnet/aspnetcore
 
 **Topics**：-
 
-
-
 ---
 
 ### 20. mandiant/commando-vm
@@ -566,8 +526,6 @@ Complete Mandiant Offective VM (Commando VM)，一个完全可定制的基于 Wi
 
 
 **Topics**：fireeye-flare, penetration-testing, red-teaming, windows
-
-
 
 ---
 
@@ -595,8 +553,6 @@ game of active directory
 
 **Topics**：active-directory, ansible, infrastructure-as-code, pentest, terraform, vagrant
 
-
-
 ---
 
 ### 22. dahlbyk/posh-git
@@ -622,8 +578,6 @@ Git 的 PowerShell 环境
 
 
 **Topics**：chocolatey, git, powershell, powershell-gallery, powershell-module, powershell-profile, powershell-profile-script, powershell-prompt, profile-script, prompt, psgallery
-
-
 
 ---
 
@@ -651,8 +605,6 @@ VSCode 主题基于 easemate IDE 和 Jetbrains 群岛主题
 
 **Topics**：easemate, jetbrains, visual-studio-code, vscode, vscode-theme
 
-
-
 ---
 
 ### 24. k8gege/K8tools
@@ -678,8 +630,6 @@ K8工具合集(内网渗透/提权工具/远程漏洞/漏洞利用/扫描工具/
 
 
 **Topics**：0day, brute-force, bypass, crack, database, exp, exploit, getshell, hacking, lpe, netscan, password, pentest, poc, privilege-escalation, rce, scanner
-
-
 
 ---
 
@@ -707,8 +657,6 @@ ML.NET 的示例，ML.NET 是 .NET 的开源跨平台机器学习框架。
 
 **Topics**：algorithms, csharp, dotnet, machine-learning, ml
 
-
-
 ---
 
 ### 26. I-Am-Jakoby/Flipper-Zero-BadUSB
@@ -734,8 +682,6 @@ Repository for my flipper zero badUSB payloads. Now almost entirely plug and pla
 
 
 **Topics**：badusb, badusb-payloads, flipper-zero, flipperzero, hak5
-
-
 
 ---
 
@@ -763,8 +709,6 @@ The Official USB Rubber Ducky Payload Repository
 
 **Topics**：badusb, ducky-payloads, duckyscript, hacking-tools, hak5, hak5-rubber-ducky, hid, hotplug, keystroke-injection, payloads, pentesting, security-tools, usb-rubber-ducky, usbrubberducky
 
-
-
 ---
 
 ### 28. W4RH4WK/Debloat-Windows-10
@@ -790,8 +734,6 @@ A Collection of Scripts Which Disable / Remove Windows 10 Features and Apps
 
 
 **Topics**：cleanup, powershell-scripts, windows-10
-
-
 
 ---
 
@@ -819,8 +761,6 @@ Re-imagining Windows like a minimal OS install, already debloated with minimal i
 
 **Topics**：bloatware-removal, chocolatey, gui-application, powershell, powershell-scripts, software-installation, tweaks, virus-scanning, windows, windows-10-debloat, windows-11-debloat, windows-debloat, winget
 
-
-
 ---
 
 ### 30. denverdino/k8s-for-docker-desktop
@@ -846,8 +786,6 @@ Re-imagining Windows like a minimal OS install, already debloated with minimal i
 
 
 **Topics**：china, docker, helm, istio, k8s, kubernetes, mac, windows
-
-
 
 ---
 
@@ -875,8 +813,6 @@ A Project dedicated to making GPU Partitioning on Windows easier!
 
 **Topics**：-
 
-
-
 ---
 
 ### 32. mantvydasb/RedTeaming-Tactics-and-Techniques
@@ -902,8 +838,6 @@ Red Teaming Tactics and Techniques
 
 
 **Topics**：offensive-security, oscp, pentesting, redteam, redteam-infrastructure, redteaming
-
-
 
 ---
 
@@ -931,8 +865,6 @@ PowerShell script for automation of routine tasks done after fresh installations
 
 **Topics**：powershell, sysadmin, sysadmin-tasks, tweaks, windows-10, windows-server-2016, windows-server-2019
 
-
-
 ---
 
 ### 34. janikvonrotz/awesome-powershell
@@ -958,8 +890,6 @@ This repository has been moved to https://codeberg.org/janikvonrotz/awesome-powe
 
 
 **Topics**：awesome, awesome-list, guides, linux-powershell, list, powershell, powershell-cmdlets, powershell-ise, tutorial, windows-powershell
-
-
 
 ---
 
@@ -987,8 +917,6 @@ Powershell 的提示主题引擎
 
 **Topics**：agnoster, agnoster-theme, conemu, coverage-status, gitter-badge, hacktoberfest, paradox, powerline, powershell, powershell-gallery, theme, theme-engine
 
-
-
 ---
 
 ### 36. danielbohannon/Invoke-Obfuscation
@@ -1014,8 +942,6 @@ PowerShell 混淆器
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1043,8 +969,6 @@ A curated list of amazingly awesome LÖVE libraries, resources and shiny things.
 
 **Topics**：awesome, awesome-list, game-development, love2d, lua
 
-
-
 ---
 
 ### 38. zhaoxuya520/reverse-skill
@@ -1068,8 +992,6 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1096,8 +1018,6 @@ dsh-routing-suite — 注入器 + 路由器标准套件：首先安装运行时�
 
 
 **Topics**：-
-
-
 
 ---
 

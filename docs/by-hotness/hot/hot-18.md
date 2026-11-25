@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 18 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 18/123 页）
@@ -33,8 +33,6 @@ KeyCastr，开源击键可视化工具
 
 **Topics**：-
 
-
-
 ---
 
 ### 1702. doocs/md
@@ -58,9 +56,6 @@ KeyCastr，开源击键可视化工具
 
 
 **Topics**：ai-bot, doocs, editor, llm, markdown, markdown-editor, tailwindcss, vite, vue, vue3, wechat, weixin
-
-**中文Topics**：机器人人工智能, 多克斯, 编辑, llm, 降价, Markdown 编辑器, 顺风CSS, vite, vue, 视图3, 微信, 微信
-
 
 ---
 
@@ -88,9 +83,6 @@ Pretty, minimal and fast ZSH prompt
 
 **Topics**：git, minimal, prompt, pure, shell, shell-prompt, shell-theme, terminal, theme, zsh
 
-**中文Topics**：git, 最小的, 迅速的, 纯的, shell, shell提示符, shell主题, 终端, 主题, 桀骜
-
-
 ---
 
 ### 1704. mlfoundations/open_clip
@@ -116,8 +108,6 @@ CLIP 的开源实现。
 
 
 **Topics**：computer-vision, contrastive-loss, deep-learning, language-model, multi-modal-learning, pretrained-models, pytorch, zero-shot-classification
-
-
 
 ---
 
@@ -145,8 +135,6 @@ Mihon 及其变体的扩展存储库
 
 **Topics**：-
 
-
-
 ---
 
 ### 1706. jina-ai/clip-as-service
@@ -172,8 +160,6 @@ Mihon 及其变体的扩展存储库
 
 
 **Topics**：bert, bert-as-service, clip-as-service, clip-model, cross-modal-retrieval, cross-modality, deep-learning, image2vec, multi-modality, neural-search, onnx, openai, pytorch, sentence-encoding, sentence2vec
-
-
 
 ---
 
@@ -201,8 +187,6 @@ Vue3 + Pinia仿抖音，Vue在移动端的最佳实践。  模仿TikTok，Vue在
 
 **Topics**：douyin, js, tiktok, vue, vue3
 
-
-
 ---
 
 ### 1708. mickael-kerjean/filestash
@@ -228,8 +212,6 @@ Vue3 + Pinia仿抖音，Vue在移动端的最佳实践。  模仿TikTok，Vue在
 
 
 **Topics**：archiving, azure, dms, dropbox, edrms, ftp, ged, git, ipfs, mft, nfs, s3, sae, seda, sftp, sharepoint, smb, vfs, webdav
-
-
 
 ---
 
@@ -257,8 +239,6 @@ A fast & lightweight polyfill for min/max-width CSS3 Media Queries (for IE 6-8, 
 
 **Topics**：-
 
-
-
 ---
 
 ### 1710. AstroNvim/AstroNvim
@@ -284,8 +264,6 @@ AstroNvim 是一个美观且功能丰富的 neovim 配置，可扩展且易于�
 
 
 **Topics**：astronvim, astrovim, hacktoberfest, ide, lua, neovim, neovim-config, neovim-configuration, neovim-dotfiles, neovim-lua, neovim-lua-plugin, neovim-plugin, neovim-plugins, neovim-setup, nvim, vim
-
-
 
 ---
 
@@ -313,8 +291,6 @@ A curated list of Site Reliability and Production Engineering resources.
 
 **Topics**：alerting, availability, awesome, awesome-list, capacity-planning, devops, incident-response, list, monitoring, on-call, post-mortem, postmortem, production, reliability, reliability-engineering, scalability, service-level-agreement, site-reliability, site-reliability-engineering, sre
 
-
-
 ---
 
 ### 1712. fauxpilot/fauxpilot
@@ -340,8 +316,6 @@ FauxPilot - GitHub Copilot 服务器的开源替代品
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -369,8 +343,6 @@ This open-source mobile ecommerce app seamlessly transforms your Bagisto store i
 
 **Topics**：ecommerce-mobile, ecommerce-mobile-app, flutter-apps, flutter-ecommerce, flutter-ecommerce-app, laravel-ecommerce, laravel-ecommerce-project, laravel-mobile, mobile-app, mobile-ecommerce, opensource-ecommerce
 
-
-
 ---
 
 ### 1714. microsoft/RD-Agent
@@ -396,9 +368,6 @@ Research and development (R&D) is crucial for the enhancement of industrial prod
 
 
 **Topics**：agent, ai, automation, data-mining, data-science, development, llm, research
-
-**中文Topics**：代理人, ai, 自动化, 数据挖掘, 数据科学, 发展, llm, 研究
-
 
 ---
 
@@ -426,8 +395,6 @@ Open Source framework for voice and multimodal conversational AI
 
 **Topics**：ai, chatbot-framework, chatbots, real-time, voice, voice-assistant
 
-
-
 ---
 
 ### 1716. karpathy/char-rnn
@@ -453,8 +420,6 @@ Torch 中字符级语言模型的多层递归神经网络（LSTM、GRU、RNN）
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -482,8 +447,6 @@ The developer platform for on-demand cloud development environments to create so
 
 **Topics**：cde, cloud, cloud-development, cloud-development-environments, cloud-ide, code-review, dev-environment, developer-environment, developer-experience, disposable, editor, ephemeral, gitpod, ide, jetbrains, prebuilds, remote-development, remote-devtools, vscode
 
-
-
 ---
 
 ### 1718. plait-board/drawnix
@@ -509,9 +472,6 @@ The developer platform for on-demand cloud development environments to create so
 
 
 **Topics**：collaboration, drawing, flowchart, localfirst, mind-map, mindmap, productivity, whiteboard
-
-**中文Topics**：合作, 绘画, 流程图, 本地优先, 思维导图, 思维导图, 生产率, 白板
-
 
 ---
 
@@ -539,8 +499,6 @@ Xiaomi Mobile Phone Kernel OpenSource
 
 **Topics**：-
 
-
-
 ---
 
 ### 1720. webview/webview
@@ -566,8 +524,6 @@ Tiny cross-platform webview library for C/C++. Uses WebKit (GTK/Cocoa) and Edge 
 
 
 **Topics**：c, cpp, cross-platform, css, gtk, gui, html, javascript, library, single-header-lib, web, webkit, webui, webview, webview2
-
-
 
 ---
 
@@ -595,8 +551,6 @@ The JavaScript and API powered WordPress.com
 
 **Topics**：es2015, es6, es6-javascript, javascript, nodejs, react, redux, wordpress
 
-
-
 ---
 
 ### 1722. nicklockwood/iCarousel
@@ -622,8 +576,6 @@ A simple, highly customisable, data-driven 3D carousel for iOS and Mac OS
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -651,8 +603,6 @@ Bitwarden 客户端应用程序（Web、浏览器扩展、桌面和 cli）。
 
 **Topics**：angular, bitwarden, browser-extension, chrome, cli, desktop, electron, firefox, javascript, nodejs, safari, typescript, webextension
 
-
-
 ---
 
 ### 1724. alexeymezenin/laravel-best-practices
@@ -678,8 +628,6 @@ Laravel 最佳实践
 
 
 **Topics**：best-practices, laravel
-
-
 
 ---
 
@@ -707,8 +655,6 @@ The Flutter engine
 
 **Topics**：c-plus-plus
 
-
-
 ---
 
 ### 1726. mapbox/mapbox-gl-js
@@ -735,8 +681,6 @@ Interactive, thoroughly customizable maps in the browser, powered by vector tile
 
 **Topics**：3d, javascript, maps, priority, webgl
 
-
-
 ---
 
 ### 1727. paascloud/paascloud-master
@@ -760,9 +704,6 @@ spring cloud + vue + oAuth2.0全家桶实战，前后端分离模拟商城，完
 
 
 **Topics**：oauth2, rocketmq, spring-cloud, springcloud, vuejs2
-
-**中文Topics**：oauth2, 火箭MQ, 春云, 春云, vuejs2
-
 
 ---
 
@@ -790,8 +731,6 @@ The JavaScript library for modern SVG graphics.
 
 **Topics**：javascript, javascript-library, snap, svg, svg-animations
 
-
-
 ---
 
 ### 1729. realsenseai/librealsense
@@ -818,8 +757,6 @@ RealSense SDK
 
 **Topics**：camera-api, computer-vision, developer-kits, hardware, library, librealsense, sdk
 
-
-
 ---
 
 ### 1730. rootsongjc/kubernetes-handbook
@@ -843,9 +780,6 @@ Kubernetes 架构与生态：从云原生到 AI 原生基础设施的构建指�
 
 
 **Topics**：cloud-native, cncf, gitbook, handbook, istio, k8s, kubernetes, service-mesh
-
-**中文Topics**：云原生, 数控机床, 吉特书, 手册, 对此, k8s, kubernetes, service-mesh
-
 
 ---
 
@@ -873,8 +807,6 @@ The headless browser for AI agents and web scraping
 
 **Topics**：antidetect, antidetect-browser, browser, browser-automation, cdp, headless, playwright, puppeteer, rust
 
-
-
 ---
 
 ### 1732. amitshekhariitbhu/android-interview-questions
@@ -900,9 +832,6 @@ Android 面试备忘单 - Android 面试问题与解答
 
 
 **Topics**：android, android-interview, android-interview-practice, android-interview-question, android-interview-questions, android-interviews, answers, cheat-sheets, cheatsheet, interview-practice, interview-prep, interview-questions, kotlin, kotlin-android, kotlin-coroutines, questions, questions-and-answers
-
-**中文Topics**：安卓, android面试, android 面试练习, android 面试问题, android 面试问题, android 面试, 答案, 备忘单, 备忘单, interview-practice, 面试准备, 面试问题, kotlin, kotlin-android, kotlin 协程, 问题, 问答
-
 
 ---
 
@@ -930,8 +859,6 @@ Sigma Web 开发课程源代码
 
 **Topics**：-
 
-
-
 ---
 
 ### 1734. mobile-dev-inc/Maestro
@@ -957,8 +884,6 @@ Painless E2E Automation for Mobile and Web
 
 
 **Topics**：android, blackbox-testing, ios, ui-automation
-
-
 
 ---
 
@@ -986,8 +911,6 @@ The Incredible PyTorch：与 PyTorch 相关的教程、论文、项目、社区�
 
 **Topics**：deep-learning, deep-learning-library, deep-learning-tutorial, deep-neural-networks, python, pytorch
 
-
-
 ---
 
 ### 1736. zitadel/zitadel
@@ -1013,9 +936,6 @@ ZITADEL - 为您简化的身份基础设施。
 
 
 **Topics**：2fa, authentication, authorization, fido2, identity, login, mfa, multitenancy, oauth2, oidc, openid-connect, passkeys, saml, scim, sso, user
-
-**中文Topics**：2fa, 验证, 授权, 菲多2, 身份, 登录, 外交部, 多租户, oauth2, 教育, openid 连接, 万能钥匙, saml, 撇去, sso, 用户
-
 
 ---
 
@@ -1043,8 +963,6 @@ A powerful framework for faster, easier, and more efficient project development.
 
 **Topics**：framework, go, go-framework, goframe, golang, kubernetes, logging, microservice, opentelemetry, orm, tracing
 
-
-
 ---
 
 ### 1738. durgeshsamariya/awesome-github-profile-readme-templates
@@ -1070,8 +988,6 @@ This repository contains best profile readme's for your reference.
 
 
 **Topics**：github-profile, readme, readme-template
-
-
 
 ---
 
@@ -1099,8 +1015,6 @@ A single-header ANSI C gui library
 
 **Topics**：c, c89, gui, imgui, nuklear, single-header-lib
 
-
-
 ---
 
 ### 1740. vosen/ZLUDA
@@ -1126,9 +1040,6 @@ CUDA on non-NVIDIA GPUs
 
 
 **Topics**：cuda, rust
-
-**中文Topics**：cuda, rust
-
 
 ---
 
@@ -1156,8 +1067,6 @@ cvpr2024/cvpr2023/cvpr2022/cvpr2021/cvpr2020/cvpr2019/cvpr2018/cvpr2017论文/�
 
 **Topics**：computer-vision, cvpr2019, cvpr2020, cvpr2021, cvpr2022, deep-learning, image-classification, image-segmentation, machine-learning, object-detection, papers
 
-
-
 ---
 
 ### 1742. kettanaito/naming-cheatsheet
@@ -1183,8 +1092,6 @@ Comprehensive language-agnostic guidelines on variables naming. Home of the A/HC
 
 
 **Topics**：action, cheatsheet, guideline, guidelines, high-context, low-context, naming, naming-cheatsheet, naming-conventions, naming-pattern, naming-schemes, pattern, prefix, variables
-
-
 
 ---
 
@@ -1212,8 +1119,6 @@ nivo 提供了一组丰富的 dataviz 组件，构建在出色的 d3 和 React �
 
 **Topics**：canvas, charts, components, d3js, dataviz, isomorphic, react, svg
 
-
-
 ---
 
 ### 1744. thinkgem/jeesite
@@ -1237,8 +1142,6 @@ nivo 提供了一组丰富的 dataviz 组件，构建在出色的 d3 和 React �
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1266,8 +1169,6 @@ Software that can generate photos from paintings,  turn horses into zebras,  per
 
 **Topics**：computer-graphics, computer-vision, cyclegan, deep-learning, gan, gans, generative-adversarial-network, image-generation, image-manipulation, pix2pix, torch
 
-
-
 ---
 
 ### 1746. mit-pdos/xv6-public
@@ -1293,8 +1194,6 @@ xv6操作系统
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1322,8 +1221,6 @@ AI that sees your screen, listens to your conversations and tells you what to do
 
 **Topics**：ai, app, bci, c, flutter, friend, mobile, necklace, nextjs, omi, personas, python, smartglasses, summary, transcription, wearable
 
-
-
 ---
 
 ### 1748. semaphoreui/semaphore
@@ -1350,8 +1247,6 @@ Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShel
 
 **Topics**：ansible, awx, ci, cicd, devops, docker, docker-ui, go, golang, jenkins, opentofu, pulumi, terraform, terraform-ui, terragrunt
 
-
-
 ---
 
 ### 1749. Dod-o/Statistical-Learning-Method_Code
@@ -1375,9 +1270,6 @@ Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShel
 
 
 **Topics**：code, machine-learning-algorithms, statistical-learning-method
-
-**中文Topics**：代码, 机器学习算法, 统计学习方法
-
 
 ---
 
@@ -1405,8 +1297,6 @@ Node.js® 网站
 
 **Topics**：nextjs, node, nodejs, reactjs
 
-
-
 ---
 
 ### 1751. GTFOBins/GTFOBins.github.io
@@ -1432,8 +1322,6 @@ GTFOBins 是类 Unix 可执行文件的精选列表，可用于绕过配置错�
 
 
 **Topics**：binaries, bind-shell, blueteam, bypass, exfiltration, gtfobins, linux, post-exploitation, redteam, reverse-shell, unix
-
-
 
 ---
 
@@ -1461,8 +1349,6 @@ Open Source Qualtrics Alternative
 
 **Topics**：experience-management, form, forms, nextjs, open-source, react, reactjs, survey, survey-analysis, survey-data, survey-form, surveys, tailwindcss, turborepo, typeform, typescript, xm
 
-
-
 ---
 
 ### 1753. piotrplenik/clean-code-php
@@ -1488,8 +1374,6 @@ Open Source Qualtrics Alternative
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1517,8 +1401,6 @@ Tool for shell commands execution, visualization and alerting. Configured with a
 
 **Topics**：alerting, charts, cmd, command-line, command-line-tool, dashbord, golang, monitoring, sampler, shell, terminal, visualization
 
-
-
 ---
 
 ### 1755. foxlet/macOS-Simple-KVM
@@ -1544,8 +1426,6 @@ Tools to set up a quick macOS VM in QEMU, accelerated by KVM.
 
 
 **Topics**：bigsur, catalina, hackintosh, high-sierra, kvm, linux, macos, mojave, qemu, virtual-machine
-
-
 
 ---
 
@@ -1573,8 +1453,6 @@ A search tool helps dev to solve the naming things problem.
 
 **Topics**：atom-plugin, chrome-extension, codelf, naming, vscode-extension
 
-
-
 ---
 
 ### 1757. floci-io/floci
@@ -1600,9 +1478,6 @@ Light, fluffy, and always free - The AWS Local Emulator alternative
 
 
 **Topics**：aws, aws-emulation, devops, docker, ec2, ecs, localstack, s3, sqs, testcontainers
-
-**中文Topics**：aws, AWS 模拟, devops, docker, ec2, ecs, 本地堆栈, s3, sqs, 测试容器
-
 
 ---
 
@@ -1630,8 +1505,6 @@ Powerful rich text editor framework with a modular architecture, modern integrat
 
 **Topics**：ckeditor, ckeditor5, contenteditable, javascript, rich-text-editor, rte, wysiwyg, wysiwyg-editor
 
-
-
 ---
 
 ### 1759. tmux-plugins/tpm
@@ -1657,8 +1530,6 @@ Tmux 插件管理器
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1686,8 +1557,6 @@ Firefox 制造商提供的简单、私密的文件共享
 
 **Topics**：-
 
-
-
 ---
 
 ### 1761. XAMPPRocky/tokei
@@ -1714,8 +1583,6 @@ Count your code, quickly.
 
 **Topics**：badge, cli, cloc, code, command-line-tool, linux, macos, rust, sloc, statistics, tokei, windows
 
-
-
 ---
 
 ### 1762. nelvko/clash-for-linux-install
@@ -1739,9 +1606,6 @@ Count your code, quickly.
 
 
 **Topics**：clash, clash-meta, linux, mihomo, subconverter
-
-**中文Topics**：冲突, 冲突元, linux, 米霍莫, 子转换器
-
 
 ---
 
@@ -1769,9 +1633,6 @@ A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-b
 
 **Topics**：arm, assembly, assembly-language, assembly-language-programming, avr, c, c-plus-plus, cyber-security, cybersecurity, go, golang, hacking, malware, reverse-engineering, reverse-engineering-tutorial, risc-v, rust, wasm, x64, x86
 
-**中文Topics**：手臂, 集会, 汇编语言, 汇编语言编程, 平均电压, c, c-加-加, 网络安全, 网络安全, go, 戈兰, 黑客攻击, malware, 逆向工程, 逆向工程教程, risc-v, rust, wasm, x64, x86
-
-
 ---
 
 ### 1764. streetwriters/notesnook
@@ -1798,8 +1659,6 @@ A fully open source & end-to-end encrypted note taking alternative to Evernote.
 
 **Topics**：asp-net-core, dotnet-core, electron, foss, hacktoberfest, note-managment, note-taking, note-taking-app, notebook, notes, notes-app, open-source, opensource, privacy, productivity, react, react-native, reactjs, self-hosted
 
-
-
 ---
 
 ### 1765. leisurelicht/wtfpython-cn
@@ -1823,8 +1682,6 @@ wtfpython的中文翻译/持续🚧.../ 能力有限，欢迎帮我改进翻译
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1852,8 +1709,6 @@ wtfpython的中文翻译/持续🚧.../ 能力有限，欢迎帮我改进翻译
 
 **Topics**：awesome, awesome-list, awesome-readme, badge, badges, collection, github, github-pages, github-profile, github-profile-readme, icon, icons, markdown, profile, readme, readme-profile, shield, shields, social, uri
 
-
-
 ---
 
 ### 1767. arangodb/arangodb
@@ -1879,8 +1734,6 @@ wtfpython的中文翻译/持续🚧.../ 能力有限，欢迎帮我改进翻译
 
 
 **Topics**：arangodb, database, distributed-database, document-database, graph-database, graphdb, key-value, multi-model, nosql
-
-
 
 ---
 
@@ -1908,8 +1761,6 @@ Dive into this repository, a comprehensive resource covering Data Structures, Al
 
 **Topics**：algorithms, aptitude, collaborate, computer-network, cpp, data-structures, dbms, dsa, hacktoberfest, interview-questions, interviewbit-solutions, java, jupyter-notebook, learn, leetcode, leetcode-solutions, operating-system, python, readme, sql
 
-
-
 ---
 
 ### 1769. forwardemail/supertest
@@ -1935,8 +1786,6 @@ Dive into this repository, a comprehensive resource covering Data Structures, Al
 
 
 **Topics**：assertions, node, superagent, supertest
-
-
 
 ---
 
@@ -1964,8 +1813,6 @@ a small build system with a focus on speed
 
 **Topics**：-
 
-
-
 ---
 
 ### 1771. erikras/react-redux-universal-hot-example
@@ -1991,8 +1838,6 @@ A starter boilerplate for a universal webapp using express, react, redux, webpac
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2020,8 +1865,6 @@ Fluentd：统一日志记录层（CNCF下的项目）
 
 **Topics**：cncf, data-collector, fluentd, logging, ruby
 
-
-
 ---
 
 ### 1773. invertase/react-native-firebase
@@ -2047,8 +1890,6 @@ Fluentd：统一日志记录层（CNCF下的项目）
 
 
 **Topics**：analytics, android, auth, crashlytics, database, fcm, firebase, firestore, ios, javascript, push-notifications, react, react-hooks, react-native, react-native-app, realtime-database, remote-config, storage, transactions, web-sdk
-
-
 
 ---
 
@@ -2076,8 +1917,6 @@ Fluentd：统一日志记录层（CNCF下的项目）
 
 **Topics**：bash, javascript, node, nodejs, shell, shelljs, unix
 
-
-
 ---
 
 ### 1775. dotnet/eShop
@@ -2103,8 +1942,6 @@ A reference .NET application implementing an eCommerce site
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2132,8 +1969,6 @@ Notepad++ 的跨平台重新实现
 
 **Topics**：desktop, editor, linux, macos, notepad, notepad-plus-plus, qt, qt6
 
-
-
 ---
 
 ### 1777. thedevdojo/voyager
@@ -2159,8 +1994,6 @@ Voyager - 缺失的 Laravel 管理员
 
 
 **Topics**：laravel, laravel-admin, voyager
-
-
 
 ---
 
@@ -2188,8 +2021,6 @@ Go 的编译时依赖注入
 
 **Topics**：codegen, dependency-injection, go, golang, initialization
 
-
-
 ---
 
 ### 1779. vuejs-templates/webpack
@@ -2215,8 +2046,6 @@ A full-featured Webpack + vue-loader setup with hot reload, linting, testing & c
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2244,8 +2073,6 @@ A full-featured Webpack + vue-loader setup with hot reload, linting, testing & c
 
 **Topics**：carousel, carrousel, nuxtjs, slide, swiper, vue, vue-awesome-swiper, vue-carousel, vue-component, vue-components, vue-plugin, vue-swiper, vue-swiper-component, vue2, vuejs, vuejs2
 
-
-
 ---
 
 ### 1781. bytebase/bytebase
@@ -2272,8 +2099,6 @@ World's most advanced database DevSecOps solution for Developer, Security, DBA a
 
 **Topics**：cicd, data-masking, data-security, database-access, dbeaver, devsecops, flyway, gitops, liquibase, mongodb, mysql, oracle, pam, postgresql, schema-migrations, security, snowflake, sql-client, sqlserver, tidb
 
-
-
 ---
 
 ### 1782. hwanz/SSR-V2ray-Trojan
@@ -2297,8 +2122,6 @@ World's most advanced database DevSecOps solution for Developer, Security, DBA a
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2326,8 +2149,6 @@ ADB 使用完整 / ADB 使用大全
 
 **Topics**：android, android-adb, android-debug-bridge
 
-
-
 ---
 
 ### 1784. glideapps/quicktype
@@ -2353,8 +2174,6 @@ Generate types and converters from JSON, Schema, and GraphQL
 
 
 **Topics**：cplusplus, csharp, elm, golang, graphql, java, json, json-schema, kotlin, objective-c, rust, swift, typescript
-
-
 
 ---
 
@@ -2382,8 +2201,6 @@ Nightingale 之于监控和警报，就像 Grafana 之于可视化一样。
 
 **Topics**：alerting, ccf, metrics, monitoring, nightingale, observability, open-falcon, time-series, tsdb
 
-
-
 ---
 
 ### 1786. DayBreak-u/chineseocr_lite
@@ -2409,8 +2226,6 @@ Nightingale 之于监控和警报，就像 Grafana 之于可视化一样。
 
 
 **Topics**：ncnn, ocr, pytorch
-
-
 
 ---
 
@@ -2438,8 +2253,6 @@ Nightingale 之于监控和警报，就像 Grafana 之于可视化一样。
 
 **Topics**：ai, artificial-intelligence, deep-learning, large-language-models, llm, llm-inference, llms
 
-
-
 ---
 
 ### 1788. hackerkid/Mind-Expanding-Books
@@ -2466,8 +2279,6 @@ Nightingale 之于监控和警报，就像 Grafana 之于可视化一样。
 
 **Topics**：awesome, awesome-list, biographies, books, computer-science, economics, fiction, hacktoberfest, hacktoberfest2020, history, mind-expanding-books, philosophy, politics, psychology, sexuality, startups, theater
 
-
-
 ---
 
 ### 1789. TianxingChen/Embodied-AI-Guide
@@ -2491,9 +2302,6 @@ Nightingale 之于监控和警报，就像 Grafana 之于可视化一样。
 
 
 **Topics**：embodied, embodied-ai, guide, robot, robotic, robotics, tutorial
-
-**中文Topics**：体现, 体现人工智能, 指导, 机器人, 机器人, 机器人技术, 教程
-
 
 ---
 
@@ -2521,8 +2329,6 @@ Apache Tomcat
 
 **Topics**：http, java, javaee, network-server, tomcat
 
-
-
 ---
 
 ### 1791. akveo/blur-admin
@@ -2548,8 +2354,6 @@ AngularJS Bootstrap 管理面板框架
 
 
 **Topics**：admin, admin-dashboard, admin-template, admin-theme, admin-ui, angularjs
-
-
 
 ---
 
@@ -2577,8 +2381,6 @@ OpenStock 是昂贵市场平台的开源替代品。跟踪实时价格、设置�
 
 **Topics**：coderabbit, inngest, nextjs, shadcn-ui, stock-market, tailwindcss
 
-
-
 ---
 
 ### 1793. dangrossman/daterangepicker
@@ -2604,8 +2406,6 @@ JavaScript 日期范围、日期和时间选择器组件
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2633,8 +2433,6 @@ Grab the color palette from an image using just Javascript.  Works in the browse
 
 **Topics**：-
 
-
-
 ---
 
 ### 1795. Effect-TS/effect
@@ -2660,8 +2458,6 @@ Build production-ready applications in TypeScript
 
 
 **Topics**：cli, clustering, concurrency, dependency-injection, effect, error-handling, javascript, observability, opentelemetry, platform, schema, typescript, workflows
-
-
 
 ---
 
@@ -2689,8 +2485,6 @@ Associate users with roles and permissions
 
 **Topics**：laravel, permission, php, secure
 
-
-
 ---
 
 ### 1797. ant-design/ant-design-mobile
@@ -2716,8 +2510,6 @@ Essential UI blocks for building mobile web apps.
 
 
 **Topics**：ant-design, antd, antd-mobile, javascript, mobile, react, react-components, typescript
-
-
 
 ---
 
@@ -2745,8 +2537,6 @@ Essential UI blocks for building mobile web apps.
 
 **Topics**：chinese, chinese-word-segmentation, embedding, embeddings, vectors-trained, word-embeddings
 
-
-
 ---
 
 ### 1799. neutraltone/awesome-stock-resources
@@ -2773,8 +2563,6 @@ Essential UI blocks for building mobile web apps.
 
 **Topics**：awesome, awesome-list, font, free-photos, icon-font, icons, list, music, patterns, stock-photography, stock-photos, stock-videos, templates, weather-icons
 
-
-
 ---
 
 ### 1800. Radarr/Radarr
@@ -2800,8 +2588,6 @@ Movie organizer/manager for usenet and torrent users.
 
 
 **Topics**：bittorrent, couchpotato, hacktoberfest, movie, movies, nzb, torrent, usenet
-
-
 
 ---
 

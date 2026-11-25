@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 42 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 42/123 页）
@@ -33,8 +33,6 @@ Fast and Lightweight Logs, Metrics and Traces processor for Linux, BSD, OSX and 
 
 **Topics**：c, cloudnative, data-collector, fluent-bit, fluentd, forwarder, logging, logs, metrics, opentelemetry, prometheus, sql-queries, stream-processing, traces
 
-
-
 ---
 
 ### 4102. jackzhenguo/python-small-examples
@@ -58,9 +56,6 @@ Fast and Lightweight Logs, Metrics and Traces processor for Linux, BSD, OSX and 
 
 
 **Topics**：data-science, machine-learning, python, python-gui, python-web, pytorch, tensorflow
-
-**中文Topics**：数据科学, 机器学习, python, python 图形用户界面, 蟒蛇网络, pytorch, tensorflow
-
 
 ---
 
@@ -88,8 +83,6 @@ A lightweight, lightning-fast, in-process vector database
 
 **Topics**：agent-skills, db, embedded, faiss, hnsw, llm-memory, local, rag, search-engine, semantic-search, similarity-search, vector-database, vector-db
 
-
-
 ---
 
 ### 4104. Chalarangelo/30-seconds-of-python
@@ -115,8 +108,6 @@ Short Python code snippets for all your development needs
 
 
 **Topics**：education, learn-to-code, learning-resources, programming, python3, snippets, snippets-collection, snippets-library
-
-
 
 ---
 
@@ -144,8 +135,6 @@ The adaptive interface system for modern web experiences.
 
 **Topics**：adaptive-ui, animation-library, color-library, component-architecture, component-library, components, design-architecture, design-systems, development-tools, front-end-framework, react, typescript, web-accessibility, web-components, web-components-schemas, web-standards
 
-
-
 ---
 
 ### 4106. sensepost/objection
@@ -171,8 +160,6 @@ The adaptive interface system for modern web experiences.
 
 
 **Topics**：android, framework, frida, instrumentation, ios, mobile, pentest, security
-
-
 
 ---
 
@@ -200,8 +187,6 @@ Fully local web research and report writing assistant
 
 **Topics**：-
 
-
-
 ---
 
 ### 4108. sosedoff/pgweb
@@ -227,8 +212,6 @@ PostgreSQL 数据库的跨平台客户端
 
 
 **Topics**：cross-platform, golang, pgweb, postgresql
-
-
 
 ---
 
@@ -256,8 +239,6 @@ People tracker on the Internet: OSINT analysis and research tool by Jose Pino
 
 **Topics**：flask, footprint, hacking, hacking-tool, jose-pino, osint, phising, python, recognition, security, social-engineering, tracking
 
-
-
 ---
 
 ### 4110. bytedeco/javacv
@@ -283,8 +264,6 @@ OpenCV、FFmpeg 等的 Java 接口
 
 
 **Topics**：computer-vision, ffmpeg, java, javacv, maven, multimedia, opencv, opencv-java
-
-
 
 ---
 
@@ -312,8 +291,6 @@ OpenCV、FFmpeg 等的 Java 接口
 
 **Topics**：cocoapod, glide, hacktoberfest, image, image-cache, priority, react-native, sdwebimage
 
-
-
 ---
 
 ### 4112. mindoc-org/mindoc
@@ -337,9 +314,6 @@ Golang实现的基于beego框架的接口在线文档管理系统
 
 
 **Topics**：beego, document, go, golang, mindoc, smartwiki
-
-**中文Topics**：匹配, 文档, go, 戈兰, 明多克, 智能维基
-
 
 ---
 
@@ -367,8 +341,6 @@ Real-time Geospatial and Geofencing
 
 **Topics**：database, geo, geofences, geospatial, index, location, spatial
 
-
-
 ---
 
 ### 4114. iib0011/omni-tools
@@ -394,8 +366,6 @@ Self-hosted collection of powerful web-based tools for everyday tasks. No ads, n
 
 
 **Topics**：alternative, converter, data-manipulation, developer-tools, devtools, frontend, good-first-issue, image-manipulation, image-processing, javascript, pdf-manipulation, productivity, react, self-hosted, swissarmyknife, tools, typescript, video-manipulation, webapp, website
-
-
 
 ---
 
@@ -423,8 +393,6 @@ GUI image optimizer for Mac
 
 **Topics**：accelerator, gui, image-optimization, imageoptim, mac-app, minification, performace
 
-
-
 ---
 
 ### 4116. bytedance/xgplayer
@@ -450,8 +418,6 @@ A HTML5 video player with a parser that saves traffic
 
 
 **Topics**：dash, flv, flv-parser, fmp4, hls, hls-player, html5-video, html5-video-player, mp4, mp4box, player, video, video-player, videoplayer
-
-
 
 ---
 
@@ -479,8 +445,6 @@ LLM 建立在 Evol Insturct 之上：WizardLM、WizardCoder、WizardMath
 
 **Topics**：-
 
-
-
 ---
 
 ### 4118. gcla/termshark
@@ -506,8 +470,6 @@ A terminal UI for tshark, inspired by Wireshark
 
 
 **Topics**：go, golang, gowid, pcap, tcell, tshark, tui, wireshark
-
-
 
 ---
 
@@ -535,8 +497,6 @@ Your Gateway to Embedded Software Development Excellence :alien:
 
 **Topics**：arduino, arm, avr, build-system, cmsis, debugging, embedded, esp32, esp8266, firmware, ide, iot, libraries, microcontroller, package-manager, platformio, risc-v, rtos, unit-testing, zephyr-rtos
 
-
-
 ---
 
 ### 4120. linebender/druid
@@ -562,8 +522,6 @@ A data-first Rust-native UI design toolkit.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -591,8 +549,6 @@ A powerful and user-friendly binary analysis platform!
 
 **Topics**：analysis, angr, binary, hacktoberfest
 
-
-
 ---
 
 ### 4122. xonsh/xonsh
@@ -618,8 +574,6 @@ A powerful and user-friendly binary analysis platform!
 
 
 **Topics**：anthropic, claude, claude-code, cmux, data-engineering, data-scientists, devops, devsecops, hyper, iterm2, kitty, nix, nixos, python-automation, raspberry-pi, security-automation, vscode-extension, wezterm, xonsh
-
-
 
 ---
 
@@ -647,9 +601,6 @@ The future of online communications.
 
 **Topics**：str8c, tox
 
-**中文Topics**：字符串8c, 毒性
-
-
 ---
 
 ### 4124. doublespeakgames/adarkroom
@@ -675,8 +626,6 @@ A Dark Room - A Minimalist Text Adventure
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -704,8 +653,6 @@ A Dark Room - A Minimalist Text Adventure
 
 **Topics**：blog, comments, comments-widget, github, utterances
 
-
-
 ---
 
 ### 4126. czy36mengfei/tensorflow2_tutorials_chinese
@@ -731,8 +678,6 @@ tensorflow2中文教程，持续更新(当前版本:tensorflow2.0)，标签：te
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -760,8 +705,6 @@ MariaDB 服务器是社区开发的 MySQL 服务器分支。 MariaDB 由原始 M
 
 **Topics**：amazon-web-services, database, fulltext-search, galera, geographical-information-system, innodb, json, mariadb, mysql, nearest-neighbor-search, rdbms, relational-databases, sql, storage-engine, vector-database
 
-
-
 ---
 
 ### 4128. fishaudio/Bert-VITS2
@@ -787,8 +730,6 @@ vits2 backbone with multilingual-bert
 
 
 **Topics**：agent, bert, bert-vits, bert-vits2, fish, fish-speech, llm, tts, vits, vits2, vocoder
-
-
 
 ---
 
@@ -816,8 +757,6 @@ reNgine 是一个用于 Web 应用程序的自动化侦察框架，重点是通�
 
 **Topics**：bug-bounty, bugbounty, hacking, information-gathering, infosec, osint, penetration-testing, pentesting, recon, recon-engine, reconnaissance, rengine, scanner, scanner-web, scanning, security-tools
 
-
-
 ---
 
 ### 4130. Dr-TSNG/ZygiskNext
@@ -843,8 +782,6 @@ Zygisk 的独立实现
 
 
 **Topics**：android, kernelsu, magisk
-
-
 
 ---
 
@@ -872,8 +809,6 @@ Awesome curated collection of images and prompts generated by GPT-4o and gpt-ima
 
 **Topics**：ai-art, ai-image-examples, anime-ai-art, awesome-list, cartoon-style, curated-collection, generative-art, ghibli-style, gpt-4o, gpt-image-1, image-generation, openai, prompt-engineering, prompts, text-to-image
 
-
-
 ---
 
 ### 4132. scratchfoundation/scratch-gui
@@ -899,8 +834,6 @@ Graphical User Interface for creating and running Scratch 3.0 projects.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -928,8 +861,6 @@ A curated list of practical financial machine learning tools and applications.
 
 **Topics**：algorithmic-trading, cryptocurrency, finance, investment, quant, quantitative-finance, stock-market, trading-strategies
 
-
-
 ---
 
 ### 4134. BetterDiscord/BetterDiscord
@@ -955,8 +886,6 @@ Better Discord 通过新功能增强了 Discord 桌面应用程序。
 
 
 **Topics**：betterdiscord, discord
-
-
 
 ---
 
@@ -984,8 +913,6 @@ Raft共识协议的Golang实现
 
 **Topics**：-
 
-
-
 ---
 
 ### 4136. home-assistant/frontend
@@ -1011,8 +938,6 @@ Raft共识协议的Golang实现
 
 
 **Topics**：frontend, hacktoberfest, home-assistant, home-automation, lit-element, polymer, webcomponents
-
-
 
 ---
 
@@ -1040,8 +965,6 @@ Swap GPT for any LLM by changing a single line of code. Xinference lets you run 
 
 **Topics**：artificial-intelligence, chatglm, deployment, flan-t5, gemma, ggml, glm4, inference, llama, llama3, llamacpp, llm, machine-learning, mistral, openai-api, pytorch, qwen, vllm, whisper, wizardlm
 
-
-
 ---
 
 ### 4138. modelcontextprotocol/modelcontextprotocol
@@ -1067,8 +990,6 @@ Specification and documentation for the Model Context Protocol
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1096,8 +1017,6 @@ NVIDIA Cosmos 是一个包含世界模型、数据集和工具的开放平台，
 
 **Topics**：-
 
-
-
 ---
 
 ### 4140. jeecgboot/jimureport
@@ -1121,9 +1040,6 @@ NVIDIA Cosmos 是一个包含世界模型、数据集和工具的开放平台，
 
 
 **Topics**：ai, bi, bigscreen, birt, data-analysis, data-visualization, dataease, datav, echart, finereport, highcharts, ireport, jasperreport, metabase, print, redash, report, superset, tableau, text2sql
-
-**中文Topics**：ai, 双, 大屏幕, 伯特, 数据分析, 数据可视化, 数据易, 数据电视, 埃图表, 罚款报告, 高图表, 报告, 贾斯珀报告, metabase, 打印, 红达什, 报告, 超组, 画面, 文本2SQL
-
 
 ---
 
@@ -1151,8 +1067,6 @@ Mega list of 1 on 1 meeting questions compiled from a variety to sources
 
 **Topics**：management
 
-
-
 ---
 
 ### 4142. anthropics/claude-code-action
@@ -1176,8 +1090,6 @@ Mega list of 1 on 1 meeting questions compiled from a variety to sources
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1205,8 +1117,6 @@ Mega list of 1 on 1 meeting questions compiled from a variety to sources
 
 **Topics**：algo-trading, algorithmic-trading, backtesting, backtesting-engine, backtesting-frameworks, backtesting-trading-strategies, finance, financial-markets, forex, forex-trading, framework, hacktoberfest, investing, investment, investment-strategies, stocks, trading, trading-algorithms, trading-simulator, trading-strategies
 
-
-
 ---
 
 ### 4144. owid/covid-19-data
@@ -1232,8 +1142,6 @@ Data on COVID-19 (coronavirus) cases, deaths, hospitalizations, tests • All co
 
 
 **Topics**：coronavirus, covid, covid-19, sars-cov-2
-
-
 
 ---
 
@@ -1261,8 +1169,6 @@ Data on COVID-19 (coronavirus) cases, deaths, hospitalizations, tests • All co
 
 **Topics**：api, api-platform, framework, frankenphp, graphql, graphql-server, hydra-api, hypermedia-api, hypermedia-client, jamstack, json-ld, mercure, nextjs, openapi, php, react, rest, symfony, symfony-bundle, vulcain
 
-
-
 ---
 
 ### 4146. AGWA/git-crypt
@@ -1289,8 +1195,6 @@ git 中的透明文件加密
 
 **Topics**：-
 
-
-
 ---
 
 ### 4147. john-smilga/react-projects
@@ -1314,8 +1218,6 @@ git 中的透明文件加密
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1343,8 +1245,6 @@ git 中的透明文件加密
 
 **Topics**：c-plus-plus, cpp, cross-platform, iot, microservices, oatpp, webframework, webserver, zero-dependency
 
-
-
 ---
 
 ### 4149. themesberg/flowbite
@@ -1371,8 +1271,6 @@ Open-source UI component library and front-end development framework based on Ta
 
 **Topics**：components, css, design-system, eslint, figma, flowbite, html, hugo, javascript, prettier, tailwind, tailwindcss, typescript, ui-components, ui-framework, ui-library, webpack
 
-
-
 ---
 
 ### 4150. jobbole/awesome-javascript-cn
@@ -1396,9 +1294,6 @@ JavaScript 资源大全中文版，内容包括：包管理器、加载器、测
 
 
 **Topics**：javascript
-
-**中文Topics**：javascript
-
 
 ---
 
@@ -1426,8 +1321,6 @@ Clojure 到 JS 编译器
 
 **Topics**：-
 
-
-
 ---
 
 ### 4152. esnet/iperf
@@ -1453,8 +1346,6 @@ iperf3：TCP、UDP 和 SCTP 网络带宽测量工具
 
 
 **Topics**：iperf3
-
-
 
 ---
 
@@ -1482,8 +1373,6 @@ Python client for Baidu Yun (Personal Cloud Storage) 百度云/百度网盘Pytho
 
 **Topics**：-
 
-
-
 ---
 
 ### 4154. klzgrad/naiveproxy
@@ -1509,8 +1398,6 @@ Make a fortune quietly
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1538,8 +1425,6 @@ MicroK8s 是一种小型、快速、单包 Kubernetes，适用于数据中心和
 
 **Topics**：cicd, developer-workstations, hacktoberfest, iot, k8s, kubernetes, snap
 
-
-
 ---
 
 ### 4156. telegraf/telegraf
@@ -1565,8 +1450,6 @@ Node.js 的现代 Telegram Bot 框架
 
 
 **Topics**：bot, bot-api, bot-framework, hacktoberfest, middleware, telegraf, telegram, telegram-bot, telegram-bot-api, telegram-bots
-
-
 
 ---
 
@@ -1594,8 +1477,6 @@ Obsessive cheat sheet to favicon sizes/types.
 
 **Topics**：-
 
-
-
 ---
 
 ### 4158. MoonshotAI/kimi-cli
@@ -1621,8 +1502,6 @@ Kimi Code CLI 是您的下一个 CLI 代理。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1650,8 +1529,6 @@ A modern, minimalist portfolio template built with Astro and Tailwind CSS. Perfe
 
 **Topics**：javascript, portfolio, portfolio-template, portfolio-website, sass, skills, template, timeline
 
-
-
 ---
 
 ### 4160. xdissent/ievms
@@ -1677,8 +1554,6 @@ Automated installation of the Microsoft IE App Compat virtual machines
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1706,8 +1581,6 @@ Next-gen, highly customizable content editor for the browser - based on React an
 
 **Topics**：editor, react, sites, wysiwyg-editor
 
-
-
 ---
 
 ### 4162. macfuse/macfuse
@@ -1733,8 +1606,6 @@ macFUSE 伞式存储库
 
 
 **Topics**：macfuse
-
-
 
 ---
 
@@ -1762,8 +1633,6 @@ macFUSE 伞式存储库
 
 **Topics**：bogus, c-sharp, csharp, data, data-access-layer, data-generator, database, dotnet, fake, faker, generator, poco, seed, test-data
 
-
-
 ---
 
 ### 4164. seatgeek/fuzzywuzzy
@@ -1790,8 +1659,6 @@ Python 中的模糊字符串匹配
 
 **Topics**：-
 
-
-
 ---
 
 ### 4165. Sitoi/dailycheckin
@@ -1815,9 +1682,6 @@ Python 中的模糊字符串匹配
 
 
 **Topics**：acfun, aliyundrive, baidu, bilibili, chatgpt, checkin, dailycheckin, docker, imaotai, iqiyi, kgqq, mimotion, pypi, python, qinglong, signin, smzdm, tieba, v2ex, youdaonote
-
-**中文Topics**：阿卡芬, 阿里云盘, 百度, 胆汁, 聊天室, 报到, 每日签到, docker, imaotai, 爱奇艺, 克格克, 动作, 皮皮, python, qinglong, 符号, smzdm, 你吃, v2ex, youdaonote
-
 
 ---
 
@@ -1845,8 +1709,6 @@ Use Prometheus to monitor Kubernetes and applications running on Kubernetes
 
 **Topics**：alerts, cluster-monitoring, dashboards, hacktoberfest, kubernetes, operator, prometheus, prometheus-operator
 
-
-
 ---
 
 ### 4167. ThreeDotsLabs/watermill
@@ -1873,9 +1735,6 @@ Building event-driven applications the easy way in Go.
 
 **Topics**：cqrs, event-driven, event-sourcing, events, go, golang, kafka, nats, rabbitmq, reactive, sagas, stream-processing, watermill
 
-**中文Topics**：cqrs, 事件驱动, 事件溯源, 活动, go, 戈兰, kafka, nats, rabbitmq, 反应性, 传奇, 流处理, 水磨坊
-
-
 ---
 
 ### 4168. Unity-Technologies/EntityComponentSystemSamples
@@ -1899,8 +1758,6 @@ Building event-driven applications the easy way in Go.
 
 
 **Topics**：auto-vectorisation, auto-vectorization, burst, component, containers, csharp, documentation, ecs, entity, high, jobs, multicore, multicore-processors, multicore-programming, native, performance, simd, system, tutorials, unity3d
-
-
 
 ---
 
@@ -1928,8 +1785,6 @@ ChatRWKV 类似于 ChatGPT，但由 RWKV（100% RNN）语言模型提供支持�
 
 **Topics**：chatbot, chatgpt, language-model, pytorch, rnn, rwkv
 
-
-
 ---
 
 ### 4170. khuedoan/homelab
@@ -1955,8 +1810,6 @@ Fully automated homelab from empty disk to running services with a single comman
 
 
 **Topics**：ansible, argocd, devops, docker, fedora, gitops, helm, home-operations, homelab, k3s, k8s-at-home, kubernetes, netboot, pxe, self-hosting, terraform
-
-
 
 ---
 
@@ -1984,8 +1837,6 @@ Override create-react-app webpack configs without ejecting
 
 **Topics**：config, create-react-app, eject, never, react, webpack
 
-
-
 ---
 
 ### 4172. ybq/Android-SpinKit
@@ -2012,8 +1863,6 @@ Android加载动画
 
 **Topics**：android-loading, animation, loading, loading-view, progress-bar, spinkit, spinner
 
-
-
 ---
 
 ### 4173. bingoogolapple/BGAQRCode-Android
@@ -2037,9 +1886,6 @@ QRCode 扫描二维码、扫描条形码、相册获取图片后识别、生成�
 
 
 **Topics**：qrcode, qrcode-android, qrcode-generator, qrcode-scanner
-
-**中文Topics**：二维码, 二维码-android, 二维码生成器, 二维码扫描仪
-
 
 ---
 
@@ -2067,9 +1913,6 @@ An operating system designed for hosting containers
 
 **Topics**：containers, linux, operating-system, rust
 
-**中文Topics**：容器, linux, 操作系统, rust
-
-
 ---
 
 ### 4175. TheAlgorithms/C-Sharp
@@ -2095,8 +1938,6 @@ All algorithms implemented in C#.
 
 
 **Topics**：algorithm, algorithms, algorithms-and-data-structures, c-sharp, data-structures, hacktoberfest
-
-
 
 ---
 
@@ -2124,8 +1965,6 @@ Command-line tool that allows searching and downloading app packages (known as i
 
 **Topics**：apple, appstore, cli, command-line, command-line-tool, go, golang, golang-library, ios, ipa, itunes, macos, research, reverse-engineering, security, swift, tool
 
-
-
 ---
 
 ### 4177. davidkimai/Context-Engineering
@@ -2152,8 +1991,6 @@ Command-line tool that allows searching and downloading app packages (known as i
 
 **Topics**：-
 
-
-
 ---
 
 ### 4178. 0voice/linux_kernel_wiki
@@ -2177,9 +2014,6 @@ linux内核学习资料：200+经典内核文章，100+内核论文，50+内核�
 
 
 **Topics**：kernel, linux, linux-kernel, linux-kernel-module
-
-**中文Topics**：核心, linux, Linux内核, Linux 内核模块
-
 
 ---
 
@@ -2207,8 +2041,6 @@ Microsoft Azure PowerShell
 
 **Topics**：arm, azure, microsoft, microsoft-azure-powershell, powershell
 
-
-
 ---
 
 ### 4180. gao-sun/eul
@@ -2234,8 +2066,6 @@ Microsoft Azure PowerShell
 
 
 **Topics**：app, macos, monitor, monitoring, status-monitoring, statusbar, swiftui
-
-
 
 ---
 
@@ -2263,8 +2093,6 @@ Microsoft Azure PowerShell
 
 **Topics**：api, aws, bash, ci, cloudera, devops, docker, gcp, git, github, hacktoberfest, hadoop, jenkins, kafka, kubernetes, linux, mysql, perl, postgresql, terraform
 
-
-
 ---
 
 ### 4182. falcosecurity/falco
@@ -2290,8 +2118,6 @@ Cloud Native Runtime Security
 
 
 **Topics**：cloud-native, cncf, cncf-project, containers, ebpf, falco, hacktoberfest, kubernetes, runtime-security, security
-
-
 
 ---
 
@@ -2319,8 +2145,6 @@ List of "only yours" cloud services for everyday needs :black_flag:
 
 **Topics**：awesome, awesome-list, list, open-source, self-hosted
 
-
-
 ---
 
 ### 4184. shellphish/how2heap
@@ -2346,8 +2170,6 @@ A repository for learning various heap exploitation techniques.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2375,8 +2197,6 @@ H2O 是一个开源、分布式、快速且可扩展的机器学习平台：深�
 
 **Topics**：automl, big-data, data-science, deep-learning, distributed, ensemble-learning, gbm, gpu, h2o, h2o-automl, hadoop, java, machine-learning, naive-bayes, opensource, pca, python, r, random-forest, spark
 
-
-
 ---
 
 ### 4186. LaurieWired/GhidraMCP
@@ -2402,8 +2222,6 @@ Ghidra 的 MCP 服务器
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2431,8 +2249,6 @@ Python 数据。 Leaflet.js 地图。
 
 **Topics**：data-science, data-visualization, javascript, maps, python
 
-
-
 ---
 
 ### 4188. facebook/proxygen
@@ -2459,8 +2275,6 @@ C++ HTTP 库的集合，包括易于使用的 HTTP 服务器。
 
 **Topics**：-
 
-
-
 ---
 
 ### 4189. ripperhe/Bob
@@ -2484,9 +2298,6 @@ Bob 是一款 macOS 平台的翻译和 OCR 软件。
 
 
 **Topics**：bobapp, chatgpt, deepseek, doubao, ernie, gemini, groq, hunyuan, kimi, macos, ocr, openai, qwen, translate, translation, translator, zhipuai
-
-**中文Topics**：鲍巴普, 聊天室, 深度搜索, doubao, 厄尼, gemini, 希腊语, hunyuan, 作为, macos, ocr, openai, qwen, 翻译, 翻译, 翻译者, zhipuai
-
 
 ---
 
@@ -2514,8 +2325,6 @@ Web-based notebook that enables data-driven, interactive data analytics and coll
 
 **Topics**：big-data, database, flink, java, javascript, nosql, scala, spark, zeppelin
 
-
-
 ---
 
 ### 4191. purifycss/purifycss
@@ -2541,8 +2350,6 @@ Remove unused CSS. Also works with single-page apps.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2570,8 +2377,6 @@ Tools and Techniques for Red Team / Penetration Testing
 
 **Topics**：cheatsheet, cybersecurity, enumeration, hacking, linux, mitre-attack, payload, penetration-testing, pentest, pentest-tools, red-team, red-team-tools, redteam, resources, security-tools, tools, windows
 
-
-
 ---
 
 ### 4193. vvbbnn00/WARP-Clash-API
@@ -2597,8 +2402,6 @@ Tools and Techniques for Red Team / Penetration Testing
 
 
 **Topics**：clash, cloudflare, docker, docker-compose, flask, shadowrocket, warp, warp-plus
-
-
 
 ---
 
@@ -2626,8 +2429,6 @@ Beautiful map components. 100% Free, Zero config, one command setup.
 
 **Topics**：-
 
-
-
 ---
 
 ### 4195. MassTransit/MassTransit
@@ -2653,8 +2454,6 @@ Distributed Application Framework for .NET
 
 
 **Topics**：azure-service-bus, c-sharp, dotnet, masstransit, messaging, nuget, rabbitmq, sqs
-
-
 
 ---
 
@@ -2682,9 +2481,6 @@ Deep universal probabilistic programming with Python and PyTorch
 
 **Topics**：bayesian, bayesian-inference, deep-learning, machine-learning, probabilistic-modeling, probabilistic-programming, python, pytorch, variational-inference
 
-**中文Topics**：贝叶斯, 贝叶斯推理, 深度学习, 机器学习, 概率建模, 概率编程, python, pytorch, 变分推理
-
-
 ---
 
 ### 4197. mediaelement/mediaelement
@@ -2710,8 +2506,6 @@ HTML5 <audio> 或 <video> 播放器支持 MP4、WebM 和 MP3 以及 HLS、Dash�
 
 
 **Topics**：dash, flash, hls, html5, html5-audio, html5-video, html5-video-player, mp3, mp4, streaming, video
-
-
 
 ---
 
@@ -2739,8 +2533,6 @@ A system-level, binary package and environment manager running on all major oper
 
 **Topics**：conda, package-management, python
 
-
-
 ---
 
 ### 4199. PanDownloadServer/Server
@@ -2764,8 +2556,6 @@ PanDownload的个人维护版本
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2792,8 +2582,6 @@ PanDownload的个人维护版本
 
 
 **Topics**：3d-gaussian-splatting, 3dgs, gaussian-splatting, pcui, playcanvas, typescript, webgl, webgpu
-
-
 
 ---
 

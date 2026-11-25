@@ -1,7 +1,7 @@
 # 💻 Nushell 热门项目
 
 > 使用 Nushell 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1** 个项目
 
@@ -32,8 +32,6 @@ A community trust management system based on explicit vouches to participate.
 
 
 **Topics**：-
-
-
 
 ---
 

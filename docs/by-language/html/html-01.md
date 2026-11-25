@@ -1,7 +1,7 @@
 # 💻 HTML 热门项目 - 第 1 页
 
 > 使用 HTML 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **328** 个项目
 （第 1/4 页）
@@ -33,9 +33,6 @@
 
 **Topics**：awesome-list, computer-science, courses, curriculum
 
-**中文Topics**：精选列表, 计算机科学, 课程, 课程
-
-
 ---
 
 ### 2. octocat/Spoon-Knife
@@ -61,8 +58,6 @@ This repo is for demonstration purposes only.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -90,9 +85,6 @@ f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co
 
 **Topics**：ai, artificial-intelligence, awesome-list, chatgpt, chatgpt-prompts, claude, gemini, gpt, gpt-4, llm, machine-learning, nextjs, open-source, openai, prompt-engineering, prompts, prompts-chat, typescript
 
-**中文Topics**：ai, 人工智能, 精选列表, chatgpt, chatgpt提示词, claude, gemini, gpt, gpt-4, llm, 机器学习, nextjs, 开源, openai, 提示工程, 提示词, prompts-chat, typescript
-
-
 ---
 
 ### 4. DigitalPlatDev/FreeDomain
@@ -118,9 +110,6 @@ DigitalPlat FreeDomain：人人免费域名。
 
 
 **Topics**：digitalplat, domain, domain-platform, domainname, domains, free, freedomain
-
-**中文Topics**：digitalplat, 域名, 域名平台, 域名, 域名, 免费, 免费域名
-
 
 ---
 
@@ -148,9 +137,6 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 **Topics**：awesome-list, free-for-developers
 
-**中文Topics**：精选列表, 开发者免费资源
-
-
 ---
 
 ### 6. wesbos/JavaScript30
@@ -177,8 +163,6 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 **Topics**：-
 
-
-
 ---
 
 ### 7. PKUFlyingPig/cs-self-learning
@@ -202,8 +186,6 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -231,9 +213,6 @@ from vibe coding to agentic engineering - practice makes claude perfect
 
 **Topics**：agentic-ai, agentic-coding, agentic-engineering, agentic-workflow, ai, ai-agents, anthropic, best-practices, boris, claude, claude-ai, claude-code, claude-code-agents, claude-code-best-practices, claude-code-commands, claude-code-skills, context-engineering, pakistan, pakistani-developer, vibe-coding
 
-**中文Topics**：agentic-ai, agentic-coding, agentic-engineering, agentic-workflow, ai, ai-agents, anthropic, 最佳实践, boris, claude, claude-ai, claude-code, claude-code-agents, claude-code-best-practices, claude-code-commands, claude-code-skills, context-engineering, pakistan, pakistani-developer, vibe-coding
-
-
 ---
 
 ### 9. google/styleguide
@@ -259,9 +238,6 @@ Google发起的开源项目的风格指南
 
 
 **Topics**：cpplint, style-guide, styleguide
-
-**中文Topics**：cpplint, 风格指南, styleguide
-
 
 ---
 
@@ -289,9 +265,6 @@ Awesome Docker Compose samples
 
 **Topics**：awesome, awesome-list, docker-compose
 
-**中文Topics**：精选, 精选列表, docker-compose
-
-
 ---
 
 ### 11. square/retrofit
@@ -318,9 +291,6 @@ A type-safe HTTP client for Android and the JVM
 
 **Topics**：android, java
 
-**中文Topics**：android, java
-
-
 ---
 
 ### 12. QSCTech/zju-icicles
@@ -345,8 +315,6 @@ A type-safe HTTP client for Android and the JVM
 
 **Topics**：-
 
-
-
 ---
 
 ### 13. fengdu78/Coursera-ML-AndrewNg-Notes
@@ -370,9 +338,6 @@ A type-safe HTTP client for Android and the JVM
 
 
 **Topics**：coursera, machine-learning
-
-**中文Topics**：课程, 机器学习
-
 
 ---
 
@@ -400,8 +365,6 @@ A type-safe HTTP client for Android and the JVM
 
 **Topics**：algolia, algolia-search, github-pages, jekyll, jekyll-theme, lunr, ruby-gem, theme
 
-
-
 ---
 
 ### 15. PKUanonym/REKCARC-TSC-UHT
@@ -427,9 +390,6 @@ A type-safe HTTP client for Android and the JVM
 
 
 **Topics**：computer-science, course, course-assignment, course-project, tsinghua-university
-
-**中文Topics**：computer-science, course, course-assignment, course-project, tsinghua-university
-
 
 ---
 
@@ -457,9 +417,6 @@ Tabler是一款基于Bootstrap构建的免费开源HTML管理后台UI套件
 
 **Topics**：admin-dashboard, adminpanel, boilerplate-template, bootstrap, bootstrap4-theme, bootstrap5, css, dashboard, dashboard-templates, dashboards, html, html5, jekyll, modular, sass, scss, sponsors, themes, ui-kit, uikit
 
-**中文Topics**：管理后台, 管理面板, 样板模板, bootstrap, bootstrap4主题, bootstrap5, css, 仪表盘, 仪表盘模板, 仪表盘, html, html5, jekyll, 模块化, sass, scss, 赞助商, 主题, ui套件, uikit
-
-
 ---
 
 ### 17. mdn/learning-area
@@ -485,8 +442,6 @@ MDN 学习区的 GitHub 存储库。
 
 
 **Topics**：learning, learning-js, learning-to-code, mdn-docs
-
-
 
 ---
 
@@ -514,9 +469,6 @@ Material Design Components in HTML/CSS/JS
 
 **Topics**：material, material-components, material-design, material-design-lite, mdl
 
-**中文Topics**：material, material-components, material-design, material-design-lite, mdl
-
-
 ---
 
 ### 19. opentofu/manifesto
@@ -542,8 +494,6 @@ OpenTF 宣言表达了对 HashiCorp 将 Terraform 许可证从开源协议转为
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -571,8 +521,6 @@ The most advanced responsive front-end framework in the world. Quickly create pr
 
 **Topics**：-
 
-
-
 ---
 
 ### 21. github/opensource.guide
@@ -598,8 +546,6 @@ The most advanced responsive front-end framework in the world. Quickly create pr
 
 
 **Topics**：best-practices, documentation, hacktoberfest, open-source, oss, tutorial
-
-
 
 ---
 
@@ -627,8 +573,6 @@ A UI library by WeChat official design team, includes the most useful widgets/mo
 
 **Topics**：mobile-web, style, wechat, weui
 
-
-
 ---
 
 ### 23. aishwaryanr/awesome-generative-ai-guide
@@ -654,9 +598,6 @@ A one stop repository for generative AI research updates, interview resources, n
 
 
 **Topics**：awesome, awesome-list, generative-ai, interview-questions, large-language-models, llms, notebook-jupyter, vision-and-language
-
-**中文Topics**：["awesome", "awesome-list", "generative-ai", "interview-questions", "large-language-models", "llms", "notebook-jupyter", "vision-and-language"]
-
 
 ---
 
@@ -684,8 +625,6 @@ Mastering Bitcoin 3rd Edition - Programming the Open Blockchain
 
 **Topics**：bitcoin, bitcoin-api, blockchain, oreilly, oreilly-books
 
-
-
 ---
 
 ### 25. alpinejs/alpine
@@ -711,8 +650,6 @@ A rugged, minimal framework for composing JavaScript behavior in your markup.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -740,8 +677,6 @@ A beautiful, simple, clean, and responsive Jekyll theme for academics
 
 **Topics**：academic, academic-website, github-pages, hacktoberfest, jekyll, jekyll-blog, jekyll-theme, personal-website, portfolio-website, theme
 
-
-
 ---
 
 ### 27. facebookresearch/fastText
@@ -767,9 +702,6 @@ Library for fast text representation and classification.
 
 
 **Topics**：-
-
-**中文Topics**：[]
-
 
 ---
 
@@ -797,9 +729,6 @@ OpenWrt 的 Clash 客户端
 
 **Topics**：clash, luci, mihomo, openclash, openwrt, shadowsocks, snell, v2ray, vmess
 
-**中文Topics**：["clash", "luci", "mihomo", "openclash", "openwrt", "shadowsocks", "snell", "v2ray", "vmess"]
-
-
 ---
 
 ### 29. wilsonfreitas/awesome-quant
@@ -825,9 +754,6 @@ A curated list of insanely awesome libraries, packages and resources for Quants 
 
 
 **Topics**：algorithmic-trading-engine, algorithmic-trading-library, algotrading, arbitrage-bot, awesome, awesome-list, finance, finance-api, financial-data, financial-instruments, google-finance, quant, quantitative-finance, quantitative-trading, stock-data, technical-analysis, trading-algorithms, trading-bot, trading-strategies, yahoo-finance
-
-**中文Topics**：["algorithmic-trading-engine", "algorithmic-trading-library", "algotrading", "arbitrage-bot", "awesome", "awesome-list", "finance", "finance-api", "financial-data", "financial-instruments", "google-finance", "quant", "quantitative-finance", "quantitative-trading", "stock-data", "technical-analysis", "trading-algorithms", "trading-bot", "trading-strategies", "yahoo-finance"]
-
 
 ---
 
@@ -855,8 +781,6 @@ Modern JavaScript Tutorial
 
 **Topics**：english, javascript, tutorial
 
-
-
 ---
 
 ### 31. ColorlibHQ/gentelella
@@ -882,8 +806,6 @@ Free Bootstrap 5 Admin Dashboard Template
 
 
 **Topics**：admin, admin-dashboard, admin-dashboard-template, admin-dashboard-ui, admin-panel, admin-template, admin-ui, bootstrap, bootstrap-5, bootstrap-5-admin-template, bootstrap-5-dashboard, bootstrap-5-template, bootstrap-admin-panel, colorlib, css, dashboard, dashboard-template, dashboard-templates, html, html-template
-
-
 
 ---
 
@@ -911,9 +833,6 @@ A curated list of awesome warez and piracy links
 
 **Topics**：audiobooks, awesome-list, comics, ebooks, movies, music, piracy, tv, warez
 
-**中文Topics**：["audiobooks", "awesome-list", "comics", "ebooks", "movies", "music", "piracy", "tv", "warez"]
-
-
 ---
 
 ### 33. dwmkerr/hacker-laws
@@ -939,8 +858,6 @@ A curated list of awesome warez and piracy links
 
 
 **Topics**：coding, computerscience, laws, principles
-
-
 
 ---
 
@@ -968,8 +885,6 @@ A curated list of awesome warez and piracy links
 
 **Topics**：blog, github-pages, jekyll, jekyll-theme, jekyll-themes, responsive, ruby-gem, static-site-generator
 
-
-
 ---
 
 ### 35. fengdu78/deeplearning_ai_books
@@ -994,9 +909,6 @@ deeplearning.ai（吴恩达老师的深度学习课程笔记及资源）
 
 **Topics**：deeplearning-ai
 
-**中文Topics**：深度学习人工智能
-
-
 ---
 
 ### 36. liguodongiot/llm-action
@@ -1020,9 +932,6 @@ deeplearning.ai（吴恩达老师的深度学习课程笔记及资源）
 
 
 **Topics**：llm, llm-inference, llm-serving, llm-training, llmops
-
-**中文Topics**：llm, LLM推理, LLM服务, LLM培训, 莫普斯
-
 
 ---
 
@@ -1050,8 +959,6 @@ deeplearning.ai（吴恩达老师的深度学习课程笔记及资源）
 
 **Topics**：applications, awesome-list, cli-app, cross-platform, desktop-environment, free, freeware-icon, gui-app, icon-theme, linux, linux-app, linux-desktop, linux-resource, open-source, oss-icon, software, tools, ubuntu-linux
 
-
-
 ---
 
 ### 38. TeamStuQ/skill-map
@@ -1075,9 +982,6 @@ deeplearning.ai（吴恩达老师的深度学习课程笔记及资源）
 
 
 **Topics**：programmer, skillmap, stuq
-
-**中文Topics**：程序员, 技能图, 斯图克
-
 
 ---
 
@@ -1105,8 +1009,6 @@ Deprecated - Chosen is a library for making long, unwieldy select boxes more fri
 
 **Topics**：deprecated, not-maintained
 
-
-
 ---
 
 ### 40. davideuler/architecture.of.internet-product
@@ -1130,9 +1032,6 @@ Deprecated - Chosen is a library for making long, unwieldy select boxes more fri
 
 
 **Topics**：architecture, architecture-guidelines, architecture-of-internet-product, chatgpt, dall-e-3, gpt, gpt-4, internet-architecutre, llm, sora
-
-**中文Topics**：建筑学, 架构指南, 互联网产品架构, 聊天室, 从-和-3, gpt, gpt-4, 互联网架构师, llm, 索拉
-
 
 ---
 
@@ -1160,8 +1059,6 @@ Un blog increíble para el curso de Git y Github de Platzi
 
 **Topics**：-
 
-
-
 ---
 
 ### 42. dibingfa/flash-linux0.11-talk
@@ -1185,8 +1082,6 @@ Un blog increíble para el curso de Git y Github de Platzi
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1214,8 +1109,6 @@ Kubernetes 网站和文档存储库：
 
 **Topics**：-
 
-
-
 ---
 
 ### 44. Polymer/polymer
@@ -1242,8 +1135,6 @@ Our original Web Component library.
 
 **Topics**：-
 
-
-
 ---
 
 ### 45. adams549659584/go-proxy-bingai
@@ -1267,8 +1158,6 @@ Our original Web Component library.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1296,8 +1185,6 @@ An automated phishing tool with 30+ templates. This Tool is made for educational
 
 **Topics**：htr-tech, phisher, phishing, phishing-attacks, phishing-pages, zphisher
 
-
-
 ---
 
 ### 47. eooce/nodejs-argo
@@ -1321,9 +1208,6 @@ nodejs-argo是一个强大的Argo隧道部署工具，专为PaaS平台和游戏�
 
 
 **Topics**：argo, cfip, trojan-ws-tls, tunnel, vless-ws-tls, vmess-ws-tls, xray
-
-**中文Topics**：阿尔戈, cfip, ws-tls木马, 隧道, vless-ws-tls, vmess-ws-tls, xray
-
 
 ---
 
@@ -1351,8 +1235,6 @@ Font files available from Google Fonts, and a public issue tracker for all thing
 
 **Topics**：-
 
-
-
 ---
 
 ### 49. WeNeedHome/SummaryOfLoanSuspension
@@ -1376,8 +1258,6 @@ Font files available from Google Fonts, and a public issue tracker for all thing
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1405,8 +1285,6 @@ Stand-alone parallax scrolling library for mobile (Android + iOS) and desktop. N
 
 **Topics**：-
 
-
-
 ---
 
 ### 51. ftlabs/fastclick
@@ -1432,8 +1310,6 @@ Polyfill 可消除具有触摸 UI 的浏览器上的点击延迟
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1461,8 +1337,6 @@ CSS很强大，不需要JS也能做很多事情。
 
 **Topics**：accordion, burger-menu, carousel, counter, css, font, game, hacktoberfest, javascript, popover, textfield, tooltip, treeview
 
-
-
 ---
 
 ### 53. google/web-starter-kit
@@ -1488,8 +1362,6 @@ Web Starter Kit - 多设备网站的工作流程
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1517,8 +1389,6 @@ Create graphics with a hand-drawn, sketchy, appearance
 
 **Topics**：canvas, draw, graphics, html5-canvas, svg, svg-path
 
-
-
 ---
 
 ### 55. uikit/uikit
@@ -1544,8 +1414,6 @@ A lightweight and modular front-end framework for developing fast and powerful w
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1573,8 +1441,6 @@ HTML5 和 CSS3 光标
 
 **Topics**：css3, curso, cursoemvideo, gratis, gustavoguanabara, html5
 
-
-
 ---
 
 ### 57. Chuyu-Team/Dism-Multi-language
@@ -1600,8 +1466,6 @@ Dism++多语言支持&BUG报告
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1629,8 +1493,6 @@ Dism++多语言支持&BUG报告
 
 **Topics**：documentation, hacktoberfest, hass, hassio, home-assistant, jekyll
 
-
-
 ---
 
 ### 59. madrobby/zepto
@@ -1656,8 +1518,6 @@ Zepto.js 是一个适用于现代浏览器的简约 JavaScript 库，具有兼�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1685,8 +1545,6 @@ Emoji for everyone. https://twemoji.twitter.com/
 
 **Topics**：emoji, twemoji
 
-
-
 ---
 
 ### 61. Sjj1024/PakePlus
@@ -1712,8 +1570,6 @@ Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M w
 
 
 **Topics**：pacbao, pake, pakeplus, rust, tauri, tauri2, vue3, webapp
-
-
 
 ---
 
@@ -1741,8 +1597,6 @@ Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M w
 
 **Topics**：-
 
-
-
 ---
 
 ### 63. shengqiangzhang/examples-of-web-crawlers
@@ -1768,8 +1622,6 @@ Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M w
 
 
 **Topics**：agent-pool, crawler, example, fund, multithreading, pyquery, python, selenium, spider, stock, taobao, tmall, wechat, wechat-report, wereader
-
-
 
 ---
 
@@ -1797,8 +1649,6 @@ A minimal, responsive, and feature-rich Jekyll theme for technical writing.
 
 **Topics**：bootstrap, devcontainer, html5, jamstack, jekyll, jekyll-theme, pwa, responsive-web-design, rubygems
 
-
-
 ---
 
 ### 65. desandro/masonry
@@ -1824,8 +1674,6 @@ A minimal, responsive, and feature-rich Jekyll theme for technical writing.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1853,8 +1701,6 @@ A free simple responsive HTML email template
 
 **Topics**：email, email-marketing, email-template, email-templates, html, html-emails, responsive
 
-
-
 ---
 
 ### 67. alchaincyf/huashu-design
@@ -1880,8 +1726,6 @@ Huashu Design · HTML-native design skill for Claude Code · Claude Code 里 HTM
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1909,8 +1753,6 @@ Open-source infrastructure for Computer-Use Agents. Sandboxes, SDKs, and benchma
 
 **Topics**：agent, ai-agent, apple, computer-use, computer-use-agent, containerization, cua, desktop-automation, hacktoberfest, lume, macos, manus, operator, swift, virtualization, virtualization-framework, windows, windows-sandbox
 
-
-
 ---
 
 ### 69. phil-opp/blog_os
@@ -1936,8 +1778,6 @@ Writing an OS in Rust
 
 
 **Topics**：kernel, operating-system, rust, x86-64
-
-
 
 ---
 
@@ -1965,8 +1805,6 @@ Efficient Augmented Reality for the Web - 60fps on mobile!
 
 **Topics**：a-frame, three-js, webar
 
-
-
 ---
 
 ### 71. emilwallner/Screenshot-to-code
@@ -1992,8 +1830,6 @@ A neural network that transforms a design mock-up into a static website.
 
 
 **Topics**：cnn, cnn-keras, deep-learning, encoder-decoder, floydhub, jupyter, jupyter-notebook, keras, lstm, machine-learning, seq2seq
-
-
 
 ---
 
@@ -2021,8 +1857,6 @@ A neural network that transforms a design mock-up into a static website.
 
 **Topics**：blog, blog-theme, clean, fast, feature-rich, grayscale, high-performance, hugo, hugo-blog-theme, hugo-theme, mit-license, multilingual, papermod, portfolio, theme, well-documented
 
-
-
 ---
 
 ### 73. microsoft/dotnet
@@ -2048,8 +1882,6 @@ This repo is the official home of .NET on GitHub. It's a great starting point to
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2077,8 +1909,6 @@ Open-source developer platform to power your entire infra and turn scripts into 
 
 **Topics**：low-code, open-source, platform, postgresql, python, self-hostable, typescript
 
-
-
 ---
 
 ### 75. microsoft/ai-edu
@@ -2104,8 +1934,6 @@ AI education materials for Chinese students, teachers and IT professionals.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2133,9 +1961,6 @@ ECMA-262 的状态、流程和文档
 
 **Topics**：ecmascript, javascript
 
-**中文Topics**：ecmascript, javascript
-
-
 ---
 
 ### 77. StartBootstrap/startbootstrap-sb-admin-2
@@ -2161,8 +1986,6 @@ A free, open source, Bootstrap admin theme created by Start Bootstrap
 
 
 **Topics**：bootstrap, bootstrap-4, bootstrap-template, bootstrap-theme, bootstrap4, free, html, open-source
-
-
 
 ---
 
@@ -2190,8 +2013,6 @@ Modern C++ Programming Course (C++03/11/14/17/20/23/26)
 
 **Topics**：c-plus-plus, code-quality, compilers, course, courses, cpp, cpp-programming, cpp03, cpp11, cpp14, cpp17, cpp20, cpp23, cpp26, debugging, optimization, programming, template
 
-
-
 ---
 
 ### 79. op7418/guizang-ppt-skill
@@ -2217,8 +2038,6 @@ AI 代理 用于生成精美 HTML 幻灯片的技能：社论杂志和瑞士布�
 
 
 **Topics**：ai-agent, claude-code, codex, html-deck, image-generation, ppt, presentation, skill, skills, swiss-design, web-ppt
-
-
 
 ---
 
@@ -2246,8 +2065,6 @@ Drench yourself in Deep Learning, Reinforcement Learning, Machine Learning, Comp
 
 **Topics**：artificial-intelligence-algorithms, artificial-neural-networks, bayesian-statistics, computer-vision, deep-learning, deep-neural-networks, deep-reinforcement-learning, explainable-ai, geometric-deep-learning, graph-neural-networks, machine-learning, medical-imaging, natural-language-processing, optimization, pattern-recognition, probabilistic-graphical-models, probability, reinforcement-learning, speech-recognition, visual-recognition
 
-
-
 ---
 
 ### 81. Unstructured-IO/unstructured
@@ -2273,8 +2090,6 @@ Convert documents to structured data effortlessly. Unstructured is open-source E
 
 
 **Topics**：data-pipelines, deep-learning, document-image-analysis, document-image-processing, document-parser, document-parsing, docx, donut, information-retrieval, langchain, llm, machine-learning, ml, natural-language-processing, nlp, ocr, pdf, pdf-to-json, pdf-to-text, preprocessing
-
-
 
 ---
 
@@ -2302,8 +2117,6 @@ Free Bootstrap Admin & Dashboard Template Built for AI-Assisted Development
 
 **Topics**：admin, admin-dashboard, admin-panel, admin-template, admin-theme, admin-ui, adminlte, bootstrap, bootstrap-admin, bootstrap-admin-dashboard, bootstrap-admin-panel, bootstrap-admin-template, bootstrap-admin-template-free, bootstrap5, bootstrap5-template, css, dashboard, scss, template, theme
 
-
-
 ---
 
 ### 83. Huxpro/huxpro.github.io
@@ -2329,8 +2142,6 @@ My Blog / Jekyll Themes / PWA
 
 
 **Topics**：blog-theme, jekyll-theme, jekyll-themes
-
-
 
 ---
 
@@ -2358,8 +2169,6 @@ Code that'll help you kickstart a personal website that showcases your work as a
 
 **Topics**：-
 
-
-
 ---
 
 ### 85. cf-pages/Telegraph-Image
@@ -2386,8 +2195,6 @@ Image Hosting solution, Flickr/imgur alternative, make it easy for users to shar
 
 **Topics**：cloudflare, cloudflare-pages, flickr, image, image-host, image-hosting, image-sharing, imgur, serverless, telegraph, upload-images
 
-
-
 ---
 
 ### 86. wdndev/llm_interview_note
@@ -2411,9 +2218,6 @@ Image Hosting solution, Flickr/imgur alternative, make it easy for users to shar
 
 
 **Topics**：interview, llm, llm-interview, llms
-
-**中文Topics**：面试, llm, llm面试, 勒姆斯
-
 
 ---
 
@@ -2441,8 +2245,6 @@ Creative Coding: Generative Art, Data visualization, Interaction Design, Resourc
 
 **Topics**：3d-graphics, art, awesome, awesome-list, computer-graphics, creative-coding, data-visualization, design, generative-art, graphics-programming, information-visualization, interaction-design, list, programming-graphics, resources, shaders, webgl
 
-
-
 ---
 
 ### 88. durgeshsamariya/awesome-github-profile-readme-templates
@@ -2469,8 +2271,6 @@ This repository contains best profile readme's for your reference.
 
 **Topics**：github-profile, readme, readme-template
 
-
-
 ---
 
 ### 89. atelier-anchor/smiley-sans
@@ -2494,9 +2294,6 @@ This repository contains best profile readme's for your reference.
 
 
 **Topics**：cjk, cjk-font, font, typeface
-
-**中文Topics**：cjk, 中日韩字体, 字体, 字体
-
 
 ---
 
@@ -2524,8 +2321,6 @@ This repository contains best profile readme's for your reference.
 
 **Topics**：country, country-flags, css, icon-css, svg
 
-
-
 ---
 
 ### 91. rigtorp/awesome-modern-cpp
@@ -2551,8 +2346,6 @@ A collection of resources on modern C++
 
 
 **Topics**：cpp, cpp11, cpp14, cpp17, cpp1z, cpp20
-
-
 
 ---
 
@@ -2580,8 +2373,6 @@ Free cross-platform password manager compatible with KeePass
 
 **Topics**：electron, javascript, keepass, keeweb, password, password-manager, security
 
-
-
 ---
 
 ### 93. microsoft/language-server-protocol
@@ -2607,8 +2398,6 @@ Defines a common protocol for language servers.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2636,8 +2425,6 @@ Community guide to using YubiKey for GnuPG and SSH - protect secrets with hardwa
 
 **Topics**：gnupg, gpg, gpg-agent, gpg-configuration, hardening, pgp, remote-access, rsa-cryptography, security, smartcard, ssh, yubikey
 
-
-
 ---
 
 ### 95. diff-usion/Awesome-Diffusion-Models
@@ -2663,8 +2450,6 @@ Community guide to using YubiKey for GnuPG and SSH - protect secrets with hardwa
 
 
 **Topics**：artificial-intelligence, diffusion-models, generative-model, machine-learning, score-based, score-matching
-
-
 
 ---
 
@@ -2692,8 +2477,6 @@ HTML标准
 
 **Topics**：canvas, eventsource, html, html-standard, standard, storage, whatwg, workers
 
-
-
 ---
 
 ### 97. codewithsadee/vcard-personal-portfolio
@@ -2719,8 +2502,6 @@ vCard 是一个完全响应式的个人作品集网站，可响应所有设备�
 
 
 **Topics**：css, css3, html, personal-website, portfolio, portfolio-website
-
-
 
 ---
 
@@ -2748,8 +2529,6 @@ vCard 是一个完全响应式的个人作品集网站，可响应所有设备�
 
 **Topics**：academic, blog, documentation-tool, github-pages, hugo, hugo-theme, hugoblox, jupyter, landing-page, netlify, page-builder, personal-website, portfolio, r, rmarkdown, rstudio, static-site-generator, vercel, website-builder, website-template
 
-
-
 ---
 
 ### 99. SamHerbert/SVG-Loaders
@@ -2776,8 +2555,6 @@ Loading icons and small animations built with pure SVG.
 
 **Topics**：-
 
-
-
 ---
 
 ### 100. coolwanglu/pdf2htmlEX
@@ -2803,8 +2580,6 @@ Convert PDF to HTML without losing text or format.
 
 
 **Topics**：-
-
-
 
 ---
 

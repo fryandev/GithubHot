@@ -1,7 +1,7 @@
 # 💻 JavaScript 热门项目 - 第 17 页
 
 > 使用 JavaScript 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1823** 个项目
 （第 17/19 页）
@@ -33,8 +33,6 @@ Franz 是一款免费消息应用程序，适用于 WhatsApp、Slack、Messenger
 
 **Topics**：electron, franz, messaging, messenger, office, productivity, slack, telegram, whatsapp
 
-
-
 ---
 
 ### 1602. tommoor/tinycon
@@ -60,8 +58,6 @@ A small library for manipulating the favicon, in particular adding alert bubbles
 
 
 **Topics**：favicon, javascript
-
-
 
 ---
 
@@ -89,8 +85,6 @@ JavaScript 的无依赖发布/订阅
 
 **Topics**：-
 
-
-
 ---
 
 ### 1604. alibaba/butterfly
@@ -116,8 +110,6 @@ JavaScript 的无依赖发布/订阅
 
 
 **Topics**：bpmn, butterfly, connectivity, dag, diagram, diagramming, edge, flow, flow-dag, flow-layout, flowchart, mindmap, react, svg, tree, treemap-diagram, vue
-
-
 
 ---
 
@@ -145,8 +137,6 @@ A tiny javascript library to help printing from the web.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1606. mnfst/awesome-free-llm-apis
@@ -172,8 +162,6 @@ List of Permanent Free LLM API  (API Keys)
 
 
 **Topics**：ai-agents, anthropic, awesome, awesome-list, gemini, llm, llm-router, llm-routing, ollama, openai, openclaw, openclaw-plugin, router
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Free, open-source SQL client for Windows and Mac 🦅
 
 **Topics**：electron, falcon, mysql-client, plotly, postgresql, redshift, sql, visualization
 
-
-
 ---
 
 ### 1608. certd/certd
@@ -226,9 +212,6 @@ Free, open-source SQL client for Windows and Mac 🦅
 
 
 **Topics**：acme, auto, automation, cert, certbot, letencrypt, ssl, ssl-certificate
-
-**中文Topics**：极致, 汽车, 自动化, 证书, 证书机器人, 让加密, 安全套接字层, ssl证书
-
 
 ---
 
@@ -256,8 +239,6 @@ Seamless mapping of class names to CSS modules inside of React components.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1610. MrSwitch/hello.js
@@ -283,8 +264,6 @@ A Javascript RESTFUL API library for connecting with OAuth2 services, such as Go
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -312,8 +291,6 @@ Pepperoni - 适用于 Android 和 iOS 的 React Native 应用程序入门套件
 
 **Topics**：futurice, immutable, jest, pepperoni, react-native, redux, starter-kit
 
-
-
 ---
 
 ### 1612. GoogleTrends/data
@@ -339,8 +316,6 @@ An index of all open-source data
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -368,8 +343,6 @@ A fast, portable, flexible JavaScript component framework
 
 **Topics**：component, framework, frontend, javascript, mvvm, san
 
-
-
 ---
 
 ### 1614. entropic-dev/entropic
@@ -395,8 +368,6 @@ A fast, portable, flexible JavaScript component framework
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -424,8 +395,6 @@ Automated linting of Cascading Stylesheets
 
 **Topics**：-
 
-
-
 ---
 
 ### 1616. Tencent/cherry-markdown
@@ -451,9 +420,6 @@ Automated linting of Cascading Stylesheets
 
 
 **Topics**：editor, javascript, markdown
-
-**中文Topics**：编辑, javascript, 降价
-
 
 ---
 
@@ -481,8 +447,6 @@ Automated linting of Cascading Stylesheets
 
 **Topics**：antsword
 
-
-
 ---
 
 ### 1618. babel/babel-loader
@@ -508,8 +472,6 @@ Automated linting of Cascading Stylesheets
 
 
 **Topics**：babel, loader, webpack
-
-
 
 ---
 
@@ -537,8 +499,6 @@ Static Web Server/Generator/Bundler
 
 **Topics**：-
 
-
-
 ---
 
 ### 1620. standard-things/esm
@@ -564,8 +524,6 @@ Tomorrow's ECMAScript modules today!
 
 
 **Topics**：es6, es6-modules, esm, esmodules, nodejs
-
-
 
 ---
 
@@ -593,8 +551,6 @@ Tomorrow's ECMAScript modules today!
 
 **Topics**：canvas, canvas-nest, html5, html5-canvas, javascript, particles
 
-
-
 ---
 
 ### 1622. jdan/tota11y
@@ -620,8 +576,6 @@ an accessibility (a11y) visualization toolkit
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -649,8 +603,6 @@ an accessibility (a11y) visualization toolkit
 
 **Topics**：graphql-api, headless-cms, headless-wp, labs, nextjs, react, rest-api, starter-kit, wordpress, wordpress-development
 
-
-
 ---
 
 ### 1624. apostrophecms/apostrophe
@@ -676,8 +628,6 @@ A full-featured, open-source content management framework built with Node.js tha
 
 
 **Topics**：apostrophe, cms, cms-framework, jamstack, javascript, node, node-js, nodejs, website-builder
-
-
 
 ---
 
@@ -705,8 +655,6 @@ DIY演示微框架
 
 **Topics**：-
 
-
-
 ---
 
 ### 1626. CarGuo/gsy_flutter_book
@@ -731,9 +679,6 @@ Flutter 完整开发实战详解系列，提供在线预览和pdf下载，本系
 
 **Topics**：flutter, flutter-book, flutter-demo, flutter-learn, gitbook
 
-**中文Topics**：扑, 颤动书, 颤动演示, 颤动学习, 吉特书
-
-
 ---
 
 ### 1627. margox/braft-editor
@@ -757,9 +702,6 @@ Flutter 完整开发实战详解系列，提供在线预览和pdf下载，本系
 
 
 **Topics**：draft-js, react, rich, rich-text-editor, wysiwyg, wysiwyg-js-editor
-
-**中文Topics**：草稿js, react, 富有的, 富文本编辑器, 所见即所得, 所见即所得-js-编辑器
-
 
 ---
 
@@ -787,8 +729,6 @@ Zotero 翻译中文网页抓取翻译器🎉这是 Zotero 中文网站翻译（�
 
 **Topics**：cnki, javascript, refworks, scholar, soopat, translators, wanfang, zotero
 
-
-
 ---
 
 ### 1629. niespodd/browser-fingerprinting
@@ -814,8 +754,6 @@ Analysis of Bot Protection systems with available countermeasures 🚿. How to d
 
 
 **Topics**：abck, arkose, automation, aws-waf-token, bot, bot-detection, browser-fingerprinting, chromium-browser, crawler, detection, fingerprinting, perimeterx, recaptcha, reese84, scraper, stealth, webscraping, x-kpsdk-ct
-
-
 
 ---
 
@@ -843,8 +781,6 @@ Analysis of Bot Protection systems with available countermeasures 🚿. How to d
 
 **Topics**：async-storage, bitrise, eslint, fastlane, hapi-server, i18n, immutablejs, jest, key-mirror, parse-server, react-native, react-native-router-flux, react-native-vector-icons, redux, snowflake, standard-js, tcomb-form-native, validate
 
-
-
 ---
 
 ### 1631. CortexReach/memory-lancedb-pro
@@ -870,8 +806,6 @@ Enhanced LanceDB memory plugin for OpenClaw — Hybrid Retrieval (Vector + BM25)
 
 
 **Topics**：lancedb, memory, openclaw, openclaw-agent, openclaw-plugin, rag
-
-
 
 ---
 
@@ -899,8 +833,6 @@ Catch insensitive, inconsiderate writing
 
 **Topics**：alex, hacktoberfest2018, linter, writing
 
-
-
 ---
 
 ### 1633. notion-enhancer/notion-enhancer
@@ -927,8 +859,6 @@ An enhancer/customiser for the all-in-one productivity workspace Notion
 
 **Topics**：chrome, chrome-extension, edge, edge-extension, enhancer, extensions, firefox, firefox-extension, hack, integrations, linux, macos, mod, mod-loader, mods, notion, notion-enhancer, productivity, themes, windows
 
-
-
 ---
 
 ### 1634. Orz-3/QuantumultX
@@ -952,8 +882,6 @@ An enhancer/customiser for the all-in-one productivity workspace Notion
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -981,8 +909,6 @@ koa 的路由器中间件。
 
 **Topics**：-
 
-
-
 ---
 
 ### 1636. sofish/pen
@@ -1008,8 +934,6 @@ enjoy live editing (+markdown)
 
 
 **Topics**：editor, pen, pen-editor, wysiwyg
-
-
 
 ---
 
@@ -1037,8 +961,6 @@ uMatrix：点击矩阵，根据源、目的地和类型过滤网络请求
 
 **Topics**：-
 
-
-
 ---
 
 ### 1638. hundredrabbits/Orca
@@ -1065,8 +987,6 @@ Esoteric Programming Language
 
 **Topics**：esoteric-language, livecoding, midi, osc, programming-language, udp
 
-
-
 ---
 
 ### 1639. lyricat/wechat-format
@@ -1090,8 +1010,6 @@ Esoteric Programming Language
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1119,8 +1037,6 @@ Naive linter for English prose
 
 **Topics**：-
 
-
-
 ---
 
 ### 1641. uditgoenka/autoresearch
@@ -1146,8 +1062,6 @@ Claude Autoresearch Skill — Claude 代码的自主目标导向迭代。受到�
 
 
 **Topics**：ai, autonomous-agent, autoresearch, claude, claude-code, iteration, karpathy, productivity, skill
-
-
 
 ---
 
@@ -1175,8 +1089,6 @@ Claude Autoresearch Skill — Claude 代码的自主目标导向迭代。受到�
 
 **Topics**：big-data, infinite-scroll, virtual-list
 
-
-
 ---
 
 ### 1643. Ice-Hazymoon/MikuTools
@@ -1200,9 +1112,6 @@ Claude Autoresearch Skill — Claude 代码的自主目标导向迭代。受到�
 
 
 **Topics**：mikutools, tools
-
-**中文Topics**：婴儿椅, 工具
-
 
 ---
 
@@ -1230,8 +1139,6 @@ Claude Autoresearch Skill — Claude 代码的自主目标导向迭代。受到�
 
 **Topics**：-
 
-
-
 ---
 
 ### 1645. ipfs/awesome-ipfs
@@ -1257,8 +1164,6 @@ Community list of awesome projects, apps, tools, pinning services and more relat
 
 
 **Topics**：awesome, awesome-ipfs, awesome-list, ipfs
-
-
 
 ---
 
@@ -1286,8 +1191,6 @@ Simple and clean SVG icon pack with the code to support Rails, Sprockets, Node.j
 
 **Topics**：evil-icons, icons, javascript, ruby, svg, svg-icons
 
-
-
 ---
 
 ### 1647. GoogleChromeLabs/react-adaptive-hooks
@@ -1313,8 +1216,6 @@ Deliver experiences best suited to a user's device and network constraints
 
 
 **Topics**：adaptive-loading, cpu, loading, memory, network, performance, react, react-hooks
-
-
 
 ---
 
@@ -1342,8 +1243,6 @@ extending the microservice paradigms to web development
 
 **Topics**：architecture, micro-frontends, microservice-paradigms, microservices
 
-
-
 ---
 
 ### 1649. its-a-feature/Mythic
@@ -1369,8 +1268,6 @@ A collaborative, multi-platform, red teaming framework
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1398,8 +1295,6 @@ A collaborative, multi-platform, red teaming framework
 
 **Topics**：-
 
-
-
 ---
 
 ### 1651. MuiseDestiny/zotero-style
@@ -1425,8 +1320,6 @@ Zotero 的空灵风格
 
 
 **Topics**：addon, color, plugin, progress, tag, zotero, zotero-addon, zotero-plugin
-
-
 
 ---
 
@@ -1454,8 +1347,6 @@ React 的素食友好状态
 
 **Topics**：hooks, immer, immutable, react, react-hooks, redux, state-management
 
-
-
 ---
 
 ### 1653. manycore-maas/Painter
@@ -1479,8 +1370,6 @@ React 的素食友好状态
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1508,8 +1397,6 @@ React 的素食友好状态
 
 **Topics**：hacktoberfest, offline, offline-first, progressive-web-app, pwa, service-worker
 
-
-
 ---
 
 ### 1655. mholt/json-to-go
@@ -1535,8 +1422,6 @@ Translates JSON into a Go type in your browser instantly (original)
 
 
 **Topics**：go, golang, json, translates-json
-
-
 
 ---
 
@@ -1564,8 +1449,6 @@ HTML5 视频速度控制器（适用于 Google Chrome）
 
 **Topics**：-
 
-
-
 ---
 
 ### 1657. SaekiRaku/vscode-rainbow-fart
@@ -1591,8 +1474,6 @@ HTML5 视频速度控制器（适用于 Google Chrome）
 
 
 **Topics**：rainbow-fart, vscode, vscode-rainbow-fart
-
-
 
 ---
 
@@ -1620,8 +1501,6 @@ Vue 3 compatible drag-and-drop component based on Sortable.js
 
 **Topics**：-
 
-
-
 ---
 
 ### 1659. 6dylan6/jdpro
@@ -1645,8 +1524,6 @@ Vue 3 compatible drag-and-drop component based on Sortable.js
 
 
 **Topics**：crontab-task, qinglong
-
-
 
 ---
 
@@ -1674,8 +1551,6 @@ CLI 工具可轻松设置新简历 📑
 
 **Topics**：cli, javascript, json, resume
 
-
-
 ---
 
 ### 1661. SadeghHayeri/GreenTunnel
@@ -1701,8 +1576,6 @@ GreenTunnel 是一种反审查实用程序，旨在绕过各种 ISP 部署的 DP
 
 
 **Topics**：deep-packet-inspection, dpi, filtering, firewall-bypass, isp, proxy, sni, socks, vpn
-
-
 
 ---
 
@@ -1730,8 +1603,6 @@ Watch YouTube videos on your TV and set-top-box with comfort
 
 **Topics**：android, android-tv, exoplayer2, webview, youtube, youtube-client
 
-
-
 ---
 
 ### 1663. tapio/live-server
@@ -1757,8 +1628,6 @@ A simple development http server with live reload capability.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1786,8 +1655,6 @@ Define Kubernetes native apps and abstractions using object-oriented programming
 
 **Topics**：-
 
-
-
 ---
 
 ### 1665. paulmillr/encrypted-dns
@@ -1813,8 +1680,6 @@ DNS over HTTPS config profiles for iOS & macOS
 
 
 **Topics**：cloudflare, configuration-profile, dns, encrypted-dns, google, https, ios, macos, mobileconfig, opendns, over, quad9, rfc7858, rfc8484, tls
-
-
 
 ---
 
@@ -1842,8 +1707,6 @@ Check your npm module for unused dependencies
 
 **Topics**：-
 
-
-
 ---
 
 ### 1667. brunosimon/my-room-in-3d
@@ -1867,8 +1730,6 @@ Check your npm module for unused dependencies
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1896,8 +1757,6 @@ Free, no-nonsense, super fast blogging.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1669. sindresorhus/electron-store
@@ -1923,8 +1782,6 @@ Electron 应用程序或模块的简单数据持久性 - 保存和加载用户�
 
 
 **Topics**：config, data-persistence, electron, electron-module, npm-package, preferences, storage, user-preferences
-
-
 
 ---
 
@@ -1952,8 +1809,6 @@ OpenSC2K - Maxis 的《模拟城市 2000》的开源重制版
 
 **Topics**：2000, city, electron, game, javascript, maxis, opensc2k, phaser, phaser-game, phaser3, phaserjs, remake, sc2k, sim, simcity, simcity-2000, typescript, webgl
 
-
-
 ---
 
 ### 1671. vivek9patel/vivek9patel.github.io
@@ -1979,8 +1834,6 @@ Ubuntu 20.04 的 Web 模拟，使用 NEXT.js 和 tailwind CSS 制作
 
 
 **Topics**：nextjs, personal-portfolio, personal-portfolio-website, portfolio-website, react, reactjs, tailwindcss, ubuntu2004
-
-
 
 ---
 
@@ -2008,8 +1861,6 @@ React 服务器组件的演示应用程序。
 
 **Topics**：-
 
-
-
 ---
 
 ### 1673. nodejs/Release
@@ -2035,8 +1886,6 @@ Node.js 发布工作组
 
 
 **Topics**：node, nodejs
-
-
 
 ---
 
@@ -2064,8 +1913,6 @@ Unofficial Microsoft Teams for Linux client
 
 **Topics**：electron, linux, microsoft, teams
 
-
-
 ---
 
 ### 1675. microsoft/TypeScript-Vue-Starter
@@ -2092,8 +1939,6 @@ TypeScript 和 Vue 的入门模板，包含详细的自述文件，描述如何�
 
 **Topics**：-
 
-
-
 ---
 
 ### 1676. qianjiachun/douyuEx
@@ -2117,9 +1962,6 @@ TypeScript 和 Vue 的入门模板，包含详细的自述文件，描述如何�
 
 
 **Topics**：douyu, tampermonkey
-
-**中文Topics**：斗鱼, 篡改猴
-
 
 ---
 
@@ -2147,8 +1989,6 @@ Lightweight CSS extraction plugin
 
 **Topics**：webpack-plugin
 
-
-
 ---
 
 ### 1678. electerious/Ackee
@@ -2174,8 +2014,6 @@ Self-hosted, Node.js based analytics tool for those who care about privacy.
 
 
 **Topics**：analytics, google-analytics, privacy, website-analytics
-
-
 
 ---
 
@@ -2203,8 +2041,6 @@ The python library for real-time communication
 
 **Topics**：artificial-intelligence, hacktoberfest, hacktoberfest2025, llm, python, real-time, speech-to-text, text-to-speech
 
-
-
 ---
 
 ### 1680. i5ting/How-to-learn-node-correctly
@@ -2228,8 +2064,6 @@ The python library for real-time communication
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2257,8 +2091,6 @@ Image analysis and comparison
 
 **Topics**：-
 
-
-
 ---
 
 ### 1682. preactjs/preact-cli
@@ -2284,8 +2116,6 @@ Image analysis and comparison
 
 
 **Topics**：cli, hacktoberfest, http2, preact, prpl, pwa, starter-kit
-
-
 
 ---
 
@@ -2313,8 +2143,6 @@ JavaScript, SCSS, Sass, Less, and Stylus helpers for rendering high-resolution i
 
 **Topics**：dpi, image, javascript, retina
 
-
-
 ---
 
 ### 1684. mermaid-js/mermaid-cli
@@ -2340,8 +2168,6 @@ Mermaid 库的命令行工具
 
 
 **Topics**：cli, diagrams, mermaid
-
-
 
 ---
 
@@ -2369,9 +2195,6 @@ Parse, inspect, transform, and serialize content with syntax trees
 
 **Topics**：ast, cst, javascript, plugins, processor, syntax-tree, unist, vfile
 
-**中文Topics**：ast, cst, javascript, 插件, processor, 语法树, 统一, 虚拟文件
-
-
 ---
 
 ### 1686. simplefocus/FlowType.JS
@@ -2397,8 +2220,6 @@ Web typography at its finest: font-size and line-height based on element width.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2426,8 +2247,6 @@ CLI for creating reusable react libraries.
 
 **Topics**：babel, cli, component, create-react-app, library, preact, react, rollup
 
-
-
 ---
 
 ### 1688. testing-library/jest-dom
@@ -2453,8 +2272,6 @@ CLI for creating reusable react libraries.
 
 
 **Topics**：custom-matcher, dom, dom-testing-library, javascript, jest, jest-matchers, jsdom, react-testing-library, testing, testing-library, testing-library-react
-
-
 
 ---
 
@@ -2482,8 +2299,6 @@ Open Source Continuous Integration & Deployment Server
 
 **Topics**：angular, continuous-deployment, continuous-integration, emberjs, nodejs, web-app
 
-
-
 ---
 
 ### 1690. webpack/css-loader
@@ -2509,8 +2324,6 @@ CSS加载器
 
 
 **Topics**：css, loader, webpack, webpack-loader
-
-
 
 ---
 
@@ -2538,8 +2351,6 @@ CSS加载器
 
 **Topics**：backend, hoodie, javascript, offline-first
 
-
-
 ---
 
 ### 1692. RoganDawes/P4wnP1_aloa
@@ -2565,8 +2376,6 @@ P4wnP1 A.L.O.A. MaMe82 是一个框架，可将 Rapsberry Pi Zero W 转变为灵
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2594,8 +2403,6 @@ Embedded JavaScript templates for node
 
 **Topics**：-
 
-
-
 ---
 
 ### 1694. octokatherine/readme.so
@@ -2621,8 +2428,6 @@ An online drag-and-drop editor to easily build READMEs
 
 
 **Topics**：markdown, nextjs, react, tailwindcss
-
-
 
 ---
 
@@ -2650,8 +2455,6 @@ A React component for swipeable views. :snowflake:
 
 **Topics**：component, react, react-native, swipe, swipeable
 
-
-
 ---
 
 ### 1696. cjb/GitTorrent
@@ -2677,8 +2480,6 @@ A decentralization of GitHub using BitTorrent and Bitcoin
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2706,8 +2507,6 @@ A gitmoji interactive cli tool for using emojis on commits. 💻
 
 **Topics**：cli, emoji, gitmoji, gitmoji-cli
 
-
-
 ---
 
 ### 1698. request/request-promise
@@ -2733,8 +2532,6 @@ The simplified HTTP request client 'request' with Promise support. Powered by Bl
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2762,8 +2559,6 @@ JSON 的流式处理方法。 Oboe.js 通过在响应完成之前提供已解析
 
 **Topics**：-
 
-
-
 ---
 
 ### 1700. thlorenz/doctoc
@@ -2789,8 +2584,6 @@ JSON 的流式处理方法。 Oboe.js 通过在响应完成之前提供已解析
 
 
 **Topics**：-
-
-
 
 ---
 

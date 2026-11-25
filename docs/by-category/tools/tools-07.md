@@ -1,7 +1,7 @@
 # 工具 - 第 7 页
 
 > 工具 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2143** 个项目
 （第 7/22 页）
@@ -28,12 +28,10 @@
 The official Lark/Feishu CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings, and more, with 200+ commands and 20+ AI Agent Skills.
 
 **中文简介**：
-Lark/飞书官方 CLI 工具，由 Larksuite 团队维护，专为人类和 AI 智能体打造。涵盖Messenger、Docs、Base、Sheets、Calendar、Mail、Tasks、Meetings等核心业务领域，拥有200多个命令和20多个AI代理技能。
+Lark/飞书官方 CLI 工具，由 Larksuite 团队维护，专为人类和 AI 智能体打造。涵盖Messenger、Docs、Base、Sheets、Calendar、Mail、Tasks、Meetings等核心业务领域，拥有200多个命令和20多个AIagent skill。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -61,8 +59,6 @@ one for all free music in china (chrome extension, also works for firefox)
 
 **Topics**：chrome-extension, music-player
 
-
-
 ---
 
 ### 603. ComposioHQ/awesome-codex-skills
@@ -88,8 +84,6 @@ A curated list of practical Codex skills for automating workflows across the Cod
 
 
 **Topics**：awesome, awesome-lists, awesome-resources, codex, codex-cli, codex-skills, coding-agent-skills, coding-agents, gpt-5-1-codex, gpt-5-codex, llm, skills
-
-
 
 ---
 
@@ -117,8 +111,6 @@ A curated list of practical Codex skills for automating workflows across the Cod
 
 **Topics**：alpine, alpine-linux, boot, distro, linux, linux-distribution, liveos, netboot, netinst, netinstall, operating-systems, os, reinstall, shell-script, vps, windows
 
-
-
 ---
 
 ### 605. OpenRefine/OpenRefine
@@ -144,8 +136,6 @@ OpenRefine 是一个免费的开源强大工具，用于处理混乱的数据并
 
 
 **Topics**：data-analysis, data-science, data-wrangling, datacleaning, datacleansing, datajournalism, datamining, java, journalism, opendata, reconciliation, wikidata
-
-
 
 ---
 
@@ -173,8 +163,6 @@ Gorilla：训练和评估函数调用（工具调用）的LLM
 
 **Topics**：api, api-documentation, chatgpt, claude-api, gpt-4-api, llm, openai-api, openai-functions
 
-
-
 ---
 
 ### 607. k2-fsa/sherpa-onnx
@@ -200,8 +188,6 @@ Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source 
 
 
 **Topics**：aarch64, android, arm32, asr, cpp, csharp, dotnet, ios, lazarus, linux, macos, mfc, object-pascal, onnx, raspberry-pi, risc-v, speech-to-text, text-to-speech, vits, windows
-
-
 
 ---
 
@@ -229,8 +215,6 @@ the subtitle editor :)
 
 **Topics**：-
 
-
-
 ---
 
 ### 609. openvinotoolkit/openvino
@@ -256,8 +240,6 @@ OpenVINO™ 是一个用于优化和部署 AI 推理的开源工具包
 
 
 **Topics**：ai, computer-vision, deep-learning, deploy-ai, diffusion-models, generative-ai, good-first-issue, inference, llm-inference, natural-language-processing, nlp, openvino, optimize-ai, performance-boost, recommendation-system, speech-recognition, stable-diffusion, transformers, yolo
-
-
 
 ---
 
@@ -285,8 +267,6 @@ OpenVINO™ 是一个用于优化和部署 AI 推理的开源工具包
 
 **Topics**：dart, firebase, flutter, google
 
-
-
 ---
 
 ### 611. dwarvesf/hidden
@@ -312,8 +292,6 @@ An ultra-light MacOS utility that helps hide menu bar icons
 
 
 **Topics**：macos, swift, utilities
-
-
 
 ---
 
@@ -341,8 +319,6 @@ Powerlevel9k 是一个为您定制的用于构建美观且功能强大的 CLI �
 
 **Topics**：eye-candy, powerline-fonts, terminal, terminal-themes, tools, zsh
 
-
-
 ---
 
 ### 613. screetsec/TheFatRat
@@ -368,8 +344,6 @@ Thefarat 是一个大型漏洞利用工具：生成后门的简单工具和发�
 
 
 **Topics**：accessibility, antivirus, autorun, backdoor, bypass, bypass-av, bypassantivirus, dracos, hacking, kali-linux, linux, malware, metasploit-framework, msfvenom, rat, remote, remote-access, thefatrat, tool, trojan
-
-
 
 ---
 
@@ -397,8 +371,6 @@ Matrix是微信开发的插件式、非侵入式APM系统。
 
 **Topics**：android, apm-client, wechat
 
-
-
 ---
 
 ### 615. howdyai/botkit
@@ -424,8 +396,6 @@ Botkit 是一款开源开发人员工具，用于为主要消息传递平台构�
 
 
 **Topics**：bot, bot-application, botkit, botkit-studio, bots, chatbot, cisco-spark, conversational-ui, facebook, facebook-bot, facebook-messenger, glitch, making-bots, microsoft-bot-framework, microsoft-teams, slack, sms, twilio, web-bot, workplacebyfacebook
-
-
 
 ---
 
@@ -453,8 +423,6 @@ Realtime application framework (client)
 
 **Topics**：browser, javascript, nodejs, socket-io, websocket
 
-
-
 ---
 
 ### 617. divamgupta/diffusionbee-stable-diffusion-ui
@@ -480,8 +448,6 @@ Diffusion Bee 是在 M1 Mac 上本地运行 Stable Diffusion 的最简单方法�
 
 
 **Topics**：electron-app, macos, stable-diffusion
-
-
 
 ---
 
@@ -509,8 +475,6 @@ Diffusion Bee 是在 M1 Mac 上本地运行 Stable Diffusion 的最简单方法�
 
 **Topics**：-
 
-
-
 ---
 
 ### 619. googleapis/google-api-php-client
@@ -536,8 +500,6 @@ A PHP client library for accessing Google APIs
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -565,9 +527,6 @@ Webpack 开发服务器的 CLI 仪表板
 
 **Topics**：cli, cli-dashboard, dashboard, devtools, dx, socket-communication, webpack, webpack-dashboard
 
-**中文Topics**：cli, cli 仪表板, 仪表板, 开发工具, dx, 套接字通信, webpack, webpack 仪表板
-
-
 ---
 
 ### 621. checkstyle/checkstyle
@@ -593,8 +552,6 @@ Checkstyle 是一种开发工具，可帮助程序员编写符合编码标准的
 
 
 **Topics**：code-quality, command-line-tool, hacktoberfest, java, static-analysis, static-code-analysis
-
-
 
 ---
 
@@ -622,8 +579,6 @@ Eclipse Mosquitto - 开源 MQTT 代理
 
 **Topics**：broker, eclipse-iot, mosquitto, mqtt
 
-
-
 ---
 
 ### 623. capnproto/capnproto
@@ -649,8 +604,6 @@ Cap'n Proto 序列化/RPC 系统 - 核心工具和 C++ 库
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -678,8 +631,6 @@ Kepler.gl 是一个强大的开源地理空间分析工具，适用于大规模�
 
 **Topics**：data-visualization, geospatial, kepler, mapbox, visualization
 
-
-
 ---
 
 ### 625. jamiebuilds/babel-handbook
@@ -705,8 +656,6 @@ Kepler.gl 是一个强大的开源地理空间分析工具，适用于大规模�
 
 
 **Topics**：babel, handbook
-
-
 
 ---
 
@@ -734,8 +683,6 @@ Chrome 扩展程序可返回 YouTube 不喜欢的内容
 
 **Topics**：chrome-extension, dislike, dislike-button, dislikes, dislikes-count, firefox, firefox-addon, firefox-extension, youtube
 
-
-
 ---
 
 ### 627. alicevision/Meshroom
@@ -761,8 +708,6 @@ Node-based Visual Programming Toolbox
 
 
 **Topics**：3d-reconstruction, alicevision, camera-tracking, computer-vision, hdr-imaging, image-stitching, meshroom, multi-view-stereo, nocode, nodal-interface, photogrammetry, structure-from-motion, texturing, workflow-automation
-
-
 
 ---
 
@@ -790,8 +735,6 @@ Universal MCT wrapper script for all Windows 10/11 versions from 1507 to 21H2!
 
 **Topics**：iso, tpm-bypass, windows, windows10, windows11
 
-
-
 ---
 
 ### 629. goabstract/Marketing-for-Engineers
@@ -817,8 +760,6 @@ A curated collection of marketing articles & tools to grow your product.
 
 
 **Topics**：awesome-list, bootstrapper, entrepreneurs, hardware, indiedev, marketing, mobile-app, startup-resources
-
-
 
 ---
 
@@ -846,8 +787,6 @@ Cross-platform backup tool for Windows, macOS & Linux with fast, incremental bac
 
 **Topics**：backup, cloud, deduplication, encryption, google-cloud-storage
 
-
-
 ---
 
 ### 631. chromedp/chromedp
@@ -873,8 +812,6 @@ A faster, simpler way to drive browsers supporting the Chrome DevTools Protocol.
 
 
 **Topics**：chrome, chrome-debugging-protocol, chrome-devtools, golang, headless, testing, unit-testing
-
-
 
 ---
 
@@ -902,8 +839,6 @@ A barebones WebSocket client and server implementation written in 100% Java.
 
 **Topics**：-
 
-
-
 ---
 
 ### 633. stenciljs/core
@@ -929,8 +864,6 @@ A toolchain for building scalable, enterprise-ready component systems on top of 
 
 
 **Topics**：custom-element, design-system, ionic, ssg, ssr, static-site-generator, stencil, stenciljs, typescript, webcomponent
-
-
 
 ---
 
@@ -958,8 +891,6 @@ Pure Python 3 MTProto API Telegram client library, for bots too!
 
 **Topics**：hacktoberfest, library, mtproto, python-library, telegram, telegram-api, telethon
 
-
-
 ---
 
 ### 635. formkit/auto-animate
@@ -985,8 +916,6 @@ A zero-config, drop-in animation utility that adds smooth transitions to your we
 
 
 **Topics**：animation, javascript, react, ui, vue
-
-
 
 ---
 
@@ -1014,8 +943,6 @@ Python 数据库工具包
 
 **Topics**：python, sql, sqlalchemy
 
-
-
 ---
 
 ### 637. facebook/stetho
@@ -1041,8 +968,6 @@ Stetho 是 Android 应用程序的调试桥，支持强大的 Chrome 开发者�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1070,8 +995,6 @@ A simple, in-browser, markdown-driven slideshow tool.
 
 **Topics**：html, javascript, markdown, slideshow
 
-
-
 ---
 
 ### 639. distribution/distribution
@@ -1097,8 +1020,6 @@ The toolkit to pack, ship, store, and deliver container content
 
 
 **Topics**：cncf, containers, distribution, oci, oci-specification, registry
-
-
 
 ---
 
@@ -1126,8 +1047,6 @@ Unity3D 客户端和 C# 服务器框架
 
 **Topics**：actor, c-sharp, dotnet, game, game-engine, meta, metaverse, mmo, mmorpg, server, unity, unity3d, web3
 
-
-
 ---
 
 ### 641. mealie-recipes/mealie
@@ -1153,8 +1072,6 @@ Mealie 是一款自托管食谱管理器和膳食计划器，具有 RestAPI 后�
 
 
 **Topics**：meal-plans, recipe-manager, self-hosted
-
-
 
 ---
 
@@ -1182,8 +1099,6 @@ Go依赖管理工具实验（已弃用）
 
 **Topics**：dependency-manager, golang, package-manager, toolchain
 
-
-
 ---
 
 ### 643. mvt-project/mvt
@@ -1209,8 +1124,6 @@ MVT（移动验证工具包）有助于对移动设备进行取证，以发现�
 
 
 **Topics**：android, forensics, forensics-tools, ios, mobile, security
-
-
 
 ---
 
@@ -1238,8 +1151,6 @@ DataLoader 是一个通用实用程序，用作应用程序数据获取层的一
 
 **Topics**：batch, dataloader, graphql, nodejs
 
-
-
 ---
 
 ### 645. phuryn/pm-skills
@@ -1261,12 +1172,10 @@ DataLoader 是一个通用实用程序，用作应用程序数据获取层的一
 PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.
 
 **中文简介**：
-PM 技能市场：100 多种代理技能、命令和插件 - 从发现到策略、执行、启动和增长。
+PM 技能市场：100 多种agent skill、命令和插件 - 从发现到策略、执行、启动和增长。
 
 
 **Topics**：agent-skill-repository, agent-skills, agentic-skills, claude-code-marketplace, claude-code-plugins, claude-cowork-plugin, product-management
-
-
 
 ---
 
@@ -1294,8 +1203,6 @@ AutoHotkey - 用于 Windows 的宏创建和面向自动化的脚本实用程序�
 
 **Topics**：autohotkey, automation, c-plus-plus, hotkeys, scripting, scripting-language, windows
 
-
-
 ---
 
 ### 647. puckeditor/puck
@@ -1321,8 +1228,6 @@ React 的可视化编辑器。
 
 
 **Topics**：ai, builder, drag-and-drop, draganddrop, no-code, nocode, page-builder, pagebuilder, react, visual-editor
-
-
 
 ---
 
@@ -1350,8 +1255,6 @@ Postgres CLI with autocompletion and syntax highlighting
 
 **Topics**：database, postgres, postgresql, psql, python
 
-
-
 ---
 
 ### 649. jquery-validation/jquery-validation
@@ -1377,8 +1280,6 @@ jQuery 验证插件库源
 
 
 **Topics**：inline-validation, javascript, jquery, jquery-validation
-
-
 
 ---
 
@@ -1406,8 +1307,6 @@ Skip YouTube video sponsors (browser extension)
 
 **Topics**：adblock, adblocker, chrome, chrome-extension, chromium, firefox, firefox-extension, hacktoberfest, opera, sponsorblock, sponsored-segments, web-extension, youtube, youtube-videos
 
-
-
 ---
 
 ### 651. oldboyxx/jira_clone
@@ -1433,8 +1332,6 @@ A simplified Jira clone built with React/Babel (Client), and Node/TypeScript (AP
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1462,8 +1359,6 @@ Fast subdomains enumeration tool for penetration testers
 
 **Topics**：-
 
-
-
 ---
 
 ### 653. grpc/grpc-rust
@@ -1489,8 +1384,6 @@ A native gRPC client & server implementation with async/await support.
 
 
 **Topics**：async, grpc, proto, rpc, rust
-
-
 
 ---
 
@@ -1518,8 +1411,6 @@ openFrameworks 是一个社区开发的跨平台工具包，用于 C++ 创意编
 
 **Topics**：android, audio, computer-vision, creative-coding, emscripten, graphics, ios, linux, opencv, openframeworks, opengl, osx, raspberry-pi, video, windows
 
-
-
 ---
 
 ### 655. k4m4/terminals-are-sexy
@@ -1545,8 +1436,6 @@ openFrameworks 是一个社区开发的跨平台工具包，用于 C++ 创意编
 
 
 **Topics**：awesome-lists, cli-lovers, curated-list, terminal
-
-
 
 ---
 
@@ -1574,8 +1463,6 @@ Low-code platform allows you to build business apps, enables you to quickly crea
 
 **Topics**：aiagent, app-builder, crud-application, developer-tool, developer-tools, gui, hacktoberfest, internal-development, internal-tool, internal-tools, low-code, low-code-development-platform, lowcode, react, self-hosted, typescript
 
-
-
 ---
 
 ### 657. KaringX/karing
@@ -1601,8 +1488,6 @@ Simple & Powerful proxy utility, Support routing rules for clash/sing-box
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1630,8 +1515,6 @@ Go Kubernetes 客户端。
 
 **Topics**：k8s-staging
 
-
-
 ---
 
 ### 659. speechbrain/speechbrain
@@ -1657,8 +1540,6 @@ A PyTorch-based Speech Toolkit
 
 
 **Topics**：asr, audio, audio-processing, deep-learning, huggingface, language-model, pytorch, speaker-diarization, speaker-recognition, speaker-verification, speech-enhancement, speech-processing, speech-recognition, speech-separation, speech-to-text, speech-toolkit, speechrecognition, spoken-language-understanding, transformers, voice-recognition
-
-
 
 ---
 
@@ -1686,8 +1567,6 @@ A PyTorch-based Speech Toolkit
 
 **Topics**：ai, android, background-removal, crop, edit-photo, exif, f-droid, filter-image, image-manipulation, jetpack-compose, jxl, kotlin, material-you, ocr-recognition, pdf, photo-collage, photo-editor, psd, qrcode-scanner, upscaling
 
-
-
 ---
 
 ### 661. foundry-rs/foundry
@@ -1713,8 +1592,6 @@ Foundry 是一个使用 Rust 编写的用于以太坊应用程序开发的速度
 
 
 **Topics**：alloy, blockchain, bytecode, compiler, compilers, dapp, eth, ethereum, evm, framework, fuzzing, ir, rust, smart-contracts, solidity, tempo, testing, tooling, toolkit, vyper
-
-
 
 ---
 
@@ -1742,8 +1619,6 @@ Use Claude Code, OpenCode, Cursor CLI, and Codex on mobile and web with CloudCLI
 
 **Topics**：anthropic, anthropic-ai, anthropic-claude, claude, claude-api, claude-code, claude-code-ui, claudecode, gui, mobile-first, react, ui
 
-
-
 ---
 
 ### 663. plankanban/planka
@@ -1769,8 +1644,6 @@ PLANKA 是适合所有人的看板式项目掌握工具
 
 
 **Topics**：agile, collaboration, docker, javascript, kanban, nodejs, planka, project-management, react, real-time, self-hosted, trello
-
-
 
 ---
 
@@ -1798,8 +1671,6 @@ Open-source, secure environment with real-world tools for enterprise-grade agent
 
 **Topics**：agent, ai, ai-agent, ai-agents, code-interpreter, copilot, development, devtools, gpt, gpt-4, javascript, llm, nextjs, openai, python, react, software, typescript
 
-
-
 ---
 
 ### 665. piskelapp/piskel
@@ -1825,8 +1696,6 @@ A simple web-based tool for Spriting and Pixel art.
 
 
 **Topics**：canvas, gif, javascript, pixel-art, spritesheet
-
-
 
 ---
 
@@ -1854,8 +1723,6 @@ OneDrive Client for Linux
 
 **Topics**：business, linux, microsoft, office-365, office365, onedrive, onedrive-client, onedrive-for-business, onedrive-personal, onedrive-storage, personal
 
-
-
 ---
 
 ### 667. stanfordnlp/CoreNLP
@@ -1881,8 +1748,6 @@ CoreNLP：一套 Java 核心 NLP 工具，用于标记化、句子分段、NER�
 
 
 **Topics**：named-entity-recognition, natural-language-processing, nlp, nlp-parsing, stanford-nlp
-
-
 
 ---
 
@@ -1910,8 +1775,6 @@ List of functions which you can use to replace moment.js + ESLint Plugin
 
 **Topics**：bundle-size, date-fns, esmodules, hacktoberfest, moment-js, pure-function, tree-shaking
 
-
-
 ---
 
 ### 669. tiny-craft/tiny-rdm
@@ -1937,8 +1800,6 @@ Tiny RDM（Tiny Redis 桌面管理器） - 适用于 Mac、Windows 和 Linux 的
 
 
 **Topics**：go, golang, icon-pack, naive-ui, redis, redis-client, redis-desktop, redis-gui, redis-manager, redis-web, vue, wails, wails-app, web-view
-
-
 
 ---
 
@@ -1966,8 +1827,6 @@ OpenMMLab 语义分割工具箱和基准。
 
 **Topics**：deeplabv3, image-segmentation, medical-image-segmentation, pspnet, pytorch, realtime-segmentation, retinal-vessel-segmentation, semantic-segmentation, swin-transformer, transformer, vessel-segmentation
 
-
-
 ---
 
 ### 671. PlasmoHQ/plasmo
@@ -1993,8 +1852,6 @@ OpenMMLab 语义分割工具箱和基准。
 
 
 **Topics**：browser-extension, bundler, chrome-extension, edge-addon, firefox-addon, parcel, reactjs, sdk, typescript
-
-
 
 ---
 
@@ -2022,8 +1879,6 @@ An open-source tool-augmented conversational language model from Fudan Universit
 
 **Topics**：chatgpt, deep-learning, dialogue-systems, large-language-models, natural-language-processing, text-generation
 
-
-
 ---
 
 ### 673. citusdata/citus
@@ -2049,8 +1904,6 @@ Distributed PostgreSQL as an extension
 
 
 **Topics**：citus, citus-extension, database, database-cluster, distributed-database, multi-tenant, postgres, postgresql, relational-database, scale, sharding, sql
-
-
 
 ---
 
@@ -2078,8 +1931,6 @@ A cli tool to browse and play anime
 
 **Topics**：anime, cli, fzf, linux, mac, posix, rofi, shell, steamdeck, syncplay, terminal, termux, webscraping, windows
 
-
-
 ---
 
 ### 675. node-inspector/node-inspector
@@ -2105,8 +1956,6 @@ Node.js debugger based on Blink Developer Tools
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2134,8 +1983,6 @@ Python based web automation tool. Powerful and elegant.
 
 **Topics**：automation-framework, python, web-automation
 
-
-
 ---
 
 ### 677. amnezia-vpn/amnezia-client
@@ -2161,8 +2008,6 @@ Amnezia VPN 客户端（桌面+移动）
 
 
 **Topics**：cloak, gfw, ikev2, openvpn, shadowsocks, vpn, vpn-client, vpn-server, wireguard
-
-
 
 ---
 
@@ -2190,8 +2035,6 @@ Amnezia VPN 客户端（桌面+移动）
 
 **Topics**：academic, academic-website, blog-engine, blogdown, digital-garden, hugo, hugo-academic, hugo-site, hugo-theme, netlify, obsidian, personal-website, portfolio-template, portfolio-website, resume-builder, resume-template, rmarkdown, roamresearch, rstudio, website-generation
 
-
-
 ---
 
 ### 679. infosecn1nja/Red-Teaming-Toolkit
@@ -2217,8 +2060,6 @@ This repository contains cutting-edge open-source security tools (OST) for a red
 
 
 **Topics**：hacking, infosec, pentesting, red-team
-
-
 
 ---
 
@@ -2246,8 +2087,6 @@ An easy and powerful Rust HTTP Client
 
 **Topics**：http, http-client, rust
 
-
-
 ---
 
 ### 681. coryhouse/react-slingshot
@@ -2273,9 +2112,6 @@ React + Redux 入门套件/样板，带有 Babel、热重载、测试、linting 
 
 
 **Topics**：boilerplate, react, redux, starter-kit
-
-**中文Topics**：样板文件, react, 还原, 入门套件
-
 
 ---
 
@@ -2303,8 +2139,6 @@ Volta：JS 工具链即代码。 ⚡
 
 **Topics**：node, nodejs, package-manager
 
-
-
 ---
 
 ### 683. YishenTu/claudian
@@ -2330,8 +2164,6 @@ An Obsidian plugin that embeds Claude Code/Codex as an AI collaborator in your v
 
 
 **Topics**：claude-code, codex, ide, obsidian, obsidian-plugin, productivity
-
-
 
 ---
 
@@ -2359,8 +2191,6 @@ Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers
 
 **Topics**：golang, grpc, protobuf
 
-
-
 ---
 
 ### 685. snapappointments/bootstrap-select
@@ -2387,8 +2217,6 @@ Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers
 
 **Topics**：bootstrap, dropdown, javascript, jquery, select, ui, ux
 
-
-
 ---
 
 ### 686. OdysseusYuan/LKY_OfficeTools
@@ -2412,9 +2240,6 @@ Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers
 
 
 **Topics**：access, email, excel, kms, lync, microsoft, msoffice, office, office-free, office365, onedrive, onenote, outlook, ppt, project, publisher, skype, teams, visio, word
-
-**中文Topics**：access, 电子邮件, 卓越, 公里数, 林克, 微软, 办公软件, 办公室, 无办公室, 办公室365, 一个驱动器, 笔记, 前景, ppt, 项目, 出版商, skype, 团队, visio, 单词
-
 
 ---
 
@@ -2442,8 +2267,6 @@ A command-line productivity tool powered by AI large language models like GPT-5,
 
 **Topics**：chatgpt, cheat-sheet, cli, commands, gpt-3, gpt-4, gpt-5, linux, llama, llm, ollama, openai, productivity, python, shell, terminal
 
-
-
 ---
 
 ### 688. phalcon/cphalcon
@@ -2469,8 +2292,6 @@ High performance, full-stack PHP framework delivered as a C extension.
 
 
 **Topics**：ext-phalcon, extension, framework, hacktoberfest, phalcon, phalcon-extension, phalcon-framework, php, php-extension
-
-
 
 ---
 
@@ -2498,8 +2319,6 @@ Windows 远程管理工具
 
 **Topics**：administration, c-sharp, dotnet, mono, net, protobuf, rat, red-team, remote, remote-control, remote-desktop, security, windows
 
-
-
 ---
 
 ### 690. facebook/react-devtools
@@ -2525,8 +2344,6 @@ An extension that allows inspection of React component hierarchy in the Chrome a
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2554,8 +2371,6 @@ Capture Screen, Audio, Cursor, Mouse Clicks and Keystrokes
 
 **Topics**：capture, chocolatey, dotnet, gif, keystrokes, record, recording, region-capture, screen-capture, screen-recorder, screencast, screenshot, webcam, windows, wpf
 
-
-
 ---
 
 ### 692. webpack/webpack-bundle-analyzer
@@ -2582,8 +2397,6 @@ Webpack 插件和 CLI 实用程序将捆绑包内容表示为方便的交互式�
 
 **Topics**：analyze, bundle, chart, interactive, size, treemap, webpack, webpack-bundle-analyzer
 
-
-
 ---
 
 ### 693. Piebald-AI/claude-code-system-prompts
@@ -2605,12 +2418,10 @@ Webpack 插件和 CLI 实用程序将捆绑包内容表示为方便的交互式�
 All parts of Claude Code's system prompt, 27 builtin tool descriptions, sub agent prompts (Plan/Explore/Task), utility prompts (CLAUDE.md, compact,  statusline, magic docs, WebFetch, Bash cmd, security review, agent creation).  Updated for each Claude Code version.
 
 **中文简介**：
-Claude Code 系统提示的所有部分、27 个内置工具描述、子代理提示（计划/探索/任务）、实用程序提示（CLAUDE.md、compact、statusline、magic docs、WebFetch、Bash cmd、安全审查、代理创建）。  针对每个克劳德代码版本进行了更新。
+Claude Code 系统提示的所有部分、27 个内置工具描述、子代理提示（计划/探索/任务）、实用程序提示（CLAUDE.md、compact、statusline、magic docs、WebFetch、Bash cmd、安全审查、代理创建）。  针对每个Claude Code版本进行了更新。
 
 
 **Topics**：claude-code, claude-code-system-prompts, system-prompts
-
-
 
 ---
 
@@ -2638,8 +2449,6 @@ Claude Code 系统提示的所有部分、27 个内置工具描述、子代理�
 
 **Topics**：build, build-tool, c, c-plus-plus, cmake, cross-toolchains, linux, lua, makefile, objective-c, package-manager, tbox, visual-studio, wdk, xmake
 
-
-
 ---
 
 ### 695. noodle-run/noodle
@@ -2665,8 +2474,6 @@ Rethinking Student Productivity
 
 
 **Topics**：drizzle-orm, education, eslint, javascript, next, nextjs13, prettier, productivity-tool, react, redis, sqlite, tailwindcss, trpc, turso, typescript, upstash
-
-
 
 ---
 
@@ -2694,8 +2501,6 @@ Chrome MCP 服务器是一款基于 Chrome 扩展的模型上下文协议 (MCP) 
 
 **Topics**：-
 
-
-
 ---
 
 ### 697. dhamaniasad/awesome-postgres
@@ -2721,8 +2526,6 @@ A curated list of awesome PostgreSQL software, libraries, tools and resources, i
 
 
 **Topics**：database, postgres, postgresql
-
-
 
 ---
 
@@ -2750,8 +2553,6 @@ This repository will assist you in creating a more beautiful and appealing githu
 
 **Topics**：awsome, awsome-profile, beautifygithubprofile, github, github-api, github-profile, github-profile-readme, githubprofile, markdown, profile, profile-readme, readme, readme-profile
 
-
-
 ---
 
 ### 699. chenhg5/cc-connect
@@ -2778,8 +2579,6 @@ Bridge local AI coding agents (Claude Code, Cursor, Gemini CLI, Codex) to messag
 
 **Topics**：-
 
-
-
 ---
 
 ### 700. YaoFANGUK/video-subtitle-remover
@@ -2803,9 +2602,6 @@ Bridge local AI coding agents (Claude Code, Cursor, Gemini CLI, Codex) to messag
 
 
 **Topics**：ai, deepleanring, sub-remove, subtile, vsr
-
-**中文Topics**：ai, 深度清洁环, 子删除, 微妙的, vsr
-
 
 ---
 

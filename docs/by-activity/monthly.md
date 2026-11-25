@@ -1,9 +1,9 @@
 # 📆 最近90天活跃
 
 > 📆 最近90天活跃 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
-共收录 **39** 个项目
+共收录 **40** 个项目
 
 
 ## 项目列表
@@ -31,9 +31,6 @@
 
 **Topics**：ai, cli, clickhouse, database, database-client, database-management, docker, gui, mcp, mongodb, mysql, postgresql, redis, rust, sql-server, sqlite, tauri, vue
 
-**中文Topics**：ai, cli, clickhouse, database, database-client, database-management, docker, gui, mcp, mongodb, mysql, postgresql, redis, rust, sql-server, sqlite, tauri, vue
-
-
 ---
 
 ### 2. vorssaint/vorssaint-utils
@@ -57,9 +54,6 @@ Free and open-source macOS menu bar toolkit.
 
 
 **Topics**：alt-tab, app-uninstaller, appkit, finder, free, keep-awake, mac-os, menu-bar, menubar, open-source, swift, swift-ui, system-monitor, uninstaller, volume-mixer, window-switcher
-
-**中文Topics**：alt-tab, app-uninstaller, appkit, finder, free, keep-awake, mac-os, menu-bar, menubar, open-source, swift, swift-ui, system-monitor, uninstaller, volume-mixer, window-switcher
-
 
 ---
 
@@ -85,9 +79,6 @@ A spy satellite simulator in your browser, except the data is real. Live open so
 
 **Topics**：3d-globe, cesium, flight-tracking, geospatial, geospatial-intelligence, gis, osint, photogrammetry, satellite-tracking, spatial-intelligence, webgl, worldview
 
-**中文Topics**：3d-globe, cesium, flight-tracking, geospatial, geospatial-intelligence, gis, osint, photogrammetry, satellite-tracking, spatial-intelligence, webgl, worldview
-
-
 ---
 
 ### 4. sapientinc/PRAXIST
@@ -111,8 +102,6 @@ Autonomous research system for measurable, computer-executable research.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -138,8 +127,6 @@ like netcat, but over Tailscale's data plane, without Tailscale's control plane
 
 **Topics**：-
 
-
-
 ---
 
 ### 6. lnkiai/m3e-canvas
@@ -163,9 +150,6 @@ Sketch Material 3 Expressive screens in the browser and turn them into vibe-codi
 
 
 **Topics**：design-tool, material-3-expressive, material-design, material3, nextjs, prompt, react, vibe-coding
-
-**中文Topics**：design-tool, material-3-expressive, material-design, material3, nextjs, prompt, react, vibe-coding
-
 
 ---
 
@@ -191,9 +175,6 @@ Graphics Creation Tools
 
 **Topics**：3d, armorpaint, painting, texturing, tool
 
-**中文Topics**：3d, armorpaint, painting, texturing, tool
-
-
 ---
 
 ### 8. Tencent/teamai-cli
@@ -217,8 +198,6 @@ Make Every Team AI Native
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -244,9 +223,6 @@ Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harnes
 
 **Topics**：ai-agent, coding-agent, desktop-app, electron, global, i18n, local-first, mcp, pi, pi-agent, pi-desktop, plugins, react, rust, typescript
 
-**中文Topics**：ai-agent, coding-agent, desktop-app, electron, global, i18n, local-first, mcp, pi, pi-agent, pi-desktop, plugins, react, rust, typescript
-
-
 ---
 
 ### 10. alsk1992/CloddsBot
@@ -270,9 +246,6 @@ Open Source AI trading agent that operates autonomously across 1000+ markets - P
 
 
 **Topics**：agi, ai, arbitrage, claude, crypto, defi, ethereum, futures, hft, hyperliquid, kalshi, polymarket, prediction-markets, pumpswap, solana, telegram-bot, trading, trading-bot, typescript, x402
-
-**中文Topics**：agi, ai, arbitrage, claude, crypto, defi, ethereum, futures, hft, hyperliquid, kalshi, polymarket, prediction-markets, pumpswap, solana, telegram-bot, trading, trading-bot, typescript, x402
-
 
 ---
 
@@ -298,8 +271,6 @@ Run frontier MoE models on hardware you already own — pure C, zero deps, exper
 
 **Topics**：-
 
-
-
 ---
 
 ### 12. NandhaKishorM/laya
@@ -323,9 +294,6 @@ Non-autoregressive System 1 decision engine. Typed choice, score and yes/no deci
 
 
 **Topics**：calibration, classification, decision-model, huggingface, jev, modernbert, multilingual, nlp, python, pytorch, routing, typed-decisions, zero-shot
-
-**中文Topics**：calibration, classification, decision-model, huggingface, jev, modernbert, multilingual, nlp, python, pytorch, routing, typed-decisions, zero-shot
-
 
 ---
 
@@ -351,8 +319,6 @@ A coding-agent skill for multi-phase security audits with independently verified
 
 **Topics**：-
 
-
-
 ---
 
 ### 14. browser-use/jev-ultrafast
@@ -376,8 +342,6 @@ Fastest and cheapest web agent
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -403,9 +367,6 @@ Clone any viral video with AI agents. Not just a script, the whole workflow: swa
 
 **Topics**：agentic-ai, ai, ai-agents, ai-video, compiler, dsl, ffmpeg, generative-ai, llm, markup-language, monorepo, plugin-system, programming-language, text-to-video, typescript, video, video-automation, video-clone, video-editing, video-generation
 
-**中文Topics**：agentic-ai, ai, ai-agents, ai-video, compiler, dsl, ffmpeg, generative-ai, llm, markup-language, monorepo, plugin-system, programming-language, text-to-video, typescript, video, video-automation, video-clone, video-editing, video-generation
-
-
 ---
 
 ### 16. google/ax
@@ -429,8 +390,6 @@ Google's open agentic orchestration runtime
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -456,8 +415,6 @@ Google's open agentic orchestration runtime
 
 **Topics**：-
 
-
-
 ---
 
 ### 18. storytold/artcraft
@@ -481,9 +438,6 @@ ArtCraft is an intentional crafting engine for artists, designers, and filmmaker
 
 
 **Topics**：3d-graphics, ai, aivideo, filmmaking, imagegeneration
-
-**中文Topics**：3d-graphics, ai, aivideo, filmmaking, imagegeneration
-
 
 ---
 
@@ -509,9 +463,6 @@ Source control for agents. Use multiple coding agents, track their changes and q
 
 **Topics**：ai, ai-coding-assistant, claude-code, codex, coding-agents, git, gitops, kilo-code, mcp, mcp-client, opencode, opencode-ai, opencode-skills, self-hosted, skills
 
-**中文Topics**：ai, ai-coding-assistant, claude-code, codex, coding-agents, git, gitops, kilo-code, mcp, mcp-client, opencode, opencode-ai, opencode-skills, self-hosted, skills
-
-
 ---
 
 ### 20. DuarteSantos8/openGym
@@ -535,9 +486,6 @@ Self-hosted gym & body-weight tracker — plan routines, log workouts (supersets
 
 
 **Topics**：bodyweight, docker, fitness, fitness-tracker, gym, health, mcp, nodejs, passkeys, progressive-web-applications, pwa, react, self-hosted, self-hosting, vite, webauthn, weightlifting, workout-tracker
-
-**中文Topics**：bodyweight, docker, fitness, fitness-tracker, gym, health, mcp, nodejs, passkeys, progressive-web-applications, pwa, react, self-hosted, self-hosting, vite, webauthn, weightlifting, workout-tracker
-
 
 ---
 
@@ -563,9 +511,6 @@ Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and
 
 **Topics**：decision-model, jev, qwen3
 
-**中文Topics**：decision-model, jev, qwen3
-
-
 ---
 
 ### 22. tester-army/e2e
@@ -589,9 +534,6 @@ Next generation e2e testing framework for web and mobile apps.
 
 
 **Topics**：e2e, e2e-testing, end-to-end-testing, mobile, mobile-testing, playwright, web
-
-**中文Topics**：e2e, e2e-testing, end-to-end-testing, mobile, mobile-testing, playwright, web
-
 
 ---
 
@@ -617,8 +559,6 @@ The Photoshop alternative for Mac
 
 **Topics**：-
 
-
-
 ---
 
 ### 24. TencentCloud/Octop
@@ -642,9 +582,6 @@ A smarter, self-hosted AI assistant — multi-user, multi-agent.
 
 
 **Topics**：agent, agentic-ai, ai, ai-agent, ai-agents, local-first, long-term-memory
-
-**中文Topics**：agent, agentic-ai, ai, ai-agent, ai-agents, local-first, long-term-memory
-
 
 ---
 
@@ -670,8 +607,6 @@ Open-source AI brand visibility and competitor reports. Official website: https:
 
 **Topics**：-
 
-
-
 ---
 
 ### 26. rehan-remade/universal-modder
@@ -695,9 +630,6 @@ Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod
 
 
 **Topics**：age-of-empires, claude-code, claude-code-plugin, fal, game-assets, game-modding, mcp, modding, reverse-engineering, tmodloader
-
-**中文Topics**：age-of-empires, claude-code, claude-code-plugin, fal, game-assets, game-modding, mcp, modding, reverse-engineering, tmodloader
-
 
 ---
 
@@ -723,8 +655,6 @@ Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod
 
 **Topics**：ai, chinese, content-curation, daily-digest, docker-compose, llm, mcp, news-aggregator, postgresql, rss, self-hosted, typescript
 
-
-
 ---
 
 ### 28. alchaincyf/huashu-art-motion
@@ -748,8 +678,6 @@ Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -775,9 +703,6 @@ Tool for automatic PS5 executables porting to Linux and Windows
 
 **Topics**：anyps5, dynamic-library, game-porting, ps5, ps5-tools, spir-v, vulkan
 
-**中文Topics**：anyps5, dynamic-library, game-porting, ps5, ps5-tools, spir-v, vulkan
-
-
 ---
 
 ### 30. corsairdev/corsair
@@ -801,9 +726,6 @@ Connect your users to their apps
 
 
 **Topics**：agentic-ai, agents, ai, ai-agents, aiagents, api-integration, corsair, developer-tools, function-calling, integrations, javascript, llm, managed-oauth, mcp, oauth, oauth2, typescript, unified-api
-
-**中文Topics**：agentic-ai, agents, ai, ai-agents, aiagents, api-integration, corsair, developer-tools, function-calling, integrations, javascript, llm, managed-oauth, mcp, oauth, oauth2, typescript, unified-api
-
 
 ---
 
@@ -829,8 +751,6 @@ An open-source, clean-room reimplementation of Microsoft Word in pure Rust
 
 **Topics**：-
 
-
-
 ---
 
 ### 32. wheresryan22/anatomy
@@ -854,9 +774,6 @@ An agent skill for creating detailed, interactive isometric illustrations of rea
 
 
 **Topics**：agent-skill, open-source, svg, vizualization
-
-**中文Topics**：agent-skill, open-source, svg, vizualization
-
 
 ---
 
@@ -882,8 +799,6 @@ CADCraft: computer-aided design and drafting — an open-source, clean-room Auto
 
 **Topics**：-
 
-
-
 ---
 
 ### 34. storytold/gridcraft
@@ -907,8 +822,6 @@ GridCraft: an open-source, clean-room spreadsheet (Microsoft Excel-style) in pur
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -934,8 +847,6 @@ Your always-on AI coworkers that move between text, calls, and Slack.
 
 **Topics**：-
 
-
-
 ---
 
 ### 36. ARahim3/DigUp
@@ -959,9 +870,6 @@ Search your computer by what's in your files: photos, PDFs, documents, recording
 
 
 **Topics**：embeddinggemma, embeddings, file-search, linux, llama-cpp, local-first, macos, menubar-app, multimodal, on-device, semantic-search, swift, tauri, windows
-
-**中文Topics**：embeddinggemma, embeddings, file-search, linux, llama-cpp, local-first, macos, menubar-app, multimodal, on-device, semantic-search, swift, tauri, windows
-
 
 ---
 
@@ -987,9 +895,6 @@ Open-source iOS / macOS compatibility layer for Diablo II: Resurrected with the 
 
 **Topics**：compatibility-layer, diablo-2-resurrected, diablo2, game-port, ios, ipad, iphone, mac, macos, metal, reign-of-the-warlock
 
-**中文Topics**：compatibility-layer, diablo-2-resurrected, diablo2, game-port, ios, ipad, iphone, mac, macos, metal, reign-of-the-warlock
-
-
 ---
 
 ### 38. SnailSploit/Claude-Red
@@ -1013,9 +918,6 @@ claude-red is a curated library of offensive security skills designed for the Cl
 
 
 **Topics**：claude-ai, claude-pt, claude-skills, redteam, redteam-tools, skills
-
-**中文Topics**：claude-ai, claude-pt, claude-skills, redteam, redteam-tools, skills
-
 
 ---
 
@@ -1041,7 +943,29 @@ claude-red is a curated library of offensive security skills designed for the Cl
 
 **Topics**：-
 
+---
 
+### 40. unclebob/ub-mode
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/unclebob/ub-mode](https://github.com/unclebob/ub-mode) |
+| ⭐ Stars | 5482 |
+| 🍴 Forks | 301 |
+| 👀 Watchers | 5482 |
+| 📝 Open Issues | 8 |
+| 💻 主语言 | 未知 |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-10-25 |
+| 🔄 最后更新 | 2026-10-31 |
+| 📜 License | 未知 |
+
+**简介**：
+暂无描述
+
+
+
+**Topics**：-
 
 ---
 

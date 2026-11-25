@@ -1,7 +1,7 @@
 # 💻 PHP 热门项目 - 第 3 页
 
 > 使用 PHP 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **322** 个项目
 （第 3/4 页）
@@ -33,8 +33,6 @@ Provides tools to ease debugging PHP code
 
 **Topics**：component, php, symfony, symfony-component
 
-
-
 ---
 
 ### 202. electerious/Lychee
@@ -60,8 +58,6 @@ A great looking and easy-to-use photo-management-system you can run on your serv
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Provides the functionality to compare PHP values for equality.
 
 **Topics**：-
 
-
-
 ---
 
 ### 204. fecshop/yii2_fecshop
@@ -116,8 +110,6 @@ yii2 ( PHP ) fecmall（fecshop） 电商店铺核心代码 多语言多货币多
 
 
 **Topics**：b2c, cart, ecommerce, fecmall, fecshop, html5, php, shop, shopping, vue, yii, yii2, yii2-fecshop
-
-
 
 ---
 
@@ -145,8 +137,6 @@ yii2 ( PHP ) fecmall（fecshop） 电商店铺核心代码 多语言多货币多
 
 **Topics**：mediawiki, php, wiki, wikipedia
 
-
-
 ---
 
 ### 206. larastan/larastan
@@ -172,8 +162,6 @@ yii2 ( PHP ) fecmall（fecshop） 电商店铺核心代码 多语言多货币多
 
 
 **Topics**：code-analysis, laravel, php, phpstan
-
-
 
 ---
 
@@ -201,8 +189,6 @@ PHP Hamcrest 实现 [官方]
 
 **Topics**：-
 
-
-
 ---
 
 ### 208. fruitcake/laravel-cors
@@ -228,8 +214,6 @@ Adds CORS (Cross-Origin Resource Sharing) headers support in your Laravel applic
 
 
 **Topics**：cors, hacktoberfest, laravel, middleware, php
-
-
 
 ---
 
@@ -257,8 +241,6 @@ The most awesome validation engine ever created for PHP
 
 **Topics**：components, fluent-interface, php, standalone, validation, validation-engine, validator
 
-
-
 ---
 
 ### 210. spatie/laravel-backup
@@ -284,8 +266,6 @@ A package to backup your Laravel app
 
 
 **Topics**：backup, database, devops, laravel, php, zip
-
-
 
 ---
 
@@ -313,8 +293,6 @@ Annotations Docblock Parser
 
 **Topics**：hacktoberfest
 
-
-
 ---
 
 ### 212. php-pm/php-pm
@@ -340,8 +318,6 @@ PPM 是现代 PHP 应用程序的流程管理器、增压器和负载平衡器�
 
 
 **Topics**：application-server, php7, psr7, symfony
-
-
 
 ---
 
@@ -369,8 +345,6 @@ Laravel 对 OAuth 1 和 OAuth 2 库的包装。
 
 **Topics**：laravel, oauth
 
-
-
 ---
 
 ### 214. hanc00l/wooyun_public
@@ -396,8 +370,6 @@ This repo is archived. Thanks for wooyun!  乌云公开漏洞、知识库爬虫�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -425,8 +397,6 @@ PHP静态分析工具，用于查找PHP应用程序中的错误和安全漏洞
 
 **Topics**：hacktoberfest, php, security-analysis, static-analysis, taint-analysis, type-inference
 
-
-
 ---
 
 ### 216. kuaifan/dootask
@@ -450,9 +420,6 @@ DooTask是一款开源在线项目任务管理工具，提供各类文档协作�
 
 
 **Topics**：dootask, project-management, project-manager, remote-work, task-management-system, task-manager, team-chat, to-do, todo
-
-**中文Topics**：任务, 项目管理, 专案经理, 远程工作, 任务管理系统, 任务管理器, 团队聊天, 待办事项, 全部
-
 
 ---
 
@@ -480,8 +447,6 @@ Drupal 核心的 git.drupal.org 存储库的逐字镜像。请参阅 https://git
 
 **Topics**：-
 
-
-
 ---
 
 ### 218. sebastianbergmann/exporter
@@ -507,8 +472,6 @@ Provides the functionality to export PHP variables for visualization
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -536,8 +499,6 @@ Log activity inside your Laravel app
 
 **Topics**：audit, laravel, log, monitoring, php
 
-
-
 ---
 
 ### 220. sebastianbergmann/environment
@@ -563,8 +524,6 @@ Provides functionality that helps writing PHP code that has runtime-specific exe
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -592,8 +551,6 @@ PHP 安全通信库
 
 **Topics**：aes, aes-gcm, asn1, diffie-hellman, dsa, ecdh, ecdsa, lts, php, rsa, sftp, ssh, x509
 
-
-
 ---
 
 ### 222. yansongda/pay
@@ -617,9 +574,6 @@ PHP 安全通信库
 
 
 **Topics**：alipay, douyin, laravel-pay, pay, payment, php, unipay, wechat, weixin, yansongda
-
-**中文Topics**：支付宝, douyin, laravel 支付, pay, 支付, php, 联付, 微信, 微信, yansongda
-
 
 ---
 
@@ -647,8 +601,6 @@ Provides tools to internationalize your application
 
 **Topics**：component, php, symfony, symfony-component
 
-
-
 ---
 
 ### 224. openai-php/client
@@ -674,8 +626,6 @@ Provides tools to internationalize your application
 
 
 **Topics**：api, client, codex, gpt-3, gpt-4, gpt-5, language, natural, openai, php, processing, sdk
-
-
 
 ---
 
@@ -703,8 +653,6 @@ Looks up which function or method a line of code belongs to
 
 **Topics**：-
 
-
-
 ---
 
 ### 226. tecnickcom/TCPDF
@@ -730,8 +678,6 @@ Deprecated: PHP PDF library, superseded by tc-lib-pdf (https://github.com/tecnic
 
 
 **Topics**：pdf, pdf-generation
-
-
 
 ---
 
@@ -759,8 +705,6 @@ Snapshotting of global state, factored out of PHPUnit into a stand-alone compone
 
 **Topics**：-
 
-
-
 ---
 
 ### 228. elastic/elasticsearch-php
@@ -786,8 +730,6 @@ Elasticsearch 的官方 PHP 客户端。
 
 
 **Topics**：client, elasticsearch, php
-
-
 
 ---
 
@@ -815,8 +757,6 @@ Library that helps with managing the version number of Git-hosted PHP projects
 
 **Topics**：-
 
-
-
 ---
 
 ### 230. sebastianbergmann/recursion-context
@@ -842,8 +782,6 @@ Provides functionality to recursively process PHP variables
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -871,8 +809,6 @@ Full-stack testing PHP framework
 
 **Topics**：acceptance-testing, bdd, codeception, end-to-end, hacktoberfest, integration-testing, php, phpunit, testing, unit-testing
 
-
-
 ---
 
 ### 232. swoft-cloud/swoft
@@ -898,8 +834,6 @@ Full-stack testing PHP framework
 
 
 **Topics**：annotation-framework, annotations, aop, api, coroutine, framework, http-server, microservice, mvc, rpc, spring-cloud, springboot, swoole, tcp-server, websocket-server
-
-
 
 ---
 
@@ -927,8 +861,6 @@ A php swagger annotation and parsing library
 
 **Topics**：-
 
-
-
 ---
 
 ### 234. abraham/twitteroauth
@@ -954,8 +886,6 @@ The most popular PHP library for use with the Twitter OAuth REST API.
 
 
 **Topics**：hacktoberfest, php, php-library, twitter, twitter-api, twitter-oauth, twitteroauth
-
-
 
 ---
 
@@ -983,8 +913,6 @@ Traverses array structures and object graphs to enumerate all referenced objects
 
 **Topics**：-
 
-
-
 ---
 
 ### 236. hlmd/Postman-cn
@@ -1008,9 +936,6 @@ Postman汉化中文版
 
 
 **Topics**：chinese, postman
-
-**中文Topics**：中国人, 邮差
-
 
 ---
 
@@ -1038,8 +963,6 @@ Passbolt 社区版 (CE) API。适用于团队的开源密码管理器的 JSON AP
 
 **Topics**：cakephp, cakephp5, credentials, passbolt, password, password-manager, php, productivity, security
 
-
-
 ---
 
 ### 238. wp-cli/wp-cli
@@ -1065,8 +988,6 @@ Passbolt 社区版 (CE) API。适用于团队的开源密码管理器的 JSON AP
 
 
 **Topics**：cli, framework, hacktoberfest, php, wordpress, wp-cli
-
-
 
 ---
 
@@ -1094,8 +1015,6 @@ PHP 标记器扩展的包装器。
 
 **Topics**：-
 
-
-
 ---
 
 ### 240. catfan/Medoo
@@ -1122,8 +1041,6 @@ The lightweight PHP database framework to accelerate the development.
 
 **Topics**：composer, database, hacktoberfest, medoo, mssql, mysql, php, php-database-framework, php-framework, php-frameworks, sqlite
 
-
-
 ---
 
 ### 241. lizhipay/acg-faka
@@ -1147,8 +1064,6 @@ The lightweight PHP database framework to accelerate the development.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1176,8 +1091,6 @@ Clockwork - 浏览器中的 php 开发工具 - 服务器端组件
 
 **Topics**：clockwork, debugging, devtools, laravel, logging, php, profiling
 
-
-
 ---
 
 ### 243. solstice23/argon-theme
@@ -1203,8 +1116,6 @@ Clockwork - 浏览器中的 php 开发工具 - 服务器端组件
 
 
 **Topics**：argon, argon-theme, customizable, pjax, theme, wordpress, wordpress-theme
-
-
 
 ---
 
@@ -1232,8 +1143,6 @@ composer parallel install plugin
 
 **Topics**：-
 
-
-
 ---
 
 ### 245. php-webdriver/php-webdriver
@@ -1259,8 +1168,6 @@ Selenium/WebDriver 协议的 PHP 客户端。以前的 facebook/php-webdriver
 
 
 **Topics**：php-webdriver, selenium, selenium-php, selenium-webdriver, w3c-webdriver, webdriver
-
-
 
 ---
 
@@ -1288,8 +1195,6 @@ Create WordPress themes with beautiful OOP code and the Twig Template Engine
 
 **Topics**：hactoberfest, php, timber, twig, upstatement, wordpress
 
-
-
 ---
 
 ### 247. pagekit/pagekit
@@ -1315,8 +1220,6 @@ Pagekit CMS
 
 
 **Topics**：cms, content, content-management, pagekit, php, symfony, vue, website
-
-
 
 ---
 
@@ -1344,8 +1247,6 @@ The easiest, full-featured wireless router setup for Debian-based devices. Perio
 
 **Topics**：armbian, debian, dnsmasq, hostapd, iot, kali-linux, lighttpd, networking, orangepi, raspap, raspberry-pi, raspberrypi, router, rpi, wi-fi, wifi, wireless
 
-
-
 ---
 
 ### 249. dnoegel/php-xdg-base-dir
@@ -1369,8 +1270,6 @@ The easiest, full-featured wireless router setup for Debian-based devices. Perio
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1398,8 +1297,6 @@ The easiest, full-featured wireless router setup for Debian-based devices. Perio
 
 **Topics**：analytics, angular, api, bootstrap, html, javascript, json, json-api, laravel, lumen-framework, modern, php, url-shortener
 
-
-
 ---
 
 ### 251. sebastianbergmann/resource-operations
@@ -1425,8 +1322,6 @@ Provides a list of PHP built-in functions that operate on resources
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1454,8 +1349,6 @@ Allows reflection of object attributes, including inherited and non-public ones
 
 **Topics**：-
 
-
-
 ---
 
 ### 253. PHP-FFMpeg/PHP-FFMpeg
@@ -1481,8 +1374,6 @@ An object oriented PHP driver for FFMpeg binary
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1510,8 +1401,6 @@ Collections Abstraction Library
 
 **Topics**：-
 
-
-
 ---
 
 ### 255. JakubOnderka/PHP-Console-Highlighter
@@ -1537,8 +1426,6 @@ Highlight PHP code in terminal
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1566,8 +1453,6 @@ Doctrine Common
 
 **Topics**：-
 
-
-
 ---
 
 ### 257. causefx/Organizr
@@ -1593,8 +1478,6 @@ HTPC/Homelab 服务组织者 - 用 PHP 编写
 
 
 **Topics**：bookmark, chat, couchpotato, couchpotatoserver, dashboard, emby, homepage, htpc, landing, landing-page, nzbget, ombi, organizr, php, plex, radarr, sabnzbd, server, sonarr
-
-
 
 ---
 
@@ -1622,8 +1505,6 @@ PHP 库从 UTF-8 编码的 HTML 生成 PDF 文件
 
 **Topics**：cjk, css, html, pdf, php, utf-8
 
-
-
 ---
 
 ### 259. phan/phan
@@ -1649,8 +1530,6 @@ Phan 是 PHP 的静态分析器。潘更喜欢避免误报，并试图证明错�
 
 
 **Topics**：analysis, analyzer, phan, php, static-analysis, static-code-analysis
-
-
 
 ---
 
@@ -1678,8 +1557,6 @@ Simple library for creating colored console ouput
 
 **Topics**：-
 
-
-
 ---
 
 ### 261. tijsverkoyen/CssToInlineStyles
@@ -1705,8 +1582,6 @@ CssToInlineStyles 是一个类，可让您将 HTML 页面/文件转换为具有�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1734,8 +1609,6 @@ Doctrine 事件管理器是一个提供简单事件系统的库。
 
 **Topics**：event, eventmanager
 
-
-
 ---
 
 ### 263. laravel/telescope
@@ -1761,8 +1634,6 @@ Laravel 框架的优雅调试助手。
 
 
 **Topics**：debugging, laravel, monitoring
-
-
 
 ---
 
@@ -1790,8 +1661,6 @@ High-performance panel based on V2board secondary development supporting new pro
 
 **Topics**：-
 
-
-
 ---
 
 ### 265. yajra/laravel-datatables
@@ -1817,8 +1686,6 @@ Laravel 的 jQuery 数据表 API
 
 
 **Topics**：datatables, hacktoberfest, jquery, jquery-datatables, laravel, laravel-datatables, php
-
-
 
 ---
 
@@ -1846,8 +1713,6 @@ Speedtest Tracker 是一款自托管应用程序，可监控互联网连接的�
 
 **Topics**：dashboard, docker, hacktoberfest, laravel, speedtest, speedtest-cli, tracker, tracking
 
-
-
 ---
 
 ### 267. nunomaduro/phpinsights
@@ -1873,8 +1738,6 @@ Speedtest Tracker 是一款自托管应用程序，可监控互联网连接的�
 
 
 **Topics**：analytics, architecture, cli, code, complexity, console, cs, hacktoberfest, php, quality, static, style, tool
-
-
 
 ---
 
@@ -1902,8 +1765,6 @@ Laragon 是一个可移植、隔离、快速且强大的通用开发环境，适
 
 **Topics**：-
 
-
-
 ---
 
 ### 269. vinkla/hashids
@@ -1929,8 +1790,6 @@ A small PHP library to generate YouTube-like ids from numbers. Use it when you d
 
 
 **Topics**：composer-packages, database-ids, encoding, hash, hashids, ids, php, php-library
-
-
 
 ---
 
@@ -1958,8 +1817,6 @@ The most widely used PHP client for RabbitMQ
 
 **Topics**：amqp, hacktoberfest, messaging, php, php-amqplib, rabbitmq
 
-
-
 ---
 
 ### 271. beyondcode/laravel-websockets
@@ -1985,8 +1842,6 @@ Laravel 的 Websocket。做得对。
 
 
 **Topics**：hacktoberfest, laravel, laravel-echo, pusher, websockets
-
-
 
 ---
 
@@ -2014,8 +1869,6 @@ attendize 是一个基于 Laravel 构建的开源门票销售和活动管理平�
 
 **Topics**：attendance, attendize, door-management, event-management, event-registration, events, laravel, sell-tickets, ticketing, tickets
 
-
-
 ---
 
 ### 273. spatie/browsershot
@@ -2041,8 +1894,6 @@ Convert HTML to an image, PDF or string
 
 
 **Topics**：hacktoberfest, phantomjs, php, screenshot
-
-
 
 ---
 
@@ -2070,8 +1921,6 @@ DokuWiki 开源 Wiki 引擎
 
 **Topics**：dokuwiki, php, wiki, wiki-engine
 
-
-
 ---
 
 ### 275. nikic/FastRoute
@@ -2097,8 +1946,6 @@ PHP 的快速请求路由器
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2126,8 +1973,6 @@ PHP 二维码库可帮助您快速创建二维码
 
 **Topics**：data-uri, factory, php, qrcode, reader, twig-extension
 
-
-
 ---
 
 ### 277. kimai/kimai
@@ -2153,8 +1998,6 @@ Kimai 是排名第一的开源时间跟踪应用程序。从自由职业者到�
 
 
 **Topics**：doctrine, invoice, invoicing, kimai, multilanguage, php, self-hosted, symfony, tabler, time-tracker, time-tracking, timetracker, timetracking, timetrackingapp, twig
-
-
 
 ---
 
@@ -2182,8 +2025,6 @@ OPNsense GUI、API 和系统后端
 
 **Topics**：api, bsd, captive-portal, firewall, gui, hacktoberfest, ips, proxy, routing, shaping, vpn
 
-
-
 ---
 
 ### 279. EasyCorp/EasyAdminBundle
@@ -2209,8 +2050,6 @@ EasyAdmin 是一个快速、美观且现代化的 Symfony 应用程序管理生�
 
 
 **Topics**：admin, backend, bundle, generator, hacktoberfest, php, symfony, symfony-bundle
-
-
 
 ---
 
@@ -2238,8 +2077,6 @@ PHP Database Migrations for Everyone
 
 **Topics**：database-migrations, migrations, php, php-database-migrations
 
-
-
 ---
 
 ### 281. orchidsoftware/platform
@@ -2265,8 +2102,6 @@ Orchid 是一个 @laravel 包，允许快速开发后台应用程序、管理/�
 
 
 **Topics**：admin, dashboard, extranet, hacktoberfest, laravel, laravel-admin, laravel-admin-panel, platform
-
-
 
 ---
 
@@ -2294,8 +2129,6 @@ Laravel CMS Composer 核心包
 
 **Topics**：api-rest, cms, composer-package, content-management-system, flat-file-cms, flatfile, flatfilecms, graphql, headless, jamstack, laravel, laravel-cms, laravel-package, php, php8, ssg, statamic, vuejs
 
-
-
 ---
 
 ### 283. giggsey/libphonenumber-for-php
@@ -2321,8 +2154,6 @@ PHP 版本的 Google 电话号码处理库
 
 
 **Topics**：hacktoberfest, libphonenumber, phone-number, php
-
-
 
 ---
 
@@ -2350,8 +2181,6 @@ The definitive self-hosted URL shortener
 
 **Topics**：laminas, mezzio, php, rest-api, url-shortener
 
-
-
 ---
 
 ### 285. corcel/corcel
@@ -2377,8 +2206,6 @@ Use WordPress backend with Laravel or any PHP application
 
 
 **Topics**：corcel, eloquent, hacktoberfest, laravel, mvc, php, shortcode, taxonomies, wordpress
-
-
 
 ---
 
@@ -2406,9 +2233,6 @@ It counts how many times your GitHub profile has been viewed. Free cloud micro-s
 
 **Topics**：analytics, counter, gh, github, github-analytics, github-counter, github-profile, github-profile-counter, profile-readme, view-counter, views-count, visitor-counter
 
-**中文Topics**：分析, 柜台, gh, github, github 分析, github-计数器, github-个人资料, github-个人资料-计数器, profile-readme, 观察计数器, views-count, 访客柜台
-
-
 ---
 
 ### 287. jenssegers/agent
@@ -2435,8 +2259,6 @@ It counts how many times your GitHub profile has been viewed. Free cloud micro-s
 
 **Topics**：accept-language, browser, mobile-detect, platform, robot, user-agent
 
-
-
 ---
 
 ### 288. Hanson/vbot
@@ -2460,9 +2282,6 @@ weixin-cli,qiwei-cli,微信，企微，机器人，企业微信，企微机器�
 
 
 **Topics**：php, robot, wechat, weixin
-
-**中文Topics**：php, 机器人, 微信, 微信
-
 
 ---
 
@@ -2490,8 +2309,6 @@ PHP implementation of the GraphQL specification based on the reference implement
 
 **Topics**：api, api-management, graphql, graphql-php, php, rest-replacement
 
-
-
 ---
 
 ### 290. doctrine/DoctrineBundle
@@ -2518,8 +2335,6 @@ Symfony Bundle for Doctrine ORM and DBAL
 
 **Topics**：bundle, doctrine, symfony, symfony-bundle
 
-
-
 ---
 
 ### 291. overtrue/pinyin
@@ -2544,9 +2359,6 @@ Symfony Bundle for Doctrine ORM and DBAL
 
 **Topics**：php, pinyin
 
-**中文Topics**：php, 拼音
-
-
 ---
 
 ### 292. zhuifengshaonianhanlu/pikachu
@@ -2570,9 +2382,6 @@ Symfony Bundle for Doctrine ORM and DBAL
 
 
 **Topics**：web
-
-**中文Topics**：网络
-
 
 ---
 
@@ -2600,8 +2409,6 @@ swoole,easyswoole,swoole框架
 
 **Topics**：coroutine, easyswoole, swoole, swoole-framework, tcp-server, websocket-server
 
-
-
 ---
 
 ### 294. moneyphp/money
@@ -2627,8 +2434,6 @@ Fowler 货币模式的 PHP 实现。
 
 
 **Topics**：currency, currency-converter, currency-exchange-rates, fowler-money-pattern, money, php
-
-
 
 ---
 
@@ -2656,8 +2461,6 @@ A modern Docker LAMP stack and MEAN stack for local development
 
 **Topics**：apache, devilbox, docker, docker-compose, docker-lamp, lamp, lamp-stack, lemp, lemp-stack, mariadb, mean-stack, mysql, nginx, php, php-docker-stack, php7, php71, php72, postgresql, redis
 
-
-
 ---
 
 ### 296. mtdowling/cron-expression
@@ -2683,8 +2486,6 @@ PHP 的 CRON：计算下一个或上一个运行日期并确定 CRON 表达式�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2712,8 +2513,6 @@ Doctrine Database Migrations Library
 
 **Topics**：-
 
-
-
 ---
 
 ### 298. MlgmXyysd/Xiaomi-HyperOS-BootLoader-Bypass
@@ -2740,8 +2539,6 @@ A PoC that exploits a vulnerability to bypass the Xiaomi HyperOS community restr
 
 **Topics**：android, android-development, bootloader, bootloader-unlock, hyperos, miui, xiaomi
 
-
-
 ---
 
 ### 299. php-fig/cache
@@ -2765,8 +2562,6 @@ A PoC that exploits a vulnerability to bypass the Xiaomi HyperOS community restr
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2793,8 +2588,6 @@ A small library for converting tokenized PHP source code into XML (and potential
 
 
 **Topics**：php, tokenizer, xml
-
-
 
 ---
 

@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 50 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 50/123 页）
@@ -33,8 +33,6 @@
 
 **Topics**：canvas, drawing, filter, image, image-editor, paint, photo, photoshop
 
-
-
 ---
 
 ### 4902. KenneyNL/Adobe-Alternatives
@@ -60,8 +58,6 @@ Adobe 软件的替代品列表
 
 
 **Topics**：alternatives, list
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Adobe 软件的替代品列表
 
 **Topics**：agentic, agentic-ai, agentic-coding, agentic-workflow, ai, claude, claude-ai, claude-code, cli, developer-tools, productivity, tips-and-tricks
 
-
-
 ---
 
 ### 4904. Melkeydev/go-blueprint
@@ -116,8 +110,6 @@ Go-blueprint 允许用户使用流行的框架快速启动 Go 项目
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -145,8 +137,6 @@ ML 中关键概念的解释
 
 **Topics**：-
 
-
-
 ---
 
 ### 4906. krahets/LeetCode-Book
@@ -171,9 +161,6 @@ ML 中关键概念的解释
 
 **Topics**：algorithm, algorithms, algorithms-and-data-structures, data-structure, data-structures, java, leetcode, leetcode-cpp, leetcode-java, leetcode-python, python, sword-for-offer
 
-**中文Topics**：算法, 算法, 算法和数据结构, 数据结构, 数据结构, java, 力扣, leetcode-cpp, leetcode-java, leetcode-python, python, 剑换报价
-
-
 ---
 
 ### 4907. nicobailon/visual-explainer
@@ -195,12 +182,10 @@ ML 中关键概念的解释
 Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps
 
 **中文简介**：
-代理技能可生成丰富的 HTML 页面或幻灯片，用于图表、差异审查、计划审核、数据表和项目回顾
+agent skill可生成丰富的 HTML 页面或幻灯片，用于图表、差异审查、计划审核、数据表和项目回顾
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -228,8 +213,6 @@ HACS 为您提供了强大的 UI 来处理您所有自定义需求的下载。
 
 **Topics**：community, hacs, home-assistant, integration, package-manager
 
-
-
 ---
 
 ### 4909. FunAudioLLM/SenseVoice
@@ -255,8 +238,6 @@ Multilingual speech understanding: ASR + emotion recognition + audio event detec
 
 
 **Topics**：asr, audio-analysis, audio-event-detection, cross-lingual, emotion-detection, llm, multilingual, python, pytorch, speech-emotion-recognition, speech-recognition, speech-to-text, voice-ai, whisper-alternative
-
-
 
 ---
 
@@ -284,8 +265,6 @@ An advanced crypto trading bot written in Python
 
 **Topics**：algo-trading, algorithmic-trading, bitcoin, bot, crypto, crypto-bot, crypto-bot-trading, cryptocurrency, framework, jesse, python, quantitative-finance, quantitative-trading, trade, trading, trading-algorithms, trading-bot, trading-strategies
 
-
-
 ---
 
 ### 4911. geerlingguy/mac-dev-playbook
@@ -311,8 +290,6 @@ Mac setup and configuration via Ansible.
 
 
 **Topics**：ansible, automation, developer, homebrew, mac, macos, playbook, setup
-
-
 
 ---
 
@@ -340,8 +317,6 @@ Build effective agents using Model Context Protocol and simple workflow patterns
 
 **Topics**：agents, ai, ai-agents, llm, llms, mcp, model-context-protocol, python
 
-
-
 ---
 
 ### 4913. ViRb3/wgcf
@@ -367,8 +342,6 @@ Build effective agents using Model Context Protocol and simple workflow patterns
 
 
 **Topics**：client, cloudflare, plus, security, vpn, warp, wireguard
-
-
 
 ---
 
@@ -396,8 +369,6 @@ C-based/Cached/Core Computer Vision Library, A Modern Computer Vision Library
 
 **Topics**：-
 
-
-
 ---
 
 ### 4915. bencodezen/vue-enterprise-boilerplate
@@ -423,8 +394,6 @@ An ever-evolving, very opinionated architecture and dev environment for new Vue 
 
 
 **Topics**：boilerplate, frontend, javascript, vue
-
-
 
 ---
 
@@ -452,8 +421,6 @@ An ever-evolving, very opinionated architecture and dev environment for new Vue 
 
 **Topics**：algorithm, computer-science-algorithms, hacktoberfest, javascript
 
-
-
 ---
 
 ### 4917. klaudiosinani/signale
@@ -479,8 +446,6 @@ Highly configurable logging library
 
 
 **Topics**：cli, console, library, log, logger, nodejs
-
-
 
 ---
 
@@ -508,8 +473,6 @@ Highly configurable logging library
 
 **Topics**：api, axum, rust, rust-lang
 
-
-
 ---
 
 ### 4919. lucidrains/imagen-pytorch
@@ -535,8 +498,6 @@ Implementation of Imagen, Google's Text-to-Image Neural Network, in Pytorch
 
 
 **Topics**：artificial-intelligence, deep-learning, imagination-machine, text-to-image, text-to-video
-
-
 
 ---
 
@@ -564,8 +525,6 @@ A Video Surveillance OS For Single-board Computers
 
 **Topics**：-
 
-
-
 ---
 
 ### 4921. netease-youdao/EmotiVoice
@@ -591,8 +550,6 @@ EmotiVoice 😊：多语音和提示控制的 TTS 引擎
 
 
 **Topics**：ai, deep-learning, emotion, emotivoice, multi-speaker, prompt, python, pytorch, speech, speech-synthesis, style, text-to-speech, tts
-
-
 
 ---
 
@@ -620,8 +577,6 @@ A tiny (18.5 kB gzip), zero-dependency, Javascript library to perform OpenSSL RS
 
 **Topics**：-
 
-
-
 ---
 
 ### 4923. dotnet/wpf
@@ -647,8 +602,6 @@ WPF 是一个用于构建 Windows 桌面应用程序的 .NET Core UI 框架。
 
 
 **Topics**：dotnet, help-wanted, wpf
-
-
 
 ---
 
@@ -676,8 +629,6 @@ Next.js + MDX 博客模板，带有 Tailwind CSS 和 TypeScript。
 
 **Topics**：blog, mdx, nextjs, postgres, react, tailwindcss, vercel
 
-
-
 ---
 
 ### 4925. jbaysolutions/vue-grid-layout
@@ -703,8 +654,6 @@ A draggable and resizable grid layout, for Vue.js.
 
 
 **Topics**：drag-and-drop, grid, grid-layout, resize, vue, vuejs2, widget
-
-
 
 ---
 
@@ -732,8 +681,6 @@ Ejercicios de código semanales en 2023 de la comunidad MoureDev para practicar 
 
 **Topics**：challenges, csharp, dart, ejercicios, ejerciciosresueltos, go, java, javascript, katas, kotlin, logica-de-programacion, php, python, retos, retos-programacion, rust, swift, typescript
 
-
-
 ---
 
 ### 4927. apple/swift-nio
@@ -759,8 +706,6 @@ Event-driven network application framework for high performance protocol servers
 
 
 **Topics**：asynchronous-io, event-driven, high-performance, networking, non-blocking, non-blocking-io, swift, swift-server, swift5, swiftnio
-
-
 
 ---
 
@@ -788,8 +733,6 @@ Utilities intended for use with Llama models.
 
 **Topics**：-
 
-
-
 ---
 
 ### 4929. codenotary/immudb
@@ -815,8 +758,6 @@ immudb - 基于零信任、SQL/Key-Value/Document 模型、防篡改、数据更
 
 
 **Topics**：auditable, compliance, cryptographic, database, gdpr, go, immutable, immutable-database, key-value, merkle-tree, pci-dss, performance, sql, tamper-evident, tamperproof, timetravel, verification, verify, zero-trust
-
-
 
 ---
 
@@ -844,8 +785,6 @@ immudb - 基于零信任、SQL/Key-Value/Document 模型、防篡改、数据更
 
 **Topics**：discord, discord-bot, java, jda, music, music-bot, musicbot, playlist, playlists, radio, soundcloud, youtube
 
-
-
 ---
 
 ### 4931. jackvale/rectg
@@ -869,9 +808,6 @@ Telegram 中文频道、群组与机器人精选索引，结合自动化抓取�
 
 
 **Topics**：open-data, telegram, telegram-bot, telegram-channel, telegram-group
-
-**中文Topics**：开放数据, 电报, 电报机器人, 电报频道, 电报组
-
 
 ---
 
@@ -899,8 +835,6 @@ android开源项目分析实现，微信公众号：codekk，网站：
 
 **Topics**：-
 
-
-
 ---
 
 ### 4933. Netflix/SimianArmy
@@ -926,8 +860,6 @@ Tools for keeping your cloud operating in top form. Chaos Monkey is a resiliency
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -955,8 +887,6 @@ React Native Local and Remote Notifications
 
 **Topics**：android, ios, push-notifications, react-native
 
-
-
 ---
 
 ### 4935. exadel-inc/CompreFace
@@ -982,8 +912,6 @@ Leading free and open-source face recognition system
 
 
 **Topics**：computer-vision, docker, docker-compose, face-detection, face-identification, face-mask-detection, face-recognition, face-verification, facenet, facial-recognition, hacktoberfest, hacktoberfest2021, insightface, rest-api
-
-
 
 ---
 
@@ -1011,8 +939,6 @@ Jeff 的算法书籍、笔记等的错误跟踪。
 
 **Topics**：algorithm, course-materials, lecture-notes, textbook
 
-
-
 ---
 
 ### 4937. vysheng/tg
@@ -1038,8 +964,6 @@ telegram-cli
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1067,8 +991,6 @@ A package to build progressive web apps with Go programming language and WebAsse
 
 **Topics**：awesome-go, go, golang, gui, pwa, ui, wasm
 
-
-
 ---
 
 ### 4939. mopidy/mopidy
@@ -1095,8 +1017,6 @@ Mopidy 是一个用 Python 编写的可扩展音乐服务器
 
 **Topics**：mopidy, music-player, python
 
-
-
 ---
 
 ### 4940. guchangan1/All-Defense-Tool
@@ -1121,8 +1041,6 @@ Mopidy 是一个用 Python 编写的可扩展音乐服务器
 
 **Topics**：-
 
-
-
 ---
 
 ### 4941. ElemeFE/v-charts
@@ -1146,9 +1064,6 @@ Mopidy 是一个用 Python 编写的可扩展音乐服务器
 
 
 **Topics**：echarts, vue
-
-**中文Topics**：图表, vue
-
 
 ---
 
@@ -1176,8 +1091,6 @@ OWASP 依赖性检查是一种软件组合分析实用程序，可检测应用�
 
 **Topics**：ant-task, build-tool, gradle-plugin, jenkins-plugin, maven-plugin, security, security-audit, software-composition-analysis, vulnerability-detection
 
-
-
 ---
 
 ### 4943. boto/boto
@@ -1203,8 +1116,6 @@ For the latest version of boto, see https://github.com/boto/boto3 -- Python inte
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1232,8 +1143,6 @@ Curated list of awesome Android apps making use of Shizuku
 
 **Topics**：adb, android, android-mods, no-root, rootless, shizuku
 
-
-
 ---
 
 ### 4945. bepass-org/oblivion-desktop
@@ -1259,8 +1168,6 @@ Oblivion Desktop - 适用于 Windows/Mac/Linux 的非官方 Warp 客户端
 
 
 **Topics**：anticensorship, cloudflare, desktop, endpoint, gool, linux, mac, masque, oblivion, proxy, psiphon, sing-box, vpn, warp, warp-plus, warpinwarp, windows, wireguard, wireguard-ui, zerotrust
-
-
 
 ---
 
@@ -1288,8 +1195,6 @@ Oblivion Desktop - 适用于 Windows/Mac/Linux 的非官方 Warp 客户端
 
 **Topics**：hacktoberfest, javascript, position, tooltips
 
-
-
 ---
 
 ### 4947. mandiant/commando-vm
@@ -1315,8 +1220,6 @@ Complete Mandiant Offective VM (Commando VM)，一个完全可定制的基于 Wi
 
 
 **Topics**：fireeye-flare, penetration-testing, red-teaming, windows
-
-
 
 ---
 
@@ -1344,8 +1247,6 @@ Complete Mandiant Offective VM (Commando VM)，一个完全可定制的基于 Wi
 
 **Topics**：auto-regressive-model, autoregressive-models, diffusion-models, generative-ai, generative-model, gpt, gpt-2, image-generation, large-language-models, neurips, transformers, vision-transformer
 
-
-
 ---
 
 ### 4949. conventional-changelog/conventional-changelog
@@ -1371,8 +1272,6 @@ Generate changelogs and release notes from a project's commit messages and metad
 
 
 **Topics**：changelog, git, hacktoberfest, history, metadata, tag
-
-
 
 ---
 
@@ -1400,8 +1299,6 @@ Windows 文件系统代理 - 适用于 Windows 的 FUSE
 
 **Topics**：driver, filesystem, fuse, gplv3, kernel, windows, windows-kernel
 
-
-
 ---
 
 ### 4951. springside/springside4
@@ -1427,8 +1324,6 @@ A Spring Framework based, pragmatic style JavaEE application reference architect
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1456,8 +1351,6 @@ tcc-transaction是TCC型事务的Java实现
 
 **Topics**：-
 
-
-
 ---
 
 ### 4953. ejci/favico.js
@@ -1483,8 +1376,6 @@ Make use of your favicon with badges, images or videos
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1512,8 +1403,6 @@ Free continuous integration platform for GitHub projects.
 
 **Topics**：-
 
-
-
 ---
 
 ### 4955. paradedb/paradedb
@@ -1539,8 +1428,6 @@ Simple, Elastic-quality search for Postgres
 
 
 **Topics**：aggregations, analytics, bm25, database, elasticsearch, full-text-search, htap, hybrid-search, olap, postgresql, real-time-analytics, similarity-search, sparse-vector, sql
-
-
 
 ---
 
@@ -1568,8 +1455,6 @@ AI quantitative trading platform for crypto, stocks, and forex with backtesting,
 
 **Topics**：agent, ai, alpaca, backtesting, binance, coinbase, crypto, exchange, finance, fintech, forex, mcp-server, mt5, python, quant, quantitative-finance, saas, stocks, strategy, trade
 
-
-
 ---
 
 ### 4957. agefanscom/website
@@ -1595,8 +1480,6 @@ AGE动漫官网网址发布页面（AGE动漫官网网址发布页）
 
 
 **Topics**：age, agedm, agefans
-
-
 
 ---
 
@@ -1624,8 +1507,6 @@ Library that provides collection, processing, and rendering functionality for PH
 
 **Topics**：-
 
-
-
 ---
 
 ### 4959. LeetCode-OpenSource/vscode-leetcode
@@ -1651,8 +1532,6 @@ Solve LeetCode problems in VS Code
 
 
 **Topics**：algorithm, datastructure, interview, leetcode, vscode
-
-
 
 ---
 
@@ -1680,8 +1559,6 @@ Lean 4 编程语言和定理证明器
 
 **Topics**：lean, lean4
 
-
-
 ---
 
 ### 4961. vuejs/v2.vuejs.org
@@ -1707,8 +1584,6 @@ Lean 4 编程语言和定理证明器
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1736,8 +1611,6 @@ Highly customizable checkboxes and radio buttons (jQuery & Zepto)
 
 **Topics**：-
 
-
-
 ---
 
 ### 4963. mrdbourke/machine-learning-roadmap
@@ -1763,8 +1636,6 @@ A roadmap connecting many of the most important concepts in machine learning, ho
 
 
 **Topics**：data, data-science, deep-learning, machine-learning
-
-
 
 ---
 
@@ -1792,8 +1663,6 @@ The all-batteries-included GitHub SDK for Browsers, Node.js, and Deno.
 
 **Topics**：github, hacktoberfest, javascript, octokit, octokit-js, sdk
 
-
-
 ---
 
 ### 4965. BornToBeRoot/NETworkManager
@@ -1819,8 +1688,6 @@ A powerful open-source tool for managing networks and troubleshooting network pr
 
 
 **Topics**：aws-ssm, dns, dns-lookup, icmp, ip-scanner, lldp, net10, ping-monitor, port-scanner, powershell, putty, rdp, remote-desktop, ssh, subnet-calculator, traceroute, vnc, wifi, windows, wpf
-
-
 
 ---
 
@@ -1848,8 +1715,6 @@ PaddlePaddle High Performance Deep Learning Inference Engine for Mobile and Edge
 
 **Topics**：arm, baidu, deep-learning, embedded, fpga, mali, mdl, mobile, mobile-deep-learning, neural-network
 
-
-
 ---
 
 ### 4967. leptonai/search_with_lepton
@@ -1876,8 +1741,6 @@ Building a quick conversation-based search demo with Lepton AI.
 
 **Topics**：ai, ai-applications, leptonai, llm
 
-
-
 ---
 
 ### 4968. itcharge/AlgoNote
@@ -1901,9 +1764,6 @@ Building a quick conversation-based search demo with Lepton AI.
 
 
 **Topics**：acm-icpc, algo, algorithm, algorithms, algorithms-datastructures, data-structure, data-structures, interview, interviews, leetcode, leetcode-py, leetcode-python, leetcode-solutions, python
-
-**中文Topics**：acm-icpc, 某物, 算法, 算法, 算法数据结构, 数据结构, 数据结构, interview, interviews, 力扣, leetcode-py, leetcode-python, Leetcode解决方案, python
-
 
 ---
 
@@ -1931,8 +1791,6 @@ RePlugin - 一个灵活、稳定、易用的Android插件框架
 
 **Topics**：-
 
-
-
 ---
 
 ### 4970. pydantic/FastUI
@@ -1958,8 +1816,6 @@ Build better UIs faster.
 
 
 **Topics**：fastapi, pydantic, python, react
-
-
 
 ---
 
@@ -1987,8 +1843,6 @@ Open source Granola AI Alternative
 
 **Topics**：local-first, notetaking, open-source, react, rust, tauri, typescript
 
-
-
 ---
 
 ### 4972. TypeStrong/typedoc
@@ -2014,8 +1868,6 @@ TypeScript 项目的文档生成器。
 
 
 **Topics**：documentation, generator, typescript
-
-
 
 ---
 
@@ -2043,8 +1895,6 @@ Depth-Aware Video Frame Interpolation (CVPR 2019)
 
 **Topics**：-
 
-
-
 ---
 
 ### 4974. qualcomm/nexa-sdk
@@ -2070,8 +1920,6 @@ Run frontier LLMs and VLMs with day-0 model support across GPU, NPU, and CPU, wi
 
 
 **Topics**：gemma3, go, gpt-oss, granite4, llama, llama3, llm, on-device-ai, phi3, qwen3, qwen3vl, sdk, stable-diffusion, vlm
-
-
 
 ---
 
@@ -2099,8 +1947,6 @@ A lightweight concurrent server framework based on Golang.
 
 **Topics**：game-server, go, golang, tcp-server, zinx
 
-
-
 ---
 
 ### 4976. total-typescript/beginners-typescript-tutorial
@@ -2126,8 +1972,6 @@ An interactive TypeScript tutorial for beginners
 
 
 **Topics**：beginners, crash-course, tutorial, typescript
-
-
 
 ---
 
@@ -2155,8 +1999,6 @@ Moved to Codeberg; this is a temporary convenience mirror
 
 **Topics**：-
 
-
-
 ---
 
 ### 4978. isaacs/node-glob
@@ -2182,8 +2024,6 @@ Node.js 的 glob 功能
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2211,8 +2051,6 @@ Growth Engineering: The Definitive Guide。全栈增长工程师指南
 
 **Topics**：back-end, book, ebook, free-book, freebook, frontend, full-stack, fullstack, github, github-books, growth, growth-hacking, phodal, repractise
 
-
-
 ---
 
 ### 4980. google/trax
@@ -2238,8 +2076,6 @@ Trax — 代码清晰、速度快的深度学习
 
 
 **Topics**：deep-learning, deep-reinforcement-learning, jax, machine-learning, numpy, reinforcement-learning, transformer
-
-
 
 ---
 
@@ -2267,8 +2103,6 @@ slambook第二版
 
 **Topics**：-
 
-
-
 ---
 
 ### 4982. mkrl/misbrands
@@ -2294,8 +2128,6 @@ The world's most hated IT stickers
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2323,8 +2155,6 @@ Tensorflow 机器学习手册的代码
 
 **Topics**：classification, cnn, genetic-algorithm, kmeans-clustering, linear-regression, machine-learning, neural-network, nlp, ode, packtpub, regression, rnn, svm, tensorboard, tensorflow, tensorflow-algorithms, tensorflow-cookbook
 
-
-
 ---
 
 ### 4984. thx/rap2-delos
@@ -2348,8 +2178,6 @@ Tensorflow 机器学习手册的代码
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2375,9 +2203,6 @@ Tensorflow 机器学习手册的代码
 
 **Topics**：android, book, bookreader, bookshelf, dagger2, ebook, epub, mvp, okhttp3, pdf, reader, retrofit2, rxjava, txt
 
-**中文Topics**：安卓, 书, 读书人, 书架, 匕首2, ebook, epub, mvp, 好的http3, pdf, 读者, 改造2, rxjava, txt
-
-
 ---
 
 ### 4986. fuzhengwei/itstack-demo-design
@@ -2401,9 +2226,6 @@ Tensorflow 机器学习手册的代码
 
 
 **Topics**：java, springboot
-
-**中文Topics**：java, springboot
-
 
 ---
 
@@ -2431,8 +2253,6 @@ Accessible large language models via k-bit quantization for PyTorch.
 
 **Topics**：llm, machine-learning, pytorch, qlora, quantization
 
-
-
 ---
 
 ### 4988. subhra74/xdm
@@ -2458,8 +2278,6 @@ Powerfull download accelerator and video downloader
 
 
 **Topics**：chrome, download-accelerator, download-manager, downloader, firefox, java, linux, macosx, media-converter, streaming-video, video-converter, video-downloader, windows
-
-
 
 ---
 
@@ -2487,8 +2305,6 @@ markdown processor powered by plugins part of the @unifiedjs collective
 
 **Topics**：ast, commonmark, javascript, markdown, remark, unified
 
-
-
 ---
 
 ### 4990. Abdenasser/neohtop
@@ -2514,8 +2330,6 @@ markdown processor powered by plugins part of the @unifiedjs collective
 
 
 **Topics**：activity, btop, cross-platform, htop, monitoring, rust, svelte, system
-
-
 
 ---
 
@@ -2543,8 +2357,6 @@ A free and open source instant messaging and VoIP platform built for friends, gr
 
 **Topics**：fluxer, fluxerapp
 
-
-
 ---
 
 ### 4992. BishopFox/unredacter
@@ -2570,8 +2382,6 @@ Never ever ever use pixelation as a redaction technique
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2599,8 +2409,6 @@ a lighter, faster browser kernel of blink to integrate HTML UI in your app. 一�
 
 **Topics**：blink, chromium, electron, nodejs
 
-
-
 ---
 
 ### 4994. MrNeRF/awesome-3D-gaussian-splatting
@@ -2626,8 +2434,6 @@ Curated list of papers and resources focused on 3D Gaussian Splatting, intended 
 
 
 **Topics**：3d-gaussian-splatting, 3dgs, gaussian-splatting, nerf, neural-rendering
-
-
 
 ---
 
@@ -2655,8 +2461,6 @@ Automated Redpill Loader
 
 **Topics**：-
 
-
-
 ---
 
 ### 4996. Squirrel/Squirrel.Windows
@@ -2682,8 +2486,6 @@ Windows桌面应用程序的安装和更新框架
 
 
 **Topics**：c-sharp, installer, squirrel, windows
-
-
 
 ---
 
@@ -2711,8 +2513,6 @@ A file explorer tree for neovim written in lua
 
 **Topics**：file-explorer, lua, neovim
 
-
-
 ---
 
 ### 4998. kmaasrud/awesome-obsidian
@@ -2738,8 +2538,6 @@ A file explorer tree for neovim written in lua
 
 
 **Topics**：awesome, awesome-list, obsidian
-
-
 
 ---
 
@@ -2767,8 +2565,6 @@ OmniAuth 是一个利用 Rack 中间件的灵活身份验证系统。
 
 **Topics**：authentication, hacktoberfest, omniauth, ruby
 
-
-
 ---
 
 ### 5000. NVIDIA/garak
@@ -2794,8 +2590,6 @@ LLM漏洞扫描器
 
 
 **Topics**：ai, llm-evaluation, llm-security, security-scanners, vulnerability-assessment
-
-
 
 ---
 

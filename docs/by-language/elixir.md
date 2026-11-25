@@ -1,7 +1,7 @@
 # 💻 Elixir 热门项目
 
 > 使用 Elixir 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **18** 个项目
 
@@ -33,9 +33,6 @@ Anoma 的参考实现
 
 **Topics**：blockchain, consensus, cryptography, distributed-systems, elixir, erlang, operating-system, p2p, protocol
 
-**中文Topics**：区块链, 共识, 密码学, 分布式系统, elixir, erlang, 操作系统, p2p, 协议
-
-
 ---
 
 ### 2. elixir-lang/elixir
@@ -61,9 +58,6 @@ Elixir 是一门用于构建可扩展且可维护应用的动态函数式语言
 
 
 **Topics**：-
-
-**中文Topics**：[]
-
 
 ---
 
@@ -91,9 +85,6 @@ Open source, privacy-first web analytics. Lightweight, cookie-free Google Analyt
 
 **Topics**：analytics, analytics-dashboard, clickhouse, elixir, google-analytics, marketing, open-source-analytics, phoenix, plausible-analytics, postgresql, privacy, privacy-friendly, self-hosted, simple-analytics, statistics, tailwindcss, web-analytics, website-analytics, website-stats, website-tracking
 
-**中文Topics**：["analytics", "analytics-dashboard", "clickhouse", "elixir", "google-analytics", "marketing", "open-source-analytics", "phoenix", "plausible-analytics", "postgresql", "privacy", "privacy-friendly", "self-hosted", "simple-analytics", "statistics", "tailwindcss", "web-analytics", "website-analytics", "website-stats", "website-tracking"]
-
-
 ---
 
 ### 4. openai/symphony
@@ -119,8 +110,6 @@ Symphony 将项目工作转变为孤立的、自主的实施运行，允许团�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -148,8 +137,6 @@ Peace of mind from prototype to production
 
 **Topics**：api-server, distributed, elixir, realtime, web-framework
 
-
-
 ---
 
 ### 6. h4cc/awesome-elixir
@@ -175,8 +162,6 @@ A curated list of amazingly awesome Elixir and Erlang libraries, resources and s
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -204,8 +189,6 @@ A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfel
 
 **Topics**：dashboard, datalogger, docker, elixir-lang, grafana, hacktoberfest, home-automation, mqtt, nix, nix-flake, openstreetmap, phoenix-liveview, raspberry-pi, self-hosted, srtm, tesla, tesla-api
 
-
-
 ---
 
 ### 8. firezone/firezone
@@ -231,8 +214,6 @@ Enterprise-ready zero-trust access platform built on WireGuard®.
 
 
 **Topics**：cloud, devsecops, elixir, elixir-lang, firewall, liveview, network, network-security, networking, phoenix, privacy, rust-lang, security, self-hosted, virtual-network, vpn, vpn-server, wireguard, wireguard-ui, wireguard-vpn
-
-
 
 ---
 
@@ -260,8 +241,6 @@ Blockchain explorer for Ethereum based network and a tool for inspecting and ana
 
 **Topics**：blockchain, elixir, ethereum, explorer
 
-
-
 ---
 
 ### 10. elixir-ecto/ecto
@@ -287,8 +266,6 @@ A toolkit for data mapping and language integrated query.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -316,8 +293,6 @@ Broadcast, Presence, and Postgres Changes via WebSockets
 
 **Topics**：cdc, change-data-capture, crdt, distributed-systems, elixir, phoenix, phoenix-framework, postgres, postgresql, pubsub, realtime
 
-
-
 ---
 
 ### 12. phoenixframework/phoenix_live_view
@@ -343,8 +318,6 @@ Rich, real-time user experiences with server-rendered HTML
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -372,8 +345,6 @@ Open-source live customer chat
 
 **Topics**：chat-widget, customer-support, docker, drift, elixir, elixir-phoenix, frontend, gdpr-compliant, help-desk, heroku, intercom, javascript, livechat, mattermost, phoenix, phoenix-framework, react, slack, typescript, zendesk
 
-
-
 ---
 
 ### 14. livebook-dev/livebook
@@ -399,8 +370,6 @@ Automate code & data workflows with interactive Elixir notebooks
 
 
 **Topics**：charts, collaborative, distributed-computing, elixir, liveview, markdown, math, notebooks, phoenix, realtime, visualization
-
-
 
 ---
 
@@ -428,8 +397,6 @@ Elixir 语言的静态代码分析工具，重点关注代码一致性和教学�
 
 **Topics**：code-analysis, credo, elixir, linter, static-analysis
 
-
-
 ---
 
 ### 16. kieraneglin/pinchflat
@@ -455,8 +422,6 @@ Your next YouTube media manager
 
 
 **Topics**：media, youtube, youtube-dl, yt-dlp
-
-
 
 ---
 
@@ -484,8 +449,6 @@ Elixir 的 GraphQL 工具包
 
 **Topics**：absinthe, api, apollo-client, elixir, graphql, relay, services
 
-
-
 ---
 
 ### 18. christopheradams/elixir_style_guide
@@ -511,8 +474,6 @@ Elixir 社区驱动的风格指南
 
 
 **Topics**：elixir, elixir-lang, style-guide, styleguide
-
-
 
 ---
 

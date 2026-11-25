@@ -1,7 +1,7 @@
 # 💻 TeX 热门项目
 
 > 使用 TeX 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **29** 个项目
 
@@ -33,8 +33,6 @@ Deep Learning Book Chinese Translation
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. lib-pku/libpku
@@ -58,8 +56,6 @@ Deep Learning Book Chinese Translation
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -87,8 +83,6 @@ Deep Learning Book Chinese Translation
 
 **Topics**：awesome, coverletter, cv, latex, latex-template, overleaf, pdf, resume, sharelatex, tex
 
-
-
 ---
 
 ### 4. terryum/awesome-deep-learning-papers
@@ -114,9 +108,6 @@ The most cited deep learning papers
 
 
 **Topics**：deep-learning, deep-neural-networks, machine-learning
-
-**中文Topics**：["deep-learning", "deep-neural-networks", "machine-learning"]
-
 
 ---
 
@@ -144,8 +135,6 @@ Latex code for making neural networks diagrams
 
 **Topics**：deep-neural-networks, latex
 
-
-
 ---
 
 ### 6. jikexueyuanwiki/tensorflow-zh
@@ -169,8 +158,6 @@ Latex code for making neural networks diagrams
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -198,8 +185,6 @@ A technical report on convolution arithmetic in the context of deep learning
 
 **Topics**：-
 
-
-
 ---
 
 ### 8. unicitynetwork/whitepaper
@@ -224,8 +209,6 @@ A technical report on convolution arithmetic in the context of deep learning
 
 **Topics**：-
 
-
-
 ---
 
 ### 9. soulmachine/leetcode
@@ -249,8 +232,6 @@ LeetCode题解，151道题完整版。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -278,8 +259,6 @@ An elegant \LaTeX\ résumé template. 大陆镜像 https://gods.coding.net/p/res
 
 **Topics**：latex, resume
 
-
-
 ---
 
 ### 11. tuhdo/os01
@@ -306,8 +285,6 @@ Bootstrap yourself to write an OS from scratch. A book for self-learner.
 
 **Topics**：book, operating-system
 
-
-
 ---
 
 ### 12. zhanwen/MathModel
@@ -331,9 +308,6 @@ Bootstrap yourself to write an OS from scratch. A book for self-learner.
 
 
 **Topics**：algorithm, math, mathematics, matlab, model
-
-**中文Topics**：算法, 数学, 数学, matlab, 模型
-
 
 ---
 
@@ -361,8 +335,6 @@ Bartosz Milewski 的“程序员的范畴论”非官方 PDF 和 LaTeX 源代码
 
 **Topics**：category-theory, cpp, functional-programming, haskell, latex, ocaml, pdf, scala
 
-
-
 ---
 
 ### 14. Orchestra-Research/AI-Research-SKILLs
@@ -388,8 +360,6 @@ Comprehensive open-source library of AI research and engineering skills for any 
 
 
 **Topics**：ai, ai-research, claude, claude-code, claude-skills, codex, gemini, gpt-5, grpo, huggingface, machine-leanring, megatron, skills, vllm
-
-
 
 ---
 
@@ -417,8 +387,6 @@ Classical equations and diagrams in machine learning
 
 **Topics**：-
 
-
-
 ---
 
 ### 16. sysprog21/lkmpg
@@ -444,8 +412,6 @@ Linux 内核模块编程指南（针对 5.0+ 内核进行了更新）
 
 
 **Topics**：books, c, device-driver, documentation, kernel, linux, linux-kernel, linux-kernel-driver, linux-kernel-module, lkm, lkmpg
-
-
 
 ---
 
@@ -473,8 +439,6 @@ Latex 中的软件开发人员简历
 
 **Topics**：latex, resume, resume-template
 
-
-
 ---
 
 ### 18. rstudio/cheatsheets
@@ -500,8 +464,6 @@ Posit 备忘单 - 也可以在 https://posit.co/resources/cheatsheets/ 上找到
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -529,8 +491,6 @@ A modern LaTeX Beamer theme
 
 **Topics**：latex-beamer-theme, tex
 
-
-
 ---
 
 ### 20. awesome-NeRF/awesome-NeRF
@@ -556,8 +516,6 @@ A curated list of awesome neural radiance fields papers
 
 
 **Topics**：nerf
-
-
 
 ---
 
@@ -585,8 +543,6 @@ Book of Elementary Functional Algorithms and Data structures
 
 **Topics**：algorithms, functional-programming, haskell
 
-
-
 ---
 
 ### 22. tuna/thuthesis
@@ -612,8 +568,6 @@ LaTeX Thesis Template for Tsinghua University
 
 
 **Topics**：ctan, latex, latex-thesis-template, tex, thuthesis, tsinghua, tsinghua-university
-
-
 
 ---
 
@@ -641,8 +595,6 @@ VimTeX：用于 LaTeX 文件的现代 Vim 和 neovim 文件类型插件。
 
 **Topics**：filetype-plugin, latex, neovim, tex, vim, vim-plugin, vimtex
 
-
-
 ---
 
 ### 24. deedy/Deedy-Resume
@@ -668,8 +620,6 @@ XeTeX 中的一页、两列不对称简历模板，适合计算机科学本科�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -697,8 +647,6 @@ Course materials for Georgia Tech CS 4650 and 7650, "Natural Language"
 
 **Topics**：-
 
-
-
 ---
 
 ### 26. aaronwangy/Data-Science-Cheatsheet
@@ -724,8 +672,6 @@ A helpful 5-page machine learning cheatsheet to assist with exam reviews, interv
 
 
 **Topics**：cheatsheet, data-science, machine-learning
-
-
 
 ---
 
@@ -753,8 +699,6 @@ RISC-V指令集手册
 
 **Topics**：-
 
-
-
 ---
 
 ### 28. openmlsys/openmlsys
@@ -781,8 +725,6 @@ RISC-V指令集手册
 
 **Topics**：computer-systems, machine-learning, software-architecture, textbook
 
-
-
 ---
 
 ### 29. SLAM-Handbook-contributors/slam-handbook-public-release
@@ -808,8 +750,6 @@ Release repo for our SLAM Handbook
 
 
 **Topics**：-
-
-
 
 ---
 

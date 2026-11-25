@@ -1,7 +1,7 @@
 # 💻 Zig 热门项目
 
 > 使用 Zig 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **10** 个项目
 
@@ -33,8 +33,6 @@
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. ziglang/zig
@@ -60,9 +58,6 @@ Moved to Codeberg
 
 
 **Topics**：compiler, language, zig
-
-**中文Topics**：编译器, 语言, zig
-
 
 ---
 
@@ -90,8 +85,6 @@ Lightpanda：专为人工智能和自动化设计的无头浏览器
 
 **Topics**：browser, browser-automation, cdp, headless, lightpanda, playwright, puppeteer, zig
 
-
-
 ---
 
 ### 4. tigerbeetle/tigerbeetle
@@ -117,8 +110,6 @@ The financial transactions database designed for mission critical safety and per
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -146,8 +137,6 @@ Fastest, smallest, and fully autonomous AI assistant infrastructure written in Z
 
 **Topics**：ai, assistant, personal, zig
 
-
-
 ---
 
 ### 6. fairyglade/ly
@@ -173,8 +162,6 @@ A lightweight TUI (ncurses-like) display manager for Linux and BSD (mirror of ht
 
 
 **Topics**：linux, login, pam, tui, zig
-
-
 
 ---
 
@@ -202,8 +189,6 @@ A fast, friendly, functional language.
 
 **Topics**：functional-language, functional-programming, language, roc-lang
 
-
-
 ---
 
 ### 8. zigtools/zls
@@ -229,8 +214,6 @@ Zig 语言服务器支持开发人员提供自动完成和转到定义等功能
 
 
 **Topics**：language-server, language-server-protocol, lsp, lsp-server, zig, ziglang, zls
-
-
 
 ---
 
@@ -258,8 +241,6 @@ Zig 游戏引擎和图形工具包 - https://code.hexops.com/hexops/mach 的镜�
 
 **Topics**：composable, cross-platform, game-development, game-engine, gamedev, graphics, gui, open-source, zig, ziglang
 
-
-
 ---
 
 ### 10. NilsIrl/dockerc
@@ -285,8 +266,6 @@ container image to single executable compiler
 
 
 **Topics**：containers, docker, oci, oci-image
-
-
 
 ---
 

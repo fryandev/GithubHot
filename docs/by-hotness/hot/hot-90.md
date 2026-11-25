@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 90 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 90/123 页）
@@ -33,8 +33,6 @@
 
 **Topics**：poc
 
-
-
 ---
 
 ### 8902. huangyanbin/smartTable
@@ -60,8 +58,6 @@
 
 
 **Topics**：android, android-library, android-table, android-view, annotation, table, table-lib, table-library
-
-
 
 ---
 
@@ -89,8 +85,6 @@ A server-side library for sending Push Notifications to iOS (iPhone/iPad APNS), 
 
 **Topics**：-
 
-
-
 ---
 
 ### 8904. itsgoingd/clockwork
@@ -117,8 +111,6 @@ Clockwork - 浏览器中的 php 开发工具 - 服务器端组件
 
 **Topics**：clockwork, debugging, devtools, laravel, logging, php, profiling
 
-
-
 ---
 
 ### 8905. KieSun/all-of-frontend
@@ -142,9 +134,6 @@ Clockwork - 浏览器中的 php 开发工具 - 服务器端组件
 
 
 **Topics**：css, front-end, javascript, js, react
-
-**中文Topics**：css, 前端, javascript, js, react
-
 
 ---
 
@@ -172,8 +161,6 @@ OpenSSF 记分卡 - 开源的安全健康指标
 
 **Topics**：openssf-scorecard, scorecard
 
-
-
 ---
 
 ### 8907. iconify/iconify
@@ -199,8 +186,6 @@ Universal icon framework. One syntax for FontAwesome, Material Design Icons, Das
 
 
 **Topics**：emoji, glyph-fonts, icons, svg, svg-framework, vector-icons
-
-
 
 ---
 
@@ -228,8 +213,6 @@ Universal icon framework. One syntax for FontAwesome, Material Design Icons, Das
 
 **Topics**：free-proxy, free-proxy-list, fresh-proxies, http, http-proxy, proxies, proxies-list, proxy, proxy-list, proxy-scraper, socks, socks4, socks4-proxy, socks5, socks5-proxy
 
-
-
 ---
 
 ### 8909. sathishvj/awesome-gcp-certifications
@@ -255,8 +238,6 @@ Google Cloud Platform 认证资源。
 
 
 **Topics**：certification, cloud, gcp, google-cloud-platform
-
-
 
 ---
 
@@ -284,8 +265,6 @@ SwinIR：使用 Swin Transformer 进行图像恢复（官方存储库）
 
 **Topics**：compression-artifact-reduction, deblocking, decompression, denoising, image-deblocking, image-denoising, image-restoration, image-sr, image-super-resolution, lightweight-image-super-resolution, low-level-vision, real-world-image-super-resolution, restoration, super-resolution, transformer, vision-transformer
 
-
-
 ---
 
 ### 8911. bootboxjs/bootbox
@@ -311,8 +290,6 @@ Wrappers for JavaScript alert(), confirm() and other flexible dialogs using Twit
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -340,8 +317,6 @@ Curated list of awesome open-source applications made with Node.js
 
 **Topics**：-
 
-
-
 ---
 
 ### 8913. HQarroum/docker-android
@@ -367,8 +342,6 @@ Curated list of awesome open-source applications made with Node.js
 
 
 **Topics**：android, android-emulator, ci-pipeline, docker, docker-android
-
-
 
 ---
 
@@ -396,8 +369,6 @@ iOS 应用程序的动画示例集合。
 
 **Topics**：animation, objective-c, pop, transition-animation
 
-
-
 ---
 
 ### 8915. weiaicunzai/pytorch-cifar100
@@ -423,8 +394,6 @@ cifar100上的练习(ResNet, DenseNet, VGG, GoogleNet, InceptionV3, InceptionV4,
 
 
 **Topics**：cifar100, deep-learning, densenet, googlenet, image-classification, inception-resnet-v2, inceptionv3, inceptionv4, mobilenet, nasnet, pytorch, resnet, resnext, shufflenet, squeezenet, wideresnet, xception
-
-
 
 ---
 
@@ -452,8 +421,6 @@ Minecraft AI LLM+Mineflayer
 
 **Topics**：-
 
-
-
 ---
 
 ### 8917. xerrors/Yuxi
@@ -479,8 +446,6 @@ Minecraft AI LLM+Mineflayer
 
 
 **Topics**：docker, fastapi, harness, kbqa, kgqa, llms, neo4j, rag, vue
-
-
 
 ---
 
@@ -508,8 +473,6 @@ https://adongwanai.github.io/AgentGuide | AI Agent 开发指南 | LangGraph实�
 
 **Topics**：agenticrag, ai-agent, crewai, graphrag, grpo, interview, job-hunting, langchain, llm, multi-agent, rag, sft, tutorial
 
-
-
 ---
 
 ### 8919. riccardoscalco/textures
@@ -536,8 +499,6 @@ Textures.js 是一个用于创建 SVG 图案的 JavaScript 库
 
 **Topics**：d3, patterns, svg, textures
 
-
-
 ---
 
 ### 8920. husthuke/awesome-knowledge-graph
@@ -561,8 +522,6 @@ Textures.js 是一个用于创建 SVG 图案的 JavaScript 库
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -590,8 +549,6 @@ A cross-platform suite of tools for building and deploying software for iOS and 
 
 **Topics**：build-system, ios, linux, macos, makefile, perl, theos, windows
 
-
-
 ---
 
 ### 8922. ruby-concurrency/concurrent-ruby
@@ -618,8 +575,6 @@ Modern concurrency tools including agents, futures, promises, thread pools, supe
 
 **Topics**：concurrency, ruby
 
-
-
 ---
 
 ### 8923. chai2010/go-ast-book
@@ -644,9 +599,6 @@ Modern concurrency tools including agents, futures, promises, thread pools, supe
 
 **Topics**：ast, bison, book, flex, go, golang, goyacc, lex, llir, llvm, programming-language, wa, yacc
 
-**中文Topics**：ast, 野牛, 书, 弯曲, go, 戈兰, 戈亚克, 莱克斯, 睡觉, llvm, 编程语言, 的, yacc
-
-
 ---
 
 ### 8924. langren1353/GM_script
@@ -670,9 +622,6 @@ Modern concurrency tools including agents, futures, promises, thread pools, supe
 
 
 **Topics**：gm-scripts, greasemonkey, tampermonkey
-
-**中文Topics**：gm脚本, 油猴, 篡改猴
-
 
 ---
 
@@ -700,8 +649,6 @@ Examples projects using SwiftUI released by WWDC2019. Include Layout, UI, Animat
 
 **Topics**：animate, composing-complex-interfaces, interface, swiftui, swiftui-animations, swiftui-controls, swiftui-sidemenu
 
-
-
 ---
 
 ### 8926. nix-darwin/nix-darwin
@@ -727,8 +674,6 @@ Manage your macOS using Nix
 
 
 **Topics**：darwin, dotfiles, launchd, nix
-
-
 
 ---
 
@@ -756,8 +701,6 @@ GNU toolchain for RISC-V, including GCC
 
 **Topics**：-
 
-
-
 ---
 
 ### 8928. isaacs/node-lru-cache
@@ -783,8 +726,6 @@ A fast cache that automatically deletes the least recently used items
 
 
 **Topics**：cache, caching, lru, lru-cache, lrucache
-
-
 
 ---
 
@@ -812,8 +753,6 @@ Simple, powerful, cross-platform SQLite client and ORM for .NET
 
 **Topics**：-
 
-
-
 ---
 
 ### 8930. go-mysql-org/go-mysql
@@ -839,8 +778,6 @@ a powerful mysql toolset with Go
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -868,8 +805,6 @@ Monorepo 托管质子网络客户端
 
 **Topics**：monorepo, pgp, protoncalendar, protoncontacts, protondrive, protonmail, react, webmail, yarn
 
-
-
 ---
 
 ### 8932. firebase/firebaseui-web
@@ -895,8 +830,6 @@ FirebaseUI 是一个面向 Web 的开源 JavaScript 库，它在 Firebase SDK �
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -924,8 +857,6 @@ Code for robust monocular depth estimation described in "Ranftl et. al., Towards
 
 **Topics**：deeplearning, monocular-depth-estimation, single-image-depth-prediction
 
-
-
 ---
 
 ### 8934. netease-youdao/LobsterAI
@@ -951,8 +882,6 @@ Your 24/7 all-scenario AI agent that gets work done for you.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -980,8 +909,6 @@ One stop solution for all Vulkan samples
 
 **Topics**：best-practices, cpp, graphics, graphics-programming, khronos, tutorials, vulkan, vulkan-api, vulkan-samples
 
-
-
 ---
 
 ### 8936. nmslib/hnswlib
@@ -1007,8 +934,6 @@ Header-only C++/python library for fast approximate nearest neighbors
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1036,8 +961,6 @@ Native desktop applications using Vue.js.
 
 **Topics**：desktop, libui, vue, vuido
 
-
-
 ---
 
 ### 8938. TachibanaYoshino/AnimeGANv2
@@ -1063,8 +986,6 @@ Native desktop applications using Vue.js.
 
 
 **Topics**：animegan, animeganv2, tensorflow-gpu
-
-
 
 ---
 
@@ -1092,8 +1013,6 @@ A library of extension and helper modules for Python's data analysis and machine
 
 **Topics**：association-rules, data-mining, data-science, machine-learning, python, supervised-learning, unsupervised-learning
 
-
-
 ---
 
 ### 8940. SpiderClub/weibospider
@@ -1120,8 +1039,6 @@ A library of extension and helper modules for Python's data analysis and machine
 
 **Topics**：data-analysis, distributed-crawler, python3, sina, weibo, weibospider
 
-
-
 ---
 
 ### 8941. Jackpopc/CS-Books-Store
@@ -1145,8 +1062,6 @@ A library of extension and helper modules for Python's data analysis and machine
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1174,8 +1089,6 @@ A library of extension and helper modules for Python's data analysis and machine
 
 **Topics**：hacktoberfest, i18n, icu, internationalization, intl, javascript, localization, messageformat, react, react-components, react-native, translation
 
-
-
 ---
 
 ### 8943. matthewmueller/x-ray
@@ -1201,8 +1114,6 @@ The next web scraper. See through the <html> noise.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1230,8 +1141,6 @@ Python 模块使使用 XML 感觉像使用 JSON
 
 **Topics**：-
 
-
-
 ---
 
 ### 8945. armink/EasyLogger
@@ -1257,8 +1166,6 @@ An ultra-lightweight(ROM<1.6K, RAM<0.3k), high-performance C/C++ log library. | 
 
 
 **Topics**：c, high-performance, lightweight, log, logger, logging
-
-
 
 ---
 
@@ -1286,8 +1193,6 @@ Jest cheat sheet
 
 **Topics**：cheatsheet, jest, testing
 
-
-
 ---
 
 ### 8947. RetroMusicPlayer/RetroMusicPlayer
@@ -1313,8 +1218,6 @@ Best Material You Design music player for Android
 
 
 **Topics**：android, android-music-player, gssoc22, hacktoberfest, koin-android, material-design, material-you, music, music-player, mvvm-architecture
-
-
 
 ---
 
@@ -1342,8 +1245,6 @@ Inference and training library for high-quality TTS models.
 
 **Topics**：-
 
-
-
 ---
 
 ### 8949. KhronosGroup/MoltenVK
@@ -1370,8 +1271,6 @@ MoltenVK 是 Vulkan 可移植性实现。它将高性能、行业标准的 Vulka
 
 **Topics**：-
 
-
-
 ---
 
 ### 8950. aisuhua/restful-api-design-references
@@ -1395,9 +1294,6 @@ RESTful API 设计参考文献列表，可帮助你更加彻底的了解REST风�
 
 
 **Topics**：rest, rest-api, restapi, restful, restful-api
-
-**中文Topics**：rest, 休息 API, 雷斯塔皮, 宁静的, 休息API
-
 
 ---
 
@@ -1425,8 +1321,6 @@ Rules and Knowledge to work better with agents such as Claude Code or Cursor
 
 **Topics**：agent, claudecode, cursor, llms, rules
 
-
-
 ---
 
 ### 8952. gopl-zh/gopl-zh.github.com
@@ -1450,9 +1344,6 @@ Rules and Knowledge to work better with agents such as Claude Code or Cursor
 
 
 **Topics**：programming-language
-
-**中文Topics**：编程语言
-
 
 ---
 
@@ -1480,8 +1371,6 @@ LLM的强化学习民主化
 
 **Topics**：agent-framework, agentic-workflow, coding-agent, distributed-training, llm-reasoning, llm-training, machine-learning, ml-infrastructure, ml-platform, reinforcement-learning, search-agent, swe-agent, tinker, verl
 
-
-
 ---
 
 ### 8954. russellsamora/scrollama
@@ -1507,8 +1396,6 @@ Scrollytelling with IntersectionObserver.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1536,8 +1423,6 @@ Jupyter 的各种笔记本扩展的集合
 
 **Topics**：-
 
-
-
 ---
 
 ### 8956. jvalen/pixel-art-react
@@ -1563,8 +1448,6 @@ Pixel art animation and drawing web app powered by React
 
 
 **Topics**：animation, css, draw, javascript, pixel-art, react, redux
-
-
 
 ---
 
@@ -1592,8 +1475,6 @@ Core ML 工具包含用于 Core ML 模型转换、编辑和验证的支持工具
 
 **Topics**：coreml, coremltools, machine-learning, model-conversion, model-converter, pytorch, tensorflow
 
-
-
 ---
 
 ### 8958. mqtt/mqtt.org
@@ -1619,8 +1500,6 @@ mqtt.org 网站
 
 
 **Topics**：jekyll, scss, website
-
-
 
 ---
 
@@ -1648,8 +1527,6 @@ VK-KittenPHP/DB/引擎套件
 
 **Topics**：-
 
-
-
 ---
 
 ### 8960. benoitvallon/react-native-nw-react-calculator
@@ -1675,8 +1552,6 @@ Mobile, desktop and website Apps with the same code
 
 
 **Topics**：android-app, architecture, desktop, electron, flux, ios-app, react, react-native, universal-app
-
-
 
 ---
 
@@ -1704,8 +1579,6 @@ Imaging 是一个简单的 Go 图像处理包
 
 **Topics**：blur, brightness, contrast, convolution, crop, gamma, image, resize, rotate, sharpness
 
-
-
 ---
 
 ### 8962. fogleman/nes
@@ -1731,8 +1604,6 @@ NES emulator written in Go.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1760,8 +1631,6 @@ Android 警报库
 
 **Topics**：alerting, android, android-app, android-development, android-library, android-ui, app, customisation, google, java, material-design, material-ui, ui
 
-
-
 ---
 
 ### 8964. mock-server/mockserver-monorepo
@@ -1787,8 +1656,6 @@ MockServer 可以轻松模拟通过 HTTP 或 HTTPS 与用 Java、JavaScript 和 
 
 
 **Topics**：ai, chaos-engineering, grunt-plugin, homebrew, java-client, javascript-client, llm, mcp, mock-server, node-client, node-module, proxy, python, ruby-client, testing
-
-
 
 ---
 
@@ -1816,8 +1683,6 @@ Go 模块的全局代理。
 
 **Topics**：go, golang, goproxy, module, proxy
 
-
-
 ---
 
 ### 8966. solstice23/argon-theme
@@ -1843,8 +1708,6 @@ Go 模块的全局代理。
 
 
 **Topics**：argon, argon-theme, customizable, pjax, theme, wordpress, wordpress-theme
-
-
 
 ---
 
@@ -1872,8 +1735,6 @@ WebRTC plugin for Flutter Mobile/Desktop/Web
 
 **Topics**：android, desktop, flutter, ios, sip, voip, web, webrtc, webrtc-plugin
 
-
-
 ---
 
 ### 8968. lava/matplotlib-cpp
@@ -1899,8 +1760,6 @@ Extremely simple yet powerful header-only C++ plotting library built on the popu
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1928,8 +1787,6 @@ Orchestration layer for coding agents (Claude Code, Codex)
 
 **Topics**：-
 
-
-
 ---
 
 ### 8970. facebookarchive/WebDriverAgent
@@ -1955,8 +1812,6 @@ A WebDriver server for iOS that runs inside the Simulator.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1984,8 +1839,6 @@ composer parallel install plugin
 
 **Topics**：-
 
-
-
 ---
 
 ### 8972. lijigang/ljg-skills
@@ -2009,8 +1862,6 @@ composer parallel install plugin
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2038,8 +1889,6 @@ H2 是一个用 Java 编写的嵌入式 RDBMS。
 
 **Topics**：database, java, jdbc, sql
 
-
-
 ---
 
 ### 8974. microsoft/TypeScript-Handbook
@@ -2066,8 +1915,6 @@ Deprecated, please use the TypeScript-Website repo instead
 
 **Topics**：documentation, learn, typescript, typescript-handbook
 
-
-
 ---
 
 ### 8975. gatieme/CodingInterviews
@@ -2091,8 +1938,6 @@ Deprecated, please use the TypeScript-Website repo instead
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2120,8 +1965,6 @@ JavaScript 图像压缩器。
 
 **Topics**：file-upload, image-compression, image-compressor, javascript
 
-
-
 ---
 
 ### 8977. go-pg/pg
@@ -2147,8 +1990,6 @@ Golang ORM 专注于 PostgreSQL 功能和性能
 
 
 **Topics**：database, go, golang, hstore, jsonb, orm, postgresql, sql
-
-
 
 ---
 
@@ -2176,8 +2017,6 @@ Seesaw v2 是一个基于 Linux 虚拟服务器 (LVS) 的负载平衡平台。
 
 **Topics**：-
 
-
-
 ---
 
 ### 8979. yihong0618/running_page
@@ -2203,8 +2042,6 @@ Make your own running home page
 
 
 **Topics**：adidas, club-nike, data-analysis, data-visualization, garmin, garmin-watch, github-secret, gpx, mapbox, nike, strava, vercel
-
-
 
 ---
 
@@ -2232,8 +2069,6 @@ Command-line tools for working with Architecture Decision Records
 
 **Topics**：architecture, architecture-decision-records, documentation, markdown
 
-
-
 ---
 
 ### 8981. JodaOrg/joda-time
@@ -2259,9 +2094,6 @@ Joda-Time 是 Java SE 8 之前广泛使用的 Java 日期和时间类的替代�
 
 
 **Topics**：date-time, java, joda, joda-time
-
-**中文Topics**：日期时间, java, 碘, 碘时间
-
 
 ---
 
@@ -2289,8 +2121,6 @@ The SQL IDE for Your Terminal.
 
 **Topics**：-
 
-
-
 ---
 
 ### 8983. remzi-arpacidusseau/ostep-code
@@ -2317,8 +2147,6 @@ OSTEP (http://www.ostep.org) 中各个章节的代码
 
 **Topics**：-
 
-
-
 ---
 
 ### 8984. tianshiyeben/wgcloud
@@ -2342,9 +2170,6 @@ Linux运维监控工具，支持系统硬件信息，内存，CPU，温度，磁
 
 
 **Topics**：agent, cpu, devops, grafana-dashboard, linux, memory, monitoring, monitoring-systems, nagios, prometheus, snmp, snmp-agent, springboot, springboot2, sysstat, webssh2, wgcloud, zabbix
-
-**中文Topics**：代理人, cpu, devops, grafana仪表板, linux, 记忆, 监控, 监控系统, 纳吉奥斯, prometheus, snmp, snmp代理, 弹簧靴, 弹簧启动2, sysstat, 网站SSH2, 云网, 扎比克斯
-
 
 ---
 
@@ -2372,8 +2197,6 @@ A concise grammar of interactive graphics, built on Vega.
 
 **Topics**：charts, declarative-language, plot, vega, vega-lite, visual-analysis, visualization, visualization-grammar
 
-
-
 ---
 
 ### 8986. vuejs/router
@@ -2399,8 +2222,6 @@ A concise grammar of interactive graphics, built on Vega.
 
 
 **Topics**：vue, vue-router
-
-
 
 ---
 
@@ -2428,8 +2249,6 @@ A language model programming library.
 
 **Topics**：ai, prompt-engineering
 
-
-
 ---
 
 ### 8988. asciidoctor/asciidoctor
@@ -2455,8 +2274,6 @@ A language model programming library.
 
 
 **Topics**：asciidoc, asciidoctor, converter, docbook, html, manpage, ruby, rubygem
-
-
 
 ---
 
@@ -2484,8 +2301,6 @@ Wechat-like image picker. Support select photos, videos, gif and livePhoto. Supp
 
 **Topics**：editimage, editvideo, gallery, gif, imagepicker, ios, livephoto, photolibrary, photos, picker, swift
 
-
-
 ---
 
 ### 8990. portapack-mayhem/mayhem-firmware
@@ -2511,8 +2326,6 @@ HackRF+PortaPack H1/H2/H4/H4M 的固件
 
 
 **Topics**：hackrf, hackrf-components, portapack, radio, radio-frequency, sdr, sdr-receiver, sdrsharp
-
-
 
 ---
 
@@ -2540,8 +2353,6 @@ ES / TypeScript decorator for class-style Vue components.
 
 **Topics**：-
 
-
-
 ---
 
 ### 8992. dherault/serverless-offline
@@ -2567,8 +2378,6 @@ Emulate AWS λ and API Gateway locally when developing your Serverless project
 
 
 **Topics**：aws-apigateway, aws-lambda, serverless
-
-
 
 ---
 
@@ -2596,8 +2405,6 @@ BleachBit system cleaner for Windows and Linux
 
 **Topics**：antiforensics, bleachbit, ccleaner-alternative, disk-cleaner, gplv3, gtk, linux, privacy, python, security, windows
 
-
-
 ---
 
 ### 8994. rlidwka/sinopia
@@ -2623,8 +2430,6 @@ Private npm repository server
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2652,8 +2457,6 @@ Video+code lecture on building nanoGPT from scratch
 
 **Topics**：-
 
-
-
 ---
 
 ### 8996. OUCMachineLearning/OUCML
@@ -2677,8 +2480,6 @@ Video+code lecture on building nanoGPT from scratch
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2706,8 +2507,6 @@ concurrency
 
 **Topics**：concurrency, concurrent-programming, interview, interview-questions, java
 
-
-
 ---
 
 ### 8998. qubvel/segmentation_models
@@ -2733,8 +2532,6 @@ Segmentation models with pretrained backbones. Keras and TensorFlow Keras.
 
 
 **Topics**：densenet, efficientnet, fpn, image-segmentation, keras, keras-examples, keras-models, keras-tensorflow, linknet, mobilenet, pre-trained, pretrained, pspnet, resnet, resnext, segmentation, segmentation-models, tensorflow, tensorflow-keras, unet
-
-
 
 ---
 
@@ -2762,8 +2559,6 @@ Markdown 解析器，做得对。 Commonmark 支持、扩展、语法插件、�
 
 **Topics**：commonmark, compile, docusaurus, gfm, javascript, jonschlinkert, markdown, markdown-it, markdown-parser, md, node, nodejs, parse, parser, syntax-highlighting
 
-
-
 ---
 
 ### 9000. google/clasp
@@ -2789,8 +2584,6 @@ Markdown 解析器，做得对。 Commonmark 支持、扩展、语法插件、�
 
 
 **Topics**：apps-script, cli, javascript, typescript
-
-
 
 ---
 

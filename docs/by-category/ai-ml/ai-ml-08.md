@@ -1,7 +1,7 @@
 # AI / 机器学习 - 第 8 页
 
 > AI / 机器学习 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1051** 个项目
 （第 8/11 页）
@@ -33,8 +33,6 @@ Code Repository for Machine Learning with PyTorch and Scikit-Learn
 
 **Topics**：deep-learning, machine-learning, neural-networks, pytorch, scikit-learn
 
-
-
 ---
 
 ### 702. ArvinLovegood/go-stock
@@ -58,9 +56,6 @@ Code Repository for Machine Learning with PyTorch and Scikit-Learn
 
 
 **Topics**：ai-tools, deepseek, golang, lmstudio, naiveui, ollama, openai, stock, wails
-
-**中文Topics**：人工智能工具, 深度搜索, 戈兰, 工作室, 幼稚的, 成为, openai, 库存, 哀号
-
 
 ---
 
@@ -88,8 +83,6 @@ Code Repository for Machine Learning with PyTorch and Scikit-Learn
 
 **Topics**：chineseocr, crnn, dbnet, easyocr, mnn, ocr, onnxocr, onnxruntime, openvino, paddleocr, rapidocr, tensorrt
 
-
-
 ---
 
 ### 704. lance-format/lance
@@ -115,8 +108,6 @@ Open Lakehouse Format for Multimodal AI. Convert from Parquet in 2 lines of code
 
 
 **Topics**：apache-arrow, computer-vision, data-analysis, data-analytics, data-centric, data-format, data-science, dataops, deep-learning, duckdb, embeddings, llms, machine-learning, mlops, python, rust
-
-
 
 ---
 
@@ -144,8 +135,6 @@ A mindmap summarising Machine Learning concepts, from Data Analysis to Deep Lear
 
 **Topics**：cheatsheet, data, jupyter, learning, machine, machine-learning, mindmap, python, science
 
-
-
 ---
 
 ### 706. google-research/text-to-text-transfer-transformer
@@ -171,8 +160,6 @@ Code for the paper "Exploring the Limits of Transfer Learning with a Unified Tex
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -200,8 +187,6 @@ WebChatGPT：一种浏览器扩展，可通过网络结果增强您的 ChatGPT �
 
 **Topics**：ai, browser-extension, chatgpt, chrome-extension, firefox-addon, firefox-extension
 
-
-
 ---
 
 ### 708. kingoflolz/mesh-transformer-jax
@@ -227,8 +212,6 @@ Model parallel transformers in JAX and Haiku
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -256,8 +239,6 @@ A PyTorch Implementation of Single Shot MultiBox Detector
 
 **Topics**：computer-vision, deep-learning, image-recognition, machine-learning, object-detection, pytorch, ssd, webcam
 
-
-
 ---
 
 ### 710. p-christ/Deep-Reinforcement-Learning-Algorithms-with-PyTorch
@@ -283,8 +264,6 @@ PyTorch implementations of deep reinforcement learning algorithms and environmen
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -312,8 +291,6 @@ NeRF（神经辐射场）的 PyTorch 实现可重现结果。
 
 **Topics**：-
 
-
-
 ---
 
 ### 712. ashishps1/learn-ai-engineering
@@ -339,8 +316,6 @@ Learn AI and LLMs from scratch using free resources
 
 
 **Topics**：agentic-ai, agents, ai, deep-learning, generative-ai, large-language-models, llm, machine-learning, mcp, ml, prompt-engineering, rag
-
-
 
 ---
 
@@ -368,8 +343,6 @@ TensorFlow 中的神经风格！ 🎨
 
 **Topics**：-
 
-
-
 ---
 
 ### 714. luhengshiwo/LLMForEverybody
@@ -393,9 +366,6 @@ TensorFlow 中的神经风格！ 🎨
 
 
 **Topics**：agent, interview-practice, interview-questions, learnllm, llm, rag
-
-**中文Topics**：代理人, interview-practice, 面试问题, 学习, llm, rag
-
 
 ---
 
@@ -423,8 +393,6 @@ TensorFlow 中的神经风格！ 🎨
 
 **Topics**：batch-processing, claude, content-extraction, data-collection, firecrawl, firecrawl-ai, javascript-rendering, llm-tools, mcp, mcp-server, model-context-protocol, search-api, web-crawler, web-scraping
 
-
-
 ---
 
 ### 716. bentrevett/pytorch-seq2seq
@@ -451,8 +419,6 @@ Tutorials on implementing a few sequence-to-sequence (seq2seq) models with PyTor
 
 **Topics**：attention, cnn-seq2seq, encoder-decoder, encoder-decoder-model, gru, lstm, neural-machine-translation, pytorch, pytorch-implementation, pytorch-implmention, pytorch-nlp, pytorch-seq2seq, pytorch-tutorial, pytorch-tutorials, rnn, seq2seq, sequence-to-sequence, torchtext, transformer, tutorial
 
-
-
 ---
 
 ### 717. chenyme/grok2api
@@ -476,9 +442,6 @@ Grok2API 是一个基于 FastAPI 构建的 Grok 网关，支持将 Grok Web 能�
 
 
 **Topics**：grok, grok-4-20, grok-4-3, grok-imagine
-
-**中文Topics**：格罗克, 格罗克-4-20, 格罗克-4-3, 格罗克想象
-
 
 ---
 
@@ -506,8 +469,6 @@ U-GAT-IT 的官方 Tensorflow 实现：用于图像到图像转换的具有自�
 
 **Topics**：-
 
-
-
 ---
 
 ### 719. Zipstack/unstract
@@ -533,8 +494,6 @@ LLM 驱动的非结构化数据提取 - 专为 API 部署和 ETL 管道工作流
 
 
 **Topics**：ai-agents, data-engineering, document-ai, generative-ai, idp, json-extraction, llm, mcp-server, ocr, pdf-extraction, prompt-engineering, structured-output
-
-
 
 ---
 
@@ -562,8 +521,6 @@ A Python framework for GPU-accelerated simulation, robotics, and machine learnin
 
 **Topics**：cuda, differentiable-programming, gpu, gpu-acceleration, nvidia, nvidia-warp, python
 
-
-
 ---
 
 ### 721. yangjianxin1/Firefly
@@ -589,8 +546,6 @@ Firefly: 大模型训练工具，支持训练Qwen2.5、Qwen2、Yi1.5、Phi-3、L
 
 
 **Topics**：alpaca, aquila, baichuan, chatglm, gemma, gpt, internlm, llama, llama2, llama3, llm, lora, minicpm, mistral, mixtral, peft, qlora, qwen, qwen2, zephyr
-
-
 
 ---
 
@@ -618,8 +573,6 @@ An NLP library for building bots, with entity extraction, sentiment analysis, au
 
 **Topics**：bot, bots, chatbot, classifier, conversational-ai, entity-extraction, hacktoberfest, javascript, natural-language-processing, nlp, nlu, nodejs, sentiment-analysis
 
-
-
 ---
 
 ### 723. 649453932/Chinese-Text-Classification-Pytorch
@@ -643,8 +596,6 @@ An NLP library for building bots, with entity extraction, sentiment analysis, au
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -672,8 +623,6 @@ PointNet：用于 3D 分类和分割的点集深度学习
 
 **Topics**：classification, geometry-processing, neural-network, point-cloud, segmentation, tensorflow
 
-
-
 ---
 
 ### 725. run-llama/rags
@@ -699,8 +648,6 @@ Build ChatGPT over your data, all with natural language
 
 
 **Topics**：agent, chatbot, chatgpt, gpts, llamaindex, llm, openai, rag, streamlit
-
-
 
 ---
 
@@ -728,8 +675,6 @@ Reverse Engineering: Decompiling Binary Code with Large Language Models
 
 **Topics**：binary, decompile, large-language-models, reverse-engineering
 
-
-
 ---
 
 ### 727. yahoo/open_nsfw
@@ -755,8 +700,6 @@ Not Suitable for Work (NSFW) classification using deep neural network Caffe mode
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -784,8 +727,6 @@ LLM 论文、博客和项目的集合，重点关注 OpenAI o1 🍓 和推理技
 
 **Topics**：chain-of-thought, coding, llm, mathematics, mcts, openai-o1, reinforcement-learning, strawberry
 
-
-
 ---
 
 ### 729. guess-js/guess
@@ -811,8 +752,6 @@ LLM 论文、博客和项目的集合，重点关注 OpenAI o1 🍓 和推理技
 
 
 **Topics**：hacktoberfest, machine-learning, performance, prefetch, prerender, web-performance
-
-
 
 ---
 
@@ -840,8 +779,6 @@ Turn any webpage into structured data using LLMs
 
 **Topics**：ai, artificial-intelligence, browser, browser-automation, gpt, gpt-4, langchain, llama, llm, openai, playwright, puppeteer, scraper
 
-
-
 ---
 
 ### 731. vas3k/TaxHacker
@@ -867,8 +804,6 @@ Self-hosted AI accounting app. LLM analyzer for receipts, invoices, transactions
 
 
 **Topics**：accounting, ai-analysis, currency-exchange, expenses, gemini, invoices, llm, ocr-recognition, ollama, openai, self-hosted, taxes
-
-
 
 ---
 
@@ -896,8 +831,6 @@ Tensorflow 的通用编码器-解码器框架
 
 **Topics**：deeplearning, machine-translation, neural-network, tensorflow, translation
 
-
-
 ---
 
 ### 733. facebookresearch/pytext
@@ -923,8 +856,6 @@ A natural language modeling framework based on PyTorch
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -952,8 +883,6 @@ OpenClaw 的代理本机 LLM 路由器。 41+ 型号，<1ms 路由，通过 x402
 
 **Topics**：ai, ai-agents, anthropic, cost-optimization, deepseek, gemini, llm, llm-router, micropayments, openai, openclaw, smart-routing, stablecoin-payment, stablecoin-payments, usdc, x402
 
-
-
 ---
 
 ### 735. NVIDIA-NeMo/Guardrails
@@ -979,8 +908,6 @@ NeMo Guardrails 是一个开源工具包，可轻松向基于 LLM 的对话系�
 
 
 **Topics**：agents, generative-ai, guardrails, llm-safety, llm-security, llms, nvidia, python, safety
-
-
 
 ---
 
@@ -1008,8 +935,6 @@ Alphabetical list of free/public domain datasets with text data for use in Natur
 
 **Topics**：-
 
-
-
 ---
 
 ### 737. SpiderLabs/Responder
@@ -1035,8 +960,6 @@ Responder 是一款 LLMNR、NBT-NS 和 MDNS 投毒者，内置 HTTP/SMB/MSSQL/FT
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1064,8 +987,6 @@ NeuralTalk 是一个 Python+numpy 项目，用于学习用句子描述图像的�
 
 **Topics**：-
 
-
-
 ---
 
 ### 739. spdustin/ChatGPT-AutoExpert
@@ -1091,8 +1012,6 @@ NeuralTalk 是一个 Python+numpy 项目，用于学习用句子描述图像的�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1120,8 +1039,6 @@ Setup and customize deep learning environment in seconds.
 
 **Topics**：caffe, caffe2, chainer, cntk, deep-learning, docker-image, dockerfile-generator, jupyter, keras, lasagne, mxnet, onnx, pytorch, sonnet, tensorflow, theano, torch
 
-
-
 ---
 
 ### 741. Shaunwei/RealChar
@@ -1147,8 +1064,6 @@ Setup and customize deep learning environment in seconds.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1176,8 +1091,6 @@ This repository is a curated collection of links to various courses and resource
 
 **Topics**：computer-vision, deep-learning, deep-neural-networks, generative-model, machine-learning, mlops, multimodal, natural-language-processing, nlp, stable-diffusion, transformers, tutorial
 
-
-
 ---
 
 ### 743. KalyanM45/AI-Project-Gallery
@@ -1203,8 +1116,6 @@ This Repository Contain All the Artificial Intelligence Projects such as Machine
 
 
 **Topics**：ai-projects, artificial-intelligence-projects, computer-vision-projects, data-science-projects, deep-learning-projects, generative-ai-projects, llm-project, llm-projects, machine-learning-projects, machine-learning-projects-beginners, machinelearningprojects, ml-projects, nlp-projects, power-bi-projects
-
-
 
 ---
 
@@ -1232,8 +1143,6 @@ OpenAI API 免费反向代理
 
 **Topics**：ai, api, bard, bing, chat, chatbot, chatgpt, chatgpt-api, free, gpt-3, gpt-4, openai, openai-api, reverse-proxy
 
-
-
 ---
 
 ### 745. wenda-LLM/wenda
@@ -1257,9 +1166,6 @@ OpenAI API 免费反向代理
 
 
 **Topics**：chatglm-6b, chatrwkv, rwkv
-
-**中文Topics**：chatglm-6b, 聊天室, 有效值
-
 
 ---
 
@@ -1287,8 +1193,6 @@ Machine learning, computer vision, statistics and general scientific computing f
 
 **Topics**：c-sharp, computer-vision, ffmpeg, framework, image-processing, machine-learning, neural-network, nuget, statistics, support-vector-machines, unity3d, visual-studio
 
-
-
 ---
 
 ### 747. pkmital/tensorflow_tutorials
@@ -1314,8 +1218,6 @@ From the basics to slightly more interesting applications of Tensorflow
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1343,8 +1245,6 @@ From the basics to slightly more interesting applications of Tensorflow
 
 **Topics**：-
 
-
-
 ---
 
 ### 749. KevinMusgrave/pytorch-metric-learning
@@ -1370,8 +1270,6 @@ The easiest way to use deep metric learning in your application. Modular, flexib
 
 
 **Topics**：computer-vision, contrastive-learning, deep-learning, deep-metric-learning, embeddings, image-retrieval, machine-learning, metric-learning, pytorch, self-supervised-learning
-
-
 
 ---
 
@@ -1399,8 +1297,6 @@ Tacotron 2 - 具有比实时推理更快的 PyTorch 实现
 
 **Topics**：-
 
-
-
 ---
 
 ### 751. wgwang/awesome-LLMs-In-China
@@ -1425,8 +1321,6 @@ Tacotron 2 - 具有比实时推理更快的 PyTorch 实现
 
 **Topics**：-
 
-
-
 ---
 
 ### 752. dataease/SQLBot
@@ -1450,9 +1344,6 @@ Tacotron 2 - 具有比实时推理更快的 PyTorch 实现
 
 
 **Topics**：chatbi, deepseek, llm, nl2sql, rag, sqlbot, text-to-sql, text2sql
-
-**中文Topics**：查比, 深度搜索, llm, nl2sql, rag, sqlbot, 文本转SQL, 文本2SQL
-
 
 ---
 
@@ -1480,8 +1371,6 @@ A RWKV management and startup tool, full automation, only 8MB. And provides an i
 
 **Topics**：api, api-client, chatgpt, llm, rwkv, tool, wails
 
-
-
 ---
 
 ### 754. THUDM/slime
@@ -1508,8 +1397,6 @@ slime 是一个用于 RL Scaling 的 LLM 后训练框架。
 
 **Topics**：-
 
-
-
 ---
 
 ### 755. charliedream1/ai_quant_trade
@@ -1533,9 +1420,6 @@ slime 是一个用于 RL Scaling 的 LLM 后训练框架。
 
 
 **Topics**：cpp, jupyter-notebook, keras, mlflow, python, pytorch, sklearn, tensorflow, trading-bot, trading-platform, trading-strategies
-
-**中文Topics**：程序文件, jupyter笔记本, keras, 毫升流, python, pytorch, sklearn, tensorflow, 交易机器人, 交易平台, 交易策略
-
 
 ---
 
@@ -1563,8 +1447,6 @@ FlashInfer：LLM 服务的内核库
 
 **Topics**：attention, cuda, distributed-inference, gpu, jit, large-large-models, llm-inference, moe, nvidia, pytorch
 
-
-
 ---
 
 ### 757. katanemo/plano
@@ -1591,8 +1473,6 @@ Plano 是适用于代理应用程序的 AI 原生代理和数据平面，具有�
 
 **Topics**：ai-gateway, ai-gateway-support, envoy, envoyproxy, gateway, generative-ai, llm-gateway, llm-inference, llm-proxy, llm-routing, llmops, llms, openai, prompt, proxy, proxy-server, routing
 
-
-
 ---
 
 ### 758. liyupi/mianshiya
@@ -1617,9 +1497,6 @@ Plano 是适用于代理应用程序的 AI 原生代理和数据平面，具有�
 
 **Topics**：ai, ai-agents, algorithm, ant-design, backend, cpp, css, database, frontend, golang, interview, java, javascript, nodejs, programmer, python, react, redis, typescript
 
-**中文Topics**：ai, 人工智能代理, 算法, 蚂蚁设计, 后端, 程序文件, css, 数据库, 前端, 戈兰, 面试, java, javascript, nodejs, 程序员, python, react, redis, typescript
-
-
 ---
 
 ### 759. ageerle/ruoyi-ai
@@ -1643,9 +1520,6 @@ Plano 是适用于代理应用程序的 AI 原生代理和数据平面，具有�
 
 
 **Topics**：agent, ai, knowledge, mcp, rag
-
-**中文Topics**：代理人, ai, 知识, mcp, rag
-
 
 ---
 
@@ -1673,8 +1547,6 @@ Efficient Triton Kernels for LLM Training
 
 **Topics**：finetuning, gemma2, hacktoberfest, llama, llama3, llm-training, llms, mistral, phi3, triton, triton-kernels
 
-
-
 ---
 
 ### 761. AgriciDaniel/claude-obsidian
@@ -1700,8 +1572,6 @@ Obsidian + Claude Code 的自组织 AI 第二大脑。放下任何源代码，Cl
 
 
 **Topics**：agent-skills, ai-note-taking, ai-second-brain, claude-code, claude-code-skill, claude-memory, claude-plugin, karpathy-llm-wiki, knowledge-graph, knowledge-management, note-taking, notion-alternative, obsidian, obsidian-ai, obsidian-plugin, obsidian-second-brain, open-source, personal-knowledge-management, pkm, second-brain
-
-
 
 ---
 
@@ -1729,8 +1599,6 @@ DeepMind WaveNet 论文的 TensorFlow 实现
 
 **Topics**：-
 
-
-
 ---
 
 ### 763. dontriskit/awesome-ai-system-prompts
@@ -1756,8 +1624,6 @@ DeepMind WaveNet 论文的 TensorFlow 实现
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1785,8 +1651,6 @@ MMdnn 是一组帮助用户在不同深度学习框架之间进行互操作的�
 
 **Topics**：caffe, cntk, coreml, darknet, keras, model-converter, mxnet, onnx, pytorch, tensorflow, visualization
 
-
-
 ---
 
 ### 765. dair-ai/Mathematics-for-ML
@@ -1812,8 +1676,6 @@ MMdnn 是一组帮助用户在不同深度学习框架之间进行互操作的�
 
 
 **Topics**：ai, deep-learning, machine-learning, mathematics, ml
-
-
 
 ---
 
@@ -1841,8 +1703,6 @@ Machine Learning and Agentic AI Resources, Practice and Research
 
 **Topics**：agentic-ai, computer-vision, deep-learning, machine-learning, nlp, pytorch, speech-recognition, tensorflow
 
-
-
 ---
 
 ### 767. xiph/rnnoise
@@ -1868,8 +1728,6 @@ Recurrent neural network for audio noise reduction
 
 
 **Topics**：audio, c, noise-reduction, rnn
-
-
 
 ---
 
@@ -1897,8 +1755,6 @@ PyTorch 中的图卷积网络
 
 **Topics**：-
 
-
-
 ---
 
 ### 769. timeseriesAI/tsai
@@ -1924,8 +1780,6 @@ Time series Timeseries Deep Learning Machine Learning Python Pytorch  fastai | S
 
 
 **Topics**：classification, cnn, deep-learning, fastai, forecasting, inceptiontime, machine-learning, python, pytorch, regression, rnn, rocket, self-supervised, sequential, state-of-the-art, time-series, time-series-analysis, time-series-classification, timeseries, transformer
-
-
 
 ---
 
@@ -1953,8 +1807,6 @@ Taming Stable Diffusion for Lip Sync!
 
 **Topics**：diffusion-models, lipsync, research, video-gen, virtual-avatars
 
-
-
 ---
 
 ### 771. nat/openplayground
@@ -1980,8 +1832,6 @@ An LLM playground you can run on your laptop
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2009,8 +1859,6 @@ LLM Zoomcamp - 关于LLM现实生活应用的免费在线课程。 10 周内，�
 
 **Topics**：-
 
-
-
 ---
 
 ### 773. uber/causalml
@@ -2037,8 +1885,6 @@ Uplift modeling and causal inference with machine learning algorithms
 
 **Topics**：causal-inference, incubation, machine-learning, uplift-modeling
 
-
-
 ---
 
 ### 774. hzy46/Deep-Learning-21-Examples
@@ -2062,8 +1908,6 @@ Uplift modeling and causal inference with machine learning algorithms
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2091,8 +1935,6 @@ Simple and efficient pytorch-native transformer text generation in <1000 LOC of 
 
 **Topics**：-
 
-
-
 ---
 
 ### 776. mindee/doctr
@@ -2118,8 +1960,6 @@ docTR（文档文本识别）- 一个无缝、高性能且可访问的库，用�
 
 
 **Topics**：deep-learning, document-recognition, ocr, optical-character-recognition, pytorch, tensorflow2, text-detection, text-detection-recognition, text-recognition
-
-
 
 ---
 
@@ -2147,8 +1987,6 @@ docTR（文档文本识别）- 一个无缝、高性能且可访问的库，用�
 
 **Topics**：analysis, awesome, awesome-list, cryptocurrency, deep-learning, financial, neural-network, quant, quantitative-finance, reinforcement-learning, stock-market, technology-analysis
 
-
-
 ---
 
 ### 778. tensorflow/swift
@@ -2174,8 +2012,6 @@ Swift for TensorFlow
 
 
 **Topics**：differentiable-programming, machine-learning, tensorflow
-
-
 
 ---
 
@@ -2203,8 +2039,6 @@ This repository contains a hand-curated resources for Prompt Engineering with a 
 
 **Topics**：chatgpt, chatgpt-api, deep-learning, few-shot-learning, gpt, gpt-3, machine-learning, openai, prompt, prompt-based-learning, prompt-engineering, prompt-generator, prompt-learning, prompt-toolkit, prompt-tuning, promptengineering, text-to-image, text-to-speech, text-to-video
 
-
-
 ---
 
 ### 780. zylo117/Yet-Another-EfficientDet-Pytorch
@@ -2230,8 +2064,6 @@ Pytorch 重新实现了官方的 effectivedet，具有 SOTA 实时性能和预�
 
 
 **Topics**：bifpn, detection, efficientdet, efficientnet, object-detection, pytorch
-
-
 
 ---
 
@@ -2259,8 +2091,6 @@ Mac 版 ChatGPT，就在您的菜单栏中。
 
 **Topics**：chatgpt, gpt-3, macos, menubar, menubar-app, openai
 
-
-
 ---
 
 ### 782. reorx/awesome-chatgpt-api
@@ -2286,8 +2116,6 @@ Curated list of apps and tools that not only use the new ChatGPT API, but also a
 
 
 **Topics**：awesome, awesome-list, chatgpt, chatgpt-api
-
-
 
 ---
 
@@ -2315,8 +2143,6 @@ Multi agent system for AI-driven software development. Combine LLM with DevOps t
 
 **Topics**：-
 
-
-
 ---
 
 ### 784. tensorchord/Awesome-LLMOps
@@ -2343,8 +2169,6 @@ An awesome & curated list of best LLMOps tools for developers
 
 **Topics**：ai-development-tools, awesome-list, llmops, mlops
 
-
-
 ---
 
 ### 785. ConnectAI-E/feishu-openai
@@ -2368,9 +2192,6 @@ An awesome & curated list of best LLMOps tools for developers
 
 
 **Topics**：chatgpt, chatgpt-api, chatgpt-bot, connect-ai, feishu-bot, go, golang, openai
-
-**中文Topics**：聊天室, chatgpt API, 聊天机器人, 连接人工智能, feishu-bot, go, 戈兰, openai
-
 
 ---
 
@@ -2398,8 +2219,6 @@ An awesome & curated list of best LLMOps tools for developers
 
 **Topics**：ai, artificial-intelligence, awesome, awesome-list, chatgpt, gpt, gpt-3, gpt-4, openai
 
-
-
 ---
 
 ### 787. princeton-nlp/tree-of-thought-llm
@@ -2425,8 +2244,6 @@ An awesome & curated list of best LLMOps tools for developers
 
 
 **Topics**：large-language-models, llm, prompting, tree-of-thoughts, tree-search
-
-
 
 ---
 
@@ -2454,8 +2271,6 @@ Tensorflow port of Image-to-Image Translation with Conditional Adversarial Nets 
 
 **Topics**：-
 
-
-
 ---
 
 ### 789. MorvanZhou/Tensorflow-Tutorial
@@ -2481,8 +2296,6 @@ Tensorflow教程从基础到难，莫烦Python中文AI教学
 
 
 **Topics**：autoencoder, classification, cnn, deep-q-network, dqn, dropout, gan, generative-adversarial-network, machine-learning, neural-network, regression, rnn, tensorflow, tensorflow-tutorials, tutorial
-
-
 
 ---
 
@@ -2510,8 +2323,6 @@ Swift 机器学习库。
 
 **Topics**：artificial-intelligence, deep-learning, ios, machine-learning, macos, ocr, swift
 
-
-
 ---
 
 ### 791. microsoft/LLMLingua
@@ -2537,8 +2348,6 @@ Swift 机器学习库。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2566,8 +2375,6 @@ Book about interpretable machine learning
 
 **Topics**：-
 
-
-
 ---
 
 ### 793. langgptai/wonderful-prompts
@@ -2591,9 +2398,6 @@ Book about interpretable machine learning
 
 
 **Topics**：chatgpt, chatgpt3, gpt3-prompts, gpt3-turbo, gpt35, gpt4, openai, prompt-engineering, prompts
-
-**中文Topics**：聊天室, 聊天gpt3, gpt3-提示符, GPT3涡轮增压, GP35, 组蛋白4, openai, 即时工程, 提示
-
 
 ---
 
@@ -2621,8 +2425,6 @@ PyTorch 原生后训练库
 
 **Topics**：-
 
-
-
 ---
 
 ### 795. aidlearning/AidLearning-FrameWork
@@ -2648,8 +2450,6 @@ PyTorch 原生后训练库
 
 
 **Topics**：aios, aiot, android, android-hacking, android-linux, android-linux-ai, android-opencl, jupyter, linux, linux-android, linux-on-android, macos-on-android, opencl, py2apk, python, python-for-android, terminal, tflite, vscode
-
-
 
 ---
 
@@ -2677,8 +2477,6 @@ Jupyter notebooks for the Natural Language Processing with Transformers book
 
 **Topics**：-
 
-
-
 ---
 
 ### 797. tensorflow/datasets
@@ -2704,9 +2502,6 @@ TFDS 是可与 TensorFlow、Jax 等一起使用的数据集集合。
 
 
 **Topics**：data, dataset, datasets, jax, machine-learning, numpy, tensorflow
-
-**中文Topics**：数据, 数据集, 数据集, 贾克斯, 机器学习, numpy, tensorflow
-
 
 ---
 
@@ -2734,8 +2529,6 @@ BLIP 的 PyTorch 代码：引导语言图像预训练以实现统一视觉语言
 
 **Topics**：image-captioning, image-text-retrieval, vision-and-language-pre-training, vision-language, vision-language-transformer, visual-question-answering, visual-reasoning
 
-
-
 ---
 
 ### 799. PacktPublishing/LLM-Engineers-Handbook
@@ -2762,8 +2555,6 @@ LLM 实用指南：从基础知识到使用 LLMOps 最佳实践将高级 LLM 和
 
 **Topics**：aws, fine-tuning-llm, genai, llm, llm-evaluation, llmops, ml-system-design, mlops, rag
 
-
-
 ---
 
 ### 800. skorch-dev/skorch
@@ -2789,8 +2580,6 @@ A scikit-learn compatible neural network library that wraps PyTorch
 
 
 **Topics**：hacktoberfest, huggingface, machine-learning, pytorch, scikit-learn
-
-
 
 ---
 

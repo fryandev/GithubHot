@@ -1,7 +1,7 @@
 # 移动端 - 第 1 页
 
 > 移动端 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1119** 个项目
 （第 1/12 页）
@@ -33,9 +33,6 @@ The most popular HTML, CSS, and JavaScript framework for developing responsive, 
 
 **Topics**：bootstrap, css, css-framework, html, javascript, sass, scss
 
-**中文Topics**：bootstrap, css, css框架, html, javascript, sass, scss
-
-
 ---
 
 ### 2. flutter/flutter
@@ -61,9 +58,6 @@ Flutter 让你能够轻松快速地构建适用于移动设备及其他平台的
 
 
 **Topics**：android, app-framework, cross-platform, dart, dart-platform, desktop, flutter, flutter-package, fuchsia, ios, linux-desktop, macos, material-design, mobile, mobile-development, skia, web, web-framework, windows
-
-**中文Topics**：android, 应用框架, 跨平台, dart, dart平台, 桌面, flutter, flutter包, fuchsia, ios, linux桌面, macos, material-design, 移动, 移动开发, skia, web, web框架, windows
-
 
 ---
 
@@ -91,9 +85,6 @@ Flutter 让你能够轻松快速地构建适用于移动设备及其他平台的
 
 **Topics**：calclaude, chatgpt, claude, cross-platform, desktop, fe, gemini, gemini-pro, gemini-server, gemini-ultra, gpt-4o, groq, nextjs, ollama, react, tauri, tauri-app, vercel, webui
 
-**中文Topics**：calclaude, chatgpt, claude, cross-platform, desktop, fe, gemini, gemini-pro, gemini-server, gemini-ultra, gpt-4o, groq, nextjs, ollama, react, tauri, tauri-app, vercel, webui
-
-
 ---
 
 ### 4. Genymobile/scrcpy
@@ -119,9 +110,6 @@ Display and control your Android device
 
 
 **Topics**：android, c, ffmpeg, libav, mirroring, recording, screen, sdl2
-
-**中文Topics**：android, c, ffmpeg, libav, 镜像, 录制, 屏幕, sdl2
-
 
 ---
 
@@ -149,9 +137,6 @@ Display and control your Android device
 
 **Topics**：algo, algorithm, algorithms, book, data-structure, data-structures, data-structures-and-algorithms, dsa, education, leetcode, programming
 
-**中文Topics**：算法, 算法, 算法, 书, 数据结构, 数据结构, 数据结构和算法, 每日生活津贴, 教育, 力扣, 编程
-
-
 ---
 
 ### 6. axios/axios
@@ -177,9 +162,6 @@ Promise based HTTP client for the browser and node.js
 
 
 **Topics**：hacktoberfest, http-client, javascript, nodejs, promise
-
-**中文Topics**：hacktoberfest, http客户端, javascript, nodejs, promise
-
 
 ---
 
@@ -207,9 +189,6 @@ Postgres 开发平台。Supabase 为你提供专用的 Postgres 数据库，用�
 
 **Topics**：ai, alternative, auth, database, deno, embeddings, example, firebase, nextjs, oauth2, pgvector, postgis, postgres, postgresql, postgrest, realtime, supabase, vectors, websockets
 
-**中文Topics**：ai, alternative, 认证, database, deno, embeddings, 示例, firebase, nextjs, oauth2, pgvector, postgis, postgres, postgresql, postgrest, 实时, supabase, 向量, websockets
-
-
 ---
 
 ### 8. tauri-apps/tauri
@@ -236,9 +215,6 @@ Build smaller, faster, and more secure desktop and mobile applications with a we
 
 **Topics**：desktop-app, high-performance, mobile-app, native-app, rust, web-frontend, webview
 
-**中文Topics**：桌面应用, 高性能, 移动应用, 原生应用, rust, web前端, webview
-
-
 ---
 
 ### 9. fighting41love/funNLP
@@ -262,8 +238,6 @@ Build smaller, faster, and more secure desktop and mobile applications with a we
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -291,8 +265,6 @@ Swift 编程语言。
 
 **Topics**：-
 
-
-
 ---
 
 ### 11. topjohnwu/Magisk
@@ -318,8 +290,6 @@ Android 的魔法面具。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -347,9 +317,6 @@ A powerful cross-platform UI toolkit for building native-quality iOS, Android, a
 
 **Topics**：angular, capacitor, framework, frontend, ionic, ios, javascript, material-design, mobile, pwa, react, stencil, stenciljs, typescript, ui-components, vue, web, webcomponents
 
-**中文Topics**：angular, capacitor, 框架, 前端, ionic, ios, javascript, material-design, 移动端, pwa, react, stencil, stenciljs, typescript, ui组件, vue, web, webcomponents
-
-
 ---
 
 ### 13. wasabeef/awesome-android-ui
@@ -375,9 +342,6 @@ A curated list of awesome Android UI/UX libraries
 
 
 **Topics**：android, awesome, ui
-
-**中文Topics**：android, awesome, ui
-
 
 ---
 
@@ -405,9 +369,6 @@ A curated list of awesome Android UI/UX libraries
 
 **Topics**：agent-skills, ai-agents, ai-design, byok, claude-code-for-design, claude-design, codex-design, coding-agents, cursor-design, design-systems, design-tools, desktop-app, figma-alternative, generative-ai, hermes-agent, local-first, no-code, prototyping, ui-generator, vibe-coding
 
-**中文Topics**：agent-skills, ai-agents, ai设计, byok, claude-code-for-design, claude-design, codex-design, coding-agents, cursor-design, 设计系统, 设计工具, 桌面应用, figma替代品, 生成式ai, hermes-agent, 本地优先, 无代码, 原型设计, ui生成器, vibe-coding
-
-
 ---
 
 ### 15. Solido/awesome-flutter
@@ -433,9 +394,6 @@ An awesome list that curates the best Flutter libraries, tools, tutorials, artic
 
 
 **Topics**：android, awesome, awesome-list, collections, cross-platform, dartlang, flutter, flutter-apps, flutter-examples, flutter-plugin, flutter-plugins, ios, material-design, mobile, mobile-app, mobile-development, reactive-programming, resources
-
-**中文Topics**：android, awesome, awesome清单, 合集, 跨平台, dartlang, flutter, flutter应用, flutter示例, flutter插件, flutter插件集, ios, material-design, 移动端, 移动应用, 移动开发, 响应式编程, 资源
-
 
 ---
 
@@ -463,9 +421,6 @@ Android 版 V2Ray 客户端，支持 Xray 核心和 v2fly 核心
 
 **Topics**：android, proxy, shadowsocks, socks5, trojan, v2fly, v2ray, vless, vmess, vpn, xray, xtls
 
-**中文Topics**：android, 代理, shadowsocks, socks5, trojan, v2fly, v2ray, vless, vmess, vpn, xray, xtls
-
-
 ---
 
 ### 17. expo/expo
@@ -491,9 +446,6 @@ An open-source framework for making universal native apps with React. Expo runs 
 
 
 **Topics**：android, app-framework, expo, framework, frontend, ios, javascript, mobile, native, native-apps, react, react-native, typescript, universal, web, web-framework
-
-**中文Topics**：android, app框架, expo, 框架, 前端, ios, javascript, 移动端, native, 原生应用, react, react-native, typescript, 通用, web, web框架
-
 
 ---
 
@@ -521,9 +473,6 @@ Termux——Android 操作系统上的终端模拟器应用，可通过多种包
 
 **Topics**：android, hacktoberfest, linux, terminal, termux
 
-**中文Topics**：android, hacktoberfest, linux, 终端, termux
-
-
 ---
 
 ### 19. rclone/rclone
@@ -549,9 +498,6 @@ Termux——Android 操作系统上的终端模拟器应用，可通过多种包
 
 
 **Topics**：azure-blob, azure-blob-storage, azure-files, backblaze-b2, cloud-storage, dropbox, encryption, ftp, fuse-filesystem, go, golang, google-cloud-storage, google-drive, onedrive, openstack-swift, rclone, s3, sftp, sync, webdav
-
-**中文Topics**：azure-blob, azure-blob-storage, azure-files, backblaze-b2, 云存储, dropbox, 加密, ftp, fuse-filesystem, go, golang, google-cloud-storage, google-drive, onedrive, openstack-swift, rclone, s3, sftp, 同步, webdav
-
 
 ---
 
@@ -579,9 +525,6 @@ Appwrite®——为你的 Web、移动和 AI 应用提供完整的云基础设�
 
 **Topics**：android, appwrite, backend, backend-as-a-service, docker, firebase, flutter, hosting, ios, javascript, nextjs, react, react-native, reactnative, self-hosted, selfhosted, serverless, supabase, swift, web
 
-**中文Topics**：android, appwrite, 后端, backend-as-a-service, docker, firebase, flutter, 托管, ios, javascript, nextjs, react, react-native, reactnative, 自托管, selfhosted, 无服务器, supabase, swift, web
-
-
 ---
 
 ### 21. laurent22/joplin
@@ -607,9 +550,6 @@ Joplin——注重隐私的笔记应用，支持 Windows、macOS、Linux、Andro
 
 
 **Topics**：android, dropbox, electron, enex-files, evernote, javascript, joplin, nextcloud, nodejs, note-taking, notesnook, obsidian, onedrive, react-native, standardnotes, synchronisation, web-clipper, webdav
-
-**中文Topics**：android, dropbox, electron, enex-files, evernote, javascript, joplin, nextcloud, nodejs, 笔记, notesnook, obsidian, onedrive, react-native, standardnotes, 同步, 网页剪辑器, webdav
-
 
 ---
 
@@ -637,9 +577,6 @@ A curated list of awesome iOS ecosystem, including Objective-C and Swift Project
 
 **Topics**：apple-swift, arkit, awesome, ios, ios-animation, ios-libraries, objective-c, objective-c-library, swift-extensions, swift-framework, swift-language, swift-library, swift-programming
 
-**中文Topics**：apple-swift, arkit, awesome, ios, ios动画, ios库, objective-c, objective-c库, swift扩展, swift框架, swift语言, swift库, swift编程
-
-
 ---
 
 ### 23. android/architecture-samples
@@ -665,9 +602,6 @@ A collection of samples to discuss and showcase different architectural tools an
 
 
 **Topics**：android, android-architecture, samples
-
-**中文Topics**：android, android架构, 示例
-
 
 ---
 
@@ -695,9 +629,6 @@ Kotlin编程语言。
 
 **Topics**：compiler, gradle-plugin, intellij-plugin, kotlin, kotlin-library, maven-plugin, programming-language, wasm, webassembly
 
-**中文Topics**：compiler, gradle-plugin, intellij-plugin, kotlin, kotlin-library, maven-plugin, 编程语言, wasm, webassembly
-
-
 ---
 
 ### 25. square/okhttp
@@ -723,9 +654,6 @@ Square为JVM、Android和GraalVM打造的严谨HTTP客户端。
 
 
 **Topics**：android, graalvm, java, kotlin
-
-**中文Topics**：android, graalvm, java, kotlin
-
 
 ---
 
@@ -753,9 +681,6 @@ Square为JVM、Android和GraalVM打造的严谨HTTP客户端。
 
 **Topics**：app, apple, apple-tv, apple-vision-pro, apple-watch, awesome, cocoapods, example, flutter, game, ios, ipad, iphone, list, objective-c, react-native, swift, swiftui, tvos, watchos
 
-**中文Topics**：app, apple, apple-tv, apple-vision-pro, apple-watch, awesome, cocoapods, 示例, flutter, 游戏, ios, ipad, iphone, 列表, objective-c, react-native, swift, swiftui, tvos, watchos
-
-
 ---
 
 ### 27. nolimits4web/swiper
@@ -781,9 +706,6 @@ Most modern mobile touch slider with hardware accelerated transitions
 
 
 **Topics**：carousel, gallery, mobile, slider, swipe, swiper, touch, touch-events
-
-**中文Topics**：轮播, 画廊, 移动端, 滑块, 滑动, swiper, 触摸, 触摸事件
-
 
 ---
 
@@ -811,9 +733,6 @@ A type-safe HTTP client for Android and the JVM
 
 **Topics**：android, java
 
-**中文Topics**：android, java
-
-
 ---
 
 ### 29. Leaflet/Leaflet
@@ -839,9 +758,6 @@ A type-safe HTTP client for Android and the JVM
 
 
 **Topics**：javascript, leaflet, maps
-
-**中文Topics**：javascript, leaflet, 地图
-
 
 ---
 
@@ -869,9 +785,6 @@ Swift 中优雅的 HTTP 网络库。
 
 **Topics**：alamofire, carthage, certificate-pinning, cocoapods, httpurlresponse, networking, parameter-encoding, public-key-pinning, request, response, swift, swift-package-manager, urlrequest, urlsession, xcode
 
-**中文Topics**：alamofire, carthage, certificate-pinning, cocoapods, httpurlresponse, 网络, parameter-encoding, public-key-pinning, request, response, swift, swift-package-manager, urlrequest, urlsession, xcode
-
-
 ---
 
 ### 31. shadowsocks/shadowsocks-android
@@ -897,9 +810,6 @@ Android 版 shadowsocks 客户端
 
 
 **Topics**：android, shadowsocks
-
-**中文Topics**：android, shadowsocks
-
 
 ---
 
@@ -927,9 +837,6 @@ A powerful 🚀 Android chart view / graph view library, supporting line- bar- p
 
 **Topics**：android, chart, graph, java, mpandroidchart
 
-**中文Topics**：android, chart, graph, java, mpandroidchart
-
-
 ---
 
 ### 33. fastlane/fastlane
@@ -955,9 +862,6 @@ A powerful 🚀 Android chart view / graph view library, supporting line- bar- p
 
 
 **Topics**：android, apps, automation, deployment, fastlane, hacktoberfest, ios, mobile, ruby, screenshots
-
-**中文Topics**：android, 应用, 自动化, 部署, fastlane, hacktoberfest, ios, 移动端, ruby, 截图
-
 
 ---
 
@@ -985,9 +889,6 @@ A powerful 🚀 Android chart view / graph view library, supporting line- bar- p
 
 **Topics**：android, android-client, android-music-player, desktop-client, fdroid, flutter, flutter-desktop, linux, macos, music, music-player, windows, youtube
 
-**中文Topics**：android, android客户端, android音乐播放器, 桌面客户端, fdroid, flutter, flutter桌面, linux, macos, 音乐, 音乐播放器, windows, youtube
-
-
 ---
 
 ### 35. phaserjs/phaser
@@ -1013,9 +914,6 @@ Phaser是一款有趣、免费且快速的2D游戏框架，用于为桌面和移
 
 
 **Topics**：canvas, discord-activities, facebook-instant-games, game-development, game-frameworks, gamedev, html5-game-development, javascript, phaser, phaser-development, phaserjs, webgl, youtube-playables
-
-**中文Topics**：canvas, discord活动, facebook即时游戏, 游戏开发, 游戏框架, 游戏开发, html5游戏开发, javascript, phaser, phaser开发, phaserjs, webgl, youtube-playables
-
 
 ---
 
@@ -1043,9 +941,6 @@ Phaser是一款有趣、免费且快速的2D游戏框架，用于为桌面和移
 
 **Topics**：dx, form-builder, forms, react-hooks, react-native, reactjs, typescript, ux, validation
 
-**中文Topics**：dx, 表单构建器, 表单, react-hooks, react-native, reactjs, typescript, 用户体验, 验证
-
-
 ---
 
 ### 37. Blankj/AndroidUtilCode
@@ -1071,9 +966,6 @@ Phaser是一款有趣、免费且快速的2D游戏框架，用于为桌面和移
 
 
 **Topics**：android, androidx, app, bar, cache, encode, encrypt, eventbus, file, fragment, log, network, permission, reflect, regex, snackbar, spannable-string, thread-pool, toast, utils
-
-**中文Topics**：android, androidx, app, bar, 缓存, 编码, 加密, eventbus, 文件, fragment, 日志, 网络, 权限, 反射, 正则, snackbar, spannable-string, 线程池, toast, 工具
-
 
 ---
 
@@ -1101,9 +993,6 @@ A categorized collection of Android Open Source Projects,  More powerful web ver
 
 **Topics**：android, open-source-project
 
-**中文Topics**：android, 开源项目
-
-
 ---
 
 ### 39. AFNetworking/AFNetworking
@@ -1129,8 +1018,6 @@ A delightful networking framework for iOS, macOS, watchOS, and tvOS.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1158,9 +1045,6 @@ ZXing（"Zebra Crossing"）Java 和 Android 条码扫描库
 
 **Topics**：android, barcode, barcode-scanner, datamatrix, java, qr-code, upc, zxing
 
-**中文Topics**：android, 条码, barcode-scanner, datamatrix, java, 二维码, upc, zxing
-
-
 ---
 
 ### 41. styled-components/styled-components
@@ -1186,9 +1070,6 @@ React快速、表现力强的样式方案。服务端组件、客户端组件、
 
 
 **Topics**：css, css-in-js, react, reactnative, rsc, styled-components
-
-**中文Topics**：css, css-in-js, react, react-native, rsc, styled-components
-
 
 ---
 
@@ -1216,9 +1097,6 @@ Android/iOS video player based on FFmpeg n3.4, with MediaCodec, VideoToolbox sup
 
 **Topics**：android, ffmpeg, ijkplayer, ios, player, video
 
-**中文Topics**：android, ffmpeg, ijkplayer, ios, 播放器, 视频
-
-
 ---
 
 ### 43. LSPosed/MagiskOnWSALocal
@@ -1244,8 +1122,6 @@ Integrate Magisk root and Google Apps into WSA (Windows Subsystem for Android)
 
 
 **Topics**：android, google-apps, magisk, windows, windows11, wsa
-
-
 
 ---
 
@@ -1273,9 +1149,6 @@ Integrate Magisk root and Google Apps into WSA (Windows Subsystem for Android)
 
 **Topics**：javascript, jquery, nerv, nervjs, react, react-native, reactjs, taro, typescript, vue, vue3, wechat, wechat-mini-program, weixin, wxapp
 
-**中文Topics**：javascript, jquery, nerv, nervjs, react, react-native, reactjs, taro, typescript, vue, vue3, wechat, wechat-mini-program, weixin, wxapp
-
-
 ---
 
 ### 45. huggingface/pytorch-image-models
@@ -1301,9 +1174,6 @@ The largest collection of PyTorch image encoders / backbones. Including train, e
 
 
 **Topics**：augmix, convnext, distributed-training, efficientnet, image-classification, imagenet, maxvit, mixnet, mobile-deep-learning, mobilenet-v2, mobilenetv3, nfnets, normalization-free-training, optimizer, pretrained-models, pretrained-weights, pytorch, randaugment, resnet, vision-transformer-models
-
-**中文Topics**：augmix, convnext, distributed-training, efficientnet, image-classification, imagenet, maxvit, mixnet, mobile-deep-learning, mobilenet-v2, mobilenetv3, nfnets, normalization-free-training, optimizer, pretrained-models, pretrained-weights, pytorch, randaugment, resnet, vision-transformer-models
-
 
 ---
 
@@ -1331,9 +1201,6 @@ Android自由轻量级流媒体前端
 
 **Topics**：4k, android, bandcamp, download-videos, newpipe, peertube, soundcloud, translation, video, watch, youtube-video
 
-**中文Topics**：4k, android, bandcamp, 下载视频, newpipe, peertube, soundcloud, 翻译, 视频, 观看, youtube视频
-
-
 ---
 
 ### 47. apolloconfig/apollo
@@ -1359,8 +1226,6 @@ Apollo是一个可靠的配置管理系统，适用于微服务配置管理场�
 
 
 **Topics**：config-management, configuration-management, distributed-configuration, microservices, spring-boot, spring-cloud
-
-
 
 ---
 
@@ -1388,8 +1253,6 @@ An image loading and caching library for Android focused on smooth scrolling
 
 **Topics**：-
 
-
-
 ---
 
 ### 49. airbnb/lottie-android
@@ -1415,9 +1278,6 @@ Render After Effects animations natively on Android and iOS, Web, and React Nati
 
 
 **Topics**：after-effects, airbnb, android, animation, lottie
-
-**中文Topics**：after-effects, airbnb, android, 动画, lottie
-
 
 ---
 
@@ -1445,8 +1305,6 @@ Android 版 Telegram 源码
 
 **Topics**：telegram
 
-
-
 ---
 
 ### 51. gkd-kit/gkd
@@ -1472,9 +1330,6 @@ Android 版 Telegram 源码
 
 
 **Topics**：accessibility, android, auto, click, compose, jetpack-compose, kotlin, kotlin-js, kotlin-multiplatform, webassembly
-
-**中文Topics**：无障碍, android, 自动, 点击, compose, jetpack-compose, kotlin, kotlin-js, kotlin多平台, webassembly
-
 
 ---
 
@@ -1502,9 +1357,6 @@ Awesome React Native components, news, tools, and learning material!
 
 **Topics**：awesome-list, mobile, react, react-native
 
-**中文Topics**：awesome-list, mobile, react, react-native
-
-
 ---
 
 ### 53. geekcompany/ResumeSample
@@ -1528,8 +1380,6 @@ Resume template for Chinese programmers . 程序员简历模板系列。包括PH
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1557,9 +1407,6 @@ Fullstack app framework for web, desktop, and mobile.
 
 **Topics**：android, css, desktop, html, ios, native, react, rust, ssr, ui, virtualdom, wasm, web
 
-**中文Topics**：android, css, desktop, html, ios, native, react, rust, ssr, ui, virtualdom, wasm, web
-
-
 ---
 
 ### 55. signalapp/Signal-Android
@@ -1585,8 +1432,6 @@ A private messenger for Android.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1614,8 +1459,6 @@ A lightweight, customizable Vue UI library for mobile web apps.
 
 **Topics**：components, mobile, ui-kit, ui-library, vant, vue, vue3
 
-
-
 ---
 
 ### 57. utmapp/UTM
@@ -1641,9 +1484,6 @@ iOS 和 macOS 的虚拟机
 
 
 **Topics**：apple, emulation, ios, jailbreak, macos, qemu, utm, virtual-machines, vm
-
-**中文Topics**：apple, 模拟, ios, jailbreak, macos, qemu, utm, 虚拟机, vm
-
 
 ---
 
@@ -1671,8 +1511,6 @@ Extensive Open-Source Guides for Android Developers
 
 **Topics**：android, codepath, development, guides, tutorials
 
-
-
 ---
 
 ### 59. ChartsOrg/Charts
@@ -1698,8 +1536,6 @@ Beautiful charts for iOS/tvOS/OSX! The Apple side of the crossplatform MPAndroid
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1727,8 +1563,6 @@ Render After Effects animations natively on Web, Android and iOS, and React Nati
 
 **Topics**：-
 
-
-
 ---
 
 ### 61. Tencent/weui
@@ -1754,8 +1588,6 @@ A UI library by WeChat official design team, includes the most useful widgets/mo
 
 
 **Topics**：mobile-web, style, wechat, weui
-
-
 
 ---
 
@@ -1783,8 +1615,6 @@ Swift 中的算法和数据结构，附有解释！
 
 **Topics**：algorithms, data-structures, swift
 
-
-
 ---
 
 ### 63. google/comprehensive-rust
@@ -1810,9 +1640,6 @@ This is the Rust course used by the Android team at Google. It provides you the 
 
 
 **Topics**：android, classroom, course, google, guide, rust, training, training-materials
-
-**中文Topics**：android, 课堂, 课程, google, 指南, rust, 培训, 培训资料
-
 
 ---
 
@@ -1840,8 +1667,6 @@ Android 内存泄漏检测库。
 
 **Topics**：android, java, kotlin, kotlin-android, leak-canary, leak-trace, leakcanary, memory-leak, outofmemory, outofmemoryerror
 
-
-
 ---
 
 ### 65. AvaloniaUI/Avalonia
@@ -1867,8 +1692,6 @@ Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The fut
 
 
 **Topics**：android, app-framework, avalonia, avaloniaui, browser, c-sharp, cross-platform, csharp, desktop, dotnet, gui, ios, linux, macos, mobile, mvvm, wasm, windows, xamarin, xaml
-
-
 
 ---
 
@@ -1896,8 +1719,6 @@ Android实时显示控制软件
 
 **Topics**：android, qt
 
-
-
 ---
 
 ### 67. libgdx/libgdx
@@ -1923,8 +1744,6 @@ Desktop/Android/HTML5/iOS Java game development framework
 
 
 **Topics**：2d, 3d, android, cross-platform, framework, game, game-development, game-engine, gamedev, html5, ios, java, libgdx, linux, macosx, windows
-
-
 
 ---
 
@@ -1952,8 +1771,6 @@ iOS 上 YouTube 的灵活增强器
 
 **Topics**：downloader, ios, jailbreak, sponsorblock, tweak, youtube
 
-
-
 ---
 
 ### 69. yuliskov/SmartTube
@@ -1979,8 +1796,6 @@ Browse media content with your own rules on Android TV
 
 
 **Topics**：android, android-tv, android-tv-box, java, kotlin, retrofit2, rxjava-android
-
-
 
 ---
 
@@ -2008,8 +1823,6 @@ Cross-Platform React Native UI Toolkit
 
 **Topics**：android, cross-platform, hacktoberfest, ios, mobile-app, react, react-native, ui, ui-components
 
-
-
 ---
 
 ### 71. airbnb/lottie-ios
@@ -2036,9 +1849,6 @@ An iOS library to natively render After Effects vector animations
 
 **Topics**：animation, bodymovin, custom-transitions, ios, ios-animation, ios-transition, keyframes, swift, transition-animation
 
-**中文Topics**：["animation", "bodymovin", "custom-transitions", "ios", "ios-animation", "ios-transition", "keyframes", "swift", "transition-animation"]
-
-
 ---
 
 ### 72. scwang90/SmartRefreshLayout
@@ -2063,9 +1873,6 @@ An iOS library to natively render After Effects vector animations
 
 **Topics**：android, android-ui, footer, header, overscroll, pull-to-refresh, pulltorefresh, refreshlayout
 
-**中文Topics**：安卓, android-ui, 页脚, 标头, 过度滚动, 拉动刷新, 拉刷新, 刷新布局
-
-
 ---
 
 ### 73. blackmatrix7/ios_rule_script
@@ -2089,8 +1896,6 @@ An iOS library to natively render After Effects vector animations
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2118,8 +1923,6 @@ High-performance, scalable time-series database designed for Industrial IoT (IIo
 
 **Topics**：bigdata, cloud-native, cluster, connected-vehicles, database, distributed, financial-analysis, industrial-iot, iot, metrics, monitoring, scalability, sql, tdengine, time-series, time-series-database, tsdb
 
-
-
 ---
 
 ### 75. JakeWharton/butterknife
@@ -2145,8 +1948,6 @@ Bind Android views and callbacks to fields and methods.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2174,8 +1975,6 @@ React Native 和 Web 应用程序的路由和导航
 
 **Topics**：hacktoberfest, navigation, react, react-native, react-navigation
 
-
-
 ---
 
 ### 77. greenrobot/EventBus
@@ -2201,8 +2000,6 @@ Event bus for Android and Java that simplifies communication between Activities,
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2230,8 +2027,6 @@ Flutter 团队维护的 Flutter 插件
 
 **Topics**：android, dart, flutter, flutter-plugin, ios, plugin
 
-
-
 ---
 
 ### 79. getlantern/lantern
@@ -2258,8 +2053,6 @@ Open-source VPN for speed, privacy, and censorship circumvention. Free to downlo
 
 **Topics**：accelerator, censorship, circumvention, gfw, lantern, router, vpn
 
-
-
 ---
 
 ### 80. pppscn/SmsForwarder
@@ -2283,9 +2076,6 @@ Open-source VPN for speed, privacy, and censorship circumvention. Free to downlo
 
 
 **Topics**：android, api, app, bark, call, chatgpt, dingding, forward, mqtt, pushdear, pushplus, serverchan, sms, smtp, telegram, webhook, wechatapp
-
-**中文Topics**：安卓, api, 应用程序, 树皮, 致电, 聊天gpt, 叮叮, 前进, mqtt, 推亲爱的, 推加, 服务器陈, 短信, 邮件传输协议, 电报, 网络钩子, 微信应用程序
-
 
 ---
 
@@ -2313,8 +2103,6 @@ A collaborative list of awesome Swift libraries and resources. Feel free to cont
 
 **Topics**：awesome, awesome-list, awesome-lists, awesome-swift, ios, linux, list, lists, swift, swift-extensions, swift-framework, swift-language, swift-library
 
-
-
 ---
 
 ### 82. emmabostian/developer-portfolios
@@ -2340,8 +2128,6 @@ A list of developer portfolios for your inspiration
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2369,8 +2155,6 @@ Swift 中的响应式编程
 
 **Topics**：functional, ios, observer, reactive, reactivex, rxswift, swift, unidirectional
 
-
-
 ---
 
 ### 84. google/ExoPlayer
@@ -2396,8 +2180,6 @@ This project is deprecated and stale. The latest ExoPlayer code is available in 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2425,8 +2207,6 @@ Android apk文件逆向工程工具
 
 **Topics**：9patch, android, apk, apktool, arsc, reverse-engineering
 
-
-
 ---
 
 ### 86. apache/mxnet
@@ -2452,8 +2232,6 @@ Lightweight, Portable, Flexible Distributed/Mobile Deep Learning with Dynamic, M
 
 
 **Topics**：mxnet
-
-
 
 ---
 
@@ -2481,8 +2259,6 @@ A modern ebook manager and reader with sync and backup capacities for Windows, m
 
 **Topics**：book, cb7, cbr, cbt, cbz, comic, docx, ebook, epub, fb2, html, markdown, mobi, pdf, reader, rtf, txt, xml
 
-
-
 ---
 
 ### 88. google/iosched
@@ -2508,8 +2284,6 @@ Google I/O Android 应用
 
 
 **Topics**：android, architecture, conference, coroutines, kotlin
-
-
 
 ---
 
@@ -2537,8 +2311,6 @@ Flutter 示例和演示的集合
 
 **Topics**：-
 
-
-
 ---
 
 ### 90. ReVanced/revanced-manager
@@ -2564,8 +2336,6 @@ Flutter 示例和演示的集合
 
 
 **Topics**：android, jetpack-compose, manager, modding, patching, revanced
-
-
 
 ---
 
@@ -2593,9 +2363,6 @@ JavaScript image gallery for mobile and desktop, modular, framework independent
 
 **Topics**：gallery, image, javascript, lightbox
 
-**中文Topics**：画廊, 图像, javascript, 灯箱
-
-
 ---
 
 ### 92. xbmc/xbmc
@@ -2621,8 +2388,6 @@ Kodi 是一款屡获殊荣的免费开源家庭影院/媒体中心软件和数�
 
 
 **Topics**：android, c-plus-plus, entertainment-hub, hacktoberfest, home-theater, ios, kodi, linux, macos, media-center, media-player, multimedia, python, windows-desktop, windows-uwp, xbmc, xml
-
-
 
 ---
 
@@ -2650,8 +2415,6 @@ An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more format
 
 **Topics**：cbz, djvu, djvu-reflow, ebook, ebook-reader, eink, epub, ereader, fb2, kindle, kobo, luajit, opds, pdf, pdf-reflow, pocketbook, reader, reflow, remarkable-tablet, ubuntu-touch
 
-
-
 ---
 
 ### 94. Tencent/ncnn
@@ -2677,8 +2440,6 @@ ncnn是一个针对移动平台优化的高性能神经网络推理框架
 
 
 **Topics**：android, arm-neon, artificial-intelligence, caffe, darknet, deep-learning, high-preformance, inference, ios, keras, mlir, mxnet, ncnn, neural-network, onnx, pytorch, riscv, simd, tensorflow, vulkan
-
-
 
 ---
 
@@ -2706,8 +2467,6 @@ completely free for everyone. Its build-in Flutter Dart.
 
 **Topics**：cross-platform, flutter, flutter-app, flutter-apps, flutter-demo, flutter-examples, flutter-material, flutter-ui, flutter-widget
 
-
-
 ---
 
 ### 96. alibaba/flutter-go
@@ -2731,9 +2490,6 @@ flutter 开发者帮助 APP，包含 flutter 常用 140+ 组件的demo 演示与
 
 
 **Topics**：dart, flutter, flutter-demo, flutter-doc
-
-**中文Topics**：dart, 扑, 颤动演示, 颤动文档
-
 
 ---
 
@@ -2761,9 +2517,6 @@ flutter 开发者帮助 APP，包含 flutter 常用 140+ 组件的demo 演示与
 
 **Topics**：android, f-droid, jetpack-compose, kotlin, material-design, youtube-dl, youtube-downloader, yt-dlp
 
-**中文Topics**：["android", "f-droid", "jetpack-compose", "kotlin", "material-design", "youtube-dl", "youtube-downloader", "yt-dlp"]
-
-
 ---
 
 ### 98. vapor/vapor
@@ -2789,9 +2542,6 @@ flutter 开发者帮助 APP，包含 flutter 常用 140+ 组件的demo 演示与
 
 
 **Topics**：framework, http, http2, server, server-side-swift, swift, vapor, web-framework
-
-**中文Topics**：["framework", "http", "http2", "server", "server-side-swift", "swift", "vapor", "web-framework"]
-
 
 ---
 
@@ -2819,8 +2569,6 @@ A lightweight, pure-Swift library for downloading and caching images from the we
 
 **Topics**：cache, filters, image, image-processor, ios, kingfisher, macos, swift, xcode
 
-
-
 ---
 
 ### 100. NativeScript/NativeScript
@@ -2846,8 +2594,6 @@ A lightweight, pure-Swift library for downloading and caching images from the we
 
 
 **Topics**：android, angular, capacitor, cross-platform, flutter, ios, java, javascript, kotlin, nativescript, objective-c, react, solidjs, svelte, swift, swiftui, typescript, visionos, visionpro, vue
-
-
 
 ---
 

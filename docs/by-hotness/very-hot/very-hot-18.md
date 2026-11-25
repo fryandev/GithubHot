@@ -1,7 +1,7 @@
 # ⭐⭐ 非常热门 - 第 18 页
 
 > ⭐⭐ 非常热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2006** 个项目
 （第 18/21 页）
@@ -33,8 +33,6 @@ A Go microservices framework for AI agents
 
 **Topics**：distributed-systems, go, golang, micro, microservices, rpc
 
-
-
 ---
 
 ### 1702. felixrieseberg/windows95
@@ -60,8 +58,6 @@ A Go microservices framework for AI agents
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ A Go microservices framework for AI agents
 
 **Topics**：data-format, llm, serialization, tokenization
 
-
-
 ---
 
 ### 1704. mislav/hub
@@ -116,8 +110,6 @@ A command-line tool that makes git easier to use with GitHub.
 
 
 **Topics**：git, github-api, go, homebrew, pull-request
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Renovate CLI 主页：Mend.io 的跨平台依赖自动化
 
 **Topics**：azure-devops, bitbucket, dependencies, dependencies-checking, dependency-manager, github, gitlab, npm, package-management
 
-
-
 ---
 
 ### 1706. react-grid-layout/react-grid-layout
@@ -172,8 +162,6 @@ A draggable and resizable grid layout with responsive breakpoints, for React.
 
 
 **Topics**：drag-and-drop, es2015, grid, javascript, react, resize
-
-
 
 ---
 
@@ -201,8 +189,6 @@ API、CLI 和 Web 应用程序，用于在 1000 个社交媒体\网站中分析�
 
 **Topics**：analysis, analyzer, cli, information-gathering, javascript, nodejs, nodejs-cli, osint, pentest, pentesting, person-profile, profile, python, reconnaissance, security-tools, social-analyzer, social-media, sosint, username
 
-
-
 ---
 
 ### 1708. markerikson/react-redux-links
@@ -228,8 +214,6 @@ Curated tutorial and resource links I've collected on React, Redux, ES6, and mor
 
 
 **Topics**：es6, javascript, react, redux, webpack
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Laravel 的全栈框架，可以消除构建动态 UI 的痛苦。
 
 **Topics**：-
 
-
-
 ---
 
 ### 1710. SuperClaude-Org/SuperClaude_Framework
@@ -284,8 +266,6 @@ A configuration framework that enhances Claude Code with specialized commands, c
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -313,8 +293,6 @@ A free, open source, and extensible speech-to-text application that works comple
 
 **Topics**：accessibility, cross-platform, speech-to-text, tauri-v2
 
-
-
 ---
 
 ### 1712. valyala/fasthttp
@@ -340,8 +318,6 @@ Go 的快速 HTTP 包。专为高性能而调整。热路径中的内存分配�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -369,8 +345,6 @@ Package your Node.js project into an executable
 
 **Topics**：binaries, cli, compiler, nodejs
 
-
-
 ---
 
 ### 1714. microsoft/unilm
@@ -396,8 +370,6 @@ Large-scale Self-supervised Pre-training Across Tasks, Languages, and Modalities
 
 
 **Topics**：beit, beit-3, bitnet, deepnet, document-ai, foundation-models, kosmos, kosmos-1, layoutlm, layoutxlm, llm, minilm, mllm, multimodal, nlp, pre-trained-model, textdiffuser, trocr, unilm, xlm-e
-
-
 
 ---
 
@@ -425,8 +397,6 @@ ASP.NET Core 的干净架构解决方案模板
 
 **Topics**：angular, asp-net, aspire, clean-architecture, dotnet, entity-framework, react, template, web-api
 
-
-
 ---
 
 ### 1716. darkreader/darkreader
@@ -453,8 +423,6 @@ Dark Reader Chrome 和 Firefox 扩展
 
 **Topics**：accessibility, chrome-extension, dark-mode, dark-theme, darkmode, eye-care, firefox-addon, night-mode, nightmode
 
-
-
 ---
 
 ### 1717. fouber/blog
@@ -478,8 +446,6 @@ Dark Reader Chrome 和 Firefox 扩展
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -507,8 +473,6 @@ Prefect 是一个工作流程编排框架，用于在 Python 中构建弹性数�
 
 **Topics**：automation, data, data-engineering, data-ops, data-science, infrastructure, ml-ops, observability, orchestration, pipeline, prefect, python, workflow, workflow-engine
 
-
-
 ---
 
 ### 1719. RealKai42/qwerty-learner
@@ -534,8 +498,6 @@ Prefect 是一个工作流程编排框架，用于在 Python 中构建弹性数�
 
 
 **Topics**：english-learning, typing, typing-game, typing-practice, typingspeedtest
-
-
 
 ---
 
@@ -563,8 +525,6 @@ Project documentation with Markdown.
 
 **Topics**：documentation, markdown, mkdocs, python, static-site-generator
 
-
-
 ---
 
 ### 1721. OpenListTeam/OpenList
@@ -590,8 +550,6 @@ A new AList Fork to Anti Trust Crisis
 
 
 **Topics**：alist, aliyunpan, baidupan, openlist
-
-
 
 ---
 
@@ -619,8 +577,6 @@ Crawlee——一个用于 Node.js 的网络抓取和浏览器自动化库，用�
 
 **Topics**：apify, automation, crawler, crawling, headless, headless-chrome, javascript, nodejs, npm, playwright, puppeteer, scraper, scraping, typescript, web-crawler, web-crawling, web-scraping
 
-
-
 ---
 
 ### 1723. AIDC-AI/Pixelle-Video
@@ -646,8 +602,6 @@ Crawlee——一个用于 Node.js 的网络抓取和浏览器自动化库，用�
 
 
 **Topics**：aigc, comfyui, image-generation, tts, video-generation
-
-
 
 ---
 
@@ -675,8 +629,6 @@ GitHub 上的类固醇
 
 **Topics**：browser-extension, chrome, code-files, code-review, edge, firefox, github, opera, pull-request-review, safari
 
-
-
 ---
 
 ### 1725. copy/v86
@@ -702,8 +654,6 @@ x86 PC 模拟器和 x86-to-wasm JIT，在浏览器中运行
 
 
 **Topics**：emulator, virtualization, wasm, x86
-
-
 
 ---
 
@@ -731,8 +681,6 @@ Empowering People Ethically 🚀 — Matomo is hiring! Join us → https://matom
 
 **Topics**：analytics, growth, hacktoberfest, intranet, log, marketing, matomo, mobile, mysql, php, piwik, privacy, security, web-analytics, website
 
-
-
 ---
 
 ### 1727. redis/go-redis
@@ -758,8 +706,6 @@ Redis Go 客户端
 
 
 **Topics**：go, golang, redis, redis-client, redis-cluster
-
-
 
 ---
 
@@ -787,8 +733,6 @@ Universal LLM Deployment Engine with ML Compilation
 
 **Topics**：language-model, llm, machine-learning-compilation, tvm
 
-
-
 ---
 
 ### 1729. PromtEngineer/localGPT
@@ -814,8 +758,6 @@ Chat with your documents on your local device using GPT models. No data leaves y
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -843,8 +785,6 @@ Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js 
 
 **Topics**：aarch64, arm64, avx2, avx512, c-plus-plus, clang, clang-cl, cpp11, gcc-compiler, json, json-parser, json-pointer, loongarch, loongarch64, neon, risc-v, simd, sse42, vs2019, x64
 
-
-
 ---
 
 ### 1731. HandBrake/HandBrake
@@ -870,8 +810,6 @@ HandBrake 的开发存储库
 
 
 **Topics**：gplv2, multi-platform, video-transcoding
-
-
 
 ---
 
@@ -899,8 +837,6 @@ JavaScript 中的全尺寸拖放事件日历
 
 **Topics**：calendar, event, full-sized
 
-
-
 ---
 
 ### 1733. pedronauck/docz
@@ -926,8 +862,6 @@ JavaScript 中的全尺寸拖放事件日历
 
 
 **Topics**：design-system, docs, documentation, docz, gatsby, js, mdx, react, theme, ui, zero-configuration
-
-
 
 ---
 
@@ -955,8 +889,6 @@ Generative Agents: Interactive Simulacra of Human Behavior
 
 **Topics**：-
 
-
-
 ---
 
 ### 1735. blader/humanizer
@@ -978,12 +910,10 @@ Generative Agents: Interactive Simulacra of Human Behavior
 Claude Code skill that removes signs of AI-generated writing from text
 
 **中文简介**：
-克劳德代码技能可从文本中消除人工智能生成的书写痕迹
+Claude Code技能可从文本中消除人工智能生成的书写痕迹
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1011,8 +941,6 @@ Claude Code skill that removes signs of AI-generated writing from text
 
 **Topics**：2d-game, 2d-game-engine, 3d, 3d-game, 3d-game-engine, game, game-development, game-engine, gamedev, gamemaker, gdevelop, hacktoberfest, html5, html5-game-engine, javascript, multiplayer, no-code, open-source, vibe-coding
 
-
-
 ---
 
 ### 1737. OthmanAdi/planning-with-files
@@ -1038,8 +966,6 @@ Claude Code 技能实现了 Manus 风格的持久降价计划——20 亿美元�
 
 
 **Topics**：adal, agent-skills, antigravity, claude, claude-code, claude-skills, copilot, copilot-skills, hermes, hermes-agent, hermes-skill, kilocode, manus, mastra, openclaw, openclaw-skills, pi, pi-agent, planning
-
-
 
 ---
 
@@ -1067,8 +993,6 @@ Animate elements as they scroll into view.
 
 **Topics**：animation, css, javascript, reveal, scroll, scrollreveal, transform, transition
 
-
-
 ---
 
 ### 1739. eclipse-theia/theia
@@ -1095,8 +1019,6 @@ Eclipse Theia 是一个用 TypeScript 实现的云和桌面 IDE 框架。
 
 **Topics**：cloud-ide, editor, electron, ide, language-server-protocol, typescript
 
-
-
 ---
 
 ### 1740. AiHubCN/Awesome-Chinese-LLM
@@ -1120,9 +1042,6 @@ Eclipse Theia 是一个用 TypeScript 实现的云和桌面 IDE 框架。
 
 
 **Topics**：awesome-lists, chatglm, chinese, llama, llm, nlp
-
-**中文Topics**：很棒的列表, 查特格姆, 中国人, llama, llm, nlp
-
 
 ---
 
@@ -1150,8 +1069,6 @@ An unprofessional open-source Chinese font derived from Fontworks' Klee One. 一
 
 **Topics**：cjk, font, typeface
 
-
-
 ---
 
 ### 1742. balderdashy/sails
@@ -1177,8 +1094,6 @@ Node.js 的实时 MVC 框架
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1206,8 +1121,6 @@ Crawl a site to generate knowledge files to create your own custom GPT from a UR
 
 **Topics**：ai
 
-
-
 ---
 
 ### 1744. Devolutions/UniGetUI
@@ -1233,8 +1146,6 @@ UniGetUI：包管理器的图形界面。可以被描述为一个包管理器来
 
 
 **Topics**：chocolatey, cli, npm, package, package-manager, pip, scoop, unigetui, windows, windows-10, windows-11, winget
-
-
 
 ---
 
@@ -1262,8 +1173,6 @@ What are the principles we can use to build LLM-powered software that is actuall
 
 **Topics**：12-factor, 12-factor-agents, agents, ai, context-window, framework, llms, memory, orchestration, prompt-engineering, rag
 
-
-
 ---
 
 ### 1746. QL-Win/QuickLook
@@ -1289,8 +1198,6 @@ Bring macOS “Quick Look” feature to Windows
 
 
 **Topics**：quicklook
-
-
 
 ---
 
@@ -1318,8 +1225,6 @@ WhisperX：带有字级时间戳（和二值化）的自动语音识别
 
 **Topics**：asr, speech, speech-recognition, speech-to-text, whisper
 
-
-
 ---
 
 ### 1748. ahujasid/blender-mcp
@@ -1343,8 +1248,6 @@ WhisperX：带有字级时间戳（和二值化）的自动语音识别
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1372,8 +1275,6 @@ LLM 委员会共同努力回答您最棘手的问题
 
 **Topics**：-
 
-
-
 ---
 
 ### 1750. tailwindlabs/heroicons
@@ -1400,8 +1301,6 @@ A set of free MIT-licensed high-quality SVG icons for UI development.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1751. xiaojieonly/Ehviewer_CN_SXJ
@@ -1425,9 +1324,6 @@ ehviewer，用爱发电，快乐前行
 
 
 **Topics**：android, apk, c, cartoon, chinese, comics, e-hentai, ehviewer, exhentai, hentai, hentai-downloader, hentai-viwer, html5, java, screenshot
-
-**中文Topics**：安卓, 应用程序, c, 卡通片, 中国人, 漫画, 电子无尽, 浏览器, 埃克斯泰, 无尽的, 无尽下载器, 无尽查看器, html5, java, 截屏
-
 
 ---
 
@@ -1455,8 +1351,6 @@ Garry's Opinionated OpenClaw/Hermes Agent Brain
 
 **Topics**：-
 
-
-
 ---
 
 ### 1753. js-cookie/js-cookie
@@ -1482,8 +1376,6 @@ A simple, lightweight JavaScript API for handling cookies, client-side.
 
 
 **Topics**：cookie, javascript
-
-
 
 ---
 
@@ -1511,8 +1403,6 @@ A modern replacement for ‘ls’.
 
 **Topics**：command-line, files, ls, rust
 
-
-
 ---
 
 ### 1755. shimohq/chinese-programmer-wrong-pronunciation
@@ -1537,9 +1427,6 @@ A modern replacement for ‘ls’.
 
 **Topics**：chinese-programmers, documentation, pronunciation, spelling
 
-**中文Topics**：中国程序员, 文档, 发音, 拼写
-
-
 ---
 
 ### 1756. pure-admin/vue-pure-admin
@@ -1563,9 +1450,6 @@ A modern replacement for ‘ls’.
 
 
 **Topics**：admin, element-plus, esm, pinia, tailwindcss, typescript, vite, vue3
-
-**中文Topics**：行政, 元素加, 紧急服务管理, 豆子, 顺风CSS, typescript, vite, 视图3
-
 
 ---
 
@@ -1593,8 +1477,6 @@ Lens——世界运行 Kubernetes 的方式
 
 **Topics**：cloud-native, containers, devops, kubernetes, kubernetes-dashboard, kubernetes-ui
 
-
-
 ---
 
 ### 1758. jaredhanson/passport
@@ -1620,8 +1502,6 @@ Node.js 的简单、不显眼的身份验证。
 
 
 **Topics**：express, nodejs, oauth, oauth2, openid, openid-connect, passport, saml
-
-
 
 ---
 
@@ -1649,8 +1529,6 @@ A collection of awesome .NET libraries, tools, frameworks and software
 
 **Topics**：awesome, awesome-list, clr, csharp, dotnet, fsharp
 
-
-
 ---
 
 ### 1760. thangchung/awesome-dotnet-core
@@ -1676,8 +1554,6 @@ A collection of awesome .NET libraries, tools, frameworks and software
 
 
 **Topics**：awesome, awesome-list, csharp, dotnet-core, list, microsoft
-
-
 
 ---
 
@@ -1705,8 +1581,6 @@ A collection of awesome .NET libraries, tools, frameworks and software
 
 **Topics**：connection-pool, high-performance, java, jdbc
 
-
-
 ---
 
 ### 1762. Max-Eee/NeoPass
@@ -1732,8 +1606,6 @@ Your Essential Exam Companion for the Iamneo Portal & NPTEL Exams Disguised as N
 
 
 **Topics**：ai, always-active-tab, bypass, chrome-extension, copy-paste, crack, examly, examlyio, fullscreen-bypass, iamneo, iamneobypass, mcq-test, neobrowser, neobrowserbypass, neocolab, neoexamshield, neoexamshield-bypass, neoshield-bypass, nptel, screenshare-bypass
-
-
 
 ---
 
@@ -1761,8 +1633,6 @@ The Markdown-based note-taking app that doesn't suck.
 
 **Topics**：cross-platform, electron, linux, mac, markdown, note, react, windows
 
-
-
 ---
 
 ### 1764. wandb/openui
@@ -1788,8 +1658,6 @@ OpenUI 让您可以发挥想象力来描述 UI，然后查看它的实时渲染�
 
 
 **Topics**：ai, generative-ai, html-css-javascript, tailwindcss
-
-
 
 ---
 
@@ -1817,8 +1685,6 @@ The SDK For Browser Agents
 
 **Topics**：agents, ai, llms, playwright, puppeteer, selenium
 
-
-
 ---
 
 ### 1766. Donchitos/Claude-Code-Game-Studios
@@ -1844,8 +1710,6 @@ Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skill
 
 
 **Topics**：ai-agents, ai-assisted-development, anthropic, claude, claude-code, game-design, game-development, gamedev, godot, indie-game-dev, unity, unreal-engine
-
-
 
 ---
 
@@ -1873,8 +1737,6 @@ Modern and easy to use SQL client for MySQL, Postgres, SQLite, SQL Server, and m
 
 **Topics**：bigquery, cassandra, cockroachdb, database, electron, firebird, linux-app, mac-app, mariadb, mssql, mysql, postgresql, sql, sql-server, sqlite, windows-app
 
-
-
 ---
 
 ### 1768. ipfs/ipfs
@@ -1900,8 +1762,6 @@ Peer-to-peer hypermedia protocol
 
 
 **Topics**：ipfs, ipfs-protocol, ipfs-web, ipld, js-ipfs, multiformats, p2p, paper, protocol
-
-
 
 ---
 
@@ -1929,8 +1789,6 @@ Redux 应用程序的替代副作用模型
 
 **Topics**：effects, middleware, redux, redux-saga, sagas
 
-
-
 ---
 
 ### 1770. Delgan/loguru
@@ -1956,8 +1814,6 @@ Python 日志记录变得（愚蠢地）简单
 
 
 **Topics**：log, logger, logging, python
-
-
 
 ---
 
@@ -1985,8 +1841,6 @@ A high-performance observability data pipeline.
 
 **Topics**：agent, cloud-native, data-transformation, datadog, etl, events, forwarder, hacktoberfest, high-performance, logs, metrics, monitoring, observability, pipelines, rust-lang, stream-processing, telemetry, traces
 
-
-
 ---
 
 ### 1772. coze-dev/coze-studio
@@ -2012,8 +1866,6 @@ An AI agent development platform with all-in-one visual tools, simplifying agent
 
 
 **Topics**：agent, agent-platform, ai-plugins, chatbot, chatbot-framework, coze, coze-platform, generative-ai, go, kouzi, low-code-ai, multimodel-ai, no-code, rag, studio, typescript, workflow
-
-
 
 ---
 
@@ -2041,8 +1893,6 @@ An AI agent development platform with all-in-one visual tools, simplifying agent
 
 **Topics**：arknights, computer-vision, maa
 
-
-
 ---
 
 ### 1774. basarat/typescript-book
@@ -2068,8 +1918,6 @@ An AI agent development platform with all-in-one visual tools, simplifying agent
 
 
 **Topics**：free, open-source, typescript, typescript-book, typescript-community
-
-
 
 ---
 
@@ -2097,8 +1945,6 @@ D2 是一种现代图表脚本语言，可将文本转换为图表。
 
 **Topics**：developer-tools, diagramming, diagrams, go, golang, software-architecture, text-to-diagram
 
-
-
 ---
 
 ### 1776. 1Panel-dev/MaxKB
@@ -2124,8 +1970,6 @@ D2 是一种现代图表脚本语言，可将文本转换为图表。
 
 
 **Topics**：agent, agentic-ai, chatbot, deepseek-r1, knowledgebase, langchain, llama3, llm, maxkb, mcp-server, ollama, pgvector, qwen3, rag
-
-
 
 ---
 
@@ -2153,8 +1997,6 @@ The Open Source kanban, built with Meteor. GitHub issues/PRs are only for FLOSS 
 
 **Topics**：docker-image, foss, javascript, kanban, meteor, real-time, sandstorm, snapcraft, wekan
 
-
-
 ---
 
 ### 1778. kenjihiranabe/The-Art-of-Linear-Algebra
@@ -2181,8 +2023,6 @@ Graphic notes on Gilbert Strang's "Linear Algebra for Everyone"
 
 **Topics**：-
 
-
-
 ---
 
 ### 1779. AccumulateMore/CV
@@ -2206,9 +2046,6 @@ Graphic notes on Gilbert Strang's "Linear Algebra for Everyone"
 
 
 **Topics**：agent, agents, book, chinese, computer-vision, cv, deep-learning, jupyter-notebook, llm, llms, machine-learning, natural-language-processing, nlp, notebook, python, rag
-
-**中文Topics**：代理人, 代理人, 书, 中国人, 计算机视觉, cv, 深度学习, jupyter笔记本, llm, 勒姆斯, 机器学习, 自然语言处理, nlp, 笔记本, python, rag
-
 
 ---
 
@@ -2236,8 +2073,6 @@ Python 的可选静态类型
 
 **Topics**：linter, python, typechecker, types, typing
 
-
-
 ---
 
 ### 1781. jquense/yup
@@ -2263,8 +2098,6 @@ Dead simple Object schema validation
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2292,8 +2125,6 @@ A React-based UI toolkit for the web
 
 **Topics**：blueprint, components, design, lerna, octo-correct-managed, react, sass, system, table, toolkit, typescript, ui
 
-
-
 ---
 
 ### 1783. djsime1/awesome-flipperzero
@@ -2319,8 +2150,6 @@ A React-based UI toolkit for the web
 
 
 **Topics**：awesome, awesome-list, flipper-zero, flipperzero
-
-
 
 ---
 
@@ -2348,8 +2177,6 @@ Android 开发的注意事项，作者：Futurice 开发人员
 
 **Topics**：android, android-development, best-practices
 
-
-
 ---
 
 ### 1785. air-verse/air
@@ -2375,8 +2202,6 @@ Android 开发的注意事项，作者：Futurice 开发人员
 
 
 **Topics**：docker, file-watcher, gin, go, live-reload, task-runner, tools, watcher
-
-
 
 ---
 
@@ -2404,8 +2229,6 @@ The premier source of truth powering network automation. Open source under Apach
 
 **Topics**：cabling, dcim, django, infrastructure-management, ipam, netbox, network, network-automation, python, sot, sysadmin
 
-
-
 ---
 
 ### 1787. jina-ai/serve
@@ -2431,8 +2254,6 @@ The premier source of truth powering network automation. Open source under Apach
 
 
 **Topics**：cloud-native, cncf, deep-learning, docker, fastapi, framework, generative-ai, grpc, jaeger, kubernetes, llmops, machine-learning, microservice, mlops, multimodal, neural-search, opentelemetry, orchestration, pipeline, prometheus
-
-
 
 ---
 
@@ -2460,8 +2281,6 @@ Multi-lingual large voice generation model, providing inference, training and de
 
 **Topics**：audio-generation, cantonese, chatbot, chatgpt, chinese, cosyvoice, cross-lingual, english, fine-grained, fine-tuning, gpt-4o, japanese, korean, multi-lingual, natural-language-generation, python, text-to-speech, tts, voice-cloning
 
-
-
 ---
 
 ### 1789. lucide-icons/lucide
@@ -2487,8 +2306,6 @@ Beautiful & consistent icon toolkit made by the community. Open-source project a
 
 
 **Topics**：feather-icons, figma, icons, react, svg, svg-icons, svgs, ui-components, ui-design, vue
-
-
 
 ---
 
@@ -2516,8 +2333,6 @@ Anthropic的教育课程
 
 **Topics**：-
 
-
-
 ---
 
 ### 1791. EnterpriseQualityCoding/FizzBuzzEnterpriseEdition
@@ -2543,8 +2358,6 @@ FizzBu​​zz 企业版是 FizzBu​​zz 的一个严肃的实现，由严肃�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2572,8 +2385,6 @@ Elegant transition library for iOS & tvOS
 
 **Topics**：animation, animations, carthage, custom-transitions, hero, ios, ios-animation, ios-framework, ios-lib, ios-swift, ios-transition, layout, material-design, swift, swiftpm, transition-animation, xcode
 
-
-
 ---
 
 ### 1793. catchorg/Catch2
@@ -2599,8 +2410,6 @@ A modern, C++-native, test framework for unit-tests, TDD and BDD - using C++14, 
 
 
 **Topics**：bdd, cpp, cpp14, framework, no-dependencies, tdd, test-framework, testing
-
-
 
 ---
 
@@ -2628,8 +2437,6 @@ Adds static typing to JavaScript to improve developer productivity and code qual
 
 **Topics**：-
 
-
-
 ---
 
 ### 1795. pubkey/rxdb
@@ -2655,8 +2462,6 @@ A fast, local first, reactive Database for JavaScript Applications https://rxdb.
 
 
 **Topics**：angular, browser-database, couchdb, crdt, database, firebase, graphql, indexeddb, ionic, local-first, localstorage, nodejs, nosql, postgres, pouchdb, react-native, realtime, realtime-database, rxdb, sqlite
-
-
 
 ---
 
@@ -2684,8 +2489,6 @@ A fast, local first, reactive Database for JavaScript Applications https://rxdb.
 
 **Topics**：component, drag-and-drop, drag-drop, dragging, front-end, javascript, vanilla
 
-
-
 ---
 
 ### 1797. google/adk-python
@@ -2711,8 +2514,6 @@ An open-source, code-first Python toolkit for building, evaluating, and deployin
 
 
 **Topics**：agent, agentic, agentic-ai, agents, agents-sdk, ai, ai-agents, aiagentframework, genai, genai-chatbot, llm, llms, multi-agent, multi-agent-systems, multi-agents, multi-agents-collaboration
-
-
 
 ---
 
@@ -2740,8 +2541,6 @@ A cheatsheet of modern C++ language and library features.
 
 **Topics**：cpp, cpp11, cpp14, cpp17, cpp20, cpp23
 
-
-
 ---
 
 ### 1799. NVIDIA/NemoClaw
@@ -2768,8 +2567,6 @@ Run agents like Hermes and OpenClaw more securely inside NVIDIA OpenShell with m
 
 **Topics**：ai-agents, nvidia, openclaw, openshell, sandboxing, typescript
 
-
-
 ---
 
 ### 1800. programthink/books
@@ -2793,8 +2590,6 @@ Run agents like Hermes and OpenClaw more securely inside NVIDIA OpenShell with m
 
 
 **Topics**：-
-
-
 
 ---
 

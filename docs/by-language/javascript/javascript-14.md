@@ -1,7 +1,7 @@
 # 💻 JavaScript 热门项目 - 第 14 页
 
 > 使用 JavaScript 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1823** 个项目
 （第 14/19 页）
@@ -33,8 +33,6 @@ Publication-ready NN-architecture schematics.
 
 **Topics**：d3, deep-learning, diagrams, drawing, machine-learning, neural-network, svg, threejs
 
-
-
 ---
 
 ### 1302. Mailtrain-org/mailtrain
@@ -60,8 +58,6 @@ Self hosted newsletter app
 
 
 **Topics**：email-marketing, mailtrain, marketing-automation
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Self hosted newsletter app
 
 **Topics**：chat, client, desktop, electron, mobx, react, wechat
 
-
-
 ---
 
 ### 1304. davidmerfield/randomColor
@@ -116,8 +110,6 @@ A tiny script for generating attractive colors
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -145,8 +137,6 @@ JavaScript library for reading EXIF image metadata
 
 **Topics**：-
 
-
-
 ---
 
 ### 1306. 2hacc/TVBox
@@ -170,9 +160,6 @@ TVBox 网络接口，更新速度快，接口访问速度快且稳定！
 
 
 **Topics**：tvbox
-
-**中文Topics**：电视盒
-
 
 ---
 
@@ -200,8 +187,6 @@ A JSON-like data structure (a CRDT) that can be modified concurrently by differe
 
 **Topics**：-
 
-
-
 ---
 
 ### 1308. redux-offline/redux-offline
@@ -228,8 +213,6 @@ Build Offline-First Apps for Web and React Native
 
 **Topics**：hacktoberfest, offline-capable, react, react-native, redux
 
-
-
 ---
 
 ### 1309. metowolf/vCards
@@ -253,9 +236,6 @@ Build Offline-First Apps for Web and React Native
 
 
 **Topics**：china, ios, macos, vcards
-
-**中文Topics**：中国, ios, macos, 电子名片
-
 
 ---
 
@@ -283,8 +263,6 @@ Javascript Matrix and Vector library for High Performance WebGL apps
 
 **Topics**：-
 
-
-
 ---
 
 ### 1311. pshenok/server-survival
@@ -310,8 +288,6 @@ Tower defense game that teaches cloud architecture. Build infrastructure, surviv
 
 
 **Topics**：aws, cloud, devops, education, game, javascript, learning, open-source, simulation, threejs, tower-defense
-
-
 
 ---
 
@@ -339,8 +315,6 @@ Lightning fast code searching made easy
 
 **Topics**：hacktoberfest
 
-
-
 ---
 
 ### 1313. ecomfe/fontmin
@@ -367,8 +341,6 @@ Minify font seamlessly
 
 **Topics**：font, fontmin, icon-font, subset
 
-
-
 ---
 
 ### 1314. Postcatlab/postcat
@@ -392,9 +364,6 @@ Postcat 是一个可扩展的 API 工具平台。集合基础的 API 管理和�
 
 
 **Topics**：angular, api, electron, nodejs, typescirpt, vue
-
-**中文Topics**：angular, api, 电子, nodejs, 类型脚本, vue
-
 
 ---
 
@@ -422,8 +391,6 @@ Highly scalable realtime pub/sub and RPC framework
 
 **Topics**：docker, framework, javascript, kubernetes, nodejs, pubsub, realtime, scalable, socketcluster, websocket, websockets
 
-
-
 ---
 
 ### 1316. aterrien/jQuery-Knob
@@ -450,8 +417,6 @@ Nice, downward compatible, touchable, jQuery dial
 
 **Topics**：-
 
-
-
 ---
 
 ### 1317. earthtojake/text-to-cad
@@ -473,12 +438,10 @@ Nice, downward compatible, touchable, jQuery dial
 A collection of agent skills for CAD, robotics and hardware design
 
 **中文简介**：
-CAD、机器人和硬件设计的代理技能集合
+CAD、机器人和硬件设计的agent skill集合
 
 
 **Topics**：3mf, agents, ai-agents, build123d, cad, dxf, glb, mechanical-engineering, opencascade, robotics, sdf, srdf, step, stl, stp, text-to-cad, urdf
-
-
 
 ---
 
@@ -506,8 +469,6 @@ Rad 代码幻灯片<🏄/>
 
 **Topics**：code, deck, keynote, markdown, mdx, mdx-deck, presentation, react, slides, syntax, syntax-highlighting
 
-
-
 ---
 
 ### 1319. igorescobar/jQuery-Mask-Plugin
@@ -533,8 +494,6 @@ A jQuery Plugin to make masks on form fields and HTML elements.
 
 
 **Topics**：html-element, javascript, jquery-mask-plugin, jquery-plugin, mask
-
-
 
 ---
 
@@ -562,8 +521,6 @@ Transforms PDF, Documents and Images into Enriched Structured Data
 
 **Topics**：data, document, extraction, hacktoberfest, images, nlp, ocr, parsr, pdf, python, typescript
 
-
-
 ---
 
 ### 1321. lmenezes/cerebro
@@ -587,8 +544,6 @@ Transforms PDF, Documents and Images into Enriched Structured Data
 
 
 **Topics**：admin, elasticsearch
-
-
 
 ---
 
@@ -616,8 +571,6 @@ Transforms PDF, Documents and Images into Enriched Structured Data
 
 **Topics**：hacktoberfest
 
-
-
 ---
 
 ### 1323. sohzm/cheating-daddy
@@ -643,8 +596,6 @@ a free and opensource app that lets you gain an unfair advantage
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -672,8 +623,6 @@ AWS Lambda Power Tuning 是一款开源工具，可以帮助您可视化和微�
 
 **Topics**：aws, aws-lambda, cloud, cost, lambda, performance, serverless, stepfunctions
 
-
-
 ---
 
 ### 1325. cferdinandi/smooth-scroll
@@ -700,8 +649,6 @@ A lightweight script to animate scrolling to anchor links.
 
 **Topics**：anchor-links, animate-scrolling, javascript, javascript-plugin, no-dependencies, vanilla-js
 
-
-
 ---
 
 ### 1326. itorr/nbnhhsh
@@ -725,9 +672,6 @@ A lightweight script to animate scrolling to anchor links.
 
 
 **Topics**：javascript, userscript
-
-**中文Topics**：javascript, 用户脚本
-
 
 ---
 
@@ -755,8 +699,6 @@ Lazy load your component, image or anything matters the performance.
 
 **Topics**：lazyload, react
 
-
-
 ---
 
 ### 1328. appium/appium-desktop
@@ -782,8 +724,6 @@ Appium Server in Desktop GUIs for Mac, Windows, and Linux
 
 
 **Topics**：appium
-
-
 
 ---
 
@@ -811,8 +751,6 @@ Appium Server in Desktop GUIs for Mac, Windows, and Linux
 
 **Topics**：neumorphic-design, neumorphic-ui, neumorphism, soft-ui
 
-
-
 ---
 
 ### 1330. facebook/metro
@@ -838,8 +776,6 @@ Appium Server in Desktop GUIs for Mac, Windows, and Linux
 
 
 **Topics**：bundler, javascript, react-native
-
-
 
 ---
 
@@ -867,8 +803,6 @@ Hermes Agent 的本机 Web 工作区 — 聊天、终端、内存、技能、检
 
 **Topics**：agent-ui, ai-workspace, hackathon, hermes-agent, nous-research, react, typescript
 
-
-
 ---
 
 ### 1332. koenbok/Framer
@@ -894,8 +828,6 @@ Framer - 设计一切
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -923,9 +855,6 @@ Framer - 设计一切
 
 **Topics**：algorithm, avl-tree, binary-tree, data-structures, deque, dictionary, dijkstra-algorithm, graph, graph-algorithms, javascript-algorithms, linked-list, priority-queue, queue, quicksort, set, sorting-algorithms, stack, tree, typescript, typescript-algorithms
 
-**中文Topics**：算法, avl树, 二叉树, data-structures, 所以, 字典, Dijkstra算法, 图形, 图算法, javascript 算法, 链表, 优先队列, 队列, 快速排序, 放, 排序算法, 堆, 树, typescript, 打字稿算法
-
-
 ---
 
 ### 1334. jplayer/jPlayer
@@ -951,8 +880,6 @@ jPlayer：用于 jQuery 的 HTML5 音频和视频
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -980,8 +907,6 @@ An advanced barcode-scanner written in JavaScript
 
 **Topics**：-
 
-
-
 ---
 
 ### 1336. knownsec/KCon
@@ -1007,8 +932,6 @@ KCon 是由知道创宇团队提供支持的著名黑客大会。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1036,8 +959,6 @@ A fast, highly extensible, and event driven SMTP server
 
 **Topics**：dkim, haraka, javascript, mta, nodejs, smtp, spf
 
-
-
 ---
 
 ### 1338. expressjs/body-parser
@@ -1063,8 +984,6 @@ Node.js 主体解析中间件
 
 
 **Topics**：body, expressjs, javascript, json, middleware, nodejs, parser, urlencoded
-
-
 
 ---
 
@@ -1092,8 +1011,6 @@ Node.js 主体解析中间件
 
 **Topics**：jest, labs, mercury, mercury-parser, node, parser, parser-library, rollup
 
-
-
 ---
 
 ### 1340. angus-c/just
@@ -1119,8 +1036,6 @@ A library of dependency-free JavaScript utilities that do just one thing.
 
 
 **Topics**：dependency-free, javascript, library, pwa, tiny, typescript, utilities, utils
-
-
 
 ---
 
@@ -1148,8 +1063,6 @@ Make your site’s pages instant in 1 minute and improve your conversion rate by
 
 **Topics**：instant, performance
 
-
-
 ---
 
 ### 1342. slap-editor/slap
@@ -1176,8 +1089,6 @@ Sublime-like terminal-based text editor
 
 **Topics**：-
 
-
-
 ---
 
 ### 1343. o2oa/o2oa
@@ -1202,8 +1113,6 @@ Sublime-like terminal-based text editor
 
 **Topics**：-
 
-
-
 ---
 
 ### 1344. a597873885/webfunny_monitor
@@ -1227,9 +1136,6 @@ Sublime-like terminal-based text editor
 
 
 **Topics**：apm, burying-point, free, free-monitor, front-end-monitor, frontend-monitoring, js-monitor, monitoring, monitoring-tool, qian-duan, topology, track, web-monitor
-
-**中文Topics**：apm, burying-point, 自由的, 自由监控, 前端监视器, 前端监控, js监视器, 监控, 监控工具, qian-duan, 拓扑结构, 追踪, 网络监控
-
 
 ---
 
@@ -1257,8 +1163,6 @@ Waterfox 💧 官方源代码存储库
 
 **Topics**：browser, gecko, waterfox, web, web-browser
 
-
-
 ---
 
 ### 1346. fullstorydev/grpcui
@@ -1284,8 +1188,6 @@ An interactive web UI for gRPC, along the lines of postman
 
 
 **Topics**：golang, grpc, postman
-
-
 
 ---
 
@@ -1313,8 +1215,6 @@ As of March 2019, this repository is read-only as Salesforce has archived the Fu
 
 **Topics**：-
 
-
-
 ---
 
 ### 1348. sagalbot/vue-select
@@ -1340,8 +1240,6 @@ Everything you wish the HTML <select> element could do, wrapped up into a lightw
 
 
 **Topics**：combobox, listbox, select, selecting, selector, vue, vue-component, vue-select, vue2, vue3
-
-
 
 ---
 
@@ -1369,8 +1267,6 @@ Javascript 中 TLS 的本机实现以及用于编写基于加密和网络密集�
 
 **Topics**：aes, asn1, certificate, cipher, crypto, cryptography, csr, hmac, javascript, md5, message-digest, pbkdf2, pkcs, pkcs1, pkcs12, pkcs7, sha1, sha256, tls, x509
 
-
-
 ---
 
 ### 1350. arachnys/cabot
@@ -1396,8 +1292,6 @@ Self-hosted, easily-deployable monitoring and alerts service - like a lightweigh
 
 
 **Topics**：alerting, devops, django, graphite, monitoring, python
-
-
 
 ---
 
@@ -1425,8 +1319,6 @@ Self-hosted, easily-deployable monitoring and alerts service - like a lightweigh
 
 **Topics**：babel, documentation, documentation-tool, javascript, jsdoc
 
-
-
 ---
 
 ### 1352. ractivejs/ractive
@@ -1453,8 +1345,6 @@ Next-generation DOM manipulation
 
 **Topics**：-
 
-
-
 ---
 
 ### 1353. OBKoro1/koro1FileHeader
@@ -1478,9 +1368,6 @@ VSCode插件：自动生成，自动更新VSCode文件头部注释, 自动生成
 
 
 **Topics**：annotations, fileheader, functionn-annotation, header-annotation, vscode, vscode-plugin
-
-**中文Topics**：注释, 文件头, 函数注释, 标题注释, vscode, vscode 插件
-
 
 ---
 
@@ -1508,8 +1395,6 @@ A proven SVG-based JavaScript diagramming library powering exceptional UIs
 
 **Topics**：charts, diagramming, html5, interactive-diagrams, javascript, javascript-library, low-code, no-code, svg, typescript, typescript-library, visual-applications, visualization
 
-
-
 ---
 
 ### 1355. TheRealJoelmatic/RemoveAdblockThing
@@ -1535,8 +1420,6 @@ A proven SVG-based JavaScript diagramming library powering exceptional UIs
 
 
 **Topics**：adblock, remove-not-allowed, tampermonkey, tampermonkey-userscript, undetected, youtube, youtube-adblocker
-
-
 
 ---
 
@@ -1564,8 +1447,6 @@ A proven SVG-based JavaScript diagramming library powering exceptional UIs
 
 **Topics**：hooks, javascript, react, reimplementation, web-desktop, windows-xp
 
-
-
 ---
 
 ### 1357. 501351981/vue-office
@@ -1591,8 +1472,6 @@ A proven SVG-based JavaScript diagramming library powering exceptional UIs
 
 
 **Topics**：docx, docx-preview, excel, pdf, pdf-preview, pdf-viewer, vue, xlsx, xlsx-preview
-
-
 
 ---
 
@@ -1620,9 +1499,6 @@ A project page template for academic papers. Demo at https://eliahuhorwitz.githu
 
 **Topics**：academic-paper, academic-project, academic-website, paper, phd-project, project-page
 
-**中文Topics**：学术论文, 学术项目, 学术网站, 纸, 博士项目, 项目页面
-
-
 ---
 
 ### 1359. dunwu/nginx-tutorial
@@ -1646,9 +1522,6 @@ A project page template for academic papers. Demo at https://eliahuhorwitz.githu
 
 
 **Topics**：load-balancer, nginx, proxy, tutorial
-
-**中文Topics**：负载均衡器, nginx, 代理人, 教程
-
 
 ---
 
@@ -1676,8 +1549,6 @@ Open-source scientific and technical publishing system built on Pandoc.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1361. jhuckaby/Cronicle
@@ -1703,8 +1574,6 @@ A simple, distributed task scheduler and runner with a web based UI.
 
 
 **Topics**：cron, crontab, multiserver, scheduler
-
-
 
 ---
 
@@ -1732,8 +1601,6 @@ Direct File
 
 **Topics**：-
 
-
-
 ---
 
 ### 1363. jschr/bootstrap-modal
@@ -1759,8 +1626,6 @@ Extends the default Bootstrap Modal class. Responsive, stackable, ajax and more.
 
 
 **Topics**：bootstrap, bootstrap-modal, modal, modalmanager
-
-
 
 ---
 
@@ -1788,8 +1653,6 @@ a browser detector
 
 **Topics**：browser, browser-detection, browser-detector, detect-browsers, device-detection, javascript, os-detection, user-agent-parser, useragent, useragentparser
 
-
-
 ---
 
 ### 1365. olado/doT
@@ -1816,8 +1679,6 @@ The fastest + concise javascript template engine for nodejs and browsers. Partia
 
 **Topics**：-
 
-
-
 ---
 
 ### 1366. KieSun/all-of-frontend
@@ -1841,9 +1702,6 @@ The fastest + concise javascript template engine for nodejs and browsers. Partia
 
 
 **Topics**：css, front-end, javascript, js, react
-
-**中文Topics**：css, 前端, javascript, js, react
-
 
 ---
 
@@ -1871,8 +1729,6 @@ Wrappers for JavaScript alert(), confirm() and other flexible dialogs using Twit
 
 **Topics**：-
 
-
-
 ---
 
 ### 1368. mindcraft-bots/mindcraft
@@ -1898,8 +1754,6 @@ Minecraft AI LLM+Mineflayer
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1927,8 +1781,6 @@ Textures.js 是一个用于创建 SVG 图案的 JavaScript 库
 
 **Topics**：d3, patterns, svg, textures
 
-
-
 ---
 
 ### 1370. langren1353/GM_script
@@ -1952,9 +1804,6 @@ Textures.js 是一个用于创建 SVG 图案的 JavaScript 库
 
 
 **Topics**：gm-scripts, greasemonkey, tampermonkey
-
-**中文Topics**：gm脚本, 油猴, 篡改猴
-
 
 ---
 
@@ -1982,8 +1831,6 @@ A fast cache that automatically deletes the least recently used items
 
 **Topics**：cache, caching, lru, lru-cache, lrucache
 
-
-
 ---
 
 ### 1372. mimecorg/vuido
@@ -2009,8 +1856,6 @@ Native desktop applications using Vue.js.
 
 
 **Topics**：desktop, libui, vue, vuido
-
-
 
 ---
 
@@ -2038,8 +1883,6 @@ The next web scraper. See through the <html> noise.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1374. ipython-contrib/jupyter_contrib_nbextensions
@@ -2065,8 +1908,6 @@ Jupyter 的各种笔记本扩展的集合
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2094,8 +1935,6 @@ Pixel art animation and drawing web app powered by React
 
 **Topics**：animation, css, draw, javascript, pixel-art, react, redux
 
-
-
 ---
 
 ### 1376. benoitvallon/react-native-nw-react-calculator
@@ -2121,8 +1960,6 @@ Mobile, desktop and website Apps with the same code
 
 
 **Topics**：android-app, architecture, desktop, electron, flux, ios-app, react, react-native, universal-app
-
-
 
 ---
 
@@ -2150,8 +1987,6 @@ Deprecated, please use the TypeScript-Website repo instead
 
 **Topics**：documentation, learn, typescript, typescript-handbook
 
-
-
 ---
 
 ### 1378. fengyuanchen/compressorjs
@@ -2177,8 +2012,6 @@ JavaScript 图像压缩器。
 
 
 **Topics**：file-upload, image-compression, image-compressor, javascript
-
-
 
 ---
 
@@ -2206,8 +2039,6 @@ Emulate AWS λ and API Gateway locally when developing your Serverless project
 
 **Topics**：aws-apigateway, aws-lambda, serverless
 
-
-
 ---
 
 ### 1380. rlidwka/sinopia
@@ -2233,8 +2064,6 @@ Private npm repository server
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2262,8 +2091,6 @@ Markdown 解析器，做得对。 Commonmark 支持、扩展、语法插件、�
 
 **Topics**：commonmark, compile, docusaurus, gfm, javascript, jonschlinkert, markdown, markdown-it, markdown-parser, md, node, nodejs, parse, parser, syntax-highlighting
 
-
-
 ---
 
 ### 1382. Louiszhai/tool
@@ -2287,9 +2114,6 @@ Markdown 解析器，做得对。 Commonmark 支持、扩展、语法插件、�
 
 
 **Topics**：mac, tool
-
-**中文Topics**：苹果, 工具
-
 
 ---
 
@@ -2317,8 +2141,6 @@ Calibre-Web 但自动化且具有大量新功能！完全自动化并简化您�
 
 **Topics**：automation, calibre, calibre-web, conversion, docker, ebook, ebooks, epub, import, kepub, kindle, kobo, self-hosted
 
-
-
 ---
 
 ### 1384. dtao/lazy.js
@@ -2345,8 +2167,6 @@ Like Underscore, but lazier
 
 **Topics**：-
 
-
-
 ---
 
 ### 1385. toolgood/ToolGood.Words
@@ -2370,9 +2190,6 @@ Like Underscore, but lazier
 
 
 **Topics**：aho-corasick, dotnet, filter, golang, java, javascript, pinyin, python, sensitive-word-filter, string-matching, stringsearch, text-filter, text-matching, text-search, textfilter, textsearch, trietree, word-filter, wordfilter, wordssearch
-
-**中文Topics**：阿霍科拉西克, 点网, 筛选, 戈兰, java, javascript, 拼音, python, 敏感词过滤器, 字符串匹配, 字符串搜索, 文本过滤器, 文本匹配, 文本搜索, 文本过滤器, 文本搜索, 特里树, 词过滤器, 词过滤器, 词搜索
-
 
 ---
 
@@ -2400,8 +2217,6 @@ A lightweight, easy to use Javascript <span> injector for radical Web Typography
 
 **Topics**：-
 
-
-
 ---
 
 ### 1387. laravel-mix/laravel-mix
@@ -2427,8 +2242,6 @@ webpack 的力量，为我们其他人提炼出来。
 
 
 **Topics**：laravel, webpack
-
-
 
 ---
 
@@ -2456,8 +2269,6 @@ Insanely fast, full-stack, headless browser testing using node.js
 
 **Topics**：-
 
-
-
 ---
 
 ### 1389. markdalgleish/stellar.js
@@ -2483,8 +2294,6 @@ Stellar.js - 视差滚动变得简单
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2512,8 +2321,6 @@ A+ animation module for the modern web
 
 **Topics**：animation, css, design, javascript, motion, svg
 
-
-
 ---
 
 ### 1391. pmndrs/gltfjsx
@@ -2539,8 +2346,6 @@ A+ animation module for the modern web
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2568,8 +2373,6 @@ The simple, fast, and scalable code generator that lives in your project.
 
 **Topics**：cli, generator, nodejs, tools
 
-
-
 ---
 
 ### 1393. notwaldorf/tiny-care-terminal
@@ -2596,8 +2399,6 @@ The simple, fast, and scalable code generator that lives in your project.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1394. guanpengchn/awesome-books
@@ -2621,9 +2422,6 @@ The simple, fast, and scalable code generator that lives in your project.
 
 
 **Topics**：books, chinese, pdf
-
-**中文Topics**：图书, 中国人, pdf
-
 
 ---
 
@@ -2651,8 +2449,6 @@ Google 的通用 JavaScript 库
 
 **Topics**：closure, closure-library, goog, google, javascript
 
-
-
 ---
 
 ### 1396. css-doodle/css-doodle
@@ -2679,8 +2475,6 @@ A web component for visual art and creative coding
 
 **Topics**：creative-coding, css, css-doodle, generative, generative-art, patterns, visual-art, web-component
 
-
-
 ---
 
 ### 1397. itheima1/BlockChain
@@ -2705,9 +2499,6 @@ A web component for visual art and creative coding
 
 **Topics**：bitcion, blockchain, cryptocurrency, hyperledger, itheima
 
-**中文Topics**：比特西翁, blockchain, 加密货币, 超级账本, 伊泰马
-
-
 ---
 
 ### 1398. talebook/talebook
@@ -2731,8 +2522,6 @@ A web component for visual art and creative coding
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2760,8 +2549,6 @@ Automatically sync your leetcode solutions to your github account - top 5 trendi
 
 **Topics**：chrome, chrome-extension, coding-interviews, github, github-api, javascript, leetcode, leethub, portfolio
 
-
-
 ---
 
 ### 1400. mikaelbr/node-notifier
@@ -2787,8 +2574,6 @@ A Node.js module for sending notifications on native Mac, Windows and Linux (or 
 
 
 **Topics**：growl, hacktoberfest, javascript, node-notifier, nodejs, notification, notification-center, toasters
-
-
 
 ---
 

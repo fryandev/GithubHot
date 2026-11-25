@@ -97,9 +97,6 @@ CATEGORY_TEMPLATE = """# {{ title }}
 
 **Topics**：{% if p.topics and p.topics|length > 0 %}{{ p.topics | join(', ') }}{% else %}-{% endif %}
 
-{% if p.topics_zh and p.topics_zh != p.topics %}**中文Topics**：{{ p.topics_zh }}
-{% endif %}
-
 ---
 {% endfor %}
 

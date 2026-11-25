@@ -1,7 +1,7 @@
 # 💻 Mustache 热门项目
 
 > 使用 Mustache 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2** 个项目
 
@@ -33,8 +33,6 @@ swagger-codegen 包含一个模板驱动引擎，通过解析 OpenAPI / Swagger 
 
 **Topics**：open-source, openapi-specification, openapi3, rest, rest-api, swagger, swagger-codegen, swagger-oss
 
-
-
 ---
 
 ### 2. prometheus-community/helm-charts
@@ -60,8 +58,6 @@ Prometheus 社区 Helm 图表
 
 
 **Topics**：charts, helm, helm-charts, kubernetes, prometheus
-
-
 
 ---
 

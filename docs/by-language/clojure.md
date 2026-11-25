@@ -1,7 +1,7 @@
 # 💻 Clojure 热门项目
 
 > 使用 Clojure 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **16** 个项目
 
@@ -33,9 +33,6 @@ Free monospaced font with programming ligatures
 
 **Topics**：font, ligatures, programming-ligatures
 
-**中文Topics**：字体, ligatures, programming-ligatures
-
-
 ---
 
 ### 2. metabase/metabase
@@ -61,9 +58,6 @@ The easy-to-use open source Business Intelligence and Embedded Analytics tool th
 
 
 **Topics**：analytics, bi, business-intelligence, businessintelligence, clojure, dashboard, data, data-analysis, data-visualization, database, metabase, mysql, postgres, postgresql, reporting, slack, sql-editor, visualization
-
-**中文Topics**：分析, bi, 商业智能, businessintelligence, clojure, 仪表板, 数据, 数据分析, 数据可视化, 数据库, metabase, mysql, postgres, postgresql, 报表, slack, sql编辑器, 可视化
-
 
 ---
 
@@ -91,9 +85,6 @@ Penpot：用于设计与代码协作的开源设计工具。
 
 **Topics**：clojure, clojurescript, design, prototyping, ui, ux-design, ux-experience
 
-**中文Topics**：clojure, clojurescript, 设计, 原型设计, ui, 用户体验设计, 用户体验
-
-
 ---
 
 ### 4. logseq/logseq
@@ -119,9 +110,6 @@ A privacy-first, open-source platform for knowledge management and collaboration
 
 
 **Topics**：clojure, clojurescript, git, graph, knowledge-base, knowledge-graph, local-first, markdown, note-taking, org-mode, pkm
-
-**中文Topics**：clojure, clojurescript, git, 图, 知识库, 知识图谱, 本地优先, markdown, 笔记, org-mode, pkm
-
 
 ---
 
@@ -149,8 +137,6 @@ The Light Table IDE ⛺
 
 **Topics**：clojure, clojure-development, clojurescript, editor, ide, lighttable
 
-
-
 ---
 
 ### 6. clojure/clojurescript
@@ -176,8 +162,6 @@ Clojure 到 JS 编译器
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -205,8 +189,6 @@ Moved to Codeberg; this is a temporary convenience mirror
 
 **Topics**：-
 
-
-
 ---
 
 ### 8. jepsen-io/jepsen
@@ -232,8 +214,6 @@ A framework for distributed systems verification, with fault injection
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -261,8 +241,6 @@ Facebook 的 React 的 ClojureScript 接口
 
 **Topics**：-
 
-
-
 ---
 
 ### 10. athensresearch/athens
@@ -288,8 +266,6 @@ Athens is no longer maintainted. Athens was an open-source, collaborative knowle
 
 
 **Topics**：hacktoberfest, knowledge-base, knowledge-graph, knowledge-management, memex, notetaking, tools-for-thought
-
-
 
 ---
 
@@ -317,8 +293,6 @@ Collaborative Programmable Music
 
 **Topics**：-
 
-
-
 ---
 
 ### 12. day8/re-frame
@@ -344,8 +318,6 @@ A ClojureScript framework for building user interfaces, leveraging React
 
 
 **Topics**：clojurescript, re-frame, react, reagent, spa
-
-
 
 ---
 
@@ -373,8 +345,6 @@ Immutable database and Datalog query engine for Clojure, ClojureScript and JS
 
 **Topics**：clojure, clojurescript, database, datascript, memory-database
 
-
-
 ---
 
 ### 14. reagent-project/reagent
@@ -400,8 +370,6 @@ React.js 的简约 ClojureScript 接口
 
 
 **Topics**：clojure, clojurescript, frontend, hiccup, react, reagent
-
-
 
 ---
 
@@ -429,8 +397,6 @@ Clojure 中的网络事件流处理系统。
 
 **Topics**：clojure, events, logging, metrics, monitoring, monitoring-tool, riemann
 
-
-
 ---
 
 ### 16. babashka/babashka
@@ -456,8 +422,6 @@ Native, fast starting Clojure interpreter for scripting
 
 
 **Topics**：babashka, bash, clojure, graalvm, scripting, shell-scripting
-
-
 
 ---
 

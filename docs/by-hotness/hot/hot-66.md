@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 66 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 66/123 页）
@@ -33,8 +33,6 @@ Show Me the Code Python version.
 
 **Topics**：-
 
-
-
 ---
 
 ### 6502. galaxy-s10/billd-desk
@@ -58,9 +56,6 @@ Show Me the Code Python version.
 
 
 **Topics**：coturn, electron, flutter, nodejs, parsec, remote-desktop, rustdesk, socket-io, todesk, typescript, vue3, webrtc
-
-**中文Topics**：科图恩, 电子, 扑, nodejs, parsec, remote-desktop, rustdesk, 套接字io, 桌面, typescript, 视图3, 网络RTC
-
 
 ---
 
@@ -88,8 +83,6 @@ Java 虚拟机的运行时代码生成。
 
 **Topics**：byte-code, dynamic-proxy, instrumentation, java, java-agent, java-library, java-virtual-machine
 
-
-
 ---
 
 ### 6504. ScottPlot/ScottPlot
@@ -115,8 +108,6 @@ Interactive plotting library for .NET
 
 
 **Topics**：chart, charting, charts, csharp, data-visualization, dotnet, graphics, plot, plotting, visualization
-
-
 
 ---
 
@@ -144,8 +135,6 @@ TypeScript 的 1:1 验证器，从编辑器到运行时都进行了优化
 
 **Topics**：javascript, parsing, runtime-typechecking, static-typing, typescript
 
-
-
 ---
 
 ### 6506. hotwired/turbo
@@ -171,8 +160,6 @@ The speed of a single-page web application without having to write any JavaScrip
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -200,8 +187,6 @@ TensorFlow 基础教程实验室
 
 **Topics**：keras, lab, mxnet, python, pytorch, tensorflow, tutorial
 
-
-
 ---
 
 ### 6508. hedgedoc/hedgedoc
@@ -227,8 +212,6 @@ HedgeDoc - 想法一起成长得更好
 
 
 **Topics**：codimd, collaboration, diagrams, editor, hackmd, hacktoberfest, hedgedoc, markdown, notes, real-time
-
-
 
 ---
 
@@ -256,8 +239,6 @@ SwiftUI Mastodon 客户端
 
 **Topics**：ios, mastodon, swift, swiftui
 
-
-
 ---
 
 ### 6510. kennethreitz/records
@@ -283,8 +264,6 @@ SQL 人类™
 
 
 **Topics**：forhumans, kennethreitz, orm, postgres, python, schemas, sql, sqlalchemy
-
-
 
 ---
 
@@ -312,8 +291,6 @@ Methods to allow using HTML code with CoreText
 
 **Topics**：-
 
-
-
 ---
 
 ### 6512. hrvach/deskhop
@@ -339,8 +316,6 @@ Fast Desktop Switching Device
 
 
 **Topics**：arm, c, desktop, diy, embedded, hid, keyboard, kvm, mouse, pi, pico, raspberry, raspberry-pi, rp2040, switch, usb
-
-
 
 ---
 
@@ -368,8 +343,6 @@ ViewAnimator 只需一行即可让您的 UI 变得栩栩如生
 
 **Topics**：animations, ios, swift, ui, uicollectionview, uikit, uistackview, uitableview, uiview
 
-
-
 ---
 
 ### 6514. gzc426/Java-Interview
@@ -393,8 +366,6 @@ Java 面试必会 直通BAT
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -422,8 +393,6 @@ Automated JSON API documentation for API's built with Spring
 
 **Topics**：java, oai, openapi, spring, spring-boot, spring-data-rest, springfox, swagger
 
-
-
 ---
 
 ### 6516. DEAP/deap
@@ -449,8 +418,6 @@ Python 中的分布式进化算法
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -478,8 +445,6 @@ MVP Android 示例
 
 **Topics**：-
 
-
-
 ---
 
 ### 6518. tokio-rs/tracing
@@ -505,8 +470,6 @@ Rust 的应用程序级别跟踪。
 
 
 **Topics**：diagnostics, logging, logging-and-metrics, logging-facade, logging-library, rust, rust-lang, tracing
-
-
 
 ---
 
@@ -534,8 +497,6 @@ Top 100 Hacking & Security E-Books (Free Download)
 
 **Topics**：books, ebooks, hacking, hacking-security-ebooks, kali-linux, penetration-testing, security
 
-
-
 ---
 
 ### 6520. containers/bubblewrap
@@ -561,8 +522,6 @@ Flatpak 和类似项目使用的低级非特权沙盒工具
 
 
 **Topics**：linux-containers, user-namespaces
-
-
 
 ---
 
@@ -590,8 +549,6 @@ A user-friendly plug-in that makes it easy to generate stable diffusion images i
 
 **Topics**：ai, ai-art, art, automatic1111, comfy, comfyui, comfyui-manager, photoshop, plugin, stable-diffusion
 
-
-
 ---
 
 ### 6522. needim/noty
@@ -617,8 +574,6 @@ A user-friendly plug-in that makes it easy to generate stable diffusion images i
 
 
 **Topics**：archived, depracated, javascript, library, notifications, obsolete, push
-
-
 
 ---
 
@@ -646,8 +601,6 @@ A user-friendly plug-in that makes it easy to generate stable diffusion images i
 
 **Topics**：android, android-application, architecture, best-practices, clean-architecture, gradle, jetpack, kotlin, kotlin-coroutines, mvvm
 
-
-
 ---
 
 ### 6524. Gurupreet/ComposeCookBook
@@ -673,8 +626,6 @@ A Collection on all Jetpack compose UI elements, Layouts, Widgets and Demo scree
 
 
 **Topics**：android, android-ui, compose, declarative-ui, jetpack, jetpack-compose, jetpackcompose, kotlin, kotlin-android
-
-
 
 ---
 
@@ -702,8 +653,6 @@ Production-grade Turborepo template for Next.js apps.
 
 **Topics**：betterstack, boilerplate, clerk, dark-mode, feature-flags, neon, nextjs, posthog, prisma, react, sentry, seo, stripe, tailwindcss, typescript
 
-
-
 ---
 
 ### 6526. spantaleev/matrix-docker-ansible-deploy
@@ -729,8 +678,6 @@ Production-grade Turborepo template for Next.js apps.
 
 
 **Topics**：ansible-playbook, ansible-role, automation, docker, jitsi, matrix-org, matrix-server, self-hosting
-
-
 
 ---
 
@@ -758,8 +705,6 @@ The Official USB Rubber Ducky Payload Repository
 
 **Topics**：badusb, ducky-payloads, duckyscript, hacking-tools, hak5, hak5-rubber-ducky, hid, hotplug, keystroke-injection, payloads, pentesting, security-tools, usb-rubber-ducky, usbrubberducky
 
-
-
 ---
 
 ### 6528. langchain-ai/opengpts
@@ -783,8 +728,6 @@ The Official USB Rubber Ducky Payload Repository
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -812,8 +755,6 @@ Android 的响应式编程
 
 **Topics**：agera, android, reactive
 
-
-
 ---
 
 ### 6530. wasabeef/richeditor-android
@@ -839,8 +780,6 @@ RichEditor for Android 是一款漂亮的 Android 富文本所见即所得编辑
 
 
 **Topics**：android, android-library, wysiwyg-editor
-
-
 
 ---
 
@@ -868,8 +807,6 @@ jQuery 表单插件
 
 **Topics**：ajax, ajax-form, form, form-serialization, html-form, javascript, jquery, jquery-form, jquery-plugin, json, json-form
 
-
-
 ---
 
 ### 6532. docker-archive-public/docker.dockercraft
@@ -895,8 +832,6 @@ Docker + 我的世界 = Dockercraft
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -924,8 +859,6 @@ Futuristic Sci-Fi UI Web Framework.
 
 **Topics**：arwes, cyberprep, framework, gui, react, retrowave, sci-fi, science-fiction, scifi, solarpunk, synthwave, ui
 
-
-
 ---
 
 ### 6534. NVIDIA/OpenShell
@@ -951,8 +884,6 @@ OpenShell 是自主 AI 代理的安全、私有运行时。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -980,8 +911,6 @@ A CLI tool to convert your codebase into a single LLM prompt with source tree, p
 
 **Topics**：ai, chatgpt, claude, cli, command-line, command-line-tool, gpt, llm, prompt, prompt-engineering, prompt-generator, prompt-toolkit, rust
 
-
-
 ---
 
 ### 6536. peng-zhihui/PocketLCD
@@ -1005,8 +934,6 @@ A CLI tool to convert your codebase into a single LLM prompt with source tree, p
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1034,8 +961,6 @@ A fast compressor/decompressor
 
 **Topics**：-
 
-
-
 ---
 
 ### 6538. tvytlx/ai-agent-deep-dive
@@ -1059,8 +984,6 @@ AI Agent 源码深度研究报告
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1088,8 +1011,6 @@ A feed-forward 3D foundation model for reconstructing scenes from streaming data
 
 **Topics**：-
 
-
-
 ---
 
 ### 6540. peazip/PeaZip
@@ -1115,8 +1036,6 @@ Free Zip / Unzip software and Rar file extractor. Cross-platform file and archiv
 
 
 **Topics**：archiver, brotli, compression, encryption, extractor, paq, peazip, rar, zip, zstandard
-
-
 
 ---
 
@@ -1144,8 +1063,6 @@ Example Firefox add-ons created using the WebExtensions API
 
 **Topics**：browser, mdn, webextensions, webextensions-apis
 
-
-
 ---
 
 ### 6542. openai/point-e
@@ -1171,8 +1088,6 @@ Point cloud diffusion for 3D model synthesis
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1200,8 +1115,6 @@ ZeroClipboard 库提供了一种使用不可见的 Adob​​e Flash 影片和 J
 
 **Topics**：adobe-flash, adobe-flex, apache-flex, clipboard, dom, flash, frontend, javascript, web, zeroclipboard
 
-
-
 ---
 
 ### 6544. ikew0ng/SwipeBackLayout
@@ -1227,8 +1140,6 @@ An Android library that help you to build app with swipe back gesture.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1256,8 +1167,6 @@ An Android library that help you to build app with swipe back gesture.
 
 **Topics**：ant-design, design-tool, editor, h5, mobile-page-maker, page-builder, page-editor, page-generator, page-maker, strapi, vue, vuejs, vuejs2, web-design, web-design-framework, webflow
 
-
-
 ---
 
 ### 6546. Stengo/DeskPad
@@ -1283,8 +1192,6 @@ A virtual monitor for screen sharing
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1312,8 +1219,6 @@ An extremely fast CSS parser, transformer, bundler, and minifier written in Rust
 
 **Topics**：build-tool, compiler, css, minifier, parser, rust
 
-
-
 ---
 
 ### 6548. tensortrade-org/tensortrade
@@ -1339,8 +1244,6 @@ An open source reinforcement learning framework for training, evaluating, and de
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1368,8 +1271,6 @@ SD Maid 2/SE是Android最彻底的清理工具。
 
 **Topics**：android, cleaner, cleaner-app, filemanager, sdmaid, system-cleaner
 
-
-
 ---
 
 ### 6550. jstedfast/MailKit
@@ -1396,8 +1297,6 @@ A cross-platform .NET library for IMAP, POP3, and SMTP.
 
 **Topics**：c-sharp, dkim, email, imap, imap-client, mime, mime-parser, pgp, pop3, pop3-client, smime, smtp, smtp-client
 
-
-
 ---
 
 ### 6551. eze-is/web-access
@@ -1421,8 +1320,6 @@ A cross-platform .NET library for IMAP, POP3, and SMTP.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1450,8 +1347,6 @@ Next generation web scanner
 
 **Topics**：application-security, appsec, hacking, hacking-tools, kali-linux, network-security, owasp, penetration-test, penetration-testing, penetration-testing-tools, pentest, pentesting, pentesting-tools, recon, ruby, scanner, security, security-tools, web, web-hacking
 
-
-
 ---
 
 ### 6553. daimajia/NumberProgressBar
@@ -1477,8 +1372,6 @@ A beautiful, slim Android ProgressBar.
 
 
 **Topics**：android, numberprogressbar, prgressbar
-
-
 
 ---
 
@@ -1506,8 +1399,6 @@ GO Simple Tunnel - 用 golang 编写的简单隧道
 
 **Topics**：dns, dtls, golang, grpc, http, http2, http3, https, icmp-tunnel, kcp, quic, reverse-proxy, shadowsocks, socks4a, socks5, ssh, tun2socks, tunnel, tuntap, websocket
 
-
-
 ---
 
 ### 6555. styled-components/polished
@@ -1533,8 +1424,6 @@ A lightweight toolset for writing styles in JavaScript ✨
 
 
 **Topics**：css-in-js, inline-styles, styled-components, styling
-
-
 
 ---
 
@@ -1562,8 +1451,6 @@ Backend master class: build a simple bank service in Go
 
 **Topics**：backend, docker, gin, go, golang, grpc, grpc-go, http-server, kubernetes
 
-
-
 ---
 
 ### 6557. PleasePrompto/notebooklm-skill
@@ -1589,8 +1476,6 @@ Use this skill to enable Claude Code to communicate directly with your Google No
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1618,8 +1503,6 @@ Use this skill to enable Claude Code to communicate directly with your Google No
 
 **Topics**：deployment, multi-object-tracking, pytorch, real-time
 
-
-
 ---
 
 ### 6559. wassupjay/n8n-free-templates
@@ -1645,8 +1528,6 @@ Use this skill to enable Claude Code to communicate directly with your Google No
 
 
 **Topics**：automation, automation-templates, integration, n8n, n8n-autom, n8n-template, no-code-ai, no-code-automation
-
-
 
 ---
 
@@ -1674,8 +1555,6 @@ This repository contains the solutions and explanations to the algorithm problem
 
 **Topics**：algorithms, cpp, leetcode
 
-
-
 ---
 
 ### 6561. bda-research/node-crawler
@@ -1701,8 +1580,6 @@ Web Crawler/Spider for NodeJS + server-side jQuery ;-)
 
 
 **Topics**：cheerio, crawler, extract-data, javascript, jquery, nodejs, spider
-
-
 
 ---
 
@@ -1730,8 +1607,6 @@ A simple RPC framework with protobuf service definitions
 
 **Topics**：go, protobuf, rpc, twirp
 
-
-
 ---
 
 ### 6563. 1jehuang/jcode
@@ -1753,12 +1628,10 @@ A simple RPC framework with protobuf service definitions
 Coding Agent Harness
 
 **中文简介**：
-编码剂线束
+coding agent harness
 
 
 **Topics**：ai, claude, cli, coding-agent, llm, mcp, openai, rust, terminal, tui
-
-
 
 ---
 
@@ -1786,8 +1659,6 @@ A fast usermode x86 and x86-64 emulator for Arm64 Linux
 
 **Topics**：arm64, cpp, emulation, emulator, linux, x86, x86-64
 
-
-
 ---
 
 ### 6565. QuivrHQ/MegaParse
@@ -1813,8 +1684,6 @@ File Parser optimised for LLM Ingestion with no loss 🧠 Parse PDFs, Docx, PPTx
 
 
 **Topics**：docx, llm, parser, pdf, powerpoint
-
-
 
 ---
 
@@ -1842,8 +1711,6 @@ Automate running Lighthouse for every commit, viewing the changes, and preventin
 
 **Topics**：lighthouse, webperf
 
-
-
 ---
 
 ### 6567. realm/jazzy
@@ -1869,8 +1736,6 @@ Swift 和 Objective-C 的深情文档
 
 
 **Topics**：ruby, sourcekit, sourcekitten, swift, xcode
-
-
 
 ---
 
@@ -1898,8 +1763,6 @@ This is a SMS And Call Bomber For Linux And Termux
 
 **Topics**：and-bombing, android, bomb, bomber, bombing, call-bomb, linux, python, python3, sms, sms-bomb, sms-bomber, smsbomb, spam, spamming, termux
 
-
-
 ---
 
 ### 6569. mlpack/mlpack
@@ -1925,8 +1788,6 @@ mlpack：一个快速、仅包含头文件的 C++ 机器学习库
 
 
 **Topics**：c-plus-plus, deep-learning, hacktoberfest, machine-learning, machine-learning-library, nearest-neighbor-search, regression, scientific-computing
-
-
 
 ---
 
@@ -1954,8 +1815,6 @@ Monitor browser logs directly from Cursor and other MCP compatible IDEs.
 
 **Topics**：ai, anthropic, cursor, mcp, mcp-server
 
-
-
 ---
 
 ### 6571. librespot-org/librespot
@@ -1982,8 +1841,6 @@ Open Source Spotify client library
 
 **Topics**：librespot, rust, spotify, spotify-connect
 
-
-
 ---
 
 ### 6572. ffay/lanproxy
@@ -2007,9 +1864,6 @@ lanproxy是一个将局域网个人电脑、服务器代理到公网的内网穿
 
 
 **Topics**：firewall, frp, java, lanproxy, nat, ngrok, proxy, reverse-proxy, tunnel
-
-**中文Topics**：防火墙, 玻璃钢, java, 兰代理, 纳特, 恩格罗克, 代理人, 反向代理, 隧道
-
 
 ---
 
@@ -2037,8 +1891,6 @@ Android权限框架，适配Android 16
 
 **Topics**：andpermission, android, androidpermissions, easypermission, permission, permission-android, permissions, permissionsdispatcher, permissionutils, permissionx, rxpermission, rxpermissions
 
-
-
 ---
 
 ### 6574. electron/forge
@@ -2064,8 +1916,6 @@ Android权限框架，适配Android 16
 
 
 **Topics**：build, electron, hacktoberfest, javascript, linux, macos, package, typescript, webpack, windows
-
-
 
 ---
 
@@ -2093,8 +1943,6 @@ help to kill N+1 queries and unused eager loading
 
 **Topics**：-
 
-
-
 ---
 
 ### 6576. onionshare/onionshare
@@ -2120,8 +1968,6 @@ Securely and anonymously share files, host websites, and chat with friends using
 
 
 **Topics**：cross-platform, file-sharing, onion-service, onionshare, open-source, python, security, tor, tor-onion-service
-
-
 
 ---
 
@@ -2149,8 +1995,6 @@ ARCHIVE - New Repo: https://aka.ms/toolkit/windows
 
 **Topics**：-
 
-
-
 ---
 
 ### 6578. mledoze/countries
@@ -2176,8 +2020,6 @@ JSON、YAML、CSV 和 XML 格式的世界国家/地区。欢迎任何帮助！
 
 
 **Topics**：countries, csv, geojson, json, php, topojson, xml, yaml
-
-
 
 ---
 
@@ -2205,8 +2047,6 @@ An open-source online reverse dictionary.
 
 **Topics**：natural-language-processing, nlp, reverse-dictionary, word
 
-
-
 ---
 
 ### 6580. Hammer1/cozeworkflows
@@ -2230,8 +2070,6 @@ coze 的200+工作流合集汇总，一直更新
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2259,8 +2097,6 @@ coze 的200+工作流合集汇总，一直更新
 
 **Topics**：algorithm, bit-manipulation, c, c-plus-plus, cpp, data-structures, datastructures, interview-practice, interview-questions, leetcode, leetcode-solutions, string-manipulation, tree
 
-
-
 ---
 
 ### 6582. activemerchant/active_merchant
@@ -2287,8 +2123,6 @@ Active Merchant 是一个从 Shopify 中提取的简单支付抽象库。该项�
 
 **Topics**：-
 
-
-
 ---
 
 ### 6583. ToyoDAdoubi/doubi
@@ -2312,8 +2146,6 @@ Active Merchant 是一个从 Shopify 中提取的简单支付抽象库。该项�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2341,8 +2173,6 @@ The AI search platform
 
 **Topics**：ai, big-data, java, machine-learning, rag, search, search-engine, server, serving-recommendation, tensor, vector, vector-database, vector-search, vespa
 
-
-
 ---
 
 ### 6585. EverMind-AI/EverOS
@@ -2368,8 +2198,6 @@ Self-evolving memory across Agent and platform. The one portable memory layer fo
 
 
 **Topics**：agent-memory, agentic-ai, ai, chats, clawdbot, clawdbot-skill, llm, long-term-memory, mcp, memory, memory-management, python3, rag, skills
-
-
 
 ---
 
@@ -2397,8 +2225,6 @@ Tivi 是一款电视节目跟踪 Android 应用程序，可连接到 trakt.tv
 
 **Topics**：android-application, jetpack-compose, kotlin, kotlin-coroutines, kotlin-multiplatform-mobile, trakt
 
-
-
 ---
 
 ### 6587. scala/scala3
@@ -2425,8 +2251,6 @@ Scala 3 编译器，也称为 Dotty。
 
 **Topics**：compiler, dotty, epfl, scala, scala3
 
-
-
 ---
 
 ### 6588. me115/linuxtools_rst
@@ -2450,8 +2274,6 @@ Linux工具快速教程
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2479,8 +2301,6 @@ The modern Java bytecode editor
 
 **Topics**：agent, asm, bytecode, bytecode-engineering, bytecode-manipulation, decompile, decompiler, java, java-decompiler, javafx, javafx-application, jvm-bytecode, reverse-engineering, static-analysis
 
-
-
 ---
 
 ### 6590. maderix/ANE
@@ -2506,8 +2326,6 @@ Training neural networks on Apple Neural Engine via reverse-engineered private A
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2535,8 +2353,6 @@ Fit interpretable models. Explain blackbox machine learning.
 
 **Topics**：ai, artificial-intelligence, bias, blackbox, differential-privacy, explainability, explainable-ai, explainable-ml, gradient-boosting, iml, interpretability, interpretable-ai, interpretable-machine-learning, interpretable-ml, interpretml, machine-learning, scikit-learn, transparency, xai
 
-
-
 ---
 
 ### 6592. SecWiki/linux-kernel-exploits
@@ -2560,9 +2376,6 @@ linux-kernel-exploits Linux平台提权漏洞集合
 
 
 **Topics**：awesome, collection, exploit, kernel, linux, pentest, tool
-
-**中文Topics**：awesome, collection, exploit, kernel, linux, pentest, tool
-
 
 ---
 
@@ -2590,8 +2403,6 @@ Enso Analytics 是专为数据团队设计的自助数据准备和分析平台�
 
 **Topics**：compiler, enso, functional, graalvm, hybrid, interpreter, jit, language, polyglot, rts, textual, visual
 
-
-
 ---
 
 ### 6594. infobyte/faraday
@@ -2617,8 +2428,6 @@ Open Source Vulnerability Management Platform
 
 
 **Topics**：appsec, burpsuite, collaboration, continuous-scanning, cve, cybersecurity, devops, devsecops, infosec, nessus, nmap, orchestration, penetration-testing, pentesting, security, security-audit, security-automation, vulnerability, vulnerability-management, vulnerability-scanners
-
-
 
 ---
 
@@ -2646,8 +2455,6 @@ A community-driven Ruby on Rails style guide
 
 **Topics**：rails, rubocop, ruby, styleguide
 
-
-
 ---
 
 ### 6596. EmbarkStudios/rust-gpu
@@ -2673,8 +2480,6 @@ A community-driven Ruby on Rails style guide
 
 
 **Topics**：gpu-programming, rust, shaders
-
-
 
 ---
 
@@ -2702,8 +2507,6 @@ A free + OSS logo generator powered by Flux on Together AI
 
 **Topics**：-
 
-
-
 ---
 
 ### 6598. julep-ai/julep
@@ -2729,8 +2532,6 @@ Deploy serverless AI workflows at scale. Firebase for AI agents
 
 
 **Topics**：agents, ai, ai-agents, ai-agents-framework, ai-memory, ai-platform, aiagents, developer-tools, devfest, llm, llm-ops, node, node-js, nodejs, python
-
-
 
 ---
 
@@ -2758,8 +2559,6 @@ Statistical Machine Intelligence & Learning Engine
 
 **Topics**：classification, clustering, computer-algebra-system, computer-vision, data-science, dataframe, deep-learning, genetic-algorithm, interpolation, linear-algebra, llm, machine-learning, manifold-learning, multidimensional-scaling, nearest-neighbor-search, nlp, regression, statistics, visualization, wavelet
 
-
-
 ---
 
 ### 6600. amoffat/sh
@@ -2785,8 +2584,6 @@ Python进程启动
 
 
 **Topics**：devops, python, subprocess
-
-
 
 ---
 

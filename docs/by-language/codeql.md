@@ -1,7 +1,7 @@
 # 💻 CodeQL 热门项目
 
 > 使用 CodeQL 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1** 个项目
 
@@ -32,8 +32,6 @@ CodeQL：为世界各地的安全研究人员提供支持的库和查询，以�
 
 
 **Topics**：codeql, github-advanced-security, github-security-lab, semmle-ql, works-with-codespaces
-
-
 
 ---
 

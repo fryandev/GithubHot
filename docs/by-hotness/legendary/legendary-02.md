@@ -1,7 +1,7 @@
 # ⭐⭐⭐ 传奇级 - 第 2 页
 
 > ⭐⭐⭐ 传奇级 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **112** 个项目
 （第 2/2 页）
@@ -33,9 +33,6 @@
 
 **Topics**：ai, copilot, development, engineering, prd, spec, spec-driven
 
-**中文Topics**：ai, copilot, 开发, 工程, prd, 规范, 规范驱动
-
-
 ---
 
 ### 102. supabase/supabase
@@ -61,9 +58,6 @@ Postgres 开发平台。Supabase 为你提供专用的 Postgres 数据库，用�
 
 
 **Topics**：ai, alternative, auth, database, deno, embeddings, example, firebase, nextjs, oauth2, pgvector, postgis, postgres, postgresql, postgrest, realtime, supabase, vectors, websockets
-
-**中文Topics**：ai, alternative, 认证, database, deno, embeddings, 示例, firebase, nextjs, oauth2, pgvector, postgis, postgres, postgresql, postgrest, 实时, supabase, 向量, websockets
-
 
 ---
 
@@ -91,9 +85,6 @@ Postgres 开发平台。Supabase 为你提供专用的 Postgres 数据库，用�
 
 **Topics**：best-practices, es6, eslint, express, expressjs, javascript, jest, microservices, mocha, node-js, nodejs, nodejs-development, npm, rest, style-guide, styleguide, testing, types
 
-**中文Topics**：最佳实践, es6, eslint, express, expressjs, javascript, jest, 微服务, mocha, node-js, nodejs, nodejs开发, npm, rest, 风格指南, 风格指南, 测试, 类型
-
-
 ---
 
 ### 104. openai/whisper
@@ -119,8 +110,6 @@ Robust Speech Recognition via Large-Scale Weak Supervision
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -148,9 +137,6 @@ The new Windows Terminal and the original Windows console host, all in the same 
 
 **Topics**：cmd, command-line, console, contributions-welcome, good-first-issue, hacktoberfest, terminal, windows, windows-console, windows-terminal, wsl
 
-**中文Topics**：cmd, command-line, console, contributions-welcome, good-first-issue, hacktoberfest, terminal, windows, windows-console, windows-terminal, wsl
-
-
 ---
 
 ### 106. jaywcjlove/awesome-mac
@@ -176,9 +162,6 @@ The new Windows Terminal and the original Windows console host, all in the same 
 
 
 **Topics**：app, apple, application, apps, awesome, awesome-list, awesome-lists, awesome-mac, desktop-app, desktop-application, desktop-apps, list, mac, mac-osx, macos, macos-app, macos-apps, macosx, software
-
-**中文Topics**：app, apple, application, apps, awesome, awesome-list, awesome-lists, awesome-mac, desktop-app, desktop-application, desktop-apps, list, mac, mac-osx, macos, macos-app, macos-apps, macosx, software
-
 
 ---
 
@@ -206,9 +189,6 @@ Papers from the computer science community to read and discuss.
 
 **Topics**：awesome, computer-science, meetup, papers, programming, read-papers, theory
 
-**中文Topics**：精选, 计算机科学, 聚会, 论文, 编程, 读论文, 理论
-
-
 ---
 
 ### 108. denoland/deno
@@ -234,9 +214,6 @@ JavaScript 和 TypeScript 的现代运行时。
 
 
 **Topics**：deno, javascript, rust, typescript
-
-**中文Topics**：deno, javascript, rust, typescript
-
 
 ---
 
@@ -264,9 +241,6 @@ Programmer's guide about how to cook at home.
 
 **Topics**：chinese, cookbook, cooking, dishes, recipes
 
-**中文Topics**：中文, cookbook, 烹饪, 菜谱, 食谱
-
-
 ---
 
 ### 110. tauri-apps/tauri
@@ -292,9 +266,6 @@ Build smaller, faster, and more secure desktop and mobile applications with a we
 
 
 **Topics**：desktop-app, high-performance, mobile-app, native-app, rust, web-frontend, webview
-
-**中文Topics**：桌面应用, 高性能, 移动应用, 原生应用, rust, web前端, webview
-
 
 ---
 
@@ -322,9 +293,6 @@ High performance self-hosted photo and video management solution.
 
 **Topics**：backup-tool, flutter, google-photos, google-photos-alternative, javascript, mobile-app, nestjs, nodejs, photo-gallery, photos, photos-management, self-hosted, svelte, sveltekit, typescript, videos
 
-**中文Topics**：backup-tool, flutter, google-photos, google-photos-alternative, javascript, mobile-app, nestjs, nodejs, photo-gallery, 照片, 照片管理, self-hosted, svelte, sveltekit, typescript, 视频
-
-
 ---
 
 ### 112. neovim/neovim
@@ -350,9 +318,6 @@ Vim-fork focused on extensibility and usability
 
 
 **Topics**：api, c, lua, neovim, nvim, text-editor, vim
-
-**中文Topics**：api, c, lua, neovim, nvim, 文本编辑器, vim
-
 
 ---
 

@@ -1,7 +1,7 @@
 # 💻 Emacs Lisp 热门项目
 
 > 使用 Emacs Lisp 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **10** 个项目
 
@@ -33,8 +33,6 @@ A community-driven Emacs distribution - The best editor is neither Emacs nor Vim
 
 **Topics**：community-driven, configuration, emacs, spacemacs, vim
 
-
-
 ---
 
 ### 2. doomemacs/doomemacs
@@ -60,8 +58,6 @@ An Emacs framework for the stubborn martian hacker
 
 
 **Topics**：doomemacs, emacs, emacs-configuration, emacs-lisp, evil, vim
-
-
 
 ---
 
@@ -89,8 +85,6 @@ An Emacs configuration bundle with batteries included
 
 **Topics**：-
 
-
-
 ---
 
 ### 4. magit/magit
@@ -116,8 +110,6 @@ It's Magit! A Git Porcelain inside Emacs.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Prelude 是一个增强的 Emacs 29.1+ 发行版，它应该会让您的 Emacs �
 
 **Topics**：emacs, emacs-distributions, emacs-lisp, emacs-prelude
 
-
-
 ---
 
 ### 6. emacs-mirror/emacs
@@ -172,8 +162,6 @@ GNU Emacs 的镜像
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Rudimentary Roam replica with Org-mode
 
 **Topics**：hacktoberfest, memex, org-mode, pkm, roam, zettelkasten
 
-
-
 ---
 
 ### 8. emacs-lsp/lsp-mode
@@ -229,8 +215,6 @@ Emacs client/library for the Language Server Protocol
 
 **Topics**：angular, cpp, dart, emacs, eslint, golang, html, java, javascript, json, language-server-client, language-server-protocol, php, python, ruby, rust, scala, swift, typescript
 
-
-
 ---
 
 ### 9. remacs/remacs
@@ -254,9 +238,6 @@ Rust :heart: Emacs
 
 
 **Topics**：editor, emacs, rust
-
-**中文Topics**：editor, emacs, rust
-
 
 ---
 
@@ -283,8 +264,6 @@ A use-package declaration for simplifying your .emacs
 
 
 **Topics**：autoload, deferred-loading, emacs, emacs-lisp, handler, keymap, keyword, melpa
-
-
 
 ---
 

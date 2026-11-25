@@ -1,7 +1,7 @@
 # 💻 Haskell 热门项目
 
 > 使用 Haskell 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **15** 个项目
 
@@ -33,9 +33,6 @@ Universal markup converter
 
 **Topics**：commonmark, converter, document, haskell, markdown, markup, pandoc, presentation, publishing
 
-**中文Topics**：commonmark, 转换器, 文档, haskell, markdown, 标记语言, pandoc, 演示, 出版
-
-
 ---
 
 ### 2. koalaman/shellcheck
@@ -61,9 +58,6 @@ ShellCheck，一款shell脚本的静态分析工具
 
 
 **Topics**：bash, developer-tools, haskell, linter, shell, static-analysis
-
-**中文Topics**：bash, 开发者工具, haskell, linter, shell, 静态分析
-
 
 ---
 
@@ -91,8 +85,6 @@ REST API for any Postgres database
 
 **Topics**：api, automatic-api, database, haskell, http, pg, pgsql, postgres, postgresql, postgrest, rest, server, sql
 
-
-
 ---
 
 ### 4. hadolint/hadolint
@@ -118,8 +110,6 @@ Dockerfile linter，验证内联 bash，用 Haskell 编写
 
 
 **Topics**：docker, dockerfile, dockerfile-linter, haskell, linter, shellcheck, static-analysis
-
-
 
 ---
 
@@ -147,8 +137,6 @@ SimpleX - 第一个无需任何类型的用户标识符即可运行的消息传�
 
 **Topics**：chat, double-ratchet, e2ee, encryption, haskell, messaging, privacy, protocol, security
 
-
-
 ---
 
 ### 6. github/semantic
@@ -174,8 +162,6 @@ Parsing, analyzing, and comparing source code across many languages
 
 
 **Topics**：keep
-
-
 
 ---
 
@@ -203,8 +189,6 @@ A strongly-typed language that compiles to JavaScript
 
 **Topics**：alt-js, haskell, javascript, purescript, typed-language
 
-
-
 ---
 
 ### 8. elm/compiler
@@ -230,8 +214,6 @@ Elm 编译器，一种用于可靠 Web 应用程序的函数式语言。
 
 
 **Topics**：compiler, elm
-
-
 
 ---
 
@@ -259,8 +241,6 @@ A friendly programming language from the future
 
 **Topics**：hacktoberfest, haskell, programming-language, unison, unison-language
 
-
-
 ---
 
 ### 10. carp-lang/Carp
@@ -286,8 +266,6 @@ A statically typed lisp, without a GC, for real-time applications.
 
 
 **Topics**：functional, functional-programming, game-development, gamedev, games, language, lisp, repl, static, typed
-
-
 
 ---
 
@@ -315,8 +293,6 @@ A statically typed lisp, without a GC, for real-time applications.
 
 **Topics**：framework, hacktoberfest, haskell, html, mvc, nix, postgresql
 
-
-
 ---
 
 ### 12. kmonad/kmonad
@@ -342,8 +318,6 @@ An advanced keyboard manager
 
 
 **Topics**：cross-platform, haskell, keyboard, keyboard-layout, linux, macos, windows
-
-
 
 ---
 
@@ -371,8 +345,6 @@ Language, engine, and tooling for expressing, testing, and evaluating composable
 
 **Topics**：-
 
-
-
 ---
 
 ### 14. simonmichael/hledger
@@ -399,8 +371,6 @@ Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfa
 
 **Topics**：accounting, command-line-tool, console-application, finance, haskell, haskell-applications, hledger, ledger, plaintext, plaintextaccounting, tui, web-application
 
-
-
 ---
 
 ### 15. facebook/Haxl
@@ -426,8 +396,6 @@ A Haskell library that simplifies access to remote data, such as databases or we
 
 
 **Topics**：-
-
-
 
 ---
 

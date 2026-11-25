@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 1 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 1/123 页）
@@ -33,8 +33,6 @@ Leek 小组数据共享指南
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. octocat/Spoon-Knife
@@ -60,8 +58,6 @@ This repo is for demonstration purposes only.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Repositório do lab "Contribuindo em um Projeto Open Source no GitHub" da Digita
 
 **Topics**：git, github, open-source
 
-
-
 ---
 
 ### 4. zizifn/edgetunnel
@@ -116,8 +110,6 @@ Running V2ray inside edge/serverless runtime
 
 
 **Topics**：cloudflare-workers, edgefunctions, v2ray, v2ray-cloudflare, v2ray-edge, v2ray-js, v2ray-nodejs, v2ray-serverless, v2ray-worker
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Build a Jekyll blog in minutes, without touching the command line.
 
 **Topics**：-
 
-
-
 ---
 
 ### 6. bia-pain-bache/BPB-Worker-Panel
@@ -173,8 +163,6 @@ GUI 面板提供 VLESS、Trojan 和 Warp 配置的 Worker 订阅以及私有 DoH
 
 **Topics**：amnezia, android, chain, clash-core, doh-server, fragment, ios, linux, mihomo, proxy-chain, singbox-core, trojan, vless, warp, windows, xray-core
 
-
-
 ---
 
 ### 7. LibreSpark/LibreTV
@@ -198,9 +186,6 @@ GUI 面板提供 VLESS、Trojan 和 Warp 配置的 Worker 订阅以及私有 DoH
 
 
 **Topics**：css, html, movie-web-app, movies-and-cinemas, tv
-
-**中文Topics**：css, html, 电影网络应用程序, 电影和电影院, 电视
-
 
 ---
 
@@ -228,8 +213,6 @@ GUI 面板提供 VLESS、Trojan 和 Warp 配置的 Worker 订阅以及私有 DoH
 
 **Topics**：algolia, algolia-search, github-pages, jekyll, jekyll-theme, lunr, ruby-gem, theme
 
-
-
 ---
 
 ### 9. spring-projects/spring-petclinic
@@ -255,8 +238,6 @@ A sample Spring-based application
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -284,8 +265,6 @@ An awesome README template to jumpstart your projects!
 
 **Topics**：readme, readme-template
 
-
-
 ---
 
 ### 11. dotnet/AspNetCore.Docs
@@ -311,8 +290,6 @@ ASP.NET Core 文档
 
 
 **Topics**：asp, aspnet, aspnet-core, aspnetcore, docs
-
-
 
 ---
 
@@ -340,8 +317,6 @@ Integrate Magisk root and Google Apps into WSA (Windows Subsystem for Android)
 
 **Topics**：android, google-apps, magisk, windows, windows11, wsa
 
-
-
 ---
 
 ### 13. mdn/learning-area
@@ -367,8 +342,6 @@ MDN 学习区的 GitHub 存储库。
 
 
 **Topics**：learning, learning-js, learning-to-code, mdn-docs
-
-
 
 ---
 
@@ -396,8 +369,6 @@ Marlin 是针对 RepRap 3D 打印机的固件，针对 8 位和 32 位微控制�
 
 **Topics**：3d-printing, arduino, atmel, avr, esp32, firmware, hacktoberfest, reprap, stmicro
 
-
-
 ---
 
 ### 15. ArduPilot/ardupilot
@@ -423,8 +394,6 @@ ArduPlane、ArduCopter、ArduRover、ArduSub 源
 
 
 **Topics**：arducopter, ardupilot, arduplane, ardurover, ardusub, autopilot, auv, copter, drone, dronekit, mavlink, plane, robotics, ros, rov, rover, sub, uas, uav, ugv
-
-
 
 ---
 
@@ -452,8 +421,6 @@ MDN Web 文档内容的官方来源。包含超过 14,000 页有关 HTML、CSS�
 
 **Topics**：css, documentation, html, http, javascript, learning, mdn, reference, web-development, web-standards
 
-
-
 ---
 
 ### 17. trustwallet/assets
@@ -480,8 +447,6 @@ A comprehensive, up-to-date collection of information about several thousands (!
 
 **Topics**：-
 
-
-
 ---
 
 ### 18. claude-code-best/claude-code
@@ -505,8 +470,6 @@ A comprehensive, up-to-date collection of information about several thousands (!
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -534,8 +497,6 @@ Starter files, final projects, and FAQ for my Complete JavaScript course
 
 **Topics**：javascript-course, starter-files, udemy
 
-
-
 ---
 
 ### 20. is-a-dev/register
@@ -561,8 +522,6 @@ Grab your own sweet-looking '.is-a.dev' subdomain.
 
 
 **Topics**：cloudflare, dev, developer, dns, domain, foss, free, free-domain, free-for-dev, free-for-developers, github-pages, oss, subdomain, website
-
-
 
 ---
 
@@ -590,8 +549,6 @@ Microsoft Azure 的开源文档
 
 **Topics**：skilling
 
-
-
 ---
 
 ### 22. selfteaching/the-craft-of-selfteaching
@@ -618,8 +575,6 @@ One has no future if one couldn't teach themself.
 
 **Topics**：-
 
-
-
 ---
 
 ### 23. sanbuphy/learn-coding-agent
@@ -641,12 +596,10 @@ One has no future if one couldn't teach themself.
 Research on Coding Agents
 
 **中文简介**：
-编码剂的研究
+coding agent的研究
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -674,9 +627,6 @@ OWASP Juice Shop：可能是最现代、最复杂的不安全 Web 应用程序
 
 **Topics**：24pullrequests, application-security, appsec, ctf, hacking, hacktoberfest, javascript, owasp, owasp-top-10, owasp-top-ten, pentesting, security, vulnapp, vulnerable
 
-**中文Topics**：24 个拉取请求, 应用程序安全, 应用安全, ctf, 黑客攻击, hacktoberfest, javascript, owasp, owasp-top-10, owasp-前十名, 渗透测试, 安全, 漏洞应用程序, 易受伤害的
-
-
 ---
 
 ### 25. hiifeng/V2ray-for-Doprax
@@ -702,8 +652,6 @@ The tool can install v2ray on the Doprax, including VMess and VLess protocols, i
 
 
 **Topics**：docker, doprax, v2ray, vless, vmess
-
-
 
 ---
 
@@ -731,8 +679,6 @@ The tool can install v2ray on the Doprax, including VMess and VLess protocols, i
 
 **Topics**：charts, helm, kubernetes
 
-
-
 ---
 
 ### 27. gabrielecirulli/2048
@@ -758,8 +704,6 @@ The source code for 2048
 
 
 **Topics**：2048, 2048-game, game, javascript, online-game, puzzle-game
-
-
 
 ---
 
@@ -787,8 +731,6 @@ Azure 快速入门模板
 
 **Topics**：arm, arm-templates, azure, bicep, bicep-templates, templates
 
-
-
 ---
 
 ### 29. stackblitz/bolt.new
@@ -814,8 +756,6 @@ Prompt, run, edit, and deploy full-stack web applications. -- bolt.new -- Help C
 
 
 **Topics**：ai-playground, anthropic, chatbot, webcontainers-api
-
-
 
 ---
 
@@ -843,8 +783,6 @@ Prompt, run, edit, and deploy full-stack web applications. -- bolt.new -- Help C
 
 **Topics**：best-practices, documentation, hacktoberfest, open-source, oss, tutorial
 
-
-
 ---
 
 ### 31. iam-veeramalla/Jenkins-Zero-To-Hero
@@ -870,8 +808,6 @@ Install Jenkins, configure Docker as slave, set up cicd, deploy applications to 
 
 
 **Topics**：argocd, cicd, docker, gitops, jenkins, kubernetes, pipeline
-
-
 
 ---
 
@@ -899,8 +835,6 @@ The open curriculum for learning web development
 
 **Topics**：css, curriculum, html, javascript, lessons, node, nodejs, ruby, ruby-on-rails, students
 
-
-
 ---
 
 ### 33. esp8266/Arduino
@@ -926,8 +860,6 @@ Arduino 的 ESP8266 核心
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -955,9 +887,6 @@ FreeRDP是一个免费的远程桌面协议库和客户端
 
 **Topics**：android, c, freerdp, library, rdp, rdp-client, rdp-connection, remote-desktop, sdl, wayland-client, x11
 
-**中文Topics**：安卓, c, 自由RDP, 图书馆, rdp, rdp 客户端, rdp 连接, 远程桌面, sdl, Wayland-客户端, x11
-
-
 ---
 
 ### 35. CoreyMSchafer/code_snippets
@@ -981,8 +910,6 @@ FreeRDP是一个免费的远程桌面协议库和客户端
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1010,8 +937,6 @@ Get started using GitHub in less than an hour.
 
 **Topics**：branches, commits, git, pull-requests, skills-course
 
-
-
 ---
 
 ### 37. Homebrew/homebrew-core
@@ -1037,8 +962,6 @@ Get started using GitHub in less than an hour.
 
 
 **Topics**：core, formulae, hacktoberfest, homebrew, ruby, tap
-
-
 
 ---
 
@@ -1066,8 +989,6 @@ iOS 上 YouTube 的灵活增强器
 
 **Topics**：downloader, ios, jailbreak, sponsorblock, tweak, youtube
 
-
-
 ---
 
 ### 39. alshedivat/al-folio
@@ -1093,8 +1014,6 @@ A beautiful, simple, clean, and responsive Jekyll theme for academics
 
 
 **Topics**：academic, academic-website, github-pages, hacktoberfest, jekyll, jekyll-blog, jekyll-theme, personal-website, portfolio-website, theme
-
-
 
 ---
 
@@ -1122,8 +1041,6 @@ A simple WhatsApp bot to manage groups
 
 **Topics**：github-whatsapp-bot, knight, knight-bot, knight-bot-md, knightbot, knightbot-whatsapp-bot, whatsapp, whatsapp-bot, whatsapp-bot-md, whatsapp-bot-multi-device
 
-
-
 ---
 
 ### 41. PX4/PX4-Autopilot
@@ -1149,8 +1066,6 @@ PX4自动驾驶仪软件
 
 
 **Topics**：autonomous, autopilot, avoidance, dds, drone, dronecode, drones, fixed-wing, mavlink, mavros, multicopter, pixhawk, px4, qgroundcontrol, ros, ros2, uas, uav, ugv
-
-
 
 ---
 
@@ -1178,8 +1093,6 @@ FiveThirtyEight 文章和图形背后的数据和代码
 
 **Topics**：data
 
-
-
 ---
 
 ### 43. notionnext-org/NotionNext
@@ -1205,8 +1118,6 @@ Turn your Notion workspace into a fast, customizable website. Built with Next.js
 
 
 **Topics**：blog, nextjs, notion, react, tailwindcss, vercel, zeabur
-
-
 
 ---
 
@@ -1234,8 +1145,6 @@ AWS 从零到英雄存储库，供开发运维工程师在 30 天内学​​习
 
 **Topics**：-
 
-
-
 ---
 
 ### 45. kubernetes/ingress-nginx
@@ -1261,8 +1170,6 @@ Kubernetes 的入口 NGINX 控制器
 
 
 **Topics**：ingress-controller, kubernetes, nginx
-
-
 
 ---
 
@@ -1290,8 +1197,6 @@ Flutter 团队维护的 Flutter 插件
 
 **Topics**：android, dart, flutter, flutter-plugin, ios, plugin
 
-
-
 ---
 
 ### 47. getlantern/lantern
@@ -1317,8 +1222,6 @@ Open-source VPN for speed, privacy, and censorship circumvention. Free to downlo
 
 
 **Topics**：accelerator, censorship, circumvention, gfw, lantern, router, vpn
-
-
 
 ---
 
@@ -1346,8 +1249,6 @@ A Cloudflare-based email service  | 基于 Cloudflare 的邮箱服务  | Cloudfl
 
 **Topics**：cloudflare, cloudflare-email, cloudflare-workers, email, mail
 
-
-
 ---
 
 ### 49. canopy-network/canopy
@@ -1373,8 +1274,6 @@ Canopy Network 协议的官方 go 实现
 
 
 **Topics**：auto-scaling-architecture, layerless-blockchain-creator, mesh-security-provider, permissionless-interoperability, recursive-cloning-model
-
-
 
 ---
 
@@ -1402,8 +1301,6 @@ Repository to store sample python programs for python learning
 
 **Topics**：jupyter, jupyter-notebook, jupyter-notebooks, jupyter-tutorial, numpy, numpy-arrays, numpy-tutorial, pandas, pandas-dataframe, pandas-tutorial, python, python-pandas, python-tutorial, python-tutorials
 
-
-
 ---
 
 ### 51. flutter/samples
@@ -1429,8 +1326,6 @@ Flutter 示例和演示的集合
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1458,8 +1353,6 @@ Chrome 扩展示例
 
 **Topics**：chrome
 
-
-
 ---
 
 ### 53. espressif/esp-idf
@@ -1485,8 +1378,6 @@ Espressif IoT Development Framework. Official development framework for Espressi
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1514,8 +1405,6 @@ Espressif IoT Development Framework. Official development framework for Espressi
 
 **Topics**：blog, github-pages, jekyll, jekyll-theme, jekyll-themes, responsive, ruby-gem, static-site-generator
 
-
-
 ---
 
 ### 55. ChinaSiro/claude-code-sourcemap
@@ -1539,8 +1428,6 @@ Espressif IoT Development Framework. Official development framework for Espressi
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1568,8 +1455,6 @@ Hyperledger Fabric 是一个企业级许可分布式账本框架，用于开发�
 
 **Topics**：blockchain, confidentiality, consensus, distributed-ledger, fabric, hyperledger
 
-
-
 ---
 
 ### 57. vaxilu/x-ui
@@ -1593,9 +1478,6 @@ Hyperledger Fabric 是一个企业级许可分布式账本框架，用于开发�
 
 
 **Topics**：v2-ui, x-ui, xray, xray-core, xray-panel
-
-**中文Topics**：v2-ui, x-ui, X 射线, X 射线核心, X射线面板
-
 
 ---
 
@@ -1623,8 +1505,6 @@ Cocos2d-x 是一套开源、跨平台的游戏开发工具，被全球数百万�
 
 **Topics**：android, c-plus-plus, cocos2d, cocos2d-x, game-development, game-engine, gamedev, ios, linx, lua, metal, windows
 
-
-
 ---
 
 ### 59. forezp/SpringCloudLearning
@@ -1648,9 +1528,6 @@ Cocos2d-x 是一套开源、跨平台的游戏开发工具，被全球数百万�
 
 
 **Topics**：consul, eureka, feign, finchley, gateway, hystrix, hystrix-dashboard, hystrix-turbine, ribbon, sleuth, spring, spring-boot, spring-cloud, springbootadmin, zuul
-
-**中文Topics**：领事, 尤里卡, 假装, 芬奇利, 网关, hystrix, hystrix仪表板, hystrix-涡轮机, 丝带, 侦探, 春天, 弹簧靴, 春云, springboot管理, 祖尔
-
 
 ---
 
@@ -1678,8 +1555,6 @@ Open Source PHP Framework (originally from EllisLab)
 
 **Topics**：php, php-framework, php7, php8
 
-
-
 ---
 
 ### 61. zephyrproject-rtos/zephyr
@@ -1706,8 +1581,6 @@ Zephyr 项目的主要 Git 存储库。 Zephyr 是适用于多种硬件架构的
 
 **Topics**：bluetooth, bluetooth-le, embedded, embedded-c, iot, mcu, microcontroller, real-time, rtos, zephyr, zephyr-rtos, zephyros
 
-
-
 ---
 
 ### 62. fengdu78/lihang-code
@@ -1731,8 +1604,6 @@ Zephyr 项目的主要 Git 存储库。 Zephyr 是适用于多种硬件架构的
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1760,8 +1631,6 @@ Apache Hadoop
 
 **Topics**：hadoop
 
-
-
 ---
 
 ### 64. obsidianmd/obsidian-releases
@@ -1788,8 +1657,6 @@ Obsidian 的社区插件列表、主题列表和版本。
 
 **Topics**：obsidian, obsidian-md
 
-
-
 ---
 
 ### 65. lin-xin/vue-manage-system
@@ -1813,9 +1680,6 @@ Vue3、Element Plus、typescript后台管理系统
 
 
 **Topics**：element-plus, pinia, typescript, vue
-
-**中文Topics**：element-plus, pinia, typescript, vue
-
 
 ---
 
@@ -1843,8 +1707,6 @@ Deploy a Production Ready Kubernetes Cluster
 
 **Topics**：ansible, aws, bare-metal, gce, hacktoberfest, high-availability, k8s-sig-cluster-lifecycle, kubernetes, kubernetes-cluster, kubespray
 
-
-
 ---
 
 ### 67. yonggekkk/Cloudflare-vless-trojan
@@ -1871,8 +1733,6 @@ CF-workers/pages代理脚本：支持Vless-ws(tls)、Trojan-ws(tls)；Socks5/htt
 
 **Topics**：argo, cdn, clash-meta, cloudflare, cloudflare-pages, cloudflare-workers, ech, http, nat64, reality, sing-box, socks5, trojan, vless, xray, ygkkk
 
-
-
 ---
 
 ### 68. Jack-Cherish/python-spider
@@ -1896,9 +1756,6 @@ CF-workers/pages代理脚本：支持Vless-ws(tls)、Trojan-ws(tls)；Socks5/htt
 
 
 **Topics**：python, python-spider, python3, webspider
-
-**中文Topics**：python, 蟒蛇蜘蛛, 蟒蛇3, 网络蜘蛛
-
 
 ---
 
@@ -1926,8 +1783,6 @@ The Elastic stack (ELK) powered by Docker and Compose.
 
 **Topics**：docker, docker-compose, elasticsearch, elk, kibana, logstash, searchguard
 
-
-
 ---
 
 ### 70. pytorch/vision
@@ -1953,8 +1808,6 @@ Datasets, Transforms and Models specific to Computer Vision
 
 
 **Topics**：computer-vision, machine-learning
-
-
 
 ---
 
@@ -1982,8 +1835,6 @@ Arduino core for the ESP32 family of SoCs
 
 **Topics**：arduino, esp-idf, esp32
 
-
-
 ---
 
 ### 72. krishnadey30/LeetCode-Questions-CompanyWise
@@ -2009,8 +1860,6 @@ Contains Company Wise Questions sorted based on Frequency and all time
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2038,8 +1887,6 @@ Code samples for my book "Neural Networks and Deep Learning"
 
 **Topics**：-
 
-
-
 ---
 
 ### 74. Micropoor/Micro8
@@ -2065,8 +1912,6 @@ Gitbook
 
 
 **Topics**：micro8, micropoor, penetration
-
-
 
 ---
 
@@ -2094,8 +1939,6 @@ A collection of simple python mini projects to enhance your python skills
 
 **Topics**：automate, learn-to-code, miniprojects, opensource, projects, python, stuff, tools
 
-
-
 ---
 
 ### 76. dockersamples/example-voting-app
@@ -2121,8 +1964,6 @@ Example distributed app composed of multiple containers for Docker, Compose, Swa
 
 
 **Topics**：demo, docker, docker-compose, example, kubernetes, sample, swarm
-
-
 
 ---
 
@@ -2150,8 +1991,6 @@ Collection of comprehensive TypeScript libraries for Interaction with the Ethere
 
 **Topics**：abi-decoders, abi-encoders, api, ethereum, javascript, typescript, web3, web3js
 
-
-
 ---
 
 ### 78. academicpages/academicpages.github.io
@@ -2178,8 +2017,6 @@ Github Pages template based upon HTML and Markdown for personal, portfolio-based
 
 **Topics**：academic-website, github-pages, jekyll, jekyll-theme, markdown, personal-website, portfolio-website
 
-
-
 ---
 
 ### 79. ShusenTang/Dive-into-DL-PyTorch
@@ -2203,9 +2040,6 @@ Github Pages template based upon HTML and Markdown for personal, portfolio-based
 
 
 **Topics**：computer-vision, d2l, deep-learning, deep-learning-tutorial, natural-language-processing, pytorch, pytorch-tutorial
-
-**中文Topics**：计算机视觉, d2l, 深度学习, 深度学习教程, 自然语言处理, pytorch, pytorch 教程
-
 
 ---
 
@@ -2233,8 +2067,6 @@ VLC 媒体播放器 - 播放一切内容，随时随地运行。代码在这里�
 
 **Topics**：c, framework, gplv2, lgpl, multimedia, open-source, vlc
 
-
-
 ---
 
 ### 81. quantopian/zipline
@@ -2260,8 +2092,6 @@ Zipline，Python 算法交易库
 
 
 **Topics**：algorithmic-trading, python, quant, zipline
-
-
 
 ---
 
@@ -2289,8 +2119,6 @@ Example code for HTML, CSS, and Javascript for Web Developers Coursera Course
 
 **Topics**：-
 
-
-
 ---
 
 ### 83. freddier/hyperblog
@@ -2317,8 +2145,6 @@ Un blog increíble para el curso de Git y Github de Platzi
 
 **Topics**：-
 
-
-
 ---
 
 ### 84. shuzheng/zheng
@@ -2343,9 +2169,6 @@ Un blog increíble para el curso de Git y Github de Platzi
 
 **Topics**：activemq, alioss, druid, dubbo, ehcache, fastdfs, microservices, mybatis, mybatis-generator, quartz, redis, sequence, shiro, solr, spring, spring-session, springmvc, swagger2, tbschedule, zookeeper
 
-**中文Topics**：活跃的MQ, 阿利奥斯, 德鲁伊, 达博, 高速缓存, 快速DFS, 微服务, 我的鞋, Mybatis 生成器, 石英, redis, 顺序, 四郎, 索尔, 春天, 春季会议, springmvc, 招摇2, tbschedule, 动物园管理员
-
-
 ---
 
 ### 85. ruanyf/jstraining
@@ -2369,8 +2192,6 @@ Un blog increíble para el curso de Git y Github de Platzi
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2398,8 +2219,6 @@ QuantConnect 精益算法交易引擎（Python、C#）
 
 **Topics**：algorithm, algorithmic-trading-engine, c-sharp, finance, forex, lean-engine, options, python, quantconnect, stock-indicators, trading, trading-algorithms, trading-bot, trading-platform, trading-strategies
 
-
-
 ---
 
 ### 87. dianping/cat
@@ -2423,9 +2242,6 @@ CAT 作为服务端项目基础组件，提供了 Java, C/C++, Node.js, Python, 
 
 
 **Topics**：apm, distributed, java, metrics, monitoring, realtime, tracing
-
-**中文Topics**：apm, 分布式, java, 指标, 监控, 即时的, 追踪
-
 
 ---
 
@@ -2453,8 +2269,6 @@ Code for Machine Learning for Algorithmic Trading, 2nd edition.
 
 **Topics**：artificial-intelligence, data-science, deep-learning, finance, investment, investment-strategies, machine-learning, ml4t-workflow, synthetic-data, trading, trading-agent, trading-strategies
 
-
-
 ---
 
 ### 89. JeffLi1993/springboot-learning-example
@@ -2478,9 +2292,6 @@ spring boot 实践学习案例，是 spring boot 初学者及核心技术巩固�
 
 
 **Topics**：dubbo, elasticsearch, jpa, mybatis, redis, springboot, webflux
-
-**中文Topics**：达博, elasticsearch, 杰帕, 我的鞋, redis, 弹簧靴, 网络流量
-
 
 ---
 
@@ -2508,8 +2319,6 @@ swagger-codegen 包含一个模板驱动引擎，通过解析 OpenAPI / Swagger 
 
 **Topics**：open-source, openapi-specification, openapi3, rest, rest-api, swagger, swagger-codegen, swagger-oss
 
-
-
 ---
 
 ### 91. elizaOS/eliza
@@ -2535,8 +2344,6 @@ Open source agentic operating system
 
 
 **Topics**：agent, agentic, ai, autonomous, chatbot, crypto, discord, eliza, elizaos, framework, plugins, rag, slack, swarm, telegram
-
-
 
 ---
 
@@ -2564,8 +2371,6 @@ Kubernetes 网站和文档存储库：
 
 **Topics**：-
 
-
-
 ---
 
 ### 93. dotnet/runtime
@@ -2591,8 +2396,6 @@ Kubernetes 网站和文档存储库：
 
 
 **Topics**：dotnet, hacktoberfest, help-wanted
-
-
 
 ---
 
@@ -2620,8 +2423,6 @@ Adaptable, fast automation for all
 
 **Topics**：build-tool, good-first-issue, gradle, gradle-bt, groovy, java, kotlin
 
-
-
 ---
 
 ### 95. vuejs/vue-router
@@ -2647,8 +2448,6 @@ Adaptable, fast automation for all
 
 
 **Topics**：javascript, router, vue
-
-
 
 ---
 
@@ -2676,8 +2475,6 @@ Unity 机器学习代理工具包 (ML-Agents) 是一个开源项目，它使游�
 
 **Topics**：deep-learning, deep-reinforcement-learning, machine-learning, neural-networks, reinforcement-learning, unity, unity3d
 
-
-
 ---
 
 ### 97. YunaiV/yudao-cloud
@@ -2701,9 +2498,6 @@ ruoyi-vue-pro 全新 Cloud 版本，优化重构所有功能。基于 Spring Clo
 
 
 **Topics**：dubbo, elasticsearch, mall, mysql, nacos, redis, rocketmq, seata, sharding-sphere, skywalking, spring-cloud, spring-cloud-alibaba, springboot, springcloud, xxl-job, zookeeper
-
-**中文Topics**：达博, elasticsearch, 商场, mysql, 纳科斯, redis, 火箭MQ, 西塔, 分片领域, 空中漫步, 春云, spring-cloud-阿里巴巴, 弹簧靴, 春云, xxl-工作, 动物园管理员
-
 
 ---
 
@@ -2731,8 +2525,6 @@ Agent for collecting, processing, aggregating, and writing metrics, logs, and ot
 
 **Topics**：golang, hacktoberfest, influxdb, json, kafka, logs, metrics, modbus, monitoring, mqtt, opcua, t, telegraf, telemetry-collection, time-series, windows-eventlog, xpath
 
-
-
 ---
 
 ### 99. iam-veeramalla/Docker-Zero-to-Hero
@@ -2759,8 +2551,6 @@ Repo to learn Docker with examples. Contributions are most welcome.
 
 **Topics**：-
 
-
-
 ---
 
 ### 100. ceph/ceph
@@ -2786,8 +2576,6 @@ Ceph 是一个分布式对象、块和文件存储平台
 
 
 **Topics**：block-storage, cloud-storage, distributed-file-system, distributed-storage, erasure-coding, fuse, hdfs, high-performance, highly-available, iscsi, kubernetes, nfs, nvme-over-fabrics, object-store, posix, replication, s3, smb, software-defined-storage, storage
-
-
 
 ---
 

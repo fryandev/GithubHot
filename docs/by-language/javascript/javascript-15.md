@@ -1,7 +1,7 @@
 # 💻 JavaScript 热门项目 - 第 15 页
 
 > 使用 JavaScript 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1823** 个项目
 （第 15/19 页）
@@ -33,8 +33,6 @@ Web-based SQL editor
 
 **Topics**：-
 
-
-
 ---
 
 ### 1402. simplewebrtc/SimpleWebRTC
@@ -60,8 +58,6 @@ Simplest WebRTC ever
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Simplest WebRTC ever
 
 **Topics**：authentication, cloud, cosmos, reverse-proxy, security, self-hosted, self-hosting, selfhosted, selfhosting, server, sso
 
-
-
 ---
 
 ### 1404. istanbuljs/nyc
@@ -116,8 +110,6 @@ the Istanbul command line interface
 
 
 **Topics**：code-coverage, istanbul, javascript
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Tampermonkey 是最受欢迎的用户脚本管理器，拥有超过 1000 万用�
 
 **Topics**：-
 
-
-
 ---
 
 ### 1406. APSL/react-native-keyboard-aware-scroll-view
@@ -172,8 +162,6 @@ A ScrollView component that handles keyboard appearance and automatically scroll
 
 
 **Topics**：keyboard, react, react-components, react-native, scroll-view, scrollview-component
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Sublime Text 的 Emmet
 
 **Topics**：-
 
-
-
 ---
 
 ### 1408. prettier/eslint-config-prettier
@@ -228,8 +214,6 @@ Turns off all rules that are unnecessary or might conflict with Prettier.
 
 
 **Topics**：eslint, eslint-config, prettier, react
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Modern HTML Presentations
 
 **Topics**：-
 
-
-
 ---
 
 ### 1410. decosoftware/deco-ide
@@ -284,8 +266,6 @@ React Native IDE
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -313,8 +293,6 @@ a tiny and isomorphic URL router for JavaScript
 
 **Topics**：-
 
-
-
 ---
 
 ### 1412. wux-weapp/wux-weapp
@@ -338,9 +316,6 @@ a tiny and isomorphic URL router for JavaScript
 
 
 **Topics**：bem-css, mini-program, miniprogram, ui-design, weapp, weapp-demo, wechat-weapp, weixin, wux, wux-weapp, wuxui, wx-component, wxapp
-
-**中文Topics**：bem-css, 小程序, 小程序, 用户界面设计, 应用程序, 应用程序演示, 微信weapp, 微信, 某物, wux-weapp, wuxui, wx-组件, 擦拭
-
 
 ---
 
@@ -368,8 +343,6 @@ tap-producing test harness for node and browsers
 
 **Topics**：-
 
-
-
 ---
 
 ### 1414. kbrsh/moon
@@ -395,8 +368,6 @@ tap-producing test harness for node and browsers
 
 
 **Topics**：functional-programming, javascript, moon, ui
-
-
 
 ---
 
@@ -424,8 +395,6 @@ A light-weight, customizable lightbox plugin for jQuery
 
 **Topics**：-
 
-
-
 ---
 
 ### 1416. frontend-collective/react-sortable-tree
@@ -451,8 +420,6 @@ Drag-and-drop sortable component for nested data and hierarchies
 
 
 **Topics**：component, drag-and-drop, hierarchical-data, react, sortable, tree, tree-data
-
-
 
 ---
 
@@ -480,8 +447,6 @@ Drag-and-drop sortable component for nested data and hierarchies
 
 **Topics**：cookie-consent, cookie-policy, cookie-settings, cookieconsent, gdpr, javascript-plugin
 
-
-
 ---
 
 ### 1418. npm/node-semver
@@ -507,8 +472,6 @@ Node 的 semver 解析器（npm 使用的）
 
 
 **Topics**：npm-cli
-
-
 
 ---
 
@@ -536,8 +499,6 @@ Free UI Kits built on Bootstrap for any developer that wants to build a cool loo
 
 **Topics**：-
 
-
-
 ---
 
 ### 1420. greatsuspender/thegreatsuspender
@@ -563,8 +524,6 @@ A chrome extension for suspending all tabs to free up memory
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -592,8 +551,6 @@ FireBug for designers › Edit any webpage, in any state https://a.nerdy.dev/gim
 
 **Topics**：debugging-tool, design-tools, extension, inspector, toolkit, wsiwyg
 
-
-
 ---
 
 ### 1422. NomaDamas/k-skill
@@ -619,8 +576,6 @@ FireBug for designers › Edit any webpage, in any state https://a.nerdy.dev/gim
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -648,8 +603,6 @@ Node.js / JavaScript 代码样式指南。叉子并根据您的口味进行调�
 
 **Topics**：-
 
-
-
 ---
 
 ### 1424. balderdashy/waterline
@@ -675,8 +628,6 @@ An adapter-based ORM for Node.js  with support for mysql, mongo, postgres, mssql
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -704,8 +655,6 @@ MediaCMS 是一个现代的、功能齐全的开源视频和媒体 CMS，用 Pyt
 
 **Topics**：audio, cms, django, media, mediacms, open-source, react, rest-api, self-hosted, sharing, video, video-sharing
 
-
-
 ---
 
 ### 1426. JannisX11/blockbench
@@ -731,8 +680,6 @@ Blockbench - 低多边形 3D 模型编辑器
 
 
 **Topics**：3d, blockbench, electron, hytale, low-poly, minecraft, pixel-art
-
-
 
 ---
 
@@ -760,8 +707,6 @@ Distributed crawler powered by Headless Chrome
 
 **Topics**：chrome, chromium, crawler, crawling, headless-chrome, jquery, promise, puppeteer, scraper, scraping
 
-
-
 ---
 
 ### 1428. robinvdvleuten/vuex-persistedstate
@@ -787,8 +732,6 @@ Distributed crawler powered by Headless Chrome
 
 
 **Topics**：hacktoberfest, localstorage, plugin, storage, vue, vuex
-
-
 
 ---
 
@@ -816,8 +759,6 @@ Run Express and other Node.js frameworks on AWS Serverless technologies such as 
 
 **Topics**：alb, api-gateway, aws, aws-lambda, aws-serverless, dynamodb, express, express-js, expressjs, hacktoberfest, lambda, node, node-js, nodejs, sam, serverless, serverless-applications, serverless-express, serverless-framework, vendia
 
-
-
 ---
 
 ### 1430. mysticatea/npm-run-all
@@ -843,8 +784,6 @@ A CLI tool to run multiple npm-scripts in parallel or sequential.
 
 
 **Topics**：cli, cli-command, cli-commands, javascript, multi-platform, npm, npm-module, npm-package, npm-scripts, parallel, series
-
-
 
 ---
 
@@ -872,8 +811,6 @@ A full open source 3D graphics editor in the browser, with scene editor, coding 
 
 **Topics**：3d, editor, graph-editor, rendering, scene-graph, shaders, webapp, webgl, webtool
 
-
-
 ---
 
 ### 1432. s0md3v/AwesomeXSS
@@ -899,8 +836,6 @@ Awesome XSS stuff
 
 
 **Topics**：payload, payload-list, xss, xss-cheatsheet, xss-detection, xss-payloads
-
-
 
 ---
 
@@ -928,8 +863,6 @@ Zero 是一个用于简化 Web 开发的 Web 服务器。
 
 **Topics**：hmr, javascript, nodejs, react, ssr, typescript, vue, vuejs, zero
 
-
-
 ---
 
 ### 1434. LogRocket/redux-logger
@@ -955,8 +888,6 @@ Redux 记录器
 
 
 **Topics**：angular, react, redux, redux-logger, redux-middleware
-
-
 
 ---
 
@@ -984,8 +915,6 @@ An automated document analyzer for Paperless-ngx using OpenAI API, Ollama, Deeps
 
 **Topics**：ai, automation, gemma, llama, mistral, ollama, paperless, paperless-ngx, phi
 
-
-
 ---
 
 ### 1436. clinicjs/node-clinic
@@ -1011,8 +940,6 @@ Clinic.js 诊断您的 Node.js 性能问题
 
 
 **Topics**：nodejs
-
-
 
 ---
 
@@ -1040,8 +967,6 @@ A Soundcloud client built with React / Redux
 
 **Topics**：music, react, redux, soundcloud
 
-
-
 ---
 
 ### 1438. Soundnode/soundnode-app
@@ -1067,8 +992,6 @@ Soundnode 应用程序是桌面版 Soundcloud。使用 Electron、Angular.js 和
 
 
 **Topics**：angular, desktop-app, electron, javascript, music-player, nodejs, soundcloud
-
-
 
 ---
 
@@ -1096,8 +1019,6 @@ A CSS button library built using Sass and Compass
 
 **Topics**：-
 
-
-
 ---
 
 ### 1440. jsbin/jsbin
@@ -1123,8 +1044,6 @@ Collaborative JavaScript Debugging App
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1152,8 +1071,6 @@ LLM定制聊天机器人控制台 ⚡
 
 **Topics**：-
 
-
-
 ---
 
 ### 1442. Jannchie/Historical-ranking-data-visualization-based-on-d3.js
@@ -1179,8 +1096,6 @@ LLM定制聊天机器人控制台 ⚡
 
 
 **Topics**：bargraph, d3, data-visualization, visualization
-
-
 
 ---
 
@@ -1208,8 +1123,6 @@ Use full ES2015+ features to develop Node.js applications, Support TypeScript.
 
 **Topics**：koa, nodejs, thinkjs, typescript
 
-
-
 ---
 
 ### 1444. sachinchoolur/lightgallery.js
@@ -1235,8 +1148,6 @@ Full featured JavaScript image & video gallery. No dependencies
 
 
 **Topics**：animation, css-animations, gallery, html5-video, image-gallery, lightbox, lightbox-gallery-plugin, thumbnails, video-gallery, vimeo, youtube
-
-
 
 ---
 
@@ -1264,8 +1175,6 @@ Add content management functionality to any site - plug & play / headless / api-
 
 **Topics**：api-rest, backend, cms, cms-framework, cockpit, hacktoberfest, headless, headless-cms, javascript, php, riotjs
 
-
-
 ---
 
 ### 1446. dankogai/js-base64
@@ -1291,8 +1200,6 @@ JavaScript 的 Base64 实现
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1320,8 +1227,6 @@ JavaScript 的 Base64 实现
 
 **Topics**：cosplatfrom, cross-platform, downloader, flask, media-downloader, telegram-bot
 
-
-
 ---
 
 ### 1448. scottschiller/SoundManager2
@@ -1347,8 +1252,6 @@ A JavaScript Sound API supporting MP3, MPEG4 and HTML5 audio + RTMP, providing r
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1376,8 +1279,6 @@ A JavaScript Sound API supporting MP3, MPEG4 and HTML5 audio + RTMP, providing r
 
 **Topics**：customizable-templates, electron, electron-app, electron-react, electronjs, freelancer, freelancing, invoice, invoice-generator, invoice-pdf, invoice-template, invoicing-application, invoicing-software, react, react-app, react-redux, reactjs, receipt, taxes, webpack
 
-
-
 ---
 
 ### 1450. airbnb/hypernova
@@ -1404,8 +1305,6 @@ A service for server-side rendering your JavaScript views
 
 **Topics**：-
 
-
-
 ---
 
 ### 1451. QLHazyCoder/FlowPilot
@@ -1429,8 +1328,6 @@ Chrome扩展：支持Codex(自动开通plus账号) / kiro 注册、验证码获�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1458,8 +1355,6 @@ A browser extension to read medium.com articles for free without membership.
 
 **Topics**：chrome-extension, firefox-addon, javascript, medium
 
-
-
 ---
 
 ### 1453. imagemin/imagemin
@@ -1485,8 +1380,6 @@ Minify images seamlessly
 
 
 **Topics**：buffer, gif, imagemin, jpg, minify, nodejs, optimization, png, svg
-
-
 
 ---
 
@@ -1514,8 +1407,6 @@ An Easy and Fast WYSIWYG Editor
 
 **Topics**：coffeescript, javascript, rich-text-editor, wysiwyg, wysiwyg-editor
 
-
-
 ---
 
 ### 1455. brunosimon/folio-2019
@@ -1539,8 +1430,6 @@ An Easy and Fast WYSIWYG Editor
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1568,8 +1457,6 @@ Short id generator. Url-friendly. Non-predictable. Cluster-compatible.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1457. nadbm/react-datasheet
@@ -1595,8 +1482,6 @@ React 类似 Excel 的数据网格（表）组件
 
 
 **Topics**：component, grid, javascript, react, sheet, spreadsheet, table, tableau
-
-
 
 ---
 
@@ -1624,8 +1509,6 @@ Personal blockchain for Ethereum development
 
 **Topics**：blockchain, development, electron, ethereum, ganache, truffle
 
-
-
 ---
 
 ### 1459. brentvollebregt/auto-py-to-exe
@@ -1651,8 +1534,6 @@ Converts .py to .exe using a simple graphical interface
 
 
 **Topics**：automation, bundle, executable, package, py2exe, pyinstaller, python, python-to-exe
-
-
 
 ---
 
@@ -1680,8 +1561,6 @@ Autosize 是一个小型独立脚本，用于自动调整文本区域高度以�
 
 **Topics**：-
 
-
-
 ---
 
 ### 1461. jasonmayes/Real-Time-Person-Removal
@@ -1707,8 +1586,6 @@ Removing people from complex backgrounds in real time using TensorFlow.js in the
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1736,8 +1613,6 @@ Shower HTML 呈现引擎
 
 **Topics**：-
 
-
-
 ---
 
 ### 1463. chieffancypants/angular-loading-bar
@@ -1763,8 +1638,6 @@ A fully automatic loading / progress bar for your angular apps.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1792,8 +1665,6 @@ Node 的交互式 CLI 框架
 
 **Topics**：cli, interactive, node, shell
 
-
-
 ---
 
 ### 1465. u14app/deep-research
@@ -1819,8 +1690,6 @@ Use any LLMs (Large Language Models) for Deep Research. Support SSE API and MCP 
 
 
 **Topics**：anthropic, deep-research, deep-research-api, deepresearch, deepseek, gemini, grok, mcp-server, ollama, openai
-
-
 
 ---
 
@@ -1848,8 +1717,6 @@ A group of plugins for responsive tables.
 
 **Topics**：datatables, html, npm-package, responsive, rwd, table
 
-
-
 ---
 
 ### 1467. lihongxun945/jquery-weui
@@ -1874,9 +1741,6 @@ A group of plugins for responsive tables.
 
 **Topics**：jquery-weui, wechat, weui
 
-**中文Topics**：jquery-weui, 微信, 针织
-
-
 ---
 
 ### 1468. moshang-ax/lottery
@@ -1900,9 +1764,6 @@ A group of plugins for responsive tables.
 
 
 **Topics**：lottery, lucky, lucky-wheel, luckydraw, nodejs, prizes, threejs
-
-**中文Topics**：彩票, 幸运的, 幸运轮, 抽奖, nodejs, 奖品, 三个js
-
 
 ---
 
@@ -1930,8 +1791,6 @@ A group of plugins for responsive tables.
 
 **Topics**：ajax, fetch, polyfill, ponyfill, tiny, unfetch, xmlhttprequest
 
-
-
 ---
 
 ### 1470. regl-project/regl
@@ -1957,8 +1816,6 @@ A group of plugins for responsive tables.
 
 
 **Topics**：javascript, regl, webgl
-
-
 
 ---
 
@@ -1986,8 +1843,6 @@ AI for the Command Line
 
 **Topics**：-
 
-
-
 ---
 
 ### 1472. insin/nwb
@@ -2013,8 +1868,6 @@ A toolkit for React, Preact, Inferno & vanilla JS apps, React libraries and othe
 
 
 **Topics**：babel, inferno, javascript, karma, npm-module, preact, react, react-component, toolkit, webpack
-
-
 
 ---
 
@@ -2042,8 +1895,6 @@ A lightweight 3D physics engine written in JavaScript.
 
 **Topics**：javascript, physics-engine
 
-
-
 ---
 
 ### 1474. kevana/ui-for-docker
@@ -2069,8 +1920,6 @@ Docker 的 Web 界面，以前称为 DockerUI。该仓库未维护
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2098,8 +1947,6 @@ Docker 的 Web 界面，以前称为 DockerUI。该仓库未维护
 
 **Topics**：contributions, contributions-chart, github, octocat
 
-
-
 ---
 
 ### 1476. NirmalScaria/le-git-graph
@@ -2126,8 +1973,6 @@ Browser extension to add git graph to GitHub website.
 
 **Topics**：chrome-extension, collaborate, git-graph, github, hacktoberfest
 
-
-
 ---
 
 ### 1477. huluoyang/freecodecamp.cn
@@ -2151,8 +1996,6 @@ Browser extension to add git graph to GitHub website.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2180,8 +2023,6 @@ Browser extension to add git graph to GitHub website.
 
 **Topics**：andriod, ecmascript, ecmascript2015, ecosystem, es2015, es2017, es6, flux, front-end, graphql, immutablejs, ios, javascript, mobile, react, react-native, react-tutorial, reactjs, redux, relay
 
-
-
 ---
 
 ### 1479. spolu/breach_core
@@ -2207,8 +2048,6 @@ A Browser written in JS. Free. Modular. Hackable.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2236,8 +2075,6 @@ A benchmarking library. As used on jsPerf.com.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1481. yuche/vue-strap
@@ -2263,8 +2100,6 @@ Bootstrap components built with Vue.js
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2292,8 +2127,6 @@ JavaScript 中的 YouTube 视频下载器。
 
 **Topics**：node, scraper, video-downloader, youtube, youtube-downloader
 
-
-
 ---
 
 ### 1483. mustache-dev/Mario-Kart-3.js
@@ -2317,8 +2150,6 @@ JavaScript 中的 YouTube 视频下载器。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2346,8 +2177,6 @@ React.js Google 地图集成组件
 
 **Topics**：google-maps-javascript-api, react, react-styleguidist
 
-
-
 ---
 
 ### 1485. wandergis/coordtransform
@@ -2371,8 +2200,6 @@ React.js Google 地图集成组件
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2400,8 +2227,6 @@ React：JS 中的 CSS 技术比较
 
 **Topics**：css-in-js, cssinjs
 
-
-
 ---
 
 ### 1487. mpetroff/pannellum
@@ -2427,8 +2252,6 @@ Pannellum 是一个轻量级、免费、开源的网络全景查看器。
 
 
 **Topics**：javascript, library, panorama, webgl
-
-
 
 ---
 
@@ -2456,8 +2279,6 @@ JavaScript GIF 编码库
 
 **Topics**：-
 
-
-
 ---
 
 ### 1489. zarazhangrui/follow-builders
@@ -2483,8 +2304,6 @@ AI 构建者摘要 — 监控 X 和 YouTube 播客上的顶级 AI 构建者，�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2512,8 +2331,6 @@ AI 构建者摘要 — 监控 X 和 YouTube 播客上的顶级 AI 构建者，�
 
 **Topics**：animations, component, hamburger-menu, react, sidebar, transitions
 
-
-
 ---
 
 ### 1491. Th3Wall/Fakeflix
@@ -2539,8 +2356,6 @@ Not the usual clone that you can find on the web.
 
 
 **Topics**：firebase, react, react-hooks, react-hooks-form, react-router, redux, redux-persist, redux-saga, redux-thunk
-
-
 
 ---
 
@@ -2568,8 +2383,6 @@ React Native 中高性能可交互视图的实验实现
 
 **Topics**：-
 
-
-
 ---
 
 ### 1493. jamiewilson/form-to-google-sheets
@@ -2595,8 +2408,6 @@ Store HTML form submissions in Google Sheets.
 
 
 **Topics**：fetch-api, google-sheets, html-form, javascript, promise-polyfills
-
-
 
 ---
 
@@ -2624,8 +2435,6 @@ JSON Schema Based Editor
 
 **Topics**：bootstrap, editor, javascript, json, json-schema, json-schema-form
 
-
-
 ---
 
 ### 1495. lebab/lebab
@@ -2651,8 +2460,6 @@ Turn your ES5 code into readable ES6. Lebab does the opposite of what Babel does
 
 
 **Topics**：compiler, es2015, es6, javascript, lebab
-
-
 
 ---
 
@@ -2680,8 +2487,6 @@ JavaScript 的快速、小型颜色操作和转换
 
 **Topics**：color, javascript
 
-
-
 ---
 
 ### 1497. mozilla/rhino
@@ -2707,8 +2512,6 @@ Rhino 是完全用 Java 编写的 JavaScript 的开源实现
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2736,8 +2539,6 @@ A library and language for building parsers, interpreters, compilers, etc.
 
 **Topics**：compiler, grammars, javascript, parser, parsing, peg, typescript
 
-
-
 ---
 
 ### 1499. aimeos/aimeos
@@ -2764,8 +2565,6 @@ Integrated online shop based on Laravel and the Aimeos e-commerce framework for 
 
 **Topics**：aimeos, b2b, cart, e-commerce, e-commerce-platform, ecommerce, ecommerce-platform, laravel, laravel-admin, performance, php, seo, seo-friendly, seo-optimization, shop, shopping-cart, vue, vuejs
 
-
-
 ---
 
 ### 1500. sitespeedio/sitespeed.io
@@ -2791,8 +2590,6 @@ sitespeed.io 是一款用于全面 Web 性能分析的开源工具，使您能�
 
 
 **Topics**：metrics, monitoring, perfmatters, performance-analysis, performance-dashboard, performance-metrics, sitespeed, web, webperf
-
-
 
 ---
 

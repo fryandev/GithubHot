@@ -1,7 +1,7 @@
 # 区块链 - 第 1 页
 
 > 区块链 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **136** 个项目
 （第 1/2 页）
@@ -33,9 +33,6 @@
 
 **Topics**：audio, deep-learning, deepseek, gemma, glm, hacktoberfest, llm, machine-learning, model-hub, natural-language-processing, nlp, pretrained-models, python, pytorch, pytorch-transformers, qwen, speech-recognition, transformer, vlm
 
-**中文Topics**：音频, 深度学习, deepseek, gemma, glm, hacktoberfest, llm, 机器学习, 模型中心, 自然语言处理, nlp, 预训练模型, python, pytorch, pytorch-transformers, qwen, 语音识别, transformer, vlm
-
-
 ---
 
 ### 2. bitcoin/bitcoin
@@ -61,9 +58,6 @@ Bitcoin Core 集成/暂存树。
 
 
 **Topics**：bitcoin, c-plus-plus, cryptocurrency, cryptography, p2p
-
-**中文Topics**：bitcoin, c-plus-plus, cryptocurrency, cryptography, p2p
-
 
 ---
 
@@ -91,9 +85,6 @@ The repository for high quality TypeScript type definitions.
 
 **Topics**：definition, dts, hacktoberfest, types, typescript, typescript-definitions, typings
 
-**中文Topics**：definition, dts, hacktoberfest, types, typescript, typescript定义, typings
-
-
 ---
 
 ### 4. ethereum/go-ethereum
@@ -119,9 +110,6 @@ Go implementation of the Ethereum protocol
 
 
 **Topics**：blockchain, ethereum, geth, go, p2p
-
-**中文Topics**：区块链, ethereum, geth, go, p2p
-
 
 ---
 
@@ -149,9 +137,6 @@ Go implementation of the Ethereum protocol
 
 **Topics**：compiler, fuel, language, sway
 
-**中文Topics**：compiler, fuel, language, sway
-
-
 ---
 
 ### 6. docker/compose
@@ -177,9 +162,6 @@ Define and run multi-container applications with Docker
 
 
 **Topics**：docker, docker-compose, go, golang, orchestration
-
-**中文Topics**：docker, docker-compose, go, golang, orchestration
-
 
 ---
 
@@ -207,8 +189,6 @@ OpenZeppelin Contracts 是一个用于安全智能合约开发的库。
 
 **Topics**：ethereum, evm, security, smart-contracts, solidity
 
-
-
 ---
 
 ### 8. argotorg/solidity
@@ -234,8 +214,6 @@ Solidity，智能合约编程语言
 
 
 **Topics**：blockchain, cpp, ethereum, hacktoberfest, language, programming-language, smartcontracts, solidity
-
-
 
 ---
 
@@ -263,8 +241,6 @@ Mastering Bitcoin 3rd Edition - Programming the Open Blockchain
 
 **Topics**：bitcoin, bitcoin-api, blockchain, oreilly, oreilly-books
 
-
-
 ---
 
 ### 10. shardeum/shardeum
@@ -290,8 +266,6 @@ Shardeum 是一个基于 EVM 的自动缩放区块链
 
 
 **Topics**：blockchain, dapp, ethereum, evm, evm-blockchain, payments, sharding, typescript
-
-
 
 ---
 
@@ -319,8 +293,6 @@ Redefined chart library built with React and D3
 
 **Topics**：chart, charting-library, components, d3, data-visualisation, javascript, react, recharts, typescript, ui
 
-
-
 ---
 
 ### 12. ethereumbook/ethereumbook
@@ -346,8 +318,6 @@ Mastering Ethereum: 2nd Edition, by Andreas M. Antonopoulos, Gavin Wood, Carlo P
 
 
 **Topics**：blockchain, book, dapp, devp2p, embark, ethereum, oreilly, smart-contracts, solidity, token, truffle-framework, web3js
-
-
 
 ---
 
@@ -375,8 +345,6 @@ FHEVM，用于将全同态加密（FHE）与区块链应用程序集成的全栈
 
 **Topics**：blockchain, fhe, privacy
 
-
-
 ---
 
 ### 14. web3/web3.js
@@ -402,8 +370,6 @@ Collection of comprehensive TypeScript libraries for Interaction with the Ethere
 
 
 **Topics**：abi-decoders, abi-encoders, api, ethereum, javascript, typescript, web3, web3js
-
-
 
 ---
 
@@ -431,8 +397,6 @@ swagger-codegen 包含一个模板驱动引擎，通过解析 OpenAPI / Swagger 
 
 **Topics**：open-source, openapi-specification, openapi3, rest, rest-api, swagger, swagger-codegen, swagger-oss
 
-
-
 ---
 
 ### 16. basarat/typescript-book
@@ -459,8 +423,6 @@ swagger-codegen 包含一个模板驱动引擎，通过解析 OpenAPI / Swagger 
 
 **Topics**：free, open-source, typescript, typescript-book, typescript-community
 
-
-
 ---
 
 ### 17. chaozh/awesome-blockchain-cn
@@ -484,8 +446,6 @@ swagger-codegen 包含一个模板驱动引擎，通过解析 OpenAPI / Swagger 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -513,8 +473,6 @@ Haptic input knob with software-defined endstops and virtual detents
 
 **Topics**：-
 
-
-
 ---
 
 ### 19. MystenLabs/sui
@@ -540,8 +498,6 @@ Sui，具有高吞吐量、低延迟和由 Move 编程语言支持的面向资�
 
 
 **Topics**：blockchain, distributed-ledger-technology, move, smart-contracts
-
-
 
 ---
 
@@ -569,8 +525,6 @@ Web-Scale Blockchain for fast, secure, scalable, decentralized apps and marketpl
 
 **Topics**：bitcoin, blockchain, ledger, performance-blockchain, rust, rustc, solana
 
-
-
 ---
 
 ### 21. ethereum/EIPs
@@ -596,8 +550,6 @@ The Ethereum Improvement Proposal repository
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -625,8 +577,6 @@ ZeroNet - 使用比特币加密和 BitTorrent 网络的去中心化网站
 
 **Topics**：anonymity, anticensorship, bitcoin, bittorrent, decentralized, internet-freedom, p2p, python, realtime, tor, torrent, web
 
-
-
 ---
 
 ### 23. MetaMask/metamask-extension
@@ -652,8 +602,6 @@ ZeroNet - 使用比特币加密和 BitTorrent 网络的去中心化网站
 
 
 **Topics**：brave, chrome, dapp, dapp-developers, edge, ethereum, extension, firefox, opera
-
-
 
 ---
 
@@ -681,8 +629,6 @@ SubQuery 是一个开放、灵活、快速且通用的 web3 数据索引框架�
 
 **Topics**：-
 
-
-
 ---
 
 ### 25. aws/aws-cdk
@@ -708,8 +654,6 @@ AWS 云开发套件是一个用于在代码中定义云基础设施的框架
 
 
 **Topics**：aws, cloud-infrastructure, hacktoberfest, infrastructure-as-code, typescript
-
-
 
 ---
 
@@ -737,8 +681,6 @@ Bitcoin Improvement Proposals
 
 **Topics**：-
 
-
-
 ---
 
 ### 27. smartcontractkit/full-blockchain-solidity-course-js
@@ -764,8 +706,6 @@ Learn Blockchain, Solidity, and Full Stack Web3 Development with Javascript
 
 
 **Topics**：alchemy, blockchain, chainlink, dao, defi, eth-security-toolbox, ethereum, hardhat, ipfs, javascript, moralis, nextjs, nft, openzeppelin, reactjs, remix, smart-contracts, solidity, thegraphprotocol, typescript
-
-
 
 ---
 
@@ -793,8 +733,6 @@ Decentralized Autonomous Regulated Company (DARC), a company virtual machine tha
 
 **Topics**：-
 
-
-
 ---
 
 ### 29. mail-in-a-box/mailinabox
@@ -820,8 +758,6 @@ Mail-in-a-Box 通过定义一键式、易于部署的 SMTP+其他所有服务器
 
 
 **Topics**：email, mail, server, smtp
-
-
 
 ---
 
@@ -849,8 +785,6 @@ TensorRT LLM 为用户提供了易于使用的 Python API 来定义大型语言�
 
 **Topics**：blackwell, cuda, llm-serving, moe, pytorch
 
-
-
 ---
 
 ### 31. IBAX-io/go-ibax
@@ -876,8 +810,6 @@ An innovative Blockchain Protocol Platform, which everyone can deploy their own 
 
 
 **Topics**：assets, blockchain, cross-chain, decentralized-exchange, golang
-
-
 
 ---
 
@@ -905,8 +837,6 @@ The fastest JSON schema Validator. Supports JSON Schema draft-04/06/07/2019-09/2
 
 **Topics**：ajv, json-schema, validator
 
-
-
 ---
 
 ### 33. EOSIO/eos
@@ -932,8 +862,6 @@ An open source smart contract platform
 
 
 **Topics**：eosio
-
-
 
 ---
 
@@ -961,8 +889,6 @@ A bitcoin trading bot written in node - https://gekko.wizb.it/
 
 **Topics**：bitcoin, exchange, gekko, trading-bot, trading-strategies
 
-
-
 ---
 
 ### 35. smartcontractkit/full-blockchain-solidity-course-py
@@ -988,8 +914,6 @@ Ultimate Solidity, Blockchain, and Smart Contract - Beginner to Expert Full Cour
 
 
 **Topics**：blockchain, chainlink, dapp, ethereum, smart-contracts, solidity, web3
-
-
 
 ---
 
@@ -1017,8 +941,6 @@ Defines a common protocol for language servers.
 
 **Topics**：-
 
-
-
 ---
 
 ### 37. foundry-rs/foundry
@@ -1044,8 +966,6 @@ Foundry 是一个使用 Rust 编写的用于以太坊应用程序开发的速度
 
 
 **Topics**：alloy, blockchain, bytecode, compiler, compilers, dapp, eth, ethereum, evm, framework, fuzzing, ir, rust, smart-contracts, solidity, tempo, testing, tooling, toolkit, vyper
-
-
 
 ---
 
@@ -1073,8 +993,6 @@ Foundry 是一个使用 Rust 编写的用于以太坊应用程序开发的速度
 
 **Topics**：buidler, create-react-app, dapp, eth, ethereum, ethers, graph, react, scaffoldeth, scaffolding, solidity, uniswap
 
-
-
 ---
 
 ### 39. Chia-Network/chia-blockchain
@@ -1100,8 +1018,6 @@ Chia区块链python实现（全节点、农夫、收割机、时间领主、钱�
 
 
 **Topics**：blockchain, blockchain-network, chia, chia-blockchain, farmer, full-node, harvesters, peer, proof-of-space, proof-of-time, timelord, vdf, wallets
-
-
 
 ---
 
@@ -1129,8 +1045,6 @@ Free, open-source crypto trading bot, automated bitcoin / cryptocurrency trading
 
 **Topics**：algorithmic-trading, algotrading, bitcoin-trading, bitcoin-trading-bots, crypto, crypto-trading, crypto-trading-bots, crypto-trading-strategies, cryptocurrencies, cryptocurrency, cryptocurrency-trading-bots, free, open-source, quantitative-trading, trading, trading-algorithms, trading-bot, trading-platform, trading-strategies, trading-systems
 
-
-
 ---
 
 ### 41. Theano/Theano
@@ -1156,8 +1070,6 @@ Theano 是一个 Python 库，可让您有效地定义、优化和评估涉及�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1185,8 +1097,6 @@ Electrum Bitcoin Wallet
 
 **Topics**：bitcoin, bitcoin-wallet, electrum, lightning, lightning-network, python
 
-
-
 ---
 
 ### 43. ethereum/ethereum-org-website
@@ -1212,8 +1122,6 @@ Ethereum.org 是以太坊社区的主要在线资源。
 
 
 **Topics**：blockchain, chakra-ui, ethereum, nextjs, react, typescript, web3
-
-
 
 ---
 
@@ -1241,8 +1149,6 @@ Algorithmic trading and quantitative trading open source platform to develop tra
 
 **Topics**：algorithmic-trading, algorithmic-trading-engine, backtesting, bitcoins, broker, brokers, c-sharp, crypto, cryptocurrency, finance, fixprotocol, forex, hft-trading, interactive-brokers, quantitative-finance, stocks, trading, trading-platform, trading-robots, trading-strategies
 
-
-
 ---
 
 ### 45. squizlabs/PHP_CodeSniffer
@@ -1268,8 +1174,6 @@ PHP_CodeSniffer 对 PHP 文件进行标记并检测是否违反一组已定义�
 
 
 **Topics**：automation, cli, coding-standards, php, qa, static-analysis
-
-
 
 ---
 
@@ -1297,8 +1201,6 @@ Framework for building performant, customizable blockchains with native interope
 
 **Topics**：blockchain, cometbft, cosmos-sdk, cryptocurrency, go, golang, tendermint
 
-
-
 ---
 
 ### 47. OffcierCia/DeFi-Developer-Road-Map
@@ -1324,8 +1226,6 @@ DeFi 开发者路线图是一本精心策划的开发者手册，其中包括用
 
 
 **Topics**：awesome, awesome-list, blockchain, curated-list, defi, ethereum, knowledge-base, roadmap, smart-contracts, solidity
-
-
 
 ---
 
@@ -1353,8 +1253,6 @@ An elegant home server OS. Run OpenClaw, store your files and photos, run a Bitc
 
 **Topics**：bitcoin, docker, home-server, homeserver, lightning, openclaw, personal-server, raspberry-pi, raspberrypi, self-hosted, self-hosting, selfhosted
 
-
-
 ---
 
 ### 49. jnv/lists
@@ -1380,8 +1278,6 @@ The definitive list of lists (of lists) curated on GitHub and elsewhere
 
 
 **Topics**：awesome, awesome-list, curated-lists, lists, resources
-
-
 
 ---
 
@@ -1409,8 +1305,6 @@ WasmEdge 是一个轻量级、高性能且可扩展的 WebAssembly 运行时，�
 
 **Topics**：artificial-intelligence, cloud, cloud-native, cncf, container, docker, edge-computing, ewasm, hacktoberfest, hacktoberfest2023, kubernetes, rust-lang, serverless, wasm, webassembly
 
-
-
 ---
 
 ### 51. googleapis/googleapis
@@ -1436,8 +1330,6 @@ Google API 的公共接口定义。
 
 
 **Topics**：protocol-buffers
-
-
 
 ---
 
@@ -1465,8 +1357,6 @@ Substrate：区块链创新者的平台
 
 **Topics**：blockchain, client, node, parity, polkadot, substrate
 
-
-
 ---
 
 ### 53. charmbracelet/lipgloss
@@ -1492,8 +1382,6 @@ Style definitions for nice terminal layouts 👄
 
 
 **Topics**：cli, go, golang, hacktoberfest, layout, style, tui
-
-
 
 ---
 
@@ -1521,8 +1409,6 @@ Python 中的简单区块链
 
 **Topics**：bitcoin, blockchain, cryptocurrency, flask, python
 
-
-
 ---
 
 ### 55. ethereum-optimism/optimism
@@ -1548,8 +1434,6 @@ Optimism is Ethereum, scaled.
 
 
 **Topics**：ethereum, l2-scaling, optimism, ovm, rollup
-
-
 
 ---
 
@@ -1577,8 +1461,6 @@ Aptos 是一个 Layer 1 区块链，旨在通过更好的技术和用户体验�
 
 **Topics**：aptos, blockchain, blockchain-network, move, smart-contracts
 
-
-
 ---
 
 ### 57. ethers-io/ethers.js
@@ -1605,9 +1487,6 @@ Complete Ethereum library and wallet implementation in JavaScript.
 
 **Topics**：blockchain, ethereum, ethers, javascript, typescript, web3
 
-**中文Topics**：blockchain, 以太坊, 醚类, javascript, typescript, web3
-
-
 ---
 
 ### 58. QuipNetwork/ethereum-sdk
@@ -1631,8 +1510,6 @@ Complete Ethereum library and wallet implementation in JavaScript.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1660,8 +1537,6 @@ Mockery 是一个简单而灵活的 PHP 模拟对象框架，可用于 PHPUnit�
 
 **Topics**：mock, mockery, mocking, php, phpunit, stub, test-doubles
 
-
-
 ---
 
 ### 60. capstone-engine/capstone
@@ -1687,8 +1562,6 @@ Capstone disassembly/disassembler framework for ARM, ARM64 (ARMv8), Alpha, BPF, 
 
 
 **Topics**：arm, arm64, bpf, disassembler, ethereum, framework, m0s65xx, m680x, m68k, mips, powerpc, reverse-engineering, riscv, security, sparc, systemz, tms320c64x, webassembly, x86, x86-64
-
-
 
 ---
 
@@ -1716,8 +1589,6 @@ Hardhat 是一个用于编译、部署、测试和调试以太坊软件的开发
 
 **Topics**：blockchain, dapps, debugging, ethereum, javascript, smart-contracts, solidity, task-runner, tooling, typescript
 
-
-
 ---
 
 ### 62. tilt-dev/tilt
@@ -1743,8 +1614,6 @@ Define your dev environment as code. For microservice apps on Kubernetes.
 
 
 **Topics**：development-environment, kubernetes
-
-
 
 ---
 
@@ -1772,8 +1641,6 @@ Implementation of popular deep learning networks with TensorRT network definitio
 
 **Topics**：arcface, crnn, detr, mnasnet, mobilenetv2, mobilenetv3, resnet, retinaface, squeezenet, swin-transformer, tensorrt, yolo11, yolov3, yolov3-spp, yolov4, yolov5, yolov7, yolov8, yolov9
 
-
-
 ---
 
 ### 64. btcpayserver/btcpayserver
@@ -1799,8 +1666,6 @@ Accept Bitcoin payments. Free, open-source & self-hosted, Bitcoin payment proces
 
 
 **Topics**：bitcoin, bitcoin-payment-gateway, bitcoin-payment-processor, crowdfunding, lightning-network, payment-gateway, point-of-sale, selfhosted
-
-
 
 ---
 
@@ -1828,8 +1693,6 @@ An alternative full node bitcoin implementation written in Go (golang)
 
 **Topics**：bitcoin, btcd, hacktoberfest
 
-
-
 ---
 
 ### 66. ethereum/mist
@@ -1855,8 +1718,6 @@ An alternative full node bitcoin implementation written in Go (golang)
 
 
 **Topics**：blockchain, browser, electron, ethereum, geth, meteor, web3
-
-
 
 ---
 
@@ -1884,8 +1745,6 @@ Checks whether Kubernetes is deployed according to security best practices as de
 
 **Topics**：cis-benchmark, cis-kubernetes-benchmark, cis-security, hacktoberfest, kube-bench, kubernetes, kubernetes-security, openshift
 
-
-
 ---
 
 ### 68. yeasy/blockchain_guide
@@ -1911,8 +1770,6 @@ Introduce technologies on blockchain and distributed ledger, from theory to prac
 
 
 **Topics**：bitcoin, blockchain, book, distributed-ledger, distributed-system, ethereum, fintech, hyperledger, technology
-
-
 
 ---
 
@@ -1940,8 +1797,6 @@ A guide to smart contract security best practices
 
 **Topics**：blockchain, documentation, ethereum, security, smart-contracts, solidity
 
-
-
 ---
 
 ### 70. LiuBoyu/blockchain
@@ -1965,9 +1820,6 @@ A guide to smart contract security best practices
 
 
 **Topics**：blockchain
-
-**中文Topics**：blockchain
-
 
 ---
 
@@ -1995,8 +1847,6 @@ Growth Engineering: The Definitive Guide。全栈增长工程师指南
 
 **Topics**：back-end, book, ebook, free-book, freebook, frontend, full-stack, fullstack, github, github-books, growth, growth-hacking, phodal, repractise
 
-
-
 ---
 
 ### 72. anders94/blockchain-demo
@@ -2022,8 +1872,6 @@ A web-based demonstration of blockchain concepts.
 
 
 **Topics**：bitcoin, blockchain, blockchain-technology
-
-
 
 ---
 
@@ -2051,8 +1899,6 @@ reconFTW 是一款旨在通过运行最佳工具集来执行扫描和查找漏�
 
 **Topics**：bug-bounty, bugbounty, bugbounty-tool, dns, hacking, nuclei, osint, penetration-testing, pentest, pentest-tool, pentesting, recon, reconnaissance, scanner, security, security-tools, subdomain, subdomain-enumeration, vulnerabilities
 
-
-
 ---
 
 ### 74. homarr-labs/dashboard-icons
@@ -2078,8 +1924,6 @@ Your definitive source for dashboard icons.
 
 
 **Topics**：dashboard, dashboard-icons, dashy, docker, heimdall, homarr, homepage, homer, icons, self-hosted, selfhosted
-
-
 
 ---
 
@@ -2107,8 +1951,6 @@ Kubernetes 虚拟化 API 和运行时，用于定义和管理虚拟机。
 
 **Topics**：hacktoberfest, kubernetes, libvirt, virtualization, vms
 
-
-
 ---
 
 ### 76. openethereum/parity-ethereum
@@ -2134,8 +1976,6 @@ The fast, light, and robust client for Ethereum-like networks.
 
 
 **Topics**：blockchain, client, ethereum, node, rust
-
-
 
 ---
 
@@ -2163,8 +2003,6 @@ Defines an object-oriented layer for the HTTP specification
 
 **Topics**：component, php, symfony, symfony-component
 
-
-
 ---
 
 ### 78. Uniswap/v3-core
@@ -2190,8 +2028,6 @@ Defines an object-oriented layer for the HTTP specification
 
 
 **Topics**：automated-market-maker, core, ethereum, smart-contracts
-
-
 
 ---
 
@@ -2219,8 +2055,6 @@ A javascript Bitcoin library for node.js and browsers.
 
 **Topics**：bitcoin, bitcoinjs, bitcoinjs-lib, browserify, javascript, nodejs
 
-
-
 ---
 
 ### 80. ethereum-mining/ethminer
@@ -2246,8 +2080,6 @@ Ethereum miner with OpenCL, CUDA and stratum support
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2275,8 +2107,6 @@ Modular, contributor-friendly and blazing-fast implementation of the Ethereum pr
 
 **Topics**：blockchain, contributor-friendly, distributed-systems, ethereum, execution-layer, modular, p2p, rust
 
-
-
 ---
 
 ### 82. zsh-users/zsh-completions
@@ -2302,8 +2132,6 @@ Zsh 的附加完成定义。
 
 
 **Topics**：completion, shell, zsh, zsh-completions
-
-
 
 ---
 
@@ -2331,8 +2159,6 @@ Systems design is the process of defining the architecture, modules, interfaces,
 
 **Topics**：-
 
-
-
 ---
 
 ### 84. blockscout/blockscout
@@ -2358,8 +2184,6 @@ Blockchain explorer for Ethereum based network and a tool for inspecting and ana
 
 
 **Topics**：blockchain, elixir, ethereum, explorer
-
-
 
 ---
 
@@ -2387,8 +2211,6 @@ A library for working with Bitcoin
 
 **Topics**：bech32, bip141, bip143, bip144, bip173, bip32, bip37, bip70, bitcoin, bitcoinj, blockchain, java, library, segwit, taproot
 
-
-
 ---
 
 ### 86. wevm/wagmi
@@ -2414,8 +2236,6 @@ Reactive primitives for Ethereum apps
 
 
 **Topics**：dapp, ethereum, hooks, react, typescript, viem, vue, wagmi, web3
-
-
 
 ---
 
@@ -2443,8 +2263,6 @@ Reproduce DeFi hacked incidents using Foundry.
 
 **Topics**：defi, ethereum, foundry, solidity, web3
 
-
-
 ---
 
 ### 88. matter-labs/zksync
@@ -2471,8 +2289,6 @@ zkSync：以太坊的去信任扩展和隐私引擎
 
 **Topics**：team-core
 
-
-
 ---
 
 ### 89. refly-ai/refly
@@ -2494,12 +2310,10 @@ zkSync：以太坊的去信任扩展和隐私引擎
 The first open-source agent skills builder. Define skills by vibe workflow, run on Claude Code, Cursor, Codex & more. Build Clawdbot 🦞· APIs for Lovable · Bots for Slack & Lark/Feishu · Skills are infrastructure, not prompts.
 
 **中文简介**：
-第一个开源代理技能构建器。通过氛围工作流程定义技能，在 Claude Code、Cursor、Codex 等上运行。构建 Clawdbot 🦞· Lovable 的 API · Slack & Lark/Fishu 的机器人 · 技能是基础设施，而不是提示。
+第一个开源agent skill构建器。通过氛围工作流程定义技能，在 Claude Code、Cursor、Codex 等上运行。构建 Clawdbot 🦞· Lovable 的 API · Slack & Lark/Fishu 的机器人 · 技能是基础设施，而不是提示。
 
 
 **Topics**：agent, agent-skills, automation, claude, clawdbot, codex, cursor, lark-bot, lovable, n8n-alternative, skills, skills-builder, slack, slack-bot, vibe-coding, vibe-workflow, workflow
-
-
 
 ---
 
@@ -2527,8 +2341,6 @@ Emulator for rapid prototyping of Software Defined Networks
 
 **Topics**：emulator, linux, mininet, network-namespaces, openflow, python, sdn
 
-
-
 ---
 
 ### 91. coroot/coroot
@@ -2554,8 +2366,6 @@ Coroot 是一款开源可观察性和 APM 工具，具有人工智能驱动的�
 
 
 **Topics**：ai, alerting, apm, dashboard, database-monitoring, distributed-tracing, ebpf, metrics, microservice, monitoring, observability, prometheus, service-map, slo, sre, tracing
-
-
 
 ---
 
@@ -2583,8 +2393,6 @@ DeepLabCut 的正式实施：通过深度学习对所有动物（包括动物）
 
 **Topics**：animal-pose-estimation, behavior-analysis, deep-learning, deeplabcut, feature-detectors, keypoint-detection, keypoint-tracking, labeling-tool, pose-estimation, toolbox
 
-
-
 ---
 
 ### 93. umdjs/umd
@@ -2610,8 +2418,6 @@ UMD (Universal Module Definition) patterns for JavaScript modules that work ever
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2639,8 +2445,6 @@ A simple RPC framework with protobuf service definitions
 
 **Topics**：go, protobuf, rpc, twirp
 
-
-
 ---
 
 ### 95. Lona/Lona
@@ -2666,8 +2470,6 @@ A tool for defining design systems and using them to generate cross-platform UI 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2695,8 +2497,6 @@ A full stack for bitcoin and blockchain-based applications
 
 **Topics**：-
 
-
-
 ---
 
 ### 97. slowmist/Blockchain-dark-forest-selfguard-handbook
@@ -2722,8 +2522,6 @@ Blockchain dark forest selfguard handbook. Master these, master the security of 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2751,8 +2549,6 @@ A python interface for interacting with the Ethereum blockchain and ecosystem.
 
 **Topics**：-
 
-
-
 ---
 
 ### 99. LFDT-web3j/web3j
@@ -2779,8 +2575,6 @@ Lightweight Java and Android library for integration with Ethereum clients
 
 **Topics**：android, blockchain, ether, ethereum, java, reactivex, rxjava, smart-contract-tools, smart-contracts, solidity
 
-
-
 ---
 
 ### 100. Uniswap/web3-react
@@ -2806,8 +2600,6 @@ A simple, maximally extensible, dependency minimized framework for building mode
 
 
 **Topics**：dapp, ethereum, javascript, typescript, web3
-
-
 
 ---
 

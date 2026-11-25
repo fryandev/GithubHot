@@ -1,7 +1,7 @@
 # ⭐⭐ 非常热门 - 第 20 页
 
 > ⭐⭐ 非常热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2006** 个项目
 （第 20/21 页）
@@ -33,8 +33,6 @@ Skills Catalog for Codex
 
 **Topics**：-
 
-
-
 ---
 
 ### 1902. iv-org/invidious
@@ -60,8 +58,6 @@ Invidious 是 YouTube 的替代前端
 
 
 **Topics**：agplv3, hacktoberfest, invidious, libre, video, watch, youtube, youtube-video
-
-
 
 ---
 
@@ -89,8 +85,6 @@ A collection of common interactive command line user interfaces.
 
 **Topics**：cli, command-line, javascript, javascript-library, node-js, nodejs, prompt, typescript
 
-
-
 ---
 
 ### 1904. FiloSottile/age
@@ -116,8 +110,6 @@ A simple, modern and secure encryption tool (and Go library) with small explicit
 
 
 **Topics**：age-encryption, built-at-rc
-
-
 
 ---
 
@@ -145,8 +137,6 @@ A simple, modern and secure encryption tool (and Go library) with small explicit
 
 **Topics**：artificial-intelligence, cipher, cpp, cryptography, ctf, ctf-tools, cyberchef-magic, decryption, deep-neural-network, encodings, encryptions, hacking, hacktoberfest, hashes, natural-language-processing, pentesting, python
 
-
-
 ---
 
 ### 1906. chaitin/SafeLine
@@ -172,8 +162,6 @@ SafeLine 是一个自托管 WAF（Web 应用程序防火墙）/反向代理，�
 
 
 **Topics**：api-gateway, application-security, appsec, blueteam, bruteforce, captcha, cve, cybersecurity, firewall, hackers, http-flood, security, self-hosted, sql-injection, vulnerability, waf, web-application-firewall, web-security, websecurity, xss
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Turn (almost) any Python command line program into a full GUI application with o
 
 **Topics**：-
 
-
-
 ---
 
 ### 1908. XiaoMi/ha_xiaomi_home
@@ -228,8 +214,6 @@ Xiaomi Home Integration for Home Assistant
 
 
 **Topics**：home-assistant, home-assistant-integration, miot, miot-devices, smart-home, xiaomi, xiaomi-smart-home
-
-
 
 ---
 
@@ -257,8 +241,6 @@ A query builder for PostgreSQL, MySQL, CockroachDB, SQL Server, SQLite3 and Orac
 
 **Topics**：javascript, knex, mysql, postgresql, sql, sqlite3
 
-
-
 ---
 
 ### 1910. be5invis/Iosevka
@@ -284,8 +266,6 @@ Versatile typeface for code, from code.
 
 
 **Topics**：font, iosevka, ligatures, monospace-font, opentype-features, programming-font, programming-ligatures, typeface
-
-
 
 ---
 
@@ -313,8 +293,6 @@ Web 扩展，用于在单个 HTML 文件中保存完整网页的忠实副本
 
 **Topics**：annotations, archive, archiver, auto-save, browser, chrome, chrome-extension, cli, firefox, firefox-addon, javascript, offline-reading, osint, puppeteer, screenshot, selenium, self-extracting, self-extracting-zip, snapshot, web-clipper
 
-
-
 ---
 
 ### 1912. xtermjs/xterm.js
@@ -340,8 +318,6 @@ A terminal for the web
 
 
 **Topics**：console, development, javascript, pty, ssh, terminal, terminal-emulators, tty, typescript, vt100, webgl, xterm
-
-
 
 ---
 
@@ -369,8 +345,6 @@ Postgres 的开源向量相似度搜索
 
 **Topics**：approximate-nearest-neighbor-search, nearest-neighbor-search
 
-
-
 ---
 
 ### 1914. hapijs/joi
@@ -396,8 +370,6 @@ The most powerful data validation library for JS
 
 
 **Topics**：hapi, javascript, schema, validation
-
-
 
 ---
 
@@ -425,8 +397,6 @@ Go language library for reading and writing Microsoft Excel™ (XLAM / XLSM / XL
 
 **Topics**：agent, ai, analytics, chart, ecma-376, excel, excelize, formula, go, mcp, microsoft, office, ooxml, spreadsheet, statistics, table, vba, visualization, xlsx, xml
 
-
-
 ---
 
 ### 1916. google-research/timesfm
@@ -452,8 +422,6 @@ TimesFM（时间序列基础模型）是 Google Research 开发的用于时间�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -481,8 +449,6 @@ Security Guide for Developers
 
 **Topics**：api, books, security, security-book, security-checklist
 
-
-
 ---
 
 ### 1918. WeNeedHome/SummaryOfLoanSuspension
@@ -506,8 +472,6 @@ Security Guide for Developers
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -535,8 +499,6 @@ Lit 是一个简单的库，用于构建快速、轻量级的 Web 组件。
 
 **Topics**：html-templates, lit, lit-element, lit-html
 
-
-
 ---
 
 ### 1920. FreeTubeApp/FreeTube
@@ -562,8 +524,6 @@ An Open Source YouTube app for privacy
 
 
 **Topics**：freetube, privacy, subscriptions, video, videos, youtube
-
-
 
 ---
 
@@ -591,8 +551,6 @@ fugitive.vim：一个非常棒的 Git 包装器，它应该是非法的
 
 **Topics**：-
 
-
-
 ---
 
 ### 1922. graphql/graphql-js
@@ -618,8 +576,6 @@ JavaScript 的 GraphQL 参考实现
 
 
 **Topics**：graphql, graphql-js
-
-
 
 ---
 
@@ -647,8 +603,6 @@ A Swift Autolayout DSL for iOS & OS X
 
 **Topics**：auto, autolayout, cocoapods, constraints, dsl, layout, snapkit, swift, ui, xcode
 
-
-
 ---
 
 ### 1924. gitui-org/gitui
@@ -674,8 +628,6 @@ Blazing 💥 fast terminal-ui for git written in rust 🦀
 
 
 **Topics**：async, bash, command-line-interface, command-line-tool, git, hacktoberfest, rust, terminal, tui
-
-
 
 ---
 
@@ -703,8 +655,6 @@ A self hosted virtual browser that runs in docker and uses WebRTC.
 
 **Topics**：docker, golang, media-streaming, remote-control, remote-desktop, self-hosted, virtual-browser, vue, webrtc
 
-
-
 ---
 
 ### 1926. guidance-ai/guidance
@@ -730,8 +680,6 @@ A guidance language for controlling large language models.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -759,8 +707,6 @@ Filament 是一个基于物理的实时渲染引擎，适用于 Android、iOS、
 
 **Topics**：3d-graphics, android, gltf, gltf-viewer, graphics, metal, opengl, opengl-es, pbr, real-time, vulkan, wasm, webgl
 
-
-
 ---
 
 ### 1928. yjs/yjs
@@ -786,8 +732,6 @@ Shared data types for building collaborative software
 
 
 **Topics**：collaboration, collaborative-editing, crdt, decentralized, offline-first, p2p, peer-to-peer, realtime, shared-editing, yjs
-
-
 
 ---
 
@@ -815,8 +759,6 @@ Temporal service
 
 **Topics**：cronjob-scheduler, distributed-cron, distributed-systems, durable-execution, golang, microservice-framework, microservice-orchestration, microservices-architecture, orchestrator, service-bus, service-fabric, workflow-automation, workflow-engine, workflow-management, workflow-management-system, workflows
 
-
-
 ---
 
 ### 1930. teableio/teable
@@ -843,8 +785,6 @@ Temporal service
 
 **Topics**：airtable, airtable-alternative, app-builder, database, internal-tool, low-code, no-code, nocode, postgres, postgresql, realtime, spreadsheet, sqlite
 
-
-
 ---
 
 ### 1931. Meituan-Dianping/mpvue
@@ -868,9 +808,6 @@ Temporal service
 
 
 **Topics**：mini, mpvue, vue, weapp, wxmp
-
-**中文Topics**：小型的, 姆普埃, vue, 应用程序, 瓦克斯米普
-
 
 ---
 
@@ -898,8 +835,6 @@ PHP 单元测试框架。
 
 **Topics**：php, phpunit, testing-tools
 
-
-
 ---
 
 ### 1933. LiLittleCat/awesome-free-chatgpt
@@ -925,8 +860,6 @@ PHP 单元测试框架。
 
 
 **Topics**：awesome, awesome-list, chat, chatgpt, free, freechatgpt
-
-
 
 ---
 
@@ -954,8 +887,6 @@ gpt-oss-120b 和 gpt-oss-20b 是 OpenAI 的两个开放权重语言模型
 
 **Topics**：-
 
-
-
 ---
 
 ### 1935. oxc-project/oxc
@@ -981,8 +912,6 @@ gpt-oss-120b 和 gpt-oss-20b 是 OpenAI 的两个开放权重语言模型
 
 
 **Topics**：compiler, javascript, linter, minifier, parser, transpiler, typescript
-
-
 
 ---
 
@@ -1010,8 +939,6 @@ gpt-oss-120b 和 gpt-oss-20b 是 OpenAI 的两个开放权重语言模型
 
 **Topics**：agentic-analytics, agents, ai, analytics, bi, bigquery, business-intelligence, businessintelligence, conversational-analytics, cube, databricks, embedded-analytics, headless-bi, mysql, postgresql, rust, semantic-layer, snowflake, sql
 
-
-
 ---
 
 ### 1937. bloc97/Anime4K
@@ -1037,8 +964,6 @@ A High-Quality Real Time Upscaler for Anime Video
 
 
 **Topics**：anime, anime-upscaling, anime4k, cnn, computer-graphics, convolutional-neural-networks, denoising-algorithms, neural-networks, super-resolution, upsampling, upscaling, video, video-processing
-
-
 
 ---
 
@@ -1066,8 +991,6 @@ A High-Quality Real Time Upscaler for Anime Video
 
 **Topics**：compiler, erlang, gleam, programming-language, statically-typed
 
-
-
 ---
 
 ### 1939. marimo-team/marimo
@@ -1093,8 +1016,6 @@ Python 的反应式笔记本 — 运行可重复的实验，使用 SQL 查询，
 
 
 **Topics**：artificial-intelligence, dag, data-science, data-visualization, dataflow, developer-tools, machine-learning, notebooks, pipeline, python, reactive, sql, web-app
-
-
 
 ---
 
@@ -1122,8 +1043,6 @@ Console for mobile browsers
 
 **Topics**：console, debugger, developer-tools, eruda, mobile
 
-
-
 ---
 
 ### 1941. mihonapp/mihon
@@ -1149,8 +1068,6 @@ Free and open source manga reader for Android
 
 
 **Topics**：android, kotlin, manga, manga-downloader, manga-reader, mangadownloader, mangareader, tachiyomi, tachiyomi-alternative
-
-
 
 ---
 
@@ -1178,8 +1095,6 @@ Readest 是一款功能丰富的现代电子书阅读器，专为狂热读者而
 
 **Topics**：android, calibre, cross-platform, ebook, ebook-reader, epub, foliate, ios, koplugin, koreader, linux, nextjs, opds, pdf, reader, sync, tauri, tts, webdav, windows
 
-
-
 ---
 
 ### 1943. eza-community/eza
@@ -1205,8 +1120,6 @@ ls 的现代替代品
 
 
 **Topics**：color, command-line, files, hacktoberfest, icons, ls, nerd-fonts, rust, terminal, tools
-
-
 
 ---
 
@@ -1234,8 +1147,6 @@ ls 的现代替代品
 
 **Topics**：bootstrap, eslint, flow, heroku, immutablejs, javascript, jest, jss, nodemon, pm2, react, react-router, redux, server-side-rendering, sinon, socket-io, stack, tutorial, webpack, yarn
 
-
-
 ---
 
 ### 1945. avajs/ava
@@ -1262,8 +1173,6 @@ Node.js 测试运行器让您充满信心地进行开发🚀
 
 **Topics**：assert, async, async-functions, ava, cli, cli-app, concurrency, javascript, node, nodejs, performance, tap, tdd, test-framework, test-runner, testing, unicorns, unit-testing
 
-
-
 ---
 
 ### 1946. Dujltqzv/Some-Many-Books
@@ -1287,8 +1196,6 @@ Node.js 测试运行器让您充满信心地进行开发🚀
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1316,8 +1223,6 @@ Create beautiful slides on the web using a coding agent's frontend skills
 
 **Topics**：ai-slides, anthropic, claude, claude-code, claude-skill, generative-ui, html, presentation, slides, vibe-coding
 
-
-
 ---
 
 ### 1948. jarun/nnn
@@ -1343,8 +1248,6 @@ n³ 非正统的终端文件管理器
 
 
 **Topics**：android, batch-rename, c, cli, command-line, developer-tools, disk-usage, file-manager, file-preview, file-search, filesystem, launcher, multi-platform, ncurses, productivity, raspberry-pi, terminal, tui, vim, wsl
-
-
 
 ---
 
@@ -1372,8 +1275,6 @@ The Crystal Programming Language
 
 **Topics**：compiler, crystal, crystal-language, hacktoberfest, programming-language
 
-
-
 ---
 
 ### 1950. datalab-to/surya
@@ -1399,8 +1300,6 @@ OCR、布局分析、阅读顺序、90 多种语言的表格识别
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1428,8 +1327,6 @@ Monospaced font family for user interface and coding environments
 
 **Topics**：afdko, fonts, opentype-fonts, otf, ttf-fonts, variable-fonts
 
-
-
 ---
 
 ### 1952. SpotX-Official/SpotX
@@ -1455,8 +1352,6 @@ SpotX 修补程序用于修补桌面版 Spotify
 
 
 **Topics**：adblock, spotify, spotify-ad-blocker, spotify-ad-free, spotify-adblocker, spotify-ads, spotify-desktop, spotify-desktop-client, spotify-no-ads, spotify-no-update, spotify-windows, windows
-
-
 
 ---
 
@@ -1484,8 +1379,6 @@ Rust 的极简机器学习框架
 
 **Topics**：-
 
-
-
 ---
 
 ### 1954. samber/lo
@@ -1512,8 +1405,6 @@ Rust 的极简机器学习框架
 
 **Topics**：constraints, contract, filterable, foldable, functional, generics, go, golang, lodash, programming, typesafe
 
-
-
 ---
 
 ### 1955. ayangweb/BongoCat
@@ -1537,9 +1428,6 @@ Rust 的极简机器学习框架
 
 
 **Topics**：bongo-cat, bongocat, cross-platform, desktop-app, desktop-pet, linux, macos, pet, pet-project, rust, tauri, tauri-app, windows
-
-**中文Topics**：邦戈猫, 邦戈猫, 跨平台, 桌面应用程序, 桌面宠物, linux, macos, 宠物, 宠物项目, rust, 困难, tauri应用程序, windows
-
 
 ---
 
@@ -1567,8 +1455,6 @@ UI Library for Design Engineers. Animated components and effects you can copy an
 
 **Topics**：components, framer-motion, nextjs, react, shadcn-ui, tailwindcss, typescript
 
-
-
 ---
 
 ### 1957. anderspitman/awesome-tunneling
@@ -1594,8 +1480,6 @@ ngrok、Cloudflare Tunnel、Tailscale 和 ZeroTier 替代品以及其他隧道�
 
 
 **Topics**：nebula, ngrok, ngrok-alternative, self-hosted, ssh, tailscale, tailscale-alternative, tunnel-proxy, tunneling, zerotier
-
-
 
 ---
 
@@ -1623,8 +1507,6 @@ CSS很强大，不需要JS也能做很多事情。
 
 **Topics**：accordion, burger-menu, carousel, counter, css, font, game, hacktoberfest, javascript, popover, textfield, tooltip, treeview
 
-
-
 ---
 
 ### 1959. apache/casbin
@@ -1650,8 +1532,6 @@ Apache Casbin：一个授权库，支持 ACL、RBAC、ABAC 等访问控制模型
 
 
 **Topics**：abac, access-control, acl, apache, auth, authentication, authn, authorization, authz, cas, casbin, iam, oauth, oidc, permission, rbac, saml, sso
-
-
 
 ---
 
@@ -1679,8 +1559,6 @@ Deskreen 将任何带有网络浏览器的设备变成计算机的辅助屏幕�
 
 **Topics**：blueprintjs, darkwire-io, deskreen, easy-to-use, electon-app, electron, electron-react-boilerplate, electronjs, end-to-end-encryption, linuxapp, macosapp, sceen-sharing-to-multiple-devices, second-screen, share-app-window, share-screen, testcafe, typescript, webrtc, wifi, windowsapp
 
-
-
 ---
 
 ### 1961. Universidade-Livre/ciencia-da-computacao
@@ -1706,8 +1584,6 @@ Deskreen 将任何带有网络浏览器的设备变成计算机的辅助屏幕�
 
 
 **Topics**：awesome-list, brasil, ciencia-da-computacao, computer-science, curriculo, cursos, hacktoberfest
-
-
 
 ---
 
@@ -1735,8 +1611,6 @@ Examples of how to do query, style, dom, ajax, event etc like jQuery with plain 
 
 **Topics**：-
 
-
-
 ---
 
 ### 1963. k4yt3x/video2x
@@ -1762,8 +1636,6 @@ A machine learning-based video super resolution and frame interpolation framewor
 
 
 **Topics**：anime4k, frame-interpolation, machine-learning, neural-networks, realcugan, realesrgan, rife, super-resoluion, upscale-video, vulkan
-
-
 
 ---
 
@@ -1791,8 +1663,6 @@ Run Windows apps on 🐧 Linux with ✨ seamless integration
 
 **Topics**：docker, docker-compose, linux, rdp, virtualization, windows
 
-
-
 ---
 
 ### 1965. wavetermdev/waveterm
@@ -1818,8 +1688,6 @@ An open-source, AI-integrated, cross-platform terminal for seamless workflows
 
 
 **Topics**：command-line, developer-tools, linux, macos, productivity, terminal, terminal-emulators, windows
-
-
 
 ---
 
@@ -1847,8 +1715,6 @@ Linux虚拟机，重点是运行容器
 
 **Topics**：containerd, lima-vm, macos, qemu, vm
 
-
-
 ---
 
 ### 1967. tabler/tabler-icons
@@ -1874,8 +1740,6 @@ A set of over 6000 free MIT-licensed high-quality SVG icons for you to use in yo
 
 
 **Topics**：bootstrap-icons, components, css, icon, icon-pack, icons, icons-pack, iconset, quality-svg-icons, react, svelte, svg, svg-icons, tabler-icons
-
-
 
 ---
 
@@ -1903,8 +1767,6 @@ Apple TV Aerial Screensaver for Mac
 
 **Topics**：-
 
-
-
 ---
 
 ### 1969. docmost/docmost
@@ -1930,8 +1792,6 @@ Docmost 是一个开源协作维基和文档软件。它是 Confluence 和 Notio
 
 
 **Topics**：confluence, documentation, knowledge-base, mediawiki, notion, notion-alternative, open-source, opensource, realtime-collaboration, wiki
-
-
 
 ---
 
@@ -1959,8 +1819,6 @@ Collections of awesome neovim plugins.
 
 **Topics**：awesome, awesome-list, neovim, neovim-plugins, nvim-lua
 
-
-
 ---
 
 ### 1971. gitbutlerapp/gitbutler
@@ -1986,8 +1844,6 @@ GitButler 版本控制客户端，由 Git 支持，由 Tauri/Rust/Svelte 提供�
 
 
 **Topics**：git, github, tauri
-
-
 
 ---
 
@@ -2015,8 +1871,6 @@ Everything you need to move your project faster
 
 **Topics**：rust
 
-
-
 ---
 
 ### 1973. allinurl/goaccess
@@ -2042,8 +1896,6 @@ GoAccess 是一个实时 Web 日志分析器和交互式查看器，可在 *nix 
 
 
 **Topics**：analytics, apache, c, caddy, cli, command-line, dashboard, data-analysis, gdpr, goaccess, google-analytics, monitoring, ncurses, nginx, privacy, real-time, terminal, tui, web-analytics, webserver
-
-
 
 ---
 
@@ -2071,8 +1923,6 @@ GoAccess 是一个实时 Web 日志分析器和交互式查看器，可在 *nix 
 
 **Topics**：atomic, hacktoberfest, management, react, state
 
-
-
 ---
 
 ### 1975. wsdjeg/SpaceVim
@@ -2098,8 +1948,6 @@ Vim 和 Neovim 的模块化配置
 
 
 **Topics**：neovim, neovim-plugin, spacevim, vim, vim-plugin, vimrc
-
-
 
 ---
 
@@ -2127,8 +1975,6 @@ Vim 和 Neovim 的模块化配置
 
 **Topics**：emscripten, linux, macos, rust, wasi, wasix, wasm, wasmer, webassembly, windows
 
-
-
 ---
 
 ### 1977. valeriansaliou/sonic
@@ -2154,8 +2000,6 @@ Vim 和 Neovim 的模块化配置
 
 
 **Topics**：backend, database, graph, index, infrastructure, rust, search, search-engine, search-server, server
-
-
 
 ---
 
@@ -2183,8 +2027,6 @@ Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more
 
 **Topics**：compound, engineering
 
-
-
 ---
 
 ### 1979. leptos-rs/leptos
@@ -2210,8 +2052,6 @@ Build fast web applications with Rust.
 
 
 **Topics**：dom, fine-grained, isomorphic, reactive, rust, ssr, web, webassembly
-
-
 
 ---
 
@@ -2239,8 +2079,6 @@ vim 的树浏览器插件。
 
 **Topics**：file-management, file-manager, vim, vim-plugin, vim-plugins
 
-
-
 ---
 
 ### 1981. openai/codex-plugin-cc
@@ -2266,8 +2104,6 @@ Use Codex from Claude Code to review code or delegate tasks.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2295,8 +2131,6 @@ Normalizes nested JSON according to a schema
 
 **Topics**：api, flux, javascript, json, normalize, normalizr, reactjs, redux
 
-
-
 ---
 
 ### 1983. fosrl/pangolin
@@ -2322,8 +2156,6 @@ Identity-aware VPN and tunneled reverse proxy for remote access based on WireGua
 
 
 **Topics**：identity-management, iot, nat-traversal, oidc, pam, private-access, proxy, remote-access, reverse-proxy, self-hosted, single-sign-on, ssh, tunneling, vpn, wireguard, zero-trust, zero-trust-network-access, ztna
-
-
 
 ---
 
@@ -2351,8 +2183,6 @@ Fast math typesetting for the web.
 
 **Topics**：javascript, katex, latex, math, math-typesetting
 
-
-
 ---
 
 ### 1985. jart/cosmopolitan
@@ -2378,8 +2208,6 @@ build-once run-anywhere c library
 
 
 **Topics**：bios, containers, darwin, efi, freebsd, libc, linux, netbsd, openbsd, polyglot, windows, zip
-
-
 
 ---
 
@@ -2407,8 +2235,6 @@ Create graphics with a hand-drawn, sketchy, appearance
 
 **Topics**：canvas, draw, graphics, html5-canvas, svg, svg-path
 
-
-
 ---
 
 ### 1987. airbnb/visx
@@ -2434,8 +2260,6 @@ Create graphics with a hand-drawn, sketchy, appearance
 
 
 **Topics**：chart, d3, data-visualization, react, svg, visualization, visx, vx
-
-
 
 ---
 
@@ -2463,8 +2287,6 @@ Scan and fix React performance issues
 
 **Topics**：javascript, react, react-dom, react-scan, rendering
 
-
-
 ---
 
 ### 1989. ratatui/ratatui
@@ -2490,8 +2312,6 @@ A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 http
 
 
 **Topics**：cli, ratatui, rust, terminal, terminal-user-interface, tui, widgets
-
-
 
 ---
 
@@ -2519,8 +2339,6 @@ HTTP 负载生成器、ApacheBench (ab) 替换
 
 **Topics**：-
 
-
-
 ---
 
 ### 1991. folke/lazy.nvim
@@ -2546,8 +2364,6 @@ HTTP 负载生成器、ApacheBench (ab) 替换
 
 
 **Topics**：neovim, neovim-plugin, nvim, package-manager, plugin-manager
-
-
 
 ---
 
@@ -2575,8 +2391,6 @@ AeroSpace 是一款类似 i3 的 macOS 平铺窗口管理器
 
 **Topics**：apple, i3, i3wm, mac, macos, swift, tiling, tiling-window-manager, window-manager
 
-
-
 ---
 
 ### 1993. spaceship-prompt/spaceship-prompt
@@ -2602,8 +2416,6 @@ AeroSpace 是一款类似 i3 的 macOS 平铺窗口管理器
 
 
 **Topics**：oh-my-zsh, prompt, shell, shell-prompt, shell-theme, spaceship, terminal, zsh, zsh-theme, zsh-users
-
-
 
 ---
 
@@ -2631,8 +2443,6 @@ AeroSpace 是一款类似 i3 的 macOS 平铺窗口管理器
 
 **Topics**：ame-wizard, atlas, atlasos, debloat, fps, gaming, latency, open-source, opensource, performance, privacy, security, tweaks, windows
 
-
-
 ---
 
 ### 1995. wenyan-lang/wenyan
@@ -2658,8 +2468,6 @@ AeroSpace 是一款类似 i3 的 macOS 平铺窗口管理器
 
 
 **Topics**：classical-chinese, esoteric-language, programming-language, wenyan-lang
-
-
 
 ---
 
@@ -2687,8 +2495,6 @@ Loads environment variables from .env for nodejs projects.
 
 **Topics**：configuration-file, dotenv, env, environment-variables, javascript, node, nodejs, secret-management, secret-manager, secrets, security-tools
 
-
-
 ---
 
 ### 1997. toml-lang/toml
@@ -2715,8 +2521,6 @@ Tom's Obvious, Minimal Language
 
 **Topics**：-
 
-
-
 ---
 
 ### 1998. agentskills/agentskills
@@ -2738,12 +2542,10 @@ Tom's Obvious, Minimal Language
 Specification and documentation for Agent Skills
 
 **中文简介**：
-代理技能规范和文档
+agent skill规范和文档
 
 
 **Topics**：agent-skills
-
-
 
 ---
 
@@ -2771,8 +2573,6 @@ Self-Hosting Guide. Learn all about  locally hosting (on premises & private web 
 
 **Topics**：authentication, awesome, awesome-list, decentralized, docker-compose, home-assistant, home-automation, linux, oauth, observability, open-source, privacy, raspberry-pi, reverse-proxy, search, self-hosted, self-hosting, selfhosted, ssh, wireguard
 
-
-
 ---
 
 ### 2000. p0deje/Maccy
@@ -2798,8 +2598,6 @@ Lightweight clipboard manager for macOS
 
 
 **Topics**：clipboard-manager, maccy, macos
-
-
 
 ---
 

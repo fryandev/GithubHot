@@ -1,7 +1,7 @@
 # DevOps / 运维 - 第 5 页
 
 > DevOps / 运维 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **508** 个项目
 （第 5/6 页）
@@ -33,8 +33,6 @@ Alpine Linux Docker 镜像。以极简主义取胜！
 
 **Topics**：-
 
-
-
 ---
 
 ### 402. AgentOps-AI/agentops
@@ -60,8 +58,6 @@ Python SDK for AI agent monitoring, LLM cost tracking, benchmarking, and more. I
 
 
 **Topics**：agent, agentops, agents-sdk, ai, anthropic, autogen, cost-estimation, crewai, evals, evaluation-metrics, groq, langchain, llm, mistral, ollama, openai, openai-agents
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Python SDK for AI agent monitoring, LLM cost tracking, benchmarking, and more. I
 
 **Topics**：cloud-management, configuration-management, high-performance, infrastructure, pyinfra, python, remote-execution
 
-
-
 ---
 
 ### 404. HQarroum/docker-android
@@ -117,8 +111,6 @@ Python SDK for AI agent monitoring, LLM cost tracking, benchmarking, and more. I
 
 **Topics**：android, android-emulator, ci-pipeline, docker, docker-android
 
-
-
 ---
 
 ### 405. tianshiyeben/wgcloud
@@ -142,9 +134,6 @@ Linux运维监控工具，支持系统硬件信息，内存，CPU，温度，磁
 
 
 **Topics**：agent, cpu, devops, grafana-dashboard, linux, memory, monitoring, monitoring-systems, nagios, prometheus, snmp, snmp-agent, springboot, springboot2, sysstat, webssh2, wgcloud, zabbix
-
-**中文Topics**：代理人, cpu, devops, grafana仪表板, linux, 记忆, 监控, 监控系统, 纳吉奥斯, prometheus, snmp, snmp代理, 弹簧靴, 弹簧启动2, sysstat, 网站SSH2, 云网, 扎比克斯
-
 
 ---
 
@@ -172,8 +161,6 @@ Docker images and test runners that replicate the live AWS Lambda environment
 
 **Topics**：-
 
-
-
 ---
 
 ### 407. clong/DetectionLab
@@ -199,8 +186,6 @@ Automate the creation of a lab environment complete with security tooling and lo
 
 
 **Topics**：ansible, detection, detectionlab, dfir, dfir-automation, information-security, lab-environment, osquery, packer, powershell, sysmon, terraform, vagrant, vagrantfile
-
-
 
 ---
 
@@ -228,8 +213,6 @@ The only Kubernetes dashboard you need
 
 **Topics**：aks, appops, argocd, continuous-deployment, dashboard, deployment, deployment-automation, deployment-pipeline, deployment-strategy, devtron, eks, gitops, gke, hacktoberfest, kubectl, kubernetes, kubernetes-dashboard, kubernetes-deployment, release-automation, workflow-engine
 
-
-
 ---
 
 ### 409. terraform-linters/tflint
@@ -255,8 +238,6 @@ A Pluggable Terraform Linter
 
 
 **Topics**：terraform, tflint
-
-
 
 ---
 
@@ -284,8 +265,6 @@ A web interface for chatting with Alpaca through llama.cpp. Fully dockerized, wi
 
 **Topics**：alpaca, docker, fastapi, llama, llamacpp, nginx, python, svelte, sveltekit, tailwindcss, web
 
-
-
 ---
 
 ### 411. docker/build-push-action
@@ -311,8 +290,6 @@ GitHub Action to build and push Docker images with Buildx
 
 
 **Topics**：buildx, docker, dockerhub, github-actions, github-actions-docker
-
-
 
 ---
 
@@ -340,8 +317,6 @@ Real-time monitoring for Proxmox, Docker, and Kubernetes with AI-powered insight
 
 **Topics**：ai, alerts, dashboard, docker, docker-monitoring, go, homelab, host-monitoring, infrastructure-monitoring, kubernetes, monitoring, proxmox, proxmox-backup-server, proxmox-mail-gateway, proxmox-ve, react, self-hosted, typescript, webhooks
 
-
-
 ---
 
 ### 413. KubeOperator/KubeOperator
@@ -365,9 +340,6 @@ KubeOperator 是一个开源的轻量级 Kubernetes 发行版，专注于帮助�
 
 
 **Topics**：ansible, containers, docker, k8s, kubeapps, kubernetes, kubernetes-installer, lightweight, openstack, paas, terraform, vmware-vsphere
-
-**中文Topics**：安西布尔, 容器, docker, k8s, 库贝应用程序, kubernetes, Kubernetes 安装程序, 轻的, 开放堆栈, paas, 地形, vmware-vsphere
-
 
 ---
 
@@ -395,8 +367,6 @@ Open source platform for iot , 6 min Quick Deployment,10M devices connection,Car
 
 **Topics**：dgiot, industrial-iot, iot, iot-platform, iot-server, modbus, modbus-protocol, modbus-tcp, mqtt, mqtt-broker, mqtt-server, opc, opc-server, plc, plc-controller
 
-
-
 ---
 
 ### 415. haugene/docker-transmission-openvpn
@@ -422,8 +392,6 @@ Docker 容器通过 OpenVPN 隧道运行带有 WebUI 的 Transmission torrent �
 
 
 **Topics**：docker, openvpn, torrent, transmission
-
-
 
 ---
 
@@ -451,8 +419,6 @@ proxmox ve 工具脚本（debian9+ 可以使用）。包括电子邮件、samba�
 
 **Topics**：proxmox, proxmox-ve, samba, zfs
 
-
-
 ---
 
 ### 417. vmware-tanzu/kubeapps
@@ -478,8 +444,6 @@ A web-based UI for deploying and managing applications in Kubernetes clusters
 
 
 **Topics**：carvel, deployment, flux, helm, kubernetes
-
-
 
 ---
 
@@ -507,8 +471,6 @@ Dockerized FastAPI wrapper for Kokoro-82M text-to-speech model w/multiplatform C
 
 **Topics**：fastapi, huggingface-spaces, kokoro, kokoro-tts, openai-compatible-api, openwebui, pytorch, sillytavern, text-to-speech, tts, tts-api, uv
 
-
-
 ---
 
 ### 419. IoT-Technology/IoT-Technical-Guide
@@ -534,8 +496,6 @@ Dockerized FastAPI wrapper for Kokoro-82M text-to-speech model w/multiplatform C
 
 
 **Topics**：coap, gateway, internet-of-things, iot, iot-platform, jwt, micorservice, modbus, mqtt, multitenant, nosql, opc-ua, real-time, rule-engine, thingsboard, token, tsl, websocket
-
-
 
 ---
 
@@ -563,8 +523,6 @@ The command-line tool for quick, simple deployment and management of Linux dedic
 
 **Topics**：bash, dedicated-game-servers, game, game-server, game-servers, gameserver, gaming, linux, linuxgsm, multiplayer-game-server, server, shell
 
-
-
 ---
 
 ### 421. hobby-kube/guide
@@ -590,8 +548,6 @@ The command-line tool for quick, simple deployment and management of Linux dedic
 
 
 **Topics**：automation, cluster, cost-effective, devops, digitalocean, guide, hetzner-cloud, kubernetes, scaleway, security, setup, small-scale, terraform
-
-
 
 ---
 
@@ -619,8 +575,6 @@ Docker 的 Web 界面，以前称为 DockerUI。该仓库未维护
 
 **Topics**：-
 
-
-
 ---
 
 ### 423. getarcaneapp/arcane
@@ -646,8 +600,6 @@ Modern Docker Management, Designed for Everyone
 
 
 **Topics**：compose, container-management, containers, docker, docker-compose, docker-management, go, self-hosted, sveltekit, typescript, web-ui
-
-
 
 ---
 
@@ -675,8 +627,6 @@ Tye 是一款使微服务和分布式应用程序的开发、测试和部署变�
 
 **Topics**：-
 
-
-
 ---
 
 ### 425. dromara/dynamic-tp
@@ -702,8 +652,6 @@ Tye 是一款使微服务和分布式应用程序的开发、测试和部署变�
 
 
 **Topics**：apollo, consul, dubbo, dynamic-threadpool, grpc, java, micrometer, monitor, nacos, rocketmq, spring, springboot, springcloud, thread, threadpool, threadpoolexecutor, zookeeper
-
-
 
 ---
 
@@ -731,8 +679,6 @@ GitHub Pages 的 GitHub Actions 🚀 轻松部署静态文件并发布您的网�
 
 **Topics**：actions, gatsby, github-actions, github-pages, hugo, mdbook, mkdocs, nextjs, nuxt, static-site-generator, vuepress
 
-
-
 ---
 
 ### 427. gliderlabs/registrator
@@ -758,8 +704,6 @@ Service registry bridge for Docker with pluggable adapters
 
 
 **Topics**：consul, docker, service-discovery
-
-
 
 ---
 
@@ -787,8 +731,6 @@ Hunt for security weaknesses in Kubernetes clusters
 
 **Topics**：hacktoberfest, kubernetes-clusters, vulnerabilities
 
-
-
 ---
 
 ### 429. gpustack/gpustack
@@ -814,8 +756,6 @@ GPU 集群管理器，用于配置和编排 vLLM 和 SGLang 等推理引擎，�
 
 
 **Topics**：ascend, cuda, deepseek, distributed-inference, genai, high-performance-inference, inference, llama, llm, llm-inference, llm-serving, maas, mindie, openai, qwen, rocm, sglang, vllm
-
-
 
 ---
 
@@ -843,8 +783,6 @@ GitHub Actions 的静态分析
 
 **Topics**：github-actions, security, security-tools, static-analysis
 
-
-
 ---
 
 ### 431. hashicorp/terraform-cdk
@@ -870,8 +808,6 @@ Define infrastructure resources using programming constructs and provision them 
 
 
 **Topics**：cdk, cdktf, hack, infrastructure-as-code, terraform
-
-
 
 ---
 
@@ -899,8 +835,6 @@ Define infrastructure resources using programming constructs and provision them 
 
 **Topics**：-
 
-
-
 ---
 
 ### 433. docker-easyconnect/docker-easyconnect
@@ -924,9 +858,6 @@ Define infrastructure resources using programming constructs and provision them 
 
 
 **Topics**：docker, docker-container, docker-image, easyconnect, maintainer-wanted, podman, podman-image, sangfor, sslvpn
-
-**中文Topics**：docker, docker容器, docker镜像, 轻松连接, 需要维护者, 被征服的, podman 图像, 歌曲为, sslvpn
-
 
 ---
 
@@ -954,8 +885,6 @@ Define infrastructure resources using programming constructs and provision them 
 
 **Topics**：-
 
-
-
 ---
 
 ### 435. jwilder/dockerize
@@ -981,8 +910,6 @@ Utility to simplify running applications in docker containers
 
 
 **Topics**：docker, go
-
-
 
 ---
 
@@ -1010,8 +937,6 @@ Jenkins X 使用 Tekton 的云原生管道为 Kubernetes 提供自动化 CI+CD�
 
 **Topics**：accelerator, cicd, continuous-delivery, continuous-integration, devops, environments, gitops, golang, hacktoberfest, kubernetes, openshift, pipeline, tekton
 
-
-
 ---
 
 ### 437. NarrativeScience-old/log.io
@@ -1037,8 +962,6 @@ Real-time log monitoring in your browser
 
 
 **Topics**：log-monitoring, realtime, ui
-
-
 
 ---
 
@@ -1066,8 +989,6 @@ A modern, flexible logging tool
 
 **Topics**：-
 
-
-
 ---
 
 ### 439. OpenBMB/AgentVerse
@@ -1093,8 +1014,6 @@ A modern, flexible logging tool
 
 
 **Topics**：agent, ai, gpt, gpt-4, llm
-
-
 
 ---
 
@@ -1122,8 +1041,6 @@ Guia/WSL2 + Docker 快速教程
 
 **Topics**：docker-desktop, windows-subsystem-for-linux, windows-subsystem-linux, windows-terminal, wsl, wsl-backup, wsl-docker, wsl-environment, wsl-instalar, wsl-install, wsl-installation, wsl-setup, wsl-terminal, wsl-tutorial, wsl-ubuntu, wsl2, wsl2-docker, wsl2-setup, wsl2-tutorial, wslg
 
-
-
 ---
 
 ### 441. ElasticHQ/elasticsearch-HQ
@@ -1149,8 +1066,6 @@ Monitoring and Management Web Application for ElasticSearch instances and cluste
 
 
 **Topics**：elastichq, elasticsearch, elasticsearch-client, elasticsearch-gui, elasticsearch-plugin, monitoring
-
-
 
 ---
 
@@ -1178,8 +1093,6 @@ Stack Exchange的监控系统
 
 **Topics**：bosun, dotnet, elasticsearch, monitoring, orion, redis, sql
 
-
-
 ---
 
 ### 443. Diorser/LiteMonitor
@@ -1205,8 +1118,6 @@ Stack Exchange的监控系统
 
 
 **Topics**：cpu-monitor, fps-counter, hardware-monitor, lightweight, memory-cleaner, network-monitor, plugins, system-monitor, taskbar, web-server, windows
-
-
 
 ---
 
@@ -1234,8 +1145,6 @@ Deploys a GitHub project to a FTP server using GitHub actions
 
 **Topics**：action, actions, continuous-deployment, continuous-integration, deploy-action, deployment-automation, github-actions
 
-
-
 ---
 
 ### 445. spotify/docker-gc
@@ -1261,8 +1170,6 @@ INACTIVE：容器和镜像的 Docker 垃圾回收
 
 
 **Topics**：docker, garbage-collection, shell
-
-
 
 ---
 
@@ -1290,8 +1197,6 @@ Generate documentation from Terraform modules in various output formats
 
 **Topics**：documentation, generator, golang, terraform, terraform-docs, terraform-modules
 
-
-
 ---
 
 ### 447. helmfile/helmfile
@@ -1317,8 +1222,6 @@ Declaratively deploy your Kubernetes manifests, Kustomize configs, and Charts as
 
 
 **Topics**：helm, kubernetes, kustomize
-
-
 
 ---
 
@@ -1346,8 +1249,6 @@ Ground Station is all-in-one satellite monitoring suite
 
 **Topics**：antenna, bpsk, fft, fsk, ground-station, python, radio, react, rig, rotator, satellite, satnogs, sdr, space, tle, waterfall, weather
 
-
-
 ---
 
 ### 449. gliderlabs/logspout
@@ -1373,8 +1274,6 @@ Docker 容器日志的日志路由
 
 
 **Topics**：docker, docker-logs, syslog
-
-
 
 ---
 
@@ -1402,8 +1301,6 @@ NestJS 样板。 Auth、TypeORM、Mongoose、Postgres、MongoDB、邮件、I18N�
 
 **Topics**：auth, boilerplate, ci, crud, database, docker, e2e, i18n, mailing, mongodb, mongoose, nestjs, nestjs-boilerplate, nodejs, seed, sign, swagger, typeorm, typescript
 
-
-
 ---
 
 ### 451. tfutils/tfenv
@@ -1429,8 +1326,6 @@ Terraform 版本管理器
 
 
 **Topics**：bash, terraform
-
-
 
 ---
 
@@ -1458,8 +1353,6 @@ Universal automation and deployment tool ⛵️
 
 **Topics**：capistrano, deploy, deployment, javascript, shipit
 
-
-
 ---
 
 ### 453. apocas/dockerode
@@ -1485,8 +1378,6 @@ Docker + Node = Dockerode（用于 Docker 远程 API 的 Node.js 模块）
 
 
 **Topics**：docker, javascript, moby, node, nodejs
-
-
 
 ---
 
@@ -1514,8 +1405,6 @@ DevSpace - Kubernetes 最快的开发人员工具 ⚡ 使用 DevSpace 自动化�
 
 **Topics**：cli, cloud-native, container, containerization, dev, developer-tool, developer-tools, development, development-tools, devops, devops-tools, devspace, devtool, docker, golang, helm, kaniko, kubernetes, microservice, minikube
 
-
-
 ---
 
 ### 455. Security-Onion-Solutions/securityonion
@@ -1541,8 +1430,6 @@ Security Onion 是一个免费开放的平台，用于威胁搜寻、企业安�
 
 
 **Topics**：case-management, cyber-security, endpoint-security, information-security, intrusion-detection-system, monitoring, network-security, security, security-tools, threat-hunting
-
-
 
 ---
 
@@ -1570,8 +1457,6 @@ Easily install PHP extensions in Docker containers
 
 **Topics**：docker, extension, install, php
 
-
-
 ---
 
 ### 457. freelensapp/freelens
@@ -1597,8 +1482,6 @@ Free IDE for Kubernetes
 
 
 **Topics**：cloud-native, containers, devops, kubernetes, kubernetes-dashboard, kubernetes-ui
-
-
 
 ---
 
@@ -1626,8 +1509,6 @@ All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSC
 
 **Topics**：agent, all-in-one, browser, filesystem, mcp, sandbox, shell
 
-
-
 ---
 
 ### 459. MCSManager/MCSManager
@@ -1653,8 +1534,6 @@ Quick deployment, distributed, multi-user, modern management panel for Minecraft
 
 
 **Topics**：docker, mcsmanager, minecraft, minecraft-server-software, nodejs, server-web-panel, steam-game-server-manager, webshell
-
-
 
 ---
 
@@ -1682,8 +1561,6 @@ Quick deployment, distributed, multi-user, modern management panel for Minecraft
 
 **Topics**：blackhat, cloud-native, cloud-native-security, container, container-escape, container-security, docker, exploits, hacktools, hitb, k8s, k8s-penetration-toolkit, kernel-exploitation, kubernetes, kubernetes-security, linux, penetration, penetration-testing-tools, privilege-escalation, vulnerabilities
 
-
-
 ---
 
 ### 461. emissary-ingress/emissary
@@ -1709,8 +1586,6 @@ open source Kubernetes-native API gateway for microservices built on the Envoy P
 
 
 **Topics**：ambassador, api-gateway, api-management, cloud-native, docker, envoy, envoy-proxy, gateway-api, kubernetes, kubernetes-annotations, kubernetes-ingress, microservice
-
-
 
 ---
 
@@ -1738,8 +1613,6 @@ Generate files from docker container meta-data
 
 **Topics**：docker, go
 
-
-
 ---
 
 ### 463. ovh/cds
@@ -1765,8 +1638,6 @@ Enterprise-Grade Continuous Delivery & DevOps Automation Open Source Platform
 
 
 **Topics**：automation, continuous-delivery, continuous-deployment, continuous-integration, devops, devops-workflow, golang, hacktoberfest
-
-
 
 ---
 
@@ -1794,8 +1665,6 @@ A lightweight tool for deploying and managing containerised applications across 
 
 **Topics**：containers, deployment, devops, docker, docker-compose, golang, kubernetes, orchestration, self-hosted
 
-
-
 ---
 
 ### 465. IAmStoxe/wirehole
@@ -1821,8 +1690,6 @@ WireHole 是 docker-compose 项目中 WireGuard、Pi-hole 和 Unbound 的组合�
 
 
 **Topics**：ad-blocking, adblock, dns, dns-provider, docker, pi-hole, pihole, unbound, vpn, wireguard
-
-
 
 ---
 
@@ -1850,8 +1717,6 @@ Virtual Kubelet 是一个开源 Kubernetes kubelet 实现。
 
 **Topics**：cncf, kubernetes
 
-
-
 ---
 
 ### 467. metalbear-co/mirrord
@@ -1877,9 +1742,6 @@ Run any process, on your machine or in an AI agent's environment, as if it were 
 
 
 **Topics**：agent-skills, ai-agents, ai-coding, api, backend, claude-code, cli, cloud, cloud-native, debug, developer-tools, development, devops, devtool, ide, jetbrains, kubernetes, rust, traffic, vscode
-
-**中文Topics**：代理技能, 人工智能代理, 人工智能编码, api, 后端, 克劳德代码, cli, 云, 云原生, 调试, 开发者工具, 发展, devops, 开发工具, ide, jetbrains, kubernetes, rust, 交通, vscode
-
 
 ---
 
@@ -1907,8 +1769,6 @@ A modern Docker LAMP stack and MEAN stack for local development
 
 **Topics**：apache, devilbox, docker, docker-compose, docker-lamp, lamp, lamp-stack, lemp, lemp-stack, mariadb, mean-stack, mysql, nginx, php, php-docker-stack, php7, php71, php72, postgresql, redis
 
-
-
 ---
 
 ### 469. CrunchyData/postgres-operator
@@ -1934,8 +1794,6 @@ Production PostgreSQL for Kubernetes, from high availability Postgres clusters t
 
 
 **Topics**：data-infrastructure, database, database-as-a-service, database-management, disaster-recovery, high-availability, kubernetes, kubernetes-operator, operator, pgo, postgres, postgres-operator, postgresql, postgresql-clusters, postgresql-metrics, postgresql-monitoring
-
-
 
 ---
 
@@ -1963,8 +1821,6 @@ Docker CLI 插件可使用 BuildKit 扩展构建功能
 
 **Topics**：-
 
-
-
 ---
 
 ### 471. hect0x7/JMComic-APK
@@ -1990,8 +1846,6 @@ Docker CLI 插件可使用 BuildKit 扩展构建功能
 
 
 **Topics**：18comic, apk, github-actions, jmcomic
-
-
 
 ---
 
@@ -2019,8 +1873,6 @@ Terminal-based CPU stress and monitoring utility
 
 **Topics**：cli, console, cpu, frequency, monitoring, power, psutil, stress, stress-test, temperature, terminal, tui, urwid, utilization
 
-
-
 ---
 
 ### 473. cdk8s-team/cdk8s
@@ -2046,8 +1898,6 @@ Define Kubernetes native apps and abstractions using object-oriented programming
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2075,8 +1925,6 @@ Free, no-nonsense, super fast blogging.
 
 **Topics**：-
 
-
-
 ---
 
 ### 475. hynek/structlog
@@ -2102,8 +1950,6 @@ Python 的简单、强大且快速的日志记录。
 
 
 **Topics**：logging, python, structured-logging
-
-
 
 ---
 
@@ -2131,8 +1977,6 @@ A remote monitoring & management tool, built with Django, Vue and Go.
 
 **Topics**：django, django-rest-framework, monitoring, python, remote-admin-tool, remote-administration-tool, remote-control, remote-desktop, rmm, vue, windows
 
-
-
 ---
 
 ### 477. Strider-CD/strider
@@ -2158,8 +2002,6 @@ Open Source Continuous Integration & Deployment Server
 
 
 **Topics**：angular, continuous-deployment, continuous-integration, emberjs, nodejs, web-app
-
-
 
 ---
 
@@ -2187,8 +2029,6 @@ Open Source Continuous Integration & Deployment Server
 
 **Topics**：action, actions, cicd, continuous-delivery, continuous-deployment, continuous-integration, deploy, deployer, deployment, gh-pages, ghpages, github-action, github-actions, github-enterprise, github-pages, hacktoberfest, static, workflow, workflow-configuration, workflow-runs
 
-
-
 ---
 
 ### 479. dtan4/terraforming
@@ -2214,8 +2054,6 @@ Export existing AWS resources to Terraform style (tf, tfstate) / No longer activ
 
 
 **Topics**：aws, ruby-gem, terraform, tfstate
-
-
 
 ---
 
@@ -2243,8 +2081,6 @@ A powerful cross-platform port management tool for developers. Monitor ports, ma
 
 **Topics**：developer-tools, kubernetes, macos, macos-app, menu-bar, port-killer, process-manager, swift, swiftui, windows
 
-
-
 ---
 
 ### 481. SteveLTN/https-portal
@@ -2270,8 +2106,6 @@ A fully automated HTTPS server powered by Nginx, Let's Encrypt and Docker.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2299,8 +2133,6 @@ Linux GPU配置和监控工具
 
 **Topics**：amdgpu, gpu, hactoberfest, linux, nvidia, rust
 
-
-
 ---
 
 ### 483. deckarep/golang-set
@@ -2326,8 +2158,6 @@ A simple, battle-tested and generic set type for the Go language. Trusted by Goo
 
 
 **Topics**：concurrency, datastructures, generics, go, golang, set, threadsafe
-
-
 
 ---
 
@@ -2355,8 +2185,6 @@ A simple, battle-tested and generic set type for the Go language. Trusted by Goo
 
 **Topics**：docker-proxy, docker-registry, gcr-registry
 
-
-
 ---
 
 ### 485. NilsIrl/dockerc
@@ -2382,8 +2210,6 @@ container image to single executable compiler
 
 
 **Topics**：containers, docker, oci, oci-image
-
-
 
 ---
 
@@ -2411,8 +2237,6 @@ A solution for implementing efficient and consistent software delivery to Kubern
 
 **Topics**：buildah, ci-cd, continuous-delivery, continuous-integration, devops, docker, docker-image, dockerfile, giterminism, gitops, golang, helm, iac, kubernetes, werf
 
-
-
 ---
 
 ### 487. Finsys/dockhand
@@ -2438,9 +2262,6 @@ Dockhand - 您会喜欢的 Docker 管理。
 
 
 **Topics**：docker, docker-compose, docker-management, docker-management-tool, dockerfile, dockerfiles
-
-**中文Topics**：docker, docker 撰写, docker管理, docker 管理工具, docker文件, docker文件
-
 
 ---
 
@@ -2468,8 +2289,6 @@ Prometheus-based Kubernetes Resource Recommendations
 
 **Topics**：cost-control, cost-saving, finops, kubectl, kubernetes, metrics, monitoring, prometheus, rightsizing, vpa
 
-
-
 ---
 
 ### 489. thangchung/go-coffeeshop
@@ -2495,8 +2314,6 @@ Prometheus-based Kubernetes Resource Recommendations
 
 
 **Topics**：alpinejs, clean-architecture, consul-connect, ddd, dependency-injection, echo-framework, event-driven-architecture, event-driven-microservices, golang, grpc-gateway, microservices, nomad, postgresql, rabbitmq, sqlc, terraform, vertical-slice-architecture, wire
-
-
 
 ---
 
@@ -2524,8 +2341,6 @@ Prometheus-based Kubernetes Resource Recommendations
 
 **Topics**：debugging, devops, kubernetes, logging, logs, tail
 
-
-
 ---
 
 ### 491. xxnuo/MTranServer
@@ -2551,8 +2366,6 @@ Offline translation model server with low resource consumption, fast speed, and 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2580,8 +2393,6 @@ Receive notifications when an image is updated on a Docker registry
 
 **Topics**：automation, discord, docker, golang, gotify, kubernetes, manifest, nomad, notifications, pushover, registry, rocketchat, slack, swarm, telegram, update, update-checker, watch
 
-
-
 ---
 
 ### 493. pixlcore/xyops
@@ -2607,8 +2418,6 @@ A complete workflow automation and server monitoring system.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2636,8 +2445,6 @@ A binary authorization and monitoring system for macOS
 
 **Topics**：allowlist, authorization, blocklist, endpoint-security, macos, santa, security, system-extension
 
-
-
 ---
 
 ### 495. jlcodes99/vscode-antigravity-cockpit
@@ -2663,8 +2470,6 @@ VS Code extension for monitoring Google Antigravity AI quotas. Features Webview 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2692,8 +2497,6 @@ Push docker images directly to remote servers without an external registry
 
 **Topics**：containerd, docker, golang, kubernetes, oci, registry
 
-
-
 ---
 
 ### 497. ory/dockertest
@@ -2719,8 +2522,6 @@ Write better integration tests! Dockertest helps you boot up ephermal docker ima
 
 
 **Topics**：automation, ci, docker, go, integration-testing, tests, unit-testing
-
-
 
 ---
 
@@ -2748,8 +2549,6 @@ Perf monitoring CLI tool for Apple Silicon
 
 **Topics**：apple-silicon, cli, cpu, gpu, m1, macos
 
-
-
 ---
 
 ### 499. lucaslorentz/caddy-docker-proxy
@@ -2776,8 +2575,6 @@ Caddy 作为 Docker 的反向代理
 
 **Topics**：-
 
-
-
 ---
 
 ### 500. testcontainers/testcontainers-dotnet
@@ -2803,8 +2600,6 @@ A library to support tests with throwaway instances of Docker containers for all
 
 
 **Topics**：automation, docker, dotnet, hacktoberfest, testcontainers, testcontainers-dotnet, testing
-
-
 
 ---
 

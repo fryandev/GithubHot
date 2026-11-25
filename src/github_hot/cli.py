@@ -505,6 +505,36 @@ def translate_cmd(ctx, limit, workers):
         db.close()
 
 
+@cli.command(name="fix-translations")
+@click.pass_context
+def fix_translations_cmd(ctx):
+    """修正已保存译文中的专有名词误译
+
+    按 translator.TERM_FIXES 替换机翻产生的错误译名（如「克劳德代码」→「Claude Code」），
+    并清空 topics 译文：topics 是 GitHub 的标识符，保留英文原文。
+    """
+    db = Database(ctx.obj["db_path"])
+    try:
+        rows = db.conn.execute(
+            "SELECT id, description_zh FROM projects WHERE description_zh IS NOT NULL AND description_zh != ''"
+        ).fetchall()
+        updates = []
+        for row in rows:
+            fixed = MultiBackendTranslator.apply_term_fixes(row["description_zh"])
+            if fixed != row["description_zh"]:
+                updates.append({"id": row["id"], "description_zh": fixed})
+
+        if updates:
+            db.update_translations(updates)
+        cleared = db.conn.execute(
+            "UPDATE projects SET topics_zh = '' WHERE topics_zh IS NOT NULL AND topics_zh != ''"
+        ).rowcount
+        db.conn.commit()
+        print(f"🧹 已清空 {cleared} 个项目的 topics 译文")
+    finally:
+        db.close()
+
+
 @cli.command(name="refresh")
 @click.option("--schedule", "-s", is_flag=True, help="启动定时调度模式")
 @click.option("--time", "-t", default="08:30", help="每日定时运行时间 (HH:MM)")

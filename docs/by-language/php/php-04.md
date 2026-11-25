@@ -1,7 +1,7 @@
 # 💻 PHP 热门项目 - 第 4 页
 
 > 使用 PHP 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **322** 个项目
 （第 4/4 页）
@@ -33,8 +33,6 @@
 
 **Topics**：aop, lazy-loading, oop, proxy
 
-
-
 ---
 
 ### 302. freescout-help-desk/freescout
@@ -60,8 +58,6 @@ FreeScout — 免费的自托管帮助台和共享邮箱（Zendesk / Help Scout 
 
 
 **Topics**：customer-support, help-desk, helpdesk, helpdesk-ticketing, helpscout, laravel, osticket-alternative, php, shared-mailboxes, support, ticketing, ticketing-system, zendesk, zendesk-alternative
-
-
 
 ---
 
@@ -89,8 +85,6 @@ PHP 文档生成器
 
 **Topics**：docblock, docblocks, graphviz, hacktoberfest, php, phpdocumentor
 
-
-
 ---
 
 ### 304. php-imagine/Imagine
@@ -116,8 +110,6 @@ PHP 面向对象的图像处理库
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -145,8 +137,6 @@ PHPUnit 的模拟对象库
 
 **Topics**：-
 
-
-
 ---
 
 ### 306. joypixels/emojione
@@ -173,8 +163,6 @@ PHPUnit 的模拟对象库
 
 **Topics**：-
 
-
-
 ---
 
 ### 307. easychen/stack-roadmap
@@ -198,8 +186,6 @@ PHPUnit 的模拟对象库
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -227,8 +213,6 @@ PHP 库允许从 url 或 html 页面生成缩略图、快照或 PDF。 wkhtmltop
 
 **Topics**：hacktoberfest, html-to-image, html-to-pdf, image-generation, pdf-generation, php
 
-
-
 ---
 
 ### 309. anonaddy/anonaddy
@@ -254,8 +238,6 @@ Anonymous email forwarding
 
 
 **Topics**：email, pgp, privacy
-
-
 
 ---
 
@@ -283,8 +265,6 @@ Easily build Eloquent queries from API requests
 
 **Topics**：api, hacktoberfest, laravel, php
 
-
-
 ---
 
 ### 311. archtechx/tenancy
@@ -310,8 +290,6 @@ Laravel 的自动多租户。无需更改代码。
 
 
 **Topics**：laravel, multi-tenancy, multitenancy, saas, software-as-a-service, tenancy, tenant
-
-
 
 ---
 
@@ -339,8 +317,6 @@ A beautiful, fully open-source, tunneling service - written in pure PHP
 
 **Topics**：expose, tunnel-server, tunneling
 
-
-
 ---
 
 ### 313. php-debugbar/php-debugbar
@@ -366,8 +342,6 @@ PHP 调试栏
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -395,8 +369,6 @@ PHP 代码质量工具
 
 **Topics**：code-quality, composer-plugin, git-hooks, hacktoberfest, php
 
-
-
 ---
 
 ### 315. nunomaduro/collision
@@ -422,8 +394,6 @@ PHP 代码质量工具
 
 
 **Topics**：cli, collision, console, errors, exceptions, hacktoberfest, laravel, php
-
-
 
 ---
 
@@ -451,8 +421,6 @@ Laravel 快速且美观的日志查看器
 
 **Topics**：laravel, laravel-package, laravel8, laravel9, log-viewer, logging, logs
 
-
-
 ---
 
 ### 317. amphp/amp
@@ -478,8 +446,6 @@ PHP 应用程序的非阻塞并发框架。 🐘
 
 
 **Topics**：amphp, async, asynchronous, concurrency, coroutines, futures, php, promises, revolt
-
-
 
 ---
 
@@ -507,8 +473,6 @@ Provides basic utilities for the filesystem
 
 **Topics**：component, php, symfony, symfony-component
 
-
-
 ---
 
 ### 319. aimeos/aimeos-core
@@ -534,8 +498,6 @@ Aimeos PHP 电子商务框架，适用于超快速的在线商店、可扩展的
 
 
 **Topics**：aimeos, b2b, cart, e-commerce, ecommerce, ecommerce-platform, marketplace, performance, php, php-library, shop, shopping-cart
-
-
 
 ---
 
@@ -563,8 +525,6 @@ Symfony integration for the doctrine/migrations library
 
 **Topics**：bundle, doctrine, doctrine-migrations, php, symfony, symfony-bundle
 
-
-
 ---
 
 ### 321. symfony/config
@@ -591,8 +551,6 @@ Helps you find, load, combine, autofill and validate configuration values of any
 
 **Topics**：component, php, symfony, symfony-component
 
-
-
 ---
 
 ### 322. aimeos/map
@@ -618,8 +576,6 @@ PHP 数组和集合变得简单
 
 
 **Topics**：array, collection, map, php, php-arrays, php-map
-
-
 
 ---
 

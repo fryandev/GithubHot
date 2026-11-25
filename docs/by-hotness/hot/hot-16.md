@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 16 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 16/123 页）
@@ -31,9 +31,6 @@
 
 **Topics**：mirror, speedup
 
-**中文Topics**：镜子, 加速
-
-
 ---
 
 ### 1502. threat9/routersploit
@@ -59,8 +56,6 @@ Exploitation Framework for Embedded Devices
 
 
 **Topics**：bruteforce, creds, dictionary-attack, embedded, exploits, infosec, python, router, router-exploitation-framework, routersploit, routersploit-framework, scanner, security
-
-
 
 ---
 
@@ -88,9 +83,6 @@ Xournal++是一款支持PDF注释的手写笔记软件。使用 GTK3 用 C++ 编
 
 **Topics**：c-plus-plus, crossplatform, gtk3, notes, notetaking, pdf, pdf-viewer, pen
 
-**中文Topics**：c-加-加, 跨平台, gtk3, 笔记, 做笔记, pdf, pdf阅读器, 笔
-
-
 ---
 
 ### 1504. panjf2000/ants
@@ -116,8 +108,6 @@ Xournal++是一款支持PDF注释的手写笔记软件。使用 GTK3 用 C++ 编
 
 
 **Topics**：ants, go, goroutine, goroutine-pool, pool, worker-pool
-
-
 
 ---
 
@@ -145,8 +135,6 @@ browser-side require() the node.js way
 
 **Topics**：browser, bundler, commonjs, javascript, module-bundler, modules
 
-
-
 ---
 
 ### 1506. Intervention/image
@@ -172,8 +160,6 @@ PHP图像处理
 
 
 **Topics**：gd, image, imagick, intervention, php
-
-
 
 ---
 
@@ -201,8 +187,6 @@ CLI tool for spawning and running containers according to the OCI specification
 
 **Topics**：containers, docker, oci
 
-
-
 ---
 
 ### 1508. feathersjs/feathers
@@ -228,8 +212,6 @@ API和实时应用框架
 
 
 **Topics**：browser, feathers, feathersjs, framework, javascript, nodejs, react-native, real-time, typescript
-
-
 
 ---
 
@@ -257,8 +239,6 @@ Kodluyoruz için Hazırladığım Video Eğitim Seti Repo'sudur。 Tüm Eğitiml
 
 **Topics**：css, git, github, html, javascript, markdown, vscode
 
-
-
 ---
 
 ### 1510. jpmorganchase/python-training
@@ -284,8 +264,6 @@ Python training for business analysts and traders
 
 
 **Topics**：banking, binder, binder-ready, cib, data-science, finance, jpmorgan, jupyter, jupyterlab, python
-
-
 
 ---
 
@@ -313,8 +291,6 @@ Image Hosting solution, Flickr/imgur alternative, make it easy for users to shar
 
 **Topics**：cloudflare, cloudflare-pages, flickr, image, image-host, image-hosting, image-sharing, imgur, serverless, telegraph, upload-images
 
-
-
 ---
 
 ### 1512. wdndev/llm_interview_note
@@ -338,9 +314,6 @@ Image Hosting solution, Flickr/imgur alternative, make it easy for users to shar
 
 
 **Topics**：interview, llm, llm-interview, llms
-
-**中文Topics**：面试, llm, llm面试, 勒姆斯
-
 
 ---
 
@@ -368,8 +341,6 @@ Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract o
 
 **Topics**：ai, code, developer-tool, ingestion
 
-
-
 ---
 
 ### 1514. theonedev/onedev
@@ -395,8 +366,6 @@ Git Server with CI/CD, Kanban, and Packages. Seamless integration. Unparalleled 
 
 
 **Topics**：ci-cd, devops, git, kanban, packages, self-hosted
-
-
 
 ---
 
@@ -424,8 +393,6 @@ Git Server with CI/CD, Kanban, and Packages. Seamless integration. Unparalleled 
 
 **Topics**：api, brain, browser, convolutional-neural-networks, easy-to-use, hacktoberfest, neural-network, node, nodejs, recurrent-neural-networks, stream, web
 
-
-
 ---
 
 ### 1516. itzg/docker-minecraft-server
@@ -451,9 +418,6 @@ Docker 镜像，提供 Minecraft Java 版服务器，在启动时自动安装/�
 
 
 **Topics**：docker-image, dockerfiles, hacktoberfest, java, minecraft-server
-
-**中文Topics**：docker镜像, docker文件, 黑客啤酒节, java, 我的世界服务器
-
 
 ---
 
@@ -481,8 +445,6 @@ Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try 
 
 **Topics**：-
 
-
-
 ---
 
 ### 1518. microsoft/playwright-python
@@ -508,8 +470,6 @@ Playwright 测试和自动化库的 Python 版本。
 
 
 **Topics**：chromium, firefox, playwright, webkit
-
-
 
 ---
 
@@ -537,8 +497,6 @@ A wrapper executable that can run any executable as a Windows service, in a perm
 
 **Topics**：csharp, dotnet, hacktoberfest, nuget, windows-service, windows-service-wrapper
 
-
-
 ---
 
 ### 1520. PySimpleGUI/PySimpleGUI
@@ -564,9 +522,6 @@ Python GUIs for Humans! Create any GUI simple or complicated in a way that's int
 
 
 **Topics**：beginner-friendly, datavisualization, games, gui, gui-framework, gui-programming, gui-window, pyside2, pysimplegui, python, python-gui, qt, qt-gui, remi, systemtray, tkinter, tkinter-gui, tkinter-python, user-interface, wxpython
-
-**中文Topics**：适合初学者, 数据可视化, 游戏, gui, GUI框架, GUI编程, 图形用户界面窗口, pyside2, pysimplegui, python, python 图形用户界面, qt, qt图形用户界面, 雷米, 系统托盘, 特金特, tkinter 图形用户界面, tkinter-python, 用户界面, wxpython
-
 
 ---
 
@@ -594,8 +549,6 @@ Python GUIs for Humans! Create any GUI simple or complicated in a way that's int
 
 **Topics**：frontend-jobs, vagas, vagas-frontend, vagas-para-desenvolvedores
 
-
-
 ---
 
 ### 1522. elebumm/RedditVideoMakerBot
@@ -621,8 +574,6 @@ Create Reddit Videos with just✨ one command ✨
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -650,8 +601,6 @@ A simple, zero-configuration, command-line http server
 
 **Topics**：command-line, hacktoberfest, hosting, http, http-server, server, static, static-server
 
-
-
 ---
 
 ### 1524. dbt-labs/dbt-core
@@ -677,8 +626,6 @@ dbt 使数据分析师和工程师能够使用与软件工程师构建应用程�
 
 
 **Topics**：analytics, business-intelligence, data-modeling, dbt-viewpoint, elt, pypa, slack
-
-
 
 ---
 
@@ -706,8 +653,6 @@ Unity C# 参考源代码。
 
 **Topics**：-
 
-
-
 ---
 
 ### 1526. checkly/headless-recorder
@@ -733,8 +678,6 @@ Chrome 扩展程序可记录您的浏览器交互并生成 Playwright 或 Puppet
 
 
 **Topics**：chrome, chrome-extension, playwright, puppeteer, vue
-
-
 
 ---
 
@@ -762,8 +705,6 @@ GPU 加速 JavaScript
 
 **Topics**：glsl, gpgpu, gpu, javascript, math, nodejs, webgl
 
-
-
 ---
 
 ### 1528. php-fig/fig-standards
@@ -789,8 +730,6 @@ Standards either proposed or approved by the Framework Interop Group
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -818,8 +757,6 @@ A fast and easy-to-use status bar
 
 **Topics**：bar, bspwm, cpp, hacktoberfest, i3wm, linux, polybar, window-manager, x11
 
-
-
 ---
 
 ### 1530. DLR-RM/stable-baselines3
@@ -845,8 +782,6 @@ PyTorch 版本的稳定基线，强化学习算法的可靠实现。
 
 
 **Topics**：baselines, gsde, gym, machine-learning, openai, python, pytorch, reinforcement-learning, reinforcement-learning-algorithms, robotics, sb3, sde, stable-baselines, toolbox
-
-
 
 ---
 
@@ -874,8 +809,6 @@ NotebookLM 的开源、注重隐私的替代方案，适合没有数据限制的
 
 **Topics**：agent, agents, ai, chrome-extension, extension, fastapi, langchain, langgraph, nextjs, notebooklm, ollama, perplexity, python, rag, typescript
 
-
-
 ---
 
 ### 1532. NVIDIA/TensorRT
@@ -901,8 +834,6 @@ NVIDIA® TensorRT™ 是一款用于在 NVIDIA GPU 上进行高性能深度学�
 
 
 **Topics**：deep-learning, gpu-acceleration, inference, nvidia, tensorrt
-
-
 
 ---
 
@@ -930,8 +861,6 @@ Supercharge Your LLM Application Evaluations 🚀
 
 **Topics**：evaluation, llm, llmops
 
-
-
 ---
 
 ### 1534. direnv/direnv
@@ -957,8 +886,6 @@ unclutter your .profile
 
 
 **Topics**：bash, buildbot-numtide, direnv, environment, fish, shell, shell-extension, tcsh, zsh
-
-
 
 ---
 
@@ -986,8 +913,6 @@ iOS 应用程序的流畅异步用户界面。
 
 **Topics**：-
 
-
-
 ---
 
 ### 1536. KAYOKG/BibliotecaDev
@@ -1014,8 +939,6 @@ iOS 应用程序的流畅异步用户界面。
 
 **Topics**：biblioteca-do-desenvolvedor, english, leitura, livro, livros-desenvolvedor, pdf, portuguese
 
-
-
 ---
 
 ### 1537. easzlab/kubeasz
@@ -1039,9 +962,6 @@ iOS 应用程序的流畅异步用户界面。
 
 
 **Topics**：ansible, calico, cilium, docker, etcd, flannel, k8s, kubeasz, kubernetes
-
-**中文Topics**：安西布尔, 印花布, 睫毛, docker, 等, 绒布, k8s, 库贝亚斯, kubernetes
-
 
 ---
 
@@ -1069,8 +989,6 @@ Advanced Python Mastery (course by @dabeaz)
 
 **Topics**：python, python-tutorial, tutorial
 
-
-
 ---
 
 ### 1539. jedisct1/libsodium
@@ -1096,8 +1014,6 @@ A modern, portable, easy to use crypto library.
 
 
 **Topics**：c, crypto, cryptography, zig-package
-
-
 
 ---
 
@@ -1125,9 +1041,6 @@ A modern, portable, easy to use crypto library.
 
 **Topics**：http, http-client, http-request, https, nodejs, npm-package
 
-**中文Topics**：http, http客户端, http请求, https, nodejs, npm 包
-
-
 ---
 
 ### 1541. dotnet/coreclr
@@ -1153,9 +1066,6 @@ CoreCLR 是 .NET Core 的运行时。它包括垃圾收集器、JIT 编译器、
 
 
 **Topics**：c-sharp, coreclr, corefx, dotnet, dotnet-core, dotnetcore, jit, runtime
-
-**中文Topics**：升c, 核心CLR, 核心特效, 点网, dotnet核心, 点网核心, 即时, 运行时
-
 
 ---
 
@@ -1183,8 +1093,6 @@ libretro API 的跨平台、复杂的前端。已获得 GPLv3 许可。
 
 **Topics**：c, libretro, retroarch
 
-
-
 ---
 
 ### 1543. redcanaryco/atomic-red-team
@@ -1210,8 +1118,6 @@ Small and highly portable detection tests based on MITRE's ATT&CK.
 
 
 **Topics**：mitre, mitre-attack
-
-
 
 ---
 
@@ -1239,8 +1145,6 @@ Cloudflare 隧道客户端
 
 **Topics**：cloudflare, cloudflare-tunnel, reverse-proxy, zero-trust-network-access
 
-
-
 ---
 
 ### 1545. browser-use/browser-harness
@@ -1262,13 +1166,10 @@ Cloudflare 隧道客户端
 Browser Harness | Self-healing harness that enables LLMs to complete any task.
 
 **中文简介**：
-浏览器线束|自我修复工具使LLM能够完成任何任务。
+浏览器 harness|自我修复工具使LLM能够完成任何任务。
 
 
 **Topics**：ai-agent, browser-agent, browser-automation, browser-use, browser-use-box, browser-use-cloud, cdp, cloud-browser, llm, persistent-browser, playwright, telegram-agent, vps-agent, web-automation
-
-**中文Topics**：人工智能代理, 浏览器代理, 浏览器自动化, 浏览器使用, 浏览器使用框, 浏览器使用云, cdp, 云浏览器, llm, 持久浏览器, playwright, 电报代理, vps 代理, 网络自动化
-
 
 ---
 
@@ -1293,8 +1194,6 @@ Browser Harness | Self-healing harness that enables LLMs to complete any task.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1322,8 +1221,6 @@ A curated list of bookmarks, packages, tutorials, videos and other cool resource
 
 **Topics**：awesome, laravel, php
 
-
-
 ---
 
 ### 1548. gotify/server
@@ -1349,8 +1246,6 @@ A simple server for sending and receiving messages in real-time per WebSocket. (
 
 
 **Topics**：api, cloud, free-software, golang, gotify, hosting, javascript, notifications, privacy, react, self-hosted, self-hosting, selfhosted
-
-
 
 ---
 
@@ -1378,8 +1273,6 @@ A simple server for sending and receiving messages in real-time per WebSocket. (
 
 **Topics**：github, github-api, github-wrapped, profile-readme, readme-stats
 
-
-
 ---
 
 ### 1550. riot/riot
@@ -1405,8 +1298,6 @@ Simple and elegant component-based UI library
 
 
 **Topics**：client-side, customelement, customelements, customtags, elegant, framework, javascript, lite, minimal, simple, view, webcomponents
-
-
 
 ---
 
@@ -1434,8 +1325,6 @@ A little like that j-thing, only in Go.
 
 **Topics**：goquery, html-parsing, jquery, selector-strings
 
-
-
 ---
 
 ### 1552. android/ndk-samples
@@ -1461,8 +1350,6 @@ Android NDK samples with Android Studio
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1490,8 +1377,6 @@ Swift 和 ObjC 的 Promise。
 
 **Topics**：objc, promises, swift
 
-
-
 ---
 
 ### 1554. vuejs/pinia
@@ -1517,8 +1402,6 @@ Swift 和 ObjC 的 Promise。
 
 
 **Topics**：composition-api, ssr, store, vue, vuex
-
-
 
 ---
 
@@ -1546,8 +1429,6 @@ Creative Coding: Generative Art, Data visualization, Interaction Design, Resourc
 
 **Topics**：3d-graphics, art, awesome, awesome-list, computer-graphics, creative-coding, data-visualization, design, generative-art, graphics-programming, information-visualization, interaction-design, list, programming-graphics, resources, shaders, webgl
 
-
-
 ---
 
 ### 1556. antlr/grammars-v4
@@ -1573,8 +1454,6 @@ Grammars written for ANTLR v4; expectation that the grammars are free of actions
 
 
 **Topics**：hacktoberfest
-
-
 
 ---
 
@@ -1602,8 +1481,6 @@ A bunch of lints to catch common mistakes and improve your Rust code. Book: http
 
 **Topics**：lint, rust
 
-
-
 ---
 
 ### 1558. postmanlabs/httpbin
@@ -1629,8 +1506,6 @@ HTTP请求和响应服务，用Python + Flask编写。
 
 
 **Topics**：api, http, http-server, httpbin, json, python, service, testing
-
-
 
 ---
 
@@ -1658,8 +1533,6 @@ Luanti（以前称为 Minetest）是一个开源体素游戏创建平台，可�
 
 **Topics**：c-plus-plus, cpp17, game-engine, lua, luanti, minetest, voxel, voxel-engine
 
-
-
 ---
 
 ### 1560. ixartz/Next-js-Boilerplate
@@ -1685,8 +1558,6 @@ Luanti（以前称为 Minetest）是一个开源体素游戏创建平台，可�
 
 
 **Topics**：boilerplate, boilerplate-code, jamstack, javascript, js-boilerplate, netlify-template, next-js, next-theme, nextjs, nextjs-starter, nextjs-template, react, react-boilerplate, reactjs, starter-kit, starter-project, starter-template, tailwind-css, tailwindcss, typescript
-
-
 
 ---
 
@@ -1714,8 +1585,6 @@ Open Source Flight Controller Firmware
 
 **Topics**：betaflight, cleanflight, flight-controller, hacktoberfest
 
-
-
 ---
 
 ### 1562. VERT-sh/VERT
@@ -1741,8 +1610,6 @@ The next-generation file converter. Open source, fully local* and free forever.
 
 
 **Topics**：conversion, ffmpeg, imagemagick, magick, pandoc, svelte, sveltekit, wasm
-
-
 
 ---
 
@@ -1770,8 +1637,6 @@ The next-generation file converter. Open source, fully local* and free forever.
 
 **Topics**：admin, ant-design, ant-design-pro, arco-design, arco-design-pro, casbin, gin, gin-admin, gin-vue-admin, gorm, jwt, restful, vue-admin, vue3
 
-
-
 ---
 
 ### 1564. graphql/graphql-spec
@@ -1797,8 +1662,6 @@ GraphQL 是一种与任何后端服务绑定的查询语言和执行引擎。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1826,8 +1689,6 @@ Statsmodels：Python 中的统计建模和计量经济学
 
 **Topics**：count-model, data-analysis, data-science, econometrics, forecasting, generalized-linear-models, hypothesis-testing, prediction, python, regression-models, robust-estimation, statistics, timeseries-analysis
 
-
-
 ---
 
 ### 1566. powerline/powerline
@@ -1853,8 +1714,6 @@ Powerline 是 vim 的状态行插件，并为其他几个应用程序提供状�
 
 
 **Topics**：bash, fish, ipython, powerline, prompt, python, statusline, tmux, vim, zsh
-
-
 
 ---
 
@@ -1882,8 +1741,6 @@ Framework for quickly creating connected applications in Kotlin with minimal eff
 
 **Topics**：async, asynchronous, kotlin, web, web-framework
 
-
-
 ---
 
 ### 1568. nilaoda/BBDown
@@ -1907,9 +1764,6 @@ Bilibili Downloader. 一个命令行式哔哩哔哩下载器.
 
 
 **Topics**：downloader
-
-**中文Topics**：下载器
-
 
 ---
 
@@ -1937,8 +1791,6 @@ Animate Anyone: Consistent and Controllable Image-to-Video Synthesis for Charact
 
 **Topics**：-
 
-
-
 ---
 
 ### 1570. optuna/optuna
@@ -1964,8 +1816,6 @@ A hyperparameter optimization framework
 
 
 **Topics**：distributed, hyperparameter-optimization, machine-learning, parallel, python
-
-
 
 ---
 
@@ -1993,8 +1843,6 @@ Simple Reinforcement learning tutorials, 莫烦Python 中文AI教学
 
 **Topics**：a3c, actor-critic, asynchronous-advantage-actor-critic, ddpg, deep-deterministic-policy-gradient, deep-q-network, double-dqn, dqn, dueling-dqn, machine-learning, policy-gradient, ppo, prioritized-replay, proximal-policy-optimization, q-learning, reinforcement-learning, sarsa, sarsa-lambda, tensorflow-tutorials, tutorial
 
-
-
 ---
 
 ### 1572. Tencent/secguide
@@ -2019,9 +1867,6 @@ Simple Reinforcement learning tutorials, 莫烦Python 中文AI教学
 
 **Topics**：guide, security
 
-**中文Topics**：指导, 安全
-
-
 ---
 
 ### 1573. Tamsiree/RxTool
@@ -2045,9 +1890,6 @@ Android开发人员不得不收集的工具类集合 | 支付宝支付 | 微信�
 
 
 **Topics**：alipay, barcode, dialog, java, likeview, netspeed, progressbar, qrcode, seat, share, shoppingview, sidebar, toast, tools, utils, wechatpay, wxpay, zip4j
-
-**中文Topics**：支付宝, 条形码, 对话, java, 点赞, 网速, 进度条, 二维码, 座位, 分享, 购物视图, 侧边栏, 吐司, 工具, 实用程序, 微信支付, 支付宝, zip4j
-
 
 ---
 
@@ -2075,8 +1917,6 @@ The Generative UI framework
 
 **Topics**：-
 
-
-
 ---
 
 ### 1575. frappe/charts
@@ -2102,8 +1942,6 @@ Simple, responsive, modern SVG Charts with zero dependencies
 
 
 **Topics**：chart, graph, hacktoberfest, javascript, svg, svg-chart, zero-dependency
-
-
 
 ---
 
@@ -2131,8 +1969,6 @@ Quickly create and run optimised Windows, macOS and Linux virtual machines
 
 **Topics**：9p, efi, hackintosh, hacktoberfest, kvm, linux, macos, qemu, spice, tpm, virgl, virglrenderer, virtio, virtualization, windows
 
-
-
 ---
 
 ### 1577. openresty/openresty
@@ -2158,8 +1994,6 @@ High Performance Web Platform Based on Nginx and LuaJIT
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2187,8 +2021,6 @@ Instant messaging platform. Backend in Go. Clients: Swift iOS, Java Android, JS 
 
 **Topics**：chat, chat-application, chatapp, chatbots, chatserver, collaboration, go, golang, instant-messaging, messaging, messaging-api, messenger, telegram, video-call, video-chat, video-conferencing, webchat-server, webrtc, whatsapp, xmpp
 
-
-
 ---
 
 ### 1579. iamgio/quarkdown
@@ -2214,8 +2046,6 @@ Instant messaging platform. Backend in Go. Clients: Swift iOS, Java Android, JS 
 
 
 **Topics**：compiler, documentation, knowledge-management, markdown, markup, markup-language, paper, pdf, presentations, scripting-language, slides, static-site-generator, typesetting, typesetting-system, wiki
-
-
 
 ---
 
@@ -2243,9 +2073,6 @@ Store securely encrypted backups in the cloud!
 
 **Topics**：backup, c-sharp, client-only-backup, cloud-backup, cloud-storage-services, duplicati, encryption, sftp, tno-backup, trust-no-one-backup, webdav
 
-**中文Topics**：备份, 升c, 仅客户端备份, 云备份, 云存储服务, 重复项, 加密, sftp, tno-备份, 不信任任何人备份, 网络达夫
-
-
 ---
 
 ### 1581. google/oss-fuzz
@@ -2272,8 +2099,6 @@ OSS-Fuzz - 开源软件的连续模糊测试。
 
 **Topics**：fuzz-testing, fuzzing, oss-fuzz, security, stability, vulnerabilities
 
-
-
 ---
 
 ### 1582. answershuto/learnVue
@@ -2297,9 +2122,6 @@ OSS-Fuzz - 开源软件的连续模糊测试。
 
 
 **Topics**：diff, dom, dom-nexttick, vue, vue-router, vue-template, vuex
-
-**中文Topics**：diff, dom, dom-nexttick, vue, vue-router, vue-template, vuex
-
 
 ---
 
@@ -2327,8 +2149,6 @@ OSS-Fuzz - 开源软件的连续模糊测试。
 
 **Topics**：-
 
-
-
 ---
 
 ### 1584. ajv-validator/ajv
@@ -2354,8 +2174,6 @@ The fastest JSON schema Validator. Supports JSON Schema draft-04/06/07/2019-09/2
 
 
 **Topics**：ajv, json-schema, validator
-
-
 
 ---
 
@@ -2383,8 +2201,6 @@ This repository contains code examples for the Stanford's course: TensorFlow for
 
 **Topics**：chatbot, course-materials, deep-learning, machine-learning, natural-language-processing, nlp, python, stanford, tensorflow, tutorial
 
-
-
 ---
 
 ### 1586. requirejs/requirejs
@@ -2410,8 +2226,6 @@ JavaScript 的文件和模块加载器
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2439,8 +2253,6 @@ Tools to work with android .dex and java .class files
 
 **Topics**：-
 
-
-
 ---
 
 ### 1588. EOSIO/eos
@@ -2466,8 +2278,6 @@ An open source smart contract platform
 
 
 **Topics**：eosio
-
-
 
 ---
 
@@ -2495,8 +2305,6 @@ cross-platform (Qt), open-source (GPLv3) video editor
 
 **Topics**：cross-platform, gplv3, mlt, shotcut, video-editor
 
-
-
 ---
 
 ### 1590. Tonejs/Tone.js
@@ -2522,8 +2330,6 @@ A Web Audio framework for making interactive music in the browser.
 
 
 **Topics**：javascript, music, samples, scheduling, synthesis, tone, web-audio
-
-
 
 ---
 
@@ -2551,8 +2357,6 @@ Beginner, advanced, expert level Rust training material
 
 **Topics**：-
 
-
-
 ---
 
 ### 1592. bggRGjQaUbCoE/PiliPlus
@@ -2578,8 +2382,6 @@ PiliPlus
 
 
 **Topics**：android, flutter, ios, linux-desktop, macos, windows
-
-
 
 ---
 
@@ -2607,8 +2409,6 @@ Pyodide 是基于 WebAssembly 的浏览器和 Node.js 的 Python 发行版
 
 **Topics**：emscripten, pyodide, python, wasm, webassembly
 
-
-
 ---
 
 ### 1594. BigPizzaV3/CodexPlusPlus
@@ -2634,8 +2434,6 @@ CodexApp的增强工具，努力让Codex更好用、更舒适一个CodexApp的�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2663,8 +2461,6 @@ An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent
 
 **Topics**：agent, agentic-ai, agi, ai-gateway, auth, authentication, iam, llm, mcp, mcp-gateway, mfa, oauth, oidc, openclaw, radius, saml, scim, single-sign-on, sso, webauthn
 
-
-
 ---
 
 ### 1596. SVProgressHUD/SVProgressHUD
@@ -2690,8 +2486,6 @@ A clean and lightweight progress HUD for your iOS and tvOS app.
 
 
 **Topics**：apple, carthage, cocoapods, hud, ios, objective-c, progress, svprogresshud, swift, tvos
-
-
 
 ---
 
@@ -2719,8 +2513,6 @@ Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Pr
 
 **Topics**：autocomplete, language-server-protocol, languageclient, linter, lua, lua-plugin, neovim, neovim-plugin, syntax-checker, vim, vim-plugin, vim-plugins
 
-
-
 ---
 
 ### 1598. apache/incubator-weex
@@ -2746,8 +2538,6 @@ Apache Weex（孵化中）
 
 
 **Topics**：weex
-
-
 
 ---
 
@@ -2775,8 +2565,6 @@ PRML algorithms implemented in Python
 
 **Topics**：jupyter, notebook, prml, python
 
-
-
 ---
 
 ### 1600. Gallopsled/pwntools
@@ -2802,8 +2590,6 @@ CTF框架和漏洞利用开发库
 
 
 **Topics**：assembly, bsd, capture-the-flag, ctf, ctf-framework, defcon, exploit, hacktoberfest, linux, pwnable, pwntools, python, python2, python3, rop, shellcode, shellcode-development, shellcoding, wargame
-
-
 
 ---
 

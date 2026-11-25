@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 57 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 57/123 页）
@@ -33,8 +33,6 @@
 
 **Topics**：editor, editor-plugin, quil, quill, quill-editor, quill-vue, quilljs, text-editor, vue, vue-component, vue-components, vue-directive, vue-plugin, vue-quill-editor, vue-resource, vue2, vuejs, vuejs2, web-editor
 
-
-
 ---
 
 ### 5602. ericchiang/pup
@@ -60,8 +58,6 @@ Parsing HTML at the command line
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ ConardLi 的开源技能集合，包括网页设计、知识检索、图像生�
 
 **Topics**：agent, claude, gpt-image-2, rag, skills, web-design
 
-
-
 ---
 
 ### 5604. brycedrennan/imaginAIry
@@ -116,8 +110,6 @@ Pythonic AI 生成图像和视频
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Universe：一个软件平台，用于测量和训练人工智能在全球范围
 
 **Topics**：-
 
-
-
 ---
 
 ### 5606. ricequant/rqalpha
@@ -172,8 +162,6 @@ A extendable, replaceable Python algorithmic backtest && trading framework suppo
 
 
 **Topics**：backtest, finance, futures, python, quant, ricequant, rqalpha, stock, ta-lib, trading
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Vim - 文本编辑器 - 适用于 macOS
 
 **Topics**：macos, macvim, vim
 
-
-
 ---
 
 ### 5608. xmartlabs/XLPagerTabStrip
@@ -228,8 +214,6 @@ Android PagerTabStrip for iOS.
 
 
 **Topics**：carthage, cocoapods, ios-libraries, ios-ui, pager-controller, swift, swift-library
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Zsh 的附加完成定义。
 
 **Topics**：completion, shell, zsh, zsh-completions
 
-
-
 ---
 
 ### 5610. midudev/preguntas-entrevista-react
@@ -284,9 +266,6 @@ Preguntas típicas sobre React para entrevistas de trabajo ⚛️
 
 
 **Topics**：hacktoberfest, javascript, react, react-entrevista-tecnica, react-native, react-prueba-tecnica, reactjs
-
-**中文Topics**：黑客啤酒节, javascript, react, 反应技术面试, 反应本机, 反应技术测试, 反应js
-
 
 ---
 
@@ -314,8 +293,6 @@ Google 表格 Python API
 
 **Topics**：google-sheets, google-sheets-api, google-sheets-api-v4, gspread, spreadsheet, spreadsheets
 
-
-
 ---
 
 ### 5612. TerryCavanagh/VVVVVV
@@ -341,8 +318,6 @@ The source code to VVVVVV! http://thelettervsixtim.es/
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -370,8 +345,6 @@ Bringing shadcn/ui to React Native. Beautifully crafted components with Nativewi
 
 **Topics**：expo, radix-ui, react-native, react-native-reusables, react-native-web, shadcn, shadcn-ui, ui
 
-
-
 ---
 
 ### 5614. GetStream/Vision-Agents
@@ -397,8 +370,6 @@ Open Vision Agents by Stream. Build voice and vision agents quickly with any mod
 
 
 **Topics**：agentic-ai, agents, ai, ai-agents, realtime, stt, tts, video-agents, video-ai, vision-ai, voice-ai
-
-
 
 ---
 
@@ -426,8 +397,6 @@ Open Vision Agents by Stream. Build voice and vision agents quickly with any mod
 
 **Topics**：ai, artificial-intelligence, automation, autonomous-agents, content, gpt-4, openai, python, video, video-editing
 
-
-
 ---
 
 ### 5616. nadermx/backgroundremover
@@ -453,8 +422,6 @@ Background Remover lets you Remove Background from images and video using AI wit
 
 
 **Topics**：ai, background-removal, background-remover, backgroundremover, photo-editing, python, pytorch, remove-background, remove-background-image, remove-background-video, removebackground, video, video-editing
-
-
 
 ---
 
@@ -482,8 +449,6 @@ Background Remover lets you Remove Background from images and video using AI wit
 
 **Topics**：coach, exercise, feature-sliced-design, fitness, gym, health, nextjs, open-source, postgresql, prisma, radix-ui, react, shadcn-ui, tailwindcss, training, typescript, webapp, workout
 
-
-
 ---
 
 ### 5618. ACL4SSR/ACL4SSR
@@ -508,9 +473,6 @@ SSR 去广告ACL规则/SS完整GFWList规则/Clash规则碎片，Telegram频道�
 
 **Topics**：acl, acl4ssr, clash, gfwlist
 
-**中文Topics**：访问控制列表, acl4ssr, 冲突, GFW列表
-
-
 ---
 
 ### 5619. getActivity/AndroidProject
@@ -534,9 +496,6 @@ Android 技术中台，但愿人长久，搬砖不再有
 
 
 **Topics**：android, baseactivity, compose, dialog, flutter, glide, jetpack, kotlin, mvi, mvp, mvvm, okhttp, popupwindow, recyclerview, retrofit, rxjava, titlebar, toast
-
-**中文Topics**：安卓, 基础活动, 撰写, 对话, 扑, 滑行, jetpack, kotlin, mvi, mvp, mvvm, 好的http, 弹出窗口, 回收者视图, 改造, rxjava, 标题栏, 吐司
-
 
 ---
 
@@ -564,8 +523,6 @@ A browser based Pokémon fangame heavily inspired by the roguelite genre.
 
 **Topics**：indie-game, open-source, pokemon, pokerogue, typescript
 
-
-
 ---
 
 ### 5621. gdy666/lucky
@@ -591,8 +548,6 @@ A browser based Pokémon fangame heavily inspired by the roguelite genre.
 
 
 **Topics**：acme, aliyunpan, cron, ddns, dynadot, filebrowser, ftp, ipv6, socat, stun, vercel, volcengine, webdav, wol
-
-
 
 ---
 
@@ -620,8 +575,6 @@ AI实战-实用AI中文版
 
 **Topics**：deep-learning, google-colab-notebook, jupyter-notebook, machine-learning, pytorch
 
-
-
 ---
 
 ### 5623. sachinchoolur/lightGallery
@@ -647,8 +600,6 @@ A customizable, modular, responsive, lightbox gallery plugin.
 
 
 **Topics**：angular, angular-gallery, css-animations, html5-video, image-gallery, lightbox, lightbox-gallery-plugin, lit-element, react, react-gallery, thumbnails, video, video-gallery, vimeo, vue, vue-gallery, youtube
-
-
 
 ---
 
@@ -676,8 +627,6 @@ Create *beautiful* command-line interfaces with Python
 
 **Topics**：-
 
-
-
 ---
 
 ### 5625. Jeevan-kumar-Raj/Grokking-System-Design
@@ -703,8 +652,6 @@ Systems design is the process of defining the architecture, modules, interfaces,
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -732,8 +679,6 @@ proxychains - 一种工具，强制任何给定应用程序建立的任何 TCP �
 
 **Topics**：-
 
-
-
 ---
 
 ### 5627. lucidrains/PaLM-rlhf-pytorch
@@ -759,8 +704,6 @@ Implementation of RLHF (Reinforcement Learning with Human Feedback) on top of th
 
 
 **Topics**：artificial-intelligence, attention-mechanisms, deep-learning, human-feedback, reinforcement-learning, transformers
-
-
 
 ---
 
@@ -788,8 +731,6 @@ YTKNetwork 是一个基于 AFNetworking 的高级请求工具。
 
 **Topics**：-
 
-
-
 ---
 
 ### 5629. HIPS/autograd
@@ -815,8 +756,6 @@ Efficiently computes derivatives of NumPy code.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -844,8 +783,6 @@ Bash script for installing V2Ray in operating systems such as Debian / CentOS / 
 
 **Topics**：installer, script, v2ray
 
-
-
 ---
 
 ### 5631. gsd-build/gsd-2
@@ -871,8 +808,6 @@ A powerful meta-prompting, context engineering and spec-driven development syste
 
 
 **Topics**：context-engineering, meta-prompting, spec-driven-development
-
-
 
 ---
 
@@ -900,8 +835,6 @@ VS Code 的扩展，可在调试期间可视化数据。
 
 **Topics**：hacktoberfest, visualization, vscode-extension
 
-
-
 ---
 
 ### 5633. bitemyapp/learnhaskell
@@ -927,8 +860,6 @@ Learn Haskell
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -956,8 +887,6 @@ Learn Haskell
 
 **Topics**：color, components, css, design-system, emotion, grid, javascript, layout, react, react-components, rebass, styled-components, styled-system, theme, typography, ui
 
-
-
 ---
 
 ### 5635. inertiajs/inertia
@@ -984,8 +913,6 @@ Inertia.js 可让您使用经典的服务器端路由和控制器快速构建现
 
 **Topics**：-
 
-
-
 ---
 
 ### 5636. SharingSource/LogicStack-LeetCode
@@ -1009,9 +936,6 @@ Inertia.js 可让您使用经典的服务器端路由和控制器快速构建现
 
 
 **Topics**：algorithm, interview-practice, interview-questions, leetcode, offer, programmers
-
-**中文Topics**：算法, 面试练习, 面试问题, 力扣, 提供, programmers
-
 
 ---
 
@@ -1039,8 +963,6 @@ LazyLoad 是一个轻量级、灵活的脚本，它通过将首屏图像、背�
 
 **Topics**：hacktoberfest, iframes, images, intersectionobserver, lazy-loading, lazy-sizes, lazyload, lazyload-iframes, lazyload-images, lazyload-script, lazyload-videos, picture, picture-tag, responsive-images, srcset, srcset-sizes, vanilla-javascript, vanilla-js, videos, webp
 
-
-
 ---
 
 ### 5638. kohya-ss/sd-scripts
@@ -1064,8 +986,6 @@ LazyLoad 是一个轻量级、灵活的脚本，它通过将首屏图像、背�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1093,8 +1013,6 @@ An open source tool to activate and reset trial of Internet Download Manager
 
 **Topics**：ias, idm, idm-activation-script, idm-crack, idm-trial-reset, internet-download-manager
 
-
-
 ---
 
 ### 5640. processone/ejabberd
@@ -1120,8 +1038,6 @@ Robust, Ubiquitous and Massively Scalable Messaging Platform (XMPP, MQTT, SIP Se
 
 
 **Topics**：chat, ejabberd, erlang, groupchat, iot, jabber, matrix, messaging, mqtt, pubsub, server, sip, stun, turn, voip, xmpp
-
-
 
 ---
 
@@ -1149,8 +1065,6 @@ Revive unavailable songs for Netease Cloud Music (Refactored & Enhanced version)
 
 **Topics**：hacktoberfest
 
-
-
 ---
 
 ### 5642. phuocng/csslayout
@@ -1176,8 +1090,6 @@ A collection of popular layouts and patterns made with CSS. Now it has 100+ patt
 
 
 **Topics**：css, css-grid, flexbox, flexbox-layout, grid-layout, reactjs, typescript, webpack
-
-
 
 ---
 
@@ -1205,8 +1117,6 @@ C++ 中的 YAML 解析器和发射器
 
 **Topics**：-
 
-
-
 ---
 
 ### 5644. CEWendel/SWTableViewCell
@@ -1232,8 +1142,6 @@ An easy-to-use UITableViewCell subclass that implements a swippable content view
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1261,8 +1169,6 @@ An easy-to-use UITableViewCell subclass that implements a swippable content view
 
 **Topics**：cross-platform, emby, javascript, jellyfin, media-server, music, music-library, music-player, musicplayer, navidrome, opensubsonic, pinia, splayer, streaming, vite, vue, vue3
 
-
-
 ---
 
 ### 5646. rrousselGit/riverpod
@@ -1288,8 +1194,6 @@ A reactive caching and data-binding framework.   Riverpod makes working with asy
 
 
 **Topics**：dart, flutter, hacktoberfest, inheritedwidget, provider, riverpod, service-locator, state-management
-
-
 
 ---
 
@@ -1317,8 +1221,6 @@ This is a python API which allows you to get the transcript/subtitles for a give
 
 **Topics**：asr, captions, cli, python, subtitle, subtitles, transcript, transcripts, translating-transcripts, youtube, youtube-api, youtube-asr, youtube-captions, youtube-subtitles, youtube-transcript, youtube-transcripts, youtube-video
 
-
-
 ---
 
 ### 5648. we-promise/sure
@@ -1344,8 +1246,6 @@ The personal finance app for everyone (by everyone)
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1373,8 +1273,6 @@ Markdown 终端幻灯片工具
 
 **Topics**：cli, markdown, markdown-slides, presentation, rust, slides, slideshow, terminal
 
-
-
 ---
 
 ### 5650. cppcheck-opensource/cppcheck
@@ -1401,8 +1299,6 @@ C/C++代码静态分析
 
 **Topics**：c, c-plus-plus, cpp, cppcheck, cross-platform, static-analysis
 
-
-
 ---
 
 ### 5651. chillzhuang/SpringBlade
@@ -1426,8 +1322,6 @@ SpringBlade 是一个由商业级项目升级优化而来的SpringCloud分布式
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1455,8 +1349,6 @@ SpringBlade 是一个由商业级项目升级优化而来的SpringCloud分布式
 
 **Topics**：desktop, electron, hacktoberfest, javascript
 
-
-
 ---
 
 ### 5653. zendframework/zendframework
@@ -1482,8 +1374,6 @@ Official Zend Framework repository
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1511,8 +1401,6 @@ Blender 内置稳定扩散
 
 **Topics**：ai, blender, blender-addon, image-generation, stable-diffusion
 
-
-
 ---
 
 ### 5655. anyproto/anytype-ts
@@ -1538,8 +1426,6 @@ Official Anytype client for MacOS, Linux, and Windows
 
 
 **Topics**：anytype, e2ee, local-first, offline-first, p2p, privacy
-
-
 
 ---
 
@@ -1567,8 +1453,6 @@ Draco 是一个用于压缩和解压缩 3D 几何网格和点云的库。它旨�
 
 **Topics**：3d-graphics, compression, mesh, point-cloud
 
-
-
 ---
 
 ### 5657. nvim-lualine/lualine.nvim
@@ -1594,8 +1478,6 @@ A blazing fast and easy to configure neovim statusline plugin written in pure lu
 
 
 **Topics**：lua, lualine, neovim, neovim-lua, neovim-plugin, neovim-statusline, nvim, statusline
-
-
 
 ---
 
@@ -1623,8 +1505,6 @@ A blazing fast and easy to configure neovim statusline plugin written in pure lu
 
 **Topics**：date, date-formatting, date-time, nsdate, nsdate-category, swift, swiftdate, timezone
 
-
-
 ---
 
 ### 5659. evidentlyai/evidently
@@ -1650,8 +1530,6 @@ Evidently 是一个开源的 ML 和 LLM 可观察性框架。评估、测试和�
 
 
 **Topics**：data-drift, data-quality, data-science, data-validation, generative-ai, hacktoberfest, html-report, jupyter-notebook, llm, llmops, machine-learning, mlops, model-monitoring, pandas-dataframe
-
-
 
 ---
 
@@ -1679,8 +1557,6 @@ SuiteCRM - 面向全球的开源 CRM
 
 **Topics**：accounts, agplv3, cases, contacts, contracts, crm, documents, leads, multi-currency, multi-language-support, opportunities, php, portal, quotes, reports, suitecrm, workflow
 
-
-
 ---
 
 ### 5661. libcpr/cpr
@@ -1706,8 +1582,6 @@ C++ Requests：Curl for People，Python Requests 的精神端口。
 
 
 **Topics**：c-plus-plus, cpp, hacktoberfest, http, libcurl, library, requests
-
-
 
 ---
 
@@ -1735,8 +1609,6 @@ The Unofficial Apple iOS Swift Calendar View. Swift calendar Library. iOS calend
 
 **Topics**：calendar, ios, jtapplecalendar, swift, weekview, year-calendar, year-view
 
-
-
 ---
 
 ### 5663. openMVG/openMVG
@@ -1762,8 +1634,6 @@ open Multiple View Geometry library. Basis for 3D computer vision and Structure 
 
 
 **Topics**：3d-reconstruction, computer-vision, drone, geometry, multiple-view-geometry, openmvg, photogrammetry, sfm, structure-from-motion
-
-
 
 ---
 
@@ -1791,8 +1661,6 @@ Android 和 Java 字节码查看器
 
 **Topics**：analysis, android, apk, apk-parser, classyshark, dex, jar, java, kotlin, multidex
 
-
-
 ---
 
 ### 5665. mher/flower
@@ -1818,8 +1686,6 @@ Celery分布式任务队列的实时监控和Web管理
 
 
 **Topics**：administration, asynchronous, celery, monitoring, python, rabbitmq, redis, task-queue, workers
-
-
 
 ---
 
@@ -1847,8 +1713,6 @@ SoTA 生产就绪的人工智能检索系统。使用 RESTful API 的代理检�
 
 **Topics**：artificial-intelligence, large-language-models, python, question-answering, rag, retrieval-augmented-generation, retrieval-systems, search
 
-
-
 ---
 
 ### 5667. wuchangming/spy-debugger
@@ -1872,9 +1736,6 @@ SoTA 生产就绪的人工智能检索系统。使用 RESTful API 的代理检�
 
 
 **Topics**：debug, spy-debugger, wechat, weinre
-
-**中文Topics**：调试, 间谍调试器, 微信, 哭
-
 
 ---
 
@@ -1902,8 +1763,6 @@ An experimental next-generation Electron-based text editor
 
 **Topics**：-
 
-
-
 ---
 
 ### 5669. TigerVNC/tigervnc
@@ -1929,8 +1788,6 @@ High performance, multi-platform VNC client and server
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1958,8 +1815,6 @@ High performance, multi-platform VNC client and server
 
 **Topics**：covid-19
 
-
-
 ---
 
 ### 5671. HuLaSpark/HuLa
@@ -1985,8 +1840,6 @@ High performance, multi-platform VNC client and server
 
 
 **Topics**：chatbot, cross-platform, cross-platform-app, macos, mobile, rust, tauri, tsx, vue3, webview, windows, windows-10, windows-11
-
-
 
 ---
 
@@ -2014,8 +1867,6 @@ High performance, multi-platform VNC client and server
 
 **Topics**：android, android-development, jetpack, jetpack-compose, kotlin, roadmap
 
-
-
 ---
 
 ### 5673. bblanchon/ArduinoJson
@@ -2041,8 +1892,6 @@ High performance, multi-platform VNC client and server
 
 
 **Topics**：arduino, arduino-library, c-plus-plus, embedded, esp32, esp8266, iot, json
-
-
 
 ---
 
@@ -2070,8 +1919,6 @@ High performance, multi-platform VNC client and server
 
 **Topics**：-
 
-
-
 ---
 
 ### 5675. elm/compiler
@@ -2097,8 +1944,6 @@ Elm 编译器，一种用于可靠 Web 应用程序的函数式语言。
 
 
 **Topics**：compiler, elm
-
-
 
 ---
 
@@ -2126,8 +1971,6 @@ Python 中的音频指纹识别和识别
 
 **Topics**：-
 
-
-
 ---
 
 ### 5677. SwiftUIX/SwiftUIX
@@ -2153,8 +1996,6 @@ An exhaustive expansion of the standard SwiftUI library.
 
 
 **Topics**：attributedstring, backwards-compatibility, collection-view, framework, ios, library, macos, performance, scroll, swift, swift-package-manager, swiftui, textview, visionos
-
-
 
 ---
 
@@ -2182,8 +2023,6 @@ Jetpack Compose 扩展库的集合
 
 **Topics**：android-library, jetpack-compose
 
-
-
 ---
 
 ### 5679. ppoffice/hexo-theme-icarus
@@ -2209,8 +2048,6 @@ A simple, delicate, and modern theme for the static site generator Hexo.
 
 
 **Topics**：hexo, hexo-theme, static-site, theme
-
-
 
 ---
 
@@ -2238,8 +2075,6 @@ A simple, delicate, and modern theme for the static site generator Hexo.
 
 **Topics**：chatglm, chatgpt, gemini, hook, robot, wechat
 
-
-
 ---
 
 ### 5681. mishoo/UglifyJS-old
@@ -2265,8 +2100,6 @@ NodeJS 的 JavaScript 解析器/修饰器/压缩器/美化器库
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2294,8 +2127,6 @@ zsh 的插件管理器。
 
 **Topics**：package-manager, plugin-manager, shell, zsh
 
-
-
 ---
 
 ### 5683. deepseek-ai/DeepGEMM
@@ -2322,8 +2153,6 @@ DeepGEMM：干净高效的 FP8 GEMM 内核，具有细粒度的缩放功能
 
 **Topics**：-
 
-
-
 ---
 
 ### 5684. sikaozhe1997/Xin-Yue
@@ -2347,8 +2176,6 @@ DeepGEMM：干净高效的 FP8 GEMM 内核，具有细粒度的缩放功能
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2374,8 +2201,6 @@ https://getsurfboard.com
 
 **Topics**：-
 
-
-
 ---
 
 ### 5686. Maciek-roboblog/Claude-Code-Usage-Monitor
@@ -2397,12 +2222,10 @@ https://getsurfboard.com
 Real-time Claude Code usage monitor with predictions and warnings
 
 **中文简介**：
-实时克劳德代码使用情况监控，具有预测和警告
+实时Claude Code使用情况监控，具有预测和警告
 
 
 **Topics**：ai, analytics, claude, claude-code, claude-usage, limits, monitoring, terminal, usage-tracking
-
-
 
 ---
 
@@ -2430,8 +2253,6 @@ GoCD - 持续交付服务器主存储库
 
 **Topics**：cd, ci, ci-cd, continuous-delivery, continuous-delivery-server, continuous-deployment, continuous-integration, continuous-testing, gocd, infrastructure-as-code
 
-
-
 ---
 
 ### 5688. Narcooo/inkos
@@ -2457,8 +2278,6 @@ Autonomous novel writing AI Agent — agents write, audit, and revise novels wit
 
 
 **Topics**：agent, ai, ai-agent, ai-novel, ai-writing, chinese-novel, cli, cli-tool, creative-writing-ai, novel-ai, novel-generation, openclaw
-
-
 
 ---
 
@@ -2486,8 +2305,6 @@ DevOps Tutorials
 
 **Topics**：ansible, aws, devops, gcp, kubernetes, packer, serverless, sre, terraform
 
-
-
 ---
 
 ### 5690. mattpocock/ts-reset
@@ -2513,8 +2330,6 @@ TypeScript 的“CSS 重置”，改进了常见 JavaScript API 的类型
 
 
 **Topics**：reset, typescript
-
-
 
 ---
 
@@ -2542,8 +2357,6 @@ Fast and powerful Git hooks manager for any type of projects.
 
 **Topics**：git, go, golang, hacktoberfest, hooks, lefthook, manager
 
-
-
 ---
 
 ### 5692. rushter/data-science-blogs
@@ -2569,8 +2382,6 @@ A curated list of data science blogs
 
 
 **Topics**：data-science, machine-learning
-
-
 
 ---
 
@@ -2598,9 +2409,6 @@ Gephi - 开放图可视化平台
 
 **Topics**：graph, graph-analytics, interactive, java, opengl, visualization
 
-**中文Topics**：图形, 图分析, 交互的, java, 开放语言, 可视化
-
-
 ---
 
 ### 5694. sb2nov/mac-setup
@@ -2626,8 +2434,6 @@ Installing Development environment on macOS
 
 
 **Topics**：fresh-installs, gitbook, guide, guidebook, hacktoberfest, install, installation, mac, mac-osx, macos, setup
-
-
 
 ---
 
@@ -2655,8 +2461,6 @@ A dependency-free JavaScript ES6 slider and carousel. It’s lightweight, flexib
 
 **Topics**：carousel, dependency-free, es6, javascript, lightweight, slider
 
-
-
 ---
 
 ### 5696. GUI-for-Cores/GUI.for.SingBox
@@ -2683,8 +2487,6 @@ Modern, lightweight desktop app built with Wails (Go) and Vue 3. Efficient, cros
 
 **Topics**：gui, rolldown-vite, sing-box, typescript, vue3, wails
 
-
-
 ---
 
 ### 5697. Momo707577045/m3u8-downloader
@@ -2708,9 +2510,6 @@ m3u8 视频在线提取工具
 
 
 **Topics**：blob, m3u8
-
-**中文Topics**：斑点, m3u8
-
 
 ---
 
@@ -2738,8 +2537,6 @@ The Backbone Framework
 
 **Topics**：backbone, backbone-framework, framework, frontend, javascript, marionette, marionettejs
 
-
-
 ---
 
 ### 5699. Lightricks/LTX-2
@@ -2766,8 +2563,6 @@ LTX-2 音视频生成模型的官方 Python 推理和 LoRA 训练包。
 
 **Topics**：generative-ai, ltx, ltx-2
 
-
-
 ---
 
 ### 5700. bnb/awesome-developer-streams
@@ -2793,8 +2588,6 @@ LTX-2 音视频生成模型的官方 Python 推理和 LoRA 训练包。
 
 
 **Topics**：awesome, awesome-list, developers, periscope, streaming, twitch, twitchdev, twitchtv, youtube
-
-
 
 ---
 

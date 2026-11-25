@@ -1,7 +1,7 @@
 # 数据库 - 第 5 页
 
 > 数据库 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **482** 个项目
 （第 5/5 页）
@@ -33,8 +33,6 @@ A small PHP library to generate YouTube-like ids from numbers. Use it when you d
 
 **Topics**：composer-packages, database-ids, encoding, hash, hashids, ids, php, php-library
 
-
-
 ---
 
 ### 402. Haneke/HanekeSwift
@@ -60,8 +58,6 @@ A lightweight generic cache for iOS written in Swift with extra love for images.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ GC 开销为零的 Go 缓存库。
 
 **Topics**：-
 
-
-
 ---
 
 ### 404. mongodb/mongo-python-driver
@@ -116,8 +110,6 @@ PyMongo - 官方 MongoDB Python 驱动程序
 
 
 **Topics**：mongodb, mongodb-driver, pymongo, python, python-library
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Build databases, automations, apps & agents with AI — no code.  Open source pl
 
 **Topics**：airtable, airtable-alternative, airtable-replacement, application-builder, automations, dashboards, database, low-code, no-code, no-code-database, no-code-platform, online-database, postgresql, restful-api, self-hosted, spreadsheet
 
-
-
 ---
 
 ### 406. dzharii/awesome-elasticsearch
@@ -172,8 +162,6 @@ A curated list of the most important and useful resources about elasticsearch: a
 
 
 **Topics**：awesome, database, elastalert, elasticsearch, elasticsearch-cluster, elasticsearch-configuration, kibana, logstash, lucene, nosql, query-elasticsearch, search
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Golang LRU 缓存
 
 **Topics**：-
 
-
-
 ---
 
 ### 408. jaywcjlove/mysql-tutorial
@@ -228,8 +214,6 @@ MySQL入门教程（MySQL教程书）
 
 
 **Topics**：centos7-mysql, mariadb-mysql, mysql, mysql-tutorial, sql-mysql
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Everything that makes working with databases easier
 
 **Topics**：awesome, awesome-list, cross-database, database, database-management, ide, monitoring, sql-client, visualization
 
-
-
 ---
 
 ### 410. cakephp/phinx
@@ -284,8 +266,6 @@ PHP Database Migrations for Everyone
 
 
 **Topics**：database-migrations, migrations, php, php-database-migrations
-
-
 
 ---
 
@@ -313,8 +293,6 @@ Monitoring and Management Web Application for ElasticSearch instances and cluste
 
 **Topics**：elastichq, elasticsearch, elasticsearch-client, elasticsearch-gui, elasticsearch-plugin, monitoring
 
-
-
 ---
 
 ### 412. GoogleChromeLabs/sw-precache
@@ -340,8 +318,6 @@ Monitoring and Management Web Application for ElasticSearch instances and cluste
 
 
 **Topics**：javascript, offline, offline-first, progressive-web-app, service-worker, service-workers
-
-
 
 ---
 
@@ -369,8 +345,6 @@ Maxwell 的守护进程，一个 mysql-to-json kafka 生产者
 
 **Topics**：-
 
-
-
 ---
 
 ### 414. dbeaver/cloudbeaver
@@ -396,9 +370,6 @@ Cloud Database Manager
 
 
 **Topics**：cloud, cloud-database-manager, database, databases, dbeaver, webapp
-
-**中文Topics**：云, 云数据库管理器, 数据库, 数据库, 德比弗, 网络应用程序
-
 
 ---
 
@@ -426,8 +397,6 @@ A blazing fast, powerful, and very simple ORM android database library that writ
 
 **Topics**：-
 
-
-
 ---
 
 ### 416. pgsty/pigsty
@@ -454,8 +423,6 @@ Enterprise-Grade OSS PostgreSQL Distribution with HA, PITR, IaC, Monitor, 12 ker
 
 **Topics**：graphics, infra, postgres, service, toolbox, yours
 
-
-
 ---
 
 ### 417. Kr1s77/Python-crawler-tutorial-starts-from-zero
@@ -479,8 +446,6 @@ python爬虫教程，带你从零到一，包含js逆向，selenium, tesseract O
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -508,8 +473,6 @@ python爬虫教程，带你从零到一，包含js逆向，selenium, tesseract O
 
 **Topics**：access, clickhouse, codefirst, dameng, duckdb, firebird, gbase, hacktoberfest, highgo, kingbase, mysql, odbc, oracle, orm, postgresql, questdb, shentongdata, sqlite, sqlserver, xugu
 
-
-
 ---
 
 ### 419. brocoders/nestjs-boilerplate
@@ -535,8 +498,6 @@ NestJS 样板。 Auth、TypeORM、Mongoose、Postgres、MongoDB、邮件、I18N�
 
 
 **Topics**：auth, boilerplate, ci, crud, database, docker, e2e, i18n, mailing, mongodb, mongoose, nestjs, nestjs-boilerplate, nodejs, seed, sign, swagger, typeorm, typescript
-
-
 
 ---
 
@@ -564,8 +525,6 @@ MaxMind 的 GeoIP2 GeoLite2 国家、城市和 ASN 数据库
 
 **Topics**：geoip, geoip2, geolocation, maxmind, maxmind-db, maxmind-geoip
 
-
-
 ---
 
 ### 421. metabrainz/picard
@@ -591,8 +550,6 @@ Picard 是一款由 MusicBrainz 数据库提供支持的跨平台音乐标记器
 
 
 **Topics**：acoustid, audio, id3, music, music-tagger, musicbrainz, musicbrainz-picard, picard, python, tagger
-
-
 
 ---
 
@@ -620,8 +577,6 @@ OctoSQL 是一个查询工具，允许您使用 SQL 连接、分析和转换来�
 
 **Topics**：cli, csv, data-analysis, go, golang, json, mysql, nosql, postgresql, query, query-engine, redis, sql
 
-
-
 ---
 
 ### 423. pallets-eco/flask-sqlalchemy
@@ -647,8 +602,6 @@ Adds SQLAlchemy support to Flask
 
 
 **Topics**：flask, flask-sqlalchemy, python, sqlalchemy
-
-
 
 ---
 
@@ -676,8 +629,6 @@ An open, sub-millisecond, single-executable Firebase alternative with type-safe 
 
 **Topics**：authentication, database, rest-api, rust
 
-
-
 ---
 
 ### 425. Security-Onion-Solutions/securityonion
@@ -703,8 +654,6 @@ Security Onion 是一个免费开放的平台，用于威胁搜寻、企业安�
 
 
 **Topics**：case-management, cyber-security, endpoint-security, information-security, intrusion-detection-system, monitoring, network-security, security, security-tools, threat-hunting
-
-
 
 ---
 
@@ -732,8 +681,6 @@ Free, open-source SQL client for Windows and Mac 🦅
 
 **Topics**：electron, falcon, mysql-client, plotly, postgresql, redshift, sql, visualization
 
-
-
 ---
 
 ### 427. sqlectron/sqlectron
@@ -759,8 +706,6 @@ A simple and lightweight SQL client desktop with cross database and platform sup
 
 
 **Topics**：cross-database, cross-platform, database, electron, electron-app, gui, javascript, react, sqlectron
-
-
 
 ---
 
@@ -788,8 +733,6 @@ Build your own SaaS business with SaaS boilerplate. Productive stack: React, Mat
 
 **Topics**：aws-s3, aws-ses, boilerplate, express, google-api, mailchimp, material-ui, mobx, mongodb, mongoose, nextjs, passport, react, saas, saas-boilerplate, saas-business, saas-product, typescript
 
-
-
 ---
 
 ### 429. tokio-rs/mini-redis
@@ -815,8 +758,6 @@ Incomplete Redis client and server implementation using Tokio - for learning pur
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -844,8 +785,6 @@ Stream Framework 是一个 Python 库，允许您使用 Cassandra 和/或 Redis 
 
 **Topics**：activity-feed, activity-stream, big-data, cassandra, feed, news, news-feed, redis
 
-
-
 ---
 
 ### 431. readysettech/readyset
@@ -871,8 +810,6 @@ Readyset 是 MySQL 和 Postgres 有线兼容的缓存层，位于现有数据库
 
 
 **Topics**：backend, cache, caching, caching-proxy, databases, mysql, mysql-database, postgres, postgresql, postgresql-database, rust, rust-lang, sql, streaming-data
-
-
 
 ---
 
@@ -900,8 +837,6 @@ React + Vue Search UI for Elasticsearch & Opensearch. Compatible with Algolia's 
 
 **Topics**：algolia, angular, autocomplete, components, elasticsearch, instantsearch, javascript, nodejs, react, search, typescript, ui, ui-components, vue, web
 
-
-
 ---
 
 ### 433. withcoral/coral
@@ -927,8 +862,6 @@ One SQL interface over APIs, files, and live sources — built for agents.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -956,8 +889,6 @@ RedisShake是一款Valkey/Redis数据处理和迁移工具。
 
 **Topics**：redis, redis-cluster, redis-proxy
 
-
-
 ---
 
 ### 435. sorintlab/stolon
@@ -983,8 +914,6 @@ PostgreSQL 云原生高可用性等。
 
 
 **Topics**：cloud-native, consul, data-consistency, declarative-config, disaster-recovery, docker, etcd, golang, high-availability, kubernetes, postgresql, standby-cluster, synchronous-replication
-
-
 
 ---
 
@@ -1012,8 +941,6 @@ Supabase 的同构 Javascript 客户端。查询您的 Supabase 数据库、订�
 
 **Topics**：client-library, database, isomorphic, javascript, js, mit-license, node-js, nuxt, orm, postgres, postgresql, postgrest, supabase, svelte, ts, typescript
 
-
-
 ---
 
 ### 437. CrunchyData/postgres-operator
@@ -1039,8 +966,6 @@ Production PostgreSQL for Kubernetes, from high availability Postgres clusters t
 
 
 **Topics**：data-infrastructure, database, database-as-a-service, database-management, disaster-recovery, high-availability, kubernetes, kubernetes-operator, operator, pgo, postgres, postgres-operator, postgresql, postgresql-clusters, postgresql-metrics, postgresql-monitoring
-
-
 
 ---
 
@@ -1068,8 +993,6 @@ Doctrine Database Migrations Library
 
 **Topics**：-
 
-
-
 ---
 
 ### 439. sidorares/node-mysql2
@@ -1095,8 +1018,6 @@ Doctrine Database Migrations Library
 
 
 **Topics**：database-adapter, mysql, mysql-client, node-js
-
-
 
 ---
 
@@ -1124,8 +1045,6 @@ Easy-to-use data handling for SQL data stores with support for implicit table cr
 
 **Topics**：database, python, sql
 
-
-
 ---
 
 ### 441. tidwall/buntdb
@@ -1152,8 +1071,6 @@ BuntDB 是一个用于 Go 的嵌入式内存键/值数据库，具有自定义�
 
 **Topics**：database, geospatial, golang, in-memory, key-value
 
-
-
 ---
 
 ### 442. php-fig/cache
@@ -1177,8 +1094,6 @@ BuntDB 是一个用于 Go 的嵌入式内存键/值数据库，具有自定义�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1206,8 +1121,6 @@ Graph database optimized for fast analysis and real-time data processing. It is 
 
 **Topics**：age-database, agensgraph, analytics, graph-database, graphdb, multi-model-dbms, postgresql, postgresql-extension
 
-
-
 ---
 
 ### 444. crate/crate
@@ -1233,8 +1146,6 @@ CrateDB 是一个分布式且可扩展的 SQL 数据库，用于近乎实时地�
 
 
 **Topics**：analytics, big-data, cratedb, database, dbms, distributed, distributed-database, distributed-sql-database, elasticsearch, industrial-iot, iot, iot-analytics, iot-database, lucene, olap, postgresql, sql, time-series, tsdb, vector-database
-
-
 
 ---
 
@@ -1262,8 +1173,6 @@ CrateDB 是一个分布式且可扩展的 SQL 数据库，用于近乎实时地�
 
 **Topics**：database-management, mysql, postgresql, ratatui, rust, sql, sqlite, terminal
 
-
-
 ---
 
 ### 446. sindresorhus/electron-store
@@ -1289,8 +1198,6 @@ Electron 应用程序或模块的简单数据持久性 - 保存和加载用户�
 
 
 **Topics**：config, data-persistence, electron, electron-module, npm-package, preferences, storage, user-preferences
-
-
 
 ---
 
@@ -1318,8 +1225,6 @@ SQL优先的Golang ORM
 
 **Topics**：database, go, golang, mssql, mysql, oracle, orm, postgresql, sql, sqlite, sqlite3
 
-
-
 ---
 
 ### 448. apache/kvrocks
@@ -1345,8 +1250,6 @@ Apache Kvrocks是一个分布式键值NoSQL数据库，使用RocksDB作为存储
 
 
 **Topics**：database, distributed, kv, namespace, redis, redis-cluster
-
-
 
 ---
 
@@ -1374,8 +1277,6 @@ A lightweight next-gen data explorer - Postgres, MySQL, SQLite, MongoDB, Redis, 
 
 **Topics**：anthropic, clickhouse, data-analysis, data-visualization, database, elasticsearch, explorer, golang, lightweight, mariadb, mongodb, mysql, ollama, openai, postgresql, reactjs, sqlite3, typescript, vite
 
-
-
 ---
 
 ### 450. infiniflow/infinity
@@ -1401,8 +1302,6 @@ The AI-native database built for LLM applications, providing incredibly fast hyb
 
 
 **Topics**：ai-native, approximate-nearest-neighbor-search, bm25, cpp20, cpp20-modules, embedding, full-text-search, hnsw, hybrid-search, information-retrival, multi-vector, nearest-neighbor-search, rag, search-engine, tensor-database, vector, vector-database, vector-search, vectordatabase
-
-
 
 ---
 
@@ -1430,8 +1329,6 @@ A Node.js PostgreSQL client with runtime and build time type safety, and composa
 
 **Topics**：javascript, nodejs, postgres, postgresql, typescript
 
-
-
 ---
 
 ### 452. liam-hq/liam
@@ -1457,8 +1354,6 @@ Automatically generates beautiful and easy-to-read ER diagrams from your databas
 
 
 **Topics**：data-visualization, database, database-schema, documentation, documentation-tool, entity-relationship-diagram, er-diagram, erd, nodejs, orm, postgresql, prisma, react-flow, reactjs, ruby-on-rails, sql, tbls, typescript, visualization, webassembly
-
-
 
 ---
 
@@ -1486,8 +1381,6 @@ SQLiteOpenHelper 的轻量级包装器，它将反应式流语义引入 SQL 操�
 
 **Topics**：-
 
-
-
 ---
 
 ### 454. FalkorDB/FalkorDB
@@ -1513,8 +1406,6 @@ A super fast Graph Database uses GraphBLAS under the hood for its sparse adjacen
 
 
 **Topics**：cloud-database, database, database-as-a-service, developer-tools, devtools, graph-database, graphrag, knowledge-graph, realtime-database
-
-
 
 ---
 
@@ -1542,8 +1433,6 @@ PostgreSQL® 自动化数据库平台 - 您自己的 DBaaS。
 
 **Topics**：auto-failover, autobase, automation, cluster, database, dbaas, high-availibility, patroni, postgres, postgresql, self-hosted
 
-
-
 ---
 
 ### 456. objectbox/objectbox-java
@@ -1569,8 +1458,6 @@ Database for Android and JVM - first and fast, lightweight on-device vector data
 
 
 **Topics**：android, database, edge, embedded, java, kotlin, mobile, nosql, sqlite, sustainable, sync, vector
-
-
 
 ---
 
@@ -1598,8 +1485,6 @@ Lightweight and blazing fast key-value database written in pure Dart.
 
 **Topics**：dart, database, encryption, flutter, hive, key-value, nosql
 
-
-
 ---
 
 ### 458. momenbasel/PureMac
@@ -1625,8 +1510,6 @@ Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Nat
 
 
 **Topics**：cache-cleaner, cleanmymac, cleanup, disk-cleaner, disk-space, homebrew, mac-utility, macos, macos-app, macos-cleaner, macosx, native, oss, osx, privacy, swift, swiftui, system-cleaner, xcode-cleaner
-
-
 
 ---
 
@@ -1654,8 +1537,6 @@ Making Postgres and Elasticsearch work together like it's 2023
 
 **Topics**：elasticsearch, postgres, postgresql, sql, text-search
 
-
-
 ---
 
 ### 460. HelixDB/helix-db
@@ -1681,8 +1562,6 @@ HelixDB 是一个用 Rust 从头开始​​构建的开源图向量数据库。
 
 
 **Topics**：ai, cli, database, databases, graph-database, helix, helixdb, rag, rust, rust-crate, rust-lang, vector, vector-database, vector-db, vectorsearch
-
-
 
 ---
 
@@ -1710,8 +1589,6 @@ PostgreSQL ➕ REST、低代码、简化和加速开发、⚡ 在任何 Postgres
 
 **Topics**：automatic-api, database, databases, go, golang, hacktoberfest, low-code, postgres, postgresql, prest, rest, rest-api
 
-
-
 ---
 
 ### 462. superfly/litefs
@@ -1737,8 +1614,6 @@ FUSE-based file system for replicating SQLite databases across a cluster of mach
 
 
 **Topics**：sqlite
-
-
 
 ---
 
@@ -1766,8 +1641,6 @@ webpack 的离线插件（ServiceWorker、AppCache）（https://webpack.js.org/�
 
 **Topics**：appcache, application-cache, caching, javascript, offline, offline-first, plugin, progressive-web-app, pwa, service-worker, service-workers, serviceworker, storage, webpack, webpack-plugin
 
-
-
 ---
 
 ### 464. cberner/redb
@@ -1793,8 +1666,6 @@ An embedded key-value database in pure Rust
 
 
 **Topics**：rust
-
-
 
 ---
 
@@ -1822,8 +1693,6 @@ SQL Translator 是一个使用人工智能将自然语言查询转换为 SQL 代
 
 **Topics**：data-analysis, data-engineering, dataquery, datascience, dataset, openai, postgresql, query, sql
 
-
-
 ---
 
 ### 466. facebook/Haxl
@@ -1849,8 +1718,6 @@ A Haskell library that simplifies access to remote data, such as databases or we
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1878,8 +1745,6 @@ Redis re-implemented with SQL
 
 **Topics**：database, key-value, postgres, redis, sqlite
 
-
-
 ---
 
 ### 468. TableProApp/TablePro
@@ -1905,8 +1770,6 @@ Free and open source database client built natively for developers
 
 
 **Topics**：appkit, database, database-client, database-gui, database-management, macos, macos-app, mongodb, mssql, mysql, mysql-client, native, postgresql, redis, sql, sql-editor, sqlite, swift, swiftui, tableplus
-
-
 
 ---
 
@@ -1934,8 +1797,6 @@ Embeddable, replicated and fault-tolerant SQL engine.
 
 **Topics**：database, raft, sqlite
 
-
-
 ---
 
 ### 470. pgdogdev/pgdog
@@ -1961,8 +1822,6 @@ PostgreSQL 连接池、负载均衡器和数据库分片器。
 
 
 **Topics**：load-balancer, pooler, postgresql, rust, sharding
-
-
 
 ---
 
@@ -1990,8 +1849,6 @@ Seed your development database with real data ⚡️
 
 **Topics**：aws, backup, cloud, cloudnative, database, mongodb, mysql, postgres, postgresql, rust, rust-lang, s3
 
-
-
 ---
 
 ### 472. tpope/vim-dadbod
@@ -2017,8 +1874,6 @@ badbod.vim：Vim 的现代数据库界面
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2046,8 +1901,6 @@ Find files with SQL-like queries
 
 **Topics**：cli, command-line, files, filesystem, find, hacktoberfest, query, rust, sql, sql-like, tool, utility
 
-
-
 ---
 
 ### 474. nalgeon/sqlean
@@ -2073,8 +1926,6 @@ The ultimate set of SQLite extensions
 
 
 **Topics**：sqlite, sqlite-extension
-
-
 
 ---
 
@@ -2102,8 +1953,6 @@ tbls 是一个 CI 友好的工具，用于记录数据库，用 Go 编写。
 
 **Topics**：bigquery, continuous-integration, database-document, database-schema, documentation-tool, dynamodb, er-diagram, excel, hacktoberfest, mariadb, markdown, mermaid, mysql, plantuml, postgresql, redshift, snowflake, spanner, sqlite, sqlserver
 
-
-
 ---
 
 ### 476. jlongster/absurd-sql
@@ -2129,8 +1978,6 @@ sqlite3 在你的 indexeddb 中（希望很快会有更好的后端）
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2158,8 +2005,6 @@ A user friendly TUI for SQL databases. Written in python. Supports SQL server, M
 
 **Topics**：cockroachdb, command-line-tool, duckdb, mariadb, mysql, oracle, postgresql, python, sql, sqlite, ssh, tui, turso
 
-
-
 ---
 
 ### 478. K-Dense-AI/scientific-agent-skills
@@ -2181,12 +2026,10 @@ A user friendly TUI for SQL databases. Written in python. Supports SQL server, M
 Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 160,000+ scientists worldwide. 140 ready-to-use skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.
 
 **中文简介**：
-将任何人工智能代理变成人工智能科学家。排名第一的科学代理技能库，全球有 160,000 多名科学家使用。 140 种即用型技能以及 100 多个涵盖生物学、化学、医学和药物发现的科学数据库。与 Cursor、Claude Code、Codex、Antigravity 和开放代理技能标准兼容。
+将任何人工智能代理变成人工智能科学家。排名第一的科学agent skill库，全球有 160,000 多名科学家使用。 140 种即用型技能以及 100 多个涵盖生物学、化学、医学和药物发现的科学数据库。与 Cursor、Claude Code、Codex、Antigravity 和开放agent skill标准兼容。
 
 
 **Topics**：agent-skills, ai-scientist, bioinformatics, chemoinformatics, claude, claude-skills, claudecode, clinical-research, computational-biology, data-analysis, drug-discovery, genomics, materials-science, metabolomics, proteomics, scientific-computing, scientific-visualization
-
-
 
 ---
 
@@ -2214,9 +2057,6 @@ Webflow、Framer 和 WordPress 的开源替代品。代理自托管可视化 CMS
 
 **Topics**：cms, css, css-framework, page-builder, static, website
 
-**中文Topics**：管理系统, css, css 框架, 页面构建器, 静态, 网站
-
-
 ---
 
 ### 480. alibaba/open-code-review
@@ -2243,9 +2083,6 @@ Fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code revi
 
 **Topics**：agent, agent-skills, code-review, code-review-assistant, harness, repository-level-context
 
-**中文Topics**：代理, 代理技能, 代码审查, 代码审查助理, 安全带, 存储库级别上下文
-
-
 ---
 
 ### 481. t8y2/dbx
@@ -2270,9 +2107,6 @@ Fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code revi
 
 **Topics**：ai, cli, clickhouse, database, database-client, database-management, docker, gui, mcp, mongodb, mysql, postgresql, redis, rust, sql-server, sqlite, tauri, vue
 
-**中文Topics**：ai, cli, clickhouse, database, database-client, database-management, docker, gui, mcp, mongodb, mysql, postgresql, redis, rust, sql-server, sqlite, tauri, vue
-
-
 ---
 
 ### 482. SnailSploit/Claude-Red
@@ -2296,9 +2130,6 @@ claude-red is a curated library of offensive security skills designed for the Cl
 
 
 **Topics**：claude-ai, claude-pt, claude-skills, redteam, redteam-tools, skills
-
-**中文Topics**：claude-ai, claude-pt, claude-skills, redteam, redteam-tools, skills
-
 
 ---
 

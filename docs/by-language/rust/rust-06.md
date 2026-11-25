@@ -1,7 +1,7 @@
 # 💻 Rust 热门项目 - 第 6 页
 
 > 使用 Rust 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **544** 个项目
 （第 6/6 页）
@@ -33,8 +33,6 @@ A full-featured and easy-to-use web framework with the Rust programming language
 
 **Topics**：fastapi, framework, http, poem, rust, rust-crate, rust-lang, rust-library, server, web
 
-
-
 ---
 
 ### 502. amber-lang/amber
@@ -60,9 +58,6 @@ A full-featured and easy-to-use web framework with the Rust programming language
 
 
 **Topics**：bash, bash-scripting, compilers, hacktoberfest, ksh, zsh
-
-**中文Topics**：bash, bash脚本, compilers, 黑客啤酒节, 克什, 桀骜
-
 
 ---
 
@@ -90,8 +85,6 @@ Build system, successor to Buck
 
 **Topics**：-
 
-
-
 ---
 
 ### 504. typedb/typedb
@@ -117,8 +110,6 @@ TypeDB：为系统而不是记录而构建
 
 
 **Topics**：database, inference, knowledge-base, knowledge-representation, logic, polymorphic, polymorphism, reasoning, strongly-typed, type-system, typedb, typeql
-
-
 
 ---
 
@@ -146,8 +137,6 @@ An embedded key-value database in pure Rust
 
 **Topics**：rust
 
-
-
 ---
 
 ### 506. zesterer/chumsky
@@ -173,8 +162,6 @@ An embedded key-value database in pure Rust
 
 
 **Topics**：context-free-grammar, errors, lexing, parser, parser-combinators, parsing, peg, recursive-descent-parser
-
-
 
 ---
 
@@ -202,8 +189,6 @@ Melody 是一种编译为正则表达式的语言，旨在更具可读性和可�
 
 **Topics**：compiler, language, melody, melodylang, regex, regexp, regular-expression, rust
 
-
-
 ---
 
 ### 508. rust-ndarray/ndarray
@@ -229,8 +214,6 @@ ndarray：具有数组视图、多维切片和高效运算的 N 维数组
 
 
 **Topics**：numerics, rust, rust-sci, scientific-computing
-
-
 
 ---
 
@@ -258,8 +241,6 @@ A secure, configurable file-sharing and URL shortening web app written in Rust.
 
 **Topics**：actix, askama, bin, microbin, opensource, paste, pastebin, rust, web
 
-
-
 ---
 
 ### 510. openai/harmony
@@ -285,8 +266,6 @@ Renderer for the harmony response format to be used with gpt-oss
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -314,8 +293,6 @@ a debugger for async rust!
 
 **Topics**：async, console, debugger, rust, tokio, tokio-console
 
-
-
 ---
 
 ### 512. apache/iggy
@@ -341,8 +318,6 @@ Apache Iggy：以激光速度实现超高效消息流
 
 
 **Topics**：apache, http, iggy, messaging, quic, rust, streaming, tcp
-
-
 
 ---
 
@@ -370,8 +345,6 @@ Build, bundle & ship your Rust WASM application to the web.
 
 **Topics**：assets, build-tool, bundler, compiler, html, rust, sass, scss, wasm, wasm-bindgen
 
-
-
 ---
 
 ### 514. borgo-lang/borgo
@@ -397,8 +370,6 @@ Borgo 是一种编译为 Go 的静态类型语言。
 
 
 **Topics**：compiler, golang, programming-language, rust-lang
-
-
 
 ---
 
@@ -426,8 +397,6 @@ A powerful web framework built with a simplified design.
 
 **Topics**：async, framework, http-server, rust, salvo, web
 
-
-
 ---
 
 ### 516. biomejs/gritql
@@ -453,8 +422,6 @@ GritQL 是一种用于搜索、检查和修改代码的查询语言。
 
 
 **Topics**：ast, codemod, javascript, linter, refactoring, rust, search, tree-sitter
-
-
 
 ---
 
@@ -482,8 +449,6 @@ PostgreSQL 连接池、负载均衡器和数据库分片器。
 
 **Topics**：load-balancer, pooler, postgresql, rust, sharding
 
-
-
 ---
 
 ### 518. trifectatechfoundation/sudo-rs
@@ -509,8 +474,6 @@ sudo 和 su 的内存安全实现。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -538,8 +501,6 @@ Seed your development database with real data ⚡️
 
 **Topics**：aws, backup, cloud, cloudnative, database, mongodb, mysql, postgres, postgresql, rust, rust-lang, s3
 
-
-
 ---
 
 ### 520. imazen/imageflow
@@ -565,8 +526,6 @@ Web 服务器的高性能图像处理。包括 imageflow_server、imageflow_tool
 
 
 **Topics**：image-compression, image-manipulation, image-server, imagemagick, lib, tool
-
-
 
 ---
 
@@ -594,8 +553,6 @@ Hyperlight 是一个轻量级虚拟机管理器 (VMM)，旨在嵌入到应用程
 
 **Topics**：-
 
-
-
 ---
 
 ### 522. jhspetersson/fselect
@@ -621,8 +578,6 @@ Find files with SQL-like queries
 
 
 **Topics**：cli, command-line, files, filesystem, find, hacktoberfest, query, rust, sql, sql-like, tool, utility
-
-
 
 ---
 
@@ -650,8 +605,6 @@ Rust 的零拷贝反序列化框架
 
 **Topics**：rust, serialization, zero-copy
 
-
-
 ---
 
 ### 524. tkellogg/dura
@@ -677,8 +630,6 @@ You shouldn't ever lose your work if you're using Git
 
 
 **Topics**：git, rust
-
-
 
 ---
 
@@ -706,8 +657,6 @@ Per-process network monitoring for your terminal with deep packet inspection. Cr
 
 **Topics**：cli, dpi, ebpf, freebsd, geoip, landlock, linux, macos, netstat-alternative, network-monitoring, packet-capture, process-monitoring, ratatui, rust, seatbelt, tui, windows
 
-
-
 ---
 
 ### 526. toshi-search/Toshi
@@ -733,8 +682,6 @@ Rust 中的全文搜索引擎
 
 
 **Topics**：elasticsearch, indexing, rust, rust-lang, search, search-engine
-
-
 
 ---
 
@@ -762,8 +709,6 @@ Analyze ELF binaries like a boss 😼🕵️‍♂️
 
 **Topics**：analysis, binary, binary-data, dynamic-analysis, elf, hex-editor, hexdump, linux, ratatui, reverse-engineering, rust, static-analysis, terminal, terminal-ui, terminal-user-interface, tui
 
-
-
 ---
 
 ### 528. unicity-astrid/sdk-rust
@@ -789,8 +734,6 @@ Rust SDK for building Astrid capsules
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -818,9 +761,6 @@ Open-source, community-driven agent harness
 
 **Topics**：cli, deepseek, llm, rust, terminal, tui
 
-**中文Topics**：cli, deepseek, llm, rust, terminal, tui
-
-
 ---
 
 ### 530. xai-org/grok-build
@@ -842,12 +782,10 @@ Open-source, community-driven agent harness
 SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.
 
 **中文简介**：
-SpaceXAI 的编码代理线束和 TUI。全屏、鼠标交互、可扩展。
+SpaceXAI 的coding agent harness和 TUI。全屏、鼠标交互、可扩展。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -875,9 +813,6 @@ The Destructive Command Guard (dcg) is for blocking dangerous git and shell comm
 
 **Topics**：ai-agents, cli, developer-tools, git, rust, safety
 
-**中文Topics**：人工智能代理, cli, 开发人员工具, git, rust, 安全
-
-
 ---
 
 ### 532. block/buzz
@@ -903,8 +838,6 @@ A hive mind communication platform
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -932,9 +865,6 @@ Fast Rust library for PDF inspection, classification, and text extraction. Intel
 
 **Topics**：markdown, nodejs, ocr-routing, pdf, pdf-classification, pdf-extraction, pdf-parser, python, rust, text-extraction
 
-**中文Topics**：降价, nodejs, ocr 路由, pdf, pdf-分类, pdf 提取, pdf 解析器, python, rust, 文本提取
-
-
 ---
 
 ### 534. firecrawl/anydoc
@@ -960,8 +890,6 @@ Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -989,8 +917,6 @@ Solution for long term memory for agent coding CLIs and to facilitate handoff be
 
 **Topics**：-
 
-
-
 ---
 
 ### 536. AprilNEA/OpenLogi
@@ -1017,9 +943,6 @@ Solution for long term memory for agent coding CLIs and to facilitate handoff be
 
 **Topics**：dpi, gpui, hid, hidpp, local-first, logitech, logitech-mouse, logitech-options, mouse-remapping, mx-master, privacy, rust, smartshift
 
-**中文Topics**：分辨率, 图形处理器, 隐藏, 希德普, 本地优先, 罗技, 罗技鼠标, 罗技选项, 鼠标重映射, MX-master, 隐私, rust, 智能换档
-
-
 ---
 
 ### 537. t8y2/dbx
@@ -1043,9 +966,6 @@ Solution for long term memory for agent coding CLIs and to facilitate handoff be
 
 
 **Topics**：ai, cli, clickhouse, database, database-client, database-management, docker, gui, mcp, mongodb, mysql, postgresql, redis, rust, sql-server, sqlite, tauri, vue
-
-**中文Topics**：ai, cli, clickhouse, database, database-client, database-management, docker, gui, mcp, mongodb, mysql, postgresql, redis, rust, sql-server, sqlite, tauri, vue
-
 
 ---
 
@@ -1071,9 +991,6 @@ ArtCraft is an intentional crafting engine for artists, designers, and filmmaker
 
 **Topics**：3d-graphics, ai, aivideo, filmmaking, imagegeneration
 
-**中文Topics**：3d-graphics, ai, aivideo, filmmaking, imagegeneration
-
-
 ---
 
 ### 539. pacifio/atlas
@@ -1097,9 +1014,6 @@ Source control for agents. Use multiple coding agents, track their changes and q
 
 
 **Topics**：ai, ai-coding-assistant, claude-code, codex, coding-agents, git, gitops, kilo-code, mcp, mcp-client, opencode, opencode-ai, opencode-skills, self-hosted, skills
-
-**中文Topics**：ai, ai-coding-assistant, claude-code, codex, coding-agents, git, gitops, kilo-code, mcp, mcp-client, opencode, opencode-ai, opencode-skills, self-hosted, skills
-
 
 ---
 
@@ -1125,8 +1039,6 @@ An open-source, clean-room reimplementation of Microsoft Word in pure Rust
 
 **Topics**：-
 
-
-
 ---
 
 ### 541. storytold/cadcraft
@@ -1150,8 +1062,6 @@ CADCraft: computer-aided design and drafting — an open-source, clean-room Auto
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1177,8 +1087,6 @@ GridCraft: an open-source, clean-room spreadsheet (Microsoft Excel-style) in pur
 
 **Topics**：-
 
-
-
 ---
 
 ### 543. storytold/craft-anything
@@ -1203,8 +1111,6 @@ Craft Anything: understand how any software works, and craft your own.
 
 **Topics**：-
 
-
-
 ---
 
 ### 544. Minireel/HGhub
@@ -1228,9 +1134,6 @@ Plug-in media player
 
 
 **Topics**：android, drama, free, movie-web-app, reels, windows
-
-**中文Topics**：android, drama, free, movie-web-app, reels, windows
-
 
 ---
 

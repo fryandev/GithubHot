@@ -1,7 +1,7 @@
 # Web 开发 - 第 13 页
 
 > Web 开发 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1214** 个项目
 （第 13/13 页）
@@ -33,8 +33,6 @@
 
 **Topics**：local-first, react, react-native, vite
 
-
-
 ---
 
 ### 1202. akxcv/vuera
@@ -60,8 +58,6 @@
 
 
 **Topics**：babel-plugin, interop, migrate, react, seamless-integration, vue, vue-plugin
-
-
 
 ---
 
@@ -89,8 +85,6 @@ A flexible and beautiful UI framework for React.js
 
 **Topics**：-
 
-
-
 ---
 
 ### 1204. vanjs-org/van
@@ -116,8 +110,6 @@ A flexible and beautiful UI framework for React.js
 
 
 **Topics**：data-binding, dom, dom-manipulation, grab-n-go, lightweight, lightweight-framework, lightweight-javascript-library, minimalist, no-dependencies, no-setup, reactive, reactive-ui, ui-framework, ultra-light, ultra-thin, vanilla-dom-manipulation, vanilla-javascript, vanilla-js, vannilajs
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Golang 和 React 中以隐私和安全为重点的细分市场替代方案
 
 **Topics**：bigquery, cdp, customer-data, customer-data-lake, customer-data-pipeline, customer-data-platform, data-engineering, data-integration, data-pipeline, data-synchronization, data-warehouse, elt, etl, event-streaming, privacy, redshift, segment-alternative, snowflake, warehouse-management, warehouse-native
 
-
-
 ---
 
 ### 1206. vadimdemedes/tailwind-rn
@@ -172,8 +162,6 @@ Golang 和 React 中以隐私和安全为重点的细分市场替代方案
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -201,8 +189,6 @@ sqlite3 在你的 indexeddb 中（希望很快会有更好的后端）
 
 **Topics**：-
 
-
-
 ---
 
 ### 1208. appwrite/sdk-for-react-native
@@ -228,8 +214,6 @@ sqlite3 在你的 indexeddb 中（希望很快会有更好的后端）
 
 
 **Topics**：appwrite, baas, javascript, react-native, typescript
-
-
 
 ---
 
@@ -257,8 +241,6 @@ DeepSpec：用于训练和评估推测解码算法的端到端代码库
 
 **Topics**：-
 
-
-
 ---
 
 ### 1210. xai-org/grok-build
@@ -280,12 +262,10 @@ DeepSpec：用于训练和评估推测解码算法的端到端代码库
 SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.
 
 **中文简介**：
-SpaceXAI 的编码代理线束和 TUI。全屏、鼠标交互、可扩展。
+SpaceXAI 的coding agent harness和 TUI。全屏、鼠标交互、可扩展。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -313,9 +293,6 @@ Meta-Framework of Spatiotemporal Composability
 
 **Topics**：effect, framework, nodejs, plugin
 
-**中文Topics**：效果, 框架, nodejs, 插件
-
-
 ---
 
 ### 1212. Tencent/AI-Infra-Guard
@@ -342,9 +319,6 @@ A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skil
 
 **Topics**：agent, agent-security, ai-infra, ai-red-teaming, ai-security, llm, llm-evaluation, llm-jailbreak, llm-security, mcp-scan, openclaw-security, prompt-injection, prompt-security, scanner, security, security-tools, skill-scanner, skills-security, vulnerability
 
-**中文Topics**：代理, 代理安全, 人工智能基础设施, ai-红队, 人工智能安全, llm, llm-评估, llm-越狱, LLM-安全, mcp 扫描, openclaw-安全, 提示注入, 提示安全, 扫描仪, 安全, 安全工具, 技能扫描仪, 技能安全, 脆弱性
-
-
 ---
 
 ### 1213. bilawalsidhu/gods-eye-view
@@ -369,9 +343,6 @@ A spy satellite simulator in your browser, except the data is real. Live open so
 
 **Topics**：3d-globe, cesium, flight-tracking, geospatial, geospatial-intelligence, gis, osint, photogrammetry, satellite-tracking, spatial-intelligence, webgl, worldview
 
-**中文Topics**：3d-globe, cesium, flight-tracking, geospatial, geospatial-intelligence, gis, osint, photogrammetry, satellite-tracking, spatial-intelligence, webgl, worldview
-
-
 ---
 
 ### 1214. lnkiai/m3e-canvas
@@ -395,9 +366,6 @@ Sketch Material 3 Expressive screens in the browser and turn them into vibe-codi
 
 
 **Topics**：design-tool, material-3-expressive, material-design, material3, nextjs, prompt, react, vibe-coding
-
-**中文Topics**：design-tool, material-3-expressive, material-design, material3, nextjs, prompt, react, vibe-coding
-
 
 ---
 

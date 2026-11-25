@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 99 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 99/123 页）
@@ -33,8 +33,6 @@ attendize 是一个基于 Laravel 构建的开源门票销售和活动管理平�
 
 **Topics**：attendance, attendize, door-management, event-management, event-registration, events, laravel, sell-tickets, ticketing, tickets
 
-
-
 ---
 
 ### 9802. dimforge/rapier
@@ -60,8 +58,6 @@ attendize 是一个基于 Laravel 构建的开源门票销售和活动管理平�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -89,8 +85,6 @@ React-native 的 <LinearGradient /> 组件
 
 **Topics**：-
 
-
-
 ---
 
 ### 9804. dromara/dynamic-tp
@@ -117,8 +111,6 @@ React-native 的 <LinearGradient /> 组件
 
 **Topics**：apollo, consul, dubbo, dynamic-threadpool, grpc, java, micrometer, monitor, nacos, rocketmq, spring, springboot, springcloud, thread, threadpool, threadpoolexecutor, zookeeper
 
-
-
 ---
 
 ### 9805. HarbourMasters/Shipwright
@@ -143,8 +135,6 @@ React-native 的 <LinearGradient /> 组件
 
 **Topics**：-
 
-
-
 ---
 
 ### 9806. blackboxo/CleanMyWechat
@@ -168,9 +158,6 @@ React-native 的 <LinearGradient /> 组件
 
 
 **Topics**：cache, cache-storage, clean, delete, disk, disk-cache, mac-disk, mac-wechat, pyqt, pyqt5, python, wechat
-
-**中文Topics**：缓存, 缓存存储, 干净的, 删除, 磁盘, 磁盘缓存, Mac 磁盘, Mac 微信, pyqt, pyqt5, python, 微信
-
 
 ---
 
@@ -198,8 +185,6 @@ An adaptive scrollable graph view for iOS to visualise simple discrete datasets.
 
 **Topics**：-
 
-
-
 ---
 
 ### 9808. hustcc/timeago.js
@@ -225,8 +210,6 @@ An adaptive scrollable graph view for iOS to visualise simple discrete datasets.
 
 
 **Topics**：date-format, datetime, i18n, multi-language, real-time, timeago, tiny
-
-
 
 ---
 
@@ -254,8 +237,6 @@ WebGL lessons that start with the basics
 
 **Topics**：3d, 3d-math, glsl, glsl-shaders, math, shaders, webgl
 
-
-
 ---
 
 ### 9810. spolu/breach_core
@@ -281,8 +262,6 @@ A Browser written in JS. Free. Modular. Hackable.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -310,8 +289,6 @@ A benchmarking library. As used on jsPerf.com.
 
 **Topics**：-
 
-
-
 ---
 
 ### 9812. minimaxir/textgenrnn
@@ -337,9 +314,6 @@ Easily train your own text-generating neural network of any size and complexity 
 
 
 **Topics**：deep-learning, keras, python, tensorflow, text-generation
-
-**中文Topics**：深度学习, keras, python, tensorflow, 文本生成
-
 
 ---
 
@@ -367,8 +341,6 @@ Open-source video compositing software. Node-graph based. Similar in functionali
 
 **Topics**：-
 
-
-
 ---
 
 ### 9814. yuche/vue-strap
@@ -395,8 +367,6 @@ Bootstrap components built with Vue.js
 
 **Topics**：-
 
-
-
 ---
 
 ### 9815. biobootloader/wolverine
@@ -420,8 +390,6 @@ Bootstrap components built with Vue.js
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -449,8 +417,6 @@ Open-source Javascript Pivot Table (aka Pivot Grid, Pivot Chart, Cross-Tab) impl
 
 **Topics**：crosstab, pivot-chart, pivot-grid, pivot-tables
 
-
-
 ---
 
 ### 9817. apache/incubator-weex-ui
@@ -476,9 +442,6 @@ Open-source Javascript Pivot Table (aka Pivot Grid, Pivot Chart, Cross-Tab) impl
 
 
 **Topics**：mobile, ui-components, vue, weex
-
-**中文Topics**：移动的, ui组件, vue, 威克斯
-
 
 ---
 
@@ -506,8 +469,6 @@ ESTree 规范
 
 **Topics**：ast, estree, javascript, parsing, specification
 
-
-
 ---
 
 ### 9819. volcengine/MineContext
@@ -533,8 +494,6 @@ MineContext 是您主动的情境感知 AI 合作伙伴（Context-Engineering+Ch
 
 
 **Topics**：agent, context-engineering, electron, embedding-models, javascript, memory, proactive-ai, python, python3, rag, react, typescript, vector-database, vision-language-model
-
-
 
 ---
 
@@ -562,8 +521,6 @@ Disqus 替代方案
 
 **Topics**：commenting, disqus, javascript, self-hosted, sqlite3
 
-
-
 ---
 
 ### 9821. SpaceTimee/Sheas-Cealer
@@ -587,9 +544,6 @@ Just Ceal It (可用于无代理合法抵御网络监听和开展网络研究)
 
 
 **Topics**：cealer, sheas, sni, tool
-
-**中文Topics**：密封剂, 站着, 斯尼, 工具
-
 
 ---
 
@@ -617,8 +571,6 @@ The password hash Argon2, winner of PHC
 
 **Topics**：-
 
-
-
 ---
 
 ### 9823. spatie/browsershot
@@ -644,8 +596,6 @@ Convert HTML to an image, PDF or string
 
 
 **Topics**：hacktoberfest, phantomjs, php, screenshot
-
-
 
 ---
 
@@ -673,8 +623,6 @@ An Efficient Enterprise-class Container Engine
 
 **Topics**：cloud-native, containers, efficiency, go, isolation, kubernetes, oci, package, security
 
-
-
 ---
 
 ### 9825. agenda-tech-brasil/agenda-tech-brasil
@@ -700,8 +648,6 @@ Lista de eventos tech que acontecem no Brasil
 
 
 **Topics**：community, devrel, eventsourcing, hacktoberfest
-
-
 
 ---
 
@@ -729,8 +675,6 @@ A cute widget of Switch Button for  you to create beautiful and friendly UI.
 
 **Topics**：android, switchbutton, widget
 
-
-
 ---
 
 ### 9827. autumnai/leaf
@@ -756,8 +700,6 @@ Open Machine Intelligence Framework for Hackers. (GPU/CPU)
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -785,8 +727,6 @@ GitHub Pages 的 GitHub Actions 🚀 轻松部署静态文件并发布您的网�
 
 **Topics**：actions, gatsby, github-actions, github-pages, hugo, mdbook, mkdocs, nextjs, nuxt, static-site-generator, vuepress
 
-
-
 ---
 
 ### 9829. WeareSoft/tech-interview
@@ -812,8 +752,6 @@ GitHub Pages 的 GitHub Actions 🚀 轻松部署静态文件并发布您的网�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -841,8 +779,6 @@ A simple macOS application that will prevent iTunes or Apple Music from launchin
 
 **Topics**：itunes, macos, swift
 
-
-
 ---
 
 ### 9831. hashicorp/consul-template
@@ -868,8 +804,6 @@ Template rendering, notifier, and supervisor for @HashiCorp Consul and Vault dat
 
 
 **Topics**：consul, golang, vault
-
-
 
 ---
 
@@ -897,8 +831,6 @@ Template rendering, notifier, and supervisor for @HashiCorp Consul and Vault dat
 
 **Topics**：-
 
-
-
 ---
 
 ### 9833. tc39/proposal-pattern-matching
@@ -924,8 +856,6 @@ ECMAScript 的模式匹配语法
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -953,8 +883,6 @@ Easy Setup Stub Server
 
 **Topics**：-
 
-
-
 ---
 
 ### 9835. jonaswinkler/paperless-ng
@@ -980,8 +908,6 @@ A supercharged version of paperless: scan, index and archive all your physical d
 
 
 **Topics**：angular, archiving, django, dms, document-management-system, full-text-search, machine-learning, ocr, search
-
-
 
 ---
 
@@ -1009,8 +935,6 @@ Service registry bridge for Docker with pluggable adapters
 
 **Topics**：consul, docker, service-discovery
 
-
-
 ---
 
 ### 9837. cppla/ServerStatus
@@ -1034,8 +958,6 @@ Service registry bridge for Docker with pluggable adapters
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1063,8 +985,6 @@ A phone number can reveal whether a device is active, in standby or offline (and
 
 **Topics**：baileys, exploit, messenger, nodejs, phone-number, poc, privacy, react, signal, tracking, typescript, vulnerability, whatsapp
 
-
-
 ---
 
 ### 9839. aws/containers-roadmap
@@ -1090,8 +1010,6 @@ This is the public roadmap for AWS container services (ECS, ECR, Fargate, and EK
 
 
 **Topics**：aws, containers, ecr, ecs, eks, fargate, kubernetes, roadmap
-
-
 
 ---
 
@@ -1119,8 +1037,6 @@ Unlock vGPU functionality for consumer grade GPUs.
 
 **Topics**：-
 
-
-
 ---
 
 ### 9841. aaPanel/BaoTa
@@ -1144,9 +1060,6 @@ Unlock vGPU functionality for consumer grade GPUs.
 
 
 **Topics**：baota, bt-panel, lamp, lnmp, python, web-panel
-
-**中文Topics**：baota, BT面板, 灯, 内啡肽, python, 网页面板
-
 
 ---
 
@@ -1174,8 +1087,6 @@ The missing Spotlight plugin system
 
 **Topics**：-
 
-
-
 ---
 
 ### 9843. the1812/Malware-Patch
@@ -1201,8 +1112,6 @@ The missing Spotlight plugin system
 
 
 **Topics**：csharp, malware-protection, uac-authorization, windows, wpf
-
-
 
 ---
 
@@ -1230,8 +1139,6 @@ Python 二维码图像生成器
 
 **Topics**：-
 
-
-
 ---
 
 ### 9845. abewley/sort
@@ -1257,8 +1164,6 @@ Simple, online, and realtime tracking of multiple objects in a video sequence.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1286,8 +1191,6 @@ A curated list of Large Language Model resources, covering model training, servi
 
 **Topics**：-
 
-
-
 ---
 
 ### 9847. Ullaakut/cameradar
@@ -1313,8 +1216,6 @@ Cameradar 侵入 RTSP 视频监控摄像头
 
 
 **Topics**：cameras, cctv, hacking, hacking-tool, infosec, netsec, penetration-testing, pentesting, rtsp, security, security-tools
-
-
 
 ---
 
@@ -1342,8 +1243,6 @@ Automatically visualize your pandas dataframe via a single print! 📊 💡
 
 **Topics**：data-science, exploratory-data-analysis, jupyter, pandas, python, visualization, visualization-tools
 
-
-
 ---
 
 ### 9849. loro-dev/loro
@@ -1369,8 +1268,6 @@ Make your JSON data collaborative and version-controlled with CRDTs
 
 
 **Topics**：collaborative-editing, crdt, local-first, offline-first, p2p, privacy-first, rich-text
-
-
 
 ---
 
@@ -1398,8 +1295,6 @@ A huge blocklist of manually curated sites that contain AI generated imagery for
 
 **Topics**：-
 
-
-
 ---
 
 ### 9851. fent/node-ytdl-core
@@ -1425,8 +1320,6 @@ JavaScript 中的 YouTube 视频下载器。
 
 
 **Topics**：node, scraper, video-downloader, youtube, youtube-downloader
-
-
 
 ---
 
@@ -1454,8 +1347,6 @@ Sol3 (sol2 v3.0) - 一个具有高级功能和一流性能的 C++ <-> Lua API �
 
 **Topics**：android, clang, cpp17, gcc, ios, lua, lua-binding, lua-bindings, lua-scripting, luajit, modern-cpp, ndk, simple, sol, visual-cpp, visual-studio
 
-
-
 ---
 
 ### 9853. MoonInTheRiver/DiffSinger
@@ -1481,8 +1372,6 @@ DiffSinger：通过浅扩散机制进行歌声合成（SVS 和 TTS）； AAAI 20
 
 
 **Topics**：aaai2022, diffusion-model, diffusion-speedup, midi, singing-synthesis, singing-voice, singing-voice-database, singing-voice-synthesis, speech-synthesis, text-to-speech, tts
-
-
 
 ---
 
@@ -1510,8 +1399,6 @@ DokuWiki 开源 Wiki 引擎
 
 **Topics**：dokuwiki, php, wiki, wiki-engine
 
-
-
 ---
 
 ### 9855. mustache-dev/Mario-Kart-3.js
@@ -1535,8 +1422,6 @@ DokuWiki 开源 Wiki 引擎
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1564,8 +1449,6 @@ Neovim 插件用于管理文件系统和其他树状结构。
 
 **Topics**：file-explorer, lua, neovim, plugin
 
-
-
 ---
 
 ### 9857. wdullaer/MaterialDateTimePicker
@@ -1592,8 +1475,6 @@ Pick a date or time on Android in style
 
 **Topics**：android, android-library, material-design, picker
 
-
-
 ---
 
 ### 9858. npubird/KnowledgeGraphCourse
@@ -1617,8 +1498,6 @@ Pick a date or time on Android in style
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1646,8 +1525,6 @@ Denoising Diffusion Probabilistic Models
 
 **Topics**：-
 
-
-
 ---
 
 ### 9860. boyu-ai/Hands-on-RL
@@ -1671,8 +1548,6 @@ https://hrl.boyuai.com/
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1700,8 +1575,6 @@ React.js Google 地图集成组件
 
 **Topics**：google-maps-javascript-api, react, react-styleguidist
 
-
-
 ---
 
 ### 9862. amosgyamfi/open-swiftui-animations
@@ -1727,8 +1600,6 @@ You don't need an animation library to add a simple effect to your SwiftUI app. 
 
 
 **Topics**：animations, app-animations, dynamic-island, dynamic-island-animation, ios, ios-animations, ios-design-patterns, iosanimation, swift, swift5, swiftui, swiftui-animations, transition-animation, transitions, uianimations, watchos, xcode
-
-
 
 ---
 
@@ -1756,8 +1627,6 @@ The leading workflow orchestration platform.  Run stateful step functions and AI
 
 **Topics**：cli, event-driven, event-driven-architecture, queues, serverless, serverless-functions, workflow-engine, workflows
 
-
-
 ---
 
 ### 9864. LaiFengiOS/LFLiveKit
@@ -1783,8 +1652,6 @@ LaiFeng IOS Live Kit,H264 and AAC Hard coding，support GPUImage Beauty， rtmp 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1812,8 +1679,6 @@ Single tabpage interface for easily cycling through diffs for all modified files
 
 **Topics**：diff, git, neovim, neovim-lua, neovim-lua-plugin, neovim-plugin
 
-
-
 ---
 
 ### 9866. DingMouRen/LayoutManagerGroup
@@ -1839,8 +1704,6 @@ Single tabpage interface for easily cycling through diffs for all modified files
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1868,8 +1731,6 @@ Rust 中异步友好的 QUIC 实现
 
 **Topics**：hacktoberfest, protocol, quic, rust
 
-
-
 ---
 
 ### 9868. CCOSTAN/Home-AssistantConfig
@@ -1895,8 +1756,6 @@ Rust 中异步友好的 QUIC 实现
 
 
 **Topics**：ai, alexa, automation, codex, codex-skills, hacktoberfest, home-assistant, home-assistant-config, home-automation, homeassistant, homeassistant-config, homeautomation, hue, led-controller, lovelace, smart-home, smarthome, youtube, youtube-videos
-
-
 
 ---
 
@@ -1924,8 +1783,6 @@ Hunt for security weaknesses in Kubernetes clusters
 
 **Topics**：hacktoberfest, kubernetes-clusters, vulnerabilities
 
-
-
 ---
 
 ### 9870. mongodb/mongo-python-driver
@@ -1951,8 +1808,6 @@ PyMongo - 官方 MongoDB Python 驱动程序
 
 
 **Topics**：mongodb, mongodb-driver, pymongo, python, python-library
-
-
 
 ---
 
@@ -1980,8 +1835,6 @@ PyMongo - 官方 MongoDB Python 驱动程序
 
 **Topics**：android, android-interview, android-interview-practice, cheatsheet, cheatsheets, interview, interview-practice, interview-prep, interview-preparation, interview-questions, java
 
-
-
 ---
 
 ### 9872. SWE-agent/mini-swe-agent
@@ -2008,8 +1861,6 @@ The 100 line AI agent that solves GitHub issues or helps you in your command lin
 
 **Topics**：agent, agentic-ai, agentic-ai-cli, ai, ai-agent, textual
 
-
-
 ---
 
 ### 9873. qiye45/wechatVideoDownload
@@ -2034,9 +1885,6 @@ The 100 line AI agent that solves GitHub issues or helps you in your command lin
 
 **Topics**：download, wechat, wechat-video
 
-**中文Topics**：下载, 微信, 微信视频
-
-
 ---
 
 ### 9874. Tencent/wujie
@@ -2060,8 +1908,6 @@ The 100 line AI agent that solves GitHub issues or helps you in your command lin
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2089,8 +1935,6 @@ GPU 集群管理器，用于配置和编排 vLLM 和 SGLang 等推理引擎，�
 
 **Topics**：ascend, cuda, deepseek, distributed-inference, genai, high-performance-inference, inference, llama, llm, llm-inference, llm-serving, maas, mindie, openai, qwen, rocm, sglang, vllm
 
-
-
 ---
 
 ### 9876. Ahmed-Ali/JSONExport
@@ -2116,8 +1960,6 @@ JSONExport 是一款适用于 Mac OS X 的桌面应用程序，它使您能够�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2145,8 +1987,6 @@ PHP 的快速请求路由器
 
 **Topics**：-
 
-
-
 ---
 
 ### 9878. partykit/partykit
@@ -2172,8 +2012,6 @@ PartyKit 简化了多人应用程序的开发
 
 
 **Topics**：backends, collaboration, crdts, durable-objects, edge-computing, games, gaming, multiplayer, real-time, realtime, websockets, yjs
-
-
 
 ---
 
@@ -2201,8 +2039,6 @@ Build databases, automations, apps & agents with AI — no code.  Open source pl
 
 **Topics**：airtable, airtable-alternative, airtable-replacement, application-builder, automations, dashboards, database, low-code, no-code, no-code-database, no-code-platform, online-database, postgresql, restful-api, self-hosted, spreadsheet
 
-
-
 ---
 
 ### 9880. nicklockwood/FXBlurView
@@ -2228,8 +2064,6 @@ Build databases, automations, apps & agents with AI — no code.  Open source pl
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2257,8 +2091,6 @@ Low-latency AI engine for mobile devices & wearables
 
 **Topics**：ai, android, arm, edge, edge-ai, framework, ios, llamacpp, llm, llm-inference, llms, mobile, mobile-inference, on-device-ai, quantiz, rag, smartphone, speech, transformer, whisper
 
-
-
 ---
 
 ### 9882. brianway/java-learning
@@ -2282,9 +2114,6 @@ Low-latency AI engine for mobile devices & wearables
 
 
 **Topics**：java
-
-**中文Topics**：java
-
 
 ---
 
@@ -2312,8 +2141,6 @@ Go 编程语言的自动完成守护进程
 
 **Topics**：-
 
-
-
 ---
 
 ### 9884. LantaoYu/MARL-Papers
@@ -2340,8 +2167,6 @@ Paper list of multi-agent reinforcement learning (MARL)
 
 **Topics**：multi-agent-learning, multiagent-reinforcement-learning
 
-
-
 ---
 
 ### 9885. shfshanyue/Daily-Question
@@ -2365,9 +2190,6 @@ Paper list of multi-agent reinforcement learning (MARL)
 
 
 **Topics**：devops, fe-interview, frontend-interview, interview, interview-questions, js, linux, microservice
-
-**中文Topics**：devops, fe-采访, 前端面试, 面试, 面试问题, js, linux, 微服务
-
 
 ---
 
@@ -2395,8 +2217,6 @@ Frontend tech guide and curated collection of frontend materials
 
 **Topics**：angular, css, frontend, interview, interview-preparation, javascript, react, reactjs, vuejs, webdev, webdevelopment
 
-
-
 ---
 
 ### 9887. burhanrashid52/PhotoEditor
@@ -2422,8 +2242,6 @@ A Photo Editor library with simple, easy support for image editing using paints,
 
 
 **Topics**：android, canvas, emoji, facebook, filters, image-processing, instagram, paint, photo-editor, stickers, stories, text-editor
-
-
 
 ---
 
@@ -2451,8 +2269,6 @@ Stub your network requests easily! Test your apps with fake network data and cus
 
 **Topics**：ios, mock, mock-server, mocking, network, objective-c, ohhttpstubs, stub, stubbing, swift
 
-
-
 ---
 
 ### 9889. Splode/pomotroid
@@ -2478,8 +2294,6 @@ Stub your network requests easily! Test your apps with fake network data and cus
 
 
 **Topics**：pomodoro, pomodoro-technique, pomodoro-timer, productivity, rust, svelte, tauri, time-management
-
-
 
 ---
 
@@ -2507,8 +2321,6 @@ Customizable and privacy-conscious open-source keyboard
 
 **Topics**：-
 
-
-
 ---
 
 ### 9891. hakimel/css
@@ -2534,8 +2346,6 @@ Assorted CSS and UI experiments.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2563,8 +2373,6 @@ Assorted CSS and UI experiments.
 
 **Topics**：relation-extraction
 
-
-
 ---
 
 ### 9893. ory/keto
@@ -2590,8 +2398,6 @@ The most scalable and customizable permission server on the market. Fix your slo
 
 
 **Topics**：abac, access-control, acl, authorization, fine-grained-permissions, hacktoberfest, iam, permission-management, permissions, policy-management, rbac, rebac, relation-tuples, zanzibar
-
-
 
 ---
 
@@ -2619,8 +2425,6 @@ The most scalable and customizable permission server on the market. Fix your slo
 
 **Topics**：-
 
-
-
 ---
 
 ### 9895. cirosantilli/x86-bare-metal-examples
@@ -2644,9 +2448,6 @@ Dozens of minimal operating systems to learn x86 system programming. Tested on U
 
 
 **Topics**：assembly, bare-metal, baremetal, x64, x86, x86-64
-
-**中文Topics**：集会, bare-metal, 裸机, x64, x86, x86-64
-
 
 ---
 
@@ -2674,8 +2475,6 @@ Main libjpeg-turbo repository
 
 **Topics**：-
 
-
-
 ---
 
 ### 9897. steveruizok/perfect-freehand
@@ -2701,8 +2500,6 @@ Draw perfect pressure-sensitive freehand lines.
 
 
 **Topics**：drawing, graphics, html-canvas, lines, pressure, stroke, svg, variable-width
-
-
 
 ---
 
@@ -2730,8 +2527,6 @@ A lightweight, secure, and feature-rich Discord terminal (TUI) client.
 
 **Topics**：client, cross-platform, discord, discord-bot, discordo, go, golang, lightweight, linux, macos, terminal, terminal-based, tui, windows
 
-
-
 ---
 
 ### 9899. wandergis/coordtransform
@@ -2755,8 +2550,6 @@ A lightweight, secure, and feature-rich Discord terminal (TUI) client.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2783,8 +2576,6 @@ React：JS 中的 CSS 技术比较
 
 
 **Topics**：css-in-js, cssinjs
-
-
 
 ---
 

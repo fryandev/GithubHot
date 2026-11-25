@@ -1,7 +1,7 @@
 # DevOps / 运维 - 第 3 页
 
 > DevOps / 运维 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **508** 个项目
 （第 3/6 页）
@@ -33,8 +33,6 @@ Azure 资源管理器的 Terraform 提供程序
 
 **Topics**：azure, azure-resource-manager, terraform, terraform-provider
 
-
-
 ---
 
 ### 202. siderolabs/talos
@@ -60,8 +58,6 @@ Talos Linux 是专为 Kubernetes 构建的现代 Linux 发行版。
 
 
 **Topics**：cloud-native, containerd, go, grpc, kubernetes, kubernetes-distribution, linux, linux-distribution, musl
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Talos Linux 是专为 Kubernetes 构建的现代 Linux 发行版。
 
 **Topics**：account-manager, ai, antigravity, codebuddy, codex, cursor, github-copilot, kiro, windsurf
 
-
-
 ---
 
 ### 204. sovereign/sovereign
@@ -116,8 +110,6 @@ A set of Ansible playbooks to build and maintain your own private cloud: email, 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Convert Compose to Kubernetes
 
 **Topics**：containers, docker, docker-compose, go, kubernetes
 
-
-
 ---
 
 ### 206. sohutv/cachecloud
@@ -172,8 +162,6 @@ Convert Compose to Kubernetes
 
 
 **Topics**：cachecloud, java, jedis, lettuce, redis, redis-cache, redis-client, redis-cluster, redis-monitor, redis-sentinel
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Run, manage, and scale AI workloads on any AI infrastructure. Use one system to 
 
 **Topics**：cloud-computing, cloud-management, cost-optimization, deep-learning, distributed-training, gpu, hyperparameter-tuning, job-queue, job-scheduler, llm-serving, llm-training, machine-learning, ml-infrastructure, ml-platform, mlops, multicloud, slurm, spot-instances, tpu
 
-
-
 ---
 
 ### 208. marcel-dempers/docker-development-youtube-series
@@ -226,8 +212,6 @@ Run, manage, and scale AI workloads on any AI infrastructure. Use one system to 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -255,8 +239,6 @@ Self-hosted bookmark manager that is designed be to be minimal, fast, and easy t
 
 **Topics**：bookmark-manager, bookmark-service, bookmarks, self-hosted
 
-
-
 ---
 
 ### 210. kubernetes-sigs/kubebuilder
@@ -282,8 +264,6 @@ Kubebuilder - 用于使用 CRD 构建 Kubernetes API 的 SDK
 
 
 **Topics**：k8s-sig-api-machinery
-
-
 
 ---
 
@@ -311,8 +291,6 @@ Open-source cron job and background task monitoring service, written in Python &
 
 **Topics**：cron, cron-jobs, devops, django, monitoring, ops
 
-
-
 ---
 
 ### 212. opsnull/follow-me-install-kubernetes-cluster
@@ -336,9 +314,6 @@ Open-source cron job and background task monitoring service, written in Python &
 
 
 **Topics**：containerd, coredns, docker, docker-registry, efk, etcd, flanneld, harbor, kubernetes
-
-**中文Topics**：容器d, 核心域名, docker, docker 注册表, 埃夫克, etcd, 弗兰纳德, 港口, kubernetes
-
 
 ---
 
@@ -366,8 +341,6 @@ Open-source cron job and background task monitoring service, written in Python &
 
 **Topics**：backup, docker, nextcloud, restore
 
-
-
 ---
 
 ### 214. Syllo/nvtop
@@ -393,8 +366,6 @@ AMD、Apple、华为、Intel、NVIDIA 和 Qualcomm 的 GPU 和加速器进程监
 
 
 **Topics**：adreno, amd, apple, ascend, command-line-tool, gpu, huawei, intel, linux, monitoring, ncurses, nvidia
-
-
 
 ---
 
@@ -422,8 +393,6 @@ Terragrunt 是一种灵活的编排工具，允许使用 OpenTofu/Terraform 编�
 
 **Topics**：aws, cli, developer-tools, devops, opentofu, terraform
 
-
-
 ---
 
 ### 216. nodejs/docker-node
@@ -450,8 +419,6 @@ Node.js 的官方 Docker 镜像 :whale: :turtle: :rocket:
 
 **Topics**：docker, docker-image, docker-node, dockerfile, node, nodejs
 
-
-
 ---
 
 ### 217. RayWangQvQ/BiliBiliToolPro
@@ -475,9 +442,6 @@ B 站（bilibili）自动任务工具，支持docker、青龙、k8s等多种部�
 
 
 **Topics**：bilibili, blazor, netcore, quartz-net, serilog
-
-**中文Topics**：胆汁, 布拉佐尔, 网络核心, 石英网, 串行记录
-
 
 ---
 
@@ -505,8 +469,6 @@ containNERD CTL - 适用于 Containerd 的 Docker 兼容 CLI，支持 Compose、
 
 **Topics**：containerd
 
-
-
 ---
 
 ### 219. testcontainers/testcontainers-java
@@ -532,8 +494,6 @@ Testcontainers 是一个支持 JUnit 测试的 Java 库，提供通用数据库�
 
 
 **Topics**：docker, docker-compose, hacktoberfest, integration-testing, java, junit, jvm, test-automation, testing
-
-
 
 ---
 
@@ -561,8 +521,6 @@ A popular & widely deployed Open Source Container Native Storage platform for St
 
 **Topics**：block-storage, blockstorage, cloud-native, containerization, csi, devops, docker, ebs, ebs-volumes, filesystems, k8s, k8s-sig-storage, kubernetes, openebs, persistent-storage, persistent-workloads, pod, spdk, storage, storage-container
 
-
-
 ---
 
 ### 221. docker/docker-bench-security
@@ -588,8 +546,6 @@ Docker Bench for Security 是一个脚本，用于检查在生产中部署 Docke
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -617,8 +573,6 @@ A Kubernetes controller to watch changes in ConfigMap and Secrets and do rolling
 
 **Topics**：configmap, daemonset, deploymentconfigs, deployments, k8s, kubernetes, openshift, pods, secrets, statefulsets, watch-changes
 
-
-
 ---
 
 ### 223. sameersbn/docker-gitlab
@@ -644,8 +598,6 @@ Docker 化的 GitLab
 
 
 **Topics**：code-hosting, containers, docker, docker-image, git, gitlab, gitlab-ce
-
-
 
 ---
 
@@ -673,8 +625,6 @@ Docker - 初学者 |中级|先进的
 
 **Topics**：advance, beginners, docker, dockerenteprise, dockerfile, dockernetworking, dockerstorage, hacktoberfest, intermediate, kubernetes
 
-
-
 ---
 
 ### 225. runatlantis/atlantis
@@ -700,8 +650,6 @@ Terraform 拉取请求自动化
 
 
 **Topics**：atlantis, automation, devops, go, golang, hacktoberfest, sre, tacos, terraform
-
-
 
 ---
 
@@ -729,8 +677,6 @@ Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦
 
 **Topics**：aws, aws-eks, aws-eks-cluster, eks, elastic-kubernetes-service, kubernetes, terraform, terraform-module
 
-
-
 ---
 
 ### 227. macrozheng/springcloud-learning
@@ -756,8 +702,6 @@ Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦
 
 
 **Topics**：java, springboot, springcloud
-
-
 
 ---
 
@@ -785,8 +729,6 @@ Apache Kafka 的 Dockerfile
 
 **Topics**：-
 
-
-
 ---
 
 ### 229. phusion/baseimage-docker
@@ -812,8 +754,6 @@ A minimal Ubuntu base image modified for Docker-friendliness
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -841,8 +781,6 @@ reNgine 是一个用于 Web 应用程序的自动化侦察框架，重点是通�
 
 **Topics**：bug-bounty, bugbounty, hacking, information-gathering, infosec, osint, penetration-testing, pentesting, recon, recon-engine, reconnaissance, rengine, scanner, scanner-web, scanning, security-tools
 
-
-
 ---
 
 ### 231. canonical/microk8s
@@ -869,8 +807,6 @@ MicroK8s 是一种小型、快速、单包 Kubernetes，适用于数据中心和
 
 **Topics**：cicd, developer-workstations, hacktoberfest, iot, k8s, kubernetes, snap
 
-
-
 ---
 
 ### 232. Sitoi/dailycheckin
@@ -894,9 +830,6 @@ MicroK8s 是一种小型、快速、单包 Kubernetes，适用于数据中心和
 
 
 **Topics**：acfun, aliyundrive, baidu, bilibili, chatgpt, checkin, dailycheckin, docker, imaotai, iqiyi, kgqq, mimotion, pypi, python, qinglong, signin, smzdm, tieba, v2ex, youdaonote
-
-**中文Topics**：阿卡芬, 阿里云盘, 百度, 胆汁, 聊天室, 报到, 每日签到, docker, imaotai, 爱奇艺, 克格克, 动作, 皮皮, python, qinglong, 符号, smzdm, 你吃, v2ex, youdaonote
-
 
 ---
 
@@ -924,8 +857,6 @@ Use Prometheus to monitor Kubernetes and applications running on Kubernetes
 
 **Topics**：alerts, cluster-monitoring, dashboards, hacktoberfest, kubernetes, operator, prometheus, prometheus-operator
 
-
-
 ---
 
 ### 234. gao-sun/eul
@@ -951,8 +882,6 @@ Use Prometheus to monitor Kubernetes and applications running on Kubernetes
 
 
 **Topics**：app, macos, monitor, monitoring, status-monitoring, statusbar, swiftui
-
-
 
 ---
 
@@ -980,8 +909,6 @@ Use Prometheus to monitor Kubernetes and applications running on Kubernetes
 
 **Topics**：api, aws, bash, ci, cloudera, devops, docker, gcp, git, github, hacktoberfest, hadoop, jenkins, kafka, kubernetes, linux, mysql, perl, postgresql, terraform
 
-
-
 ---
 
 ### 236. aksakalli/gtop
@@ -1007,8 +934,6 @@ System monitoring dashboard for terminal
 
 
 **Topics**：command-line, monitoring, nodejs, system-monitoring, top, tui
-
-
 
 ---
 
@@ -1036,8 +961,6 @@ Define your dev environment as code. For microservice apps on Kubernetes.
 
 **Topics**：development-environment, kubernetes
 
-
-
 ---
 
 ### 238. docker-library/official-images
@@ -1063,8 +986,6 @@ Docker“官方镜像”计划的主要真相来源
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1092,8 +1013,6 @@ High-speed Large Language Model Serving for Local Deployment
 
 **Topics**：large-language-models, llama, llm, llm-inference, local-inference
 
-
-
 ---
 
 ### 240. highlight/highlight
@@ -1119,8 +1038,6 @@ highlight.io：开源全栈监控平台。错误监控、会话重放、日志�
 
 
 **Topics**：apm, full-stack, golang, metrics, monitoring, observability, open-source, self-hosted, session-replay, tracing, typescript
-
-
 
 ---
 
@@ -1148,8 +1065,6 @@ A Kubernetes controller and tool for one-way encrypted Secrets
 
 **Topics**：devops-workflow, encrypt-secrets, gitops, kubernetes, kubernetes-secrets
 
-
-
 ---
 
 ### 242. google/glog
@@ -1175,8 +1090,6 @@ Google 日志记录模块的 C++ 实现
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1204,8 +1117,6 @@ Linux 系统优化器和监控 - https://oguzhaninan.github.io/Stacer-Web
 
 **Topics**：desktop-application, linux, monitoring, optimizer, stacer, system, system-information, ubuntu
 
-
-
 ---
 
 ### 244. kubeedge/kubeedge
@@ -1231,8 +1142,6 @@ Kubernetes 原生边缘计算框架（CNCF 下的项目）
 
 
 **Topics**：cloud-native, cncf, container, device-management, docker, edge-computing, golang, iot, kubernetes, mosquitto, mqtt
-
-
 
 ---
 
@@ -1260,8 +1169,6 @@ Cross-platform video downloader — sniff and grab m3u8/HLS streams, Bilibili, Y
 
 **Topics**：bilibili, downloader, electron, hls, m3u8, m3u8-downloader, m3u8download, video, youtube
 
-
-
 ---
 
 ### 246. operator-framework/operator-sdk
@@ -1287,8 +1194,6 @@ SDK for building Kubernetes applications. Provides high level APIs, useful abstr
 
 
 **Topics**：kubernetes, operator, sdk
-
-
 
 ---
 
@@ -1316,8 +1221,6 @@ DEPRECATED; see https://github.com/boot2docker/boot2docker/pull/1408
 
 **Topics**：-
 
-
-
 ---
 
 ### 248. fission/fission
@@ -1343,9 +1246,6 @@ Fast and Simple Serverless Functions for Kubernetes
 
 
 **Topics**：cloud-native, containers, devops, docker, faas, fission, functions, functions-as-a-service, go, hacktoberfest, kubernetes, lambda, serverless, serverless-functions
-
-**中文Topics**：云原生, containers, devops, docker, 法阿斯, fission, 功能, 功能即服务, go, hacktoberfest, kubernetes, lambda, 无服务器, 无服务器功能
-
 
 ---
 
@@ -1373,8 +1273,6 @@ A community maintained docker micro-image for deploying Nextcloud on container p
 
 **Topics**：docker, docker-image, nextcloud, open-source
 
-
-
 ---
 
 ### 250. aquasecurity/kube-bench
@@ -1400,8 +1298,6 @@ Checks whether Kubernetes is deployed according to security best practices as de
 
 
 **Topics**：cis-benchmark, cis-kubernetes-benchmark, cis-security, hacktoberfest, kube-bench, kubernetes, kubernetes-security, openshift
-
-
 
 ---
 
@@ -1429,8 +1325,6 @@ A template for PostgreSQL High Availability with Etcd, Consul, ZooKeeper, or Kub
 
 **Topics**：consul, etcd, failover, haproxy, high-availability, kubernetes, postgresql, raft, zookeeper
 
-
-
 ---
 
 ### 252. certimate-go/certimate
@@ -1456,8 +1350,6 @@ An open-source and free self-hosted SSL certificates ACME tool, automates the fu
 
 
 **Topics**：acme, acme-client, automation, certbot, certificate, certificate-management, certificate-manager, certificates, devops, https, https-certificate, lego, letsencrypt, self-hosted, ssl, ssl-cert, ssl-certificate, ssl-certificates
-
-
 
 ---
 
@@ -1485,8 +1377,6 @@ An open-source and free self-hosted SSL certificates ACME tool, automates the fu
 
 **Topics**：aws, beginner-friendly, devops, devops-learning, devops-poc, devops-project, devops-realtime, devops-tools, docker, hands-on-learning, jenkins, kubernetes, learning, linux, practical-devops, projects-list, realtime-devops-projects, realtimeprojects, terraform
 
-
-
 ---
 
 ### 254. cloudnative-pg/cloudnative-pg
@@ -1512,9 +1402,6 @@ CloudNativePG 是一个综合平台，旨在无缝管理 Kubernetes 环境中的
 
 
 **Topics**：automated-failover, business-continuity, database, database-management, devops, disaster-recovery, failover, high-availability, json-logging, k8s, kubectl-plugin, kubernetes, operator, postgres, postgresql, prometheus-exporter, replication, self-healing, sql, switchover
-
-**中文Topics**：自动故障转移, 业务连续性, 数据库, 数据库管理, devops, 灾难恢复, 故障转移, 高可用, json 日志记录, k8s, kubectl 插件, kubernetes, 操作员, postgres, postgresql, 普罗米修斯出口商, 复制, 自愈, sql, 切换
-
 
 ---
 
@@ -1542,8 +1429,6 @@ CloudNativePG 是一个综合平台，旨在无缝管理 Kubernetes 环境中的
 
 **Topics**：ai-avatars, ai-boyfriend, ai-companion, ai-girlfriend, digital-human, intereactive-avatar, realtime-avatar
 
-
-
 ---
 
 ### 256. openstatusHQ/openstatus
@@ -1569,8 +1454,6 @@ CloudNativePG 是一个综合平台，旨在无缝管理 Kubernetes 环境中的
 
 
 **Topics**：bun, drizzle-orm, monitoring, monitoring-as-code, nextjs, observability, on-call, open-source, shadcn-ui, status-page, statuspage, synthetic-monitoring, tinybird, turso, uptime, uptime-checker, uptime-monitor
-
-
 
 ---
 
@@ -1598,8 +1481,6 @@ A network load-balancer implementation for Kubernetes using standard routing pro
 
 **Topics**：arp, bare-metal, bgp, frr, hacktoberfest, keepalived, kubernetes, load-balancer, vrrp
 
-
-
 ---
 
 ### 258. docker/docker-py
@@ -1625,8 +1506,6 @@ A Python library for the Docker Engine API
 
 
 **Topics**：docker, docker-engine-api, docker-swarm, python, python-library
-
-
 
 ---
 
@@ -1654,8 +1533,6 @@ Menubar Tool to set Charge Limits and Prolong Battery Lifespan
 
 **Topics**：-
 
-
-
 ---
 
 ### 260. geerlingguy/mac-dev-playbook
@@ -1681,8 +1558,6 @@ Mac setup and configuration via Ansible.
 
 
 **Topics**：ansible, automation, developer, homebrew, mac, macos, playbook, setup
-
-
 
 ---
 
@@ -1710,8 +1585,6 @@ Highly configurable logging library
 
 **Topics**：cli, console, library, log, logger, nodejs
 
-
-
 ---
 
 ### 262. travis-ci/travis-ci
@@ -1737,8 +1610,6 @@ Free continuous integration platform for GitHub projects.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1766,8 +1637,6 @@ Run frontier LLMs and VLMs with day-0 model support across GPU, NPU, and CPU, wi
 
 **Topics**：gemma3, go, gpt-oss, granite4, llama, llama3, llm, on-device-ai, phi3, qwen3, qwen3vl, sdk, stable-diffusion, vlm
 
-
-
 ---
 
 ### 264. Abdenasser/neohtop
@@ -1794,8 +1663,6 @@ Run frontier LLMs and VLMs with day-0 model support across GPU, NPU, and CPU, wi
 
 **Topics**：activity, btop, cross-platform, htop, monitoring, rust, svelte, system
 
-
-
 ---
 
 ### 265. isno/theByteBook
@@ -1819,9 +1686,6 @@ Run frontier LLMs and VLMs with day-0 model support across GPU, NPU, and CPU, wi
 
 
 **Topics**：cloud-native, container, devops, distributed-systems, finops, kubernetes, networking, paas, service-mesh, sre
-
-**中文Topics**：云原生, 容器, devops, 分布式系统, 菲诺普斯, kubernetes, 联网, paas, 服务网格, 斯雷
-
 
 ---
 
@@ -1849,8 +1713,6 @@ Karpenter 是一个 Kubernetes 节点自动缩放器，专为灵活性、性能�
 
 **Topics**：-
 
-
-
 ---
 
 ### 267. kubernetes-sigs/metrics-server
@@ -1877,8 +1739,6 @@ Scalable and efficient source of container resource metrics for Kubernetes built
 
 **Topics**：k8s-sig-instrumentation
 
-
-
 ---
 
 ### 268. dongyubin/DockerHub
@@ -1902,9 +1762,6 @@ Scalable and efficient source of container resource metrics for Kubernetes built
 
 
 **Topics**：cloudflare, docker, docker-image, docker-registry, dockerhub, proxy
-
-**中文Topics**：云耀, docker, docker镜像, docker 注册表, 码头枢纽, 代理人
-
 
 ---
 
@@ -1932,8 +1789,6 @@ Machine management for a container-centric world
 
 **Topics**：-
 
-
-
 ---
 
 ### 270. open-falcon/falcon-plus
@@ -1959,8 +1814,6 @@ Machine management for a container-centric world
 
 
 **Topics**：falcon, falcon-ng, grafana, monitoring, nightingale, obsuite, time-series
-
-
 
 ---
 
@@ -1988,8 +1841,6 @@ A Vulkan and OpenGL overlay for monitoring FPS, temperatures, CPU/GPU load and m
 
 **Topics**：benchmarking, hud, linux, monitoring, opengl, vulkan
 
-
-
 ---
 
 ### 272. fluxcd/flux2
@@ -2015,8 +1866,6 @@ Open and extensible continuous delivery solution for Kubernetes. Powered by GitO
 
 
 **Topics**：continuous-delivery, gitops, gitops-toolkit, helm, kubernetes, kustomize
-
-
 
 ---
 
@@ -2044,8 +1893,6 @@ Giving Kubernetes Superpowers to everyone
 
 **Topics**：ai, devops, kubernetes, llama, openai, sre, tooling
 
-
-
 ---
 
 ### 274. kubevirt/kubevirt
@@ -2071,8 +1918,6 @@ Kubernetes 虚拟化 API 和运行时，用于定义和管理虚拟机。
 
 
 **Topics**：hacktoberfest, kubernetes, libvirt, virtualization, vms
-
-
 
 ---
 
@@ -2100,8 +1945,6 @@ Simple .NET logging with fully-structured events
 
 **Topics**：serilog
 
-
-
 ---
 
 ### 276. chaos-mesh/chaos-mesh
@@ -2127,8 +1970,6 @@ Kubernetes 的混沌工程平台。
 
 
 **Topics**：chaos, chaos-engineering, chaos-experiments, chaos-mesh, chaos-testing, cloud-native, cncf, fault-injection, golang, kubernetes, microservices, operator, site-reliability-engineering
-
-
 
 ---
 
@@ -2156,8 +1997,6 @@ Anteon（以前称为 Ddosify）：基于 eBPF 的 Kubernetes 监控和性能测
 
 **Topics**：ddosify, docker, go, golang, hacktoberfest, k8s, kubernetes, load-generator, load-testing, loadtesting, performance-testing
 
-
-
 ---
 
 ### 278. hwdsl2/docker-ipsec-vpn-server
@@ -2183,8 +2022,6 @@ Docker image to run an IPsec VPN server, with IPsec/L2TP, Cisco IPsec and IKEv2.
 
 
 **Topics**：cisco-ipsec, docker, docker-compose, docker-image, encryption, ikev2, ipsec, l2tp, libreswan, linux, network, raspberry-pi, security, self-hosted, strongswan, vpn, vpn-client, vpn-server
-
-
 
 ---
 
@@ -2212,8 +2049,6 @@ Concourse 是一个用 Go 编写的基于容器的自动化系统。它主要用
 
 **Topics**：ci, ci-cd, concourse, containerd, containers, continuous-delivery, continuous-integration, elm, go, pipelines, runc
 
-
-
 ---
 
 ### 280. prakhar1989/docker-curriculum
@@ -2239,8 +2074,6 @@ Concourse 是一个用 Go 编写的基于容器的自动化系统。它主要用
 
 
 **Topics**：aws, cloud-computing, containers, docker, microservices, tutorials
-
-
 
 ---
 
@@ -2268,9 +2101,6 @@ Docker汉化版 Docker中文界面 Docker汉化包 DockerDesktop汉化版 Docker
 
 **Topics**：chinese-translation, dockerdesktop, sinicization
 
-**中文Topics**：中文翻译, Docker Desktop, 翻译成中文
-
-
 ---
 
 ### 282. AbdBarho/stable-diffusion-webui-docker
@@ -2296,8 +2126,6 @@ Easy Docker setup for Stable Diffusion with user-friendly UI
 
 
 **Topics**：docker, docker-compse, gradio, pytorch, stable-diffusion
-
-
 
 ---
 
@@ -2325,8 +2153,6 @@ Annotation-triggered method call logging for your debug builds.
 
 **Topics**：-
 
-
-
 ---
 
 ### 284. ixartz/SaaS-Boilerplate
@@ -2352,8 +2178,6 @@ Annotation-triggered method call logging for your debug builds.
 
 
 **Topics**：authentication, boilerplate, multi-tenancy, nextjs, react, reactjs, saas, saas-app, saas-application, saas-boilerplate, saas-kit, shadcn-ui, stack, starter, starter-kit, starter-project, starter-template, template, template-project, typescript
-
-
 
 ---
 
@@ -2381,8 +2205,6 @@ Mockoon 是本地运行模拟 API 最简单、最快的方法。无需远程部�
 
 **Topics**：api, application, desktop, electron, mock, mock-api, mock-data, mock-server, mocking, mocking-server, mocking-utility, openapi, openapi3, prototyping, rest, rest-api, server, swagger
 
-
-
 ---
 
 ### 286. orbstack/orbstack
@@ -2408,8 +2230,6 @@ Fast, light, simple Docker containers & Linux machines
 
 
 **Topics**：colima, docker, docker-desktop, lima, linux, mac, macos, utm, virtual-machine
-
-
 
 ---
 
@@ -2437,8 +2257,6 @@ Docker hosts and containers monitoring with Prometheus, Grafana, cAdvisor, NodeE
 
 **Topics**：alertmanager, cadvisor, docker, grafana, monitoring, prometheus
 
-
-
 ---
 
 ### 288. techiescamp/kubernetes-learning-path
@@ -2464,8 +2282,6 @@ A roadmap to learn Kubernetes from scratch (Beginner to Advanced level)
 
 
 **Topics**：k8s, kubernetes, kubernetes-cluster, kubernetes-deployment, kubernetes-learning, kubernetes-learning-apth, kubernetes-security, kubernetes-setup
-
-
 
 ---
 
@@ -2493,8 +2309,6 @@ Web-based Traffic and Security Network Traffic Monitoring
 
 **Topics**：docker, ebpf, ipfix, kubernetes, netflow, network, ntopng, packet-analyser, packet-processing, realtime, sflow, snmp, traffic-monitoring
 
-
-
 ---
 
 ### 290. longhorn/longhorn
@@ -2520,8 +2334,6 @@ Cloud-Native distributed storage built on and for Kubernetes
 
 
 **Topics**：cncf, distributed-systems, high-availability, k8s-sig-storage, kubernetes, longhorn, storage
-
-
 
 ---
 
@@ -2549,8 +2361,6 @@ Docker CLI
 
 **Topics**：cli, docker
 
-
-
 ---
 
 ### 292. eclipse-che/che
@@ -2576,8 +2386,6 @@ Kubernetes based Cloud Development Environments for Enterprise Teams
 
 
 **Topics**：cloud, cloud-ide, containers, devtools, eclipse, ide, kubernetes
-
-
 
 ---
 
@@ -2605,8 +2413,6 @@ DevOps Tutorials
 
 **Topics**：ansible, aws, devops, gcp, kubernetes, packer, serverless, sre, terraform
 
-
-
 ---
 
 ### 294. OISF/suricata
@@ -2632,8 +2438,6 @@ Suricata 是由 OISF 和 Suricata 社区开发的网络入侵检测系统、入�
 
 
 **Topics**：cybersecurity, ids, intrusion-detection-system, intrusion-prevention-system, ips, network-monitor, network-monitoring, nsm, security, suricata, threat-hunting
-
-
 
 ---
 
@@ -2661,8 +2465,6 @@ Insular 电子邮件分发 - 作为 Docker 镜像的邮件服务器
 
 **Topics**：dkim, dmarc, docker, docker-compose, email, fetchmail, imap, letsencrypt, mail, mailserver, pop3, smtp, webmail
 
-
-
 ---
 
 ### 296. QingdaoU/OnlineJudge
@@ -2688,8 +2490,6 @@ Open source online judge based on Vue, Django and Docker. | 青岛大学开源 O
 
 
 **Topics**：django, django-rest-framework, onlinejudge, python
-
-
 
 ---
 
@@ -2717,8 +2517,6 @@ Example recipes for Kubernetes Network Policies that you can just copy paste
 
 **Topics**：kubernetes, networking, security
 
-
-
 ---
 
 ### 298. SuperManito/LinuxMirrors
@@ -2742,9 +2540,6 @@ GNU/Linux 更换系统软件源脚本及 Docker 安装与换源脚本
 
 
 **Topics**：almalinux, alpine, archlinux, armbian, centos, debian, docker, fedora, kali, linux, linuxmint, openeuler, opensuse, proxmox-ve, raspberry, raspberry-pi-os, redhat, rocky-linux, ubuntu
-
-**中文Topics**：阿尔玛Linux, 高山, 架构Linux, 阿姆比安, centos, debian, docker, fedora, 卡利, linux, linuxmint, 开放式, 开放使用, proxmox-ve, 覆盆子, 树莓派, 红帽, 洛基Linux, ubuntu
-
 
 ---
 
@@ -2772,8 +2567,6 @@ Ship AI Agents to Google Cloud in minutes, not months. Production-ready template
 
 **Topics**：agents, gcp, gemini, genai-agents, generative-ai, llmops, mlops, observability
 
-
-
 ---
 
 ### 300. podman-desktop/podman-desktop
@@ -2799,8 +2592,6 @@ Podman Desktop 是开发人员使用容器和 Kubernetes 的最佳免费开源�
 
 
 **Topics**：container, containers, desktop, docker, hacktoberfest, kubernetes, podman, podman-desktop, tray-application, ui
-
-
 
 ---
 

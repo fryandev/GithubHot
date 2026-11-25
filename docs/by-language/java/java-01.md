@@ -1,7 +1,7 @@
 # 💻 Java 热门项目 - 第 1 页
 
 > 使用 Java 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **798** 个项目
 （第 1/8 页）
@@ -33,9 +33,6 @@
 
 **Topics**：algo, algorithm, algorithms, book, data-structure, data-structures, data-structures-and-algorithms, dsa, education, leetcode, programming
 
-**中文Topics**：算法, 算法, 算法, 书, 数据结构, 数据结构, 数据结构和算法, 每日生活津贴, 教育, 力扣, 编程
-
-
 ---
 
 ### 2. spring-projects/spring-boot
@@ -61,9 +58,6 @@ Spring Boot 帮助你以最小的繁琐创建基于 Spring 的生产级应用和
 
 
 **Topics**：framework, java, spring, spring-boot
-
-**中文Topics**：framework, java, spring, spring-boot
-
 
 ---
 
@@ -91,9 +85,6 @@ Java 实现的设计模式。
 
 **Topics**：awesome-list, design-patterns, hacktoberfest, java, principles, snippets, snippets-collection, snippets-library
 
-**中文Topics**：awesome-list, design-patterns, hacktoberfest, java, 原则, snippets, snippets-collection, snippets-library
-
-
 ---
 
 ### 4. GrowingGit/GitHub-Chinese-Top-Charts
@@ -118,8 +109,6 @@ Java 实现的设计模式。
 
 **Topics**：-
 
-
-
 ---
 
 ### 5. macrozheng/mall
@@ -143,9 +132,6 @@ mall项目是一套电商系统，包括前台商城系统及后台管理系统�
 
 
 **Topics**：docker, elasticsearch, elk, java, mongodb, mybatis, mysql, rabbitmq, redis, spring, spring-boot, spring-cloud, spring-security, springboot, springcloud, swagger-ui
-
-**中文Topics**：docker, elasticsearch, elk, java, mongodb, mybatis, mysql, rabbitmq, redis, 春天, 弹簧靴, 春云, 弹簧安全, 弹簧靴, 春云, swagger-ui
-
 
 ---
 
@@ -173,9 +159,6 @@ Free and Open Source, Distributed, RESTful Search Engine
 
 **Topics**：elasticsearch, java, search-engine
 
-**中文Topics**：elasticsearch, java, search-engine
-
-
 ---
 
 ### 7. spring-projects/spring-framework
@@ -201,9 +184,6 @@ Spring 框架
 
 
 **Topics**：framework, spring, spring-framework
-
-**中文Topics**：框架, spring, spring-framework
-
 
 ---
 
@@ -231,8 +211,6 @@ Spring Boot 3 入门指南。
 
 **Topics**：-
 
-
-
 ---
 
 ### 9. doocs/advanced-java
@@ -258,9 +236,6 @@ Spring Boot 3 入门指南。
 
 
 **Topics**：advanced-java, distributed-search-engine, distributed-systems, doocs, dubbo, elasticsearch, eureka, feign, high-availability, high-concurrency, hystrix, java, message-queue, microservices-architecture, redis, ribbon, rpc, spring-cloud, springcloud-config, zookeeper
-
-**中文Topics**：advanced-java, distributed-search-engine, distributed-systems, doocs, dubbo, elasticsearch, eureka, feign, high-availability, high-concurrency, hystrix, java, message-queue, microservices-architecture, redis, ribbon, rpc, spring-cloud, springcloud-config, zookeeper
-
 
 ---
 
@@ -288,9 +263,6 @@ Demonstrate all the questions on LeetCode in the form of animation.（用动画�
 
 **Topics**：animation, leetcode, leetcode-c, leetcode-java, leetcode-solutions
 
-**中文Topics**：animation, leetcode, leetcode-c, leetcode-java, leetcode-solutions
-
-
 ---
 
 ### 11. TheAlgorithms/Java
@@ -316,9 +288,6 @@ All Algorithms implemented in Java
 
 
 **Topics**：algorithm, algorithm-challenges, algorithms, algorithms-datastructures, data-structures, hacktoberfest, java, search, sort, sorting-algorithms
-
-**中文Topics**：算法, algorithm-challenges, algorithms, algorithms-datastructures, 数据结构, hacktoberfest, java, 搜索, sort, sorting-algorithms
-
 
 ---
 
@@ -346,9 +315,6 @@ Everything you need to know to get the job.
 
 **Topics**：algorithm, algorithm-challenges, algorithm-competitions, algorithms, coding-challenge, coding-challenges, coding-interview, coding-interviews, interview, interview-practice, interview-prep, interview-preparation, interview-questions, interviews, java, leetcode, leetcode-java, leetcode-questions, leetcode-solutions, technical-coding-interview
 
-**中文Topics**：算法, algorithm-challenges, algorithm-competitions, algorithms, coding-challenge, coding-challenges, coding-interview, coding-interviews, 面试, 面试练习, 面试准备, interview-preparation, 面试题, interviews, java, leetcode, leetcode-java, leetcode-questions, leetcode-solutions, technical-coding-interview
-
-
 ---
 
 ### 13. NationalSecurityAgency/ghidra
@@ -374,9 +340,6 @@ Ghidra 是一款软件逆向工程（SRE）框架
 
 
 **Topics**：disassembler, reverse-engineering, software-analysis
-
-**中文Topics**：disassembler, 逆向工程, software-analysis
-
 
 ---
 
@@ -404,9 +367,6 @@ Apache Dubbo的Java实现，一款RPC和微服务框架
 
 **Topics**：distributed-systems, dubbo, framework, grpc, http, java, microservices, restful, rpc, service-mesh, web
 
-**中文Topics**：分布式系统, dubbo, 框架, grpc, http, java, 微服务, restful, rpc, 服务网格, web
-
-
 ---
 
 ### 15. jeecgboot/JeecgBoot
@@ -430,9 +390,6 @@ AI 低代码平台「低代码 + 零代码」双驱动！低代码可一键生�
 
 
 **Topics**：activiti, agent, ai, antd, claude-code, cli, codegenerator, codex, flowable, langchain4j, llm, low-code, mcp, mybatis-plus, rag, skills, spring-ai, springboot, springcloud, vue3
-
-**中文Topics**：活动, 代理, ai, antd, 克劳德·代码, cli, 代码生成器, codex, 可流动, langchain4j, llm, 低代码, mcp, mybatis-plus, rag, 目录技能, 春天-艾, 弹簧靴, 春云, vue3
-
 
 ---
 
@@ -460,9 +417,6 @@ Google Java核心库。
 
 **Topics**：guava, java
 
-**中文Topics**：guava, java
-
-
 ---
 
 ### 17. termux/termux-app
@@ -488,9 +442,6 @@ Termux——Android 操作系统上的终端模拟器应用，可通过多种包
 
 
 **Topics**：android, hacktoberfest, linux, terminal, termux
-
-**中文Topics**：android, hacktoberfest, linux, 终端, termux
-
 
 ---
 
@@ -518,9 +469,6 @@ RxJava – JVM的响应式扩展 – 一个使用可观察序列为Java虚拟机
 
 **Topics**：flow, java, reactive-streams, rxjava
 
-**中文Topics**：flow, java, reactive-streams, rxjava
-
-
 ---
 
 ### 19. netty/netty
@@ -546,8 +494,6 @@ Netty 项目——一个事件驱动的异步网络应用框架
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -575,9 +521,6 @@ Dex转Java反编译器。
 
 **Topics**：android, decompiler, dex, java
 
-**中文Topics**：android, 反编译器, dex, java
-
-
 ---
 
 ### 21. dbeaver/dbeaver
@@ -603,9 +546,6 @@ Free universal database tool and SQL client
 
 
 **Topics**：ai, database, databricks, db2, dbeaver, erd, gui, java, jdbc, mysql, nosql, oracle, postgresql, redshift, snowflake, sql, sqlite, sqlserver
-
-**中文Topics**：ai, 数据库, databricks, db2, dbeaver, erd, gui, java, jdbc, mysql, nosql, oracle, postgresql, redshift, snowflake, sql, sqlite, sqlserver
-
 
 ---
 
@@ -633,9 +573,6 @@ Apache Kafka - 分布式事件流平台
 
 **Topics**：java, kafka, scala, streaming
 
-**中文Topics**：java, kafka, scala, 流处理
-
-
 ---
 
 ### 23. halo-dev/halo
@@ -661,9 +598,6 @@ Halo是一款强大易用的开源建站工具，从个人博客、知识库，�
 
 
 **Topics**：blog, blog-engine, cms, content-management-system, halo, halocms, website-builder
-
-**中文Topics**：博客, 博客引擎, cms, 内容管理系统, halo, halocms, 建站工具
-
 
 ---
 
@@ -691,9 +625,6 @@ an easy-to-use dynamic service discovery, configuration and service management p
 
 **Topics**：a2a-registry, agent, ai-registry, configuration-management, distributed-configuration, dubbo, istio, kubernetes, mcp, mcp-management, mcp-registry, microservices, nacos, prompt, skills, spring-cloud
 
-**中文Topics**：a2a-registry, agent, ai-registry, 配置管理, 分布式配置, dubbo, istio, kubernetes, mcp, mcp-management, mcp-registry, 微服务, nacos, prompt, skills, spring-cloud
-
-
 ---
 
 ### 25. PhilJay/MPAndroidChart
@@ -719,9 +650,6 @@ A powerful 🚀 Android chart view / graph view library, supporting line- bar- p
 
 
 **Topics**：android, chart, graph, java, mpandroidchart
-
-**中文Topics**：android, chart, graph, java, mpandroidchart
-
 
 ---
 
@@ -749,9 +677,6 @@ Learn System Design concepts and prepare for interviews using free resources.
 
 **Topics**：awesome, backend, computer-science, distributed-systems, high-level-design, hld, interview, interview-questions, scalability, system-design
 
-**中文Topics**：awesome, 后端, 计算机科学, 分布式系统, 高层设计, hld, 面试, 面试题, 可扩展性, 系统设计
-
-
 ---
 
 ### 27. xkcoding/spring-boot-demo
@@ -775,9 +700,6 @@ Learn System Design concepts and prepare for interviews using free resources.
 
 
 **Topics**：demo, in-action, java, spring, spring-boot, spring-boot-2, spring-boot-demo, web, xkcoding
-
-**中文Topics**：演示, 行动中, java, 春天, 弹簧靴, 弹簧启动2, spring-boot-演示, 网络, xk编码
-
 
 ---
 
@@ -805,9 +727,6 @@ Learn System Design concepts and prepare for interviews using free resources.
 
 **Topics**：algorithms, cpp, csharp, golang, java, javascript, leetcode, python3
 
-**中文Topics**：algorithms, cpp, csharp, golang, java, javascript, leetcode, python3
-
-
 ---
 
 ### 29. YunaiV/ruoyi-vue-pro
@@ -833,9 +752,6 @@ Learn System Design concepts and prepare for interviews using free resources.
 
 
 **Topics**：flowable, mybatis-plus, mysql, redis, redisson, spring-security, springboot, vue
-
-**中文Topics**：flowable, mybatis-plus, mysql, redis, redisson, spring-security, springboot, vue
-
 
 ---
 
@@ -863,9 +779,6 @@ Learn System Design concepts and prepare for interviews using free resources.
 
 **Topics**：android, androidx, app, bar, cache, encode, encrypt, eventbus, file, fragment, log, network, permission, reflect, regex, snackbar, spannable-string, thread-pool, toast, utils
 
-**中文Topics**：android, androidx, app, bar, 缓存, 编码, 加密, eventbus, 文件, fragment, 日志, 网络, 权限, 反射, 正则, snackbar, spannable-string, 线程池, toast, 工具
-
-
 ---
 
 ### 31. alibaba/arthas
@@ -891,9 +804,6 @@ Alibaba Java Diagnostic Tool Arthas/Alibaba Java诊断利器Arthas
 
 
 **Topics**：agent, alibaba, arthas, classloader, diagnosis, java, jvm, trace, trouble-shooting
-
-**中文Topics**：agent, alibaba, arthas, classloader, diagnosis, java, jvm, trace, trouble-shooting
-
 
 ---
 
@@ -921,8 +831,6 @@ about learning Spring Boot via examples. Spring Boot 教程、技术栈示例代
 
 **Topics**：docker, docker-composer, fastdfs, java, mongodb, mybatis, rabbitmq, scheduler, spring, spring-boot, spring-boot-examples, spring-boot-mail, spring-boot-mongodb, spring-boot-upload-file, spring-cloud, spring-data-jpa, springboot, springboot-shiro, springcloud, thymeleaf
 
-
-
 ---
 
 ### 33. zxing/zxing
@@ -948,9 +856,6 @@ ZXing（"Zebra Crossing"）Java 和 Android 条码扫描库
 
 
 **Topics**：android, barcode, barcode-scanner, datamatrix, java, qr-code, upc, zxing
-
-**中文Topics**：android, 条码, barcode-scanner, datamatrix, java, 二维码, upc, zxing
-
 
 ---
 
@@ -978,9 +883,6 @@ Open Source Identity and Access Management For Modern Applications and Services
 
 **Topics**：keycloak, oidc, saml
 
-**中文Topics**：keycloak, oidc, saml
-
-
 ---
 
 ### 35. SeleniumHQ/selenium
@@ -1006,9 +908,6 @@ A browser automation framework and ecosystem.
 
 
 **Topics**：dotnet, java, javascript, python, ruby, rust, selenium, webdriver
-
-**中文Topics**：dotnet, java, javascript, python, ruby, rust, selenium, webdriver
-
 
 ---
 
@@ -1036,8 +935,6 @@ A distributed task scheduling framework.（分布式任务调度平台XXL-JOB）
 
 **Topics**：cron, distributed, glue, java, job, quartz, restful, schedule, scheduler, task, xxl-job
 
-
-
 ---
 
 ### 37. binarywang/WxJava
@@ -1063,9 +960,6 @@ A distributed task scheduling framework.（分布式任务调度平台XXL-JOB）
 
 
 **Topics**：cp, hacktoberfest, java, miniapp, miniprogram, mp, open, sdk, weapp, wechat, wechat-sdk, weixin, weixin-sdk, wxjava, wxpay
-
-**中文Topics**：cp, hacktoberfest, java, 小程序, miniprogram, 公众号, 开放平台, sdk, 微信小程序, 微信, wechat-sdk, 微信, weixin-sdk, wxjava, 微信支付
-
 
 ---
 
@@ -1093,8 +987,6 @@ Apache Flink
 
 **Topics**：big-data, flink, java, python, scala, sql
 
-
-
 ---
 
 ### 39. geekxh/hello-algorithm
@@ -1120,9 +1012,6 @@ Apache Flink
 
 
 **Topics**：algorithms, dynamic-programming, interview-questions, leetcode, leetcode-solutions
-
-**中文Topics**：algorithms, dynamic-programming, interview-questions, leetcode, leetcode-solutions
-
 
 ---
 
@@ -1150,9 +1039,6 @@ Apache Flink
 
 **Topics**：excel, java, jxl, oom, poi, xls, xlsx
 
-**中文Topics**：excel, java, jxl, oom, poi, xls, xlsx
-
-
 ---
 
 ### 41. TeamNewPipe/NewPipe
@@ -1178,9 +1064,6 @@ Android自由轻量级流媒体前端
 
 
 **Topics**：4k, android, bandcamp, download-videos, newpipe, peertube, soundcloud, translation, video, watch, youtube-video
-
-**中文Topics**：4k, android, bandcamp, 下载视频, newpipe, peertube, soundcloud, 翻译, 视频, 观看, youtube视频
-
 
 ---
 
@@ -1208,8 +1091,6 @@ Apollo是一个可靠的配置管理系统，适用于微服务配置管理场�
 
 **Topics**：config-management, configuration-management, distributed-configuration, microservices, spring-boot, spring-cloud
 
-
-
 ---
 
 ### 43. bumptech/glide
@@ -1235,8 +1116,6 @@ An image loading and caching library for Android focused on smooth scrolling
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1264,9 +1143,6 @@ Render After Effects animations natively on Android and iOS, Web, and React Nati
 
 **Topics**：after-effects, airbnb, android, animation, lottie
 
-**中文Topics**：after-effects, airbnb, android, 动画, lottie
-
-
 ---
 
 ### 45. DrKLO/Telegram
@@ -1293,8 +1169,6 @@ Android 版 Telegram 源码
 
 **Topics**：telegram
 
-
-
 ---
 
 ### 46. lenve/vhr
@@ -1318,8 +1192,6 @@ Android 版 Telegram 源码
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1347,8 +1219,6 @@ This repository consists of the code samples, assignments, and notes for the Jav
 
 **Topics**：algorithms, competitive-programming, data-structures, faang-interview, faang-preparation, faang-questions, google-interview, interview-preparation, java, leetcode, leetcode-java, leetcode-solutions, math
 
-
-
 ---
 
 ### 48. alibaba/spring-cloud-alibaba
@@ -1374,8 +1244,6 @@ Spring Cloud阿里巴巴为阿里巴巴中间件的分布式解决方案提供�
 
 
 **Topics**：alibaba, alibaba-middleware, alibaba-oss, aliyun, circuit-breaker, cloud-native, distributed-configuration, distributed-messaging, distributed-transaction, dubbo, java, microservices, nacos, rocketmq, service-discovery, service-registry, spring, spring-cloud, spring-cloud-alibaba, spring-cloud-core
-
-
 
 ---
 
@@ -1403,8 +1271,6 @@ Spring Cloud阿里巴巴为阿里巴巴中间件的分布式解决方案提供�
 
 **Topics**：http, hutool, java, json, orm, tool, util
 
-
-
 ---
 
 ### 50. alibaba/canal
@@ -1430,8 +1296,6 @@ Spring Cloud阿里巴巴为阿里巴巴中间件的分布式解决方案提供�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1459,8 +1323,6 @@ Spring Cloud阿里巴巴为阿里巴巴中间件的分布式解决方案提供�
 
 **Topics**：learning, shiro, spring-boot, spring-boot-learning, spring-cloud, spring-security, springboot
 
-
-
 ---
 
 ### 52. alibaba/druid
@@ -1486,8 +1348,6 @@ Spring Cloud阿里巴巴为阿里巴巴中间件的分布式解决方案提供�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1515,8 +1375,6 @@ Apache RocketMQ 是一个云原生消息传递和流媒体平台，可以轻松�
 
 **Topics**：cloud-native, eventing, hacktoberfest, java, messaging, rocketmq, streaming
 
-
-
 ---
 
 ### 54. jenkinsci/jenkins
@@ -1542,8 +1400,6 @@ Jenkins 自动化服务器
 
 
 **Topics**：cicd, continuous-delivery, continuous-deployment, continuous-integration, devops, groovy, hacktoberfest, java, jenkins, pipelines-as-code
-
-
 
 ---
 
@@ -1571,8 +1427,6 @@ Jenkins 自动化服务器
 
 **Topics**：at, consistency, distributed-transaction, microservice, saga, tcc, xa
 
-
-
 ---
 
 ### 56. mybatis/mybatis-3
@@ -1598,8 +1452,6 @@ Java 的 MyBatis SQL 映射器框架
 
 
 **Topics**：java, mybatis, sql
-
-
 
 ---
 
@@ -1627,9 +1479,6 @@ OpenAPI Generator 可根据 OpenAPI 规范（v2、v3）自动生成 API 客户�
 
 **Topics**：api, api-client, api-server, generator, hacktoberfest, openapi, openapi-generator, openapi3, rest, rest-api, rest-client, restful-api, sdk
 
-**中文Topics**：["api", "api-client", "api-server", "generator", "hacktoberfest", "openapi", "openapi-generator", "openapi3", "rest", "rest-api", "rest-client", "restful-api", "sdk"]
-
-
 ---
 
 ### 58. crossoverJie/JCSprout
@@ -1656,9 +1505,6 @@ OpenAPI Generator 可根据 OpenAPI 规范（v2、v3）自动生成 API 客户�
 
 **Topics**：algorithm, basic-java, concurrent-programming, java, jvm, netty
 
-**中文Topics**：["algorithm", "basic-java", "concurrent-programming", "java", "jvm", "netty"]
-
-
 ---
 
 ### 59. qiurunze123/miaosha
@@ -1682,8 +1528,6 @@ OpenAPI Generator 可根据 OpenAPI 规范（v2、v3）自动生成 API 客户�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1711,8 +1555,6 @@ FASTJSON 2.0.x 已发布，更快更安全，建议您升级。
 
 **Topics**：android, best-performance, deserialization, fastjson, java, json, json-parser, json-serialization, json-serializer, serialization
 
-
-
 ---
 
 ### 61. alibaba/Sentinel
@@ -1738,8 +1580,6 @@ A powerful flow control component enabling reliability, resilience and monitorin
 
 
 **Topics**：alibaba, circuit-breaker, cloud-native, java, microservice, microservices, rate-limiting, reliability, resiliency
-
-
 
 ---
 
@@ -1767,8 +1607,6 @@ Desktop/Android/HTML5/iOS Java game development framework
 
 **Topics**：2d, 3d, android, cross-platform, framework, game, game-development, game-engine, gamedev, html5, ios, java, libgdx, linux, macosx, windows
 
-
-
 ---
 
 ### 63. apache/skywalking
@@ -1794,8 +1632,6 @@ APM，应用程序性能监控系统
 
 
 **Topics**：apm, dapper, distributed-tracing, ebpf, logging, metrics, observability, open-telemetry, prometheus, service-mesh, skywalking, telegraf, web-performance, zabbix
-
-
 
 ---
 
@@ -1823,9 +1659,6 @@ Conductor 是一个事件驱动的智能体工作流引擎，为应用和 AI 智
 
 **Topics**：distributed-systems, durable-execution, grpc, java, javascript, microservice-orchestration, orchestration-engine, orchestrator, reactjs, spring-boot, workflow-automation, workflow-engine, workflow-management, workflows
 
-**中文Topics**：分布式系统, 持久执行, grpc, java, javascript, 微服务编排, 编排引擎, 编排器, reactjs, spring-boot, 工作流自动化, 工作流引擎, 工作流管理, 工作流
-
-
 ---
 
 ### 65. yuliskov/SmartTube
@@ -1851,8 +1684,6 @@ Browse media content with your own rules on Android TV
 
 
 **Topics**：android, android-tv, android-tv-box, java, kotlin, retrofit2, rxjava-android
-
-
 
 ---
 
@@ -1880,8 +1711,6 @@ To Be Top Javaer - Java工程师成神之路
 
 **Topics**：design-patterns, java, jvm, mysql, programmer, spring
 
-
-
 ---
 
 ### 67. ashishps1/awesome-low-level-design
@@ -1907,8 +1736,6 @@ Learn Low Level Design (LLD) and prepare for interviews using free resources.
 
 
 **Topics**：awesome, design-patterns, interview, interview-practice, interview-questions, lld, low-level-design, machine-coding, object-oriented-programming, oops, solid-principles, uml
-
-
 
 ---
 
@@ -1936,8 +1763,6 @@ The automation tower defense RTS
 
 **Topics**：android, desktop, game, java, mindustry, mobile-game, multiplatform, rts, sandbox-game, tower-defense
 
-
-
 ---
 
 ### 69. scwang90/SmartRefreshLayout
@@ -1962,9 +1787,6 @@ The automation tower defense RTS
 
 **Topics**：android, android-ui, footer, header, overscroll, pull-to-refresh, pulltorefresh, refreshlayout
 
-**中文Topics**：安卓, android-ui, 页脚, 标头, 过度滚动, 拉动刷新, 拉刷新, 刷新布局
-
-
 ---
 
 ### 70. elunez/eladmin
@@ -1988,9 +1810,6 @@ eladmin jpa 版本：项目基于 Spring Boot 2.7.18、 Jpa、 Spring Security�
 
 
 **Topics**：admin, eladmin, element-ui, jpa, jwt, redis, spring-boot, spring-security, swagger2, vue
-
-**中文Topics**：行政, 埃尔阿敏, 元素UI, 杰帕, jwt, redis, 弹簧靴, 弹簧安全, 招摇2, vue
-
 
 ---
 
@@ -2018,8 +1837,6 @@ Redisson：Valkey & Redis Java 客户端和实时数据平台。同步/异步/Rx
 
 **Topics**：cache, distributed, distributed-locks, executor, hibernate, java, json, lock, map, micronaut, quarkus, queue, redis, redis-client, scheduler, session, spring, tomcat, valkey, valkey-client
 
-
-
 ---
 
 ### 72. bazelbuild/bazel
@@ -2045,8 +1862,6 @@ a fast, scalable, multi-language and extensible build system
 
 
 **Topics**：bazel, build, build-system, correct, fast, multi-language, scalable, test
-
-
 
 ---
 
@@ -2074,8 +1889,6 @@ Bind Android views and callbacks to fields and methods.
 
 **Topics**：-
 
-
-
 ---
 
 ### 74. openjdk/jdk
@@ -2101,8 +1914,6 @@ JDK主线开发 https://openjdk.org/projects/jdk
 
 
 **Topics**：java, jvm, openjdk
-
-
 
 ---
 
@@ -2130,8 +1941,6 @@ Event bus for Android and Java that simplifies communication between Activities,
 
 **Topics**：-
 
-
-
 ---
 
 ### 76. Netflix/Hystrix
@@ -2158,8 +1967,6 @@ Hystrix 是一个延迟和容错库，旨在隔离对远程系统、服务和第
 
 **Topics**：-
 
-
-
 ---
 
 ### 77. proxyee-down-org/proxyee-down
@@ -2183,8 +1990,6 @@ http下载工具，基于http代理，支持多连接分块下载
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2212,9 +2017,6 @@ Event Driven Orchestration & Scheduling Platform for Mission Critical Applicatio
 
 **Topics**：automation, data-orchestration, devops, hacktoberfest, high-availability, infrastructure-as-code, java, low-code, lowcode, orchestration, pipeline, pipeline-as-code, workflow
 
-**中文Topics**：["automation", "data-orchestration", "devops", "hacktoberfest", "high-availability", "infrastructure-as-code", "java", "low-code", "lowcode", "orchestration", "pipeline", "pipeline-as-code", "workflow"]
-
-
 ---
 
 ### 79. thingsboard/thingsboard
@@ -2240,8 +2042,6 @@ Open-source IoT Platform - Device management, data collection, processing and vi
 
 
 **Topics**：big-data, cloud, coap-server, dashboards, http, iiot, iot, iot-analytics, iot-framework, iot-platform, iot-solutions, lwm2m-server, microservices, middleware, mqtt, snmp, thingsboard, visualization
-
-
 
 ---
 
@@ -2269,8 +2069,6 @@ A Java serialization/deserialization library to convert Java Objects into JSON a
 
 **Topics**：-
 
-
-
 ---
 
 ### 81. linlinjava/litemall
@@ -2294,9 +2092,6 @@ A Java serialization/deserialization library to convert Java Objects into JSON a
 
 
 **Topics**：litemall, mall, spring-boot, vue, wechat, wechat-mini-program
-
-**中文Topics**：商场, 购物中心, 弹簧靴, vue, 微信, 微信小程序
-
 
 ---
 
@@ -2324,8 +2119,6 @@ This project is deprecated and stale. The latest ExoPlayer code is available in 
 
 **Topics**：-
 
-
-
 ---
 
 ### 83. iBotPeaches/Apktool
@@ -2351,8 +2144,6 @@ Android apk文件逆向工程工具
 
 
 **Topics**：9patch, android, apk, apktool, arsc, reverse-engineering
-
-
 
 ---
 
@@ -2380,8 +2171,6 @@ Empowering Data Intelligence with Distributed SQL for Sharding, Scalability, and
 
 **Topics**：bigdata, data-encryption, data-pipeline, database, database-cluster, database-gateway, database-middleware, distributed-database, distributed-sql-database, distributed-transaction, encrypt, mysql, postgresql, read-write-splitting, shard, sql
 
-
-
 ---
 
 ### 85. OtterMind/Chat2DB
@@ -2407,8 +2196,6 @@ AI驱动的数据库工具和SQL客户端，最热门的GUI客户端，支持MyS
 
 
 **Topics**：ai, bi, chatgpt, clickhouse, clickhouse-client, database, datagrip, db2, dbeaver, gpt, hive, mysql, navicat, oracle, postgresql, redis, redis-client, sqlserver, text2sql
-
-
 
 ---
 
@@ -2436,8 +2223,6 @@ AI驱动的数据库工具和SQL客户端，最热门的GUI客户端，支持MyS
 
 **Topics**：apache-doris, business-intelligence, data-analysis, data-visualization, echarts, kettle, superset, tableau
 
-
-
 ---
 
 ### 87. doocs/source-code-hunter
@@ -2461,9 +2246,6 @@ AI驱动的数据库工具和SQL客户端，最热门的GUI客户端，支持MyS
 
 
 **Topics**：dubbo, mybatis, netty, redis, sourcecode-analysis, spring
-
-**中文Topics**：达博, 我的鞋, 网蒂, redis, 源代码分析, 春天
-
 
 ---
 
@@ -2491,8 +2273,6 @@ LS 框架
 
 **Topics**：android, xposed
 
-
-
 ---
 
 ### 89. forezp/SpringCloudLearning
@@ -2517,9 +2297,6 @@ LS 框架
 
 **Topics**：consul, eureka, feign, finchley, gateway, hystrix, hystrix-dashboard, hystrix-turbine, ribbon, sleuth, spring, spring-boot, spring-cloud, springbootadmin, zuul
 
-**中文Topics**：领事, 尤里卡, 假装, 芬奇利, 网关, hystrix, hystrix仪表板, hystrix-涡轮机, 丝带, 侦探, 春天, 弹簧靴, 春云, springboot管理, 祖尔
-
-
 ---
 
 ### 90. yudaocode/SpringBoot-Labs
@@ -2543,9 +2320,6 @@ LS 框架
 
 
 **Topics**：activemq, dubbo, kafka, rabbitmq, rocketmq, spring-boot, spring-cloud, spring-cloud-alibaba
-
-**中文Topics**：活跃的MQ, 达博, kafka, rabbitmq, 火箭MQ, 弹簧靴, 春云, spring-cloud-阿里巴巴
-
 
 ---
 
@@ -2573,8 +2347,6 @@ IntelliJ IDEA 和 IntelliJ 平台
 
 **Topics**：code-editor, ide, intellij, intellij-community, intellij-platform
 
-
-
 ---
 
 ### 92. apache/hadoop
@@ -2600,8 +2372,6 @@ Apache Hadoop
 
 
 **Topics**：hadoop
-
-
 
 ---
 
@@ -2629,8 +2399,6 @@ Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku
 
 **Topics**：16k, android, exoplayer, ffmpeg, gsy, ijkplayer, player, ssl, video, videocache
 
-
-
 ---
 
 ### 94. opendataloader-project/opendataloader-pdf
@@ -2657,8 +2425,6 @@ PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 
 **Topics**：a11y, accessibility, ai, bounding-box, document-parsing, eaa, html, json, markdown, ocr, ocr-recognition, pdf, pdf-accessibility, pdf-converter, pdf-extraction, pdf-parser, pdf-ua, rag, tables, tagged-pdf
 
-
-
 ---
 
 ### 95. shuzheng/zheng
@@ -2682,9 +2448,6 @@ PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 
 
 **Topics**：activemq, alioss, druid, dubbo, ehcache, fastdfs, microservices, mybatis, mybatis-generator, quartz, redis, sequence, shiro, solr, spring, spring-session, springmvc, swagger2, tbschedule, zookeeper
-
-**中文Topics**：活跃的MQ, 阿利奥斯, 德鲁伊, 达博, 高速缓存, 快速DFS, 微服务, 我的鞋, Mybatis 生成器, 石英, redis, 顺序, 四郎, 索尔, 春天, 春季会议, springmvc, 招摇2, tbschedule, 动物园管理员
-
 
 ---
 
@@ -2710,9 +2473,6 @@ CAT 作为服务端项目基础组件，提供了 Java, C/C++, Node.js, Python, 
 
 **Topics**：apm, distributed, java, metrics, monitoring, realtime, tracing
 
-**中文Topics**：apm, 分布式, java, 指标, 监控, 即时的, 追踪
-
-
 ---
 
 ### 97. JeffLi1993/springboot-learning-example
@@ -2737,9 +2497,6 @@ spring boot 实践学习案例，是 spring boot 初学者及核心技术巩固�
 
 **Topics**：dubbo, elasticsearch, jpa, mybatis, redis, springboot, webflux
 
-**中文Topics**：达博, elasticsearch, 杰帕, 我的鞋, redis, 弹簧靴, 网络流量
-
-
 ---
 
 ### 98. YunaiV/yudao-cloud
@@ -2763,9 +2520,6 @@ ruoyi-vue-pro 全新 Cloud 版本，优化重构所有功能。基于 Spring Clo
 
 
 **Topics**：dubbo, elasticsearch, mall, mysql, nacos, redis, rocketmq, seata, sharding-sphere, skywalking, spring-cloud, spring-cloud-alibaba, springboot, springcloud, xxl-job, zookeeper
-
-**中文Topics**：达博, elasticsearch, 商场, mysql, 纳科斯, redis, 火箭MQ, 西塔, 分片领域, 空中漫步, 春云, spring-cloud-阿里巴巴, 弹簧靴, 春云, xxl-工作, 动物园管理员
-
 
 ---
 
@@ -2793,8 +2547,6 @@ ruoyi-vue-pro 全新 Cloud 版本，优化重构所有功能。基于 Spring Clo
 
 **Topics**：connection-pool, high-performance, java, jdbc
 
-
-
 ---
 
 ### 100. nostra13/Android-Universal-Image-Loader
@@ -2820,8 +2572,6 @@ Powerful and flexible library for loading, caching and displaying images on Andr
 
 
 **Topics**：-
-
-
 
 ---
 

@@ -1,7 +1,7 @@
 # 💻 Java 热门项目 - 第 6 页
 
 > 使用 Java 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **798** 个项目
 （第 6/8 页）
@@ -33,8 +33,6 @@ Android权限框架，适配Android 16
 
 **Topics**：andpermission, android, androidpermissions, easypermission, permission, permission-android, permissions, permissionsdispatcher, permissionutils, permissionx, rxpermission, rxpermissions
 
-
-
 ---
 
 ### 502. vespa-engine/vespa
@@ -60,8 +58,6 @@ The AI search platform
 
 
 **Topics**：ai, big-data, java, machine-learning, rag, search, search-engine, server, serving-recommendation, tensor, vector, vector-database, vector-search, vespa
-
-
 
 ---
 
@@ -89,8 +85,6 @@ The modern Java bytecode editor
 
 **Topics**：agent, asm, bytecode, bytecode-engineering, bytecode-manipulation, decompile, decompiler, java, java-decompiler, javafx, javafx-application, jvm-bytecode, reverse-engineering, static-analysis
 
-
-
 ---
 
 ### 504. enso-org/enso
@@ -116,8 +110,6 @@ Enso Analytics 是专为数据团队设计的自助数据准备和分析平台�
 
 
 **Topics**：compiler, enso, functional, graalvm, hybrid, interpreter, jit, language, polyglot, rts, textual, visual
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Statistical Machine Intelligence & Learning Engine
 
 **Topics**：classification, clustering, computer-algebra-system, computer-vision, data-science, dataframe, deep-learning, genetic-algorithm, interpolation, linear-algebra, llm, machine-learning, manifold-learning, multidimensional-scaling, nearest-neighbor-search, nlp, regression, statistics, visualization, wavelet
 
-
-
 ---
 
 ### 506. apache/iotdb
@@ -173,8 +163,6 @@ Apache物联网数据库
 
 **Topics**：big-data, database, iot, java, nosql, timeseries, tsdb
 
-
-
 ---
 
 ### 507. ZHENFENG13/spring-boot-projects
@@ -198,9 +186,6 @@ Apache物联网数据库
 
 
 **Topics**：java, microservice, mybatis, redis, spring, spring-boot, spring-boot-3, spring-boot-demo, spring-boot-examples, spring-boot-project, spring-boot-thymeleaf, spring-cloud, spring-cloud-alibaba, spring6, springboot, springboot-demo, springboot3, swagger, vue, vue3
-
-**中文Topics**：java, 微服务, 我的鞋, redis, 春天, 弹簧靴, 弹簧启动3, spring-boot-演示, spring-boot-示例, spring-boot-项目, 弹簧引导百里香, 春云, spring-cloud-阿里巴巴, 春天6, 弹簧靴, springboot 演示, 弹簧启动3, 昂首阔步, vue, 视图3
-
 
 ---
 
@@ -226,8 +211,6 @@ mybatis源码中文注释
 
 **Topics**：-
 
-
-
 ---
 
 ### 509. LandGrey/SpringBootVulExploit
@@ -251,9 +234,6 @@ SpringBoot 相关漏洞学习资料，利用方法和技巧合集，黑盒安全
 
 
 **Topics**：rce, spring-actuator-vulnerability, spring-boot-vulnerability, spring-vulnerability, springboot, springboot-actuator-rce, springcloud, vulnerability
-
-**中文Topics**：有效值, 弹簧致动器脆弱性, spring-boot-漏洞, 弹簧漏洞, 弹簧靴, springboot 执行器-rce, 春云, 脆弱性
-
 
 ---
 
@@ -281,8 +261,6 @@ Android 单元测试框架
 
 **Topics**：android, java, robolectric, unit-testing
 
-
-
 ---
 
 ### 511. apache/dubbo-spring-boot-project
@@ -308,8 +286,6 @@ Apache Dubbo 的 Spring Boot 项目
 
 
 **Topics**：dubbo
-
-
 
 ---
 
@@ -337,8 +313,6 @@ Android USB host serial driver library for CDC, FTDI, Arduino and other devices.
 
 **Topics**：-
 
-
-
 ---
 
 ### 513. alipay/SoloPi
@@ -362,9 +336,6 @@ SoloPi 自动化测试工具
 
 
 **Topics**：adb, android, arkts, automated-testing, automation, harmony, mobile-testing, test-automation, ui-testing
-
-**中文Topics**：亚行, 安卓, 北极, 自动化测试, 自动化, 和谐, 移动测试, 测试自动化, UI测试
-
 
 ---
 
@@ -392,8 +363,6 @@ Apache Kafka® running on Kubernetes
 
 **Topics**：data-stream, data-streaming, data-streams, hacktoberfest, kafka, kafka-connect, kafka-streams, kubernetes, kubernetes-controller, kubernetes-operator, messaging, openshift
 
-
-
 ---
 
 ### 515. JSQLParser/JSqlParser
@@ -419,8 +388,6 @@ JSqlParser 解析 SQL 语句并将其转换为 Java 类的层次结构。可以�
 
 
 **Topics**：ast, hierarchy, java, jsqlparser, mysql, oracle, parser, paypal, postgresql, sql, sql-statement, sqlserver, statement
-
-
 
 ---
 
@@ -448,8 +415,6 @@ Haven 适合那些需要通过 Android 应用程序和设备传感器来保护�
 
 **Topics**：android, device-sensors, monitoring-service, prototype-android-application, sensor
 
-
-
 ---
 
 ### 517. daimajia/AndroidImageSlider
@@ -475,8 +440,6 @@ An amazing and convenient Android image slider.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -504,8 +467,6 @@ Java 1-25 具有高级分析功能的 Java 解析器和抽象语法树。
 
 **Topics**：abstract-syntax-tree, ast, code-analysis, code-generation, code-generator, java, javadoc, javaparser, javasymbolsolver, parser, syntax-tree
 
-
-
 ---
 
 ### 519. Vedenin/useful-java-links
@@ -531,8 +492,6 @@ A list of useful Java frameworks, libraries, software and hello worlds examples
 
 
 **Topics**：awesome, awesome-list, java-api, java-applications, java-frameworks, java-libraries, java-links, lists, machine-learning, resources
-
-
 
 ---
 
@@ -560,8 +519,6 @@ Lightweight Java and Android library for integration with Ethereum clients
 
 **Topics**：android, blockchain, ether, ethereum, java, reactivex, rxjava, smart-contract-tools, smart-contracts, solidity
 
-
-
 ---
 
 ### 521. graphql-java/graphql-java
@@ -587,8 +544,6 @@ GraphQL Java 实现
 
 
 **Topics**：graphql, graphql-java, java
-
-
 
 ---
 
@@ -616,8 +571,6 @@ JavaFX 材料设计库
 
 **Topics**：desktop, java, javafx, material-design, mobile
 
-
-
 ---
 
 ### 523. apache/ignite
@@ -643,8 +596,6 @@ Apache Ignite
 
 
 **Topics**：big-data, cache, cloud, data-management-platform, database, distributed-sql-database, hadoop, ignite, in-memory-computing, in-memory-database, iot, network-client, network-server, osgi, sql
-
-
 
 ---
 
@@ -672,8 +623,6 @@ A library to bring fully animated Material Design components to pre-Lolipop Andr
 
 **Topics**：android, java, material
 
-
-
 ---
 
 ### 525. nhaarman/ListViewAnimations
@@ -700,8 +649,6 @@ A library to bring fully animated Material Design components to pre-Lolipop Andr
 
 **Topics**：-
 
-
-
 ---
 
 ### 526. 201206030/novel
@@ -726,9 +673,6 @@ novel 是一套基于时下最新 Java 技术栈 Spring Boot 3 + Vue 3 开发的
 
 **Topics**：book, cms, mybatis, novel, read, springboot
 
-**中文Topics**：书, 管理系统, 我的鞋, 小说, 读, 弹簧靴
-
-
 ---
 
 ### 527. 981011512/--
@@ -752,8 +696,6 @@ novel 是一套基于时下最新 Java 技术栈 Spring Boot 3 + Vue 3 开发的
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -781,8 +723,6 @@ Android 实时滤镜相机和录像机以及图像编辑器与面部美容---包
 
 **Topics**：-
 
-
-
 ---
 
 ### 529. freeok/so-novel
@@ -806,9 +746,6 @@ Android 实时滤镜相机和录像机以及图像编辑器与面部美容---包
 
 
 **Topics**：cli, content-export, document-parser, ebook, novel, offline-reader, tui
-
-**中文Topics**：cli, 内容导出, document-parser, 电子书, 小说, 离线阅读器, 推
-
 
 ---
 
@@ -836,8 +773,6 @@ Android CalendarView 的 Material Design 向后移植
 
 **Topics**：android, calendar, java, material
 
-
-
 ---
 
 ### 531. opengoofy/hippo4j
@@ -863,8 +798,6 @@ Android CalendarView 的 Material Design 向后移植
 
 
 **Topics**：blocking-queue, dynamic, dynamic-threadpool, java, kafka, monitor, resizable, rocketmq, springboot, thread-pool
-
-
 
 ---
 
@@ -892,8 +825,6 @@ Simple OAuth library for Java
 
 **Topics**：java, oauth, oauth2, scribe, scribe-java, scribejava, scribejava-httpclient
 
-
-
 ---
 
 ### 533. journeyapps/zxing-android-embedded
@@ -919,8 +850,6 @@ Barcode scanner library for Android, based on the ZXing decoder
 
 
 **Topics**：android-library, barcode-scanning, zxing-android
-
-
 
 ---
 
@@ -948,8 +877,6 @@ The usual Toast, but with steroids 💪
 
 **Topics**：android, toast, ui-widget
 
-
-
 ---
 
 ### 535. baidu/uid-generator
@@ -975,8 +902,6 @@ UniqueID generator
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1004,8 +929,6 @@ UniqueID generator
 
 **Topics**：apollo, blue-green-deployment, cloud-native, consul, etcd, eureka, gray-release, hystrix, jaeger, nacos, opentelemetry, opentracing, redis, sentinel, skywalking, spring-cloud, spring-cloud-alibaba, spring-cloud-gateway, zookeeper, zuul
 
-
-
 ---
 
 ### 537. koush/ion
@@ -1031,8 +954,6 @@ Android 异步网络和图像加载
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1060,8 +981,6 @@ configuration library for JVM languages using HOCON files
 
 **Topics**：configuration-library, hocon, supported
 
-
-
 ---
 
 ### 539. Suwayomi/Suwayomi-Server
@@ -1087,8 +1006,6 @@ A rewrite of Tachiyomi for the Desktop
 
 
 **Topics**：desktop, hacktoberfest, javalin, kotlin, manga, manga-downloader, manga-reader, mangareader, self-hosted, tachidesk, tachidesk-server, tachiyomi
-
-
 
 ---
 
@@ -1116,8 +1033,6 @@ Sample project created to show some of the best Android practices to work in the
 
 **Topics**：-
 
-
-
 ---
 
 ### 541. osmandapp/OsmAnd
@@ -1144,8 +1059,6 @@ OsmAnd
 
 **Topics**：-
 
-
-
 ---
 
 ### 542. 2227324689/gpmall
@@ -1169,9 +1082,6 @@ OsmAnd
 
 
 **Topics**：canal, dubbo, elasticsearch, elk, java, kafka, nacos, sentinel, springboot, springcloud-alibaba, zookeeper
-
-**中文Topics**：运河, 达博, elasticsearch, elk, java, kafka, 纳科斯, 哨兵, 弹簧靴, springcloud-阿里巴巴, 动物园管理员
-
 
 ---
 
@@ -1199,8 +1109,6 @@ An extensible multilanguage static code analyzer.
 
 **Topics**：apex, code-analysis, code-quality, hacktoberfest, java, linter, plsql, static-analysis, static-code-analysis, swift
 
-
-
 ---
 
 ### 544. apache/shiro
@@ -1226,8 +1134,6 @@ Apache Shiro 是一个功能强大且易于使用的 Java 安全框架，可以�
 
 
 **Topics**：java, library, shiro, web-framework
-
-
 
 ---
 
@@ -1255,8 +1161,6 @@ JSON Web Token (JWT) 的 Java 实现
 
 **Topics**：dx-sdk, java, jwt
 
-
-
 ---
 
 ### 546. rengwuxian/MaterialEditText
@@ -1282,8 +1186,6 @@ EditText in Material Design
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1311,8 +1213,6 @@ An android library for section headers that stick to the top
 
 **Topics**：-
 
-
-
 ---
 
 ### 548. JanusGraph/janusgraph
@@ -1338,8 +1238,6 @@ JanusGraph：开源分布式图数据库
 
 
 **Topics**：bigtable, cassandra, elasticsearch, graph, graph-database, graphdb, gremlin, hbase, solr, tinkerpop
-
-
 
 ---
 
@@ -1367,8 +1265,6 @@ JanusGraph：开源分布式图数据库
 
 **Topics**：fastjson, glide, okhttp, recyclerview, smartrefreshlayout, swipeback, zxing
 
-
-
 ---
 
 ### 550. geoserver/geoserver
@@ -1394,8 +1290,6 @@ Official GeoServer repository
 
 
 **Topics**：geoserver, java, mapping, maps, wcs, web, web-mapping, wfs, wms, wps
-
-
 
 ---
 
@@ -1423,8 +1317,6 @@ Official GeoServer repository
 
 **Topics**：blade, java8, mvc-framework, netty4, restful, template-engine
 
-
-
 ---
 
 ### 552. google/j2objc
@@ -1450,8 +1342,6 @@ Java 到 iOS Objective-C 的转换工具和运行时。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1479,8 +1369,6 @@ Reformats Java source code to comply with Google Java Style.
 
 **Topics**：formatter, java
 
-
-
 ---
 
 ### 554. ikarus23/MifareClassicTool
@@ -1506,8 +1394,6 @@ An Android NFC app for reading, writing, analyzing, etc. MIFARE Classic RFID tag
 
 
 **Topics**：android, android-nfc, mifare, mifare-classic, nfc, rfid, rfid-tags, security
-
-
 
 ---
 
@@ -1535,8 +1421,6 @@ From Java To Kotlin - Your Cheat Sheet For Java To Kotlin
 
 **Topics**：android, cheet-sheet, java, java-to-kotiln, kotlin, kotlin-android, kotlin-language
 
-
-
 ---
 
 ### 556. JakeWharton/DiskLruCache
@@ -1562,8 +1446,6 @@ Java implementation of a Disk-based LRU cache which specifically targets Android
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1591,8 +1473,6 @@ Barcode Scanner Libraries for Android
 
 **Topics**：-
 
-
-
 ---
 
 ### 558. obsidiandynamics/kafdrop
@@ -1619,8 +1499,6 @@ Kafka Web UI
 
 **Topics**：consumer-group, consumer-producer, docker, event-sourcing, event-streaming, kafka, kafka-tools, kafka-ui, kafka-utils, kubernetes, pub-sub, topic, web-ui, zookeeper
 
-
-
 ---
 
 ### 559. zq2599/blog_demos
@@ -1644,9 +1522,6 @@ CSDN博客专家程序员欣宸的github，这里有六百多篇原创文章的�
 
 
 **Topics**：docker, docker-java, docker-jib, flink, java, jenkins, kubernetes, kubernetes-java, kubernetes-jenkins-maven, spring, spring-cloud, spring-cloud-kubernetes, springboot
-
-**中文Topics**：docker, docker-java, 码头工人吉布, 大量, java, jenkins, kubernetes, Kubernetes Java, kubernetes-jenkins-maven, 春天, 春云, spring-cloud-kubernetes, 弹簧靴
-
 
 ---
 
@@ -1674,8 +1549,6 @@ A custom RPC framework implemented by Netty+Kyro+Zookeeper.（一款基于 Netty
 
 **Topics**：-
 
-
-
 ---
 
 ### 561. dmytrodanylyk/circular-progress-button
@@ -1701,8 +1574,6 @@ Android 圆形进度按钮
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1730,8 +1601,6 @@ A menu which can ... BOOM! - Android
 
 **Topics**：animation, boom, menu
 
-
-
 ---
 
 ### 563. citerus/dddsample-core
@@ -1757,8 +1626,6 @@ This is the new home of the original DDD Sample app (previously hosted at sf.net
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1786,8 +1653,6 @@ Java library to create bots using Telegram Bots API
 
 **Topics**：java, java-library, jitpack, maven, polling, spring-boot, telegram, telegram-bot, telegram-bots-api, webhook
 
-
-
 ---
 
 ### 565. btraceio/btrace
@@ -1813,8 +1678,6 @@ BTrace - 用于 Java 平台的安全、动态跟踪工具
 
 
 **Topics**：btrace, java, java-application, java-platform
-
-
 
 ---
 
@@ -1842,8 +1705,6 @@ BTrace - 用于 Java 平台的安全、动态跟踪工具
 
 **Topics**：-
 
-
-
 ---
 
 ### 567. amitshekhariitbhu/Fast-Android-Networking
@@ -1869,8 +1730,6 @@ BTrace - 用于 Java 平台的安全、动态跟踪工具
 
 
 **Topics**：android, android-library, awesome, download, downloader, downloadmanager, fast, fast-android-networking, http, http-client, http2, https, internet, libraries, network, networking, okhttp, okhttpclient, rxjava, rxjava2
-
-
 
 ---
 
@@ -1898,8 +1757,6 @@ BTrace - 用于 Java 平台的安全、动态跟踪工具
 
 **Topics**：-
 
-
-
 ---
 
 ### 569. alibaba/QLExpress
@@ -1925,8 +1782,6 @@ QLExpress 是一种强大的、轻量级的、动态的 Java 平台语言，旨�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1954,8 +1809,6 @@ Advanced Java Redis client for thread-safe sync, async, and reactive usage. Supp
 
 **Topics**：asynchronous, aws-elasticache, azure-redis-cache, java, reactive, redis, redis-client, redis-cluster, redis-sentinel
 
-
-
 ---
 
 ### 571. Yalantis/Side-Menu.Android
@@ -1981,8 +1834,6 @@ Side menu with some categories to choose.
 
 
 **Topics**：android, animation, drawer-layout, java, menu, navigationview
-
-
 
 ---
 
@@ -2010,8 +1861,6 @@ Side menu with some categories to choose.
 
 **Topics**：footerview, headerview, item-drag, loadmore, recyclerview, swipe-delete, swipe-menu
 
-
-
 ---
 
 ### 573. yasserg/crawler4j
@@ -2037,8 +1886,6 @@ Java 开源网络爬虫
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2066,8 +1913,6 @@ Android 低功耗蓝牙 (BLE) 快速开发框架。它使用简单的方法来�
 
 **Topics**：android, ble, blue, bluetooth
 
-
-
 ---
 
 ### 575. crazycodeboy/react-native-splash-screen
@@ -2094,8 +1939,6 @@ React-native 的启动屏幕，在应用程序加载时隐藏，适用于 iOS �
 
 **Topics**：android, ios, launchimage, react-native, react-native-splashscreen, splash-screen, splashscreen
 
-
-
 ---
 
 ### 576. ageerle/ruoyi-ai
@@ -2119,9 +1962,6 @@ React-native 的启动屏幕，在应用程序加载时隐藏，适用于 iOS �
 
 
 **Topics**：agent, ai, knowledge, mcp, rag
-
-**中文Topics**：代理人, ai, 知识, mcp, rag
-
 
 ---
 
@@ -2147,8 +1987,6 @@ React-native 的启动屏幕，在应用程序加载时隐藏，适用于 iOS �
 
 **Topics**：-
 
-
-
 ---
 
 ### 578. CodingDocs/springboot-guide
@@ -2173,9 +2011,6 @@ SpringBoot2.0+从入门到实战！
 
 **Topics**：asynchronous, dubbo, mybatis, rabbitmq, spring-data-jpa, springboot
 
-**中文Topics**：asynchronous, dubbo, mybatis, rabbitmq, spring-data-jpa, springboot
-
-
 ---
 
 ### 579. youlookwhat/DesignPattern
@@ -2199,9 +2034,6 @@ SpringBoot2.0+从入门到实战！
 
 
 **Topics**：designpattern, designpatterns, java
-
-**中文Topics**：设计模式, 设计模式, java
-
 
 ---
 
@@ -2229,8 +2061,6 @@ Cache support for any video player with help of single line
 
 **Topics**：android, cache, video
 
-
-
 ---
 
 ### 581. alibaba/jetcache
@@ -2256,8 +2086,6 @@ JetCache 是一个 Java 缓存框架。
 
 
 **Topics**：cache, java, jcache, redis, spring, spring-cache
-
-
 
 ---
 
@@ -2285,8 +2113,6 @@ vʌvr（以前称为 Javaslang）是一个非商业、非盈利的对象函数�
 
 **Topics**：functional-programming, hacktoberfest, immutable-collections, java, javaslang, object-functional, persistent-collections
 
-
-
 ---
 
 ### 583. jpush/aurora-imui
@@ -2313,8 +2139,6 @@ General IM UI components. Android/iOS/RectNative ready.  通用 IM 聊天 UI 组
 
 **Topics**：android-component, imui, instant-messaging, ios-component, react-native, ui-components
 
-
-
 ---
 
 ### 584. Heeexy/SpringBoot-Shiro-Vue
@@ -2338,9 +2162,6 @@ General IM UI components. Android/iOS/RectNative ready.  通用 IM 聊天 UI 组
 
 
 **Topics**：permissions, shiro, springboot, vue
-
-**中文Topics**：权限, 四郎, 弹簧靴, vue
-
 
 ---
 
@@ -2368,8 +2189,6 @@ Telegram X 的主要存储库 — Android 的官方替代 Telegram 客户端。
 
 **Topics**：android, telegram, telegram-x
 
-
-
 ---
 
 ### 586. phishman3579/java-algorithms-implementation
@@ -2395,8 +2214,6 @@ Algorithms and Data Structures implemented in Java
 
 
 **Topics**：algorithm, data-structures, graph, java, sort, tree
-
-
 
 ---
 
@@ -2424,8 +2241,6 @@ FastHub 是 Android 版的终极 GitHub 客户端。
 
 **Topics**：android, android-app, android-application, android-github, enterprise, fasthub, github-android, github-client, github-mvp, mvp-android, mvp-architecture
 
-
-
 ---
 
 ### 588. zlt2000/microservices-platform
@@ -2449,9 +2264,6 @@ FastHub 是 Android 版的终极 GitHub 客户端。
 
 
 **Topics**：elk, gpe, java, jwt, microservices, nacos, oauth2, platform, rbac, sentiel, spring-boot, spring-cloud, spring-cloud-alibaba, zuul
-
-**中文Topics**：elk, 通用电气, java, jwt, 微服务, 纳科斯, oauth2, 平台, 受体巴克, 哨兵, 弹簧靴, 春云, spring-cloud-阿里巴巴, 祖尔
-
 
 ---
 
@@ -2479,8 +2291,6 @@ A RecyclerView that implements pullrefresh and loadingmore featrues.you can use 
 
 **Topics**：custom-view, featrue, load-more, pull-refresh, recyclerview
 
-
-
 ---
 
 ### 590. houbb/sensitive-word
@@ -2506,9 +2316,6 @@ A RecyclerView that implements pullrefresh and loadingmore featrues.you can use 
 
 
 **Topics**：dfa, dirty-word, filter, java, nlp, pinyin, search, sensitive, sensitive-word, sensitive-word-filter, string-matching, textfliter, trie-tree
-
-**中文Topics**：德法, 脏话, 筛选, java, nlp, 拼音, 搜索, 敏感的, 敏感词, 敏感词过滤器, 字符串匹配, 文字闪烁, 特里树
-
 
 ---
 
@@ -2536,9 +2343,6 @@ A RecyclerView that implements pullrefresh and loadingmore featrues.you can use 
 
 **Topics**：blog, java, ssm, ssm-maven
 
-**中文Topics**：博客, java, ssm, SSM-Maven
-
-
 ---
 
 ### 592. spring-projects/spring-authorization-server
@@ -2564,8 +2368,6 @@ Spring授权服务器
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2593,8 +2395,6 @@ A comprehensive Domain-Driven Design example with problem space strategic analys
 
 **Topics**：aggregate, aggregate-root, archunit, c4, crud, ddd, ddd-architecture, domain-driven-design, event-storming, events, functions, hexagonal-architecture, ports-and-adapters, spring, vavr
 
-
-
 ---
 
 ### 594. cjlin1/libsvm
@@ -2620,8 +2420,6 @@ LIBSVM——支持向量机库
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2649,8 +2447,6 @@ A Simple android remote administration tool using sockets. It uses java on the c
 
 **Topics**：android, android-application, android-rat, androrat, apk, backdoor, exploit, hacktoberfest, interpreter, interpreter-commands, java, python, rat, reverse-shell, sockets
 
-
-
 ---
 
 ### 596. reactor/reactor-core
@@ -2676,8 +2472,6 @@ JVM 的非阻塞反应式基础
 
 
 **Topics**：asynchronous, flow, flux, jvm, mono, reactive, reactive-extensions, reactive-streams
-
-
 
 ---
 
@@ -2705,8 +2499,6 @@ Install and run GNU/Linux on Android
 
 **Topics**：android, chroot, containers, deployment, linux
 
-
-
 ---
 
 ### 598. javastacks/spring-boot-best-practice
@@ -2730,9 +2522,6 @@ Spring Boot 最佳实践，已适配 Spring Boot 4.x，包括自动配置、核�
 
 
 **Topics**：java, spring, springboot
-
-**中文Topics**：java, 春天, 弹簧靴
-
 
 ---
 
@@ -2760,8 +2549,6 @@ A sample Android app which showcases advanced usage of Dagger among other open s
 
 **Topics**：-
 
-
-
 ---
 
 ### 600. bisq-network/bisq
@@ -2787,8 +2574,6 @@ A decentralized bitcoin exchange network
 
 
 **Topics**：bisq, bitcoin, exchange, java, p2p
-
-
 
 ---
 

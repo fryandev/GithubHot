@@ -1,7 +1,7 @@
 # 💻 PlantUML 热门项目
 
 > 使用 PlantUML 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1** 个项目
 
@@ -32,8 +32,6 @@ C4-PlantUML 结合了 PlantUML 和 C4 模型的优点，提供了一种描述和
 
 
 **Topics**：architecture, c4, c4model, diagram, graphviz, plantuml, uml
-
-
 
 ---
 

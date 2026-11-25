@@ -1,7 +1,7 @@
 # 区块链 - 第 2 页
 
 > 区块链 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **136** 个项目
 （第 2/2 页）
@@ -33,8 +33,6 @@ Decentralized cryptocurrency blockchain daemon implementing the XRP Ledger proto
 
 **Topics**：blockchain, c-plus-plus, cplusplus, cryptography, xrp, xrp-ledger, xrpl
 
-
-
 ---
 
 ### 102. signalwire/freeswitch
@@ -60,8 +58,6 @@ FreeSWITCH 是一个软件定义的电信堆栈，可实现从专有电信交换
 
 
 **Topics**：freeswitch, iot, open-source, signalwire, sip, source-code, telephony, voip, webrtc
-
-
 
 ---
 
@@ -89,8 +85,6 @@ A meta-skill that designs domain-specific agent teams, defines specialized agent
 
 **Topics**：claude-code, claude-code-plugin, harness, harness-engineering
 
-
-
 ---
 
 ### 104. Consensys/ethereum-developer-tools-list
@@ -116,8 +110,6 @@ A guide to available tools and platforms for developing on Ethereum.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -145,8 +137,6 @@ A simple micro-library for defining and  dispatching keyboard shortcuts. It has 
 
 **Topics**：-
 
-
-
 ---
 
 ### 106. goadesign/goa
@@ -172,8 +162,6 @@ Design-first Go framework that generates API code, documentation, and clients. D
 
 
 **Topics**：api, code-generation, go, goa, golang, microservices, openapi, rest, swagger
-
-
 
 ---
 
@@ -201,8 +189,6 @@ A decentralized bitcoin exchange network
 
 **Topics**：bisq, bitcoin, exchange, java, p2p
 
-
-
 ---
 
 ### 108. lhartikk/naivechain
@@ -228,8 +214,6 @@ A blockchain implementation in 200 lines of code
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -257,8 +241,6 @@ CUE语言的故乡！验证和定义基于文本的动态配置
 
 **Topics**：configuration, data, kubernetes, validation
 
-
-
 ---
 
 ### 110. rocq-prover/rocq
@@ -284,8 +266,6 @@ Rocq Prover 是一款交互式定理证明器或证明助手。它提供了一�
 
 
 **Topics**：coq, dependent-types, proof-assistant, theorem-proving
-
-
 
 ---
 
@@ -313,9 +293,6 @@ A permissioned implementation of Ethereum supporting data privacy
 
 **Topics**：blockchain, consensus, eea, enterprise-ethereum, enterprise-ethereum-client, ethereum, go, goquorum, ledger, privacy, protocols-team-goquorum, quorum
 
-**中文Topics**：blockchain, consensus, 欧洲经济区, 企业以太坊, 企业以太坊客户端, 以太坊, go, 戈库鲁姆, 分类帐, 隐私, 协议团队 goquorum, 法定人数
-
-
 ---
 
 ### 112. massalabs/massa
@@ -341,8 +318,6 @@ The Decentralized and Scaled Blockchain
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -370,8 +345,6 @@ EVM 的 Pythonic 智能合约语言
 
 **Topics**：ethereum, ethereum-dapp, language, python, vyper
 
-
-
 ---
 
 ### 114. isl-org/MiDaS
@@ -398,8 +371,6 @@ Code for robust monocular depth estimation described in "Ranftl et. al., Towards
 
 **Topics**：deeplearning, monocular-depth-estimation, single-image-depth-prediction
 
-
-
 ---
 
 ### 115. itheima1/BlockChain
@@ -423,9 +394,6 @@ Code for robust monocular depth estimation described in "Ranftl et. al., Towards
 
 
 **Topics**：bitcion, blockchain, cryptocurrency, hyperledger, itheima
-
-**中文Topics**：比特西翁, blockchain, 加密货币, 超级账本, 伊泰马
-
 
 ---
 
@@ -453,8 +421,6 @@ A remote debugging platform you'll definitely find useful. Lightweight, cross-pl
 
 **Topics**：console, debugger, devtools, remote-control
 
-
-
 ---
 
 ### 117. ConsenSys-archive/ganache-ui
@@ -480,8 +446,6 @@ Personal blockchain for Ethereum development
 
 
 **Topics**：blockchain, development, electron, ethereum, ganache, truffle
-
-
 
 ---
 
@@ -509,8 +473,6 @@ Orillusion是一款完全基于WebGPU标准开发的纯Web3D渲染引擎。
 
 **Topics**：3d, graphics, html5, javascript, orillusion, typescript, web3d, webgpu, wgsl
 
-
-
 ---
 
 ### 119. Jeiwan/blockchain_go
@@ -536,8 +498,6 @@ Golang 中的简化区块链实现
 
 
 **Topics**：bitcoin, blockchain, cryptocurrency, golang
-
-
 
 ---
 
@@ -565,8 +525,6 @@ Curated collection of blockchain & cryptocurrency resources.
 
 **Topics**：altcoins, api, bitcoin, blockchain, btc, collection, cryptocurrency, directory, eth, ethereum, folder, links, list, news-aggregator, resourses, telegram-channel
 
-
-
 ---
 
 ### 121. adrianhajdin/project_web3.0
@@ -592,8 +550,6 @@ This is a code repository for the corresponding video tutorial. In this video, w
 
 
 **Topics**：smart-contracts, solidity, web3
-
-
 
 ---
 
@@ -621,8 +577,6 @@ Define infrastructure resources using programming constructs and provision them 
 
 **Topics**：cdk, cdktf, hack, infrastructure-as-code, terraform
 
-
-
 ---
 
 ### 123. asyncapi/spec
@@ -648,8 +602,6 @@ AsyncAPI 规范允许您创建异步 API 的机器可读定义。
 
 
 **Topics**：amqp, asyncapi, kafka, mqtt, reactive, specification, stomp, websockets
-
-
 
 ---
 
@@ -677,8 +629,6 @@ Testcontainers for Go 是一个 Go 包，可以轻松创建和清理基于容器
 
 **Topics**：automation, docker, go, golang, hacktoberfest, testcontainers, testcontainers-go, testing
 
-
-
 ---
 
 ### 125. shlinkio/shlink
@@ -704,8 +654,6 @@ The definitive self-hosted URL shortener
 
 
 **Topics**：laminas, mezzio, php, rest-api, url-shortener
-
-
 
 ---
 
@@ -733,8 +681,6 @@ The definitive self-hosted URL shortener
 
 **Topics**：api, api-catalog, api-directory, aws, azure, google-api, oas, openapi, openapi-definitions, openapi3, opendata, rest-api, swagger
 
-
-
 ---
 
 ### 127. zigtools/zls
@@ -760,8 +706,6 @@ Zig 语言服务器支持开发人员提供自动完成和转到定义等功能
 
 
 **Topics**：language-server, language-server-protocol, lsp, lsp-server, zig, ziglang, zls
-
-
 
 ---
 
@@ -789,8 +733,6 @@ Zig 语言服务器支持开发人员提供自动完成和转到定义等功能
 
 **Topics**：defi, ethereum, ethereum-wallet, rainbow, react-native
 
-
-
 ---
 
 ### 129. ConsenSysDiligence/mythril
@@ -816,8 +758,6 @@ Mythril 是一种基于符号执行的 EVM 字节码安全分析工具。它检�
 
 
 **Topics**：blockchain, ethereum, program-analysis, security, security-analysis, smart-contracts, solidity, symbolic-execution
-
-
 
 ---
 
@@ -845,8 +785,6 @@ Define Kubernetes native apps and abstractions using object-oriented programming
 
 **Topics**：-
 
-
-
 ---
 
 ### 131. transmissions11/solmate
@@ -872,8 +810,6 @@ Modern, opinionated, and gas optimized building blocks for smart contract develo
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -901,8 +837,6 @@ Software-Defined Networking tools for LXC (LinuX Containers)
 
 **Topics**：-
 
-
-
 ---
 
 ### 133. cjb/GitTorrent
@@ -928,8 +862,6 @@ A decentralization of GitHub using BitTorrent and Bitcoin
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -957,8 +889,6 @@ A simple, battle-tested and generic set type for the Go language. Trusted by Goo
 
 **Topics**：concurrency, datastructures, generics, go, golang, set, threadsafe
 
-
-
 ---
 
 ### 135. amdjs/amdjs-api
@@ -985,8 +915,6 @@ Houses the Asynchronous Module Definition API
 
 **Topics**：-
 
-
-
 ---
 
 ### 136. dankamongmen/notcurses
@@ -1012,8 +940,6 @@ blingful 字符图形/TUI 库。绝对不是咒骂。
 
 
 **Topics**：c, cli, ncurses, terminal, terminal-emulators
-
-
 
 ---
 

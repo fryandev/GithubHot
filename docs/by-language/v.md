@@ -1,7 +1,7 @@
 # 💻 V 热门项目
 
 > 使用 V 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1** 个项目
 
@@ -32,9 +32,6 @@ Simple, fast, safe, compiled language for developing maintainable software. Comp
 
 
 **Topics**：compiler, language, programming-language, v
-
-**中文Topics**：compiler, language, programming-language, v
-
 
 ---
 

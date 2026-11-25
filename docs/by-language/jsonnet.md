@@ -1,7 +1,7 @@
 # 💻 Jsonnet 热门项目
 
 > 使用 Jsonnet 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **2** 个项目
 
@@ -33,8 +33,6 @@ Use Prometheus to monitor Kubernetes and applications running on Kubernetes
 
 **Topics**：alerts, cluster-monitoring, dashboards, hacktoberfest, kubernetes, operator, prometheus, prometheus-operator
 
-
-
 ---
 
 ### 2. google/jsonnet
@@ -60,8 +58,6 @@ Jsonnet - 数据模板语言
 
 
 **Topics**：config, configuration, functional, json, jsonnet
-
-
 
 ---
 

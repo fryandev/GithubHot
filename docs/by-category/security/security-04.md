@@ -1,7 +1,7 @@
 # 安全 - 第 4 页
 
 > 安全 相关的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **337** 个项目
 （第 4/4 页）
@@ -33,8 +33,6 @@ An AI-powered security review GitHub Action using Claude to analyze code changes
 
 **Topics**：-
 
-
-
 ---
 
 ### 302. GhostPack/Seatbelt
@@ -60,8 +58,6 @@ Seatbelt 是一个 C# 项目，从进攻性和防御性安全角度执行许多�
 
 
 **Topics**：csharp, situational-awareness
-
-
 
 ---
 
@@ -89,8 +85,6 @@ NestJS 样板。 Auth、TypeORM、Mongoose、Postgres、MongoDB、邮件、I18N�
 
 **Topics**：auth, boilerplate, ci, crud, database, docker, e2e, i18n, mailing, mongodb, mongoose, nestjs, nestjs-boilerplate, nodejs, seed, sign, swagger, typeorm, typescript
 
-
-
 ---
 
 ### 304. charles2gan/GDA-android-reversing-Tool
@@ -116,8 +110,6 @@ the fastest and most powerful android decompiler(native tool working without Jav
 
 
 **Topics**：decompiler, malware-analysis, mobile-security, privacy-protection, security-audit, vulnerability-scanners
-
-
 
 ---
 
@@ -145,8 +137,6 @@ An open, sub-millisecond, single-executable Firebase alternative with type-safe 
 
 **Topics**：authentication, database, rest-api, rust
 
-
-
 ---
 
 ### 306. Security-Onion-Solutions/securityonion
@@ -172,8 +162,6 @@ Security Onion 是一个免费开放的平台，用于威胁搜寻、企业安�
 
 
 **Topics**：case-management, cyber-security, endpoint-security, information-security, intrusion-detection-system, monitoring, network-security, security, security-tools, threat-hunting
-
-
 
 ---
 
@@ -201,8 +189,6 @@ eBPF-based Security Observability and Runtime Enforcement
 
 **Topics**：bpf, ebpf, kernel, kubernetes, security
 
-
-
 ---
 
 ### 308. cdk-team/CDK
@@ -229,8 +215,6 @@ eBPF-based Security Observability and Runtime Enforcement
 
 **Topics**：blackhat, cloud-native, cloud-native-security, container, container-escape, container-security, docker, exploits, hacktools, hitb, k8s, k8s-penetration-toolkit, kernel-exploitation, kubernetes, kubernetes-security, linux, penetration, penetration-testing-tools, privilege-escalation, vulnerabilities
 
-
-
 ---
 
 ### 309. r0ysue/AndroidSecurityStudy
@@ -254,8 +238,6 @@ eBPF-based Security Observability and Runtime Enforcement
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -283,8 +265,6 @@ Stream Framework 是一个 Python 库，允许您使用 Cassandra 和/或 Redis 
 
 **Topics**：activity-feed, activity-stream, big-data, cassandra, feed, news, news-feed, redis
 
-
-
 ---
 
 ### 311. MrSwitch/hello.js
@@ -310,8 +290,6 @@ A Javascript RESTFUL API library for connecting with OAuth2 services, such as Go
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -339,8 +317,6 @@ Nginx 阻止恶意机器人、垃圾邮件引用阻止程序、漏洞扫描程�
 
 **Topics**：adware, bot-blocker, bots, gambling-filter, malware, nginx, nginx-server, porn-filter, referer-blocker, referrer-spam, scanners, spam-blocker, spam-filtering, spam-prevention, spam-protection, spam-referers, spam-referrer-blocker, spambot-security, spyware, vulnerability-scanners
 
-
-
 ---
 
 ### 313. Netflix/security_monkey
@@ -366,8 +342,6 @@ Security Monkey 监控 AWS、GCP、OpenStack 和 GitHub 组织的资产及其随
 
 
 **Topics**：aws, aws-ec2, aws-iam, aws-policy-tracking, aws-s3, aws-security, aws-sqs, aws-vpc, boto, boto3, botocore, python, security
-
-
 
 ---
 
@@ -395,8 +369,6 @@ DNS over HTTPS / DNS over Tor / DNSCrypt 客户端、WireGuard 代理、防火�
 
 **Topics**：android, android-app, android-application, android-firewall, anti-censorship, anti-surveillance, censorship-circumvention, censorship-resistance, dns, dns-over-https, dnscrypt, firewall, internet-freedom, open-source, privacy-enhancing-technologies, wireguard
 
-
-
 ---
 
 ### 315. build-trust/ockam
@@ -422,8 +394,6 @@ Orchestrate end-to-end encryption, cryptographic identities, mutual authenticati
 
 
 **Topics**：authentication, authorization, credentials, distributed-systems, e2ee, encrypted-connections, encrypted-messages, encryption, end-to-end-encryption, identity, kafka, key-management, messaging, rust, security, snowflake, trust, zero-trust
-
-
 
 ---
 
@@ -451,8 +421,6 @@ Mythril 是一种基于符号执行的 EVM 字节码安全分析工具。它检�
 
 **Topics**：blockchain, ethereum, program-analysis, security, security-analysis, smart-contracts, solidity, symbolic-execution
 
-
-
 ---
 
 ### 317. jazzband/djangorestframework-simplejwt
@@ -478,8 +446,6 @@ A JSON Web Token authentication plugin for the Django REST Framework.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -507,8 +473,6 @@ A PoC that exploits a vulnerability to bypass the Xiaomi HyperOS community restr
 
 **Topics**：android, android-development, bootloader, bootloader-unlock, hyperos, miui, xiaomi
 
-
-
 ---
 
 ### 319. jaredthecoder/awesome-vehicle-security
@@ -534,8 +498,6 @@ A PoC that exploits a vulnerability to bypass the Xiaomi HyperOS community restr
 
 
 **Topics**：automotive, awesome, awesome-list, car-hacking, cars, cybersecurity, hacking, hacking-vehicles, hardware, learning, security, vehicle-security
-
-
 
 ---
 
@@ -563,8 +525,6 @@ This project hosts security advisories and their accompanying proof-of-concepts 
 
 **Topics**：-
 
-
-
 ---
 
 ### 321. binarylogic/authlogic
@@ -590,8 +550,6 @@ A simple ruby authentication solution.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -619,8 +577,6 @@ Linux Runtime Security and Forensics using eBPF
 
 **Topics**：bpf, docker, ebpf, golang, kubernetes, linux, runtime-security, security
 
-
-
 ---
 
 ### 323. PiotrMachowski/Xiaomi-cloud-tokens-extractor
@@ -646,8 +602,6 @@ This tool retrieves tokens for all devices connected to Xiaomi cloud and encrypt
 
 
 **Topics**：roborock, xiaomi, xiaomi-vacuum
-
-
 
 ---
 
@@ -675,8 +629,6 @@ security tips for startups
 
 **Topics**：chinese, security, security-considerations, startup
 
-
-
 ---
 
 ### 325. zan8in/afrog
@@ -702,8 +654,6 @@ A Security Tool for Bug Bounty, Pentest and Red Teaming.
 
 
 **Topics**：afrog, bug-bounty, penetration-testing, pentest, poc, red-teaming, vulnerability-scanner, vulnerability-scanning-tools
-
-
 
 ---
 
@@ -731,8 +681,6 @@ Applied offensive security with Rust  - https://kerkour.com/black-hat-rust
 
 **Topics**：audit, beacon, bug-bounty, bug-hunting, c2, hacking, infosec, offensive-security, pentest, pentesting, phishing, red-team, rust, scanner, security, security-tools, shellcodes, trojan, virus, wasm
 
-
-
 ---
 
 ### 327. google/santa
@@ -758,8 +706,6 @@ A binary authorization and monitoring system for macOS
 
 
 **Topics**：allowlist, authorization, blocklist, endpoint-security, macos, santa, security, system-extension
-
-
 
 ---
 
@@ -787,8 +733,6 @@ A binary authorization and monitoring system for macOS
 
 **Topics**：2fa, android, authenticator, c-sharp, hotp, material-design, material-you, motp, otp, steam, tfa, totp, two-factor-authentication, wear-os, wearos, xamarin, xamarin-android
 
-
-
 ---
 
 ### 329. HotCakeX/Harden-Windows-Security
@@ -814,8 +758,6 @@ Harden Windows Safely, Securely using Official Supported Microsoft methods and p
 
 
 **Topics**：1st-party-security, applicationcontrol, audit, bitlocker, compliance, defender, encryption, enterprise-security, firewall-configuration, harden, intune, operation-system-security, proactive, security, security-hardening, tpm2, wdac, windows, windows11, windowsdefender
-
-
 
 ---
 
@@ -843,8 +785,6 @@ Cerbos 是开放核心、与语言无关、可扩展的授权解决方案，通�
 
 **Topics**：access-control, authorization, go, golang, kubernetes, policy, security
 
-
-
 ---
 
 ### 331. jonschlinkert/gray-matter
@@ -870,8 +810,6 @@ Smarter YAML front matter parser, used by metalsmith, Gatsby, Netlify, Assemble,
 
 
 **Topics**：assemble, config, data, front-matter, front-matter-parsers, frontmatter, gatsby, javascript, jonschlinkert, mapbox, markdown, matter, metalsmith, netlify, node, nodejs, parse, phenomic, yaml
-
-
 
 ---
 
@@ -899,8 +837,6 @@ Smarter YAML front matter parser, used by metalsmith, Gatsby, Netlify, Assemble,
 
 **Topics**：certificate, cryptography, encryption, jose, jwe, jws, jwt, mfa, oath, oauth, security, security-tools, ssh, sso, tls, totp, x509
 
-
-
 ---
 
 ### 333. rudderlabs/rudder-server
@@ -927,8 +863,6 @@ Golang 和 React 中以隐私和安全为重点的细分市场替代方案
 
 **Topics**：bigquery, cdp, customer-data, customer-data-lake, customer-data-pipeline, customer-data-platform, data-engineering, data-integration, data-pipeline, data-synchronization, data-warehouse, elt, etl, event-streaming, privacy, redshift, segment-alternative, snowflake, warehouse-management, warehouse-native
 
-
-
 ---
 
 ### 334. NVIDIA/SkillSpector
@@ -950,12 +884,10 @@ Golang 和 React 中以隐私和安全为重点的细分市场替代方案
 Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, and security risks.
 
 **中文简介**：
-AI 代理技能的安全扫描器。检测漏洞、恶意模式和安全风险。
+AI agent skill的安全扫描器。检测漏洞、恶意模式和安全风险。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -981,8 +913,6 @@ Reverse Engineering / Authorized Penetration Testing / Security Research Skill R
 
 **Topics**：-
 
-
-
 ---
 
 ### 336. cloudflare/security-audit-skill
@@ -1007,8 +937,6 @@ A coding-agent skill for multi-phase security audits with independently verified
 
 **Topics**：-
 
-
-
 ---
 
 ### 337. SnailSploit/Claude-Red
@@ -1032,9 +960,6 @@ claude-red is a curated library of offensive security skills designed for the Cl
 
 
 **Topics**：claude-ai, claude-pt, claude-skills, redteam, redteam-tools, skills
-
-**中文Topics**：claude-ai, claude-pt, claude-skills, redteam, redteam-tools, skills
-
 
 ---
 

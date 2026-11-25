@@ -1,7 +1,7 @@
 # 💻 JavaScript 热门项目 - 第 1 页
 
 > 使用 JavaScript 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1823** 个项目
 （第 1/19 页）
@@ -33,9 +33,6 @@ The library for web and native user interfaces.
 
 **Topics**：declarative, frontend, javascript, library, react, ui
 
-**中文Topics**：声明式, 前端, javascript, 库, react, 用户界面
-
-
 ---
 
 ### 2. affaan-m/ECC
@@ -61,9 +58,6 @@ The agent harness performance optimization system. Skills, instincts, memory, se
 
 
 **Topics**：ai-agents, anthropic, claude, claude-code, developer-tools, llm, mcp, productivity
-
-**中文Topics**：ai智能体, anthropic, claude, claude-code, 开发者工具, llm, mcp, 生产力
-
 
 ---
 
@@ -91,9 +85,6 @@ The agent harness performance optimization system. Skills, instincts, memory, se
 
 **Topics**：algorithm, algorithms, computer-science, data-structures, interview, interview-preparation, javascript, javascript-algorithms
 
-**中文Topics**：算法, 算法, 计算机科学, 数据结构, 面试, 面试准备, javascript, javascript算法
-
-
 ---
 
 ### 4. Snailclimb/JavaGuide
@@ -117,9 +108,6 @@ Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分
 
 
 **Topics**：agent, ai, context-engineering, deepseek, interview, java, mcp, mysql, redis, redisson, skills, springai, system-design
-
-**中文Topics**：代理, ai, 情境工程, 深度搜索, 采访, java, mcp, mysql, redis, 雷迪森, 技能, 斯普林艾, 系统设计
-
 
 ---
 
@@ -147,9 +135,6 @@ JavaScript 风格指南。
 
 **Topics**：arrow-functions, es2015, es2016, es2017, es2018, es6, eslint, javascript, linting, naming-conventions, style-guide, style-linter, styleguide, tc39
 
-**中文Topics**：箭头函数, es2015, es2016, es2017, es2018, es6, eslint, javascript, 代码检查, 命名规范, 风格指南, 风格检查器, 风格指南, tc39
-
-
 ---
 
 ### 6. vercel/next.js
@@ -175,9 +160,6 @@ React 框架。
 
 
 **Topics**：blog, browser, compiler, components, hybrid, nextjs, node, react, server-rendering, ssg, static, static-site-generator, universal, vercel
-
-**中文Topics**：博客, 浏览器, 编译器, 组件, 混合, nextjs, node, react, 服务端渲染, ssg, 静态, 静态站点生成器, 通用, vercel
-
 
 ---
 
@@ -205,9 +187,6 @@ Node.js JavaScript 运行时 ✨🐢🚀✨
 
 **Topics**：javascript, js, linux, macos, mit, node, nodejs, runtime, windows
 
-**中文Topics**：javascript, js, linux, macos, mit, node, nodejs, 运行时, windows
-
-
 ---
 
 ### 8. mrdoob/three.js
@@ -233,9 +212,6 @@ JavaScript 3D 库。
 
 
 **Topics**：3d, augmented-reality, canvas, html5, javascript, svg, virtual-reality, webaudio, webgl, webgl2, webgpu, webxr
-
-**中文Topics**：3d, 增强现实, canvas, html5, javascript, svg, 虚拟现实, web音频, webgl, webgl2, webgpu, webxr
-
 
 ---
 
@@ -263,9 +239,6 @@ Coding articles to level up your development skills
 
 **Topics**：astro, awesome-list, css, education, es6-javascript, git, html, javascript, learn-to-code, learning-resources, nodejs, programming, snippets
 
-**中文Topics**：astro, 精选列表, css, 教育, es6-javascript, git, html, javascript, 学习编程, 学习资源, nodejs, 编程, 代码片段
-
-
 ---
 
 ### 10. mui/material-ui
@@ -291,9 +264,6 @@ Material UI：全面实现 Google Material Design 的 React 组件库。永久�
 
 
 **Topics**：design-system, material-design, material-ui, react, react-components
-
-**中文Topics**：设计系统, material-design, material-ui, react, react-components
-
 
 ---
 
@@ -321,9 +291,6 @@ Set up a modern web app by running one command.
 
 **Topics**：build-tools, react, zero-configuration
 
-**中文Topics**：build-tools, react, 零配置
-
-
 ---
 
 ### 12. anuraghazra/github-readme-stats
@@ -349,9 +316,6 @@ Set up a modern web app by running one command.
 
 
 **Topics**：dynamic, profile-readme, readme-generator, readme-stats, serverless
-
-**中文Topics**：dynamic, profile-readme, readme-generator, readme-stats, serverless
-
 
 ---
 
@@ -379,9 +343,6 @@ Promise based HTTP client for the browser and node.js
 
 **Topics**：hacktoberfest, http-client, javascript, nodejs, promise
 
-**中文Topics**：hacktoberfest, http客户端, javascript, nodejs, promise
-
-
 ---
 
 ### 14. microsoft/Web-Dev-For-Beginners
@@ -407,9 +368,6 @@ Promise based HTTP client for the browser and node.js
 
 
 **Topics**：css, curriculum, education, html, javascript, learning, microsoft-for-beginners, tutorials
-
-**中文Topics**：css, curriculum, 教育, html, javascript, 学习, microsoft-for-beginners, 教程
-
 
 ---
 
@@ -437,9 +395,6 @@ Clean Code concepts adapted for JavaScript
 
 **Topics**：best-practices, clean-architecture, clean-code, composition, inheritance, javascript, principles
 
-**中文Topics**：最佳实践, clean-architecture, clean-code, composition, inheritance, javascript, 原则
-
-
 ---
 
 ### 16. expressjs/express
@@ -465,9 +420,6 @@ Fast, unopinionated, minimalist web framework for node.
 
 
 **Topics**：express, javascript, nodejs, server
-
-**中文Topics**：express, javascript, nodejs, server
-
 
 ---
 
@@ -495,9 +447,6 @@ A fancy self-hosted monitoring tool
 
 **Topics**：docker, monitor, monitoring, responsive, self-hosted, selfhosted, single-page-app, socket-io, uptime, uptime-monitoring, webapp, websocket
 
-**中文Topics**：docker, 监控, monitoring, 响应式, self-hosted, selfhosted, single-page-app, socket-io, 可用性, 可用性监控, webapp, websocket
-
-
 ---
 
 ### 18. angular/angular.js
@@ -523,8 +472,6 @@ AngularJS —— 为 Web 应用增强的 HTML！
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -552,9 +499,6 @@ HTML 演示框架
 
 **Topics**：presentations, slides, slideshow
 
-**中文Topics**：presentations, slides, slideshow
-
-
 ---
 
 ### 20. sveltejs/svelte
@@ -580,9 +524,6 @@ web development for the rest of us
 
 
 **Topics**：compiler, template, ui
-
-**中文Topics**：编译器, 模板, ui
-
 
 ---
 
@@ -610,9 +551,6 @@ The iconic SVG, font, and CSS toolkit
 
 **Topics**：css, font, fontawesome, icons, svg-icons, svg-sprites, webfont
 
-**中文Topics**：css, 字体, fontawesome, 图标, svg-icons, svg-sprites, webfont
-
-
 ---
 
 ### 22. jquery/jquery
@@ -638,9 +576,6 @@ jQuery JavaScript 库
 
 
 **Topics**：jquery
-
-**中文Topics**：jquery
-
 
 ---
 
@@ -668,9 +603,6 @@ Get a full fake REST API with zero coding in less than 30 seconds (seriously)
 
 **Topics**：api, fake, frontend, json, mock, rest, test
 
-**中文Topics**：api, fake, frontend, json, mock, rest, 测试
-
-
 ---
 
 ### 24. atom/atom
@@ -696,9 +628,6 @@ Get a full fake REST API with zero coding in less than 30 seconds (seriously)
 
 
 **Topics**：atom, editor, electron, javascript, linux, macos, windows
-
-**中文Topics**：atom, 编辑器, electron, javascript, linux, macos, windows
-
 
 ---
 
@@ -726,9 +655,6 @@ Simple HTML5 Charts using the <canvas> tag
 
 **Topics**：canvas, chart, graph, html5, html5-charts, javascript
 
-**中文Topics**：canvas, chart, graph, html5, html5-charts, javascript
-
-
 ---
 
 ### 26. leonardomso/33-js-concepts
@@ -755,9 +681,6 @@ Simple HTML5 Charts using the <canvas> tag
 
 **Topics**：angular, concepts, es6, es6-javascript, hacktoberfest, javascript, javascript-closures, javascript-engines, javascript-programming, nodejs, primitive-types, programming, react
 
-**中文Topics**：angular, concepts, es6, es6-javascript, hacktoberfest, javascript, javascript-closures, javascript-engines, javascript-programming, nodejs, primitive-types, 编程, react
-
-
 ---
 
 ### 27. scutan90/DeepLearning-500-questions
@@ -781,8 +704,6 @@ Simple HTML5 Charts using the <canvas> tag
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -810,9 +731,6 @@ JavaScript 及其生态的打包工具。将多个模块打包成少量资源文
 
 **Topics**：amd, build-tool, commonjs, compiler, es2015, es6, esm, javascript, javascript-compiler, javascript-modules, loaders, module-bundler, plugins, web, web-performance, webpack
 
-**中文Topics**：amd, 构建工具, commonjs, compiler, es2015, es6, esm, javascript, javascript-compiler, javascript-modules, loaders, module-bundler, plugins, web, web-performance, webpack
-
-
 ---
 
 ### 29. juliangarnier/anime
@@ -838,9 +756,6 @@ JavaScript 动画引擎
 
 
 **Topics**：animation, anime, canvas, css, javascript, javascript-library, svg
-
-**中文Topics**：动画, anime, canvas, css, javascript, javascript-library, svg
-
 
 ---
 
@@ -868,8 +783,6 @@ Google Chrome、Firefox 和 Thunderbird 扩展，支持使用 Markdown 撰写邮
 
 **Topics**：-
 
-
-
 ---
 
 ### 31. JuliusBrussee/caveman
@@ -895,9 +808,6 @@ Google Chrome、Firefox 和 Thunderbird 扩展，支持使用 Markdown 撰写邮
 
 
 **Topics**：ai, anthropic, caveman, claude, claude-code, llm, meme, prompt-engineering, skill, tokens
-
-**中文Topics**：ai, anthropic, caveman, claude, claude-code, llm, meme, prompt-engineering, skill, tokens
-
 
 ---
 
@@ -925,9 +835,6 @@ A professional front-end template for building fast, robust, and adaptable web a
 
 **Topics**：best-practices, css, html, html5, html5-boilerplate, javascript, robust
 
-**中文Topics**：最佳实践, css, html, html5, html5-boilerplate, javascript, 稳健
-
-
 ---
 
 ### 33. gsd-build/get-shit-done
@@ -953,9 +860,6 @@ A light-weight and powerful meta-prompting, context engineering and spec-driven 
 
 
 **Topics**：claude-code, context-engineering, meta-prompting, spec-driven-development
-
-**中文Topics**：claude-code, context-engineering, meta-prompting, spec-driven-development
-
 
 ---
 
@@ -983,9 +887,6 @@ uBlock Origin - 适用于 Chromium 和 Firefox 的高效拦截器。快速且精
 
 **Topics**：blocker, browser-extension, chromium, firefox, javascript, ublock, ublock-origin
 
-**中文Topics**：blocker, browser-extension, chromium, firefox, javascript, ublock, ublock-origin
-
-
 ---
 
 ### 35. lodash/lodash
@@ -1011,9 +912,6 @@ A modern JavaScript utility library delivering modularity, performance, & extras
 
 
 **Topics**：javascript, lodash, modules, utilities
-
-**中文Topics**：javascript, lodash, modules, utilities
-
 
 ---
 
@@ -1041,8 +939,6 @@ Running V2ray inside edge/serverless runtime
 
 **Topics**：cloudflare-workers, edgefunctions, v2ray, v2ray-cloudflare, v2ray-edge, v2ray-js, v2ray-nodejs, v2ray-serverless, v2ray-worker
 
-
-
 ---
 
 ### 37. Mintplex-Labs/anything-llm
@@ -1068,9 +964,6 @@ Stop renting your intelligence. Own it with AnythingLLM. Everything you need for
 
 
 **Topics**：agent-harness, agentic-ai, ai-agents, hermes-agent, image-classification, llm, local-ai, local-first, localai, multimodal, no-code, open-claw, rag, vector-database
-
-**中文Topics**：agent-harness, agentic-ai, ai-agents, hermes-agent, 图像分类, llm, local-ai, local-first, localai, 多模态, 无代码, open-claw, rag, 向量数据库
-
 
 ---
 
@@ -1098,9 +991,6 @@ React-based framework with performance, scalability, and security built in.
 
 **Topics**：blog, compiler, gatsby, graphql, react, static-site-generator, web-app
 
-**中文Topics**：博客, 编译器, gatsby, graphql, react, 静态站点生成器, web应用
-
-
 ---
 
 ### 39. TryGhost/Ghost
@@ -1126,9 +1016,6 @@ Independent technology for modern publishing, memberships, subscriptions and new
 
 
 **Topics**：blogging, cms, ghost, javascript, journalism, nodejs, publishing, web-application
-
-**中文Topics**：博客, cms, ghost, javascript, 新闻, nodejs, 出版, web应用
-
 
 ---
 
@@ -1156,9 +1043,6 @@ draw.io 的官方 electron 构建版本
 
 **Topics**：diagram-editor, electron-app, graphics, javascript-applications
 
-**中文Topics**：diagram-editor, electron-app, 图形, javascript-applications
-
-
 ---
 
 ### 41. azl397985856/leetcode
@@ -1184,9 +1068,6 @@ LeetCode 题解：我的解题之旅记录。（leetcode题解，记录自己的
 
 
 **Topics**：algo, algorithm, algorithms, algorithms-datastructures, computer-science, cpp, data-structures, interview, java, javascript, leetcode, leetcode-solutions, python, tree
-
-**中文Topics**：algo, 算法, algorithms, algorithms-datastructures, 计算机科学, cpp, 数据结构, 面试, java, javascript, leetcode, leetcode题解, python, 树
-
 
 ---
 
@@ -1214,8 +1095,6 @@ JavaScript 版 PDF 阅读器。
 
 **Topics**：-
 
-
-
 ---
 
 ### 43. chinese-poetry/chinese-poetry
@@ -1241,9 +1120,6 @@ The most comprehensive database of Chinese poetry 🧶最全中华古诗词数�
 
 
 **Topics**：chinese, chinese-poetry, ci, json, poetry, tangshi
-
-**中文Topics**：中文, 中华诗词, 词, json, 诗词, 唐诗
-
 
 ---
 
@@ -1271,8 +1147,6 @@ Resumes generated using the GitHub informations
 
 **Topics**：-
 
-
-
 ---
 
 ### 45. santifer/career-ops
@@ -1298,9 +1172,6 @@ AI-powered job search system built on Claude Code. 14 skill modes, Go dashboard,
 
 
 **Topics**：ai-agent, anthropic, automation, career, careerops, claude, claude-code, cli, golang, interview-prep, job-search, open-source, resume
-
-**中文Topics**：ai-agent, anthropic, 自动化, 职业, careerops, claude, claude-code, cli, golang, 面试准备, 求职, 开源, 简历
-
 
 ---
 
@@ -1328,9 +1199,6 @@ AI-powered job search system built on Claude Code. 14 skill modes, Go dashboard,
 
 **Topics**：30daysofjavascript, angular, challenge, css, d3, d3js, html, javascript, javascript-for-everyone, js, json, node, nodejs, programming, react, redux, typescript, vue, webdevelopment, website
 
-**中文Topics**：30daysofjavascript, angular, 挑战, css, d3, d3js, html, javascript, javascript-for-everyone, js, json, node, nodejs, 编程, react, redux, typescript, vue, web开发, 网站
-
-
 ---
 
 ### 47. algorithm-visualizer/algorithm-visualizer
@@ -1356,9 +1224,6 @@ AI-powered job search system built on Claude Code. 14 skill modes, Go dashboard,
 
 
 **Topics**：algorithm, animation, data-structure, visualization
-
-**中文Topics**：算法, 动画, 数据结构, 可视化
-
 
 ---
 
@@ -1386,9 +1251,6 @@ A full-featured download manager.
 
 **Topics**：aria2, bittorrent, bt, download, download-manager, electron, linux, mac, macos, magnet, motrix, torrent, windows
 
-**中文Topics**：aria2, bittorrent, bt, download, 下载管理器, electron, linux, mac, macos, magnet, motrix, torrent, windows
-
-
 ---
 
 ### 49. sudheerj/reactjs-interview-questions
@@ -1414,9 +1276,6 @@ List of top 500 ReactJS Interview Questions & Answers....Coding exercise questio
 
 
 **Topics**：interview-preparation, interview-questions, javascript, javascript-applications, javascript-framework, javascript-interview-questions, react, react-interview-questions, react-native, react-router, react16, reactjs, redux
-
-**中文Topics**：面试准备, 面试问题, javascript, javascript应用, javascript框架, javascript面试题, react, react面试题, react-native, react-router, react16, reactjs, redux
-
 
 ---
 
@@ -1444,8 +1303,6 @@ Based on a true story
 
 **Topics**：-
 
-
-
 ---
 
 ### 51. prettier/prettier
@@ -1471,9 +1328,6 @@ Prettier是一款固执己见的代码格式化工具。
 
 
 **Topics**：angular, ast, css, flow, formatter, graphql, html, javascript, json, jsx, less, markdown, prettier, printer, scss, typescript, vue, yaml
-
-**中文Topics**：angular, ast, css, flow, formatter, graphql, html, javascript, json, jsx, less, markdown, prettier, printer, scss, typescript, vue, yaml
-
 
 ---
 
@@ -1501,9 +1355,6 @@ Semantic是一个基于自然语言有用原则的UI组件框架。
 
 **Topics**：button, css-framework, dropdown, flexbox, popup, semantic, sidebar, tooltip, ui, ui-components
 
-**中文Topics**：按钮, css框架, 下拉菜单, flexbox, 弹出框, semantic, 侧边栏, 工具提示, ui, ui组件
-
-
 ---
 
 ### 53. moment/moment
@@ -1529,8 +1380,6 @@ Parse, validate, manipulate, and display dates in javascript.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1558,8 +1407,6 @@ Breakthrough Method for Agile Ai Driven Development
 
 **Topics**：-
 
-
-
 ---
 
 ### 55. poteto/hiring-without-whiteboards
@@ -1585,9 +1432,6 @@ Breakthrough Method for Agile Ai Driven Development
 
 
 **Topics**：airtable, hiring, hiring-without-whiteboards, interview, jobs, tech, whiteboard
-
-**中文Topics**：airtable, 招聘, 无白板招聘, 面试, 工作, 技术, 白板
-
 
 ---
 
@@ -1615,9 +1459,6 @@ Breakthrough Method for Agile Ai Driven Development
 
 **Topics**：backend, bash, cheatsheet, cheatsheets, database, django, docker, feathersjs, frontend, javascript, kubernetes, language, nodejs, php, programming-language, redis, sailsjs, vim, vuejs, xcode
 
-**中文Topics**：后端, bash, 速查表, 速查表, 数据库, django, docker, feathersjs, 前端, javascript, kubernetes, 语言, nodejs, php, 编程语言, redis, sailsjs, vim, vuejs, xcode
-
-
 ---
 
 ### 57. nolimits4web/swiper
@@ -1643,9 +1484,6 @@ Most modern mobile touch slider with hardware accelerated transitions
 
 
 **Topics**：carousel, gallery, mobile, slider, swipe, swiper, touch, touch-events
-
-**中文Topics**：轮播, 画廊, 移动端, 滑块, 滑动, swiper, 触摸, 触摸事件
-
 
 ---
 
@@ -1673,9 +1511,6 @@ Most modern mobile touch slider with hardware accelerated transitions
 
 **Topics**：aws, aws-dynamodb, aws-lambda, azure-functions, google-cloud-functions, microservice, serverless, serverless-architectures, serverless-framework
 
-**中文Topics**：aws, aws-dynamodb, aws-lambda, azure-functions, google-cloud-functions, 微服务, serverless, serverless架构, serverless框架
-
-
 ---
 
 ### 59. Leaflet/Leaflet
@@ -1701,9 +1536,6 @@ Most modern mobile touch slider with hardware accelerated transitions
 
 
 **Topics**：javascript, leaflet, maps
-
-**中文Topics**：javascript, leaflet, 地图
-
 
 ---
 
@@ -1731,9 +1563,6 @@ Most modern mobile touch slider with hardware accelerated transitions
 
 **Topics**：date, date-formatting, datetime, dayjs, moment, time
 
-**中文Topics**：日期, 日期格式化, 日期时间, dayjs, moment, 时间
-
-
 ---
 
 ### 61. meteor/meteor
@@ -1759,9 +1588,6 @@ Meteor，JavaScript 应用平台。
 
 
 **Topics**：build-system, framework, hacktoberfest, javascript, meteor, mongodb, nodejs, npm, react, reactive-programming, realtime, rpc, zero-configuration
-
-**中文Topics**：构建系统, 框架, hacktoberfest, javascript, meteor, mongodb, nodejs, npm, react, 响应式编程, 实时, rpc, 零配置
-
 
 ---
 
@@ -1789,9 +1615,6 @@ A browser based code editor
 
 **Topics**：browser, editor, monaco-editor, typescript, vscode
 
-**中文Topics**：browser, 编辑器, monaco-editor, typescript, vscode
-
-
 ---
 
 ### 63. NaiboWang/EasySpider
@@ -1815,9 +1638,6 @@ A visual no-code/code-free web crawler/spider易采集：一个可视化浏览�
 
 
 **Topics**：batch-processing, batch-script, code-free, crawler, data-collection, frontend, gui, html, input-parameters, layman, parameters, robotics, rpa, scraper, spider, visual, visualization, visualprogramming, web, www
-
-**中文Topics**：批处理, 批处理脚本, 无代码, 履带式, 数据收集, 前端, gui, html, 输入参数, 外行人, 参数, 机器人技术, rpa, 刮刀, 蜘蛛, 视觉, 可视化, 可视化编程, 网络, 万维网
-
 
 ---
 
@@ -1845,9 +1665,6 @@ Extracted system prompts from Anthropic - Claude Code, Claude Design, Opus 4.8, 
 
 **Topics**：ai, anthropic, awesome, chatbot, chatgpt, claude, claude-code, codex, deep-learning, education, gemini, generative-ai, google, llm, machine-learning, natural-language-processing, nlp, open-source, openai, prompt-engineering
 
-**中文Topics**：ai, anthropic, awesome, 聊天机器人, chatgpt, claude, claude-code, codex, 深度学习, 教育, gemini, 生成式ai, google, llm, 机器学习, 自然语言处理, nlp, 开源, openai, 提示工程
-
-
 ---
 
 ### 65. bigskysoftware/htmx
@@ -1874,9 +1691,6 @@ Extracted system prompts from Anthropic - Claude Code, Claude Design, Opus 4.8, 
 
 **Topics**：hateoas, html, htmx, hyperscript, javascript, rest
 
-**中文Topics**：hateoas, html, htmx, hyperscript, javascript, rest
-
-
 ---
 
 ### 66. LibreSpark/LibreTV
@@ -1900,9 +1714,6 @@ Extracted system prompts from Anthropic - Claude Code, Claude Design, Opus 4.8, 
 
 
 **Topics**：css, html, movie-web-app, movies-and-cinemas, tv
-
-**中文Topics**：css, html, 电影网络应用程序, 电影和电影院, 电视
-
 
 ---
 
@@ -1930,9 +1741,6 @@ Video.js - 开源HTML5视频播放器
 
 **Topics**：dash, hls, html, html5, html5-audio, html5-video, javascript, player, video, video-player, videojs
 
-**中文Topics**：dash, hls, html, html5, html5音频, html5视频, javascript, 播放器, 视频, 视频播放器, videojs
-
-
 ---
 
 ### 68. phaserjs/phaser
@@ -1958,9 +1766,6 @@ Phaser是一款有趣、免费且快速的2D游戏框架，用于为桌面和移
 
 
 **Topics**：canvas, discord-activities, facebook-instant-games, game-development, game-frameworks, gamedev, html5-game-development, javascript, phaser, phaser-development, phaserjs, webgl, youtube-playables
-
-**中文Topics**：canvas, discord活动, facebook即时游戏, 游戏开发, 游戏框架, 游戏开发, html5游戏开发, javascript, phaser, phaser开发, phaserjs, webgl, youtube-playables
-
 
 ---
 
@@ -1988,9 +1793,6 @@ A cross-platform, customizable science fiction terminal emulator with advanced m
 
 **Topics**：desktop, edex-ui, electron, linux, macos, nodejs, science-fiction, shell, terminal, touchscreen, tron, unixporn, windows
 
-**中文Topics**：桌面, edex-ui, electron, linux, macos, nodejs, 科幻, shell, 终端, 触摸屏, tron, unixporn, windows
-
-
 ---
 
 ### 70. usebruno/bruno
@@ -2016,9 +1818,6 @@ Opensource IDE For Exploring and Testing API's (lightweight alternative to Postm
 
 
 **Topics**：api-client, api-testing, automation, developer-tools, git, graphql-client, http-client, javascript, openapi, openapi3, opensource, rest-api, testing, testing-tools
-
-**中文Topics**：api客户端, api测试, 自动化, 开发工具, git, graphql客户端, http客户端, javascript, openapi, openapi3, 开源, rest-api, 测试, 测试工具
-
 
 ---
 
@@ -2046,9 +1845,6 @@ Opensource IDE For Exploring and Testing API's (lightweight alternative to Postm
 
 **Topics**：cloud, cloud-os, cloud-storage, desktop, desktop-environment, dropbox, good-first-issue, gui, javascript, nas, open-source, operating-system, os, osjs, puter, remote-desktop, storage, web-desktop, web-os, webtop
 
-**中文Topics**：云, 云操作系统, 云存储, 桌面, 桌面环境, dropbox, good-first-issue, gui, javascript, nas, 开源, 操作系统, os, osjs, puter, 远程桌面, 存储, web桌面, web操作系统, webtop
-
-
 ---
 
 ### 72. tastejs/todomvc
@@ -2074,8 +1870,6 @@ Helping you select a JavaScript framework - Todo apps for React.js, Angular, Vue
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2103,9 +1897,6 @@ A tool for writing better scripts
 
 **Topics**：bash, child-process, cli, exec, javascript, nodejs, pipe, shell, spawn
 
-**中文Topics**：bash, 子进程, cli, exec, javascript, nodejs, 管道, shell, spawn
-
-
 ---
 
 ### 74. parcel-bundler/parcel
@@ -2131,9 +1922,6 @@ Web 零配置构建工具。📦🚀
 
 
 **Topics**：assets, build-tool, commonjs, compiler, css, es6, html, javascript, module-bundler, modules, web
-
-**中文Topics**：资源, 构建工具, commonjs, 编译器, css, es6, html, javascript, 模块打包器, 模块, web
-
 
 ---
 
@@ -2161,8 +1949,6 @@ It's a presentation framework based on the power of CSS3 transforms and transiti
 
 **Topics**：-
 
-
-
 ---
 
 ### 76. Unitech/pm2
@@ -2188,9 +1974,6 @@ Node.js Production Process Manager with a built-in Load Balancer.
 
 
 **Topics**：command-line, command-line-tool, deploy, load-balancer, monitoring, node, nodejs, pm2, process-manager, production
-
-**中文Topics**：命令行, 命令行工具, 部署, 负载均衡器, 监控, node, nodejs, pm2, 进程管理器, 生产环境
-
 
 ---
 
@@ -2218,9 +2001,6 @@ Call all Node.js modules directly from DOM/WebWorker and enable a new way of wri
 
 **Topics**：desktop, javascript, node-webkit, nodejs, nwjs, web-application-framework
 
-**中文Topics**：桌面端, javascript, node-webkit, nodejs, nwjs, web应用框架
-
-
 ---
 
 ### 78. sahat/hackathon-starter
@@ -2246,9 +2026,6 @@ Node.js Web 应用的样板项目
 
 
 **Topics**：boilerplate, hackathon, hacktoberfest, nodejs, oauth2, starter-kit
-
-**中文Topics**：样板项目, hackathon, hacktoberfest, nodejs, oauth2, 入门套件
-
 
 ---
 
@@ -2276,9 +2053,6 @@ remoteintech.company的数据来源——一个社区维护的远程友好型科
 
 **Topics**：distributed-companies, hacktoberfest, jobs-search, jobsearch, jobseeker, remote, remote-companies, remote-job, remote-work
 
-**中文Topics**：分布式公司, hacktoberfest, 求职, 求职, 求职者, 远程, 远程公司, 远程工作, 远程办公
-
-
 ---
 
 ### 80. yarnpkg/yarn
@@ -2304,9 +2078,6 @@ The 1.x line is frozen - features and bugfixes now happen on https://github.com/
 
 
 **Topics**：javascript, npm, package-manager, yarn
-
-**中文Topics**：javascript, npm, 包管理器, yarn
-
 
 ---
 
@@ -2334,9 +2105,6 @@ Materialize，一款基于Material Design的CSS框架
 
 **Topics**：css, css-framework, design, framework, javascript, material, material-design
 
-**中文Topics**：css, css框架, 设计, 框架, javascript, material, material-design
-
-
 ---
 
 ### 82. alvarotrigo/fullPage.js
@@ -2362,9 +2130,6 @@ fullPage plugin by Alvaro Trigo. Create full screen pages fast and simple
 
 
 **Topics**：fullpage, fullscreen, javascript, jquery, mousewheel, onepage, scrolling, sections, slide, slideshow, snap, swipe
-
-**中文Topics**：fullpage, 全屏, javascript, jquery, 鼠标滚轮, 单页, 滚动, 区块, 幻灯片, 幻灯片播放, snap, 滑动
-
 
 ---
 
@@ -2392,9 +2157,6 @@ ToolJet 是 ToolJet AI 的开源基础——一个企业级应用生成平台，
 
 **Topics**：ai-app-builder, docker, hacktoberfest, internal-applications, internal-project, internal-tool, internal-tools, javascript, kubernetes, low-code, low-code-development-platform, low-code-framework, no-code, nodejs, reactjs, self-hosted, typescript, web-development-tools, workflow-automation
 
-**中文Topics**：ai-app-builder, docker, hacktoberfest, internal-applications, internal-project, internal-tool, internal-tools, javascript, kubernetes, low-code, low-code-development-platform, low-code-framework, no-code, nodejs, reactjs, self-hosted, typescript, web-development-tools, workflow-automation
-
-
 ---
 
 ### 84. zen-browser/desktop
@@ -2420,9 +2182,6 @@ Welcome to a calmer internet
 
 
 **Topics**：firefox, firefox-based, firefox-browser, zen-browser
-
-**中文Topics**：firefox, firefox-based, firefox-browser, zen-browser
-
 
 ---
 
@@ -2450,9 +2209,6 @@ Welcome to a calmer internet
 
 **Topics**：awesome, awesome-list, cursor, cursor-ai-editor, cursorrules
 
-**中文Topics**：awesome, awesome列表, cursor, cursor-ai编辑器, cursorrules
-
-
 ---
 
 ### 86. songquanpeng/one-api
@@ -2478,9 +2234,6 @@ LLM API 管理 & 分发系统，支持 OpenAI、Azure、Anthropic Claude、Googl
 
 
 **Topics**：api, api-gateway, azure-openai-api, chatgpt, claude, ernie-bot, gemini, gpt, openai, openai-api, proxy
-
-**中文Topics**：api, api网关, azure-openai-api, 聊天室, claude, 厄尼·博特, gemini, gpt, openai, 开火, 代理人
-
 
 ---
 
@@ -2508,8 +2261,6 @@ Automated auditing, performance metrics, and best practices for the web.
 
 **Topics**：audit, best-practices, chrome-devtools, developer-tools, performance-analysis, performance-metrics, pwa, web
 
-
-
 ---
 
 ### 88. adobe/brackets
@@ -2535,8 +2286,6 @@ An open source code editor for the web, written in JavaScript, HTML and CSS.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2564,9 +2313,6 @@ The best design tools and plugins for everything 👉
 
 **Topics**：animations, awesome, awesome-list, design, design-systems, design-tools, font-awesome, ui-design
 
-**中文Topics**：动画, awesome, awesome列表, 设计, 设计系统, design-tools, font-awesome, ui设计
-
-
 ---
 
 ### 90. DavidHDev/react-bits
@@ -2593,9 +2339,6 @@ An open source collection of animated, interactive & fully customizable React co
 
 **Topics**：3d, animations, component-library, components, components-library, components-react, css-animations, javascript, react, react-components, reactjs, tailwind, tailwindcss, ui-components, ui-library, web
 
-**中文Topics**：3d, 动画, 组件库, 组件, components-library, react组件, css动画, javascript, react, react组件, reactjs, tailwind, tailwindcss, ui组件, ui库, web
-
-
 ---
 
 ### 91. ryanhanwu/How-To-Ask-Questions-The-Smart-Way
@@ -2619,9 +2362,6 @@ An open source collection of animated, interactive & fully customizable React co
 
 
 **Topics**：rtfm, stfw, translation
-
-**中文Topics**：rtfm, stfw, 翻译
-
 
 ---
 
@@ -2649,9 +2389,6 @@ Algorithms and Data Structures implemented in JavaScript for beginners, followin
 
 **Topics**：algorithm, algorithm-challenges, algorithms, algorithms-implemented, cipher, conversions, cryptography, data-structures, hacktoberfest, javascript, mathematics, search, sort, sorting-algorithms
 
-**中文Topics**：算法, algorithm-challenges, algorithms, algorithms-implemented, cipher, 转换, 密码学, 数据结构, hacktoberfest, javascript, 数学, 搜索, 排序, sorting-algorithms
-
-
 ---
 
 ### 93. markedjs/marked
@@ -2677,9 +2414,6 @@ A markdown parser and compiler. Built for speed.
 
 
 **Topics**：commonmark, compiler, gfm, hacktoberfest, markdown, parser
-
-**中文Topics**：commonmark, compiler, gfm, hacktoberfest, markdown, parser
-
 
 ---
 
@@ -2707,8 +2441,6 @@ An interactive git visualization and tutorial. Aspiring students of git can use 
 
 **Topics**：-
 
-
-
 ---
 
 ### 95. preactjs/preact
@@ -2734,9 +2466,6 @@ An interactive git visualization and tutorial. Aspiring students of git can use 
 
 
 **Topics**：components, dom, jsx, preact, react, vdom, virtual-dom
-
-**中文Topics**：组件, dom, jsx, preact, react, vdom, virtual-dom
-
 
 ---
 
@@ -2764,9 +2493,6 @@ Free, simple, and intuitive online database diagram editor and SQL generator.
 
 **Topics**：database-schema, diagram-editor, editor, erd, erdiagram, indexeddb, javascript, mariadb, oracle-database, oracle-db, postgresql, react, sql, sql-server, sqlite, svg, tailwindcss
 
-**中文Topics**：database-schema, diagram-editor, editor, erd, erdiagram, indexeddb, javascript, mariadb, oracle-database, oracle-db, postgresql, react, sql, sql-server, sqlite, svg, tailwindcss
-
-
 ---
 
 ### 97. swagger-api/swagger-ui
@@ -2792,8 +2518,6 @@ Swagger UI 是 HTML、JavaScript 和 CSS 资源的集合，可从符合 Swagger 
 
 
 **Topics**：hacktoberfest, oas, open-source, openapi, openapi-specification, openapi3, openapi31, rest, rest-api, swagger, swagger-api, swagger-js, swagger-oss, swagger-ui
-
-
 
 ---
 
@@ -2821,9 +2545,6 @@ Pure Javascript OCR for more than 100 Languages 📖🎉🖥
 
 **Topics**：deep-learning, javascript, ocr, tesseract, webassembly
 
-**中文Topics**：deep-learning, javascript, ocr, tesseract, webassembly
-
-
 ---
 
 ### 99. denysdovhan/wtfjs
@@ -2850,9 +2571,6 @@ Pure Javascript OCR for more than 100 Languages 📖🎉🖥
 
 **Topics**：book, handbook, javascript, js, learning, notes, specification, wtf
 
-**中文Topics**：book, handbook, javascript, js, 学习, notes, specification, wtf
-
-
 ---
 
 ### 100. jondot/awesome-react-native
@@ -2878,9 +2596,6 @@ Awesome React Native components, news, tools, and learning material!
 
 
 **Topics**：awesome-list, mobile, react, react-native
-
-**中文Topics**：awesome-list, mobile, react, react-native
-
 
 ---
 

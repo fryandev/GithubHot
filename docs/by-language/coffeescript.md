@@ -1,7 +1,7 @@
 # 💻 CoffeeScript 热门项目
 
 > 使用 CoffeeScript 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12** 个项目
 
@@ -33,8 +33,6 @@ No longer maintained, see pinned issues
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. mojs/mojs
@@ -60,8 +58,6 @@ The motion graphics toolbelt for the web
 
 
 **Topics**：animation, burst, design, es6, graphics, javascript, library, mo-js, modern, mojs, motion, motion-graphics, shape, svg, swirl, timeline, toolbelt, web, webpack
-
-
 
 ---
 
@@ -89,8 +85,6 @@ Unfancy JavaScript
 
 **Topics**：-
 
-
-
 ---
 
 ### 4. dropbox/zxcvbn
@@ -116,8 +110,6 @@ Low-Budget Password Strength Estimation
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -145,8 +137,6 @@ Pretty time-series line graphs
 
 **Topics**：-
 
-
-
 ---
 
 ### 6. michaelvillar/dynamics.js
@@ -172,8 +162,6 @@ Javascript library to create physics-based animations
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Add Github like mentions autocomplete to your application.
 
 **Topics**：-
 
-
-
 ---
 
 ### 8. nicolaskruchten/pivottable
@@ -228,8 +214,6 @@ Open-source Javascript Pivot Table (aka Pivot Grid, Pivot Chart, Cross-Tab) impl
 
 
 **Topics**：crosstab, pivot-chart, pivot-grid, pivot-tables
-
-
 
 ---
 
@@ -257,8 +241,6 @@ XML 到 JavaScript 对象转换器。
 
 **Topics**：coffeescript, javascript, node, node-js, nodejs, parsing, xml, xml-parser, xml2js, xml2json
 
-
-
 ---
 
 ### 10. sorich87/bootstrap-tour
@@ -284,8 +266,6 @@ Quick and easy product tours with Twitter Bootstrap Popovers
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -313,8 +293,6 @@ An API Blueprint renderer with theme support that outputs static HTML
 
 **Topics**：-
 
-
-
 ---
 
 ### 12. jariz/vibrant.js
@@ -340,8 +318,6 @@ Extract prominent colors from an image. JS port of Android's Palette.
 
 
 **Topics**：palette
-
-
 
 ---
 

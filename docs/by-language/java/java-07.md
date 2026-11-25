@@ -1,7 +1,7 @@
 # 💻 Java 热门项目 - 第 7 页
 
 > 使用 Java 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **798** 个项目
 （第 7/8 页）
@@ -33,8 +33,6 @@ The Physical Web: walk up and use anything
 
 **Topics**：-
 
-
-
 ---
 
 ### 602. CaffeineMC/sodium
@@ -60,8 +58,6 @@ Minecraft 的高性能渲染引擎替代品，可大幅提高帧速率并减少�
 
 
 **Topics**：fabric, minecraft, neoforge
-
-
 
 ---
 
@@ -89,9 +85,6 @@ dynamic datasource for springboot 多数据源 动态数据源 主从分离 读�
 
 **Topics**：datasource, distributed-transaction, dynamic-datasource, dynamicdatasource, multi-datasource, multidatasource, mybatis, spring-boot, springboot
 
-**中文Topics**：数据源, 分布式事务, 动态数据源, 动态数据源, 多数据源, 多数据源, 我的鞋, 弹簧靴, 弹簧靴
-
-
 ---
 
 ### 604. yarolegovich/DiscreteScrollView
@@ -117,8 +110,6 @@ A scrollable list of items that centers the current element and provides easy-to
 
 
 **Topics**：android, android-development, android-library, android-ui, carousel, discrete-scroll, item-picker, layoutmanager, page-transformations, recyclerview, recyclerviewpager, swipe, view, viewpager
-
-
 
 ---
 
@@ -146,8 +137,6 @@ Implementation of Instagram with Material Design (originally based on Emmanuel P
 
 **Topics**：-
 
-
-
 ---
 
 ### 606. killbill/killbill
@@ -174,8 +163,6 @@ Open-Source Subscription Billing & Payments Platform
 
 **Topics**：billing, killbill, payments, subscriptions
 
-
-
 ---
 
 ### 607. Archmage83/tvapk
@@ -200,9 +187,6 @@ Open-Source Subscription Billing & Payments Platform
 
 **Topics**：android, apk, tv, video, vip
 
-**中文Topics**：安卓, 应用程序, 电视, 视频, 贵宾
-
-
 ---
 
 ### 608. fuzhengwei/small-spring
@@ -226,9 +210,6 @@ Open-Source Subscription Billing & Payments Platform
 
 
 **Topics**：aop, cglib, java, spring
-
-**中文Topics**：奥普, cglib, java, 春天
-
 
 ---
 
@@ -256,8 +237,6 @@ Open-Source Subscription Billing & Payments Platform
 
 **Topics**：android, app, apps, cloudreader, databinding, google-material, kotlin, kotlin-android, mvvm, mvvm-applications, mvvm-databing, netease-cloud-music, reader, retrofit2, room, rxjava2, ui-gank, wanandroid, webview
 
-
-
 ---
 
 ### 610. Devlight/InfiniteCycleViewPager
@@ -283,8 +262,6 @@ Infinite cycle ViewPager with two-way orientation and interactive effect.
 
 
 **Topics**：android, cards, cycle, devlight, infinite-scroll, library, ui, viewpager
-
-
 
 ---
 
@@ -312,9 +289,6 @@ SOFABoot 是一个增强 Spring Boot 并与其完全兼容的框架，提供就�
 
 **Topics**：sofa-boot, sofa-boot-starter, sofastack
 
-**中文Topics**：沙发靴, 沙发启动启动器, 沙发堆
-
-
 ---
 
 ### 612. OpenTSDB/opentsdb
@@ -341,8 +315,6 @@ A scalable, distributed Time Series Database.
 
 **Topics**：-
 
-
-
 ---
 
 ### 613. Doikki/DKVideoPlayer
@@ -366,9 +338,6 @@ Android Video Player. 安卓视频播放器，封装MediaPlayer、ExoPlayer、Ij
 
 
 **Topics**：android, exoplayer, ffmpeg, filter, ijkplayer, mediaplayer, opengl, player, tiktok, video, video-player, watermark
-
-**中文Topics**：安卓, 外播放器, ffmpeg, 筛选, 伊克播放器, 媒体播放器, 开放语言, 玩家, 抖音, 视频, 视频播放器, 水印
-
 
 ---
 
@@ -396,8 +365,6 @@ AIMSICD • 对抗IMSI-Catcher、StingRay 和无声短信！
 
 **Topics**：android
 
-
-
 ---
 
 ### 615. react-native-webrtc/react-native-webrtc
@@ -423,8 +390,6 @@ React Native 的 WebRTC 模块
 
 
 **Topics**：react, react-native, webrtc
-
-
 
 ---
 
@@ -452,8 +417,6 @@ XPay个人免签收款支付系统 完全免费 资金直接到达本人账号 �
 
 **Topics**：-
 
-
-
 ---
 
 ### 617. hanks-zyh/HTextView
@@ -479,8 +442,6 @@ Animation effects to text, not really textview
 
 
 **Topics**：android, animation-effects, animations, textview
-
-
 
 ---
 
@@ -508,8 +469,6 @@ Fast. Easy. Done. Processing spreadsheets without worrying about large files cau
 
 **Topics**：csv, easyexcel, excel, fast-excel, fastexcel, java, office, poi, xls, xlsx
 
-
-
 ---
 
 ### 619. socketio/socket.io-client-java
@@ -535,8 +494,6 @@ Full-featured Socket.IO Client Library for Java, which is compatible with Socket
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -564,8 +521,6 @@ Java 的简单、愚蠢的规则引擎
 
 **Topics**：business-rules, expression-language, java, rule-engine, rules-engine
 
-
-
 ---
 
 ### 621. GeyserMC/Geyser
@@ -592,8 +547,6 @@ A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with M
 
 **Topics**：bedrock, bedrock-edition, bedrock-to-java, bungee, fabric, geyser, geysermc, java, java-edition, minecraft, minecraft-bedrock-edition, packet, pe, protocol, proxy, spigot, translator, velocity
 
-
-
 ---
 
 ### 622. hustcc/JS-Sorting-Algorithm
@@ -617,9 +570,6 @@ A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with M
 
 
 **Topics**：algorithm, gitbook, golang, javascript, python, sorting-algorithms
-
-**中文Topics**：算法, 吉特书, 戈兰, javascript, python, 排序算法
-
 
 ---
 
@@ -647,8 +597,6 @@ Open source version of Google Authenticator (except the Android app)
 
 **Topics**：-
 
-
-
 ---
 
 ### 624. jindrapetrik/jpexs-decompiler
@@ -674,8 +622,6 @@ JPEXS 免费 Flash 反编译器
 
 
 **Topics**：decompiler, editor, flash, swf
-
-
 
 ---
 
@@ -703,8 +649,6 @@ Android Floating Action Button based on Material Design specification
 
 **Topics**：android, floatingactionbutton
 
-
-
 ---
 
 ### 626. rstudio/rstudio
@@ -731,8 +675,6 @@ RStudio 是 R 的集成开发环境 (IDE)
 
 **Topics**：-
 
-
-
 ---
 
 ### 627. chentao0707/SimplifyReader
@@ -756,8 +698,6 @@ RStudio 是 R 的集成开发环境 (IDE)
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -785,8 +725,6 @@ MyBatis 与 Spring Boot 集成
 
 **Topics**：java, mybatis, spring-boot
 
-
-
 ---
 
 ### 629. azkaban/azkaban
@@ -813,8 +751,6 @@ Azkaban 工作流程管理器。
 
 **Topics**：azkaban, hacktoberfest, scheduling, workflow-engine
 
-
-
 ---
 
 ### 630. hansonwang99/Spring-Boot-In-Action
@@ -839,9 +775,6 @@ Spring Boot 系列实战合集
 
 **Topics**：java, jwt, mybatis, spring, spring-boot, spring-security, spring-security-jwt, springboot, springcloud, springframework
 
-**中文Topics**：java, jwt, 我的鞋, 春天, 弹簧靴, 弹簧安全, 弹簧安全 jwt, 弹簧靴, 春云, 弹簧框架
-
-
 ---
 
 ### 631. 201206030/novel-plus
@@ -865,9 +798,6 @@ novel-plus 是一个多端（PC、WAP）阅读 、功能完善的小说 CMS 系�
 
 
 **Topics**：book, crawl, novel, read, spider
-
-**中文Topics**：书, 爬行, 小说, 读, 蜘蛛
-
 
 ---
 
@@ -895,8 +825,6 @@ Generate awesome word(docx) with template
 
 **Topics**：docx, export, java, markdown, poi, template, word
 
-
-
 ---
 
 ### 633. thinkaurelius/titan
@@ -922,8 +850,6 @@ Distributed Graph Database
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -951,8 +877,6 @@ Allows you to emulate an Android native library, and an experimental  iOS emulat
 
 **Topics**：android, capstone, debugger, dynarmic, emulation, emulator, fishhook, hypervisor, ios, keystone, kvm, mcp, unicorn, unidbg, whale, xhook
 
-
-
 ---
 
 ### 635. sockeqwe/mosby
@@ -978,8 +902,6 @@ A Model-View-Presenter / Model-View-Intent library for modern Android apps
 
 
 **Topics**：android, architecture, java, mosby, mvi, mvp, redux
-
-
 
 ---
 
@@ -1007,8 +929,6 @@ A Model-View-Presenter / Model-View-Intent library for modern Android apps
 
 **Topics**：-
 
-
-
 ---
 
 ### 637. camunda/camunda-bpm-platform
@@ -1034,8 +954,6 @@ Camunda 7 CE 已停产 (EoL)。请查看 Camunda 8 (https://github.com/camunda/c
 
 
 **Topics**：bpm, bpmn, camunda-bpm-platform, camunda-engine, cmmn, dmn, end-of-life, eol, java, process-engine, workflow
-
-
 
 ---
 
@@ -1063,8 +981,6 @@ A digital logic designer and circuit simulator.
 
 **Topics**：circuit, digital-circuits, education, logic, logic-gates, logisim, simulator
 
-
-
 ---
 
 ### 639. ElderDrivers/EdXposed
@@ -1090,8 +1006,6 @@ Elder driver Xposed Framework.
 
 
 **Topics**：android, android-framework, android-pie, art-hooking-framework, edxposed-framework, hacktoberfest, hooking-framework, magisk, magisk-module, meowcat, riru, riru-module, sandhook, xposed, xposed-framework, xposed-module, xposedbridge, xposedmodule, yahfa
-
-
 
 ---
 
@@ -1119,8 +1033,6 @@ A small framework to split app into small parts
 
 **Topics**：android, cross-platform, hotfix, ios, plugin
 
-
-
 ---
 
 ### 641. JakeWharton/NineOldAndroids
@@ -1146,8 +1058,6 @@ A small framework to split app into small parts
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1175,8 +1085,6 @@ Your go-to microservice framework for any situation, from the creator of Netty e
 
 **Topics**：gateway, grpc, grpc-client, grpc-server, hacktoberfest, http, http-client, http-server, http2, micro-framework, microservices, netty, rpc, rpc-client, rpc-framework, rpc-library, rpc-server, thrift, thrift-client, thrift-server
 
-
-
 ---
 
 ### 643. coobird/thumbnailator
@@ -1202,8 +1110,6 @@ Thumbnailator - Java 的缩略图生成库
 
 
 **Topics**：fluent-interface, image-processing, image-resizer, java, thumbnails
-
-
 
 ---
 
@@ -1231,8 +1137,6 @@ RecyclerView 扩展库提供高级功能。 （例如，Google 的收件箱应�
 
 **Topics**：android, drag-and-drop, expandable, footer, header, recyclerview, swipe
 
-
-
 ---
 
 ### 645. deathmarine/Luyten
@@ -1258,8 +1162,6 @@ Procyon 的开源 Java 反编译器 GUI
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1287,8 +1189,6 @@ Blurry 是一个简单的 Android 模糊库
 
 **Topics**：android, android-library, blur, image-processing, java, kotlin
 
-
-
 ---
 
 ### 647. facebookarchive/rebound
@@ -1314,8 +1214,6 @@ A Java library that models spring dynamics and adds real world physics to your a
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1343,8 +1241,6 @@ Native Operating System and Hardware Information
 
 **Topics**：cpu-usage, disk-utilization, hacktoberfest, hardware-information, java, jna, memory-usage, operating-system, process-list, processor, serialnumbers, system-monitoring, usb-devices
 
-
-
 ---
 
 ### 649. water8394/flink-recommandSystem-demo
@@ -1368,9 +1264,6 @@ Native Operating System and Hardware Information
 
 
 **Topics**：flink, flink-examples, flink-hbase, flink-kafka, flink-redis, recommand, recommander-system
-
-**中文Topics**：大量, flink-示例, flink-hbase, flink-kafka, flink-redis, 推荐, 推荐系统
-
 
 ---
 
@@ -1398,8 +1291,6 @@ Allure Report是一个灵活、轻量级的多语言测试报告工具。它提�
 
 **Topics**：allure, reporting, reporting-engine
 
-
-
 ---
 
 ### 651. natario1/CameraView
@@ -1425,8 +1316,6 @@ Allure Report是一个灵活、轻量级的多语言测试报告工具。它提�
 
 
 **Topics**：android, android-library, camera, camera-api, camera-control, camera-preview, camera2, camera2-api, cameraview, capture-video, filters, frame-processing, high-level, opengl, picture, raw, raw-image, real-time-filter, realtime-filter, watermarks
-
-
 
 ---
 
@@ -1454,8 +1343,6 @@ An unofficial bilibili client for android  http://www.jianshu.com/p/f69a55b94c05
 
 **Topics**：android, bilibili, ijkplayer, okhttp3, retrofit2, rxjava
 
-
-
 ---
 
 ### 653. killme2008/aviatorscript
@@ -1481,8 +1368,6 @@ A high performance scripting language hosted on the JVM.
 
 
 **Topics**：aviatorscript, expression-evaluator, java, jvm-languages, programming-language, scripting-language
-
-
 
 ---
 
@@ -1510,8 +1395,6 @@ An xposed module that disables SSL certificate checking for the purposes of audi
 
 **Topics**：-
 
-
-
 ---
 
 ### 655. yipianfengye/android-zxingLibrary
@@ -1535,8 +1418,6 @@ An xposed module that disables SSL certificate checking for the purposes of audi
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1564,8 +1445,6 @@ Yet another unofficial (and ugly) cross-platform MEGA downloader/uploader/stream
 
 **Topics**：-
 
-
-
 ---
 
 ### 657. Threekiii/Awesome-POC
@@ -1591,8 +1470,6 @@ Yet another unofficial (and ugly) cross-platform MEGA downloader/uploader/stream
 
 
 **Topics**：poc
-
-
 
 ---
 
@@ -1620,8 +1497,6 @@ Yet another unofficial (and ugly) cross-platform MEGA downloader/uploader/stream
 
 **Topics**：android, android-library, android-table, android-view, annotation, table, table-lib, table-library
 
-
-
 ---
 
 ### 659. mock-server/mockserver-monorepo
@@ -1647,8 +1522,6 @@ MockServer 可以轻松模拟通过 HTTP 或 HTTPS 与用 Java、JavaScript 和 
 
 
 **Topics**：ai, chaos-engineering, grunt-plugin, homebrew, java-client, javascript-client, llm, mcp, mock-server, node-client, node-module, proxy, python, ruby-client, testing
-
-
 
 ---
 
@@ -1676,8 +1549,6 @@ H2 是一个用 Java 编写的嵌入式 RDBMS。
 
 **Topics**：database, java, jdbc, sql
 
-
-
 ---
 
 ### 661. JodaOrg/joda-time
@@ -1704,9 +1575,6 @@ Joda-Time 是 Java SE 8 之前广泛使用的 Java 日期和时间类的替代�
 
 **Topics**：date-time, java, joda, joda-time
 
-**中文Topics**：日期时间, java, 碘, 碘时间
-
-
 ---
 
 ### 662. tianshiyeben/wgcloud
@@ -1731,9 +1599,6 @@ Linux运维监控工具，支持系统硬件信息，内存，CPU，温度，磁
 
 **Topics**：agent, cpu, devops, grafana-dashboard, linux, memory, monitoring, monitoring-systems, nagios, prometheus, snmp, snmp-agent, springboot, springboot2, sysstat, webssh2, wgcloud, zabbix
 
-**中文Topics**：代理人, cpu, devops, grafana仪表板, linux, 记忆, 监控, 监控系统, 纳吉奥斯, prometheus, snmp, snmp代理, 弹簧靴, 弹簧启动2, sysstat, 网站SSH2, 云网, 扎比克斯
-
-
 ---
 
 ### 663. microsoft/typespec
@@ -1757,8 +1622,6 @@ Linux运维监控工具，支持系统硬件信息，内存，CPU，温度，磁
 
 
 **Topics**：json-schema, openapi3, protobuf, typespec
-
-
 
 ---
 
@@ -1786,8 +1649,6 @@ Java 中的 OpenAI Api 客户端
 
 **Topics**：gpt3, java, openai
 
-
-
 ---
 
 ### 665. lingochamp/okdownload
@@ -1813,8 +1674,6 @@ A Reliable, Flexible, Fast and Powerful download engine.
 
 
 **Topics**：fast, filedownloader, flexible, powerful, reliable
-
-
 
 ---
 
@@ -1842,8 +1701,6 @@ An application observability facade for the most popular observability tools. Th
 
 **Topics**：cloud-native, java, metrics, microservices, monitoring, observability
 
-
-
 ---
 
 ### 667. mcxiaoke/android-volley
@@ -1869,8 +1726,6 @@ DEPRECATED
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1898,8 +1753,6 @@ Android API 9+ 的 Material Design 波纹效果实现
 
 **Topics**：-
 
-
-
 ---
 
 ### 669. gsantner/markor
@@ -1925,8 +1778,6 @@ Text editor - Notes & ToDo (for Android) - Markdown, todo.txt, plaintext, math, 
 
 
 **Topics**：android-app, asciidoc, class, clipboard, editor, education, hacktoberfest, markdown, markdown-editor, org-mode, orgmode, plaintext, school, syncthing, task-list, todo, todolist, todotxt, university, zim-wiki
-
-
 
 ---
 
@@ -1954,8 +1805,6 @@ RxJava 2 Android 示例 - 如何在 Android 中使用 RxJava 2
 
 **Topics**：android, example, examples, migrations, rxandroid, rxjava, rxjava2, sample, samples, tutorial, tutorials
 
-
-
 ---
 
 ### 671. hongyangAndroid/baseAdapter
@@ -1981,8 +1830,6 @@ Android万能的Adapter for ListView,RecyclerView,GridView等，支持多种Item
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2010,8 +1857,6 @@ Contains latest company wise questions of LeetCode as of May 2026.
 
 **Topics**：amazon-interview, apple-interview, facebook-interview, google-interview, interview, interview-questions, leetcode, leetcode-companies, leetcode-company-questions, leetcode-company-wise-questions, leetcode-java, leetcode-premium, leetcode-questions, linkedin-interview, meta-interview, microsoft-interview, premium
 
-
-
 ---
 
 ### 673. facebookarchive/shimmer-android
@@ -2037,8 +1882,6 @@ An easy, flexible way to add a shimmering effect to any view in an Android app.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2066,8 +1909,6 @@ LWJGL 是一个 Java 库，支持跨平台访问流行的本机 API，可用于�
 
 **Topics**：bindings, fmod, freetype, glfw, harfbuzz, java, kotlin, lwjgl, openal, opencl, opengl, opengl-es, openxr, vr, vulkan
 
-
-
 ---
 
 ### 675. alibaba/freeline
@@ -2093,8 +1934,6 @@ Android 超快速构建工具，Instant Run 的替代品
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2122,9 +1961,6 @@ Android下打造通用便捷的PopupWindow弹窗库
 
 **Topics**：android, popup, popup-menu, popup-window, popup-windows, popupwindow
 
-**中文Topics**：安卓, 弹出窗口, 弹出菜单, 弹出窗口, 弹出窗口, 弹出窗口
-
-
 ---
 
 ### 677. jishenghua/jshERP
@@ -2148,9 +1984,6 @@ Android下打造通用便捷的PopupWindow弹窗库
 
 
 **Topics**：erp
-
-**中文Topics**：企业资源计划
-
 
 ---
 
@@ -2178,8 +2011,6 @@ Ribbon 是一个进程间通信（远程过程调用）库，具有内置的软�
 
 **Topics**：-
 
-
-
 ---
 
 ### 679. KeepSafe/TapTargetView
@@ -2205,8 +2036,6 @@ An implementation of tap targets from the Material Design guidelines for feature
 
 
 **Topics**：android, feature-discovery, material, material-components, material-design, ui
-
-
 
 ---
 
@@ -2234,8 +2063,6 @@ MapDB 提供由磁盘存储或堆外内存支持的并发映射、集合和队�
 
 **Topics**：-
 
-
-
 ---
 
 ### 681. diffplug/spotless
@@ -2261,8 +2088,6 @@ Keep your code spotless
 
 
 **Topics**：css, formatter, gradle, groovy, java, javascript, kotlin, maven, plugin-gradle, prettier, sass, scala, sql, typescript
-
-
 
 ---
 
@@ -2290,8 +2115,6 @@ An enhanced Guava-based event bus with emphasis on Android support.
 
 **Topics**：-
 
-
-
 ---
 
 ### 683. PBH-BTN/PeerBanHelper
@@ -2317,8 +2140,6 @@ Automatically block unwanted, leeches and abnormal BT peers with support for cus
 
 
 **Topics**：biglybt, bitcomet, bittorrent, deluge, dt-torrrent, dt0001, gt0002, gt0003, hp-torrent, hp0001, peerbanhelper, qbittorrent, transmission, xl0012, xl0018, xl0019, xm0001, xunlei
-
-
 
 ---
 
@@ -2346,8 +2167,6 @@ Automatically block unwanted, leeches and abnormal BT peers with support for cus
 
 **Topics**：android, android-ui, styles, theme, ui-components, x-library, xui
 
-
-
 ---
 
 ### 685. etsy/AndroidStaggeredGrid
@@ -2374,8 +2193,6 @@ Android 交错网格视图，支持多列和不同大小的行。
 
 **Topics**：non-sox
 
-
-
 ---
 
 ### 686. dunwu/db-tutorial
@@ -2399,9 +2216,6 @@ Android 交错网格视图，支持多列和不同大小的行。
 
 
 **Topics**：database, db, elasticsearch, hbase, mongodb, mysql, nosql, redis, sql
-
-**中文Topics**：数据库, db, elasticsearch, 数据库, mongodb, mysql, nosql, redis, sql
-
 
 ---
 
@@ -2429,8 +2243,6 @@ Android Library to build a UI Card
 
 **Topics**：-
 
-
-
 ---
 
 ### 688. tencentmusic/supersonic
@@ -2456,8 +2268,6 @@ SuperSonic 是下一代 AI+BI 平台，统一了 Chat BI（由 LLM 提供支持�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2485,8 +2295,6 @@ SuperSonic 是下一代 AI+BI 平台，统一了 Chat BI（由 LLM 提供支持�
 
 **Topics**：bytecode, coverage, groovy, instrumentation, jacoco, java, java-agent, java-virtual-machine, java11, java17, java21, java25, java26, java5, java8, kotlin
 
-
-
 ---
 
 ### 690. cinit/QAuxiliary
@@ -2512,8 +2320,6 @@ QNotified phoenix - 让 OICQ 再次伟大
 
 
 **Topics**：oicq, qnotified, qq, tim, xposed, xposed-module
-
-
 
 ---
 
@@ -2541,8 +2347,6 @@ Navigation tab bar with colorful interactions.
 
 **Topics**：android, badge, bar, devlight, library, navigation, tab, ui
 
-
-
 ---
 
 ### 692. orientechnologies/orientdb
@@ -2568,8 +2372,6 @@ OrientDB 是最通用的 DBMS，在一个多模型产品中支持图形、文档
 
 
 **Topics**：database, dbms, document-database, fast, graph-database, graph-store, multi-master, multi-model-dbms, nosql, orientdb, performance, sql
-
-
 
 ---
 
@@ -2597,8 +2399,6 @@ Simple and convenient banner, loop viewpager with 3D effects
 
 **Topics**：-
 
-
-
 ---
 
 ### 694. xxv/android-lifecycle
@@ -2624,8 +2424,6 @@ Android Activity/Fragment 生命周期图
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2653,8 +2451,6 @@ Java 统一查询
 
 **Topics**：-
 
-
-
 ---
 
 ### 696. Creators-of-Create/Create
@@ -2680,8 +2476,6 @@ Java 统一查询
 
 
 **Topics**：hacktoberfest, minecraft, neoforge
-
-
 
 ---
 
@@ -2709,8 +2503,6 @@ Android 库，简化了运行时请求权限的过程。
 
 **Topics**：android, android-library, permissions
 
-
-
 ---
 
 ### 698. Evernote/android-job
@@ -2736,8 +2528,6 @@ Android library to handle jobs in the background.
 
 
 **Topics**：android, android-application, android-job, background-jobs, cron-jobs, job-scheduler
-
-
 
 ---
 
@@ -2765,8 +2555,6 @@ Angry IP Scanner - 快速且友好的网络扫描器
 
 **Topics**：-
 
-
-
 ---
 
 ### 700. janishar/android-mvp-architecture
@@ -2792,8 +2580,6 @@ This repository contains a detailed sample app that implements MVP architecture 
 
 
 **Topics**：android-architecture, android-mvp-architecture, dagger, dagger2, fast-android-networking, greendao, mindorks, mvp, mvp-architecture, placeholderview, rxjava, rxjava-android, rxjava2
-
-
 
 ---
 

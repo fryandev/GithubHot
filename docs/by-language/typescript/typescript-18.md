@@ -1,7 +1,7 @@
 # 💻 TypeScript 热门项目 - 第 18 页
 
 > 使用 TypeScript 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **1751** 个项目
 （第 18/18 页）
@@ -33,8 +33,6 @@ Review-first terminal diff viewer for agentic coders
 
 **Topics**：cli, code-review, diff, git, tui
 
-
-
 ---
 
 ### 1702. microsoft/codetour
@@ -60,8 +58,6 @@ VS Code 扩展允许您直接在编辑器中记录和回放代码库的引导游
 
 
 **Topics**：code-navigation, knowledge-sharing, onboarding, vscode, vscode-extension
-
-
 
 ---
 
@@ -89,8 +85,6 @@ VS Code 扩展允许您直接在编辑器中记录和回放代码库的引导游
 
 **Topics**：bot, chatbot, framework, line, messaging, messenger, slack, telegram, viber
 
-
-
 ---
 
 ### 1704. iconoir-icons/iconoir
@@ -116,8 +110,6 @@ An open source icons library with 1600+ icons, supporting React, React Native, F
 
 
 **Topics**：figma, flutter, framer, icon, icons, react, react-native, svg
-
-
 
 ---
 
@@ -145,8 +137,6 @@ A <QRCode/> component for use with React.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1706. darrenhinde/OpenAgentsControl
@@ -172,8 +162,6 @@ AI 代理框架，用于计划优先的开发工作流程以及基于批准的�
 
 
 **Topics**：ai-agents, ai-agents-framework, ai-t, automation, code-generation, code-validation, developer-tools, opencode, prompt-engineering
-
-
 
 ---
 
@@ -201,8 +189,6 @@ Self hosted Spotify tracking dashboard
 
 **Topics**：dashboard, react, self-hosted, spotify, statistics, webapp
 
-
-
 ---
 
 ### 1708. briefercloud/briefer
@@ -228,8 +214,6 @@ Dashboards and notebooks in a single place. Create powerful and flexible dashboa
 
 
 **Topics**：analytics, bi, bigquery, briefer, business-intelligence, businessintelligence, dashboard, data-analysis, data-visualization, jupyter, notebook, postgres, postgresql, reporting, visualization
-
-
 
 ---
 
@@ -257,8 +241,6 @@ Orca 是用于与一组并行代理一起工作的下一代 IDE。使用您自�
 
 **Topics**：ade, claude-code, cli, codex, cursor-agent, ghostty, ide, mobile-app, opencode, orchestration, parallel-agents, pi, terminal, worktrees
 
-
-
 ---
 
 ### 1710. cocopon/tweakpane
@@ -284,8 +266,6 @@ Orca 是用于与一组并行代理一起工作的下一代 IDE。使用您自�
 
 
 **Topics**：creative-coding, gui, tweakpane, tweaks, zero-dependency
-
-
 
 ---
 
@@ -313,8 +293,6 @@ Use immer to drive state with a React hooks
 
 **Topics**：-
 
-
-
 ---
 
 ### 1712. zoontek/react-native-bootsplash
@@ -340,8 +318,6 @@ Use immer to drive state with a React hooks
 
 
 **Topics**：bootsplash, react, react-native, splash-screen, splashscreen
-
-
 
 ---
 
@@ -369,8 +345,6 @@ Use immer to drive state with a React hooks
 
 **Topics**：local-first, react, react-native, vite
 
-
-
 ---
 
 ### 1714. preactjs/signals
@@ -396,8 +370,6 @@ Manage state with style in every framework
 
 
 **Topics**：preact, react, reactivity, signals, state-management
-
-
 
 ---
 
@@ -425,8 +397,6 @@ A real browser preview inside your editor that you can debug.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1716. kubero-dev/kubero
@@ -452,8 +422,6 @@ A free and self-hosted PaaS alternative to Heroku / Netlify / Coolify / Vercel /
 
 
 **Topics**：ci-cd, cloud, coolify, developer-tools, dokku, gitops, hacktoberfest, heroku, hosting, infrastructure, internal-developer-platform, kubernetes, netlify, nodejs, operator, paas, productivity, self-hosted, vercel
-
-
 
 ---
 
@@ -481,8 +449,6 @@ A small JavaScript library to generate YouTube-like ids from numbers.
 
 **Topics**：database-ids, encoding, hacktoberfest, hash, hashids, ids, javascript, node, npm-package
 
-
-
 ---
 
 ### 1718. jaredpalmer/the-platform
@@ -508,8 +474,6 @@ Web. Components. 😂
 
 
 **Topics**：hooks, react, react-hooks, react-suspense, suspense
-
-
 
 ---
 
@@ -537,8 +501,6 @@ A compiled-away, type-safe, readable RegExp alternative
 
 **Topics**：hacktoberfest, regex, regexp, regular-expression, typescript
 
-
-
 ---
 
 ### 1720. AndrewWalsh/openapi-devtools
@@ -564,8 +526,6 @@ Browser extension that generates API specs for any app or website
 
 
 **Topics**：api, chrome-extension, devtools, generator, openapi, openapi3, openapi31, specification
-
-
 
 ---
 
@@ -593,8 +553,6 @@ Blinker node.js library for hardware. Works with Raspberry Pi, Banana Pi, linux,
 
 **Topics**：iot, linux, mqtt, raspberry-pi, typescript
 
-
-
 ---
 
 ### 1722. appwrite/sdk-for-react-native
@@ -620,8 +578,6 @@ Blinker node.js library for hardware. Works with Raspberry Pi, Banana Pi, linux,
 
 
 **Topics**：appwrite, baas, javascript, react-native, typescript
-
-
 
 ---
 
@@ -649,9 +605,6 @@ Blinker node.js library for hardware. Works with Raspberry Pi, Banana Pi, linux,
 
 **Topics**：agentic-ai, agentic-framework, agentic-rag, agentic-workflow, agents, ai-agents, ai-assistant, ai-coding, ai-skills, autonomous-agents, claude-code, codex, mcp-server, multi-agent, multi-agent-systems, npm, skills, swarm, swarm-intelligence, typescript
 
-**中文Topics**：agentic-ai, agentic-framework, agentic-rag, agentic-workflow, agents, ai-agents, ai助手, ai编程, ai技能, 自主智能体, claude-code, codex, mcp-server, 多智能体, 多智能体系统, npm, 技能, 集群, 集群智能, typescript
-
-
 ---
 
 ### 1724. XiaomiMiMo/MiMo-Code
@@ -675,8 +628,6 @@ Blinker node.js library for hardware. Works with Raspberry Pi, Banana Pi, linux,
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -704,9 +655,6 @@ The job search that runs on your machine. AI job application framework built on 
 
 **Topics**：ai, ai-agents, career, claude-code, cover-letter, cv, interview-preparation, job-application, job-hunting, job-search, latex, resume
 
-**中文Topics**：ai, 人工智能代理, 职业生涯, 克劳德·代码, 求职信, cv, 面试准备, 工作申请, 找工作, 求职, 乳胶, 恢复
-
-
 ---
 
 ### 1726. facebook/astryx
@@ -732,8 +680,6 @@ An open source design system that's fully customizable and agent ready
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -761,9 +707,6 @@ Self-hosted deployment platform
 
 **Topics**：agents, ai, deployments, self-hosted
 
-**中文Topics**：代理, ai, 部署, 自托管
-
-
 ---
 
 ### 1728. every-app/open-seo
@@ -789,9 +732,6 @@ Semrush 和 Ahrefs 的开源替代品
 
 
 **Topics**：backlink-analysis, google-search-console-mcp, keyword-research, mcp, seo, seo-tools, site-audit
-
-**中文Topics**：反向链接分析, 谷歌搜索控制台 mcp, 关键词研究, mcp, 搜索引擎优化, 搜索引擎优化工具, 现场审核
-
 
 ---
 
@@ -819,9 +759,6 @@ Webflow、Framer 和 WordPress 的开源替代品。代理自托管可视化 CMS
 
 **Topics**：cms, css, css-framework, page-builder, static, website
 
-**中文Topics**：管理系统, css, css 框架, 页面构建器, 静态, 网站
-
-
 ---
 
 ### 1730. trycompai/crm
@@ -847,8 +784,6 @@ Comp AI CRM 是一款专为 AI 客服人员设计的开源 CRM。代理优先的
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -876,8 +811,6 @@ Give your agent a computer 👾
 
 **Topics**：-
 
-
-
 ---
 
 ### 1732. PrimeIntellect-ai/prime-agent
@@ -904,8 +837,6 @@ A self-improving RLM agent for coding workflows and long-running autonomous task
 
 **Topics**：-
 
-
-
 ---
 
 ### 1733. anywhere-labs/deepseek-harness-desktop
@@ -929,8 +860,6 @@ A self-improving RLM agent for coding workflows and long-running autonomous task
 
 
 **Topics**：cordis, cordis-plugin, deepseek, deepseek-harness, desktop, dsh, dsh-plugin, dsh-plugin-desktop
-
-
 
 ---
 
@@ -958,9 +887,6 @@ Meta-Framework of Spatiotemporal Composability
 
 **Topics**：effect, framework, nodejs, plugin
 
-**中文Topics**：效果, 框架, nodejs, 插件
-
-
 ---
 
 ### 1735. zhu1090093659/dsh-web-ui
@@ -987,9 +913,6 @@ DeepSeek Harness (DSH) Web UI 的插件和皮肤集合 - 任务板、git 图表�
 
 **Topics**：deepseek-harness, dsh, dsh-plugin, web-ui
 
-**中文Topics**：Deepseek 线束, dsh, dsh 插件, 网络用户界面
-
-
 ---
 
 ### 1736. cursor/plugins
@@ -1011,12 +934,10 @@ DeepSeek Harness (DSH) Web UI 的插件和皮肤集合 - 任务板、git 图表�
 Cursor plugin specification and official plugins
 
 **中文简介**：
-光标插件规范和官方插件
+Cursor 插件规范与官方插件
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1042,9 +963,6 @@ Sketch Material 3 Expressive screens in the browser and turn them into vibe-codi
 
 **Topics**：design-tool, material-3-expressive, material-design, material3, nextjs, prompt, react, vibe-coding
 
-**中文Topics**：design-tool, material-3-expressive, material-design, material3, nextjs, prompt, react, vibe-coding
-
-
 ---
 
 ### 1738. Tencent/teamai-cli
@@ -1068,8 +986,6 @@ Make Every Team AI Native
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1095,9 +1011,6 @@ Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harnes
 
 **Topics**：ai-agent, coding-agent, desktop-app, electron, global, i18n, local-first, mcp, pi, pi-agent, pi-desktop, plugins, react, rust, typescript
 
-**中文Topics**：ai-agent, coding-agent, desktop-app, electron, global, i18n, local-first, mcp, pi, pi-agent, pi-desktop, plugins, react, rust, typescript
-
-
 ---
 
 ### 1740. alsk1992/CloddsBot
@@ -1121,9 +1034,6 @@ Open Source AI trading agent that operates autonomously across 1000+ markets - P
 
 
 **Topics**：agi, ai, arbitrage, claude, crypto, defi, ethereum, futures, hft, hyperliquid, kalshi, polymarket, prediction-markets, pumpswap, solana, telegram-bot, trading, trading-bot, typescript, x402
-
-**中文Topics**：agi, ai, arbitrage, claude, crypto, defi, ethereum, futures, hft, hyperliquid, kalshi, polymarket, prediction-markets, pumpswap, solana, telegram-bot, trading, trading-bot, typescript, x402
-
 
 ---
 
@@ -1149,9 +1059,6 @@ Clone any viral video with AI agents. Not just a script, the whole workflow: swa
 
 **Topics**：agentic-ai, ai, ai-agents, ai-video, compiler, dsl, ffmpeg, generative-ai, llm, markup-language, monorepo, plugin-system, programming-language, text-to-video, typescript, video, video-automation, video-clone, video-editing, video-generation
 
-**中文Topics**：agentic-ai, ai, ai-agents, ai-video, compiler, dsl, ffmpeg, generative-ai, llm, markup-language, monorepo, plugin-system, programming-language, text-to-video, typescript, video, video-automation, video-clone, video-editing, video-generation
-
-
 ---
 
 ### 1742. tester-army/e2e
@@ -1175,9 +1082,6 @@ Next generation e2e testing framework for web and mobile apps.
 
 
 **Topics**：e2e, e2e-testing, end-to-end-testing, mobile, mobile-testing, playwright, web
-
-**中文Topics**：e2e, e2e-testing, end-to-end-testing, mobile, mobile-testing, playwright, web
-
 
 ---
 
@@ -1203,8 +1107,6 @@ Open-source AI brand visibility and competitor reports. Official website: https:
 
 **Topics**：-
 
-
-
 ---
 
 ### 1744. pablostanley/yoinks
@@ -1228,8 +1130,6 @@ yoink any video from your terminal. no shady ads.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1255,8 +1155,6 @@ yoink any video from your terminal. no shady ads.
 
 **Topics**：ai, chinese, content-curation, daily-digest, docker-compose, llm, mcp, news-aggregator, postgresql, rss, self-hosted, typescript
 
-
-
 ---
 
 ### 1746. corsairdev/corsair
@@ -1280,9 +1178,6 @@ Connect your users to their apps
 
 
 **Topics**：agentic-ai, agents, ai, ai-agents, aiagents, api-integration, corsair, developer-tools, function-calling, integrations, javascript, llm, managed-oauth, mcp, oauth, oauth2, typescript, unified-api
-
-**中文Topics**：agentic-ai, agents, ai, ai-agents, aiagents, api-integration, corsair, developer-tools, function-calling, integrations, javascript, llm, managed-oauth, mcp, oauth, oauth2, typescript, unified-api
-
 
 ---
 
@@ -1308,8 +1203,6 @@ Your always-on AI coworkers that move between text, calls, and Slack.
 
 **Topics**：-
 
-
-
 ---
 
 ### 1748. CopilotKit/OpenBot
@@ -1333,9 +1226,6 @@ Open-source AI coworkers that each get a computer of their own: a browser, files
 
 
 **Topics**：ag-ui, agent-governance, ai-agents, browser-automation, copilotkit, generative-ui, mcp
-
-**中文Topics**：ag-ui, agent-governance, ai-agents, browser-automation, copilotkit, generative-ui, mcp
-
 
 ---
 
@@ -1361,8 +1251,6 @@ Open-source AI coworkers that each get a computer of their own: a browser, files
 
 **Topics**：ai-art, chinese, cloudflare-pages, gallery, i18n, pose, reference-images, static-site
 
-
-
 ---
 
 ### 1750. deepseek-ai/dsh-superagent-prototype
@@ -1387,8 +1275,6 @@ Towards a More Autonomous Agent System
 
 **Topics**：-
 
-
-
 ---
 
 ### 1751. KKKKhazix/agent-autoloop
@@ -1412,8 +1298,6 @@ Towards a More Autonomous Agent System
 
 
 **Topics**：ai-agents, automation, claude-code, cli, codex, event-driven, mcp, nodejs, self-hosted, typescript, workflow
-
-
 
 ---
 

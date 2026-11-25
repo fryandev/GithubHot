@@ -1,7 +1,7 @@
 # ⭐ 热门 - 第 8 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **12283** 个项目
 （第 8/123 页）
@@ -33,8 +33,6 @@ UPX - 可执行文件的终极加壳器
 
 **Topics**：-
 
-
-
 ---
 
 ### 702. alibaba/lowcode-engine
@@ -60,9 +58,6 @@ An enterprise-class low-code technology stack with scale-out design / 一套面�
 
 
 **Topics**：alibaba, low-code, lowcode
-
-**中文Topics**：阿里巴巴, 低代码, 低代码开发
-
 
 ---
 
@@ -90,8 +85,6 @@ An enterprise-class low-code technology stack with scale-out design / 一套面�
 
 **Topics**：echarts, python
 
-
-
 ---
 
 ### 704. j4Uq/TVBoxOSC
@@ -115,8 +108,6 @@ An enterprise-class low-code technology stack with scale-out design / 一套面�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -144,8 +135,6 @@ An enterprise-class low-code technology stack with scale-out design / 一套面�
 
 **Topics**：babel-plugin, css, css-in-js, emotion, react, reactjs
 
-
-
 ---
 
 ### 706. karpathy/micrograd
@@ -171,8 +160,6 @@ A tiny scalar-valued autograd engine and a neural net library on top of it with 
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -200,8 +187,6 @@ React Native 的 Lottie 包装器。
 
 **Topics**：after-effects, animations, bodymovin, react, react-native
 
-
-
 ---
 
 ### 708. uvdesk/community-skeleton
@@ -227,8 +212,6 @@ UVdesk 开源社区帮助台是一款专为所有人设计的综合票务支持�
 
 
 **Topics**：agent-privilege, backbonejs, customer-support, docker-runtime, ecommerce-apps, ecommerce-apps-integration, freshdesk-alternative, knowledgebase, mailboxes, opensource, osticket-alternative, support-tickets, symfony4, ticketing-system, uvdesk, uvdesk-community, workflows, zendesk-alternative
-
-
 
 ---
 
@@ -256,8 +239,6 @@ A Big Picture, Thesaurus, and Taxonomy of Modern JavaScript Web Development
 
 **Topics**：awesome, css3, html5, isomorphic-javascript, javascript, learning, libraries, nodejs, universal-javascript, webapp, webplatform
 
-
-
 ---
 
 ### 710. aio-libs/aiohttp
@@ -283,8 +264,6 @@ Asynchronous HTTP client/server framework for asyncio and Python
 
 
 **Topics**：aiohttp, async, asyncio, hacktoberfest, http, http-client, http-server, python
-
-
 
 ---
 
@@ -312,8 +291,6 @@ iTerm2 是 Mac OS X 的终端仿真器，可以做一些令人惊奇的事情。
 
 **Topics**：-
 
-
-
 ---
 
 ### 712. WebGoat/WebGoat
@@ -339,8 +316,6 @@ WebGoat 是一个故意不安全的应用程序
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -368,8 +343,6 @@ WebGoat 是一个故意不安全的应用程序
 
 **Topics**：cv, javascript, nodejs, pdf, resume, vue
 
-
-
 ---
 
 ### 714. xiaoyaocz/dart_simple_live
@@ -394,8 +367,6 @@ WebGoat 是一个故意不安全的应用程序
 
 **Topics**：-
 
-
-
 ---
 
 ### 715. wangshub/wechat_jump_game
@@ -419,9 +390,6 @@ WebGoat 是一个故意不安全的应用程序
 
 
 **Topics**：adb, python, wechat-app
-
-**中文Topics**：亚行, python, 微信应用程序
-
 
 ---
 
@@ -449,8 +417,6 @@ A fully-modern text-based browser, rendering to TTY and browsers
 
 **Topics**：bandwidth-saver, http-performance, mosh, ssh, tty, vnc
 
-
-
 ---
 
 ### 717. desandro/masonry
@@ -477,8 +443,6 @@ A fully-modern text-based browser, rendering to TTY and browsers
 
 **Topics**：-
 
-
-
 ---
 
 ### 718. aosp-mirror/platform_frameworks_base
@@ -502,8 +466,6 @@ A fully-modern text-based browser, rendering to TTY and browsers
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -531,8 +493,6 @@ A fully-modern text-based browser, rendering to TTY and browsers
 
 **Topics**：email, email-sender, nodemailer, rfc822
 
-
-
 ---
 
 ### 720. Klipper3d/klipper
@@ -558,8 +518,6 @@ Klipper 是一个 3D 打印机固件
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -587,8 +545,6 @@ Nomad 是一种易于使用、灵活且高性能的工作负载编排器，可�
 
 **Topics**：-
 
-
-
 ---
 
 ### 722. jindongwang/transferlearning
@@ -614,8 +570,6 @@ Transfer learning / domain adaptation / domain generalization / multi-task learn
 
 
 **Topics**：deep-learning, domain-adaptation, domain-adaption, domain-generalization, few-shot, few-shot-learning, generalization, machine-learning, meta-learning, paper, papers, representation-learning, self-supervised-learning, style-transfer, survey, theory, transfer-learning, transferlearning, tutorial-code, unsupervised-learning
-
-
 
 ---
 
@@ -643,8 +597,6 @@ Streaming music player that finds free music for you
 
 **Topics**：agent, ai, desktop-app, linux, mac, mcp, mcp-server, music, music-player, react, rust, spotify, streaming, tauri, typescript, windows
 
-
-
 ---
 
 ### 724. camenduru/stable-diffusion-webui-colab
@@ -670,8 +622,6 @@ stable diffusion webui colab
 
 
 **Topics**：ai, ai-art, colab, colab-notebook, colaboratory, deep-learning, dreambooth, gradio, image-generation, img2img, lora, pytorch, stable-diffusion, stable-diffusion-web-ui, stable-diffusion-webui, t2v, text2video, texttovideo, txt2img
-
-
 
 ---
 
@@ -699,8 +649,6 @@ ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更�
 
 **Topics**：-
 
-
-
 ---
 
 ### 726. leemunroe/responsive-html-email-template
@@ -726,8 +674,6 @@ A free simple responsive HTML email template
 
 
 **Topics**：email, email-marketing, email-template, email-templates, html, html-emails, responsive
-
-
 
 ---
 
@@ -755,8 +701,6 @@ A Smart Ethernet Switch for Earth
 
 **Topics**：decentralization, networking, peer-to-peer, sd-wan, sdn, virtual-network, vpn
 
-
-
 ---
 
 ### 728. trustedsec/social-engineer-toolkit
@@ -782,8 +726,6 @@ TrustedSec 的社会工程师工具包 (SET) 存储库 - SET 的所有新版本�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -811,8 +753,6 @@ SumatraPDF reader
 
 **Topics**：c, c-plus-plus, pdf, pdf-viewer, win32
 
-
-
 ---
 
 ### 730. vim-airline/vim-airline
@@ -838,9 +778,6 @@ vim 的精益和平均状态/标签线轻如空气
 
 
 **Topics**：statusline, tabline, vim, vim-airline, vim-plugin
-
-**中文Topics**：状态行, 标题, 维姆, vim 航空公司, vim 插件
-
 
 ---
 
@@ -868,9 +805,6 @@ GoReplay 是一个开源工具，用于捕获实时 HTTP 流量并将其重放�
 
 **Topics**：devops, go, qa, testing, testing-tools
 
-**中文Topics**：devops, go, 质量保证, 测试, 测试工具
-
-
 ---
 
 ### 732. rust-lang/rust-analyzer
@@ -896,9 +830,6 @@ A Rust compiler front-end for IDEs
 
 
 **Topics**：hacktoberfest, lsp-server, rust
-
-**中文Topics**：黑客啤酒节, LSP服务器, rust
-
 
 ---
 
@@ -926,8 +857,6 @@ MJML：唯一使响应式电子邮件变得简单的框架
 
 **Topics**：email, email-boilerplate, email-campaigns, mjml, responsive, responsive-email
 
-
-
 ---
 
 ### 734. OpenEmu/OpenEmu
@@ -953,8 +882,6 @@ MJML：唯一使响应式电子邮件变得简单的框架
 
 
 **Topics**：emulation, emulator, macos, objective-c, openemu, retrogaming
-
-
 
 ---
 
@@ -982,8 +909,6 @@ An all-in-one enhancement suite for Google Gemini & AI Studio - timeline navigat
 
 **Topics**：ai-studio, bun, chat-management, chrome-extension, edge-addon, firefox-addons, gemini, safari-extension, vibe-coding
 
-
-
 ---
 
 ### 736. nextjs/saas-starter
@@ -1010,8 +935,6 @@ Get started quickly with Next.js, Postgres, Stripe, and shadcn/ui.
 
 **Topics**：nextjs, postgres, shadcn-ui, stripe
 
-
-
 ---
 
 ### 737. tanweai/pua
@@ -1035,9 +958,6 @@ Get started quickly with Next.js, Postgres, Stripe, and shadcn/ui.
 
 
 **Topics**：agency, agent, pip, pua
-
-**中文Topics**：机构, 代理人, 点, 普阿
-
 
 ---
 
@@ -1065,8 +985,6 @@ This repository contains the source code for the paper First Order Motion Model 
 
 **Topics**：deep-learning, generative-model, image-animation, motion-retargeting
 
-
-
 ---
 
 ### 739. deeplearning4j/deeplearning4j
@@ -1092,8 +1010,6 @@ Suite of tools for deploying and training deep learning models using the JVM. Hi
 
 
 **Topics**：artificial-intelligence, clojure, deeplearning, deeplearning4j, dl4j, gpu, hadoop, intellij, java, linear-algebra, matrix-library, neural-nets, python, scala, spark
-
-
 
 ---
 
@@ -1121,8 +1037,6 @@ Suite of tools for deploying and training deep learning models using the JVM. Hi
 
 **Topics**：framework, javascript, micro-frontend, micro-frontends, microfrontend, microfrontends, microservices
 
-
-
 ---
 
 ### 741. arialdomartini/Back-End-Developer-Interview-Questions
@@ -1148,8 +1062,6 @@ A list of back-end related questions you can be inspired from to interview poten
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1177,8 +1089,6 @@ Parallax Engine that reacts to the orientation of a smart device
 
 **Topics**：-
 
-
-
 ---
 
 ### 743. VictoriaMetrics/VictoriaMetrics
@@ -1204,8 +1114,6 @@ VictoriaMetrics：快速、经济高效的监控解决方案和时间序列数�
 
 
 **Topics**：database, grafana, graphite, influxdb, kubernetes, monitoring, observability, opentelemetry, opentsdb, prometheus, promql, thanos, tsdb
-
-
 
 ---
 
@@ -1233,8 +1141,6 @@ Performant financial charts built with HTML5 canvas
 
 **Topics**：canvas, charting, charting-library, charts, finance, financial-charting-library, html5-charts, javascript, typescript
 
-
-
 ---
 
 ### 745. NVIDIA/DeepLearningExamples
@@ -1260,9 +1166,6 @@ State-of-the-Art Deep Learning scripts organized by models - easy to train and d
 
 
 **Topics**：computer-vision, deep-learning, drug-discovery, forecasting, large-language-models, mxnet, nlp, paddlepaddle, pytorch, recommender-systems, speech-recognition, speech-synthesis, tensorflow, tensorflow2, translation
-
-**中文Topics**：计算机视觉, 深度学习, 药物发现, 预测, 大语言模型, MX网, nlp, 桨桨, pytorch, 推荐系统, 语音识别, 语音合成, tensorflow, 张量流2, 翻译
-
 
 ---
 
@@ -1290,8 +1193,6 @@ List of useful Quick Look plugins for developers
 
 **Topics**：-
 
-
-
 ---
 
 ### 747. BradyFU/Awesome-Multimodal-Large-Language-Models
@@ -1317,8 +1218,6 @@ List of useful Quick Look plugins for developers
 
 
 **Topics**：chain-of-thought, in-context-learning, instruction-following, instruction-tuning, large-language-models, large-vision-language-model, large-vision-language-models, multi-modality, multimodal-chain-of-thought, multimodal-in-context-learning, multimodal-instruction-tuning, multimodal-large-language-models, visual-instruction-tuning
-
-
 
 ---
 
@@ -1346,8 +1245,6 @@ A admin template based on vue + element-ui. 基于vue + element-ui的后台管�
 
 **Topics**：element-ui, less, vue, vue-cli, vue-router, vuex, webpack
 
-
-
 ---
 
 ### 749. android-hacker/VirtualXposed
@@ -1373,9 +1270,6 @@ A simple app to use Xposed without root, unlock the bootloader or modify system 
 
 
 **Topics**：android, aop, hook, non-root, xposed
-
-**中文Topics**：安卓, 奥普, 钩, 非根, xpose
-
 
 ---
 
@@ -1403,8 +1297,6 @@ A simple app to use Xposed without root, unlock the bootloader or modify system 
 
 **Topics**：filebeat, heartbeat, metricbeat, packetbeat, winlogbeat
 
-
-
 ---
 
 ### 751. NVIDIA/open-gpu-kernel-modules
@@ -1430,8 +1322,6 @@ NVIDIA Linux开放GPU内核模块源码
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1459,8 +1349,6 @@ Huashu Design · HTML-native design skill for Claude Code · Claude Code 里 HTM
 
 **Topics**：-
 
-
-
 ---
 
 ### 753. tinymce/tinymce
@@ -1486,8 +1374,6 @@ The world's #1 JavaScript library for rich text editing. Available for React, Vu
 
 
 **Topics**：contenteditable, editor, javascript, rich-text-editor, tinymce, wysiwyg, wysiwyg-editor, wysiwyg-html-editor
-
-
 
 ---
 
@@ -1515,8 +1401,6 @@ EF Core 是适用于 .NET 的现代对象数据库映射器。它支持 LINQ 查
 
 **Topics**：aspnet-product, c-sharp, database, dotnet-core, dotnet-framework, dotnet-standard, entity-framework, hacktoberfest, orm
 
-
-
 ---
 
 ### 755. ruanyf/free-books
@@ -1540,8 +1424,6 @@ EF Core 是适用于 .NET 的现代对象数据库映射器。它支持 LINQ 查
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1569,8 +1451,6 @@ JavaScript 中的务实、平衡的 FP。推特上的@FLJSBook。
 
 **Topics**：book, education, functional-programming, javascript, training-materials, training-providers
 
-
-
 ---
 
 ### 757. dair-ai/ml-visuals
@@ -1596,8 +1476,6 @@ JavaScript 中的务实、平衡的 FP。推特上的@FLJSBook。
 
 
 **Topics**：artificial-intelligence, deep-learning, design, machine-learning, natural-language-processing
-
-
 
 ---
 
@@ -1625,8 +1503,6 @@ Create and share 3D architectural projects.
 
 **Topics**：-
 
-
-
 ---
 
 ### 759. zhongyi-tong/git-recipes
@@ -1653,8 +1529,6 @@ Create and share 3D architectural projects.
 
 **Topics**：git, git-recipes, tutorials
 
-
-
 ---
 
 ### 760. Wechat-ggGitHub/Awesome-GitHub-Repo
@@ -1678,8 +1552,6 @@ Create and share 3D architectural projects.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1707,8 +1579,6 @@ AssetStudio 是一个用于探索、提取和导出资产和资产包的工具�
 
 **Topics**：unity, unity3d
 
-
-
 ---
 
 ### 762. subquery/subql
@@ -1734,8 +1604,6 @@ SubQuery 是一个开放、灵活、快速且通用的 web3 数据索引框架�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1763,8 +1631,6 @@ Simple and easy to use DDNS. Support Aliyun, Tencent Cloud, Dnspod, Cloudflare, 
 
 **Topics**：alidns, baiduyun, cloudflare, ddns, ddns-go, dnspod, porkbun
 
-
-
 ---
 
 ### 764. mml-book/mml-book.github.io
@@ -1790,8 +1656,6 @@ Companion webpage to the book "Mathematics For Machine Learning"
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1819,8 +1683,6 @@ GraphiQL & the GraphQL LSP Reference Ecosystem for building browser & IDE tools.
 
 **Topics**：codemirror, graphiql, graphql, lsp-mode, lsp-server, monaco-editor, vscode
 
-
-
 ---
 
 ### 766. ory/hydra
@@ -1846,8 +1708,6 @@ Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider that int
 
 
 **Topics**：authorization, cloud, docker, federation, hacktoberfest, hydra, identity, oauth, oauth-provider, oauth2, oauth2-provider, oauth2-server, oidc, openid, openid-connect, openid-connect-provider, openid-provider, security, server, sso
-
-
 
 ---
 
@@ -1875,8 +1735,6 @@ Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider that int
 
 **Topics**：async, await, mariadb, mysql, postgres, postgresql, rust, sql, sqlite
 
-
-
 ---
 
 ### 768. PipedreamHQ/pipedream
@@ -1902,8 +1760,6 @@ Connect APIs, remarkably fast.  Free for developers.
 
 
 **Topics**：apis, automation, bash, cli, data-flow, event-sourcing, eventsourcing, golang, integration-flow, integrations, ipaas, low-code, low-code-development-platform, nodejs, python, serverless, typescript, workflow, workflows
-
-
 
 ---
 
@@ -1931,8 +1787,6 @@ The absolute trainer to light up AI agents.
 
 **Topics**：agent, agentic-ai, llm, mlops, reinforcement-learning
 
-
-
 ---
 
 ### 770. astral-sh/ty
@@ -1958,8 +1812,6 @@ An extremely fast Python type checker and language server, written in Rust.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1987,8 +1839,6 @@ PowerSploit - PowerShell 后利用框架
 
 **Topics**：-
 
-
-
 ---
 
 ### 772. sqlc-dev/sqlc
@@ -2014,8 +1864,6 @@ Generate type-safe code from SQL
 
 
 **Topics**：code-generator, go, kotlin, mysql, orm, postgresql, python, sql, sqlite
-
-
 
 ---
 
@@ -2043,8 +1891,6 @@ Open Source DeepWiki: AI-Powered Wiki Generator for GitHub/Gitlab/Bitbucket Repo
 
 **Topics**：ai, codex, gemini, github, grok-cli, ollama, open-source, openai, openrouter, self-hosted, wiki
 
-
-
 ---
 
 ### 774. menzi11/BullshitGenerator
@@ -2070,8 +1916,6 @@ Open Source DeepWiki: AI-Powered Wiki Generator for GitHub/Gitlab/Bitbucket Repo
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2099,8 +1943,6 @@ Apple Silicon 上的 Core ML 稳定扩散
 
 **Topics**：-
 
-
-
 ---
 
 ### 776. rstacruz/cheatsheets
@@ -2126,8 +1968,6 @@ Web 开发备忘单 - devhints.io
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2155,8 +1995,6 @@ Effortlessly compose, extend, and observe every service in real-time for the fir
 
 **Topics**：agents, ai, api, backend, developer-tools, framework, genai, javascript, primitives, python, rust, typescript
 
-
-
 ---
 
 ### 778. dogecoin/dogecoin
@@ -2182,8 +2020,6 @@ very currency
 
 
 **Topics**：cryptocurrency, dogecoin, wallet
-
-
 
 ---
 
@@ -2211,8 +2047,6 @@ Automatic headphone equalization from frequency responses
 
 **Topics**：-
 
-
-
 ---
 
 ### 780. dolphin-emu/dolphin
@@ -2238,8 +2072,6 @@ Dolphin 是一款 GameCube / Wii 模拟器，经过改进，您可以在 PC 上�
 
 
 **Topics**：cpp, emulation, emulator, gamecube, wii
-
-
 
 ---
 
@@ -2267,8 +2099,6 @@ A curated list for awesome kubernetes sources :ship::tada:
 
 **Topics**：aws, azure, books, cloud-providers, deploy-kubernetes, docker, enterprise-kubernetes-products, google-cloud, google-kubernetes, kubernetes, kubernetes-cluster, kubernetes-sources, machine-learning, meetup, minikube, monitoring-kubernetes, resource, schedule
 
-
-
 ---
 
 ### 782. RT-Thread/rt-thread
@@ -2294,8 +2124,6 @@ RT-Thread 是一个开源物联网实时操作系统 (RTOS)。                  
 
 
 **Topics**：aiot, arm, cortex-a, cortex-m, embedded-systems, iot, kernel, microcontroller, microkernel, mips, real-time, risc-v, rtos
-
-
 
 ---
 
@@ -2323,8 +2151,6 @@ Kubernetes 机器学习工具包
 
 **Topics**：google-kubernetes-engine, jupyter, kubeflow, kubernetes, machine-learning, minikube, ml, notebook, tensorflow
 
-
-
 ---
 
 ### 784. Pawdroid/Free-servers
@@ -2351,8 +2177,6 @@ Kubernetes 机器学习工具包
 
 **Topics**：clash, client, fanqiang, fq, free-servers, freefq, google, shadowrocket, shadowshare, shadowsocks, socket, ss, tizi, trojan, v2ray, vless, vmess, xtls
 
-
-
 ---
 
 ### 785. seaswalker/spring-analysis
@@ -2377,9 +2201,6 @@ Spring源码阅读
 
 **Topics**：notes, source-code-analysis, spring
 
-**中文Topics**：笔记, 源代码分析, 春天
-
-
 ---
 
 ### 786. peng-zhihui/Dummy-Robot
@@ -2403,8 +2224,6 @@ Spring源码阅读
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2432,8 +2251,6 @@ The Most Complete Angular UI Component Library
 
 **Topics**：angular, charts, components, datagrid, datatable, mit, typescript, ui
 
-
-
 ---
 
 ### 788. lllyasviel/FramePack
@@ -2459,8 +2276,6 @@ Lets make video diffusion practical!
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2488,8 +2303,6 @@ Open source DocuSign alternative. Create, fill, and sign digital documents ✍�
 
 **Topics**：document-signing, documents, e-signature, hotwired-turbo, open-source, pdf, pdf-sign, pdf-signature, ruby-on-rails, self-hosted, tailwindcss, vue, webpack
 
-
-
 ---
 
 ### 790. allenai/olmocr
@@ -2515,8 +2328,6 @@ LLM 数据集/训练的 PDF 线性化工具包
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2544,8 +2355,6 @@ Open-source infrastructure for Computer-Use Agents. Sandboxes, SDKs, and benchma
 
 **Topics**：agent, ai-agent, apple, computer-use, computer-use-agent, containerization, cua, desktop-automation, hacktoberfest, lume, macos, manus, operator, swift, virtualization, virtualization-framework, windows, windows-sandbox
 
-
-
 ---
 
 ### 792. jashkenas/coffeescript
@@ -2571,8 +2380,6 @@ Unfancy JavaScript
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2600,8 +2407,6 @@ Accelerated JavaScript animation.
 
 **Topics**：-
 
-
-
 ---
 
 ### 794. abpframework/abp
@@ -2627,8 +2432,6 @@ ASP.NET Core 的开源 Web 应用程序框架！提供固执己见的架构，�
 
 
 **Topics**：abp, angular, architecture, aspnet, aspnet-core, aspnetcore, blazor, c-sharp, csharp, domain-driven-design, dotnet-core, framework, modular-monolith, multi-tenancy, saas
-
-
 
 ---
 
@@ -2656,8 +2459,6 @@ ASP.NET Core 的开源 Web 应用程序框架！提供固执己见的架构，�
 
 **Topics**：ai, ai-agent, ai-assistant, artificial-intelligence, assistant, automation, bot, chatbot, leon, nodejs, offline, personal-assistant, privacy, python, speech-recognition, speech-synthesis, speech-to-text, text-to-speech, virtual-assistant, voice-assistant
 
-
-
 ---
 
 ### 796. defunkt/jquery-pjax
@@ -2683,8 +2484,6 @@ pushState + ajax = pjax
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2712,8 +2511,6 @@ pushState + ajax = pjax
 
 **Topics**：chat, component, react-native
 
-
-
 ---
 
 ### 798. questdb/questdb
@@ -2739,8 +2536,6 @@ QuestDB是一个高性能、开源的时序数据库
 
 
 **Topics**：capital-markets, cpp, database, financial-analysis, grafana, java, kdb, low-latency, market-data, olap, parquet, postgresql, questdb, real-time-analytics, simd, sql, tick-data, time-series, time-series-database, tsdb
-
-
 
 ---
 
@@ -2768,8 +2563,6 @@ Ergonomic Framework for Humans
 
 **Topics**：bun, framework, http, server, typescript, web
 
-
-
 ---
 
 ### 800. immersive-translate/immersive-translate
@@ -2795,9 +2588,6 @@ Ergonomic Framework for Humans
 
 
 **Topics**：chrome-extension, safari-extension, translation, userscript
-
-**中文Topics**：chrome 扩展, Safari 扩展, 翻译, 用户脚本
-
 
 ---
 

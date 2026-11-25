@@ -1,7 +1,7 @@
 # 💻 Jupyter Notebook 热门项目 - 第 1 页
 
 > 使用 Jupyter Notebook 开发的热门开源项目
-> 最后更新：2026-11-23 22:20
+> 最后更新：2026-11-24 21:36
 
 共收录 **342** 个项目
 （第 1/4 页）
@@ -31,8 +31,6 @@ Python - 100天从新手到大师
 
 **Topics**：-
 
-
-
 ---
 
 ### 2. microsoft/generative-ai-for-beginners
@@ -58,9 +56,6 @@ Python - 100天从新手到大师
 
 
 **Topics**：ai, azure, chatgpt, dall-e, generative-ai, generativeai, gpt, language-model, llms, microsoft-for-beginners, openai, prompt-engineering, semantic-search, transformers
-
-**中文Topics**：ai, azure, chatgpt, dall-e, 生成式ai, 生成式ai, gpt, 语言模型, llms, 微软初学者系列, openai, 提示工程, 语义搜索, transformers
-
 
 ---
 
@@ -88,8 +83,6 @@ Udemy 上完整 Python 3 训练营课程的课程文件
 
 **Topics**：-
 
-
-
 ---
 
 ### 4. rasbt/LLMs-from-scratch
@@ -115,9 +108,6 @@ Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
 
 
 **Topics**：ai, artificial-intelligence, attention-mechanism, deep-learning, finetuning, from-scratch, generative-ai, gpt, instruction-tuning, language-model, large-language-models, llm, machine-learning, natural-language-processing, pretraining, python, pytorch, tokenizer, transformers
-
-**中文Topics**：ai, artificial-intelligence, attention-mechanism, deep-learning, finetuning, from-scratch, generative-ai, gpt, instruction-tuning, language-model, large-language-models, llm, machine-learning, natural-language-processing, pretraining, python, pytorch, tokenizer, transformers
-
 
 ---
 
@@ -145,9 +135,6 @@ Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
 
 **Topics**：data-science, education, machine-learning, machine-learning-algorithms, machinelearning, machinelearning-python, microsoft-for-beginners, ml, python, r, scikit-learn, scikit-learn-python
 
-**中文Topics**：data-science, 教育, machine-learning, machine-learning-algorithms, machinelearning, machinelearning-python, microsoft-for-beginners, ml, python, r, scikit-learn, scikit-learn-python
-
-
 ---
 
 ### 6. microsoft/ai-agents-for-beginners
@@ -173,9 +160,6 @@ Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
 
 
 **Topics**：agentic-ai, agentic-framework, agentic-rag, ai-agents, ai-agents-framework, autogen, generative-ai, semantic-kernel
-
-**中文Topics**：agentic-ai, agentic-framework, agentic-rag, ai-agents, ai-agents-framework, autogen, 生成式 AI, semantic-kernel
-
 
 ---
 
@@ -203,9 +187,6 @@ Examples and guides for using the OpenAI API
 
 **Topics**：chatgpt, gpt-4, openai, openai-api
 
-**中文Topics**：chatgpt, gpt-4, openai, openai-api
-
-
 ---
 
 ### 8. digitalinnovationone/dio-lab-open-source
@@ -231,8 +212,6 @@ Repositório do lab "Contribuindo em um Projeto Open Source no GitHub" da Digita
 
 
 **Topics**：git, github, open-source
-
-
 
 ---
 
@@ -260,8 +239,6 @@ A latent text-to-image diffusion model
 
 **Topics**：-
 
-
-
 ---
 
 ### 10. jakevdp/PythonDataScienceHandbook
@@ -287,9 +264,6 @@ Python数据科学手册：Jupyter Notebook完整文本。
 
 
 **Topics**：jupyter-notebook, matplotlib, numpy, pandas, python, scikit-learn
-
-**中文Topics**：jupyter-notebook, matplotlib, numpy, pandas, python, scikit-learn
-
 
 ---
 
@@ -317,9 +291,6 @@ TensorFlow Tutorial and Examples for Beginners (support TF v1 & v2)
 
 **Topics**：deep-learning, examples, machine-learning, python, tensorflow, tutorial
 
-**中文Topics**：深度学习, 示例, 机器学习, python, tensorflow, 教程
-
-
 ---
 
 ### 12. facebookresearch/segment-anything
@@ -345,8 +316,6 @@ The repository provides code for running inference with the SegmentAnything Mode
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -374,9 +343,6 @@ Ready-to-run cloud templates for RAG, AI pipelines, and enterprise search with l
 
 **Topics**：chatbot, hugging-face, llm, llm-local, llm-prompting, llm-security, llmops, machine-learning, open-ai, pathway, rag, real-time, retrieval-augmented-generation, vector-database, vector-index
 
-**中文Topics**：聊天机器人, hugging-face, llm, llm-local, llm提示, llm安全, llmops, 机器学习, open-ai, pathway, rag, 实时, 检索增强生成, 向量数据库, 向量索引
-
-
 ---
 
 ### 14. microsoft/AI-For-Beginners
@@ -402,9 +368,6 @@ Ready-to-run cloud templates for RAG, AI pipelines, and enterprise search with l
 
 
 **Topics**：ai, artificial-intelligence, cnn, computer-vision, deep-learning, gan, machine-learning, microsoft-for-beginners, nlp, rnn
-
-**中文Topics**：ai, 人工智能, cnn, 计算机视觉, 深度学习, gan, 机器学习, microsoft-for-beginners, nlp, rnn
-
 
 ---
 
@@ -432,9 +395,6 @@ Learn how to develop, deploy and iterate on production-grade ML applications.
 
 **Topics**：data-engineering, data-quality, data-science, deep-learning, distributed-ml, distributed-training, llms, machine-learning, mlops, natural-language-processing, python, pytorch, ray
 
-**中文Topics**：数据工程, 数据质量, 数据科学, 深度学习, 分布式ml, 分布式训练, llms, 机器学习, mlops, 自然语言处理, python, pytorch, ray
-
-
 ---
 
 ### 16. DataTalksClub/data-engineering-zoomcamp
@@ -460,9 +420,6 @@ Data Engineering Zoomcamp is a free 9-week course on building production-ready d
 
 
 **Topics**：course, data-engineering, dbt, docker, free, kafka, kestra, spark
-
-**中文Topics**：课程, 数据工程, dbt, docker, 免费, kafka, kestra, spark
-
 
 ---
 
@@ -490,9 +447,6 @@ This is a repo with links to everything you'd ever want to learn about data engi
 
 **Topics**：apachespark, awesome, bigdata, data, dataengineering, sql
 
-**中文Topics**：apachespark, awesome, 大数据, 数据, 数据工程, sql
-
-
 ---
 
 ### 18. anthropics/claude-cookbooks
@@ -518,8 +472,6 @@ A collection of notebooks/recipes showcasing some fun and effective ways of usin
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -547,9 +499,6 @@ Google 研究
 
 **Topics**：ai, machine-learning, research
 
-**中文Topics**：ai, machine-learning, 研究
-
-
 ---
 
 ### 20. ageron/handson-ml2
@@ -576,8 +525,6 @@ Google 研究
 
 **Topics**：-
 
-
-
 ---
 
 ### 21. Lordog/dive-into-llms
@@ -601,8 +548,6 @@ Google 研究
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -630,8 +575,6 @@ Wes McKinney 所著的“Python for Data Analysis”的材料和 IPython 笔记�
 
 **Topics**：-
 
-
-
 ---
 
 ### 23. suno-ai/bark
@@ -657,8 +600,6 @@ Wes McKinney 所著的“Python for Data Analysis”的材料和 IPython 笔记�
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -686,9 +627,6 @@ Wes McKinney 所著的“Python for Data Analysis”的材料和 IPython 笔记�
 
 **Topics**：data-analysis, data-science, data-visualization, microsoft-for-beginners, pandas, python
 
-**中文Topics**：数据分析, 数据科学, 数据可视化, microsoft-for-beginners, pandas, python
-
-
 ---
 
 ### 25. patchy631/ai-engineering-hub
@@ -714,9 +652,6 @@ In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 
 
 **Topics**：agents, ai, llms, machine-learning, mcp, rag
-
-**中文Topics**：agents, ai, llms, 机器学习, mcp, rag
-
 
 ---
 
@@ -744,9 +679,6 @@ In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
 
 **Topics**：deep-learning, deprecated, distributed, jupyter-notebook, machine-learning, ml, neural-network, python, scikit-learn, tensorflow
 
-**中文Topics**：深度学习, 已弃用, 分布式, jupyter笔记本, 机器学习, ml, 神经网络, python, scikit-learn, tensorflow
-
-
 ---
 
 ### 27. anthropics/prompt-eng-interactive-tutorial
@@ -772,8 +704,6 @@ Anthropic 交互式提示工程教程。
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -801,8 +731,6 @@ One has no future if one couldn't teach themself.
 
 **Topics**：-
 
-
-
 ---
 
 ### 29. openai/CLIP
@@ -828,9 +756,6 @@ CLIP（对比语言-图像预训练），预测与图像最相关的文本片段
 
 
 **Topics**：deep-learning, machine-learning
-
-**中文Topics**：深度学习, 机器学习
-
 
 ---
 
@@ -858,8 +783,6 @@ aka "Bayesian Methods for Hackers": An introduction to Bayesian methods + probab
 
 **Topics**：bayesian-methods, data-science, jupyter-notebook, mathematical-analysis, pymc, statistics
 
-
-
 ---
 
 ### 31. spmallick/learnopencv
@@ -885,8 +808,6 @@ Learn OpenCV  : C++ and Python Examples
 
 
 **Topics**：ai, computer-vision, computervision, deep-learning, deep-neural-networks, deeplearning, machine-learning, opencv, opencv-cpp, opencv-library, opencv-python, opencv-tutorial, opencv3
-
-
 
 ---
 
@@ -914,8 +835,6 @@ fastai深度学习库
 
 **Topics**：colab, deep-learning, fastai, gpu, machine-learning, notebooks, python, pytorch
 
-
-
 ---
 
 ### 33. fastai/fastbook
@@ -941,8 +860,6 @@ fastai 书，作为 Jupyter Notebooks 出版
 
 
 **Topics**：book, data-science, deep-learning, fastai, machine-learning, notebooks, python
-
-
 
 ---
 
@@ -970,9 +887,6 @@ O'Reilly 图书《动手实践大语言模型》官方代码仓库
 
 **Topics**：artificial-intelligence, book, large-language-models, llm, llms, oreilly, oreilly-books
 
-**中文Topics**：["artificial-intelligence", "book", "large-language-models", "llm", "llms", "oreilly", "oreilly-books"]
-
-
 ---
 
 ### 35. datawhalechina/happy-llm
@@ -997,9 +911,6 @@ O'Reilly 图书《动手实践大语言模型》官方代码仓库
 
 **Topics**：agent, llm, rag
 
-**中文Topics**：代理人, llm, rag
-
-
 ---
 
 ### 36. datawhalechina/self-llm
@@ -1023,9 +934,6 @@ O'Reilly 图书《动手实践大语言模型》官方代码仓库
 
 
 **Topics**：chatglm, chatglm3, gemma-2b-it, glm-4, internlm2, llama3, llm, lora, minicpm, q-wen, qwen, qwen1-5, qwen2
-
-**中文Topics**：聊天glm, 聊天glm3, 宝石-2b-it, GLM-4, 内部LM2, 骆驼3, llm, 劳拉, 最小每千次展示费用, q文, qwen, qwen1-5, qwen2
-
 
 ---
 
@@ -1053,9 +961,6 @@ This repository is maintained by Omar Santos (@santosomar) and includes thousand
 
 **Topics**：ai, ai-security, artificial-intelligence, awesome-list, awesome-lists, cybersecurity, ethical-hacking, exploit, exploit-development, exploits, hacker, hackers, hacking, hacking-series, penetration-testing, training, vulnerability, vulnerability-assessment, vulnerability-identification, vulnerability-management
 
-**中文Topics**：["ai", "ai-security", "artificial-intelligence", "awesome-list", "awesome-lists", "cybersecurity", "ethical-hacking", "exploit", "exploit-development", "exploits", "hacker", "hackers", "hacking", "hacking-series", "penetration-testing", "training", "vulnerability", "vulnerability-assessment", "vulnerability-identification", "vulnerability-management"]
-
-
 ---
 
 ### 38. CoreyMSchafer/code_snippets
@@ -1079,8 +984,6 @@ This repository is maintained by Omar Santos (@santosomar) and includes thousand
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1108,8 +1011,6 @@ This repository showcases various advanced techniques for Retrieval-Augmented Ge
 
 **Topics**：agentic-rag, ai, embeddings, generative-ai, gpt, langchain, llama-index, llm, llms, machine-learning, nlp, openai, python, rag, retrieval-augmented-generation, semantic-search, tutorials, vector-database
 
-
-
 ---
 
 ### 40. fchollet/deep-learning-with-python-notebooks
@@ -1135,8 +1036,6 @@ Jupyter notebooks for the code samples of the book "Deep Learning with Python"
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1164,8 +1063,6 @@ FiveThirtyEight 文章和图形背后的数据和代码
 
 **Topics**：data
 
-
-
 ---
 
 ### 42. shap/shap
@@ -1191,8 +1088,6 @@ A game theoretic approach to explain the output of any machine learning model.
 
 
 **Topics**：deep-learning, explainability, gradient-boosting, interpretability, machine-learning, shap, shapley
-
-
 
 ---
 
@@ -1220,8 +1115,6 @@ Implementation of Reinforcement Learning Algorithms. Python, OpenAI Gym, Tensorf
 
 **Topics**：-
 
-
-
 ---
 
 ### 44. trekhleb/homemade-machine-learning
@@ -1247,8 +1140,6 @@ Implementation of Reinforcement Learning Algorithms. Python, OpenAI Gym, Tensorf
 
 
 **Topics**：algorithm, jupyter, jupyter-notebook, machine-learning, machine-learning-algorithms, machinelearning, python
-
-
 
 ---
 
@@ -1276,8 +1167,6 @@ Repository to store sample python programs for python learning
 
 **Topics**：jupyter, jupyter-notebook, jupyter-notebooks, jupyter-tutorial, numpy, numpy-arrays, numpy-tutorial, pandas, pandas-dataframe, pandas-tutorial, python, python-pandas, python-tutorial, python-tutorials
 
-
-
 ---
 
 ### 46. MLEveryday/100-Days-Of-ML-Code
@@ -1304,8 +1193,6 @@ ML 代码 100 天英文版
 
 **Topics**：100-days-of-ml-code, chinese-simplified, deep-learning, infographics, jupyter-notebook, keras, machine-learning, python, supervised-learning, tensorflow, tutorial, unsupervised-learning
 
-
-
 ---
 
 ### 47. zergtant/pytorch-handbook
@@ -1329,9 +1216,6 @@ pytorch handbook是一本开源的书籍，目标是帮助那些希望和使用P
 
 
 **Topics**：deep-learning, machine-learning, neural-network, pytorch, pytorch-handbook, pytorch-tutorials
-
-**中文Topics**：深度学习, 机器学习, 神经网络, pytorch, pytorch 手册, pytorch 教程
-
 
 ---
 
@@ -1357,9 +1241,6 @@ pytorch handbook是一本开源的书籍，目标是帮助那些希望和使用P
 
 **Topics**：cookbook, llm
 
-**中文Topics**：食谱, llm
-
-
 ---
 
 ### 49. fengdu78/lihang-code
@@ -1383,8 +1264,6 @@ pytorch handbook是一本开源的书籍，目标是帮助那些希望和使用P
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1412,8 +1291,6 @@ A simple screen parsing tool towards pure vision based GUI agent
 
 **Topics**：-
 
-
-
 ---
 
 ### 51. norvig/pytudes
@@ -1439,8 +1316,6 @@ Python 程序通常很短，具有相当大的难度，以完善特定技能。
 
 
 **Topics**：demonstrate-skills, practice, programming, python, python-3
-
-
 
 ---
 
@@ -1468,8 +1343,6 @@ Neural Networks: Zero to Hero
 
 **Topics**：-
 
-
-
 ---
 
 ### 53. NirDiamant/GenAI_Agents
@@ -1495,8 +1368,6 @@ Neural Networks: Zero to Hero
 
 
 **Topics**：agentic-ai, agents, ai, ai-agents, autonomous-agents, genai, generative-ai, langchain, langgraph, llm, llms, machine-learning, mcp, multi-agent, multi-agent-systems, openai, python, rag, tutorials
-
-
 
 ---
 
@@ -1524,8 +1395,6 @@ Audiocraft 是一个通过深度学习进行音频处理和生成的库。它具
 
 **Topics**：-
 
-
-
 ---
 
 ### 55. ShusenTang/Dive-into-DL-PyTorch
@@ -1549,9 +1418,6 @@ Audiocraft 是一个通过深度学习进行音频处理和生成的库。它具
 
 
 **Topics**：computer-vision, d2l, deep-learning, deep-learning-tutorial, natural-language-processing, pytorch, pytorch-tutorial
-
-**中文Topics**：计算机视觉, d2l, 深度学习, 深度学习教程, 自然语言处理, pytorch, pytorch 教程
-
 
 ---
 
@@ -1579,8 +1445,6 @@ Code for Machine Learning for Algorithmic Trading, 2nd edition.
 
 **Topics**：artificial-intelligence, data-science, deep-learning, finance, investment, investment-strategies, machine-learning, ml4t-workflow, synthetic-data, trading, trading-agent, trading-strategies
 
-
-
 ---
 
 ### 57. rlabbe/Kalman-and-Bayesian-Filters-in-Python
@@ -1607,8 +1471,6 @@ Kalman Filter book using Jupyter Notebook. Focuses on building intuition and exp
 
 **Topics**：-
 
-
-
 ---
 
 ### 58. AccumulateMore/CV
@@ -1632,9 +1494,6 @@ Kalman Filter book using Jupyter Notebook. Focuses on building intuition and exp
 
 
 **Topics**：agent, agents, book, chinese, computer-vision, cv, deep-learning, jupyter-notebook, llm, llms, machine-learning, natural-language-processing, nlp, notebook, python, rag
-
-**中文Topics**：代理人, 代理人, 书, 中国人, 计算机视觉, cv, 深度学习, jupyter笔记本, llm, 勒姆斯, 机器学习, 自然语言处理, nlp, 笔记本, python, rag
-
 
 ---
 
@@ -1662,8 +1521,6 @@ Anthropic的教育课程
 
 **Topics**：-
 
-
-
 ---
 
 ### 60. guipsamora/pandas_exercises
@@ -1689,8 +1546,6 @@ Practice your pandas skills!
 
 
 **Topics**：jupyter-notebooks, pandas, pandas-tutorial, python-pandas
-
-
 
 ---
 
@@ -1718,8 +1573,6 @@ Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.
 
 **Topics**：deep-learning, machine-learning, pytorch
 
-
-
 ---
 
 ### 62. AI4Finance-Foundation/FinGPT
@@ -1745,8 +1598,6 @@ FinGPT：开源金融大语言模型！  革新 🔥 我们在 HuggingFace 上�
 
 
 **Topics**：chatgpt, finance, fingpt, fintech, large-language-models, machine-learning, nlp, prompt-engineering, pytorch, reinforcement-learning, robo-advisor, sentiment-analysis, technical-analysis
-
-
 
 ---
 
@@ -1774,8 +1625,6 @@ End-to-end, code-first tutorials for building production-grade GenAI agents. Fro
 
 **Topics**：agent, agent-framework, agentic-ai, agents, ai-agents, deployment, genai, generative-ai, langgraph, llm, llms, mcp, mlops, multi-agent-systems, observability, production, python, rag, tutorials
 
-
-
 ---
 
 ### 64. NLP-LOVE/ML-NLP
@@ -1799,9 +1648,6 @@ End-to-end, code-first tutorials for building production-grade GenAI agents. Fro
 
 
 **Topics**：deep-learning, machine-learning, nlp
-
-**中文Topics**：深度学习, 机器学习, nlp
-
 
 ---
 
@@ -1829,8 +1675,6 @@ This open-source curriculum introduces the fundamentals of Model Context Protoco
 
 **Topics**：csharp, java, javascript, javascript-applications, mcp, mcp-client, mcp-security, mcp-server, model, model-context-protocol, modelcontextprotocol, python, rust, typescript
 
-
-
 ---
 
 ### 66. guidance-ai/guidance
@@ -1856,8 +1700,6 @@ A guidance language for controlling large language models.
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -1885,8 +1727,6 @@ A collection of various deep learning architectures, models, and tips
 
 **Topics**：-
 
-
-
 ---
 
 ### 68. bloc97/Anime4K
@@ -1913,8 +1753,6 @@ A High-Quality Real Time Upscaler for Anime Video
 
 **Topics**：anime, anime-upscaling, anime4k, cnn, computer-graphics, convolutional-neural-networks, denoising-algorithms, neural-networks, super-resolution, upsampling, upscaling, video, video-processing
 
-
-
 ---
 
 ### 69. Mikoto10032/DeepLearning
@@ -1938,9 +1776,6 @@ A High-Quality Real Time Upscaler for Anime Video
 
 
 **Topics**：cnn, deep-learning, deeplearning, gan, gcn, kaggle, machine-learning, machinelearning, mxnet, pytorch, rnn, tensorflow
-
-**中文Topics**：美国有线电视新闻网, 深度学习, 深度学习, 两个都, 甘肃, 卡格尔, 机器学习, 机器学习, MX网, pytorch, rn, tensorflow
-
 
 ---
 
@@ -1968,8 +1803,6 @@ Sample code and notebooks for Generative AI on Google Cloud, with Gemini Enterpr
 
 **Topics**：agents, gcp, gemini, gemini-api, gen-ai, generative-ai, google, google-cloud, google-gemini, langchain, large-language-models, llm, vertex-ai, vertex-ai-gemini-api, vertexai
 
-
-
 ---
 
 ### 71. facebookresearch/sam2
@@ -1995,8 +1828,6 @@ The repository provides code for running inference with the Meta Segment Anythin
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2024,8 +1855,6 @@ AirLLM 70B inference with single 4GB GPU
 
 **Topics**：chinese-llm, chinese-nlp, finetune, generative-ai, instruct-gpt, instruction-set, llama, llm, lora, open-models, open-source, open-source-models, qlora
 
-
-
 ---
 
 ### 73. google-gemini/gemini-fullstack-langgraph-quickstart
@@ -2051,8 +1880,6 @@ Get started with building Fullstack Agents using Gemini 2.5 and LangGraph
 
 
 **Topics**：gemini, gemini-api
-
-
 
 ---
 
@@ -2080,8 +1907,6 @@ Welcome to the Llama Cookbook! This is your go to guide for Building with Llama:
 
 **Topics**：ai, finetuning, langchain, llama, llama2, llm, machine-learning, python, pytorch, vllm
 
-
-
 ---
 
 ### 75. tloen/alpaca-lora
@@ -2107,8 +1932,6 @@ Instruct-tune LLaMA on consumer hardware
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2136,8 +1959,6 @@ Qwen3-VL是阿里云Qwen团队开发的多模态大语言模型系列。
 
 **Topics**：-
 
-
-
 ---
 
 ### 77. mahmoud/awesome-python-applications
@@ -2163,8 +1984,6 @@ Qwen3-VL是阿里云Qwen团队开发的多模态大语言模型系列。
 
 
 **Topics**：application, audio, education, game, graphics, gui, productivity, python, science, video
-
-
 
 ---
 
@@ -2192,8 +2011,6 @@ Examples and guides for using the Gemini API
 
 **Topics**：gemini, gemini-api
 
-
-
 ---
 
 ### 79. jupyter/notebook
@@ -2219,8 +2036,6 @@ Jupyter 交互式笔记本
 
 
 **Topics**：closember, jupyter, jupyter-notebook, notebook
-
-
 
 ---
 
@@ -2248,8 +2063,6 @@ Jupyter 交互式笔记本
 
 **Topics**：backtest, bitcoin, blockchain, deep-learning, fintech, funds, machine-learning, pytrade, qlib, quant-trade, quant-trader, quantitative-finance, quantitative-trading, quantization, strategies, trade-bot, trademarks
 
-
-
 ---
 
 ### 81. microsoft/IoT-For-Beginners
@@ -2276,8 +2089,6 @@ Jupyter 交互式笔记本
 
 **Topics**：cpp, hacktoberfest, iot, iot-device, iot-edge, microcontroller, microsoft-for-beginners, python, raspberry-pi, rpi
 
-
-
 ---
 
 ### 82. datawhalechina/leedl-tutorial
@@ -2301,9 +2112,6 @@ Jupyter 交互式笔记本
 
 
 **Topics**：bert, chatgpt, cnn, deep-learning, diffusion, gan, leedl-tutorial, machine-learning, network-compression, pruning, reinforcement-learning, rnn, self-attention, transfer-learning, transformer, tutorial
-
-**中文Topics**：bert, chatgpt, cnn, deep-learning, diffusion, gan, leedl-tutorial, machine-learning, network-compression, pruning, reinforcement-learning, rnn, self-attention, transfer-learning, transformer, tutorial
-
 
 ---
 
@@ -2331,8 +2139,6 @@ Jupyter 交互式笔记本
 
 **Topics**：deep-learning, deep-learning-tutorial, python, tensorflow
 
-
-
 ---
 
 ### 84. aws/amazon-sagemaker-examples
@@ -2358,8 +2164,6 @@ Example 📓 Jupyter notebooks that demonstrate how to build, train, and deploy 
 
 
 **Topics**：aws, data-science, deep-learning, examples, inference, jupyter-notebook, machine-learning, mlops, reinforcement-learning, sagemaker, training
-
-
 
 ---
 
@@ -2387,8 +2191,6 @@ A series of Jupyter notebooks that walk you through the fundamentals of Machine 
 
 **Topics**：-
 
-
-
 ---
 
 ### 86. graykode/nlp-tutorial
@@ -2415,8 +2217,6 @@ Natural Language Processing Tutorial for Deep Learning Researchers
 
 **Topics**：attention, bert, natural-language-processing, nlp, paper, pytorch, tensorflow, transformer, tutorial
 
-
-
 ---
 
 ### 87. Infrasys-AI/AISystem
@@ -2440,9 +2240,6 @@ AISystem 主要是指AI系统，包括AI芯片、AI编译器、AI推理和训练
 
 
 **Topics**：ai, aiinfra, aisys, dlsys, mlsys
-
-**中文Topics**：ai, 艾因弗拉, 艾西斯, 迪尔系统, 米系统
-
 
 ---
 
@@ -2470,8 +2267,6 @@ Kubernetes 社区内容
 
 **Topics**：kubernetes
 
-
-
 ---
 
 ### 89. WongKinYiu/yolov7
@@ -2497,8 +2292,6 @@ Implementation of paper - YOLOv7: Trainable bag-of-freebies sets new state-of-th
 
 
 **Topics**：darknet, pytorch, scaled-yolov4, yolor, yolov3, yolov4, yolov7
-
-
 
 ---
 
@@ -2526,8 +2319,6 @@ FinRL®：金融强化学习。 🔥
 
 **Topics**：algorithmic-trading, deep-reinforcement-learning, drl-algorithms, drl-framework, drl-trading-agents, finance, fintech, multi-agent-learning, openai-gym, pythorch, stock-markets, stock-trading, tensorflow2, trading-tasks
 
-
-
 ---
 
 ### 91. IDEA-Research/Grounded-Segment-Anything
@@ -2553,8 +2344,6 @@ Grounded SAM：将 Grounding DINO 与 Segment Anything 和稳定扩散及识别 
 
 
 **Topics**：3d-whole-body-pose-estimation, automatic-labeling-system, caption, data-generation, image-editing, open-vocabulary-detection, open-vocabulary-segmentation, speech
-
-
 
 ---
 
@@ -2582,8 +2371,6 @@ A tiny scalar-valued autograd engine and a neural net library on top of it with 
 
 **Topics**：-
 
-
-
 ---
 
 ### 93. camenduru/stable-diffusion-webui-colab
@@ -2609,8 +2396,6 @@ stable diffusion webui colab
 
 
 **Topics**：ai, ai-art, colab, colab-notebook, colaboratory, deep-learning, dreambooth, gradio, image-generation, img2img, lora, pytorch, stable-diffusion, stable-diffusion-web-ui, stable-diffusion-webui, t2v, text2video, texttovideo, txt2img
-
-
 
 ---
 
@@ -2638,8 +2423,6 @@ This repository contains the source code for the paper First Order Motion Model 
 
 **Topics**：deep-learning, generative-model, image-animation, motion-retargeting
 
-
-
 ---
 
 ### 95. NVIDIA/DeepLearningExamples
@@ -2665,9 +2448,6 @@ State-of-the-Art Deep Learning scripts organized by models - easy to train and d
 
 
 **Topics**：computer-vision, deep-learning, drug-discovery, forecasting, large-language-models, mxnet, nlp, paddlepaddle, pytorch, recommender-systems, speech-recognition, speech-synthesis, tensorflow, tensorflow2, translation
-
-**中文Topics**：计算机视觉, 深度学习, 药物发现, 预测, 大语言模型, MX网, nlp, 桨桨, pytorch, 推荐系统, 语音识别, 语音合成, tensorflow, 张量流2, 翻译
-
 
 ---
 
@@ -2695,8 +2475,6 @@ Companion webpage to the book "Mathematics For Machine Learning"
 
 **Topics**：-
 
-
-
 ---
 
 ### 97. chiphuyen/aie-book
@@ -2722,8 +2500,6 @@ Companion webpage to the book "Mathematics For Machine Learning"
 
 
 **Topics**：-
-
-
 
 ---
 
@@ -2751,8 +2527,6 @@ This repository contains implementations and illustrative code to accompany Deep
 
 **Topics**：-
 
-
-
 ---
 
 ### 99. DataTalksClub/mlops-zoomcamp
@@ -2779,8 +2553,6 @@ DataTalks.Club 提供的免费 MLOps 课程
 
 **Topics**：machine-learning, mlops, model-deployment, model-monitoring, workflow-orchestration
 
-
-
 ---
 
 ### 100. dragen1860/Deep-Learning-with-TensorFlow-book
@@ -2806,8 +2578,6 @@ DataTalks.Club 提供的免费 MLOps 课程
 
 
 **Topics**：book, deeplearning, machinelearning, opensource, python, pytorch, tensorflow, tensorflow2
-
-
 
 ---
 
