@@ -1,41 +1,15 @@
 # ⭐⭐ 非常热门 - 第 18 页
 
 > ⭐⭐ 非常热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2006** 个项目
+共收录 **2005** 个项目
 （第 18/21 页）
 
 ## 项目列表
 
 
-### 1701. micro/go-micro
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/micro/go-micro](https://github.com/micro/go-micro) |
-| ⭐ Stars | 22761 |
-| 🍴 Forks | 2404 |
-| 👀 Watchers | 22761 |
-| 📝 Open Issues | 2 |
-| 💻 主语言 | Go |
-| 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2015-01-13 |
-| 🔄 最后更新 | 2026-06-05 |
-| 📜 License | Apache-2.0 |
-
-**简介**：
-A Go microservices framework for AI agents
-
-**中文简介**：
-用于 AI 代理的 Go 微服务框架
-
-
-**Topics**：distributed-systems, go, golang, micro, microservices, rpc
-
----
-
-### 1702. felixrieseberg/windows95
+### 1701. felixrieseberg/windows95
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ A Go microservices framework for AI agents
 
 ---
 
-### 1703. toon-format/toon
+### 1702. toon-format/toon
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ A Go microservices framework for AI agents
 
 ---
 
-### 1704. mislav/hub
+### 1703. mislav/hub
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ A command-line tool that makes git easier to use with GitHub.
 
 ---
 
-### 1705. renovatebot/renovate
+### 1704. renovatebot/renovate
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ Renovate CLI 主页：Mend.io 的跨平台依赖自动化
 
 ---
 
-### 1706. react-grid-layout/react-grid-layout
+### 1705. react-grid-layout/react-grid-layout
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ A draggable and resizable grid layout with responsive breakpoints, for React.
 
 ---
 
-### 1707. qeeqbox/social-analyzer
+### 1706. qeeqbox/social-analyzer
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ API、CLI 和 Web 应用程序，用于在 1000 个社交媒体\网站中分析�
 
 ---
 
-### 1708. markerikson/react-redux-links
+### 1707. markerikson/react-redux-links
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +191,7 @@ Curated tutorial and resource links I've collected on React, Redux, ES6, and mor
 
 ---
 
-### 1709. livewire/livewire
+### 1708. livewire/livewire
 
 | 属性 | 信息 |
 |---|---|
@@ -243,7 +217,7 @@ Laravel 的全栈框架，可以消除构建动态 UI 的痛苦。
 
 ---
 
-### 1710. SuperClaude-Org/SuperClaude_Framework
+### 1709. SuperClaude-Org/SuperClaude_Framework
 
 | 属性 | 信息 |
 |---|---|
@@ -269,7 +243,7 @@ A configuration framework that enhances Claude Code with specialized commands, c
 
 ---
 
-### 1711. cjpais/Handy
+### 1710. cjpais/Handy
 
 | 属性 | 信息 |
 |---|---|
@@ -295,7 +269,7 @@ A free, open source, and extensible speech-to-text application that works comple
 
 ---
 
-### 1712. valyala/fasthttp
+### 1711. valyala/fasthttp
 
 | 属性 | 信息 |
 |---|---|
@@ -321,7 +295,7 @@ Go 的快速 HTTP 包。专为高性能而调整。热路径中的内存分配�
 
 ---
 
-### 1713. vercel/pkg
+### 1712. vercel/pkg
 
 | 属性 | 信息 |
 |---|---|
@@ -347,7 +321,7 @@ Package your Node.js project into an executable
 
 ---
 
-### 1714. microsoft/unilm
+### 1713. microsoft/unilm
 
 | 属性 | 信息 |
 |---|---|
@@ -373,7 +347,7 @@ Large-scale Self-supervised Pre-training Across Tasks, Languages, and Modalities
 
 ---
 
-### 1715. jasontaylordev/CleanArchitecture
+### 1714. jasontaylordev/CleanArchitecture
 
 | 属性 | 信息 |
 |---|---|
@@ -399,7 +373,7 @@ ASP.NET Core 的干净架构解决方案模板
 
 ---
 
-### 1716. darkreader/darkreader
+### 1715. darkreader/darkreader
 
 | 属性 | 信息 |
 |---|---|
@@ -425,7 +399,7 @@ Dark Reader Chrome 和 Firefox 扩展
 
 ---
 
-### 1717. fouber/blog
+### 1716. fouber/blog
 
 | 属性 | 信息 |
 |---|---|
@@ -449,7 +423,7 @@ Dark Reader Chrome 和 Firefox 扩展
 
 ---
 
-### 1718. PrefectHQ/prefect
+### 1717. PrefectHQ/prefect
 
 | 属性 | 信息 |
 |---|---|
@@ -475,7 +449,7 @@ Prefect 是一个工作流程编排框架，用于在 Python 中构建弹性数�
 
 ---
 
-### 1719. RealKai42/qwerty-learner
+### 1718. RealKai42/qwerty-learner
 
 | 属性 | 信息 |
 |---|---|
@@ -501,7 +475,7 @@ Prefect 是一个工作流程编排框架，用于在 Python 中构建弹性数�
 
 ---
 
-### 1720. mkdocs/mkdocs
+### 1719. mkdocs/mkdocs
 
 | 属性 | 信息 |
 |---|---|
@@ -527,7 +501,7 @@ Project documentation with Markdown.
 
 ---
 
-### 1721. OpenListTeam/OpenList
+### 1720. OpenListTeam/OpenList
 
 | 属性 | 信息 |
 |---|---|
@@ -553,7 +527,7 @@ A new AList Fork to Anti Trust Crisis
 
 ---
 
-### 1722. apify/crawlee
+### 1721. apify/crawlee
 
 | 属性 | 信息 |
 |---|---|
@@ -579,7 +553,7 @@ Crawlee——一个用于 Node.js 的网络抓取和浏览器自动化库，用�
 
 ---
 
-### 1723. AIDC-AI/Pixelle-Video
+### 1722. AIDC-AI/Pixelle-Video
 
 | 属性 | 信息 |
 |---|---|
@@ -605,7 +579,7 @@ Crawlee——一个用于 Node.js 的网络抓取和浏览器自动化库，用�
 
 ---
 
-### 1724. ovity/octotree
+### 1723. ovity/octotree
 
 | 属性 | 信息 |
 |---|---|
@@ -631,7 +605,7 @@ GitHub 上的类固醇
 
 ---
 
-### 1725. copy/v86
+### 1724. copy/v86
 
 | 属性 | 信息 |
 |---|---|
@@ -657,7 +631,7 @@ x86 PC 模拟器和 x86-to-wasm JIT，在浏览器中运行
 
 ---
 
-### 1726. matomo-org/matomo
+### 1725. matomo-org/matomo
 
 | 属性 | 信息 |
 |---|---|
@@ -683,7 +657,7 @@ Empowering People Ethically 🚀 — Matomo is hiring! Join us → https://matom
 
 ---
 
-### 1727. redis/go-redis
+### 1726. redis/go-redis
 
 | 属性 | 信息 |
 |---|---|
@@ -709,7 +683,7 @@ Redis Go 客户端
 
 ---
 
-### 1728. mlc-ai/mlc-llm
+### 1727. mlc-ai/mlc-llm
 
 | 属性 | 信息 |
 |---|---|
@@ -735,7 +709,7 @@ Universal LLM Deployment Engine with ML Compilation
 
 ---
 
-### 1729. PromtEngineer/localGPT
+### 1728. PromtEngineer/localGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -761,7 +735,7 @@ Chat with your documents on your local device using GPT models. No data leaves y
 
 ---
 
-### 1730. simdjson/simdjson
+### 1729. simdjson/simdjson
 
 | 属性 | 信息 |
 |---|---|
@@ -787,7 +761,7 @@ Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js 
 
 ---
 
-### 1731. HandBrake/HandBrake
+### 1730. HandBrake/HandBrake
 
 | 属性 | 信息 |
 |---|---|
@@ -813,7 +787,7 @@ HandBrake 的开发存储库
 
 ---
 
-### 1732. fullcalendar/fullcalendar
+### 1731. fullcalendar/fullcalendar
 
 | 属性 | 信息 |
 |---|---|
@@ -839,7 +813,7 @@ JavaScript 中的全尺寸拖放事件日历
 
 ---
 
-### 1733. pedronauck/docz
+### 1732. pedronauck/docz
 
 | 属性 | 信息 |
 |---|---|
@@ -865,7 +839,7 @@ JavaScript 中的全尺寸拖放事件日历
 
 ---
 
-### 1734. joonspk-research/generative_agents
+### 1733. joonspk-research/generative_agents
 
 | 属性 | 信息 |
 |---|---|
@@ -891,7 +865,7 @@ Generative Agents: Interactive Simulacra of Human Behavior
 
 ---
 
-### 1735. blader/humanizer
+### 1734. blader/humanizer
 
 | 属性 | 信息 |
 |---|---|
@@ -917,7 +891,7 @@ Claude Code技能可从文本中消除人工智能生成的书写痕迹
 
 ---
 
-### 1736. 4ian/GDevelop
+### 1735. 4ian/GDevelop
 
 | 属性 | 信息 |
 |---|---|
@@ -943,7 +917,7 @@ Claude Code技能可从文本中消除人工智能生成的书写痕迹
 
 ---
 
-### 1737. OthmanAdi/planning-with-files
+### 1736. OthmanAdi/planning-with-files
 
 | 属性 | 信息 |
 |---|---|
@@ -969,7 +943,7 @@ Claude Code 技能实现了 Manus 风格的持久降价计划——20 亿美元�
 
 ---
 
-### 1738. jlmakes/scrollreveal
+### 1737. jlmakes/scrollreveal
 
 | 属性 | 信息 |
 |---|---|
@@ -995,7 +969,7 @@ Animate elements as they scroll into view.
 
 ---
 
-### 1739. eclipse-theia/theia
+### 1738. eclipse-theia/theia
 
 | 属性 | 信息 |
 |---|---|
@@ -1021,7 +995,7 @@ Eclipse Theia 是一个用 TypeScript 实现的云和桌面 IDE 框架。
 
 ---
 
-### 1740. AiHubCN/Awesome-Chinese-LLM
+### 1739. AiHubCN/Awesome-Chinese-LLM
 
 | 属性 | 信息 |
 |---|---|
@@ -1045,7 +1019,7 @@ Eclipse Theia 是一个用 TypeScript 实现的云和桌面 IDE 框架。
 
 ---
 
-### 1741. lxgw/LxgwWenKai
+### 1740. lxgw/LxgwWenKai
 
 | 属性 | 信息 |
 |---|---|
@@ -1071,7 +1045,7 @@ An unprofessional open-source Chinese font derived from Fontworks' Klee One. 一
 
 ---
 
-### 1742. balderdashy/sails
+### 1741. balderdashy/sails
 
 | 属性 | 信息 |
 |---|---|
@@ -1097,7 +1071,7 @@ Node.js 的实时 MVC 框架
 
 ---
 
-### 1743. BuilderIO/gpt-crawler
+### 1742. BuilderIO/gpt-crawler
 
 | 属性 | 信息 |
 |---|---|
@@ -1123,7 +1097,7 @@ Crawl a site to generate knowledge files to create your own custom GPT from a UR
 
 ---
 
-### 1744. Devolutions/UniGetUI
+### 1743. Devolutions/UniGetUI
 
 | 属性 | 信息 |
 |---|---|
@@ -1149,7 +1123,7 @@ UniGetUI：包管理器的图形界面。可以被描述为一个包管理器来
 
 ---
 
-### 1745. humanlayer/12-factor-agents
+### 1744. humanlayer/12-factor-agents
 
 | 属性 | 信息 |
 |---|---|
@@ -1175,7 +1149,7 @@ What are the principles we can use to build LLM-powered software that is actuall
 
 ---
 
-### 1746. QL-Win/QuickLook
+### 1745. QL-Win/QuickLook
 
 | 属性 | 信息 |
 |---|---|
@@ -1201,7 +1175,7 @@ Bring macOS “Quick Look” feature to Windows
 
 ---
 
-### 1747. m-bain/whisperX
+### 1746. m-bain/whisperX
 
 | 属性 | 信息 |
 |---|---|
@@ -1227,7 +1201,7 @@ WhisperX：带有字级时间戳（和二值化）的自动语音识别
 
 ---
 
-### 1748. ahujasid/blender-mcp
+### 1747. ahujasid/blender-mcp
 
 | 属性 | 信息 |
 |---|---|
@@ -1251,7 +1225,7 @@ WhisperX：带有字级时间戳（和二值化）的自动语音识别
 
 ---
 
-### 1749. karpathy/llm-council
+### 1748. karpathy/llm-council
 
 | 属性 | 信息 |
 |---|---|
@@ -1277,7 +1251,7 @@ LLM 委员会共同努力回答您最棘手的问题
 
 ---
 
-### 1750. tailwindlabs/heroicons
+### 1749. tailwindlabs/heroicons
 
 | 属性 | 信息 |
 |---|---|
@@ -1303,7 +1277,7 @@ A set of free MIT-licensed high-quality SVG icons for UI development.
 
 ---
 
-### 1751. xiaojieonly/Ehviewer_CN_SXJ
+### 1750. xiaojieonly/Ehviewer_CN_SXJ
 
 | 属性 | 信息 |
 |---|---|
@@ -1327,7 +1301,7 @@ ehviewer，用爱发电，快乐前行
 
 ---
 
-### 1752. garrytan/gbrain
+### 1751. garrytan/gbrain
 
 | 属性 | 信息 |
 |---|---|
@@ -1353,7 +1327,7 @@ Garry's Opinionated OpenClaw/Hermes Agent Brain
 
 ---
 
-### 1753. js-cookie/js-cookie
+### 1752. js-cookie/js-cookie
 
 | 属性 | 信息 |
 |---|---|
@@ -1379,7 +1353,7 @@ A simple, lightweight JavaScript API for handling cookies, client-side.
 
 ---
 
-### 1754. ogham/exa
+### 1753. ogham/exa
 
 | 属性 | 信息 |
 |---|---|
@@ -1405,7 +1379,7 @@ A modern replacement for ‘ls’.
 
 ---
 
-### 1755. shimohq/chinese-programmer-wrong-pronunciation
+### 1754. shimohq/chinese-programmer-wrong-pronunciation
 
 | 属性 | 信息 |
 |---|---|
@@ -1429,7 +1403,7 @@ A modern replacement for ‘ls’.
 
 ---
 
-### 1756. pure-admin/vue-pure-admin
+### 1755. pure-admin/vue-pure-admin
 
 | 属性 | 信息 |
 |---|---|
@@ -1453,7 +1427,7 @@ A modern replacement for ‘ls’.
 
 ---
 
-### 1757. lensapp/lens
+### 1756. lensapp/lens
 
 | 属性 | 信息 |
 |---|---|
@@ -1479,7 +1453,7 @@ Lens——世界运行 Kubernetes 的方式
 
 ---
 
-### 1758. jaredhanson/passport
+### 1757. jaredhanson/passport
 
 | 属性 | 信息 |
 |---|---|
@@ -1505,7 +1479,7 @@ Node.js 的简单、不显眼的身份验证。
 
 ---
 
-### 1759. quozd/awesome-dotnet
+### 1758. quozd/awesome-dotnet
 
 | 属性 | 信息 |
 |---|---|
@@ -1531,7 +1505,7 @@ A collection of awesome .NET libraries, tools, frameworks and software
 
 ---
 
-### 1760. thangchung/awesome-dotnet-core
+### 1759. thangchung/awesome-dotnet-core
 
 | 属性 | 信息 |
 |---|---|
@@ -1557,7 +1531,7 @@ A collection of awesome .NET libraries, tools, frameworks and software
 
 ---
 
-### 1761. brettwooldridge/HikariCP
+### 1760. brettwooldridge/HikariCP
 
 | 属性 | 信息 |
 |---|---|
@@ -1583,7 +1557,7 @@ A collection of awesome .NET libraries, tools, frameworks and software
 
 ---
 
-### 1762. Max-Eee/NeoPass
+### 1761. Max-Eee/NeoPass
 
 | 属性 | 信息 |
 |---|---|
@@ -1609,7 +1583,7 @@ Your Essential Exam Companion for the Iamneo Portal & NPTEL Exams Disguised as N
 
 ---
 
-### 1763. notable/notable
+### 1762. notable/notable
 
 | 属性 | 信息 |
 |---|---|
@@ -1635,7 +1609,7 @@ The Markdown-based note-taking app that doesn't suck.
 
 ---
 
-### 1764. wandb/openui
+### 1763. wandb/openui
 
 | 属性 | 信息 |
 |---|---|
@@ -1661,7 +1635,7 @@ OpenUI 让您可以发挥想象力来描述 UI，然后查看它的实时渲染�
 
 ---
 
-### 1765. browserbase/stagehand
+### 1764. browserbase/stagehand
 
 | 属性 | 信息 |
 |---|---|
@@ -1687,7 +1661,7 @@ The SDK For Browser Agents
 
 ---
 
-### 1766. Donchitos/Claude-Code-Game-Studios
+### 1765. Donchitos/Claude-Code-Game-Studios
 
 | 属性 | 信息 |
 |---|---|
@@ -1713,7 +1687,7 @@ Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skill
 
 ---
 
-### 1767. beekeeper-studio/beekeeper-studio
+### 1766. beekeeper-studio/beekeeper-studio
 
 | 属性 | 信息 |
 |---|---|
@@ -1739,7 +1713,7 @@ Modern and easy to use SQL client for MySQL, Postgres, SQLite, SQL Server, and m
 
 ---
 
-### 1768. ipfs/ipfs
+### 1767. ipfs/ipfs
 
 | 属性 | 信息 |
 |---|---|
@@ -1765,7 +1739,7 @@ Peer-to-peer hypermedia protocol
 
 ---
 
-### 1769. redux-saga/redux-saga
+### 1768. redux-saga/redux-saga
 
 | 属性 | 信息 |
 |---|---|
@@ -1791,7 +1765,7 @@ Redux 应用程序的替代副作用模型
 
 ---
 
-### 1770. Delgan/loguru
+### 1769. Delgan/loguru
 
 | 属性 | 信息 |
 |---|---|
@@ -1817,7 +1791,7 @@ Python 日志记录变得（愚蠢地）简单
 
 ---
 
-### 1771. vectordotdev/vector
+### 1770. vectordotdev/vector
 
 | 属性 | 信息 |
 |---|---|
@@ -1843,7 +1817,7 @@ A high-performance observability data pipeline.
 
 ---
 
-### 1772. coze-dev/coze-studio
+### 1771. coze-dev/coze-studio
 
 | 属性 | 信息 |
 |---|---|
@@ -1869,7 +1843,7 @@ An AI agent development platform with all-in-one visual tools, simplifying agent
 
 ---
 
-### 1773. MaaAssistantArknights/MaaAssistantArknights
+### 1772. MaaAssistantArknights/MaaAssistantArknights
 
 | 属性 | 信息 |
 |---|---|
@@ -1895,7 +1869,7 @@ An AI agent development platform with all-in-one visual tools, simplifying agent
 
 ---
 
-### 1774. basarat/typescript-book
+### 1773. basarat/typescript-book
 
 | 属性 | 信息 |
 |---|---|
@@ -1921,7 +1895,7 @@ An AI agent development platform with all-in-one visual tools, simplifying agent
 
 ---
 
-### 1775. terrastruct/d2
+### 1774. terrastruct/d2
 
 | 属性 | 信息 |
 |---|---|
@@ -1947,7 +1921,7 @@ D2 是一种现代图表脚本语言，可将文本转换为图表。
 
 ---
 
-### 1776. 1Panel-dev/MaxKB
+### 1775. 1Panel-dev/MaxKB
 
 | 属性 | 信息 |
 |---|---|
@@ -1973,7 +1947,7 @@ D2 是一种现代图表脚本语言，可将文本转换为图表。
 
 ---
 
-### 1777. wekan/wekan
+### 1776. wekan/wekan
 
 | 属性 | 信息 |
 |---|---|
@@ -1999,7 +1973,7 @@ The Open Source kanban, built with Meteor. GitHub issues/PRs are only for FLOSS 
 
 ---
 
-### 1778. kenjihiranabe/The-Art-of-Linear-Algebra
+### 1777. kenjihiranabe/The-Art-of-Linear-Algebra
 
 | 属性 | 信息 |
 |---|---|
@@ -2025,7 +1999,7 @@ Graphic notes on Gilbert Strang's "Linear Algebra for Everyone"
 
 ---
 
-### 1779. AccumulateMore/CV
+### 1778. AccumulateMore/CV
 
 | 属性 | 信息 |
 |---|---|
@@ -2049,7 +2023,7 @@ Graphic notes on Gilbert Strang's "Linear Algebra for Everyone"
 
 ---
 
-### 1780. python/mypy
+### 1779. python/mypy
 
 | 属性 | 信息 |
 |---|---|
@@ -2075,7 +2049,7 @@ Python 的可选静态类型
 
 ---
 
-### 1781. jquense/yup
+### 1780. jquense/yup
 
 | 属性 | 信息 |
 |---|---|
@@ -2101,7 +2075,7 @@ Dead simple Object schema validation
 
 ---
 
-### 1782. palantir/blueprint
+### 1781. palantir/blueprint
 
 | 属性 | 信息 |
 |---|---|
@@ -2127,7 +2101,7 @@ A React-based UI toolkit for the web
 
 ---
 
-### 1783. djsime1/awesome-flipperzero
+### 1782. djsime1/awesome-flipperzero
 
 | 属性 | 信息 |
 |---|---|
@@ -2153,7 +2127,7 @@ A React-based UI toolkit for the web
 
 ---
 
-### 1784. futurice/android-best-practices
+### 1783. futurice/android-best-practices
 
 | 属性 | 信息 |
 |---|---|
@@ -2179,7 +2153,7 @@ Android 开发的注意事项，作者：Futurice 开发人员
 
 ---
 
-### 1785. air-verse/air
+### 1784. air-verse/air
 
 | 属性 | 信息 |
 |---|---|
@@ -2205,7 +2179,7 @@ Android 开发的注意事项，作者：Futurice 开发人员
 
 ---
 
-### 1786. netbox-community/netbox
+### 1785. netbox-community/netbox
 
 | 属性 | 信息 |
 |---|---|
@@ -2231,7 +2205,7 @@ The premier source of truth powering network automation. Open source under Apach
 
 ---
 
-### 1787. jina-ai/serve
+### 1786. jina-ai/serve
 
 | 属性 | 信息 |
 |---|---|
@@ -2257,7 +2231,7 @@ The premier source of truth powering network automation. Open source under Apach
 
 ---
 
-### 1788. FunAudioLLM/CosyVoice
+### 1787. FunAudioLLM/CosyVoice
 
 | 属性 | 信息 |
 |---|---|
@@ -2283,7 +2257,7 @@ Multi-lingual large voice generation model, providing inference, training and de
 
 ---
 
-### 1789. lucide-icons/lucide
+### 1788. lucide-icons/lucide
 
 | 属性 | 信息 |
 |---|---|
@@ -2309,7 +2283,7 @@ Beautiful & consistent icon toolkit made by the community. Open-source project a
 
 ---
 
-### 1790. anthropics/courses
+### 1789. anthropics/courses
 
 | 属性 | 信息 |
 |---|---|
@@ -2335,7 +2309,7 @@ Anthropic的教育课程
 
 ---
 
-### 1791. EnterpriseQualityCoding/FizzBuzzEnterpriseEdition
+### 1790. EnterpriseQualityCoding/FizzBuzzEnterpriseEdition
 
 | 属性 | 信息 |
 |---|---|
@@ -2361,7 +2335,7 @@ FizzBu​​zz 企业版是 FizzBu​​zz 的一个严肃的实现，由严肃�
 
 ---
 
-### 1792. HeroTransitions/Hero
+### 1791. HeroTransitions/Hero
 
 | 属性 | 信息 |
 |---|---|
@@ -2387,7 +2361,7 @@ Elegant transition library for iOS & tvOS
 
 ---
 
-### 1793. catchorg/Catch2
+### 1792. catchorg/Catch2
 
 | 属性 | 信息 |
 |---|---|
@@ -2413,7 +2387,7 @@ A modern, C++-native, test framework for unit-tests, TDD and BDD - using C++14, 
 
 ---
 
-### 1794. facebook/flow
+### 1793. facebook/flow
 
 | 属性 | 信息 |
 |---|---|
@@ -2439,7 +2413,7 @@ Adds static typing to JavaScript to improve developer productivity and code qual
 
 ---
 
-### 1795. pubkey/rxdb
+### 1794. pubkey/rxdb
 
 | 属性 | 信息 |
 |---|---|
@@ -2465,7 +2439,7 @@ A fast, local first, reactive Database for JavaScript Applications https://rxdb.
 
 ---
 
-### 1796. bevacqua/dragula
+### 1795. bevacqua/dragula
 
 | 属性 | 信息 |
 |---|---|
@@ -2491,7 +2465,7 @@ A fast, local first, reactive Database for JavaScript Applications https://rxdb.
 
 ---
 
-### 1797. google/adk-python
+### 1796. google/adk-python
 
 | 属性 | 信息 |
 |---|---|
@@ -2517,7 +2491,7 @@ An open-source, code-first Python toolkit for building, evaluating, and deployin
 
 ---
 
-### 1798. AnthonyCalandra/modern-cpp-features
+### 1797. AnthonyCalandra/modern-cpp-features
 
 | 属性 | 信息 |
 |---|---|
@@ -2543,7 +2517,7 @@ A cheatsheet of modern C++ language and library features.
 
 ---
 
-### 1799. NVIDIA/NemoClaw
+### 1798. NVIDIA/NemoClaw
 
 | 属性 | 信息 |
 |---|---|
@@ -2569,7 +2543,7 @@ Run agents like Hermes and OpenClaw more securely inside NVIDIA OpenShell with m
 
 ---
 
-### 1800. programthink/books
+### 1799. programthink/books
 
 | 属性 | 信息 |
 |---|---|
@@ -2590,6 +2564,32 @@ Run agents like Hermes and OpenClaw more securely inside NVIDIA OpenShell with m
 
 
 **Topics**：-
+
+---
+
+### 1800. krayin/laravel-crm
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/krayin/laravel-crm](https://github.com/krayin/laravel-crm) |
+| ⭐ Stars | 22713 |
+| 🍴 Forks | 1484 |
+| 👀 Watchers | 22713 |
+| 📝 Open Issues | 132 |
+| 💻 主语言 | Blade |
+| 🔥 热度等级 | very-hot |
+| 📅 创建时间 | 2021-06-05 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | MIT |
+
+**简介**：
+Free & Opensource Laravel CRM solution for SMEs and Enterprises for complete customer lifecycle management.
+
+**中文简介**：
+适用于中小企业和企业的免费开源 Laravel CRM 解决方案，可实现完整的客户生命周期管理。
+
+
+**Topics**：cloud, cloudhosting, crm, crm-multi-tenant-saas, crm-platform, hacktoberfest, laravel, laravel-application, laravel-crm, laravel-framework, laravel-package, opensource, opensource-crm, opensource-crm-framework, php, vue, vuejs
 
 ---
 

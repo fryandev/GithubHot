@@ -1,41 +1,15 @@
 # 💻 Python 热门项目 - 第 11 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2507** 个项目
+共收录 **2508** 个项目
 （第 11/26 页）
 
 ## 项目列表
 
 
-### 1001. langchain-ai/open-swe
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/langchain-ai/open-swe](https://github.com/langchain-ai/open-swe) |
-| ⭐ Stars | 9922 |
-| 🍴 Forks | 1124 |
-| 👀 Watchers | 9922 |
-| 📝 Open Issues | 13 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2025-05-21 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | MIT |
-
-**简介**：
-An Open-Source Asynchronous Coding Agent
-
-**中文简介**：
-开源异步编码代理
-
-
-**Topics**：agent, agents, ai, anthropic, claudecode, llm, llms, openai
-
----
-
-### 1002. bunkerity/bunkerweb
+### 1001. bunkerity/bunkerweb
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ An Open-Source Asynchronous Coding Agent
 
 ---
 
-### 1003. byt3bl33d3r/CrackMapExec
+### 1002. byt3bl33d3r/CrackMapExec
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ A swiss army knife for pentesting networks
 
 ---
 
-### 1004. healthchecks/healthchecks
+### 1003. healthchecks/healthchecks
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ Open-source cron job and background task monitoring service, written in Python &
 
 ---
 
-### 1005. vwxyzjn/cleanrl
+### 1004. vwxyzjn/cleanrl
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ High-quality single file implementation of Deep Reinforcement Learning algorithm
 
 ---
 
-### 1006. scrapinghub/portia
+### 1005. scrapinghub/portia
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ Scrapy 的视觉抓取
 
 ---
 
-### 1007. awslabs/mcp
+### 1006. awslabs/mcp
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ Open source MCP Servers for AWS
 
 ---
 
-### 1008. zyddnys/manga-image-translator
+### 1007. zyddnys/manga-image-translator
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +191,7 @@ Translate manga/image 一键翻译各类图片内文字 https://cotrans.touhou.a
 
 ---
 
-### 1009. aws-cloudformation/aws-cloudformation-templates
+### 1008. aws-cloudformation/aws-cloudformation-templates
 
 | 属性 | 信息 |
 |---|---|
@@ -243,7 +217,7 @@ A collection of useful CloudFormation templates
 
 ---
 
-### 1010. modin-project/modin
+### 1009. modin-project/modin
 
 | 属性 | 信息 |
 |---|---|
@@ -269,7 +243,7 @@ Modin：通过更改一行代码来扩展 Pandas 工作流程
 
 ---
 
-### 1011. princewen/tensorflow_practice
+### 1010. princewen/tensorflow_practice
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +267,7 @@ tensorflow实战练习，包括强化学习、推荐系统、nlp等
 
 ---
 
-### 1012. ctf-wiki/ctf-wiki
+### 1011. ctf-wiki/ctf-wiki
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +293,7 @@ Come and join us, we need you!
 
 ---
 
-### 1013. AirtestProject/Airtest
+### 1012. AirtestProject/Airtest
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +319,7 @@ UI Automation Framework for Games and Apps
 
 ---
 
-### 1014. AIGC-Audio/AudioGPT
+### 1013. AIGC-Audio/AudioGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -371,7 +345,7 @@ AudioGPT：理解和生成语音、音乐、声音和头部说话
 
 ---
 
-### 1015. brightmart/text_classification
+### 1014. brightmart/text_classification
 
 | 属性 | 信息 |
 |---|---|
@@ -397,7 +371,7 @@ all kinds of text classification models and more with deep learning
 
 ---
 
-### 1016. jiaaro/pydub
+### 1015. jiaaro/pydub
 
 | 属性 | 信息 |
 |---|---|
@@ -423,7 +397,7 @@ Manipulate audio with a simple and easy high level interface
 
 ---
 
-### 1017. MVIG-SJTU/AlphaPose
+### 1016. MVIG-SJTU/AlphaPose
 
 | 属性 | 信息 |
 |---|---|
@@ -449,7 +423,7 @@ Real-Time and Accurate Full-Body Multi-Person Pose Estimation&Tracking System
 
 ---
 
-### 1018. QuipNetwork/hashsigs-py
+### 1017. QuipNetwork/hashsigs-py
 
 | 属性 | 信息 |
 |---|---|
@@ -473,7 +447,7 @@ Real-Time and Accurate Full-Body Multi-Person Pose Estimation&Tracking System
 
 ---
 
-### 1019. OctoPrint/OctoPrint
+### 1018. OctoPrint/OctoPrint
 
 | 属性 | 信息 |
 |---|---|
@@ -499,7 +473,7 @@ OctoPrint 是 3D 打印机的快捷 Web 界面！
 
 ---
 
-### 1020. Arize-ai/phoenix
+### 1019. Arize-ai/phoenix
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +499,7 @@ AI Observability & Evaluation
 
 ---
 
-### 1021. frappe/hrms
+### 1020. frappe/hrms
 
 | 属性 | 信息 |
 |---|---|
@@ -551,7 +525,7 @@ Open Source HR and Payroll Software
 
 ---
 
-### 1022. sphinx-doc/sphinx
+### 1021. sphinx-doc/sphinx
 
 | 属性 | 信息 |
 |---|---|
@@ -577,7 +551,7 @@ Sphinx 文档生成器
 
 ---
 
-### 1023. microsoft/magentic-ui
+### 1022. microsoft/magentic-ui
 
 | 属性 | 信息 |
 |---|---|
@@ -603,7 +577,7 @@ MagenticLite 是一个实验性代理，可跨浏览器和本地文件系统工�
 
 ---
 
-### 1024. liangliangyy/DjangoBlog
+### 1023. liangliangyy/DjangoBlog
 
 | 属性 | 信息 |
 |---|---|
@@ -627,7 +601,7 @@ MagenticLite 是一个实验性代理，可跨浏览器和本地文件系统工�
 
 ---
 
-### 1025. keras-team/autokeras
+### 1024. keras-team/autokeras
 
 | 属性 | 信息 |
 |---|---|
@@ -653,7 +627,7 @@ AutoML library for deep learning
 
 ---
 
-### 1026. lutris/lutris
+### 1025. lutris/lutris
 
 | 属性 | 信息 |
 |---|---|
@@ -679,7 +653,7 @@ Lutris桌面客户端
 
 ---
 
-### 1027. falconry/falcon
+### 1026. falconry/falcon
 
 | 属性 | 信息 |
 |---|---|
@@ -705,7 +679,7 @@ The no-magic web API and microservices framework for Python developers, with a f
 
 ---
 
-### 1028. HKUDS/AutoAgent
+### 1027. HKUDS/AutoAgent
 
 | 属性 | 信息 |
 |---|---|
@@ -731,7 +705,7 @@ The no-magic web API and microservices framework for Python developers, with a f
 
 ---
 
-### 1029. jupyterhub/jupyterhub
+### 1028. jupyterhub/jupyterhub
 
 | 属性 | 信息 |
 |---|---|
@@ -757,7 +731,7 @@ Multi-user server for Jupyter notebooks
 
 ---
 
-### 1030. sloria/TextBlob
+### 1029. sloria/TextBlob
 
 | 属性 | 信息 |
 |---|---|
@@ -783,7 +757,7 @@ Simple, Pythonic, text processing--Sentiment analysis, part-of-speech tagging, n
 
 ---
 
-### 1031. moesnow/March7thAssistant
+### 1030. moesnow/March7thAssistant
 
 | 属性 | 信息 |
 |---|---|
@@ -807,7 +781,7 @@ Simple, Pythonic, text processing--Sentiment analysis, part-of-speech tagging, n
 
 ---
 
-### 1032. OpenGVLab/InternVL
+### 1031. OpenGVLab/InternVL
 
 | 属性 | 信息 |
 |---|---|
@@ -833,7 +807,7 @@ Simple, Pythonic, text processing--Sentiment analysis, part-of-speech tagging, n
 
 ---
 
-### 1033. sqlfluff/sqlfluff
+### 1032. sqlfluff/sqlfluff
 
 | 属性 | 信息 |
 |---|---|
@@ -859,7 +833,7 @@ A modular SQL linter and auto-formatter with support for multiple dialects and t
 
 ---
 
-### 1034. IdreesInc/Monocraft
+### 1033. IdreesInc/Monocraft
 
 | 属性 | 信息 |
 |---|---|
@@ -885,7 +859,7 @@ A monospaced programming font inspired by the Minecraft typeface
 
 ---
 
-### 1035. OpenPipe/ART
+### 1034. OpenPipe/ART
 
 | 属性 | 信息 |
 |---|---|
@@ -911,7 +885,7 @@ Agent Reinforcement Trainer: train multi-step agents for real-world tasks using 
 
 ---
 
-### 1036. domlysz/BlenderGIS
+### 1035. domlysz/BlenderGIS
 
 | 属性 | 信息 |
 |---|---|
@@ -937,7 +911,7 @@ Blender 插件在 Blender 和地理数据之间架起桥梁
 
 ---
 
-### 1037. NVIDIA/apex
+### 1036. NVIDIA/apex
 
 | 属性 | 信息 |
 |---|---|
@@ -963,7 +937,7 @@ PyTorch 扩展：在 Pytorch 中轻松实现混合精度和分布式训练的工
 
 ---
 
-### 1038. alexjc/neural-doodle
+### 1037. alexjc/neural-doodle
 
 | 属性 | 信息 |
 |---|---|
@@ -989,7 +963,7 @@ Turn your two-bit doodles into fine artworks with deep neural networks, generate
 
 ---
 
-### 1039. shenweichen/DeepCTR
+### 1038. shenweichen/DeepCTR
 
 | 属性 | 信息 |
 |---|---|
@@ -1015,7 +989,7 @@ Easy-to-use,Modular and Extendible package of deep-learning based CTR models .
 
 ---
 
-### 1040. bigscience-workshop/petals
+### 1039. bigscience-workshop/petals
 
 | 属性 | 信息 |
 |---|---|
@@ -1041,7 +1015,7 @@ Easy-to-use,Modular and Extendible package of deep-learning based CTR models .
 
 ---
 
-### 1041. KoljaB/RealtimeSTT
+### 1040. KoljaB/RealtimeSTT
 
 | 属性 | 信息 |
 |---|---|
@@ -1067,7 +1041,7 @@ A robust, efficient, low-latency speech-to-text library with advanced voice acti
 
 ---
 
-### 1042. PeterL1n/RobustVideoMatting
+### 1041. PeterL1n/RobustVideoMatting
 
 | 属性 | 信息 |
 |---|---|
@@ -1093,7 +1067,7 @@ PyTorch、TensorFlow、TensorFlow.js、ONNX、CoreML 中的强大视频抠图！
 
 ---
 
-### 1043. yihong0618/bilingual_book_maker
+### 1042. yihong0618/bilingual_book_maker
 
 | 属性 | 信息 |
 |---|---|
@@ -1119,7 +1093,7 @@ Make bilingual epub books Using AI translate
 
 ---
 
-### 1044. blacklanternsecurity/bbot
+### 1043. blacklanternsecurity/bbot
 
 | 属性 | 信息 |
 |---|---|
@@ -1145,7 +1119,7 @@ The recursive internet scanner for hackers. 🧡
 
 ---
 
-### 1045. Acly/krita-ai-diffusion
+### 1044. Acly/krita-ai-diffusion
 
 | 属性 | 信息 |
 |---|---|
@@ -1171,7 +1145,7 @@ Streamlined interface for generating images with AI in Krita. Inpaint and outpai
 
 ---
 
-### 1046. jwyang/faster-rcnn.pytorch
+### 1045. jwyang/faster-rcnn.pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -1197,7 +1171,7 @@ A faster pytorch implementation of faster r-cnn
 
 ---
 
-### 1047. voicepaw/so-vits-svc-fork
+### 1046. voicepaw/so-vits-svc-fork
 
 | 属性 | 信息 |
 |---|---|
@@ -1223,7 +1197,7 @@ so-vits-svc 分支具有实时支持、改进的界面和更多功能。
 
 ---
 
-### 1048. browser-use/video-use
+### 1047. browser-use/video-use
 
 | 属性 | 信息 |
 |---|---|
@@ -1249,7 +1223,7 @@ Edit videos with coding agents
 
 ---
 
-### 1049. clips/pattern
+### 1048. clips/pattern
 
 | 属性 | 信息 |
 |---|---|
@@ -1275,7 +1249,7 @@ Python 的 Web 挖掘模块，带有抓取、自然语言处理、机器学习�
 
 ---
 
-### 1050. open-mmlab/Amphion
+### 1049. open-mmlab/Amphion
 
 | 属性 | 信息 |
 |---|---|
@@ -1301,7 +1275,7 @@ Amphion (/æmˈfaɪən/) 是一个用于音频、音乐和语音生成的工具�
 
 ---
 
-### 1051. harelba/q
+### 1050. harelba/q
 
 | 属性 | 信息 |
 |---|---|
@@ -1327,7 +1301,7 @@ q - 直接在分隔文件和多文件 sqlite 数据库上运行 SQL
 
 ---
 
-### 1052. BigBodyCobain/Shadowbroker
+### 1051. BigBodyCobain/Shadowbroker
 
 | 属性 | 信息 |
 |---|---|
@@ -1353,7 +1327,7 @@ Open-source intelligence for the global theater. Track everything from the corpo
 
 ---
 
-### 1053. conan-io/conan
+### 1052. conan-io/conan
 
 | 属性 | 信息 |
 |---|---|
@@ -1379,7 +1353,7 @@ Conan - 开源 C 和 C++ 包管理器
 
 ---
 
-### 1054. pythonstock/stock
+### 1053. pythonstock/stock
 
 | 属性 | 信息 |
 |---|---|
@@ -1403,7 +1377,7 @@ stock，股票系统。使用python进行开发。
 
 ---
 
-### 1055. pymupdf/PyMuPDF
+### 1054. pymupdf/PyMuPDF
 
 | 属性 | 信息 |
 |---|---|
@@ -1429,7 +1403,7 @@ PyMuPDF 是一个高性能 Python 库，用于 PDF（和其他）文档的数据
 
 ---
 
-### 1056. nl8590687/ASRT_SpeechRecognition
+### 1055. nl8590687/ASRT_SpeechRecognition
 
 | 属性 | 信息 |
 |---|---|
@@ -1455,7 +1429,7 @@ A Deep-Learning-Based Chinese Speech Recognition System 基于深度学习的中
 
 ---
 
-### 1057. OpenRLHF/OpenRLHF
+### 1056. OpenRLHF/OpenRLHF
 
 | 属性 | 信息 |
 |---|---|
@@ -1481,7 +1455,7 @@ An Easy-to-use, Scalable and High-performance Agentic RL Framework based on Ray 
 
 ---
 
-### 1058. eriklindernoren/PyTorch-YOLOv3
+### 1057. eriklindernoren/PyTorch-YOLOv3
 
 | 属性 | 信息 |
 |---|---|
@@ -1507,7 +1481,7 @@ YOLOv3 的最小 PyTorch 实现
 
 ---
 
-### 1059. lauris/awesome-scala
+### 1058. lauris/awesome-scala
 
 | 属性 | 信息 |
 |---|---|
@@ -1533,7 +1507,7 @@ A community driven list of useful Scala libraries, frameworks and software.
 
 ---
 
-### 1060. polarsource/polar
+### 1059. polarsource/polar
 
 | 属性 | 信息 |
 |---|---|
@@ -1559,7 +1533,7 @@ Turn your software into a business.
 
 ---
 
-### 1061. offa/android-foss
+### 1060. offa/android-foss
 
 | 属性 | 信息 |
 |---|---|
@@ -1585,7 +1559,7 @@ A list of Free and Open Source Software (FOSS) for Android – saving Freedom an
 
 ---
 
-### 1062. facebookresearch/nougat
+### 1061. facebookresearch/nougat
 
 | 属性 | 信息 |
 |---|---|
@@ -1611,7 +1585,7 @@ Implementation of Nougat Neural Optical Understanding for Academic Documents
 
 ---
 
-### 1063. tobymao/sqlglot
+### 1062. tobymao/sqlglot
 
 | 属性 | 信息 |
 |---|---|
@@ -1637,7 +1611,7 @@ Python SQL 解析器和转译器
 
 ---
 
-### 1064. intel/ipex-llm
+### 1063. intel/ipex-llm
 
 | 属性 | 信息 |
 |---|---|
@@ -1663,7 +1637,7 @@ Accelerate local LLM inference and finetuning (LLaMA, Mistral, ChatGLM, Qwen, De
 
 ---
 
-### 1065. PaddlePaddle/models
+### 1064. PaddlePaddle/models
 
 | 属性 | 信息 |
 |---|---|
@@ -1689,7 +1663,7 @@ Officially maintained, supported by PaddlePaddle, including CV, NLP, Speech, Rec
 
 ---
 
-### 1066. Azure/Azure-Sentinel
+### 1065. Azure/Azure-Sentinel
 
 | 属性 | 信息 |
 |---|---|
@@ -1715,7 +1689,7 @@ Cloud-native SIEM for intelligent security analytics for your entire enterprise.
 
 ---
 
-### 1067. bottlepy/bottle
+### 1066. bottlepy/bottle
 
 | 属性 | 信息 |
 |---|---|
@@ -1741,7 +1715,7 @@ Bottle.py 是一个快速、简单的 Python Web 应用程序微框架。
 
 ---
 
-### 1068. Jeffallan/claude-skills
+### 1067. Jeffallan/claude-skills
 
 | 属性 | 信息 |
 |---|---|
@@ -1767,7 +1741,7 @@ Bottle.py 是一个快速、简单的 Python Web 应用程序微框架。
 
 ---
 
-### 1069. m87-labs/moondream
+### 1068. m87-labs/moondream
 
 | 属性 | 信息 |
 |---|---|
@@ -1793,7 +1767,7 @@ tiny vision language model
 
 ---
 
-### 1070. bayesian-optimization/BayesianOptimization
+### 1069. bayesian-optimization/BayesianOptimization
 
 | 属性 | 信息 |
 |---|---|
@@ -1819,7 +1793,7 @@ A Python implementation of global optimization with gaussian processes.
 
 ---
 
-### 1071. unit8co/darts
+### 1070. unit8co/darts
 
 | 属性 | 信息 |
 |---|---|
@@ -1845,7 +1819,7 @@ A python library for user-friendly forecasting and anomaly detection on time ser
 
 ---
 
-### 1072. evilsocket/pwnagotchi
+### 1071. evilsocket/pwnagotchi
 
 | 属性 | 信息 |
 |---|---|
@@ -1871,7 +1845,7 @@ A python library for user-friendly forecasting and anomaly detection on time ser
 
 ---
 
-### 1073. LmeSzinc/AzurLaneAutoScript
+### 1072. LmeSzinc/AzurLaneAutoScript
 
 | 属性 | 信息 |
 |---|---|
@@ -1895,7 +1869,7 @@ Azur Lane bot (CN/EN/JP/TW) 碧蓝航线脚本 | 无缝委托科研，全自动�
 
 ---
 
-### 1074. Supervisor/supervisor
+### 1073. Supervisor/supervisor
 
 | 属性 | 信息 |
 |---|---|
@@ -1921,7 +1895,7 @@ Unix 的 Supervisor 进程控制系统（supervisord）
 
 ---
 
-### 1075. HKUDS/ViMax
+### 1074. HKUDS/ViMax
 
 | 属性 | 信息 |
 |---|---|
@@ -1947,7 +1921,7 @@ Unix 的 Supervisor 进程控制系统（supervisord）
 
 ---
 
-### 1076. mikel-brostrom/boxmot
+### 1075. mikel-brostrom/boxmot
 
 | 属性 | 信息 |
 |---|---|
@@ -1973,7 +1947,7 @@ BoxMOT：可插拔的 python 和 c++ SOTA 多目标跟踪模块，支持轴对�
 
 ---
 
-### 1077. microsoft/fluentui-emoji
+### 1076. microsoft/fluentui-emoji
 
 | 属性 | 信息 |
 |---|---|
@@ -1999,7 +1973,7 @@ A collection of familiar, friendly, and modern emoji from Microsoft
 
 ---
 
-### 1078. xirong/my-git
+### 1077. xirong/my-git
 
 | 属性 | 信息 |
 |---|---|
@@ -2025,7 +1999,7 @@ A practical Git & GitHub handbook for modern engineering teams and AI-native dev
 
 ---
 
-### 1079. CVHub520/X-AnyLabeling
+### 1078. CVHub520/X-AnyLabeling
 
 | 属性 | 信息 |
 |---|---|
@@ -2051,7 +2025,7 @@ Effortless data labeling with AI support from Segment Anything and other awesome
 
 ---
 
-### 1080. opendatalab/PDF-Extract-Kit
+### 1079. opendatalab/PDF-Extract-Kit
 
 | 属性 | 信息 |
 |---|---|
@@ -2077,7 +2051,7 @@ A Comprehensive Toolkit for High-Quality PDF Content Extraction
 
 ---
 
-### 1081. Johnserf-Seed/TikTokDownload
+### 1080. Johnserf-Seed/TikTokDownload
 
 | 属性 | 信息 |
 |---|---|
@@ -2101,7 +2075,7 @@ A Comprehensive Toolkit for High-Quality PDF Content Extraction
 
 ---
 
-### 1082. mrexodia/ida-pro-mcp
+### 1081. mrexodia/ida-pro-mcp
 
 | 属性 | 信息 |
 |---|---|
@@ -2127,7 +2101,7 @@ AI-powered reverse engineering assistant that bridges IDA Pro with language mode
 
 ---
 
-### 1083. aliasrobotics/cai
+### 1082. aliasrobotics/cai
 
 | 属性 | 信息 |
 |---|---|
@@ -2153,7 +2127,7 @@ Cybersecurity AI (CAI), the framework for AI Security
 
 ---
 
-### 1084. fchollet/deep-learning-models
+### 1083. fchollet/deep-learning-models
 
 | 属性 | 信息 |
 |---|---|
@@ -2179,7 +2153,7 @@ Keras code and weights files for popular deep learning models.
 
 ---
 
-### 1085. bridgecrewio/checkov
+### 1084. bridgecrewio/checkov
 
 | 属性 | 信息 |
 |---|---|
@@ -2205,7 +2179,7 @@ Prevent cloud misconfigurations and find vulnerabilities during build-time in in
 
 ---
 
-### 1086. mouredev/hello-sql
+### 1085. mouredev/hello-sql
 
 | 属性 | 信息 |
 |---|---|
@@ -2231,7 +2205,7 @@ Curso para aprender los fundamentos del lenguaje SQL y bases de datos relacional
 
 ---
 
-### 1087. jackzhenguo/python-small-examples
+### 1086. jackzhenguo/python-small-examples
 
 | 属性 | 信息 |
 |---|---|
@@ -2255,7 +2229,7 @@ Curso para aprender los fundamentos del lenguaje SQL y bases de datos relacional
 
 ---
 
-### 1088. Chalarangelo/30-seconds-of-python
+### 1087. Chalarangelo/30-seconds-of-python
 
 | 属性 | 信息 |
 |---|---|
@@ -2281,7 +2255,7 @@ Short Python code snippets for all your development needs
 
 ---
 
-### 1089. sensepost/objection
+### 1088. sensepost/objection
 
 | 属性 | 信息 |
 |---|---|
@@ -2307,7 +2281,7 @@ Short Python code snippets for all your development needs
 
 ---
 
-### 1090. langchain-ai/local-deep-researcher
+### 1089. langchain-ai/local-deep-researcher
 
 | 属性 | 信息 |
 |---|---|
@@ -2333,7 +2307,7 @@ Fully local web research and report writing assistant
 
 ---
 
-### 1091. jofpin/trape
+### 1090. jofpin/trape
 
 | 属性 | 信息 |
 |---|---|
@@ -2359,7 +2333,7 @@ People tracker on the Internet: OSINT analysis and research tool by Jose Pino
 
 ---
 
-### 1092. nlpxucan/WizardLM
+### 1091. nlpxucan/WizardLM
 
 | 属性 | 信息 |
 |---|---|
@@ -2385,7 +2359,7 @@ LLM 建立在 Evol Insturct 之上：WizardLM、WizardCoder、WizardMath
 
 ---
 
-### 1093. platformio/platformio-core
+### 1092. platformio/platformio-core
 
 | 属性 | 信息 |
 |---|---|
@@ -2411,7 +2385,7 @@ Your Gateway to Embedded Software Development Excellence :alien:
 
 ---
 
-### 1094. angr/angr
+### 1093. angr/angr
 
 | 属性 | 信息 |
 |---|---|
@@ -2437,7 +2411,7 @@ A powerful and user-friendly binary analysis platform!
 
 ---
 
-### 1095. xonsh/xonsh
+### 1094. xonsh/xonsh
 
 | 属性 | 信息 |
 |---|---|
@@ -2463,7 +2437,7 @@ A powerful and user-friendly binary analysis platform!
 
 ---
 
-### 1096. fishaudio/Bert-VITS2
+### 1095. fishaudio/Bert-VITS2
 
 | 属性 | 信息 |
 |---|---|
@@ -2489,7 +2463,7 @@ vits2 backbone with multilingual-bert
 
 ---
 
-### 1097. firmai/financial-machine-learning
+### 1096. firmai/financial-machine-learning
 
 | 属性 | 信息 |
 |---|---|
@@ -2515,7 +2489,7 @@ A curated list of practical financial machine learning tools and applications.
 
 ---
 
-### 1098. xorbitsai/inference
+### 1097. xorbitsai/inference
 
 | 属性 | 信息 |
 |---|---|
@@ -2541,7 +2515,7 @@ Swap GPT for any LLM by changing a single line of code. Xinference lets you run 
 
 ---
 
-### 1099. kernc/backtesting.py
+### 1098. kernc/backtesting.py
 
 | 属性 | 信息 |
 |---|---|
@@ -2567,7 +2541,7 @@ Swap GPT for any LLM by changing a single line of code. Xinference lets you run 
 
 ---
 
-### 1100. owid/covid-19-data
+### 1099. owid/covid-19-data
 
 | 属性 | 信息 |
 |---|---|
@@ -2590,6 +2564,32 @@ Data on COVID-19 (coronavirus) cases, deaths, hospitalizations, tests • All co
 
 
 **Topics**：coronavirus, covid, covid-19, sars-cov-2
+
+---
+
+### 1100. houtianze/bypy
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/houtianze/bypy](https://github.com/houtianze/bypy) |
+| ⭐ Stars | 8545 |
+| 🍴 Forks | 1413 |
+| 👀 Watchers | 8545 |
+| 📝 Open Issues | 49 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2013-12-30 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | MIT |
+
+**简介**：
+Python client for Baidu Yun (Personal Cloud Storage) 百度云/百度网盘Python客户端
+
+**中文简介**：
+百度云（个人云存储）Python客户端 百度云/百度网盘Python客户端
+
+
+**Topics**：-
 
 ---
 

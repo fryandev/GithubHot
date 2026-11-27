@@ -38,13 +38,21 @@ class GitHubFetcher:
         url = f"{self.base_url}{endpoint}"
         try:
             response = self.session.get(url, params=params or {}, timeout=30)
-            # 速率限制检查
-            remaining = int(response.headers.get("X-RateLimit-Remaining", 1))
-            reset_time = int(response.headers.get("X-RateLimit-Reset", 0))
-            if remaining < 5:
-                wait = max(reset_time - int(time.time()), 60)
-                print(f"⚠️  API 速率限制即将耗尽，等待 {wait} 秒...")
-                time.sleep(wait)
+
+            # 认证失效直接报错，不做限流等待（等待也不会恢复）
+            if response.status_code == 401:
+                print(f"❌ 认证失败（401）：GITHUB_TOKEN 无效或已失效 - {url}")
+                response.raise_for_status()
+
+            # 仅对成功响应做速率限制预判：错误响应也会返回 remaining=0，
+            # 若无条件等待会导致 404/403 等失败每个都傻等 60 秒
+            if response.ok:
+                remaining = int(response.headers.get("X-RateLimit-Remaining", 1))
+                reset_time = int(response.headers.get("X-RateLimit-Reset", 0))
+                if remaining < 5:
+                    wait = max(reset_time - int(time.time()), 60)
+                    print(f"⚠️  API 速率限制即将耗尽，等待 {wait} 秒...")
+                    time.sleep(wait)
 
             response.raise_for_status()
             time.sleep(self.delay)

@@ -1,41 +1,15 @@
 # AI / 机器学习 - 第 11 页
 
 > AI / 机器学习 相关的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **1051** 个项目
+共收录 **1050** 个项目
 （第 11/11 页）
 
 ## 项目列表
 
 
-### 1001. facebookincubator/AITemplate
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/facebookincubator/AITemplate](https://github.com/facebookincubator/AITemplate) |
-| ⭐ Stars | 4720 |
-| 🍴 Forks | 387 |
-| 👀 Watchers | 4720 |
-| 📝 Open Issues | 162 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2022-07-15 |
-| 🔄 最后更新 | 2026-06-04 |
-| 📜 License | Apache-2.0 |
-
-**简介**：
-AITemplate is a Python framework which renders neural network into high performance CUDA/HIP C++ code. Specialized for FP16 TensorCore (NVIDIA GPU) and MatrixCore (AMD GPU) inference.
-
-**中文简介**：
-AITemplate 是一个 Python 框架，它将神经网络渲染为高性能 CUDA/HIP C++ 代码。专门用于 FP16 TensorCore (NVIDIA GPU) 和 MatrixCore (AMD GPU) 推理。
-
-
-**Topics**：-
-
----
-
-### 1002. sanchit-gandhi/whisper-jax
+### 1001. sanchit-gandhi/whisper-jax
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ OpenAI 的 Whisper 模型的 JAX 实现可在 TPU 上实现高达 70 倍的加�
 
 ---
 
-### 1003. ahmetbersoz/chatgpt-prompts-for-academic-writing
+### 1002. ahmetbersoz/chatgpt-prompts-for-academic-writing
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ This list of writing prompts covers a range of topics and tasks, including brain
 
 ---
 
-### 1004. mangiucugna/json_repair
+### 1003. mangiucugna/json_repair
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ Repair malformed JSON from LLMs, APIs, logs, and user input in Python.
 
 ---
 
-### 1005. ThilinaRajapakse/simpletransformers
+### 1004. ThilinaRajapakse/simpletransformers
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ Transformers for Information Retrieval, Text Classification, NER, QA, Language M
 
 ---
 
-### 1006. Blealtan/efficient-kan
+### 1005. Blealtan/efficient-kan
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ Kolmogorov-Arnold 网络 (KAN) 的高效纯 PyTorch 实现。
 
 ---
 
-### 1007. mosaicml/llm-foundry
+### 1006. mosaicml/llm-foundry
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ Databricks 基础模型的 LLM 培训代码
 
 ---
 
-### 1008. MLNLP-World/Paper-Writing-Tips
+### 1007. MLNLP-World/Paper-Writing-Tips
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +189,7 @@ MLNLP社区用来帮助大家避免论文投稿小错误的整理仓库。 Paper
 
 ---
 
-### 1009. TingsongYu/PyTorch-Tutorial-2nd
+### 1008. TingsongYu/PyTorch-Tutorial-2nd
 
 | 属性 | 信息 |
 |---|---|
@@ -239,7 +213,7 @@ MLNLP社区用来帮助大家避免论文投稿小错误的整理仓库。 Paper
 
 ---
 
-### 1010. OpenNMT/CTranslate2
+### 1009. OpenNMT/CTranslate2
 
 | 属性 | 信息 |
 |---|---|
@@ -265,7 +239,7 @@ Transformer 模型的快速推理引擎
 
 ---
 
-### 1011. DistrictDataLabs/yellowbrick
+### 1010. DistrictDataLabs/yellowbrick
 
 | 属性 | 信息 |
 |---|---|
@@ -291,7 +265,7 @@ Visual analysis and diagnostic tools to facilitate machine learning model select
 
 ---
 
-### 1012. mlabonne/llm-datasets
+### 1011. mlabonne/llm-datasets
 
 | 属性 | 信息 |
 |---|---|
@@ -317,7 +291,7 @@ Curated list of datasets and tools for post-training.
 
 ---
 
-### 1013. chatpire/chatgpt-web-share
+### 1012. chatpire/chatgpt-web-share
 
 | 属性 | 信息 |
 |---|---|
@@ -343,7 +317,7 @@ ChatGPT Plus 共享方案。ChatGPT Plus / OpenAI API 共享方案。
 
 ---
 
-### 1014. facebookresearch/lingua
+### 1013. facebookresearch/lingua
 
 | 属性 | 信息 |
 |---|---|
@@ -369,7 +343,7 @@ Meta Lingua：​​一个精益、高效且易于破解的代码库，用于研
 
 ---
 
-### 1015. plaidml/plaidml
+### 1014. plaidml/plaidml
 
 | 属性 | 信息 |
 |---|---|
@@ -395,7 +369,7 @@ PlaidML 是一个让深度学习无处不在的框架。
 
 ---
 
-### 1016. infiniflow/infinity
+### 1015. infiniflow/infinity
 
 | 属性 | 信息 |
 |---|---|
@@ -421,7 +395,7 @@ The AI-native database built for LLM applications, providing incredibly fast hyb
 
 ---
 
-### 1017. rust-ml/linfa
+### 1016. rust-ml/linfa
 
 | 属性 | 信息 |
 |---|---|
@@ -447,7 +421,7 @@ Rust 机器学习框架。
 
 ---
 
-### 1018. FareedKhan-dev/train-llm-from-scratch
+### 1017. FareedKhan-dev/train-llm-from-scratch
 
 | 属性 | 信息 |
 |---|---|
@@ -473,7 +447,7 @@ A straightforward method for training your LLM, from downloading data to generat
 
 ---
 
-### 1019. promptslab/Promptify
+### 1018. promptslab/Promptify
 
 | 属性 | 信息 |
 |---|---|
@@ -499,7 +473,7 @@ Prompt Engineering | Prompt Versioning | Use GPT or other prompt based models to
 
 ---
 
-### 1020. manycore-research/SpatialLM
+### 1019. manycore-research/SpatialLM
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +499,7 @@ Prompt Engineering | Prompt Versioning | Use GPT or other prompt based models to
 
 ---
 
-### 1021. microsoft/malmo
+### 1020. microsoft/malmo
 
 | 属性 | 信息 |
 |---|---|
@@ -551,7 +525,7 @@ Project Malmo 是一个建立在 Minecraft 之上的人工智能实验和研究�
 
 ---
 
-### 1022. FalkorDB/FalkorDB
+### 1021. FalkorDB/FalkorDB
 
 | 属性 | 信息 |
 |---|---|
@@ -577,7 +551,7 @@ A super fast Graph Database uses GraphBLAS under the hood for its sparse adjacen
 
 ---
 
-### 1023. anc95/ChatGPT-CodeReview
+### 1022. anc95/ChatGPT-CodeReview
 
 | 属性 | 信息 |
 |---|---|
@@ -603,7 +577,7 @@ A super fast Graph Database uses GraphBLAS under the hood for its sparse adjacen
 
 ---
 
-### 1024. nichtdax/awesome-totally-open-chatgpt
+### 1023. nichtdax/awesome-totally-open-chatgpt
 
 | 属性 | 信息 |
 |---|---|
@@ -629,7 +603,7 @@ ChatGPT 完全开放的替代品列表
 
 ---
 
-### 1025. astorfi/TensorFlow-World
+### 1024. astorfi/TensorFlow-World
 
 | 属性 | 信息 |
 |---|---|
@@ -655,7 +629,7 @@ ChatGPT 完全开放的替代品列表
 
 ---
 
-### 1026. changyeyu/LLM-RL-Visualized
+### 1025. changyeyu/LLM-RL-Visualized
 
 | 属性 | 信息 |
 |---|---|
@@ -681,7 +655,7 @@ ChatGPT 完全开放的替代品列表
 
 ---
 
-### 1027. genesislab-io/beatai
+### 1026. genesislab-io/beatai
 
 | 属性 | 信息 |
 |---|---|
@@ -705,7 +679,7 @@ ChatGPT 完全开放的替代品列表
 
 ---
 
-### 1028. myreader-io/myGPTReader
+### 1027. myreader-io/myGPTReader
 
 | 属性 | 信息 |
 |---|---|
@@ -731,7 +705,7 @@ A community-driven way to read and chat with AI bots - powered by chatGPT.
 
 ---
 
-### 1029. turboderp-org/exllamav2
+### 1028. turboderp-org/exllamav2
 
 | 属性 | 信息 |
 |---|---|
@@ -757,7 +731,7 @@ A fast inference library for running LLMs locally on modern consumer-class GPUs
 
 ---
 
-### 1030. facebookresearch/flow_matching
+### 1029. facebookresearch/flow_matching
 
 | 属性 | 信息 |
 |---|---|
@@ -783,7 +757,7 @@ A PyTorch library for implementing flow matching algorithms, featuring continuou
 
 ---
 
-### 1031. salesforce/Merlion
+### 1030. salesforce/Merlion
 
 | 属性 | 信息 |
 |---|---|
@@ -809,7 +783,7 @@ Merlion：时间序列智能的机器学习框架
 
 ---
 
-### 1032. fixie-ai/ultravox
+### 1031. fixie-ai/ultravox
 
 | 属性 | 信息 |
 |---|---|
@@ -835,7 +809,7 @@ A fast multimodal LLM for real-time voice
 
 ---
 
-### 1033. LLMBook-zh/LLMBook-zh.github.io
+### 1032. LLMBook-zh/LLMBook-zh.github.io
 
 | 属性 | 信息 |
 |---|---|
@@ -859,7 +833,7 @@ A fast multimodal LLM for real-time voice
 
 ---
 
-### 1034. microsoft/LMOps
+### 1033. microsoft/LMOps
 
 | 属性 | 信息 |
 |---|---|
@@ -885,7 +859,7 @@ General technology for enabling AI capabilities w/ LLMs and MLLMs
 
 ---
 
-### 1035. JetBrains/koog
+### 1034. JetBrains/koog
 
 | 属性 | 信息 |
 |---|---|
@@ -911,7 +885,7 @@ Koog 是一个 JVM（Java 和 Kotlin）框架，用于跨所有平台构建可�
 
 ---
 
-### 1036. mostlygeek/llama-swap
+### 1035. mostlygeek/llama-swap
 
 | 属性 | 信息 |
 |---|---|
@@ -937,7 +911,7 @@ Reliable model swapping for any local OpenAI/Anthropic compatible server - llama
 
 ---
 
-### 1037. janhuenermann/neurojs
+### 1036. janhuenermann/neurojs
 
 | 属性 | 信息 |
 |---|---|
@@ -963,7 +937,7 @@ JavaScript 深度学习和强化学习库。
 
 ---
 
-### 1038. nguyenphutrong/quotio
+### 1037. nguyenphutrong/quotio
 
 | 属性 | 信息 |
 |---|---|
@@ -989,7 +963,7 @@ Stop juggling AI accounts. Quotio is a beautiful native macOS menu bar app that 
 
 ---
 
-### 1039. GT-RIPL/Awesome-LLM-Robotics
+### 1038. GT-RIPL/Awesome-LLM-Robotics
 
 | 属性 | 信息 |
 |---|---|
@@ -1015,7 +989,7 @@ A comprehensive list of papers using large language/multi-modal models for Robot
 
 ---
 
-### 1040. primus/primus
+### 1039. primus/primus
 
 | 属性 | 信息 |
 |---|---|
@@ -1041,7 +1015,7 @@ A comprehensive list of papers using large language/multi-modal models for Robot
 
 ---
 
-### 1041. whoiskatrin/sql-translator
+### 1040. whoiskatrin/sql-translator
 
 | 属性 | 信息 |
 |---|---|
@@ -1067,7 +1041,7 @@ SQL Translator 是一个使用人工智能将自然语言查询转换为 SQL 代
 
 ---
 
-### 1042. Tencent-Hunyuan/HunyuanDiT
+### 1041. Tencent-Hunyuan/HunyuanDiT
 
 | 属性 | 信息 |
 |---|---|
@@ -1093,7 +1067,7 @@ Hunyuan-DiT：一个强大的多分辨率扩散变压器，具有细粒度的中
 
 ---
 
-### 1043. SakuraLLM/SakuraLLM
+### 1042. SakuraLLM/SakuraLLM
 
 | 属性 | 信息 |
 |---|---|
@@ -1117,7 +1091,7 @@ Hunyuan-DiT：一个强大的多分辨率扩散变压器，具有细粒度的中
 
 ---
 
-### 1044. Instruction-Tuning-with-GPT-4/GPT-4-LLM
+### 1043. Instruction-Tuning-with-GPT-4/GPT-4-LLM
 
 | 属性 | 信息 |
 |---|---|
@@ -1143,7 +1117,7 @@ Instruction Tuning with GPT-4
 
 ---
 
-### 1045. lucidrains/deep-daze
+### 1044. lucidrains/deep-daze
 
 | 属性 | 信息 |
 |---|---|
@@ -1169,7 +1143,7 @@ Simple command line tool for text to image generation using OpenAI's CLIP and Si
 
 ---
 
-### 1046. skyzh/tiny-llm
+### 1045. skyzh/tiny-llm
 
 | 属性 | 信息 |
 |---|---|
@@ -1195,7 +1169,7 @@ A course of learning LLM inference serving on Apple Silicon for systems engineer
 
 ---
 
-### 1047. pydantic/logfire
+### 1046. pydantic/logfire
 
 | 属性 | 信息 |
 |---|---|
@@ -1221,7 +1195,7 @@ AI observability platform for production LLM and agent systems.
 
 ---
 
-### 1048. ray-project/llm-numbers
+### 1047. ray-project/llm-numbers
 
 | 属性 | 信息 |
 |---|---|
@@ -1247,7 +1221,7 @@ Numbers every LLM developer should know
 
 ---
 
-### 1049. Nutlope/hallmark
+### 1048. Nutlope/hallmark
 
 | 属性 | 信息 |
 |---|---|
@@ -1273,7 +1247,7 @@ Claude Code、Cursor、Codex 的防 AI 设计技巧。
 
 ---
 
-### 1050. alibaba/open-code-review
+### 1049. alibaba/open-code-review
 
 | 属性 | 信息 |
 |---|---|
@@ -1299,7 +1273,7 @@ Fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code revi
 
 ---
 
-### 1051. Tencent/AI-Infra-Guard
+### 1050. Tencent/AI-Infra-Guard
 
 | 属性 | 信息 |
 |---|---|

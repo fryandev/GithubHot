@@ -1,41 +1,15 @@
 # 💻 Python 热门项目 - 第 16 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2507** 个项目
+共收录 **2508** 个项目
 （第 16/26 页）
 
 ## 项目列表
 
 
-### 1501. AdnanHodzic/auto-cpufreq
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/AdnanHodzic/auto-cpufreq](https://github.com/AdnanHodzic/auto-cpufreq) |
-| ⭐ Stars | 7574 |
-| 🍴 Forks | 356 |
-| 👀 Watchers | 7574 |
-| 📝 Open Issues | 80 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2019-12-29 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | LGPL-3.0 |
-
-**简介**：
-Automatic CPU speed & power optimizer for Linux
-
-**中文简介**：
-适用于 Linux 的自动 CPU 速度和功耗优化器
-
-
-**Topics**：automatic, battery, boost, cli, cpu, daemon, frequency, governor, hacktoberfest, laptop, linux, management, monitor, monitoring, power, speed, tool, turbo
-
----
-
-### 1502. xinntao/ESRGAN
+### 1501. xinntao/ESRGAN
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ ECCV18 研讨会 - 增强的 SRGAN。感知超分辨率 PIRM 挑战赛冠军。�
 
 ---
 
-### 1503. DeepLabCut/DeepLabCut
+### 1502. DeepLabCut/DeepLabCut
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ DeepLabCut 的正式实施：通过深度学习对所有动物（包括动物）
 
 ---
 
-### 1504. Blaizzy/mlx-audio
+### 1503. Blaizzy/mlx-audio
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ A text-to-speech (TTS), speech-to-text (STT) and speech-to-speech (STS) library 
 
 ---
 
-### 1505. santinic/audiblez
+### 1504. santinic/audiblez
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ Generate audiobooks from e-books
 
 ---
 
-### 1506. hellerve/programming-talks
+### 1505. hellerve/programming-talks
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ Awesome & interesting talks about programming
 
 ---
 
-### 1507. TCM-Course-Resources/Practical-Ethical-Hacking-Resources
+### 1506. TCM-Course-Resources/Practical-Ethical-Hacking-Resources
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ TCM 实用道德黑客 Udemy 课程资源汇编
 
 ---
 
-### 1508. bndr/pipreqs
+### 1507. bndr/pipreqs
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +191,7 @@ pipreqs - 根据任何项目的导入生成 pip requests.txt 文件。寻找维�
 
 ---
 
-### 1509. maziarraissi/PINNs
+### 1508. maziarraissi/PINNs
 
 | 属性 | 信息 |
 |---|---|
@@ -243,7 +217,7 @@ Physics Informed Deep Learning: Data-driven Solutions and Discovery of Nonlinear
 
 ---
 
-### 1510. lancopku/pkuseg-python
+### 1509. lancopku/pkuseg-python
 
 | 属性 | 信息 |
 |---|---|
@@ -269,7 +243,7 @@ pkuseg多领域中文分词工具;多领域中文分词pkuseg工具包
 
 ---
 
-### 1511. ddean2009/MoneyPrinterPlus
+### 1510. ddean2009/MoneyPrinterPlus
 
 | 属性 | 信息 |
 |---|---|
@@ -295,7 +269,7 @@ AI一键批量生成大众短视频，自动批量混剪短视频，自动把视
 
 ---
 
-### 1512. davidteather/TikTok-Api
+### 1511. davidteather/TikTok-Api
 
 | 属性 | 信息 |
 |---|---|
@@ -321,7 +295,7 @@ Python 中的非官方 TikTok API 包装器
 
 ---
 
-### 1513. open-jarvis/OpenJarvis
+### 1512. open-jarvis/OpenJarvis
 
 | 属性 | 信息 |
 |---|---|
@@ -347,7 +321,7 @@ Personal AI, On Personal Devices
 
 ---
 
-### 1514. shibing624/pycorrector
+### 1513. shibing624/pycorrector
 
 | 属性 | 信息 |
 |---|---|
@@ -373,7 +347,7 @@ py Corrector 是一个用于文本纠错的工具包。 文本纠错，实现了
 
 ---
 
-### 1515. jrnl-org/jrnl
+### 1514. jrnl-org/jrnl
 
 | 属性 | 信息 |
 |---|---|
@@ -399,7 +373,7 @@ Collect your thoughts and notes without leaving the command line.
 
 ---
 
-### 1516. z1069614715/objectdetection_script
+### 1515. z1069614715/objectdetection_script
 
 | 属性 | 信息 |
 |---|---|
@@ -423,7 +397,7 @@ Collect your thoughts and notes without leaving the command line.
 
 ---
 
-### 1517. kennethreitz/records
+### 1516. kennethreitz/records
 
 | 属性 | 信息 |
 |---|---|
@@ -449,7 +423,7 @@ SQL 人类™
 
 ---
 
-### 1518. DEAP/deap
+### 1517. DEAP/deap
 
 | 属性 | 信息 |
 |---|---|
@@ -475,7 +449,7 @@ Python 中的分布式进化算法
 
 ---
 
-### 1519. tvytlx/ai-agent-deep-dive
+### 1518. tvytlx/ai-agent-deep-dive
 
 | 属性 | 信息 |
 |---|---|
@@ -499,7 +473,7 @@ AI Agent 源码深度研究报告
 
 ---
 
-### 1520. Robbyant/lingbot-map
+### 1519. Robbyant/lingbot-map
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +499,7 @@ A feed-forward 3D foundation model for reconstructing scenes from streaming data
 
 ---
 
-### 1521. openai/point-e
+### 1520. openai/point-e
 
 | 属性 | 信息 |
 |---|---|
@@ -551,7 +525,7 @@ Point cloud diffusion for 3D model synthesis
 
 ---
 
-### 1522. tensortrade-org/tensortrade
+### 1521. tensortrade-org/tensortrade
 
 | 属性 | 信息 |
 |---|---|
@@ -577,7 +551,7 @@ An open source reinforcement learning framework for training, evaluating, and de
 
 ---
 
-### 1523. PleasePrompto/notebooklm-skill
+### 1522. PleasePrompto/notebooklm-skill
 
 | 属性 | 信息 |
 |---|---|
@@ -603,7 +577,7 @@ Use this skill to enable Claude Code to communicate directly with your Google No
 
 ---
 
-### 1524. FoundationVision/ByteTrack
+### 1523. FoundationVision/ByteTrack
 
 | 属性 | 信息 |
 |---|---|
@@ -629,7 +603,7 @@ Use this skill to enable Claude Code to communicate directly with your Google No
 
 ---
 
-### 1525. QuivrHQ/MegaParse
+### 1524. QuivrHQ/MegaParse
 
 | 属性 | 信息 |
 |---|---|
@@ -655,7 +629,7 @@ File Parser optimised for LLM Ingestion with no loss 🧠 Parse PDFs, Docx, PPTx
 
 ---
 
-### 1526. TheSpeedX/TBomb
+### 1525. TheSpeedX/TBomb
 
 | 属性 | 信息 |
 |---|---|
@@ -681,7 +655,7 @@ This is a SMS And Call Bomber For Linux And Termux
 
 ---
 
-### 1527. onionshare/onionshare
+### 1526. onionshare/onionshare
 
 | 属性 | 信息 |
 |---|---|
@@ -707,7 +681,7 @@ Securely and anonymously share files, host websites, and chat with friends using
 
 ---
 
-### 1528. EverMind-AI/EverOS
+### 1527. EverMind-AI/EverOS
 
 | 属性 | 信息 |
 |---|---|
@@ -733,7 +707,7 @@ Self-evolving memory across Agent and platform. The one portable memory layer fo
 
 ---
 
-### 1529. infobyte/faraday
+### 1528. infobyte/faraday
 
 | 属性 | 信息 |
 |---|---|
@@ -759,7 +733,7 @@ Open Source Vulnerability Management Platform
 
 ---
 
-### 1530. amoffat/sh
+### 1529. amoffat/sh
 
 | 属性 | 信息 |
 |---|---|
@@ -785,7 +759,7 @@ Python进程启动
 
 ---
 
-### 1531. InternLM/InternLM
+### 1530. InternLM/InternLM
 
 | 属性 | 信息 |
 |---|---|
@@ -811,7 +785,7 @@ Official release of InternLM series (InternLM, InternLM2, InternLM2.5, InternLM3
 
 ---
 
-### 1532. ymcui/Chinese-LLaMA-Alpaca-2
+### 1531. ymcui/Chinese-LLaMA-Alpaca-2
 
 | 属性 | 信息 |
 |---|---|
@@ -837,7 +811,7 @@ Official release of InternLM series (InternLM, InternLM2, InternLM2.5, InternLM3
 
 ---
 
-### 1533. bup/bup
+### 1532. bup/bup
 
 | 属性 | 信息 |
 |---|---|
@@ -863,7 +837,7 @@ Very efficient backup system based on the git packfile format, providing fast in
 
 ---
 
-### 1534. zai-org/GLM-4
+### 1533. zai-org/GLM-4
 
 | 属性 | 信息 |
 |---|---|
@@ -889,7 +863,7 @@ GLM-4 系列：开放式多语言多模式聊天 LM | 开源多语言多模态�
 
 ---
 
-### 1535. ckan/ckan
+### 1534. ckan/ckan
 
 | 属性 | 信息 |
 |---|---|
@@ -915,7 +889,7 @@ CKAN 是一个开源 DMS（数据管理系统），用于为数据中心和数�
 
 ---
 
-### 1536. SamsungSAILMontreal/TinyRecursiveModels
+### 1535. SamsungSAILMontreal/TinyRecursiveModels
 
 | 属性 | 信息 |
 |---|---|
@@ -939,7 +913,7 @@ CKAN 是一个开源 DMS（数据管理系统），用于为数据中心和数�
 
 ---
 
-### 1537. algorithmicsuperintelligence/openevolve
+### 1536. algorithmicsuperintelligence/openevolve
 
 | 属性 | 信息 |
 |---|---|
@@ -965,7 +939,7 @@ AlphaEvolve 的开源实现
 
 ---
 
-### 1538. tyiannak/pyAudioAnalysis
+### 1537. tyiannak/pyAudioAnalysis
 
 | 属性 | 信息 |
 |---|---|
@@ -991,7 +965,7 @@ Python音频分析库：特征提取、分类、分割和应用
 
 ---
 
-### 1539. oarriaga/face_classification
+### 1538. oarriaga/face_classification
 
 | 属性 | 信息 |
 |---|---|
@@ -1017,7 +991,7 @@ Real-time face detection and emotion/gender classification using fer2013/imdb da
 
 ---
 
-### 1540. facebookresearch/sam-3d-objects
+### 1539. facebookresearch/sam-3d-objects
 
 | 属性 | 信息 |
 |---|---|
@@ -1043,7 +1017,7 @@ SAM 3D 对象
 
 ---
 
-### 1541. vladmandic/sdnext
+### 1540. vladmandic/sdnext
 
 | 属性 | 信息 |
 |---|---|
@@ -1069,7 +1043,7 @@ SD.Next：用于 AI 生成图像和视频创建、字幕和处理的一体化 We
 
 ---
 
-### 1542. OpenDroneMap/ODM
+### 1541. OpenDroneMap/ODM
 
 | 属性 | 信息 |
 |---|---|
@@ -1095,7 +1069,7 @@ A command line toolkit to generate maps, point clouds, 3D models and DEMs from d
 
 ---
 
-### 1543. lbryio/lbry-sdk
+### 1542. lbryio/lbry-sdk
 
 | 属性 | 信息 |
 |---|---|
@@ -1121,7 +1095,7 @@ LBRY SDK 用于构建去中心化、抗审查、货币化的数字内容应用�
 
 ---
 
-### 1544. dpkp/kafka-python
+### 1543. dpkp/kafka-python
 
 | 属性 | 信息 |
 |---|---|
@@ -1147,7 +1121,7 @@ Apache Kafka 的 Python 客户端
 
 ---
 
-### 1545. levihsu/OOTDiffusion
+### 1544. levihsu/OOTDiffusion
 
 | 属性 | 信息 |
 |---|---|
@@ -1173,7 +1147,7 @@ Apache Kafka 的 Python 客户端
 
 ---
 
-### 1546. jaungiers/LSTM-Neural-Network-for-Time-Series-Prediction
+### 1545. jaungiers/LSTM-Neural-Network-for-Time-Series-Prediction
 
 | 属性 | 信息 |
 |---|---|
@@ -1199,7 +1173,7 @@ LSTM built using Keras Python package to predict time series steps and sequences
 
 ---
 
-### 1547. google-deepmind/graphcast
+### 1546. google-deepmind/graphcast
 
 | 属性 | 信息 |
 |---|---|
@@ -1223,7 +1197,7 @@ LSTM built using Keras Python package to predict time series steps and sequences
 
 ---
 
-### 1548. python-trio/trio
+### 1547. python-trio/trio
 
 | 属性 | 信息 |
 |---|---|
@@ -1249,7 +1223,7 @@ Trio – 一个用于异步并发和 I/O 的友好 Python 库
 
 ---
 
-### 1549. PyCQA/isort
+### 1548. PyCQA/isort
 
 | 属性 | 信息 |
 |---|---|
@@ -1275,7 +1249,7 @@ A Python utility / library to sort imports.
 
 ---
 
-### 1550. ujjwalkarn/DataSciencePython
+### 1549. ujjwalkarn/DataSciencePython
 
 | 属性 | 信息 |
 |---|---|
@@ -1301,7 +1275,7 @@ common data analysis and machine learning tasks using python
 
 ---
 
-### 1551. ApeWorX/web3.py
+### 1550. ApeWorX/web3.py
 
 | 属性 | 信息 |
 |---|---|
@@ -1327,7 +1301,7 @@ A python interface for interacting with the Ethereum blockchain and ecosystem.
 
 ---
 
-### 1552. princeton-vl/infinigen
+### 1551. princeton-vl/infinigen
 
 | 属性 | 信息 |
 |---|---|
@@ -1353,7 +1327,7 @@ Infinite Photorealistic Worlds using Procedural Generation
 
 ---
 
-### 1553. python/typeshed
+### 1552. python/typeshed
 
 | 属性 | 信息 |
 |---|---|
@@ -1379,7 +1353,7 @@ Python 库存根集合，具有静态类型
 
 ---
 
-### 1554. PaddlePaddle/PaddleX
+### 1553. PaddlePaddle/PaddleX
 
 | 属性 | 信息 |
 |---|---|
@@ -1405,7 +1379,7 @@ All-in-One Development Tool based on PaddlePaddle
 
 ---
 
-### 1555. guardrails-ai/guardrails
+### 1554. guardrails-ai/guardrails
 
 | 属性 | 信息 |
 |---|---|
@@ -1431,7 +1405,7 @@ Adding guardrails to large language models.
 
 ---
 
-### 1556. crytic/slither
+### 1555. crytic/slither
 
 | 属性 | 信息 |
 |---|---|
@@ -1457,7 +1431,7 @@ Solidity 和 Vyper 静态分析器
 
 ---
 
-### 1557. clearml/clearml
+### 1556. clearml/clearml
 
 | 属性 | 信息 |
 |---|---|
@@ -1483,7 +1457,7 @@ ClearML - Auto-Magical CI/CD 可简化您的 AI 工作负载。在一个 MLOps/L
 
 ---
 
-### 1558. sczhou/ProPainter
+### 1557. sczhou/ProPainter
 
 | 属性 | 信息 |
 |---|---|
@@ -1509,7 +1483,7 @@ ClearML - Auto-Magical CI/CD 可简化您的 AI 工作负载。在一个 MLOps/L
 
 ---
 
-### 1559. donnemartin/dev-setup
+### 1558. donnemartin/dev-setup
 
 | 属性 | 信息 |
 |---|---|
@@ -1535,7 +1509,7 @@ macOS 开发环境设置：带有自动设置脚本的简单说明，适用于 V
 
 ---
 
-### 1560. Trusted-AI/adversarial-robustness-toolbox
+### 1559. Trusted-AI/adversarial-robustness-toolbox
 
 | 属性 | 信息 |
 |---|---|
@@ -1561,7 +1535,7 @@ Adversarial Robustness Toolbox (ART) - 用于机器学习安全的 Python 库 - 
 
 ---
 
-### 1561. aymericdamien/TopDeepLearning
+### 1560. aymericdamien/TopDeepLearning
 
 | 属性 | 信息 |
 |---|---|
@@ -1587,7 +1561,7 @@ A list of popular github projects related to deep learning
 
 ---
 
-### 1562. cowrie/cowrie
+### 1561. cowrie/cowrie
 
 | 属性 | 信息 |
 |---|---|
@@ -1613,7 +1587,7 @@ Cowrie SSH/Telnet 蜜罐 https://docs.cowrie.org/
 
 ---
 
-### 1563. TencentQQGYLab/AppAgent
+### 1562. TencentQQGYLab/AppAgent
 
 | 属性 | 信息 |
 |---|---|
@@ -1639,7 +1613,7 @@ AppAgent：作为智能手机用户的多模式代理，一个基于LLM的多模
 
 ---
 
-### 1564. EnableSecurity/wafw00f
+### 1563. EnableSecurity/wafw00f
 
 | 属性 | 信息 |
 |---|---|
@@ -1665,7 +1639,7 @@ WAFW00F 允许用户对保护网站的 Web 应用程序防火墙 (WAF) 产品进
 
 ---
 
-### 1565. rtqichen/torchdiffeq
+### 1564. rtqichen/torchdiffeq
 
 | 属性 | 信息 |
 |---|---|
@@ -1691,7 +1665,7 @@ Differentiable ODE solvers with full GPU support and O(1)-memory backpropagation
 
 ---
 
-### 1566. twisted/twisted
+### 1565. twisted/twisted
 
 | 属性 | 信息 |
 |---|---|
@@ -1717,7 +1691,7 @@ Event-driven networking engine written in Python.
 
 ---
 
-### 1567. pypa/hatch
+### 1566. pypa/hatch
 
 | 属性 | 信息 |
 |---|---|
@@ -1743,7 +1717,7 @@ Modern, extensible Python project management
 
 ---
 
-### 1568. mit-han-lab/streaming-llm
+### 1567. mit-han-lab/streaming-llm
 
 | 属性 | 信息 |
 |---|---|
@@ -1769,7 +1743,7 @@ Modern, extensible Python project management
 
 ---
 
-### 1569. tychxn/jd-assistant
+### 1568. tychxn/jd-assistant
 
 | 属性 | 信息 |
 |---|---|
@@ -1793,7 +1767,7 @@ Modern, extensible Python project management
 
 ---
 
-### 1570. zai-org/GLM-OCR
+### 1569. zai-org/GLM-OCR
 
 | 属性 | 信息 |
 |---|---|
@@ -1819,7 +1793,7 @@ GLM-OCR：准确×快速×全面
 
 ---
 
-### 1571. karminski/one-small-step
+### 1570. karminski/one-small-step
 
 | 属性 | 信息 |
 |---|---|
@@ -1843,7 +1817,7 @@ GLM-OCR：准确×快速×全面
 
 ---
 
-### 1572. Yelp/dumb-init
+### 1571. Yelp/dumb-init
 
 | 属性 | 信息 |
 |---|---|
@@ -1869,7 +1843,7 @@ Linux 容器的最小初始化系统
 
 ---
 
-### 1573. mwouts/jupytext
+### 1572. mwouts/jupytext
 
 | 属性 | 信息 |
 |---|---|
@@ -1895,7 +1869,7 @@ Jupyter Notebooks 作为 Markdown 文档、Julia、Python 或 R 脚本
 
 ---
 
-### 1574. rmax/scrapy-redis
+### 1573. rmax/scrapy-redis
 
 | 属性 | 信息 |
 |---|---|
@@ -1921,7 +1895,7 @@ Scrapy 的基于 Redis 的组件。
 
 ---
 
-### 1575. ddgth/cf2dns
+### 1574. ddgth/cf2dns
 
 | 属性 | 信息 |
 |---|---|
@@ -1945,7 +1919,7 @@ Scrapy 的基于 Redis 的组件。
 
 ---
 
-### 1576. bee-san/pyWhat
+### 1575. bee-san/pyWhat
 
 | 属性 | 信息 |
 |---|---|
@@ -1971,7 +1945,7 @@ Scrapy 的基于 Redis 的组件。
 
 ---
 
-### 1577. gevent/gevent
+### 1576. gevent/gevent
 
 | 属性 | 信息 |
 |---|---|
@@ -1997,7 +1971,7 @@ Coroutine-based concurrency library for Python
 
 ---
 
-### 1578. yangchris11/samurai
+### 1577. yangchris11/samurai
 
 | 属性 | 信息 |
 |---|---|
@@ -2023,7 +1997,7 @@ Official repository of "SAMURAI: Adapting Segment Anything Model for Zero-Shot V
 
 ---
 
-### 1579. zihangdai/xlnet
+### 1578. zihangdai/xlnet
 
 | 属性 | 信息 |
 |---|---|
@@ -2049,7 +2023,7 @@ XLNet：用于语言理解的广义自回归预训练
 
 ---
 
-### 1580. buildbot/buildbot
+### 1579. buildbot/buildbot
 
 | 属性 | 信息 |
 |---|---|
@@ -2075,7 +2049,7 @@ Python-based continuous integration testing framework; your pull requests are mo
 
 ---
 
-### 1581. pyeve/eve
+### 1580. pyeve/eve
 
 | 属性 | 信息 |
 |---|---|
@@ -2101,7 +2075,7 @@ REST API framework designed for human beings
 
 ---
 
-### 1582. Hironsan/BossSensor
+### 1581. Hironsan/BossSensor
 
 | 属性 | 信息 |
 |---|---|
@@ -2127,7 +2101,7 @@ Hide screen when boss is approaching.
 
 ---
 
-### 1583. deepseek-ai/DeepSeek-VL2
+### 1582. deepseek-ai/DeepSeek-VL2
 
 | 属性 | 信息 |
 |---|---|
@@ -2153,7 +2127,7 @@ DeepSeek-VL2：用于高级多模态理解的专家混合视觉语言模型
 
 ---
 
-### 1584. chainer/chainer
+### 1583. chainer/chainer
 
 | 属性 | 信息 |
 |---|---|
@@ -2179,7 +2153,7 @@ A flexible framework of neural networks for deep learning
 
 ---
 
-### 1585. sparckles/Robyn
+### 1584. sparckles/Robyn
 
 | 属性 | 信息 |
 |---|---|
@@ -2205,7 +2179,7 @@ Robyn 是一个具有 Rust 运行时的超快速异步 Python Web 框架。
 
 ---
 
-### 1586. chaosblade-io/chaosblade
+### 1585. chaosblade-io/chaosblade
 
 | 属性 | 信息 |
 |---|---|
@@ -2231,7 +2205,7 @@ An easy to use and powerful chaos engineering experiment toolkit.（阿里巴巴
 
 ---
 
-### 1587. RangiLyu/nanodet
+### 1586. RangiLyu/nanodet
 
 | 属性 | 信息 |
 |---|---|
@@ -2257,7 +2231,7 @@ NanoDet-Plus⚡超快速且轻量级的无锚物体检测模型。 🔥仅 980 K
 
 ---
 
-### 1588. openai/openai-cs-agents-demo
+### 1587. openai/openai-cs-agents-demo
 
 | 属性 | 信息 |
 |---|---|
@@ -2283,7 +2257,7 @@ Demo of a customer service use case implemented with the OpenAI Agents SDK
 
 ---
 
-### 1589. reddelexc/hackerone-reports
+### 1588. reddelexc/hackerone-reports
 
 | 属性 | 信息 |
 |---|---|
@@ -2309,7 +2283,7 @@ HackerOne 披露的热门报告
 
 ---
 
-### 1590. VAST-AI-Research/TripoSR
+### 1589. VAST-AI-Research/TripoSR
 
 | 属性 | 信息 |
 |---|---|
@@ -2335,7 +2309,7 @@ TripoSR：从单个图像快速重建 3D 对象
 
 ---
 
-### 1591. likedan/Awesome-CoreML-Models
+### 1590. likedan/Awesome-CoreML-Models
 
 | 属性 | 信息 |
 |---|---|
@@ -2361,7 +2335,7 @@ Core ML 的最大模型列表（适用于 iOS 11+）
 
 ---
 
-### 1592. careercup/CtCI-6th-Edition-Python
+### 1591. careercup/CtCI-6th-Edition-Python
 
 | 属性 | 信息 |
 |---|---|
@@ -2387,7 +2361,7 @@ Cracking the Coding Interview 6th Ed. Python Solutions
 
 ---
 
-### 1593. maxbbraun/trump2cash
+### 1592. maxbbraun/trump2cash
 
 | 属性 | 信息 |
 |---|---|
@@ -2413,7 +2387,7 @@ A stock trading bot powered by Trump tweets
 
 ---
 
-### 1594. SakanaAI/AI-Scientist-v2
+### 1593. SakanaAI/AI-Scientist-v2
 
 | 属性 | 信息 |
 |---|---|
@@ -2439,7 +2413,7 @@ AI Scientist-v2：通过代理树搜索进行车间级自动化科学发现
 
 ---
 
-### 1595. simplescaling/s1
+### 1594. simplescaling/s1
 
 | 属性 | 信息 |
 |---|---|
@@ -2465,7 +2439,7 @@ s1：简单的测试时间缩放
 
 ---
 
-### 1596. WECENG/ticket-purchase
+### 1595. WECENG/ticket-purchase
 
 | 属性 | 信息 |
 |---|---|
@@ -2489,7 +2463,7 @@ s1：简单的测试时间缩放
 
 ---
 
-### 1597. timothybrooks/instruct-pix2pix
+### 1596. timothybrooks/instruct-pix2pix
 
 | 属性 | 信息 |
 |---|---|
@@ -2513,7 +2487,7 @@ s1：简单的测试时间缩放
 
 ---
 
-### 1598. microsoft/nlp-recipes
+### 1597. microsoft/nlp-recipes
 
 | 属性 | 信息 |
 |---|---|
@@ -2539,7 +2513,7 @@ Natural Language Processing Best Practices & Examples
 
 ---
 
-### 1599. thunil/TecoGAN
+### 1598. thunil/TecoGAN
 
 | 属性 | 信息 |
 |---|---|
@@ -2565,7 +2539,7 @@ This repo contains source code and materials for the TEmporally COherent GAN SIG
 
 ---
 
-### 1600. biopython/biopython
+### 1599. biopython/biopython
 
 | 属性 | 信息 |
 |---|---|
@@ -2588,6 +2562,32 @@ Biopython 的官方 git 存储库（最初从 CVS 转换而来）
 
 
 **Topics**：bioinformatics, biopython, dna, genomics, phylogenetics, protein, protein-structure, python, sequence-alignment
+
+---
+
+### 1600. joshpxyne/gpt-migrate
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/joshpxyne/gpt-migrate](https://github.com/joshpxyne/gpt-migrate) |
+| ⭐ Stars | 6977 |
+| 🍴 Forks | 505 |
+| 👀 Watchers | 6977 |
+| 📝 Open Issues | 25 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2023-06-24 |
+| 🔄 最后更新 | 2026-06-04 |
+| 📜 License | MIT |
+
+**简介**：
+Easily migrate your codebase from one framework or language to another.
+
+**中文简介**：
+轻松地将代码库从一种框架或语言迁移到另一种框架或语言。
+
+
+**Topics**：-
 
 ---
 

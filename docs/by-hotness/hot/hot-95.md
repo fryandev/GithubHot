@@ -1,39 +1,15 @@
 # ⭐ 热门 - 第 95 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 95/123 页）
 
 ## 项目列表
 
 
-### 9401. ffhelicopter/Go42
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/ffhelicopter/Go42](https://github.com/ffhelicopter/Go42) |
-| ⭐ Stars | 5186 |
-| 🍴 Forks | 703 |
-| 👀 Watchers | 5186 |
-| 📝 Open Issues | 6 |
-| 💻 主语言 | Go |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2018-09-01 |
-| 🔄 最后更新 | 2026-06-05 |
-| 📜 License | 未知 |
-
-**简介**：
-《Go语言四十二章经》详细讲述Go语言规范与语法细节及开发中常见的误区，通过研读标准库等经典代码设计模式，启发读者深刻理解Go语言的核心思维，进入Go语言开发的更高阶段。
-
-
-
-**Topics**：book, go, go42, golang, gopher
-
----
-
-### 9402. devcontainers/spec
+### 9401. devcontainers/spec
 
 | 属性 | 信息 |
 |---|---|
@@ -59,7 +35,7 @@ Development Containers: Use a container as a full-featured development environme
 
 ---
 
-### 9403. modstart-lib/aigcpanel
+### 9402. modstart-lib/aigcpanel
 
 | 属性 | 信息 |
 |---|---|
@@ -83,7 +59,7 @@ AIGCPanel 是一个简单易用的一站式AI数字人系统，支持视频合�
 
 ---
 
-### 9404. sktime/pytorch-forecasting
+### 9403. sktime/pytorch-forecasting
 
 | 属性 | 信息 |
 |---|---|
@@ -109,7 +85,7 @@ Time series forecasting with PyTorch
 
 ---
 
-### 9405. jcjohnson/pytorch-examples
+### 9404. jcjohnson/pytorch-examples
 
 | 属性 | 信息 |
 |---|---|
@@ -135,7 +111,7 @@ Simple examples to introduce PyTorch
 
 ---
 
-### 9406. Soundnode/soundnode-app
+### 9405. Soundnode/soundnode-app
 
 | 属性 | 信息 |
 |---|---|
@@ -161,7 +137,7 @@ Soundnode 应用程序是桌面版 Soundcloud。使用 Electron、Angular.js 和
 
 ---
 
-### 9407. Creators-of-Create/Create
+### 9406. Creators-of-Create/Create
 
 | 属性 | 信息 |
 |---|---|
@@ -187,7 +163,7 @@ Soundnode 应用程序是桌面版 Soundcloud。使用 Electron、Angular.js 和
 
 ---
 
-### 9408. tboox/tbox
+### 9407. tboox/tbox
 
 | 属性 | 信息 |
 |---|---|
@@ -213,7 +189,7 @@ Soundnode 应用程序是桌面版 Soundcloud。使用 Electron、Angular.js 和
 
 ---
 
-### 9409. lyuwenyu/RT-DETR
+### 9408. lyuwenyu/RT-DETR
 
 | 属性 | 信息 |
 |---|---|
@@ -239,7 +215,7 @@ Soundnode 应用程序是桌面版 Soundcloud。使用 Electron、Angular.js 和
 
 ---
 
-### 9410. alexwolfe/Buttons
+### 9409. alexwolfe/Buttons
 
 | 属性 | 信息 |
 |---|---|
@@ -265,7 +241,7 @@ A CSS button library built using Sass and Compass
 
 ---
 
-### 9411. flashlight/flashlight
+### 9410. flashlight/flashlight
 
 | 属性 | 信息 |
 |---|---|
@@ -291,7 +267,7 @@ A C++ standalone library for machine learning
 
 ---
 
-### 9412. ydb-platform/ydb
+### 9411. ydb-platform/ydb
 
 | 属性 | 信息 |
 |---|---|
@@ -317,7 +293,7 @@ YDB 是一个开源分布式 SQL 数据库，它将高可用性和可扩展性�
 
 ---
 
-### 9413. herozhou/vue-framework-wz
+### 9412. herozhou/vue-framework-wz
 
 | 属性 | 信息 |
 |---|---|
@@ -341,7 +317,7 @@ YDB 是一个开源分布式 SQL 数据库，它将高可用性和可扩展性�
 
 ---
 
-### 9414. jsbin/jsbin
+### 9413. jsbin/jsbin
 
 | 属性 | 信息 |
 |---|---|
@@ -367,7 +343,7 @@ Collaborative JavaScript Debugging App
 
 ---
 
-### 9415. s3tools/s3cmd
+### 9414. s3tools/s3cmd
 
 | 属性 | 信息 |
 |---|---|
@@ -393,7 +369,7 @@ Official s3cmd repo -- Command line tool for managing S3 compatible storage serv
 
 ---
 
-### 9416. jobbole/awesome-machine-learning-cn
+### 9415. jobbole/awesome-machine-learning-cn
 
 | 属性 | 信息 |
 |---|---|
@@ -417,7 +393,7 @@ Official s3cmd repo -- Command line tool for managing S3 compatible storage serv
 
 ---
 
-### 9417. naganandy/graph-based-deep-learning-literature
+### 9416. naganandy/graph-based-deep-learning-literature
 
 | 属性 | 信息 |
 |---|---|
@@ -443,7 +419,7 @@ links to conference publications in graph-based deep learning
 
 ---
 
-### 9418. libratbag/piper
+### 9417. libratbag/piper
 
 | 属性 | 信息 |
 |---|---|
@@ -469,7 +445,7 @@ GTK application to configure gaming devices
 
 ---
 
-### 9419. dialogic-godot/dialogic
+### 9418. dialogic-godot/dialogic
 
 | 属性 | 信息 |
 |---|---|
@@ -495,7 +471,7 @@ GTK application to configure gaming devices
 
 ---
 
-### 9420. racket/racket
+### 9419. racket/racket
 
 | 属性 | 信息 |
 |---|---|
@@ -521,7 +497,7 @@ The Racket repository
 
 ---
 
-### 9421. apple/ml-depth-pro
+### 9420. apple/ml-depth-pro
 
 | 属性 | 信息 |
 |---|---|
@@ -547,7 +523,7 @@ Depth Pro：不到一秒即可获得清晰的单目公制深度。
 
 ---
 
-### 9422. sferik/x-cli
+### 9421. sferik/x-cli
 
 | 属性 | 信息 |
 |---|---|
@@ -573,7 +549,7 @@ Twitter 的命令行强大工具。
 
 ---
 
-### 9423. midudev/libros-programacion-gratis
+### 9422. midudev/libros-programacion-gratis
 
 | 属性 | 信息 |
 |---|---|
@@ -599,7 +575,7 @@ Twitter 的命令行强大工具。
 
 ---
 
-### 9424. karan/Projects-Solutions
+### 9423. karan/Projects-Solutions
 
 | 属性 | 信息 |
 |---|---|
@@ -625,7 +601,7 @@ Twitter 的命令行强大工具。
 
 ---
 
-### 9425. black7375/Firefox-UI-Fix
+### 9424. black7375/Firefox-UI-Fix
 
 | 属性 | 信息 |
 |---|---|
@@ -651,7 +627,7 @@ Twitter 的命令行强大工具。
 
 ---
 
-### 9426. sdras/cssgridgenerator
+### 9425. sdras/cssgridgenerator
 
 | 属性 | 信息 |
 |---|---|
@@ -677,7 +653,7 @@ Twitter 的命令行强大工具。
 
 ---
 
-### 9427. mantvydasb/RedTeaming-Tactics-and-Techniques
+### 9426. mantvydasb/RedTeaming-Tactics-and-Techniques
 
 | 属性 | 信息 |
 |---|---|
@@ -703,7 +679,7 @@ Red Teaming Tactics and Techniques
 
 ---
 
-### 9428. crosire/reshade
+### 9427. crosire/reshade
 
 | 属性 | 信息 |
 |---|---|
@@ -729,7 +705,7 @@ A generic post-processing injector for games and video software.
 
 ---
 
-### 9429. mosaicml/composer
+### 9428. mosaicml/composer
 
 | 属性 | 信息 |
 |---|---|
@@ -755,7 +731,7 @@ Supercharge Your Model Training
 
 ---
 
-### 9430. opencx-labs/OpenChat
+### 9429. opencx-labs/OpenChat
 
 | 属性 | 信息 |
 |---|---|
@@ -781,7 +757,7 @@ LLM定制聊天机器人控制台 ⚡
 
 ---
 
-### 9431. open-meteo/open-meteo
+### 9430. open-meteo/open-meteo
 
 | 属性 | 信息 |
 |---|---|
@@ -807,7 +783,7 @@ Free Weather Forecast API for non-commercial use
 
 ---
 
-### 9432. qodo-ai/qodo-cover
+### 9431. qodo-ai/qodo-cover
 
 | 属性 | 信息 |
 |---|---|
@@ -833,7 +809,7 @@ Qodo-Cover：一款人工智能驱动的工具，用于自动测试生成和代�
 
 ---
 
-### 9433. namidaco/namida
+### 9432. namidaco/namida
 
 | 属性 | 信息 |
 |---|---|
@@ -859,7 +835,7 @@ A Beautiful and Feature-rich Music & Video Player with Youtube Support, Built in
 
 ---
 
-### 9434. therealXiaomanChu/ex-skill
+### 9433. therealXiaomanChu/ex-skill
 
 | 属性 | 信息 |
 |---|---|
@@ -883,7 +859,7 @@ A Beautiful and Feature-rich Music & Video Player with Youtube Support, Built in
 
 ---
 
-### 9435. ksindi/managers-playbook
+### 9434. ksindi/managers-playbook
 
 | 属性 | 信息 |
 |---|---|
@@ -909,7 +885,7 @@ A Beautiful and Feature-rich Music & Video Player with Youtube Support, Built in
 
 ---
 
-### 9436. sentient-agi/ROMA
+### 9435. sentient-agi/ROMA
 
 | 属性 | 信息 |
 |---|---|
@@ -935,7 +911,7 @@ Recursive-Open-Meta-Agent v0.1 (Beta). A meta-agent framework to build high-perf
 
 ---
 
-### 9437. lorenzodifuccia/safaribooks
+### 9436. lorenzodifuccia/safaribooks
 
 | 属性 | 信息 |
 |---|---|
@@ -961,7 +937,7 @@ Download and generate EPUB of your favorite books from O'Reilly Learning (aka Sa
 
 ---
 
-### 9438. rapidsai/cuml
+### 9437. rapidsai/cuml
 
 | 属性 | 信息 |
 |---|---|
@@ -987,7 +963,7 @@ cuML - RAPIDS 机器学习库
 
 ---
 
-### 9439. Jannchie/Historical-ranking-data-visualization-based-on-d3.js
+### 9438. Jannchie/Historical-ranking-data-visualization-based-on-d3.js
 
 | 属性 | 信息 |
 |---|---|
@@ -1013,7 +989,7 @@ cuML - RAPIDS 机器学习库
 
 ---
 
-### 9440. tools/godep
+### 9439. tools/godep
 
 | 属性 | 信息 |
 |---|---|
@@ -1039,7 +1015,7 @@ go的依赖工具
 
 ---
 
-### 9441. pythonguis/pythonguis-examples
+### 9440. pythonguis/pythonguis-examples
 
 | 属性 | 信息 |
 |---|---|
@@ -1065,7 +1041,7 @@ Build desktop apps built with Python. Examples for PyQt6, PySide6, Flet, DearPyG
 
 ---
 
-### 9442. Byron/dua-cli
+### 9441. Byron/dua-cli
 
 | 属性 | 信息 |
 |---|---|
@@ -1091,7 +1067,7 @@ View disk space usage and delete unwanted data, fast.
 
 ---
 
-### 9443. thinkjs/thinkjs
+### 9442. thinkjs/thinkjs
 
 | 属性 | 信息 |
 |---|---|
@@ -1117,7 +1093,7 @@ Use full ES2015+ features to develop Node.js applications, Support TypeScript.
 
 ---
 
-### 9444. soketi/soketi
+### 9443. soketi/soketi
 
 | 属性 | 信息 |
 |---|---|
@@ -1143,7 +1119,7 @@ Next-gen, Pusher-compatible, open-source WebSockets server. Simple, fast, and re
 
 ---
 
-### 9445. sachinchoolur/lightgallery.js
+### 9444. sachinchoolur/lightgallery.js
 
 | 属性 | 信息 |
 |---|---|
@@ -1169,7 +1145,7 @@ Full featured JavaScript image & video gallery. No dependencies
 
 ---
 
-### 9446. SVGKit/SVGKit
+### 9445. SVGKit/SVGKit
 
 | 属性 | 信息 |
 |---|---|
@@ -1195,7 +1171,7 @@ Display and interact with SVG Images on iOS / OS X, using native rendering (Core
 
 ---
 
-### 9447. Karumi/Dexter
+### 9446. Karumi/Dexter
 
 | 属性 | 信息 |
 |---|---|
@@ -1221,7 +1197,7 @@ Android 库，简化了运行时请求权限的过程。
 
 ---
 
-### 9448. drona23/claude-token-efficient
+### 9447. drona23/claude-token-efficient
 
 | 属性 | 信息 |
 |---|---|
@@ -1247,7 +1223,7 @@ One CLAUDE.md file. Keeps Claude responses terse. Reduces output verbosity on he
 
 ---
 
-### 9449. agentejo/cockpit
+### 9448. agentejo/cockpit
 
 | 属性 | 信息 |
 |---|---|
@@ -1273,7 +1249,7 @@ Add content management functionality to any site - plug & play / headless / api-
 
 ---
 
-### 9450. coolnameismy/BabyBluetooth
+### 9449. coolnameismy/BabyBluetooth
 
 | 属性 | 信息 |
 |---|---|
@@ -1299,7 +1275,7 @@ Add content management functionality to any site - plug & play / headless / api-
 
 ---
 
-### 9451. lxc/incus
+### 9450. lxc/incus
 
 | 属性 | 信息 |
 |---|---|
@@ -1325,7 +1301,7 @@ Powerful system container and virtual machine manager
 
 ---
 
-### 9452. gskinnerTeam/flutter_vignettes
+### 9451. gskinnerTeam/flutter_vignettes
 
 | 属性 | 信息 |
 |---|---|
@@ -1351,7 +1327,7 @@ A collection of fun Flutter experiments, created by gskinner, in partnership wit
 
 ---
 
-### 9453. mauriceboe/TREK
+### 9452. mauriceboe/TREK
 
 | 属性 | 信息 |
 |---|---|
@@ -1377,7 +1353,7 @@ A self-hosted travel/trip planner with real-time collaboration, interactive maps
 
 ---
 
-### 9454. umputun/remark42
+### 9453. umputun/remark42
 
 | 属性 | 信息 |
 |---|---|
@@ -1403,7 +1379,7 @@ comment engine
 
 ---
 
-### 9455. firebase/firebase-tools
+### 9454. firebase/firebase-tools
 
 | 属性 | 信息 |
 |---|---|
@@ -1429,7 +1405,7 @@ Firebase 命令行工具
 
 ---
 
-### 9456. open-pencil/open-pencil
+### 9455. open-pencil/open-pencil
 
 | 属性 | 信息 |
 |---|---|
@@ -1455,7 +1431,7 @@ AI 原生设计编辑器。开源 Figma 替代品。
 
 ---
 
-### 9457. diimdeep/awesome-split-keyboards
+### 9456. diimdeep/awesome-split-keyboards
 
 | 属性 | 信息 |
 |---|---|
@@ -1481,7 +1457,7 @@ A collection of ergonomic split keyboards ⌨
 
 ---
 
-### 9458. confluentinc/confluent-kafka-go
+### 9457. confluentinc/confluent-kafka-go
 
 | 属性 | 信息 |
 |---|---|
@@ -1507,7 +1483,7 @@ Confluence 的 Apache Kafka Golang 客户端
 
 ---
 
-### 9459. Evernote/android-job
+### 9458. Evernote/android-job
 
 | 属性 | 信息 |
 |---|---|
@@ -1533,7 +1509,7 @@ Android library to handle jobs in the background.
 
 ---
 
-### 9460. encode/apistar
+### 9459. encode/apistar
 
 | 属性 | 信息 |
 |---|---|
@@ -1559,7 +1535,7 @@ Web API 工具包。 🛠
 
 ---
 
-### 9461. urho3d/urho3d
+### 9460. urho3d/urho3d
 
 | 属性 | 信息 |
 |---|---|
@@ -1585,7 +1561,7 @@ Game engine
 
 ---
 
-### 9462. syedhali/EZAudio
+### 9461. syedhali/EZAudio
 
 | 属性 | 信息 |
 |---|---|
@@ -1611,7 +1587,7 @@ An iOS and macOS audio visualization framework built upon Core Audio useful for 
 
 ---
 
-### 9463. angryip/ipscan
+### 9462. angryip/ipscan
 
 | 属性 | 信息 |
 |---|---|
@@ -1637,7 +1613,7 @@ Angry IP Scanner - 快速且友好的网络扫描器
 
 ---
 
-### 9464. dankogai/js-base64
+### 9463. dankogai/js-base64
 
 | 属性 | 信息 |
 |---|---|
@@ -1663,7 +1639,7 @@ JavaScript 的 Base64 实现
 
 ---
 
-### 9465. yangjian102621/geekai
+### 9464. yangjian102621/geekai
 
 | 属性 | 信息 |
 |---|---|
@@ -1687,7 +1663,7 @@ AI 助手全套开源解决方案，自带运营管理后台，开箱即用。�
 
 ---
 
-### 9466. tijsverkoyen/CssToInlineStyles
+### 9465. tijsverkoyen/CssToInlineStyles
 
 | 属性 | 信息 |
 |---|---|
@@ -1713,7 +1689,7 @@ CssToInlineStyles 是一个类，可让您将 HTML 页面/文件转换为具有�
 
 ---
 
-### 9467. ilanyu/ReverseProxy
+### 9466. ilanyu/ReverseProxy
 
 | 属性 | 信息 |
 |---|---|
@@ -1739,7 +1715,7 @@ golang 中的反向代理
 
 ---
 
-### 9468. WebAssembly/WASI
+### 9467. WebAssembly/WASI
 
 | 属性 | 信息 |
 |---|---|
@@ -1765,7 +1741,7 @@ WebAssembly 系统接口
 
 ---
 
-### 9469. landing-ai/vision-agent
+### 9468. landing-ai/vision-agent
 
 | 属性 | 信息 |
 |---|---|
@@ -1791,7 +1767,7 @@ This tool has been deprecated. Use Agentic Document Extraction instead.
 
 ---
 
-### 9470. tangyoha/telegram_media_downloader
+### 9469. tangyoha/telegram_media_downloader
 
 | 属性 | 信息 |
 |---|---|
@@ -1817,7 +1793,7 @@ This tool has been deprecated. Use Agentic Document Extraction instead.
 
 ---
 
-### 9471. aasm/aasm
+### 9470. aasm/aasm
 
 | 属性 | 信息 |
 |---|---|
@@ -1843,7 +1819,7 @@ AASM - Ruby 类的状态机（普通 Ruby、ActiveRecord、Mongoid、NoBrainer�
 
 ---
 
-### 9472. comfyanonymous/ComfyUI_examples
+### 9471. comfyanonymous/ComfyUI_examples
 
 | 属性 | 信息 |
 |---|---|
@@ -1869,7 +1845,7 @@ ComfyUI 工作流程示例
 
 ---
 
-### 9473. scottschiller/SoundManager2
+### 9472. scottschiller/SoundManager2
 
 | 属性 | 信息 |
 |---|---|
@@ -1895,7 +1871,7 @@ A JavaScript Sound API supporting MP3, MPEG4 and HTML5 audio + RTMP, providing r
 
 ---
 
-### 9474. ivanhao/pvetools
+### 9473. ivanhao/pvetools
 
 | 属性 | 信息 |
 |---|---|
@@ -1921,7 +1897,7 @@ proxmox ve 工具脚本（debian9+ 可以使用）。包括电子邮件、samba�
 
 ---
 
-### 9475. mikepenz/Android-Iconics
+### 9474. mikepenz/Android-Iconics
 
 | 属性 | 信息 |
 |---|---|
@@ -1947,7 +1923,7 @@ Android-Iconics - 在应用程序中使用任何图标字体或矢量 (.svg) 作
 
 ---
 
-### 9476. husky-dot/xiaozhi
+### 9475. husky-dot/xiaozhi
 
 | 属性 | 信息 |
 |---|---|
@@ -1971,7 +1947,7 @@ Android-Iconics - 在应用程序中使用任何图标字体或矢量 (.svg) 作
 
 ---
 
-### 9477. happycola233/tchMaterial-parser
+### 9476. happycola233/tchMaterial-parser
 
 | 属性 | 信息 |
 |---|---|
@@ -1995,7 +1971,7 @@ Android-Iconics - 在应用程序中使用任何图标字体或矢量 (.svg) 作
 
 ---
 
-### 9478. kwsch/PKHeX
+### 9477. kwsch/PKHeX
 
 | 属性 | 信息 |
 |---|---|
@@ -2021,7 +1997,7 @@ Pokémon Save File Editor
 
 ---
 
-### 9479. hql287/Manta
+### 9478. hql287/Manta
 
 | 属性 | 信息 |
 |---|---|
@@ -2047,7 +2023,7 @@ Pokémon Save File Editor
 
 ---
 
-### 9480. OpenVPN/easy-rsa
+### 9479. OpenVPN/easy-rsa
 
 | 属性 | 信息 |
 |---|---|
@@ -2073,7 +2049,7 @@ easy-rsa - 基于简单 shell 的 CA 实用程序
 
 ---
 
-### 9481. hzeller/rpi-rgb-led-matrix
+### 9480. hzeller/rpi-rgb-led-matrix
 
 | 属性 | 信息 |
 |---|---|
@@ -2099,7 +2075,7 @@ Controlling up to three chains of 64x64, 32x32, 16x32 or similar RGB LED display
 
 ---
 
-### 9482. vmware-tanzu/kubeapps
+### 9481. vmware-tanzu/kubeapps
 
 | 属性 | 信息 |
 |---|---|
@@ -2125,7 +2101,7 @@ A web-based UI for deploying and managing applications in Kubernetes clusters
 
 ---
 
-### 9483. grassmunk/Chicago95
+### 9482. grassmunk/Chicago95
 
 | 属性 | 信息 |
 |---|---|
@@ -2151,7 +2127,7 @@ A rendition of everyone's favorite 1995 Microsoft operating system for Linux.
 
 ---
 
-### 9484. STVIR/pysot
+### 9483. STVIR/pysot
 
 | 属性 | 信息 |
 |---|---|
@@ -2177,7 +2153,7 @@ SenseTime Research platform for single object tracking, implementing algorithms 
 
 ---
 
-### 9485. gitpitch/gitpitch
+### 9484. gitpitch/gitpitch
 
 | 属性 | 信息 |
 |---|---|
@@ -2203,7 +2179,7 @@ Markdown Presentations for Tech Conferences, Training, Developer Advocates, and 
 
 ---
 
-### 9486. airbnb/hypernova
+### 9485. airbnb/hypernova
 
 | 属性 | 信息 |
 |---|---|
@@ -2229,7 +2205,7 @@ A service for server-side rendering your JavaScript views
 
 ---
 
-### 9487. hickory-dns/hickory-dns
+### 9486. hickory-dns/hickory-dns
 
 | 属性 | 信息 |
 |---|---|
@@ -2255,7 +2231,7 @@ A Rust based DNS client, server, and resolver
 
 ---
 
-### 9488. arp242/goatcounter
+### 9487. arp242/goatcounter
 
 | 属性 | 信息 |
 |---|---|
@@ -2281,7 +2257,7 @@ Easy web analytics. No tracking of personal data.
 
 ---
 
-### 9489. doctrine/event-manager
+### 9488. doctrine/event-manager
 
 | 属性 | 信息 |
 |---|---|
@@ -2307,7 +2283,7 @@ Doctrine 事件管理器是一个提供简单事件系统的库。
 
 ---
 
-### 9490. fscarmen/sing-box
+### 9489. fscarmen/sing-box
 
 | 属性 | 信息 |
 |---|---|
@@ -2333,7 +2309,7 @@ Sing-box全家桶 --- 一键多协议脚本。支持 Reality、Hysteria2 、TUIC
 
 ---
 
-### 9491. Vita3K/Vita3K
+### 9490. Vita3K/Vita3K
 
 | 属性 | 信息 |
 |---|---|
@@ -2359,7 +2335,7 @@ Experimental PlayStation Vita emulator
 
 ---
 
-### 9492. piotrwitek/utility-types
+### 9491. piotrwitek/utility-types
 
 | 属性 | 信息 |
 |---|---|
@@ -2385,7 +2361,7 @@ Collection of utility types, complementing TypeScript built-in mapped types and 
 
 ---
 
-### 9493. QLHazyCoder/FlowPilot
+### 9492. QLHazyCoder/FlowPilot
 
 | 属性 | 信息 |
 |---|---|
@@ -2409,7 +2385,7 @@ Chrome扩展：支持Codex(自动开通plus账号) / kiro 注册、验证码获�
 
 ---
 
-### 9494. microsoft/sudo
+### 9493. microsoft/sudo
 
 | 属性 | 信息 |
 |---|---|
@@ -2435,7 +2411,7 @@ It's sudo, for Windows
 
 ---
 
-### 9495. matt8707/hass-config
+### 9494. matt8707/hass-config
 
 | 属性 | 信息 |
 |---|---|
@@ -2461,7 +2437,7 @@ It's sudo, for Windows
 
 ---
 
-### 9496. janishar/android-mvp-architecture
+### 9495. janishar/android-mvp-architecture
 
 | 属性 | 信息 |
 |---|---|
@@ -2487,7 +2463,7 @@ This repository contains a detailed sample app that implements MVP architecture 
 
 ---
 
-### 9497. google/cameraview
+### 9496. google/cameraview
 
 | 属性 | 信息 |
 |---|---|
@@ -2513,7 +2489,7 @@ This repository contains a detailed sample app that implements MVP architecture 
 
 ---
 
-### 9498. cglib/cglib
+### 9497. cglib/cglib
 
 | 属性 | 信息 |
 |---|---|
@@ -2539,7 +2515,7 @@ cglib - 字节代码生成库是用于生成和转换 Java 字节代码的高级
 
 ---
 
-### 9499. manojVivek/medium-unlimited
+### 9498. manojVivek/medium-unlimited
 
 | 属性 | 信息 |
 |---|---|
@@ -2565,7 +2541,7 @@ A browser extension to read medium.com articles for free without membership.
 
 ---
 
-### 9500. material-components/material-components-ios
+### 9499. material-components/material-components-ios
 
 | 属性 | 信息 |
 |---|---|
@@ -2588,6 +2564,32 @@ A browser extension to read medium.com articles for free without membership.
 
 
 **Topics**：ios, material, material-components, material-design, objective-c, swift
+
+---
+
+### 9500. google/gumbo-parser
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/google/gumbo-parser](https://github.com/google/gumbo-parser) |
+| ⭐ Stars | 5188 |
+| 🍴 Forks | 663 |
+| 👀 Watchers | 5188 |
+| 📝 Open Issues | 23 |
+| 💻 主语言 | HTML |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2013-08-02 |
+| 🔄 最后更新 | 2026-05-31 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+An HTML5 parsing library in pure C99
+
+**中文简介**：
+纯C99的HTML5解析库
+
+
+**Topics**：-
 
 ---
 

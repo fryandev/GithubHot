@@ -1,41 +1,15 @@
 # ⭐ 热门 - 第 75 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 75/123 页）
 
 ## 项目列表
 
 
-### 7401. tailwindlabs/prettier-plugin-tailwindcss
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/tailwindlabs/prettier-plugin-tailwindcss](https://github.com/tailwindlabs/prettier-plugin-tailwindcss) |
-| ⭐ Stars | 7086 |
-| 🍴 Forks | 179 |
-| 👀 Watchers | 7086 |
-| 📝 Open Issues | 9 |
-| 💻 主语言 | TypeScript |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2021-08-26 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | MIT |
-
-**简介**：
-A Prettier plugin for Tailwind CSS that automatically sorts classes based on our recommended class order.
-
-**中文简介**：
-Tailwind CSS 的 Prettier 插件，可根据我们推荐的类顺序自动对类进行排序。
-
-
-**Topics**：-
-
----
-
-### 7402. LumaTeam/Luma3DS
+### 7401. LumaTeam/Luma3DS
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ Nintendo 3DS "Custom Firmware"
 
 ---
 
-### 7403. brunch/brunch
+### 7402. brunch/brunch
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ Nintendo 3DS "Custom Firmware"
 
 ---
 
-### 7404. prometheus/blackbox_exporter
+### 7403. prometheus/blackbox_exporter
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ Blackbox prober exporter
 
 ---
 
-### 7405. DarthTon/Blackbone
+### 7404. DarthTon/Blackbone
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ Windows内存黑客库
 
 ---
 
-### 7406. shuttle-hq/shuttle
+### 7405. shuttle-hq/shuttle
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ Build & ship backends without writing any infrastructure files.
 
 ---
 
-### 7407. BrowserMCP/mcp
+### 7406. BrowserMCP/mcp
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ Browser MCP is a Model Context Provider (MCP) server that allows AI applications
 
 ---
 
-### 7408. meituan/YOLOv6
+### 7407. meituan/YOLOv6
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +191,7 @@ YOLOv6：专用于工业应用的单级目标检测框架。
 
 ---
 
-### 7409. TheOdinProject/theodinproject
+### 7408. TheOdinProject/theodinproject
 
 | 属性 | 信息 |
 |---|---|
@@ -243,7 +217,7 @@ Main website for The Odin Project
 
 ---
 
-### 7410. anomalyco/openauth
+### 7409. anomalyco/openauth
 
 | 属性 | 信息 |
 |---|---|
@@ -269,7 +243,7 @@ Main website for The Odin Project
 
 ---
 
-### 7411. vavkamil/awesome-bugbounty-tools
+### 7410. vavkamil/awesome-bugbounty-tools
 
 | 属性 | 信息 |
 |---|---|
@@ -295,7 +269,7 @@ A curated list of various bug bounty tools
 
 ---
 
-### 7412. python/peps
+### 7411. python/peps
 
 | 属性 | 信息 |
 |---|---|
@@ -321,7 +295,7 @@ Python 增强建议
 
 ---
 
-### 7413. dontbesilent2025/dbskill
+### 7412. dontbesilent2025/dbskill
 
 | 属性 | 信息 |
 |---|---|
@@ -347,7 +321,7 @@ dontbesilent 的商业诊断 Skills
 
 ---
 
-### 7414. wesbos/awesome-uses
+### 7413. wesbos/awesome-uses
 
 | 属性 | 信息 |
 |---|---|
@@ -373,7 +347,7 @@ A list of /uses pages detailing developer setups, gear, software and configs.
 
 ---
 
-### 7415. pyenv/pyenv-virtualenv
+### 7414. pyenv/pyenv-virtualenv
 
 | 属性 | 信息 |
 |---|---|
@@ -399,7 +373,7 @@ a pyenv plugin to manage virtualenv (a.k.a. python-virtualenv)
 
 ---
 
-### 7416. raphamorim/rio
+### 7415. raphamorim/rio
 
 | 属性 | 信息 |
 |---|---|
@@ -425,7 +399,7 @@ A hardware-accelerated GPU terminal emulator focusing to run in desktops and bro
 
 ---
 
-### 7417. grandyang/leetcode
+### 7416. grandyang/leetcode
 
 | 属性 | 信息 |
 |---|---|
@@ -451,7 +425,7 @@ Provide all my solutions and explanations in Chinese for all the Leetcode coding
 
 ---
 
-### 7418. qiyuangong/leetcode
+### 7417. qiyuangong/leetcode
 
 | 属性 | 信息 |
 |---|---|
@@ -477,7 +451,7 @@ Leetcode 的 Python 和 JAVA 解决方案
 
 ---
 
-### 7419. AutoRecon/AutoRecon
+### 7418. AutoRecon/AutoRecon
 
 | 属性 | 信息 |
 |---|---|
@@ -503,7 +477,7 @@ AutoRecon 是一种多线程网络侦察工具，可自动执行服务枚举。
 
 ---
 
-### 7420. michenriksen/gitrob
+### 7419. michenriksen/gitrob
 
 | 属性 | 信息 |
 |---|---|
@@ -529,7 +503,7 @@ GitHub 组织的侦察工具
 
 ---
 
-### 7421. zxlie/FeHelper
+### 7420. zxlie/FeHelper
 
 | 属性 | 信息 |
 |---|---|
@@ -555,7 +529,7 @@ GitHub 组织的侦察工具
 
 ---
 
-### 7422. zq2599/blog_demos
+### 7421. zq2599/blog_demos
 
 | 属性 | 信息 |
 |---|---|
@@ -579,7 +553,7 @@ CSDN博客专家程序员欣宸的github，这里有六百多篇原创文章的�
 
 ---
 
-### 7423. ultrasecurity/Storm-Breaker
+### 7422. ultrasecurity/Storm-Breaker
 
 | 属性 | 信息 |
 |---|---|
@@ -605,7 +579,7 @@ Social engineering tool [Access Webcam & Microphone  & Location Finder] With {Py
 
 ---
 
-### 7424. Loyalsoldier/geoip
+### 7423. Loyalsoldier/geoip
 
 | 属性 | 信息 |
 |---|---|
@@ -631,7 +605,7 @@ Social engineering tool [Access Webcam & Microphone  & Location Finder] With {Py
 
 ---
 
-### 7425. lostisland/faraday
+### 7424. lostisland/faraday
 
 | 属性 | 信息 |
 |---|---|
@@ -657,7 +631,7 @@ Simple, but flexible HTTP client library, with support for multiple backends.
 
 ---
 
-### 7426. Snailclimb/guide-rpc-framework
+### 7425. Snailclimb/guide-rpc-framework
 
 | 属性 | 信息 |
 |---|---|
@@ -683,7 +657,7 @@ A custom RPC framework implemented by Netty+Kyro+Zookeeper.（一款基于 Netty
 
 ---
 
-### 7427. dmytrodanylyk/circular-progress-button
+### 7426. dmytrodanylyk/circular-progress-button
 
 | 属性 | 信息 |
 |---|---|
@@ -709,7 +683,7 @@ Android 圆形进度按钮
 
 ---
 
-### 7428. leminlimez/Nugget
+### 7427. leminlimez/Nugget
 
 | 属性 | 信息 |
 |---|---|
@@ -735,7 +709,7 @@ Unlock the fullest potential of your device
 
 ---
 
-### 7429. santiq/bulletproof-nodejs
+### 7428. santiq/bulletproof-nodejs
 
 | 属性 | 信息 |
 |---|---|
@@ -761,7 +735,7 @@ Implementation of a bulletproof node.js API 🛡️
 
 ---
 
-### 7430. ResearchKit/ResearchKit
+### 7429. ResearchKit/ResearchKit
 
 | 属性 | 信息 |
 |---|---|
@@ -787,7 +761,7 @@ ResearchKit 是一个开源软件框架，可以轻松创建用于医学研究�
 
 ---
 
-### 7431. brython-dev/brython
+### 7430. brython-dev/brython
 
 | 属性 | 信息 |
 |---|---|
@@ -813,7 +787,7 @@ Brython（浏览器Python）是在浏览器中运行的Python 3的实现
 
 ---
 
-### 7432. creativetimofficial/david-ai
+### 7431. creativetimofficial/david-ai
 
 | 属性 | 信息 |
 |---|---|
@@ -839,7 +813,7 @@ David AI 是一个免费的开源集合，由使用 Tailwind CSS 构建的可定
 
 ---
 
-### 7433. thephpleague/omnipay
+### 7432. thephpleague/omnipay
 
 | 属性 | 信息 |
 |---|---|
@@ -865,7 +839,7 @@ A framework agnostic, multi-gateway payment processing library for PHP 5.6+
 
 ---
 
-### 7434. niderhoff/nlp-datasets
+### 7433. niderhoff/nlp-datasets
 
 | 属性 | 信息 |
 |---|---|
@@ -891,7 +865,7 @@ Alphabetical list of free/public domain datasets with text data for use in Natur
 
 ---
 
-### 7435. Nightonke/BoomMenu
+### 7434. Nightonke/BoomMenu
 
 | 属性 | 信息 |
 |---|---|
@@ -917,7 +891,7 @@ A menu which can ... BOOM! - Android
 
 ---
 
-### 7436. tholman/elevator.js
+### 7435. tholman/elevator.js
 
 | 属性 | 信息 |
 |---|---|
@@ -943,7 +917,7 @@ Finally, a "back to top" button that behaves like a real elevator.
 
 ---
 
-### 7437. php-fig/http-message
+### 7436. php-fig/http-message
 
 | 属性 | 信息 |
 |---|---|
@@ -969,7 +943,7 @@ The purpose of this PSR is to provide a set of common interfaces for HTTP messag
 
 ---
 
-### 7438. authzed/spicedb
+### 7437. authzed/spicedb
 
 | 属性 | 信息 |
 |---|---|
@@ -995,7 +969,7 @@ Open Source, Google Zanzibar-inspired database for scalably storing and querying
 
 ---
 
-### 7439. firebase/FirebaseUI-Android
+### 7438. firebase/FirebaseUI-Android
 
 | 属性 | 信息 |
 |---|---|
@@ -1021,7 +995,7 @@ Optimized UI components for Firebase
 
 ---
 
-### 7440. pytransitions/transitions
+### 7439. pytransitions/transitions
 
 | 属性 | 信息 |
 |---|---|
@@ -1047,7 +1021,7 @@ Python 中的轻量级、面向对象的有限状态机实现，具有许多扩�
 
 ---
 
-### 7441. thelounge/thelounge
+### 7440. thelounge/thelounge
 
 | 属性 | 信息 |
 |---|---|
@@ -1073,7 +1047,7 @@ Python 中的轻量级、面向对象的有限状态机实现，具有许多扩�
 
 ---
 
-### 7442. johnno1962/injectionforxcode
+### 7441. johnno1962/injectionforxcode
 
 | 属性 | 信息 |
 |---|---|
@@ -1099,7 +1073,7 @@ Objective-C 和 Swift 的运行时代码注入
 
 ---
 
-### 7443. wireservice/csvkit
+### 7442. wireservice/csvkit
 
 | 属性 | 信息 |
 |---|---|
@@ -1125,7 +1099,7 @@ A suite of utilities for converting to and working with CSV, the king of tabular
 
 ---
 
-### 7444. jekip/naive-ui-admin
+### 7443. jekip/naive-ui-admin
 
 | 属性 | 信息 |
 |---|---|
@@ -1149,7 +1123,7 @@ Naive Ui Admin 是一款基于 Vue3、Vite3 和 TypeScript 的先进中后台解
 
 ---
 
-### 7445. matthew-andrews/isomorphic-fetch
+### 7444. matthew-andrews/isomorphic-fetch
 
 | 属性 | 信息 |
 |---|---|
@@ -1175,7 +1149,7 @@ Isomorphic WHATWG Fetch API, for Node & Browserify
 
 ---
 
-### 7446. philipl/pifs
+### 7445. philipl/pifs
 
 | 属性 | 信息 |
 |---|---|
@@ -1201,7 +1175,7 @@ Isomorphic WHATWG Fetch API, for Node & Browserify
 
 ---
 
-### 7447. webhooksite/webhook.site
+### 7446. webhooksite/webhook.site
 
 | 属性 | 信息 |
 |---|---|
@@ -1227,7 +1201,7 @@ Isomorphic WHATWG Fetch API, for Node & Browserify
 
 ---
 
-### 7448. cporter202/API-mega-list
+### 7447. cporter202/API-mega-list
 
 | 属性 | 信息 |
 |---|---|
@@ -1253,7 +1227,7 @@ This GitHub repo is a powerhouse collection of APIs you can start using immediat
 
 ---
 
-### 7449. qvacua/vimr
+### 7448. qvacua/vimr
 
 | 属性 | 信息 |
 |---|---|
@@ -1279,7 +1253,7 @@ VimR — Swift 中适用于 macOS 的 Neovim GUI
 
 ---
 
-### 7450. itchyny/lightline.vim
+### 7449. itchyny/lightline.vim
 
 | 属性 | 信息 |
 |---|---|
@@ -1305,7 +1279,7 @@ A light and configurable statusline/tabline plugin for Vim
 
 ---
 
-### 7451. dtolnay/cxx
+### 7450. dtolnay/cxx
 
 | 属性 | 信息 |
 |---|---|
@@ -1331,7 +1305,7 @@ Rust 和 C++ 之间的安全互操作
 
 ---
 
-### 7452. Sky24n/flutter_wanandroid
+### 7451. Sky24n/flutter_wanandroid
 
 | 属性 | 信息 |
 |---|---|
@@ -1357,7 +1331,7 @@ Rust 和 C++ 之间的安全互操作
 
 ---
 
-### 7453. name5566/leaf
+### 7452. name5566/leaf
 
 | 属性 | 信息 |
 |---|---|
@@ -1383,7 +1357,7 @@ Go (golang) 中的游戏服务器框架
 
 ---
 
-### 7454. AR-js-org/AR.js
+### 7453. AR-js-org/AR.js
 
 | 属性 | 信息 |
 |---|---|
@@ -1409,7 +1383,7 @@ Image tracking, Location Based AR, Marker tracking. All on the Web.
 
 ---
 
-### 7455. postgresml/postgresml
+### 7454. postgresml/postgresml
 
 | 属性 | 信息 |
 |---|---|
@@ -1435,7 +1409,7 @@ Postgres 带有用于 ML/AI 应用程序的 GPU。
 
 ---
 
-### 7456. Meituan-Dianping/SQLAdvisor
+### 7455. Meituan-Dianping/SQLAdvisor
 
 | 属性 | 信息 |
 |---|---|
@@ -1459,7 +1433,7 @@ Postgres 带有用于 ML/AI 应用程序的 GPU。
 
 ---
 
-### 7457. HVision-NKU/StoryDiffusion
+### 7456. HVision-NKU/StoryDiffusion
 
 | 属性 | 信息 |
 |---|---|
@@ -1485,7 +1459,7 @@ Accepted as [NeurIPS 2024] Spotlight Presentation Paper
 
 ---
 
-### 7458. windiest/Front-end-tutorial
+### 7457. windiest/Front-end-tutorial
 
 | 属性 | 信息 |
 |---|---|
@@ -1511,7 +1485,7 @@ Accepted as [NeurIPS 2024] Spotlight Presentation Paper
 
 ---
 
-### 7459. umpirsky/country-list
+### 7458. umpirsky/country-list
 
 | 属性 | 信息 |
 |---|---|
@@ -1537,7 +1511,7 @@ Accepted as [NeurIPS 2024] Spotlight Presentation Paper
 
 ---
 
-### 7460. peng-zhihui/HDMI-PI
+### 7459. peng-zhihui/HDMI-PI
 
 | 属性 | 信息 |
 |---|---|
@@ -1561,7 +1535,7 @@ Accepted as [NeurIPS 2024] Spotlight Presentation Paper
 
 ---
 
-### 7461. aonez/Keka
+### 7460. aonez/Keka
 
 | 属性 | 信息 |
 |---|---|
@@ -1587,7 +1561,7 @@ macOS 和 iOS 文件存档器
 
 ---
 
-### 7462. hooke007/mpv_PlayKit
+### 7461. hooke007/mpv_PlayKit
 
 | 属性 | 信息 |
 |---|---|
@@ -1611,7 +1585,7 @@ macOS 和 iOS 文件存档器
 
 ---
 
-### 7463. StackExchange/blackbox
+### 7462. StackExchange/blackbox
 
 | 属性 | 信息 |
 |---|---|
@@ -1637,7 +1611,7 @@ Safely store secrets in Git/Mercurial/Subversion
 
 ---
 
-### 7464. kristopolous/BOOTSTRA.386
+### 7463. kristopolous/BOOTSTRA.386
 
 | 属性 | 信息 |
 |---|---|
@@ -1663,7 +1637,7 @@ A vintage 1980s DOS inspired Twitter Bootstrap theme
 
 ---
 
-### 7465. Provenance-Emu/Provenance
+### 7464. Provenance-Emu/Provenance
 
 | 属性 | 信息 |
 |---|---|
@@ -1689,7 +1663,7 @@ iOS 和 tvOS 多模拟器前端，支持各种 Atari、Bandai、NEC、Nintendo�
 
 ---
 
-### 7466. aome510/spotify-player
+### 7465. aome510/spotify-player
 
 | 属性 | 信息 |
 |---|---|
@@ -1715,7 +1689,7 @@ A Spotify player in the terminal with full feature parity
 
 ---
 
-### 7467. domaindrivendev/Swashbuckle.AspNetCore
+### 7466. domaindrivendev/Swashbuckle.AspNetCore
 
 | 属性 | 信息 |
 |---|---|
@@ -1741,7 +1715,7 @@ Swagger tools for documenting API's built on ASP.NET Core
 
 ---
 
-### 7468. charmbracelet/huh
+### 7467. charmbracelet/huh
 
 | 属性 | 信息 |
 |---|---|
@@ -1767,7 +1741,7 @@ Build terminal forms and prompts 🤷🏻‍♀️
 
 ---
 
-### 7469. citerus/dddsample-core
+### 7468. citerus/dddsample-core
 
 | 属性 | 信息 |
 |---|---|
@@ -1793,7 +1767,7 @@ This is the new home of the original DDD Sample app (previously hosted at sf.net
 
 ---
 
-### 7470. PyPortfolio/PyPortfolioOpt
+### 7469. PyPortfolio/PyPortfolioOpt
 
 | 属性 | 信息 |
 |---|---|
@@ -1819,7 +1793,7 @@ python 中的金融投资组合优化，包括经典有效前沿、Black-Litterm
 
 ---
 
-### 7471. Tencent/lemon-cleaner
+### 7470. Tencent/lemon-cleaner
 
 | 属性 | 信息 |
 |---|---|
@@ -1843,7 +1817,7 @@ python 中的金融投资组合优化，包括经典有效前沿、Black-Litterm
 
 ---
 
-### 7472. wangyuan389/mall-cook
+### 7471. wangyuan389/mall-cook
 
 | 属性 | 信息 |
 |---|---|
@@ -1867,7 +1841,7 @@ python 中的金融投资组合优化，包括经典有效前沿、Black-Litterm
 
 ---
 
-### 7473. jdorn/json-editor
+### 7472. jdorn/json-editor
 
 | 属性 | 信息 |
 |---|---|
@@ -1893,7 +1867,7 @@ JSON Schema Based Editor
 
 ---
 
-### 7474. Bypass007/Emergency-Response-Notes
+### 7473. Bypass007/Emergency-Response-Notes
 
 | 属性 | 信息 |
 |---|---|
@@ -1917,7 +1891,7 @@ JSON Schema Based Editor
 
 ---
 
-### 7475. Evavic44/portfolio-ideas
+### 7474. Evavic44/portfolio-ideas
 
 | 属性 | 信息 |
 |---|---|
@@ -1943,7 +1917,7 @@ A curation of awesome portfolio website ideas for developers and designers to dr
 
 ---
 
-### 7476. karpathy/neuraltalk2
+### 7475. karpathy/neuraltalk2
 
 | 属性 | 信息 |
 |---|---|
@@ -1969,7 +1943,7 @@ Torch 中的高效图像字幕代码在 GPU 上运行
 
 ---
 
-### 7477. lewis6991/gitsigns.nvim
+### 7476. lewis6991/gitsigns.nvim
 
 | 属性 | 信息 |
 |---|---|
@@ -1995,7 +1969,7 @@ Git integration for buffers
 
 ---
 
-### 7478. reach/router
+### 7477. reach/router
 
 | 属性 | 信息 |
 |---|---|
@@ -2019,7 +1993,7 @@ Git integration for buffers
 
 ---
 
-### 7479. TheRobotStudio/SO-ARM100
+### 7478. TheRobotStudio/SO-ARM100
 
 | 属性 | 信息 |
 |---|---|
@@ -2045,7 +2019,7 @@ Standard Open Arm 100
 
 ---
 
-### 7480. opengapps/opengapps
+### 7479. opengapps/opengapps
 
 | 属性 | 信息 |
 |---|---|
@@ -2071,7 +2045,7 @@ Open GApps 项目的主要存储库
 
 ---
 
-### 7481. ankane/chartkick
+### 7480. ankane/chartkick
 
 | 属性 | 信息 |
 |---|---|
@@ -2097,7 +2071,7 @@ Create beautiful JavaScript charts with one line of Ruby
 
 ---
 
-### 7482. golang/mobile
+### 7481. golang/mobile
 
 | 属性 | 信息 |
 |---|---|
@@ -2123,7 +2097,7 @@ Create beautiful JavaScript charts with one line of Ruby
 
 ---
 
-### 7483. rubenlagus/TelegramBots
+### 7482. rubenlagus/TelegramBots
 
 | 属性 | 信息 |
 |---|---|
@@ -2149,7 +2123,7 @@ Java library to create bots using Telegram Bots API
 
 ---
 
-### 7484. SpiderLabs/Responder
+### 7483. SpiderLabs/Responder
 
 | 属性 | 信息 |
 |---|---|
@@ -2175,7 +2149,7 @@ Responder 是一款 LLMNR、NBT-NS 和 MDNS 投毒者，内置 HTTP/SMB/MSSQL/FT
 
 ---
 
-### 7485. lhartikk/ArnoldC
+### 7484. lhartikk/ArnoldC
 
 | 属性 | 信息 |
 |---|---|
@@ -2201,7 +2175,7 @@ Arnold Schwarzenegger based programming language
 
 ---
 
-### 7486. watchexec/watchexec
+### 7485. watchexec/watchexec
 
 | 属性 | 信息 |
 |---|---|
@@ -2227,7 +2201,7 @@ Executes commands in response to file modifications
 
 ---
 
-### 7487. AvengeMedia/DankMaterialShell
+### 7486. AvengeMedia/DankMaterialShell
 
 | 属性 | 信息 |
 |---|---|
@@ -2253,7 +2227,7 @@ Desktop shell for wayland compositors built with Quickshell & GO, optimized for 
 
 ---
 
-### 7488. mapbox/pixelmatch
+### 7487. mapbox/pixelmatch
 
 | 属性 | 信息 |
 |---|---|
@@ -2279,7 +2253,7 @@ The smallest, simplest and fastest JavaScript pixel-level image comparison libra
 
 ---
 
-### 7489. max-mapper/menubar
+### 7488. max-mapper/menubar
 
 | 属性 | 信息 |
 |---|---|
@@ -2305,7 +2279,7 @@ The smallest, simplest and fastest JavaScript pixel-level image comparison libra
 
 ---
 
-### 7490. b-ryan/powerline-shell
+### 7489. b-ryan/powerline-shell
 
 | 属性 | 信息 |
 |---|---|
@@ -2331,7 +2305,7 @@ A beautiful and useful prompt for your shell
 
 ---
 
-### 7491. sindresorhus/fkill-cli
+### 7490. sindresorhus/fkill-cli
 
 | 属性 | 信息 |
 |---|---|
@@ -2357,7 +2331,7 @@ Fabulously kill processes. Cross-platform.
 
 ---
 
-### 7492. palera1n/palera1n
+### 7491. palera1n/palera1n
 
 | 属性 | 信息 |
 |---|---|
@@ -2383,7 +2357,7 @@ Jailbreak for A8 through A11, T2 devices, on iOS/iPadOS/tvOS 15.0, bridgeOS 5.0 
 
 ---
 
-### 7493. ProxymanApp/Proxyman
+### 7492. ProxymanApp/Proxyman
 
 | 属性 | 信息 |
 |---|---|
@@ -2409,7 +2383,7 @@ The best-in-class HTTP Debugger for macOS. Capture HTTP/HTTPS from macOS, iOS, A
 
 ---
 
-### 7494. retorquere/zotero-better-bibtex
+### 7493. retorquere/zotero-better-bibtex
 
 | 属性 | 信息 |
 |---|---|
@@ -2435,7 +2409,7 @@ Make Zotero effective for us LaTeX holdouts
 
 ---
 
-### 7495. karpathy/neuraltalk
+### 7494. karpathy/neuraltalk
 
 | 属性 | 信息 |
 |---|---|
@@ -2461,7 +2435,7 @@ NeuralTalk 是一个 Python+numpy 项目，用于学习用句子描述图像的�
 
 ---
 
-### 7496. shidenggui/easyquotation
+### 7495. shidenggui/easyquotation
 
 | 属性 | 信息 |
 |---|---|
@@ -2485,7 +2459,7 @@ NeuralTalk 是一个 Python+numpy 项目，用于学习用句子描述图像的�
 
 ---
 
-### 7497. spdustin/ChatGPT-AutoExpert
+### 7496. spdustin/ChatGPT-AutoExpert
 
 | 属性 | 信息 |
 |---|---|
@@ -2511,7 +2485,7 @@ NeuralTalk 是一个 Python+numpy 项目，用于学习用句子描述图像的�
 
 ---
 
-### 7498. dimitri/pgloader
+### 7497. dimitri/pgloader
 
 | 属性 | 信息 |
 |---|---|
@@ -2537,7 +2511,7 @@ Migrate to PostgreSQL in a single command!
 
 ---
 
-### 7499. golang/oauth2
+### 7498. golang/oauth2
 
 | 属性 | 信息 |
 |---|---|
@@ -2563,7 +2537,7 @@ Go OAuth2
 
 ---
 
-### 7500. rapid7/metasploitable3
+### 7499. rapid7/metasploitable3
 
 | 属性 | 信息 |
 |---|---|
@@ -2586,6 +2560,32 @@ Metasploitable3 是一个从头开始构建的虚拟机，存在大量安全漏�
 
 
 **Topics**：-
+
+---
+
+### 7500. ufoym/deepo
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/ufoym/deepo](https://github.com/ufoym/deepo) |
+| ⭐ Stars | 6275 |
+| 🍴 Forks | 741 |
+| 👀 Watchers | 6275 |
+| 📝 Open Issues | 0 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2017-10-27 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | MIT |
+
+**简介**：
+Setup and customize deep learning environment in seconds.
+
+**中文简介**：
+在几秒钟内设置和定制深度学习环境。
+
+
+**Topics**：caffe, caffe2, chainer, cntk, deep-learning, docker-image, dockerfile-generator, jupyter, keras, lasagne, mxnet, onnx, pytorch, sonnet, tensorflow, theano, torch
 
 ---
 

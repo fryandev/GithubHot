@@ -1,41 +1,15 @@
 # ⭐⭐ 非常热门 - 第 13 页
 
 > ⭐⭐ 非常热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2006** 个项目
+共收录 **2005** 个项目
 （第 13/21 页）
 
 ## 项目列表
 
 
-### 1201. libuv/libuv
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/libuv/libuv](https://github.com/libuv/libuv) |
-| ⭐ Stars | 26889 |
-| 🍴 Forks | 3881 |
-| 👀 Watchers | 26889 |
-| 📝 Open Issues | 207 |
-| 💻 主语言 | C |
-| 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2013-11-30 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | MIT |
-
-**简介**：
-Cross-platform asynchronous I/O
-
-**中文简介**：
-跨平台异步 I/O 库
-
-
-**Topics**：asynchronous, deep-io, io, networking, unicorns, unix, velociraptors, windows
-
----
-
-### 1202. xai-org/x-algorithm
+### 1201. xai-org/x-algorithm
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ Algorithm powering the For You feed on X
 
 ---
 
-### 1203. GrapesJS/grapesjs
+### 1202. GrapesJS/grapesjs
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ Free and Open source Web Builder Framework. Next generation tool for building te
 
 ---
 
-### 1204. terryum/awesome-deep-learning-papers
+### 1203. terryum/awesome-deep-learning-papers
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ The most cited deep learning papers
 
 ---
 
-### 1205. community-scripts/ProxmoxVE
+### 1204. community-scripts/ProxmoxVE
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ Proxmox VE Helper-Scripts（社区版）
 
 ---
 
-### 1206. PaddlePaddle/Paddle
+### 1205. PaddlePaddle/Paddle
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ PArallel分布式深度学习：来自工业实践的机器学习框架（『飞
 
 ---
 
-### 1207. huggingface/agents-course
+### 1206. huggingface/agents-course
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ This repository contains the Hugging Face Agents Course.
 
 ---
 
-### 1208. airbnb/lottie-ios
+### 1207. airbnb/lottie-ios
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +191,7 @@ An iOS library to natively render After Effects vector animations
 
 ---
 
-### 1209. mvanhorn/last30days-skill
+### 1208. mvanhorn/last30days-skill
 
 | 属性 | 信息 |
 |---|---|
@@ -243,7 +217,7 @@ AI agent skill可研究 Reddit、X、YouTube、HN、Polymarket 和网络上的�
 
 ---
 
-### 1210. the1812/Bilibili-Evolved
+### 1209. the1812/Bilibili-Evolved
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +241,7 @@ AI agent skill可研究 Reddit、X、YouTube、HN、Polymarket 和网络上的�
 
 ---
 
-### 1211. slymnoyann/hey-1
+### 1210. slymnoyann/hey-1
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +267,7 @@ Hey 是一款使用 Lens Protocol 构建的去中心化、无需许可的社交�
 
 ---
 
-### 1212. liquidslr/interview-company-wise-problems
+### 1211. liquidslr/interview-company-wise-problems
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +293,7 @@ Lists of company wise questions. Every csv file in the companies directory corre
 
 ---
 
-### 1213. dandavison/delta
+### 1212. dandavison/delta
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +319,7 @@ A syntax-highlighting pager for git, diff, grep, rg --json, and blame output
 
 ---
 
-### 1214. Advanced-Frontend/Daily-Interview-Question
+### 1213. Advanced-Frontend/Daily-Interview-Question
 
 | 属性 | 信息 |
 |---|---|
@@ -369,7 +343,7 @@ A syntax-highlighting pager for git, diff, grep, rg --json, and blame output
 
 ---
 
-### 1215. nagadomi/waifu2x
+### 1214. nagadomi/waifu2x
 
 | 属性 | 信息 |
 |---|---|
@@ -395,7 +369,7 @@ Image Super-Resolution for Anime-Style Art
 
 ---
 
-### 1216. scwang90/SmartRefreshLayout
+### 1215. scwang90/SmartRefreshLayout
 
 | 属性 | 信息 |
 |---|---|
@@ -419,7 +393,7 @@ Image Super-Resolution for Anime-Style Art
 
 ---
 
-### 1217. stanford-oval/storm
+### 1216. stanford-oval/storm
 
 | 属性 | 信息 |
 |---|---|
@@ -445,7 +419,7 @@ An LLM-powered knowledge curation system that researches a topic and generates a
 
 ---
 
-### 1218. elunez/eladmin
+### 1217. elunez/eladmin
 
 | 属性 | 信息 |
 |---|---|
@@ -469,7 +443,7 @@ eladmin jpa 版本：项目基于 Spring Boot 2.7.18、 Jpa、 Spring Security�
 
 ---
 
-### 1219. keon/algorithms
+### 1218. keon/algorithms
 
 | 属性 | 信息 |
 |---|---|
@@ -495,7 +469,7 @@ Python 中数据结构和算法的最小示例
 
 ---
 
-### 1220. blackmatrix7/ios_rule_script
+### 1219. blackmatrix7/ios_rule_script
 
 | 属性 | 信息 |
 |---|---|
@@ -519,7 +493,7 @@ Python 中数据结构和算法的最小示例
 
 ---
 
-### 1221. judasn/IntelliJ-IDEA-Tutorial
+### 1220. judasn/IntelliJ-IDEA-Tutorial
 
 | 属性 | 信息 |
 |---|---|
@@ -543,7 +517,7 @@ IntelliJ IDEA 简体中文专题教程
 
 ---
 
-### 1222. heartcombo/devise
+### 1221. heartcombo/devise
 
 | 属性 | 信息 |
 |---|---|
@@ -569,7 +543,7 @@ Flexible authentication solution for Rails with Warden.
 
 ---
 
-### 1223. redisson/redisson
+### 1222. redisson/redisson
 
 | 属性 | 信息 |
 |---|---|
@@ -595,7 +569,7 @@ Redisson：Valkey & Redis Java 客户端和实时数据平台。同步/异步/Rx
 
 ---
 
-### 1224. davila7/claude-code-templates
+### 1223. davila7/claude-code-templates
 
 | 属性 | 信息 |
 |---|---|
@@ -621,7 +595,7 @@ CLI tool for configuring and monitoring Claude Code
 
 ---
 
-### 1225. michalsnik/aos
+### 1224. michalsnik/aos
 
 | 属性 | 信息 |
 |---|---|
@@ -647,7 +621,7 @@ Animate on scroll library
 
 ---
 
-### 1226. bazelbuild/bazel
+### 1225. bazelbuild/bazel
 
 | 属性 | 信息 |
 |---|---|
@@ -673,7 +647,7 @@ a fast, scalable, multi-language and extensible build system
 
 ---
 
-### 1227. jivoi/awesome-osint
+### 1226. jivoi/awesome-osint
 
 | 属性 | 信息 |
 |---|---|
@@ -699,7 +673,7 @@ a fast, scalable, multi-language and extensible build system
 
 ---
 
-### 1228. taosdata/TDengine
+### 1227. taosdata/TDengine
 
 | 属性 | 信息 |
 |---|---|
@@ -725,7 +699,7 @@ High-performance, scalable time-series database designed for Industrial IoT (IIo
 
 ---
 
-### 1229. pydantic/pydantic
+### 1228. pydantic/pydantic
 
 | 属性 | 信息 |
 |---|---|
@@ -751,7 +725,7 @@ Data validation using Python type hints
 
 ---
 
-### 1230. CymChad/BaseRecyclerViewAdapterHelper
+### 1229. CymChad/BaseRecyclerViewAdapterHelper
 
 | 属性 | 信息 |
 |---|---|
@@ -777,7 +751,7 @@ BRVAH：强大而灵活的RecyclerAdapter
 
 ---
 
-### 1231. statelyai/xstate
+### 1230. statelyai/xstate
 
 | 属性 | 信息 |
 |---|---|
@@ -803,7 +777,7 @@ State machines, statecharts, and actors for complex logic
 
 ---
 
-### 1232. chubin/wttr.in
+### 1231. chubin/wttr.in
 
 | 属性 | 信息 |
 |---|---|
@@ -829,7 +803,7 @@ State machines, statecharts, and actors for complex logic
 
 ---
 
-### 1233. taichi-dev/taichi
+### 1232. taichi-dev/taichi
 
 | 属性 | 信息 |
 |---|---|
@@ -855,7 +829,7 @@ Productive, portable, and performant GPU programming in Python.
 
 ---
 
-### 1234. fzaninotto/Faker
+### 1233. fzaninotto/Faker
 
 | 属性 | 信息 |
 |---|---|
@@ -881,7 +855,7 @@ Faker 是一个为你生成假数据的 PHP 库
 
 ---
 
-### 1235. JakeWharton/butterknife
+### 1234. JakeWharton/butterknife
 
 | 属性 | 信息 |
 |---|---|
@@ -907,7 +881,7 @@ Bind Android views and callbacks to fields and methods.
 
 ---
 
-### 1236. openjdk/jdk
+### 1235. openjdk/jdk
 
 | 属性 | 信息 |
 |---|---|
@@ -933,7 +907,7 @@ JDK主线开发 https://openjdk.org/projects/jdk
 
 ---
 
-### 1237. viraptor/reverse-interview
+### 1236. viraptor/reverse-interview
 
 | 属性 | 信息 |
 |---|---|
@@ -959,7 +933,7 @@ Questions to ask the company during your interview
 
 ---
 
-### 1238. react-navigation/react-navigation
+### 1237. react-navigation/react-navigation
 
 | 属性 | 信息 |
 |---|---|
@@ -985,7 +959,7 @@ React Native 和 Web 应用程序的路由和导航
 
 ---
 
-### 1239. virattt/dexter
+### 1238. virattt/dexter
 
 | 属性 | 信息 |
 |---|---|
@@ -1011,7 +985,7 @@ An autonomous agent for deep financial research
 
 ---
 
-### 1240. chroma-core/chroma
+### 1239. chroma-core/chroma
 
 | 属性 | 信息 |
 |---|---|
@@ -1037,7 +1011,7 @@ Search infrastructure for AI
 
 ---
 
-### 1241. vernesong/OpenClash
+### 1240. vernesong/OpenClash
 
 | 属性 | 信息 |
 |---|---|
@@ -1063,7 +1037,7 @@ OpenWrt 的 Clash 客户端
 
 ---
 
-### 1242. wilsonfreitas/awesome-quant
+### 1241. wilsonfreitas/awesome-quant
 
 | 属性 | 信息 |
 |---|---|
@@ -1089,7 +1063,7 @@ A curated list of insanely awesome libraries, packages and resources for Quants 
 
 ---
 
-### 1243. iOfficeAI/AionUi
+### 1242. iOfficeAI/AionUi
 
 | 属性 | 信息 |
 |---|---|
@@ -1115,7 +1089,7 @@ Free, local, open-source 24/7 Cowork app for OpenClaw, Hermes Agent, Claude Code
 
 ---
 
-### 1244. caolan/async
+### 1243. caolan/async
 
 | 属性 | 信息 |
 |---|---|
@@ -1141,7 +1115,7 @@ Async utilities for node and the browser
 
 ---
 
-### 1245. Stability-AI/generative-models
+### 1244. Stability-AI/generative-models
 
 | 属性 | 信息 |
 |---|---|
@@ -1167,7 +1141,7 @@ Stability AI 生成模型
 
 ---
 
-### 1246. huggingface/smolagents
+### 1245. huggingface/smolagents
 
 | 属性 | 信息 |
 |---|---|
@@ -1193,7 +1167,7 @@ Stability AI 生成模型
 
 ---
 
-### 1247. ValdikSS/GoodbyeDPI
+### 1246. ValdikSS/GoodbyeDPI
 
 | 属性 | 信息 |
 |---|---|
@@ -1219,7 +1193,7 @@ GoodbyeDPI — 深度数据包检查规避实用程序（适用于 Windows）
 
 ---
 
-### 1248. go-kratos/kratos
+### 1247. go-kratos/kratos
 
 | 属性 | 信息 |
 |---|---|
@@ -1245,7 +1219,7 @@ Your ultimate Go microservices framework for the cloud-native era.
 
 ---
 
-### 1249. arendst/Tasmota
+### 1248. arendst/Tasmota
 
 | 属性 | 信息 |
 |---|---|
@@ -1271,7 +1245,7 @@ Alternative firmware for ESP8266 and ESP32 based devices with easy configuration
 
 ---
 
-### 1250. invoke-ai/InvokeAI
+### 1249. invoke-ai/InvokeAI
 
 | 属性 | 信息 |
 |---|---|
@@ -1297,7 +1271,7 @@ Invoke 是稳定扩散模型的领先创意引擎，使专业人士、艺术家�
 
 ---
 
-### 1251. bagisto/bagisto
+### 1250. bagisto/bagisto
 
 | 属性 | 信息 |
 |---|---|
@@ -1323,7 +1297,7 @@ Free and open source laravel eCommerce platform
 
 ---
 
-### 1252. NvChad/NvChad
+### 1251. NvChad/NvChad
 
 | 属性 | 信息 |
 |---|---|
@@ -1349,7 +1323,7 @@ Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhan
 
 ---
 
-### 1253. atuinsh/atuin
+### 1252. atuinsh/atuin
 
 | 属性 | 信息 |
 |---|---|
@@ -1375,7 +1349,7 @@ Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhan
 
 ---
 
-### 1254. OpenBMB/VoxCPM
+### 1253. OpenBMB/VoxCPM
 
 | 属性 | 信息 |
 |---|---|
@@ -1401,7 +1375,7 @@ VoxCPM2：无分词器的多语言语音生成、创意语音设计与逼真克�
 
 ---
 
-### 1255. tmrts/go-patterns
+### 1254. tmrts/go-patterns
 
 | 属性 | 信息 |
 |---|---|
@@ -1427,7 +1401,7 @@ Go 设计模式、配方和习语的精选列表
 
 ---
 
-### 1256. elixir-lang/elixir
+### 1255. elixir-lang/elixir
 
 | 属性 | 信息 |
 |---|---|
@@ -1453,7 +1427,7 @@ Elixir 是一门用于构建可扩展且可维护应用的动态函数式语言
 
 ---
 
-### 1257. Imbad0202/academic-research-skills
+### 1256. Imbad0202/academic-research-skills
 
 | 属性 | 信息 |
 |---|---|
@@ -1479,7 +1453,7 @@ Claude Code的学术研究技巧：研究→写作→审阅→修改→定稿
 
 ---
 
-### 1258. bvaughn/react-virtualized
+### 1257. bvaughn/react-virtualized
 
 | 属性 | 信息 |
 |---|---|
@@ -1505,7 +1479,7 @@ React components for efficiently rendering large lists and tabular data
 
 ---
 
-### 1259. ruby/ruby
+### 1258. ruby/ruby
 
 | 属性 | 信息 |
 |---|---|
@@ -1531,7 +1505,7 @@ Ruby 编程语言
 
 ---
 
-### 1260. huggingface/lerobot
+### 1259. huggingface/lerobot
 
 | 属性 | 信息 |
 |---|---|
@@ -1557,7 +1531,7 @@ Ruby 编程语言
 
 ---
 
-### 1261. postcss/postcss
+### 1260. postcss/postcss
 
 | 属性 | 信息 |
 |---|---|
@@ -1583,7 +1557,7 @@ Transforming styles with JS plugins
 
 ---
 
-### 1262. saleor/saleor
+### 1261. saleor/saleor
 
 | 属性 | 信息 |
 |---|---|
@@ -1609,7 +1583,7 @@ Saleor Core：高性能、可组合、无头商务 API。
 
 ---
 
-### 1263. digitalocean/nginxconfig.io
+### 1262. digitalocean/nginxconfig.io
 
 | 属性 | 信息 |
 |---|---|
@@ -1635,7 +1609,7 @@ Saleor Core：高性能、可组合、无头商务 API。
 
 ---
 
-### 1264. syl20bnr/spacemacs
+### 1263. syl20bnr/spacemacs
 
 | 属性 | 信息 |
 |---|---|
@@ -1661,7 +1635,7 @@ A community-driven Emacs distribution - The best editor is neither Emacs nor Vim
 
 ---
 
-### 1265. vercel-labs/agent-skills
+### 1264. vercel-labs/agent-skills
 
 | 属性 | 信息 |
 |---|---|
@@ -1687,7 +1661,7 @@ Vercel官方特工技能合集
 
 ---
 
-### 1266. haizlin/fe-interview
+### 1265. haizlin/fe-interview
 
 | 属性 | 信息 |
 |---|---|
@@ -1711,7 +1685,7 @@ Vercel官方特工技能合集
 
 ---
 
-### 1267. t3-oss/create-t3-app
+### 1266. t3-oss/create-t3-app
 
 | 属性 | 信息 |
 |---|---|
@@ -1737,7 +1711,7 @@ The best way to start a full-stack, typesafe Next.js app
 
 ---
 
-### 1268. jj-vcs/jj
+### 1267. jj-vcs/jj
 
 | 属性 | 信息 |
 |---|---|
@@ -1763,7 +1737,7 @@ A Git-compatible VCS that is both simple and powerful
 
 ---
 
-### 1269. greenrobot/EventBus
+### 1268. greenrobot/EventBus
 
 | 属性 | 信息 |
 |---|---|
@@ -1789,7 +1763,7 @@ Event bus for Android and Java that simplifies communication between Activities,
 
 ---
 
-### 1270. enescingoz/awesome-n8n-templates
+### 1269. enescingoz/awesome-n8n-templates
 
 | 属性 | 信息 |
 |---|---|
@@ -1815,7 +1789,7 @@ Event bus for Android and Java that simplifies communication between Activities,
 
 ---
 
-### 1271. Budibase/budibase
+### 1270. Budibase/budibase
 
 | 属性 | 信息 |
 |---|---|
@@ -1841,7 +1815,7 @@ AI agents, automations and apps that run your operations. Model agnostic.
 
 ---
 
-### 1272. vercel/ai
+### 1271. vercel/ai
 
 | 属性 | 信息 |
 |---|---|
@@ -1867,7 +1841,7 @@ TypeScript 的 AI 工具包。 AI SDK 由 Next.js 的创建者打造，是一个
 
 ---
 
-### 1273. google/flatbuffers
+### 1272. google/flatbuffers
 
 | 属性 | 信息 |
 |---|---|
@@ -1893,7 +1867,7 @@ FlatBuffers：内存高效的序列化库
 
 ---
 
-### 1274. julycoding/The-Art-Of-Programming-By-July-2nd
+### 1273. julycoding/The-Art-Of-Programming-By-July-2nd
 
 | 属性 | 信息 |
 |---|---|
@@ -1917,7 +1891,7 @@ FlatBuffers：内存高效的序列化库
 
 ---
 
-### 1275. reflex-dev/reflex
+### 1274. reflex-dev/reflex
 
 | 属性 | 信息 |
 |---|---|
@@ -1943,7 +1917,7 @@ FlatBuffers：内存高效的序列化库
 
 ---
 
-### 1276. shengxinjing/programmer-job-blacklist
+### 1275. shengxinjing/programmer-job-blacklist
 
 | 属性 | 信息 |
 |---|---|
@@ -1967,7 +1941,7 @@ FlatBuffers：内存高效的序列化库
 
 ---
 
-### 1277. jdx/mise
+### 1276. jdx/mise
 
 | 属性 | 信息 |
 |---|---|
@@ -1993,7 +1967,7 @@ dev tools, env vars, task runner
 
 ---
 
-### 1278. v8/v8
+### 1277. v8/v8
 
 | 属性 | 信息 |
 |---|---|
@@ -2019,7 +1993,7 @@ V8 Git 仓库的官方镜像
 
 ---
 
-### 1279. eyaltoledano/claude-task-master
+### 1278. eyaltoledano/claude-task-master
 
 | 属性 | 信息 |
 |---|---|
@@ -2045,7 +2019,7 @@ An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf
 
 ---
 
-### 1280. zai-org/Open-AutoGLM
+### 1279. zai-org/Open-AutoGLM
 
 | 属性 | 信息 |
 |---|---|
@@ -2071,7 +2045,7 @@ An Open Phone Agent Model & Framework. Unlocking the AI Phone for Everyone
 
 ---
 
-### 1281. getzep/graphiti
+### 1280. getzep/graphiti
 
 | 属性 | 信息 |
 |---|---|
@@ -2097,7 +2071,7 @@ Build Real-Time Knowledge Graphs for AI Agents
 
 ---
 
-### 1282. pmndrs/react-spring
+### 1281. pmndrs/react-spring
 
 | 属性 | 信息 |
 |---|---|
@@ -2123,7 +2097,7 @@ Build Real-Time Knowledge Graphs for AI Agents
 
 ---
 
-### 1283. hashcat/hashcat
+### 1282. hashcat/hashcat
 
 | 属性 | 信息 |
 |---|---|
@@ -2149,7 +2123,7 @@ World's fastest and most advanced password recovery utility
 
 ---
 
-### 1284. Netflix/Hystrix
+### 1283. Netflix/Hystrix
 
 | 属性 | 信息 |
 |---|---|
@@ -2175,7 +2149,7 @@ Hystrix 是一个延迟和容错库，旨在隔离对远程系统、服务和第
 
 ---
 
-### 1285. gfwlist/gfwlist
+### 1284. gfwlist/gfwlist
 
 | 属性 | 信息 |
 |---|---|
@@ -2201,7 +2175,7 @@ The one and only one gfwlist here
 
 ---
 
-### 1286. go-kit/kit
+### 1285. go-kit/kit
 
 | 属性 | 信息 |
 |---|---|
@@ -2227,7 +2201,7 @@ A standard library for microservices.
 
 ---
 
-### 1287. opentofu/opentofu
+### 1286. opentofu/opentofu
 
 | 属性 | 信息 |
 |---|---|
@@ -2253,7 +2227,7 @@ OpenTofu 允许您以声明方式管理您的云基础设施。
 
 ---
 
-### 1288. javascript-tutorial/en.javascript.info
+### 1287. javascript-tutorial/en.javascript.info
 
 | 属性 | 信息 |
 |---|---|
@@ -2279,7 +2253,7 @@ Modern JavaScript Tutorial
 
 ---
 
-### 1289. BloopAI/vibe-kanban
+### 1288. BloopAI/vibe-kanban
 
 | 属性 | 信息 |
 |---|---|
@@ -2305,7 +2279,7 @@ Get 10X more out of Claude Code, Codex or any coding agent
 
 ---
 
-### 1290. fingerprintjs/fingerprintjs
+### 1289. fingerprintjs/fingerprintjs
 
 | 属性 | 信息 |
 |---|---|
@@ -2331,7 +2305,7 @@ The most advanced free and open-source browser fingerprinting library
 
 ---
 
-### 1291. lfnovo/open-notebook
+### 1290. lfnovo/open-notebook
 
 | 属性 | 信息 |
 |---|---|
@@ -2357,7 +2331,7 @@ An Open Source implementation of Notebook LM with more flexibility and features
 
 ---
 
-### 1292. micro-editor/micro
+### 1291. micro-editor/micro
 
 | 属性 | 信息 |
 |---|---|
@@ -2383,7 +2357,7 @@ A modern and intuitive terminal-based text editor
 
 ---
 
-### 1293. yuaotian/go-cursor-help
+### 1292. yuaotian/go-cursor-help
 
 | 属性 | 信息 |
 |---|---|
@@ -2409,7 +2383,7 @@ A modern and intuitive terminal-based text editor
 
 ---
 
-### 1294. mobxjs/mobx
+### 1293. mobxjs/mobx
 
 | 属性 | 信息 |
 |---|---|
@@ -2435,7 +2409,7 @@ Simple, scalable state management.
 
 ---
 
-### 1295. tj/commander.js
+### 1294. tj/commander.js
 
 | 属性 | 信息 |
 |---|---|
@@ -2461,7 +2435,7 @@ Node.js 命令行界面变得简单
 
 ---
 
-### 1296. jhao104/proxy_pool
+### 1295. jhao104/proxy_pool
 
 | 属性 | 信息 |
 |---|---|
@@ -2487,7 +2461,7 @@ Python ProxyPool for web spider
 
 ---
 
-### 1297. viatsko/awesome-vscode
+### 1296. viatsko/awesome-vscode
 
 | 属性 | 信息 |
 |---|---|
@@ -2513,7 +2487,7 @@ Python ProxyPool for web spider
 
 ---
 
-### 1298. facebook/zstd
+### 1297. facebook/zstd
 
 | 属性 | 信息 |
 |---|---|
@@ -2539,7 +2513,7 @@ Zstandard - 快速实时压缩算法
 
 ---
 
-### 1299. EastWorld/wechat-app-mall
+### 1298. EastWorld/wechat-app-mall
 
 | 属性 | 信息 |
 |---|---|
@@ -2563,7 +2537,7 @@ Zstandard - 快速实时压缩算法
 
 ---
 
-### 1300. proxyee-down-org/proxyee-down
+### 1299. proxyee-down-org/proxyee-down
 
 | 属性 | 信息 |
 |---|---|
@@ -2584,6 +2558,32 @@ http下载工具，基于http代理，支持多连接分块下载
 
 
 **Topics**：-
+
+---
+
+### 1300. shap/shap
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/shap/shap](https://github.com/shap/shap) |
+| ⭐ Stars | 25508 |
+| 🍴 Forks | 3726 |
+| 👀 Watchers | 25508 |
+| 📝 Open Issues | 1035 |
+| 💻 主语言 | Jupyter Notebook |
+| 🔥 热度等级 | very-hot |
+| 📅 创建时间 | 2016-11-22 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | MIT |
+
+**简介**：
+A game theoretic approach to explain the output of any machine learning model.
+
+**中文简介**：
+一种解释任何机器学习模型输出的博弈论方法。
+
+
+**Topics**：deep-learning, explainability, gradient-boosting, interpretability, machine-learning, shap, shapley
 
 ---
 

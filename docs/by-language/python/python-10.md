@@ -1,41 +1,15 @@
 # 💻 Python 热门项目 - 第 10 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2507** 个项目
+共收录 **2508** 个项目
 （第 10/26 页）
 
 ## 项目列表
 
 
-### 901. aws/chalice
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/aws/chalice](https://github.com/aws/chalice) |
-| ⭐ Stars | 11056 |
-| 🍴 Forks | 1005 |
-| 👀 Watchers | 11056 |
-| 📝 Open Issues | 489 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2016-05-27 |
-| 🔄 最后更新 | 2026-06-03 |
-| 📜 License | Apache-2.0 |
-
-**简介**：
-Python Serverless Microframework for AWS
-
-**中文简介**：
-适用于 AWS 的 Python 无服务器微框架
-
-
-**Topics**：aws, aws-apigateway, aws-lambda, cloud, lambda, python, python27, python3, serverless, serverless-framework
-
----
-
-### 902. je-suis-tm/quant-trading
+### 901. je-suis-tm/quant-trading
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ Python量化交易策略包括VIX计算器、模式识别、商品交易顾问�
 
 ---
 
-### 903. jupyter/docker-stacks
+### 902. jupyter/docker-stacks
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ Ready-to-run Docker images containing Jupyter applications
 
 ---
 
-### 904. cupy/cupy
+### 903. cupy/cupy
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ NumPy & SciPy for GPU
 
 ---
 
-### 905. dataabc/weiboSpider
+### 904. dataabc/weiboSpider
 
 | 属性 | 信息 |
 |---|---|
@@ -137,7 +111,7 @@ NumPy & SciPy for GPU
 
 ---
 
-### 906. TEN-framework/ten-framework
+### 905. TEN-framework/ten-framework
 
 | 属性 | 信息 |
 |---|---|
@@ -163,7 +137,7 @@ NumPy & SciPy for GPU
 
 ---
 
-### 907. google/skills
+### 906. google/skills
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +163,7 @@ Google 产品和技术的agent skill
 
 ---
 
-### 908. magic-research/magic-animate
+### 907. magic-research/magic-animate
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +189,7 @@ Google 产品和技术的agent skill
 
 ---
 
-### 909. malwaredllc/byob
+### 908. malwaredllc/byob
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +215,7 @@ An open-source post-exploitation framework for students, researchers and develop
 
 ---
 
-### 910. darrenburns/posting
+### 909. darrenburns/posting
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +241,7 @@ The modern API client that lives in your terminal.
 
 ---
 
-### 911. wandb/wandb
+### 910. wandb/wandb
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +267,7 @@ The AI developer platform. Use Weights & Biases to train and fine-tune models, a
 
 ---
 
-### 912. simonw/datasette
+### 911. simonw/datasette
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +293,7 @@ An open source multi-tool for exploring and publishing data
 
 ---
 
-### 913. lucidrains/denoising-diffusion-pytorch
+### 912. lucidrains/denoising-diffusion-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +319,7 @@ Implementation of Denoising Diffusion Probabilistic Model in Pytorch
 
 ---
 
-### 914. databrickslabs/dolly
+### 913. databrickslabs/dolly
 
 | 属性 | 信息 |
 |---|---|
@@ -371,7 +345,7 @@ Databricks 的 Dolly，一种在 Databricks 机器学习平台上训练的大型
 
 ---
 
-### 915. abetlen/llama-cpp-python
+### 914. abetlen/llama-cpp-python
 
 | 属性 | 信息 |
 |---|---|
@@ -397,7 +371,7 @@ llama.cpp 的 Python 绑定
 
 ---
 
-### 916. The-Pocket/PocketFlow
+### 915. The-Pocket/PocketFlow
 
 | 属性 | 信息 |
 |---|---|
@@ -423,7 +397,7 @@ Pocket Flow：100行LLM框架。让特工打造特工！
 
 ---
 
-### 917. googleapis/google-api-python-client
+### 916. googleapis/google-api-python-client
 
 | 属性 | 信息 |
 |---|---|
@@ -449,7 +423,7 @@ Pocket Flow：100行LLM框架。让特工打造特工！
 
 ---
 
-### 918. pycaret/pycaret
+### 917. pycaret/pycaret
 
 | 属性 | 信息 |
 |---|---|
@@ -475,7 +449,7 @@ Open-source, low-code AutoML platform for Python. PyCaret 4.0: sklearn-native en
 
 ---
 
-### 919. kkroening/ffmpeg-python
+### 918. kkroening/ffmpeg-python
 
 | 属性 | 信息 |
 |---|---|
@@ -501,7 +475,7 @@ FFmpeg 的 Python 绑定 - 具有复杂的过滤支持
 
 ---
 
-### 920. kedro-org/kedro
+### 919. kedro-org/kedro
 
 | 属性 | 信息 |
 |---|---|
@@ -527,7 +501,7 @@ Kedro 是一个用于生产就绪数据科学的工具箱。它使用软件工�
 
 ---
 
-### 921. kubernetes-client/python
+### 920. kubernetes-client/python
 
 | 属性 | 信息 |
 |---|---|
@@ -553,7 +527,7 @@ kubernetes 的官方 Python 客户端库
 
 ---
 
-### 922. isaac-sim/IsaacLab
+### 921. isaac-sim/IsaacLab
 
 | 属性 | 信息 |
 |---|---|
@@ -579,7 +553,7 @@ Unified framework for robot learning built on NVIDIA Isaac Sim
 
 ---
 
-### 923. Uberi/speech_recognition
+### 922. Uberi/speech_recognition
 
 | 属性 | 信息 |
 |---|---|
@@ -605,7 +579,7 @@ Python 语音识别模块，支持在线和离线多种引擎和 API。
 
 ---
 
-### 924. facebookresearch/demucs
+### 923. facebookresearch/demucs
 
 | 属性 | 信息 |
 |---|---|
@@ -631,7 +605,7 @@ Code for the paper Hybrid Spectrogram and Waveform Source Separation
 
 ---
 
-### 925. EvanLi/Github-Ranking
+### 924. EvanLi/Github-Ranking
 
 | 属性 | 信息 |
 |---|---|
@@ -657,7 +631,7 @@ Code for the paper Hybrid Spectrogram and Waveform Source Separation
 
 ---
 
-### 926. waydroid/waydroid
+### 925. waydroid/waydroid
 
 | 属性 | 信息 |
 |---|---|
@@ -683,7 +657,7 @@ Waydroid 使用基于容器的方法在 Ubuntu 等常规 GNU/Linux 系统上启�
 
 ---
 
-### 927. aladdinpersson/Machine-Learning-Collection
+### 926. aladdinpersson/Machine-Learning-Collection
 
 | 属性 | 信息 |
 |---|---|
@@ -709,7 +683,7 @@ A resource for learning about Machine learning & Deep Learning
 
 ---
 
-### 928. pwndbg/pwndbg
+### 927. pwndbg/pwndbg
 
 | 属性 | 信息 |
 |---|---|
@@ -735,7 +709,7 @@ Exploit Development and Reverse Engineering with GDB & LLDB Made Easy
 
 ---
 
-### 929. wangshub/Douyin-Bot
+### 928. wangshub/Douyin-Bot
 
 | 属性 | 信息 |
 |---|---|
@@ -761,7 +735,7 @@ Exploit Development and Reverse Engineering with GDB & LLDB Made Easy
 
 ---
 
-### 930. OthersideAI/self-operating-computer
+### 929. OthersideAI/self-operating-computer
 
 | 属性 | 信息 |
 |---|---|
@@ -787,7 +761,7 @@ A framework to enable a multimodal model to operate a computer.
 
 ---
 
-### 931. py-pdf/pypdf
+### 930. py-pdf/pypdf
 
 | 属性 | 信息 |
 |---|---|
@@ -813,7 +787,7 @@ A pure-python PDF library capable of splitting, merging, cropping, and transform
 
 ---
 
-### 932. paralax/awesome-honeypots
+### 931. paralax/awesome-honeypots
 
 | 属性 | 信息 |
 |---|---|
@@ -839,7 +813,7 @@ an awesome list of honeypot resources
 
 ---
 
-### 933. 0x4m4/hexstrike-ai
+### 932. 0x4m4/hexstrike-ai
 
 | 属性 | 信息 |
 |---|---|
@@ -865,7 +839,7 @@ HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Cl
 
 ---
 
-### 934. ihmily/DouyinLiveRecorder
+### 933. ihmily/DouyinLiveRecorder
 
 | 属性 | 信息 |
 |---|---|
@@ -891,7 +865,7 @@ HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Cl
 
 ---
 
-### 935. taojy123/KeymouseGo
+### 934. taojy123/KeymouseGo
 
 | 属性 | 信息 |
 |---|---|
@@ -915,7 +889,7 @@ HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Cl
 
 ---
 
-### 936. ymcui/Chinese-BERT-wwm
+### 935. ymcui/Chinese-BERT-wwm
 
 | 属性 | 信息 |
 |---|---|
@@ -941,7 +915,7 @@ Pre-Training with Whole Word Masking for Chinese BERT（中文BERT-wwm系列模�
 
 ---
 
-### 937. autogluon/autogluon
+### 936. autogluon/autogluon
 
 | 属性 | 信息 |
 |---|---|
@@ -967,7 +941,7 @@ Fast and Accurate ML in 3 Lines of Code
 
 ---
 
-### 938. Kludex/uvicorn
+### 937. Kludex/uvicorn
 
 | 属性 | 信息 |
 |---|---|
@@ -993,7 +967,7 @@ An ASGI web server, for Python. 🦄
 
 ---
 
-### 939. gleitz/howdoi
+### 938. gleitz/howdoi
 
 | 属性 | 信息 |
 |---|---|
@@ -1019,7 +993,7 @@ instant coding answers via the command line
 
 ---
 
-### 940. hoochanlon/hamuleite
+### 939. hoochanlon/hamuleite
 
 | 属性 | 信息 |
 |---|---|
@@ -1043,7 +1017,7 @@ instant coding answers via the command line
 
 ---
 
-### 941. hunshcn/gh-proxy
+### 940. hunshcn/gh-proxy
 
 | 属性 | 信息 |
 |---|---|
@@ -1067,7 +1041,7 @@ github release、archive以及项目文件的加速项目
 
 ---
 
-### 942. bytedance/UI-TARS
+### 941. bytedance/UI-TARS
 
 | 属性 | 信息 |
 |---|---|
@@ -1093,7 +1067,7 @@ Pioneering Automated GUI Interaction with Native Agents
 
 ---
 
-### 943. karpathy/minbpe
+### 942. karpathy/minbpe
 
 | 属性 | 信息 |
 |---|---|
@@ -1119,7 +1093,7 @@ LLM 标记化中常用的字节对编码 (BPE) 算法的最小、干净的代码
 
 ---
 
-### 944. xuebinqin/U-2-Net
+### 943. xuebinqin/U-2-Net
 
 | 属性 | 信息 |
 |---|---|
@@ -1145,7 +1119,7 @@ The code for our newly accepted paper in Pattern Recognition 2020: "U^2-Net: Goi
 
 ---
 
-### 945. fossasia/visdom
+### 944. fossasia/visdom
 
 | 属性 | 信息 |
 |---|---|
@@ -1171,7 +1145,7 @@ A flexible tool for creating, organizing, and sharing visualizations of live, ri
 
 ---
 
-### 946. chengazhen/cursor-auto-free
+### 945. chengazhen/cursor-auto-free
 
 | 属性 | 信息 |
 |---|---|
@@ -1197,7 +1171,7 @@ auto sign cursor
 
 ---
 
-### 947. darknessomi/musicbox
+### 946. darknessomi/musicbox
 
 | 属性 | 信息 |
 |---|---|
@@ -1221,7 +1195,7 @@ auto sign cursor
 
 ---
 
-### 948. TideDra/zotero-arxiv-daily
+### 947. TideDra/zotero-arxiv-daily
 
 | 属性 | 信息 |
 |---|---|
@@ -1247,7 +1221,7 @@ Recommend new arxiv papers of your interest daily according to your Zotero libar
 
 ---
 
-### 949. cumulo-autumn/StreamDiffusion
+### 948. cumulo-autumn/StreamDiffusion
 
 | 属性 | 信息 |
 |---|---|
@@ -1273,7 +1247,7 @@ StreamDiffusion：实时交互生成的管道级解决方案
 
 ---
 
-### 950. rwv/chinese-dos-games
+### 949. rwv/chinese-dos-games
 
 | 属性 | 信息 |
 |---|---|
@@ -1299,7 +1273,7 @@ StreamDiffusion：实时交互生成的管道级解决方案
 
 ---
 
-### 951. Netflix/metaflow
+### 950. Netflix/metaflow
 
 | 属性 | 信息 |
 |---|---|
@@ -1325,7 +1299,7 @@ Build, Manage and Deploy AI/ML Systems
 
 ---
 
-### 952. lawlite19/MachineLearning_Python
+### 951. lawlite19/MachineLearning_Python
 
 | 属性 | 信息 |
 |---|---|
@@ -1349,7 +1323,7 @@ Build, Manage and Deploy AI/ML Systems
 
 ---
 
-### 953. facebookresearch/pytorch3d
+### 952. facebookresearch/pytorch3d
 
 | 属性 | 信息 |
 |---|---|
@@ -1375,7 +1349,7 @@ PyTorch3D 是 FAIR 的可重用组件库，用于使用 3D 数据进行深度学
 
 ---
 
-### 954. yzhao062/pyod
+### 953. yzhao062/pyod
 
 | 属性 | 信息 |
 |---|---|
@@ -1401,7 +1375,7 @@ A Python library for anomaly detection across tabular, time series, graph, text,
 
 ---
 
-### 955. QuentinFuxa/WhisperLiveKit
+### 954. QuentinFuxa/WhisperLiveKit
 
 | 属性 | 信息 |
 |---|---|
@@ -1427,7 +1401,7 @@ Simultaneous speech-to-text models
 
 ---
 
-### 956. QuipNetwork/quip-protocol
+### 955. QuipNetwork/quip-protocol
 
 | 属性 | 信息 |
 |---|---|
@@ -1453,7 +1427,7 @@ experimental quip protocol network node
 
 ---
 
-### 957. voxel51/fiftyone
+### 956. voxel51/fiftyone
 
 | 属性 | 信息 |
 |---|---|
@@ -1479,7 +1453,7 @@ Refine high-quality datasets and visual AI models
 
 ---
 
-### 958. NVIDIA/personaplex
+### 957. NVIDIA/personaplex
 
 | 属性 | 信息 |
 |---|---|
@@ -1505,7 +1479,7 @@ PersonaPlex 代码。
 
 ---
 
-### 959. OlafenwaMoses/ImageAI
+### 958. OlafenwaMoses/ImageAI
 
 | 属性 | 信息 |
 |---|---|
@@ -1531,7 +1505,7 @@ A python library built to empower developers to build applications and systems  
 
 ---
 
-### 960. Lightricks/LTX-Video
+### 959. Lightricks/LTX-Video
 
 | 属性 | 信息 |
 |---|---|
@@ -1557,7 +1531,7 @@ LTX-Video 的官方存储库
 
 ---
 
-### 961. ccxt/binance-trade-bot
+### 960. ccxt/binance-trade-bot
 
 | 属性 | 信息 |
 |---|---|
@@ -1583,7 +1557,7 @@ Automated cryptocurrency trading bot
 
 ---
 
-### 962. huggingface/ml-intern
+### 961. huggingface/ml-intern
 
 | 属性 | 信息 |
 |---|---|
@@ -1609,7 +1583,7 @@ Automated cryptocurrency trading bot
 
 ---
 
-### 963. Open-LLM-VTuber/Open-LLM-VTuber
+### 962. Open-LLM-VTuber/Open-LLM-VTuber
 
 | 属性 | 信息 |
 |---|---|
@@ -1635,7 +1609,7 @@ Talk to any LLM with hands-free voice interaction, voice interruption, and Live2
 
 ---
 
-### 964. shmilylty/OneForAll
+### 963. shmilylty/OneForAll
 
 | 属性 | 信息 |
 |---|---|
@@ -1659,7 +1633,7 @@ OneForAll是一款功能强大的子域收集工具
 
 ---
 
-### 965. MIC-DKFZ/nnUNet
+### 964. MIC-DKFZ/nnUNet
 
 | 属性 | 信息 |
 |---|---|
@@ -1683,7 +1657,7 @@ OneForAll是一款功能强大的子域收集工具
 
 ---
 
-### 966. facebookresearch/pifuhd
+### 965. facebookresearch/pifuhd
 
 | 属性 | 信息 |
 |---|---|
@@ -1709,7 +1683,7 @@ High-Resolution 3D Human Digitization from A Single Image.
 
 ---
 
-### 967. WongKinYiu/yolov9
+### 966. WongKinYiu/yolov9
 
 | 属性 | 信息 |
 |---|---|
@@ -1735,7 +1709,7 @@ Implementation of paper - YOLOv9: Learning What You Want to Learn Using Programm
 
 ---
 
-### 968. yzhao062/anomaly-detection-resources
+### 967. yzhao062/anomaly-detection-resources
 
 | 属性 | 信息 |
 |---|---|
@@ -1761,7 +1735,7 @@ Anomaly detection related books, papers, videos, and toolboxes. Last update late
 
 ---
 
-### 969. spyder-ide/spyder
+### 968. spyder-ide/spyder
 
 | 属性 | 信息 |
 |---|---|
@@ -1787,7 +1761,7 @@ Spyder 的官方存储库 - 科学的 Python 开发环境
 
 ---
 
-### 970. google-deepmind/sonnet
+### 969. google-deepmind/sonnet
 
 | 属性 | 信息 |
 |---|---|
@@ -1813,7 +1787,7 @@ TensorFlow-based neural network library
 
 ---
 
-### 971. qqwweee/keras-yolo3
+### 970. qqwweee/keras-yolo3
 
 | 属性 | 信息 |
 |---|---|
@@ -1839,7 +1813,7 @@ YOLOv3（Tensorflow 后端）的 Keras 实现
 
 ---
 
-### 972. zhm-real/PathPlanning
+### 971. zhm-real/PathPlanning
 
 | 属性 | 信息 |
 |---|---|
@@ -1865,7 +1839,7 @@ Common used path planning algorithms with animations.
 
 ---
 
-### 973. thumbor/thumbor
+### 972. thumbor/thumbor
 
 | 属性 | 信息 |
 |---|---|
@@ -1891,7 +1865,7 @@ thumor 是 globo.com 提供的开源照片缩略图服务
 
 ---
 
-### 974. TheKingOfDuck/fuzzDicts
+### 973. TheKingOfDuck/fuzzDicts
 
 | 属性 | 信息 |
 |---|---|
@@ -1917,7 +1891,7 @@ You Know, For WEB Fuzzing !
 
 ---
 
-### 975. kyutai-labs/moshi
+### 974. kyutai-labs/moshi
 
 | 属性 | 信息 |
 |---|---|
@@ -1943,7 +1917,7 @@ Moshi 是一个语音文本基础模型和全双工口语对话框架。它使�
 
 ---
 
-### 976. IDEA-Research/GroundingDINO
+### 975. IDEA-Research/GroundingDINO
 
 | 属性 | 信息 |
 |---|---|
@@ -1969,7 +1943,7 @@ Moshi 是一个语音文本基础模型和全双工口语对话框架。它使�
 
 ---
 
-### 977. kivy/python-for-android
+### 976. kivy/python-for-android
 
 | 属性 | 信息 |
 |---|---|
@@ -1995,7 +1969,7 @@ Turn your Python application into an Android APK
 
 ---
 
-### 978. PaddlePaddle/PaddleSeg
+### 977. PaddlePaddle/PaddleSeg
 
 | 属性 | 信息 |
 |---|---|
@@ -2021,7 +1995,7 @@ Easy-to-use image segmentation library with awesome pre-trained model zoo, suppo
 
 ---
 
-### 979. eternnoir/pyTelegramBotAPI
+### 978. eternnoir/pyTelegramBotAPI
 
 | 属性 | 信息 |
 |---|---|
@@ -2047,7 +2021,7 @@ Python Telegram 消防机器人。
 
 ---
 
-### 980. facebookresearch/hydra
+### 979. facebookresearch/hydra
 
 | 属性 | 信息 |
 |---|---|
@@ -2073,7 +2047,7 @@ Hydra 是一个用于优雅配置复杂应用程序的框架
 
 ---
 
-### 981. prompt-toolkit/python-prompt-toolkit
+### 980. prompt-toolkit/python-prompt-toolkit
 
 | 属性 | 信息 |
 |---|---|
@@ -2099,7 +2073,7 @@ Library for building powerful interactive command line applications in Python
 
 ---
 
-### 982. jsvine/pdfplumber
+### 981. jsvine/pdfplumber
 
 | 属性 | 信息 |
 |---|---|
@@ -2125,7 +2099,7 @@ Plumb a PDF for detailed information about each char, rectangle, line, et cetera
 
 ---
 
-### 983. huggingface/skills
+### 982. huggingface/skills
 
 | 属性 | 信息 |
 |---|---|
@@ -2151,7 +2125,7 @@ Give your agents the power of the Hugging Face ecosystem
 
 ---
 
-### 984. ollama/ollama-python
+### 983. ollama/ollama-python
 
 | 属性 | 信息 |
 |---|---|
@@ -2177,7 +2151,7 @@ Ollama Python library
 
 ---
 
-### 985. vega/altair
+### 984. vega/altair
 
 | 属性 | 信息 |
 |---|---|
@@ -2203,7 +2177,7 @@ Python 的声明式可视化库
 
 ---
 
-### 986. MrS0m30n3/youtube-dl-gui
+### 985. MrS0m30n3/youtube-dl-gui
 
 | 属性 | 信息 |
 |---|---|
@@ -2229,7 +2203,7 @@ A cross platform front-end GUI of the popular youtube-dl written in wxPython.
 
 ---
 
-### 987. facebookresearch/xformers
+### 986. facebookresearch/xformers
 
 | 属性 | 信息 |
 |---|---|
@@ -2255,7 +2229,7 @@ Hackable and optimized Transformers building blocks, supporting a composable con
 
 ---
 
-### 988. Cadene/pretrained-models.pytorch
+### 987. Cadene/pretrained-models.pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -2281,7 +2255,7 @@ pytorch 的预训练 ConvNet：NASNet、ResNeXt、ResNet、InceptionV4、Incepti
 
 ---
 
-### 989. skypilot-org/skypilot
+### 988. skypilot-org/skypilot
 
 | 属性 | 信息 |
 |---|---|
@@ -2307,7 +2281,7 @@ Run, manage, and scale AI workloads on any AI infrastructure. Use one system to 
 
 ---
 
-### 990. huggingface/accelerate
+### 989. huggingface/accelerate
 
 | 属性 | 信息 |
 |---|---|
@@ -2333,7 +2307,7 @@ Run, manage, and scale AI workloads on any AI infrastructure. Use one system to 
 
 ---
 
-### 991. eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+### 990. eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
 
 | 属性 | 信息 |
 |---|---|
@@ -2359,7 +2333,7 @@ eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
 
 ---
 
-### 992. ParthJadhav/Tkinter-Designer
+### 991. ParthJadhav/Tkinter-Designer
 
 | 属性 | 信息 |
 |---|---|
@@ -2385,7 +2359,7 @@ An easy and fast way to create a Python GUI 🐍
 
 ---
 
-### 993. getmoto/moto
+### 992. getmoto/moto
 
 | 属性 | 信息 |
 |---|---|
@@ -2411,7 +2385,7 @@ A library that allows you to easily mock out tests based on AWS infrastructure.
 
 ---
 
-### 994. aristocratos/bpytop
+### 993. aristocratos/bpytop
 
 | 属性 | 信息 |
 |---|---|
@@ -2437,7 +2411,7 @@ Linux/OSX/FreeBSD 资源监视器
 
 ---
 
-### 995. hardikvasa/google-images-download
+### 994. hardikvasa/google-images-download
 
 | 属性 | 信息 |
 |---|---|
@@ -2463,7 +2437,7 @@ Python Script to download hundreds of images from 'Google Images'. It is a ready
 
 ---
 
-### 996. n1nj4sec/pupy
+### 995. n1nj4sec/pupy
 
 | 属性 | 信息 |
 |---|---|
@@ -2489,7 +2463,7 @@ Pupy 是一个用 python 和 C 编写的开源、跨平台（Windows、Linux、O
 
 ---
 
-### 997. sissbruecker/linkding
+### 996. sissbruecker/linkding
 
 | 属性 | 信息 |
 |---|---|
@@ -2515,7 +2489,7 @@ Self-hosted bookmark manager that is designed be to be minimal, fast, and easy t
 
 ---
 
-### 998. linyqh/NarratoAI
+### 997. linyqh/NarratoAI
 
 | 属性 | 信息 |
 |---|---|
@@ -2541,7 +2515,7 @@ Self-hosted bookmark manager that is designed be to be minimal, fast, and easy t
 
 ---
 
-### 999. hanxi/xiaomusic
+### 998. hanxi/xiaomusic
 
 | 属性 | 信息 |
 |---|---|
@@ -2565,7 +2539,7 @@ Self-hosted bookmark manager that is designed be to be minimal, fast, and easy t
 
 ---
 
-### 1000. Qiskit/qiskit
+### 999. Qiskit/qiskit
 
 | 属性 | 信息 |
 |---|---|
@@ -2588,6 +2562,32 @@ Qiskit 是一个开源 SDK，用于在扩展量子电路、运算符和基元级
 
 
 **Topics**：c, python, qiskit, quantum, quantum-circuit, quantum-computing, quantum-programming-language, rust, sdk
+
+---
+
+### 1000. langchain-ai/open-swe
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/langchain-ai/open-swe](https://github.com/langchain-ai/open-swe) |
+| ⭐ Stars | 9922 |
+| 🍴 Forks | 1124 |
+| 👀 Watchers | 9922 |
+| 📝 Open Issues | 13 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2025-05-21 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | MIT |
+
+**简介**：
+An Open-Source Asynchronous Coding Agent
+
+**中文简介**：
+开源异步编码代理
+
+
+**Topics**：agent, agents, ai, anthropic, claudecode, llm, llms, openai
 
 ---
 

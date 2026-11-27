@@ -1,9 +1,9 @@
 # ⭐⭐ 非常热门 - 第 10 页
 
 > ⭐⭐ 非常热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2006** 个项目
+共收录 **2005** 个项目
 （第 10/21 页）
 
 ## 项目列表
@@ -1849,33 +1849,7 @@ Blazing fast, instant realtime GraphQL APIs on all your data with fine grained a
 
 ---
 
-### 972. feder-cr/Jobs_Applier_AI_Agent_AIHawk
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk](https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk) |
-| ⭐ Stars | 29862 |
-| 🍴 Forks | 4570 |
-| 👀 Watchers | 29862 |
-| 📝 Open Issues | 26 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2024-08-04 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | AGPL-3.0 |
-
-**简介**：
-AIHawk aims to easy job hunt process by automating the job application process. Utilizing artificial intelligence, it enables users to apply for multiple jobs in a tailored way.
-
-**中文简介**：
-AIHawk 旨在通过自动化职位申请流程来简化求职流程。利用人工智能，它使用户能够以量身定制的方式申请多个职位。
-
-
-**Topics**：agent, application-resume, artificial-intelligence, automate, automation, bot, chatgpt, chrome, gpt, human-resources, job, jobs, jobsearch, jobseeker, opeai, python, resume, scraper, scraping, selenium
-
----
-
-### 973. cursor/cursor
+### 972. cursor/cursor
 
 | 属性 | 信息 |
 |---|---|
@@ -1899,7 +1873,7 @@ AIHawk 旨在通过自动化职位申请流程来简化求职流程。利用人�
 
 ---
 
-### 974. anthropics/financial-services
+### 973. anthropics/financial-services
 
 | 属性 | 信息 |
 |---|---|
@@ -1923,7 +1897,7 @@ AIHawk 旨在通过自动化职位申请流程来简化求职流程。利用人�
 
 ---
 
-### 975. hsliuping/TradingAgents-CN
+### 974. hsliuping/TradingAgents-CN
 
 | 属性 | 信息 |
 |---|---|
@@ -1947,7 +1921,7 @@ AIHawk 旨在通过自动化职位申请流程来简化求职流程。利用人�
 
 ---
 
-### 976. TabbyML/tabby
+### 975. TabbyML/tabby
 
 | 属性 | 信息 |
 |---|---|
@@ -1973,7 +1947,7 @@ Self-hosted AI coding assistant
 
 ---
 
-### 977. DayuanJiang/next-ai-draw-io
+### 976. DayuanJiang/next-ai-draw-io
 
 | 属性 | 信息 |
 |---|---|
@@ -1999,7 +1973,7 @@ next.js Web 应用程序将 AI 功能与 draw.io 图表集成在一起。该应�
 
 ---
 
-### 978. composer/composer
+### 977. composer/composer
 
 | 属性 | 信息 |
 |---|---|
@@ -2025,7 +1999,7 @@ PHP 的依赖管理器
 
 ---
 
-### 979. airbnb/lottie-web
+### 978. airbnb/lottie-web
 
 | 属性 | 信息 |
 |---|---|
@@ -2051,7 +2025,7 @@ Render After Effects animations natively on Web, Android and iOS, and React Nati
 
 ---
 
-### 980. carbon-language/carbon-lang
+### 979. carbon-language/carbon-lang
 
 | 属性 | 信息 |
 |---|---|
@@ -2077,7 +2051,7 @@ Carbon Language 的主仓库：文档、设计、实现和相关工具。（注�
 
 ---
 
-### 981. iawia002/lux
+### 980. iawia002/lux
 
 | 属性 | 信息 |
 |---|---|
@@ -2103,7 +2077,7 @@ Carbon Language 的主仓库：文档、设计、实现和相关工具。（注�
 
 ---
 
-### 982. rohitg00/ai-engineering-from-scratch
+### 981. rohitg00/ai-engineering-from-scratch
 
 | 属性 | 信息 |
 |---|---|
@@ -2129,7 +2103,7 @@ Learn it. Build it. Ship it for others.
 
 ---
 
-### 983. chromium/chromium
+### 982. chromium/chromium
 
 | 属性 | 信息 |
 |---|---|
@@ -2155,7 +2129,7 @@ Chromium 源码的官方 GitHub 镜像
 
 ---
 
-### 984. Tencent/weui
+### 983. Tencent/weui
 
 | 属性 | 信息 |
 |---|---|
@@ -2181,7 +2155,7 @@ A UI library by WeChat official design team, includes the most useful widgets/mo
 
 ---
 
-### 985. gabime/spdlog
+### 984. gabime/spdlog
 
 | 属性 | 信息 |
 |---|---|
@@ -2207,7 +2181,7 @@ Fast C++ logging library.
 
 ---
 
-### 986. d2l-ai/d2l-en
+### 985. d2l-ai/d2l-en
 
 | 属性 | 信息 |
 |---|---|
@@ -2233,7 +2207,7 @@ Interactive deep learning book with multi-framework code, math, and discussions.
 
 ---
 
-### 987. kodecocodes/swift-algorithm-club
+### 986. kodecocodes/swift-algorithm-club
 
 | 属性 | 信息 |
 |---|---|
@@ -2259,7 +2233,7 @@ Swift 中的算法和数据结构，附有解释！
 
 ---
 
-### 988. google/comprehensive-rust
+### 987. google/comprehensive-rust
 
 | 属性 | 信息 |
 |---|---|
@@ -2285,7 +2259,7 @@ This is the Rust course used by the Android team at Google. It provides you the 
 
 ---
 
-### 989. goharbor/harbor
+### 988. goharbor/harbor
 
 | 属性 | 信息 |
 |---|---|
@@ -2311,7 +2285,7 @@ An open source trusted cloud native registry project that stores, signs, and sca
 
 ---
 
-### 990. envoyproxy/envoy
+### 989. envoyproxy/envoy
 
 | 属性 | 信息 |
 |---|---|
@@ -2337,7 +2311,7 @@ Cloud-native high-performance edge/middle/service proxy
 
 ---
 
-### 991. ReactiveX/rxjs
+### 990. ReactiveX/rxjs
 
 | 属性 | 信息 |
 |---|---|
@@ -2363,7 +2337,7 @@ JavaScript 响应式编程库
 
 ---
 
-### 992. mbadolato/iTerm2-Color-Schemes
+### 991. mbadolato/iTerm2-Color-Schemes
 
 | 属性 | 信息 |
 |---|---|
@@ -2389,7 +2363,7 @@ Over 450 terminal color schemes/themes for iTerm/iTerm2. Includes ports to Termi
 
 ---
 
-### 993. searxng/searxng
+### 992. searxng/searxng
 
 | 属性 | 信息 |
 |---|---|
@@ -2415,7 +2389,7 @@ SearXNG 是一个免费的互联网元搜索引擎，聚合来自各种搜索服
 
 ---
 
-### 994. tatsu-lab/stanford_alpaca
+### 993. tatsu-lab/stanford_alpaca
 
 | 属性 | 信息 |
 |---|---|
@@ -2441,7 +2415,7 @@ Code and documentation to train Stanford's Alpaca models, and generate the data.
 
 ---
 
-### 995. labstack/echo
+### 994. labstack/echo
 
 | 属性 | 信息 |
 |---|---|
@@ -2467,7 +2441,7 @@ High performance, minimalist Go web framework
 
 ---
 
-### 996. immutable-js/immutable-js
+### 995. immutable-js/immutable-js
 
 | 属性 | 信息 |
 |---|---|
@@ -2493,7 +2467,7 @@ Immutable persistent data collections for Javascript which increase efficiency a
 
 ---
 
-### 997. onyx-dot-app/onyx
+### 996. onyx-dot-app/onyx
 
 | 属性 | 信息 |
 |---|---|
@@ -2519,7 +2493,7 @@ Open Source AI Platform - AI Chat with advanced features that works with every L
 
 ---
 
-### 998. hehonghui/awesome-english-ebooks
+### 997. hehonghui/awesome-english-ebooks
 
 | 属性 | 信息 |
 |---|---|
@@ -2545,7 +2519,7 @@ Open Source AI Platform - AI Chat with advanced features that works with every L
 
 ---
 
-### 999. notepad-plus-plus/notepad-plus-plus
+### 998. notepad-plus-plus/notepad-plus-plus
 
 | 属性 | 信息 |
 |---|---|
@@ -2571,7 +2545,7 @@ Notepad++ 官方存储库
 
 ---
 
-### 1000. The-Run-Philosophy-Organization/run
+### 999. The-Run-Philosophy-Organization/run
 
 | 属性 | 信息 |
 |---|---|
@@ -2589,6 +2563,32 @@ Notepad++ 官方存储库
 **简介**：
 润学全球官方指定GITHUB，整理润学宗旨、纲领、理论和各类润之实例；解决为什么润，润去哪里，怎么润三大问题； 并成为新中国人的核心宗教，核心信念。
 
+
+
+**Topics**：-
+
+---
+
+### 1000. shiyu-coder/Kronos
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) |
+| ⭐ Stars | 28744 |
+| 🍴 Forks | 4966 |
+| 👀 Watchers | 28744 |
+| 📝 Open Issues | 216 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | very-hot |
+| 📅 创建时间 | 2025-07-01 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | MIT |
+
+**简介**：
+Kronos: A Foundation Model for the Language of Financial Markets
+
+**中文简介**：
+Kronos：金融市场语言的基础模型
 
 
 **Topics**：-

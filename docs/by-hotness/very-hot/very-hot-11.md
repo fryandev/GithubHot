@@ -1,41 +1,15 @@
 # ⭐⭐ 非常热门 - 第 11 页
 
 > ⭐⭐ 非常热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2006** 个项目
+共收录 **2005** 个项目
 （第 11/21 页）
 
 ## 项目列表
 
 
-### 1001. shiyu-coder/Kronos
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) |
-| ⭐ Stars | 28744 |
-| 🍴 Forks | 4966 |
-| 👀 Watchers | 28744 |
-| 📝 Open Issues | 216 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2025-07-01 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | MIT |
-
-**简介**：
-Kronos: A Foundation Model for the Language of Financial Markets
-
-**中文简介**：
-Kronos：金融市场语言的基础模型
-
-
-**Topics**：-
-
----
-
-### 1002. desktop/desktop
+### 1001. desktop/desktop
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ Focus on what matters instead of fighting with Git.
 
 ---
 
-### 1003. rahuldkjain/github-profile-readme-generator
+### 1002. rahuldkjain/github-profile-readme-generator
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ Focus on what matters instead of fighting with Git.
 
 ---
 
-### 1004. qiurunze123/miaosha
+### 1003. qiurunze123/miaosha
 
 | 属性 | 信息 |
 |---|---|
@@ -111,7 +85,7 @@ Focus on what matters instead of fighting with Git.
 
 ---
 
-### 1005. celery/celery
+### 1004. celery/celery
 
 | 属性 | 信息 |
 |---|---|
@@ -137,7 +111,7 @@ Distributed Task Queue (development branch)
 
 ---
 
-### 1006. zellij-org/zellij
+### 1005. zellij-org/zellij
 
 | 属性 | 信息 |
 |---|---|
@@ -163,7 +137,7 @@ A terminal workspace with batteries included
 
 ---
 
-### 1007. swc-project/swc
+### 1006. swc-project/swc
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +163,7 @@ Rust-based platform for the Web
 
 ---
 
-### 1008. casey/just
+### 1007. casey/just
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +189,7 @@ Rust-based platform for the Web
 
 ---
 
-### 1009. ascoders/weekly
+### 1008. ascoders/weekly
 
 | 属性 | 信息 |
 |---|---|
@@ -239,7 +213,7 @@ Rust-based platform for the Web
 
 ---
 
-### 1010. linera-io/linera-protocol
+### 1009. linera-io/linera-protocol
 
 | 属性 | 信息 |
 |---|---|
@@ -265,7 +239,7 @@ Linera 协议的主仓库
 
 ---
 
-### 1011. PHPMailer/PHPMailer
+### 1010. PHPMailer/PHPMailer
 
 | 属性 | 信息 |
 |---|---|
@@ -291,7 +265,7 @@ PHP 的经典电子邮件发送库
 
 ---
 
-### 1012. linshenkx/prompt-optimizer
+### 1011. linshenkx/prompt-optimizer
 
 | 属性 | 信息 |
 |---|---|
@@ -317,7 +291,7 @@ An AI prompt optimizer for writing better prompts and getting better AI results.
 
 ---
 
-### 1013. square/leakcanary
+### 1012. square/leakcanary
 
 | 属性 | 信息 |
 |---|---|
@@ -343,7 +317,7 @@ Android 内存泄漏检测库。
 
 ---
 
-### 1014. cfenollosa/os-tutorial
+### 1013. cfenollosa/os-tutorial
 
 | 属性 | 信息 |
 |---|---|
@@ -369,7 +343,7 @@ How to create an OS from scratch
 
 ---
 
-### 1015. FujiwaraChoki/MoneyPrinterV2
+### 1014. FujiwaraChoki/MoneyPrinterV2
 
 | 属性 | 信息 |
 |---|---|
@@ -395,7 +369,7 @@ Automate the process of making money online.
 
 ---
 
-### 1016. kovidgoyal/kitty
+### 1015. kovidgoyal/kitty
 
 | 属性 | 信息 |
 |---|---|
@@ -421,7 +395,7 @@ If you live in the terminal, kitty is made for you! Cross-platform, fast, featur
 
 ---
 
-### 1017. jashkenas/backbone
+### 1016. jashkenas/backbone
 
 | 属性 | 信息 |
 |---|---|
@@ -447,7 +421,7 @@ Give your JS App some Backbone with Models, Views, Collections, and Events
 
 ---
 
-### 1018. 78/xiaozhi-esp32
+### 1017. 78/xiaozhi-esp32
 
 | 属性 | 信息 |
 |---|---|
@@ -473,7 +447,7 @@ An MCP-based chatbot | 一个基于MCP的聊天机器人
 
 ---
 
-### 1019. HandsOnLLM/Hands-On-Large-Language-Models
+### 1018. HandsOnLLM/Hands-On-Large-Language-Models
 
 | 属性 | 信息 |
 |---|---|
@@ -499,7 +473,7 @@ O'Reilly 图书《动手实践大语言模型》官方代码仓库
 
 ---
 
-### 1020. nicolargo/glances
+### 1019. nicolargo/glances
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +499,7 @@ Glances 替你监控系统。GNU/Linux、BSD、Mac OS 和 Windows 操作系统�
 
 ---
 
-### 1021. qdrant/qdrant
+### 1020. qdrant/qdrant
 
 | 属性 | 信息 |
 |---|---|
@@ -551,7 +525,7 @@ Qdrant - 面向下一代 AI 的高性能、大规模向量数据库和向量搜�
 
 ---
 
-### 1022. tinyhumansai/openhuman
+### 1021. tinyhumansai/openhuman
 
 | 属性 | 信息 |
 |---|---|
@@ -577,7 +551,7 @@ Your Personal AI super intelligence. Private, Simple and extremely powerful.
 
 ---
 
-### 1023. microsoft/WSL
+### 1022. microsoft/WSL
 
 | 属性 | 信息 |
 |---|---|
@@ -603,7 +577,7 @@ Windows Subsystem for Linux
 
 ---
 
-### 1024. karpathy/llm.c
+### 1023. karpathy/llm.c
 
 | 属性 | 信息 |
 |---|---|
@@ -629,7 +603,7 @@ LLM training in simple, raw C/CUDA
 
 ---
 
-### 1025. facefusion/facefusion
+### 1024. facefusion/facefusion
 
 | 属性 | 信息 |
 |---|---|
@@ -655,7 +629,7 @@ Industry leading face manipulation platform
 
 ---
 
-### 1026. sipeed/picoclaw
+### 1025. sipeed/picoclaw
 
 | 属性 | 信息 |
 |---|---|
@@ -681,7 +655,7 @@ Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creat
 
 ---
 
-### 1027. eugeneyan/applied-ml
+### 1026. eugeneyan/applied-ml
 
 | 属性 | 信息 |
 |---|---|
@@ -707,7 +681,7 @@ Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creat
 
 ---
 
-### 1028. hesamsheikh/awesome-openclaw-usecases
+### 1027. hesamsheikh/awesome-openclaw-usecases
 
 | 属性 | 信息 |
 |---|---|
@@ -733,7 +707,7 @@ OpenClaw 用例的社区集合，让生活变得更轻松。
 
 ---
 
-### 1029. floating-ui/floating-ui
+### 1028. floating-ui/floating-ui
 
 | 属性 | 信息 |
 |---|---|
@@ -759,7 +733,7 @@ A JavaScript library to position floating elements and create interactions for t
 
 ---
 
-### 1030. datawhalechina/happy-llm
+### 1029. datawhalechina/happy-llm
 
 | 属性 | 信息 |
 |---|---|
@@ -783,7 +757,7 @@ A JavaScript library to position floating elements and create interactions for t
 
 ---
 
-### 1031. codex-team/editor.js
+### 1030. codex-team/editor.js
 
 | 属性 | 信息 |
 |---|---|
@@ -809,7 +783,7 @@ A block-style editor with clean JSON output
 
 ---
 
-### 1032. svc-develop-team/so-vits-svc
+### 1031. svc-develop-team/so-vits-svc
 
 | 属性 | 信息 |
 |---|---|
@@ -835,7 +809,7 @@ SoftVC VITS 歌声转换
 
 ---
 
-### 1033. ComposioHQ/composio
+### 1032. ComposioHQ/composio
 
 | 属性 | 信息 |
 |---|---|
@@ -861,7 +835,7 @@ Composio 支持 1000 多个工具包、工具搜索、上下文管理、身份�
 
 ---
 
-### 1034. getredash/redash
+### 1033. getredash/redash
 
 | 属性 | 信息 |
 |---|---|
@@ -887,7 +861,7 @@ Make Your Company Data Driven. Connect to any data source, easily visualize, das
 
 ---
 
-### 1035. datawhalechina/self-llm
+### 1034. datawhalechina/self-llm
 
 | 属性 | 信息 |
 |---|---|
@@ -911,7 +885,7 @@ Make Your Company Data Driven. Connect to any data source, easily visualize, das
 
 ---
 
-### 1036. posquit0/Awesome-CV
+### 1035. posquit0/Awesome-CV
 
 | 属性 | 信息 |
 |---|---|
@@ -937,7 +911,7 @@ Make Your Company Data Driven. Connect to any data source, easily visualize, das
 
 ---
 
-### 1037. webtorrent/webtorrent
+### 1036. webtorrent/webtorrent
 
 | 属性 | 信息 |
 |---|---|
@@ -963,7 +937,7 @@ Make Your Company Data Driven. Connect to any data source, easily visualize, das
 
 ---
 
-### 1038. AvaloniaUI/Avalonia
+### 1037. AvaloniaUI/Avalonia
 
 | 属性 | 信息 |
 |---|---|
@@ -989,7 +963,7 @@ Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The fut
 
 ---
 
-### 1039. MonitorControl/MonitorControl
+### 1038. MonitorControl/MonitorControl
 
 | 属性 | 信息 |
 |---|---|
@@ -1015,7 +989,7 @@ Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The fut
 
 ---
 
-### 1040. dokku/dokku
+### 1039. dokku/dokku
 
 | 属性 | 信息 |
 |---|---|
@@ -1041,7 +1015,7 @@ A docker-powered PaaS that helps you build and manage the lifecycle of applicati
 
 ---
 
-### 1041. yewstack/yew
+### 1040. yewstack/yew
 
 | 属性 | 信息 |
 |---|---|
@@ -1067,7 +1041,7 @@ Rust / Wasm 框架，用于构建可靠高效的 Web 应用
 
 ---
 
-### 1042. jashkenas/underscore
+### 1041. jashkenas/underscore
 
 | 属性 | 信息 |
 |---|---|
@@ -1093,7 +1067,7 @@ JavaScript的实用工具_带
 
 ---
 
-### 1043. aishwaryanr/awesome-generative-ai-guide
+### 1042. aishwaryanr/awesome-generative-ai-guide
 
 | 属性 | 信息 |
 |---|---|
@@ -1119,7 +1093,7 @@ A one stop repository for generative AI research updates, interview resources, n
 
 ---
 
-### 1044. kingToolbox/WindTerm
+### 1043. kingToolbox/WindTerm
 
 | 属性 | 信息 |
 |---|---|
@@ -1145,7 +1119,7 @@ A professional cross-platform SSH/Sftp/Shell/Telnet/Tmux/Serial terminal.
 
 ---
 
-### 1045. valinet/ExplorerPatcher
+### 1044. valinet/ExplorerPatcher
 
 | 属性 | 信息 |
 |---|---|
@@ -1171,7 +1145,7 @@ This project aims to enhance the working environment on Windows
 
 ---
 
-### 1046. barry-ran/QtScrcpy
+### 1045. barry-ran/QtScrcpy
 
 | 属性 | 信息 |
 |---|---|
@@ -1197,7 +1171,7 @@ Android实时显示控制软件
 
 ---
 
-### 1047. AMAI-GmbH/AI-Expert-Roadmap
+### 1046. AMAI-GmbH/AI-Expert-Roadmap
 
 | 属性 | 信息 |
 |---|---|
@@ -1223,7 +1197,7 @@ Roadmap to becoming an Artificial Intelligence Expert in 2022
 
 ---
 
-### 1048. JaidedAI/EasyOCR
+### 1047. JaidedAI/EasyOCR
 
 | 属性 | 信息 |
 |---|---|
@@ -1249,7 +1223,7 @@ Ready-to-use OCR with 80+ supported languages and all popular writing scripts in
 
 ---
 
-### 1049. dgtlmoon/changedetection.io
+### 1048. dgtlmoon/changedetection.io
 
 | 属性 | 信息 |
 |---|---|
@@ -1275,7 +1249,7 @@ Best and simplest tool for website change detection, web page monitoring, and we
 
 ---
 
-### 1050. pear-devs/pear-desktop
+### 1049. pear-devs/pear-desktop
 
 | 属性 | 信息 |
 |---|---|
@@ -1301,7 +1275,7 @@ Pear 🍐 是一款音乐播放器扩展
 
 ---
 
-### 1051. alibaba/fastjson
+### 1050. alibaba/fastjson
 
 | 属性 | 信息 |
 |---|---|
@@ -1327,7 +1301,7 @@ FASTJSON 2.0.x 已发布，更快更安全，建议您升级。
 
 ---
 
-### 1052. datasciencemasters/go
+### 1051. datasciencemasters/go
 
 | 属性 | 信息 |
 |---|---|
@@ -1353,7 +1327,7 @@ The Open Source Data Science Masters
 
 ---
 
-### 1053. soxoj/maigret
+### 1052. soxoj/maigret
 
 | 属性 | 信息 |
 |---|---|
@@ -1379,7 +1353,7 @@ The Open Source Data Science Masters
 
 ---
 
-### 1054. mantinedev/mantine
+### 1053. mantinedev/mantine
 
 | 属性 | 信息 |
 |---|---|
@@ -1405,7 +1379,7 @@ A fully featured React components library
 
 ---
 
-### 1055. jamiepine/voicebox
+### 1054. jamiepine/voicebox
 
 | 属性 | 信息 |
 |---|---|
@@ -1431,7 +1405,7 @@ The open-source AI voice studio. Clone, dictate, create.
 
 ---
 
-### 1056. GitbookIO/gitbook
+### 1055. GitbookIO/gitbook
 
 | 属性 | 信息 |
 |---|---|
@@ -1457,7 +1431,7 @@ GitBook 文档站点的开源前端
 
 ---
 
-### 1057. microsoft/semantic-kernel
+### 1056. microsoft/semantic-kernel
 
 | 属性 | 信息 |
 |---|---|
@@ -1483,7 +1457,7 @@ Integrate cutting-edge LLM technology quickly and easily into your apps
 
 ---
 
-### 1058. YMFE/yapi
+### 1057. YMFE/yapi
 
 | 属性 | 信息 |
 |---|---|
@@ -1507,7 +1481,7 @@ YApi 是一个可本地部署的、打通前后端及QA的、可视化的接口�
 
 ---
 
-### 1059. shadps4-emu/shadPS4
+### 1058. shadps4-emu/shadPS4
 
 | 属性 | 信息 |
 |---|---|
@@ -1533,7 +1507,7 @@ PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++
 
 ---
 
-### 1060. angular/components
+### 1059. angular/components
 
 | 属性 | 信息 |
 |---|---|
@@ -1559,7 +1533,7 @@ Angular 的组件基础设施和 Material Design 组件
 
 ---
 
-### 1061. badges/shields
+### 1060. badges/shields
 
 | 属性 | 信息 |
 |---|---|
@@ -1585,7 +1559,7 @@ Concise, consistent, and legible badges in SVG and raster format
 
 ---
 
-### 1062. mlflow/mlflow
+### 1061. mlflow/mlflow
 
 | 属性 | 信息 |
 |---|---|
@@ -1611,7 +1585,7 @@ The open source AI engineering platform for agents, LLMs, and ML models. MLflow 
 
 ---
 
-### 1063. vercel/swr
+### 1062. vercel/swr
 
 | 属性 | 信息 |
 |---|---|
@@ -1637,7 +1611,7 @@ React Hooks for Data Fetching
 
 ---
 
-### 1064. flipped-aurora/gin-vue-admin
+### 1063. flipped-aurora/gin-vue-admin
 
 | 属性 | 信息 |
 |---|---|
@@ -1661,7 +1635,7 @@ React Hooks for Data Fetching
 
 ---
 
-### 1065. fishaudio/fish-speech
+### 1064. fishaudio/fish-speech
 
 | 属性 | 信息 |
 |---|---|
@@ -1687,7 +1661,7 @@ SOTA 开源 TTS
 
 ---
 
-### 1066. lovell/sharp
+### 1065. lovell/sharp
 
 | 属性 | 信息 |
 |---|---|
@@ -1713,7 +1687,7 @@ High performance Node.js image processing, the fastest module to resize JPEG, PN
 
 ---
 
-### 1067. ajaxorg/ace
+### 1066. ajaxorg/ace
 
 | 属性 | 信息 |
 |---|---|
@@ -1739,7 +1713,7 @@ Ace（Ajax.org Cloud9 编辑器）
 
 ---
 
-### 1068. select2/select2
+### 1067. select2/select2
 
 | 属性 | 信息 |
 |---|---|
@@ -1765,7 +1739,7 @@ Select2 是一个基于 jQuery 的选择框替代品。它支持搜索、远程�
 
 ---
 
-### 1069. VSCodium/vscodium
+### 1068. VSCodium/vscodium
 
 | 属性 | 信息 |
 |---|---|
@@ -1791,7 +1765,7 @@ binary releases of VS Code without MS branding/telemetry/licensing
 
 ---
 
-### 1070. aristocratos/btop
+### 1069. aristocratos/btop
 
 | 属性 | 信息 |
 |---|---|
@@ -1817,7 +1791,7 @@ A monitor of resources
 
 ---
 
-### 1071. matplotlib/matplotlib
+### 1070. matplotlib/matplotlib
 
 | 属性 | 信息 |
 |---|---|
@@ -1843,7 +1817,7 @@ matplotlib：使用 Python 绘图
 
 ---
 
-### 1072. surrealdb/surrealdb
+### 1071. surrealdb/surrealdb
 
 | 属性 | 信息 |
 |---|---|
@@ -1869,7 +1843,7 @@ A scalable, distributed, collaborative, document-graph database, for the realtim
 
 ---
 
-### 1073. ValveSoftware/Proton
+### 1072. ValveSoftware/Proton
 
 | 属性 | 信息 |
 |---|---|
@@ -1895,7 +1869,7 @@ Compatibility tool for Steam Play based on Wine and additional components
 
 ---
 
-### 1074. hiddify/hiddify-app
+### 1073. hiddify/hiddify-app
 
 | 属性 | 信息 |
 |---|---|
@@ -1921,7 +1895,7 @@ Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Re
 
 ---
 
-### 1075. marmelab/react-admin
+### 1074. marmelab/react-admin
 
 | 属性 | 信息 |
 |---|---|
@@ -1947,7 +1921,7 @@ A frontend Framework for single-page applications on top of REST/GraphQL APIs, u
 
 ---
 
-### 1076. sampotts/plyr
+### 1075. sampotts/plyr
 
 | 属性 | 信息 |
 |---|---|
@@ -1973,7 +1947,7 @@ A simple HTML5, YouTube and Vimeo player
 
 ---
 
-### 1077. alibaba/Sentinel
+### 1076. alibaba/Sentinel
 
 | 属性 | 信息 |
 |---|---|
@@ -1999,7 +1973,7 @@ A powerful flow control component enabling reliability, resilience and monitorin
 
 ---
 
-### 1078. ibraheemdev/modern-unix
+### 1077. ibraheemdev/modern-unix
 
 | 属性 | 信息 |
 |---|---|
@@ -2025,7 +1999,7 @@ A collection of modern/faster/saner alternatives to common unix commands.
 
 ---
 
-### 1079. lbjlaq/Antigravity-Manager
+### 1078. lbjlaq/Antigravity-Manager
 
 | 属性 | 信息 |
 |---|---|
@@ -2051,7 +2025,7 @@ Professional Antigravity Account Manager & Switcher. One-click seamless account 
 
 ---
 
-### 1080. JushBJJ/Mr.-Ranedeer-AI-Tutor
+### 1079. JushBJJ/Mr.-Ranedeer-AI-Tutor
 
 | 属性 | 信息 |
 |---|---|
@@ -2077,7 +2051,7 @@ GPT-4 AI 导师提示可提供可定制的个性化学习体验。
 
 ---
 
-### 1081. XIU2/CloudflareSpeedTest
+### 1080. XIU2/CloudflareSpeedTest
 
 | 属性 | 信息 |
 |---|---|
@@ -2101,7 +2075,7 @@ GPT-4 AI 导师提示可提供可定制的个性化学习体验。
 
 ---
 
-### 1082. meta-llama/llama3
+### 1081. meta-llama/llama3
 
 | 属性 | 信息 |
 |---|---|
@@ -2127,7 +2101,7 @@ Meta Llama 3 官方 GitHub 网站
 
 ---
 
-### 1083. eslint/eslint
+### 1082. eslint/eslint
 
 | 属性 | 信息 |
 |---|---|
@@ -2153,7 +2127,7 @@ Find and fix problems in your JavaScript code.
 
 ---
 
-### 1084. imDazui/Tvlist-awesome-m3u-m3u8
+### 1083. imDazui/Tvlist-awesome-m3u-m3u8
 
 | 属性 | 信息 |
 |---|---|
@@ -2177,7 +2151,7 @@ Find and fix problems in your JavaScript code.
 
 ---
 
-### 1085. littlecodersh/ItChat
+### 1084. littlecodersh/ItChat
 
 | 属性 | 信息 |
 |---|---|
@@ -2203,7 +2177,7 @@ A complete and graceful API for Wechat. 微信个人号接口、微信机器人�
 
 ---
 
-### 1086. DevToys-app/DevToys
+### 1085. DevToys-app/DevToys
 
 | 属性 | 信息 |
 |---|---|
@@ -2229,7 +2203,7 @@ A Swiss Army knife for developers.
 
 ---
 
-### 1087. junyanz/pytorch-CycleGAN-and-pix2pix
+### 1086. junyanz/pytorch-CycleGAN-and-pix2pix
 
 | 属性 | 信息 |
 |---|---|
@@ -2255,7 +2229,7 @@ PyTorch 中的图像到图像转换
 
 ---
 
-### 1088. sunface/rust-course
+### 1087. sunface/rust-course
 
 | 属性 | 信息 |
 |---|---|
@@ -2281,7 +2255,7 @@ PyTorch 中的图像到图像转换
 
 ---
 
-### 1089. codemirror/codemirror5
+### 1088. codemirror/codemirror5
 
 | 属性 | 信息 |
 |---|---|
@@ -2307,7 +2281,7 @@ In-browser code editor (version 5, legacy)
 
 ---
 
-### 1090. libgdx/libgdx
+### 1089. libgdx/libgdx
 
 | 属性 | 信息 |
 |---|---|
@@ -2333,7 +2307,7 @@ Desktop/Android/HTML5/iOS Java game development framework
 
 ---
 
-### 1091. refined-github/refined-github
+### 1090. refined-github/refined-github
 
 | 属性 | 信息 |
 |---|---|
@@ -2359,7 +2333,7 @@ Desktop/Android/HTML5/iOS Java game development framework
 
 ---
 
-### 1092. motiondivision/motion
+### 1091. motiondivision/motion
 
 | 属性 | 信息 |
 |---|---|
@@ -2385,7 +2359,7 @@ A modern animation library for React and JavaScript
 
 ---
 
-### 1093. houshanren/hangzhou_house_knowledge
+### 1092. houshanren/hangzhou_house_knowledge
 
 | 属性 | 信息 |
 |---|---|
@@ -2411,7 +2385,7 @@ A modern animation library for React and JavaScript
 
 ---
 
-### 1094. argotorg/solidity
+### 1093. argotorg/solidity
 
 | 属性 | 信息 |
 |---|---|
@@ -2437,7 +2411,7 @@ Solidity，智能合约编程语言
 
 ---
 
-### 1095. googlehosts/hosts
+### 1094. googlehosts/hosts
 
 | 属性 | 信息 |
 |---|---|
@@ -2461,7 +2435,7 @@ Solidity，智能合约编程语言
 
 ---
 
-### 1096. XIU2/TrackersListCollection
+### 1095. XIU2/TrackersListCollection
 
 | 属性 | 信息 |
 |---|---|
@@ -2487,7 +2461,7 @@ Solidity，智能合约编程语言
 
 ---
 
-### 1097. yeasy/docker_practice
+### 1096. yeasy/docker_practice
 
 | 属性 | 信息 |
 |---|---|
@@ -2513,7 +2487,7 @@ Solidity，智能合约编程语言
 
 ---
 
-### 1098. grafana/loki
+### 1097. grafana/loki
 
 | 属性 | 信息 |
 |---|---|
@@ -2539,7 +2513,7 @@ Like Prometheus, but for logs.
 
 ---
 
-### 1099. HumanSignal/labelImg
+### 1098. HumanSignal/labelImg
 
 | 属性 | 信息 |
 |---|---|
@@ -2565,7 +2539,7 @@ LabelImg 现在是 Label Studio 社区的一部分。 Tzutalin 创建的流行�
 
 ---
 
-### 1100. acheong08/ChatGPT
+### 1099. acheong08/ChatGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -2588,6 +2562,32 @@ Reverse engineered ChatGPT API
 
 
 **Topics**：chatgpt, cli, gpt-35-turbo, gptchat, library, pypi-package, revchatgpt
+
+---
+
+### 1100. anthropics/claude-plugins-official
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) |
+| ⭐ Stars | 29478 |
+| 🍴 Forks | 3162 |
+| 👀 Watchers | 29478 |
+| 📝 Open Issues | 728 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | very-hot |
+| 📅 创建时间 | 2025-11-20 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+Official, Anthropic-managed directory of high quality Claude Code Plugins.
+
+**中文简介**：
+由 Anthropic 管理的官方高品质 Claude 代码插件目录。
+
+
+**Topics**：claude-code, mcp, skills
 
 ---
 

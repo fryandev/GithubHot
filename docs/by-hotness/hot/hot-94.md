@@ -1,41 +1,15 @@
 # ⭐ 热门 - 第 94 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 94/123 页）
 
 ## 项目列表
 
 
-### 9301. PyO3/maturin
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/PyO3/maturin](https://github.com/PyO3/maturin) |
-| ⭐ Stars | 5634 |
-| 🍴 Forks | 410 |
-| 👀 Watchers | 5634 |
-| 📝 Open Issues | 46 |
-| 💻 主语言 | Rust |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2018-07-21 |
-| 🔄 最后更新 | 2026-06-05 |
-| 📜 License | Apache-2.0 |
-
-**简介**：
-Build and publish crates with pyo3, cffi and uniffi bindings as well as rust binaries as python packages
-
-**中文简介**：
-使用 pyo3、cffi 和 uniffi 绑定以及 rust 二进制文件构建和发布 crates 作为 python 包
-
-
-**Topics**：cffi, cpython, cross-compile, hacktoberfest, manylinux, packaging, pyo3, pypi, pypy, python, uniffi, wheels
-
----
-
-### 9302. gerardog/gsudo
+### 9301. gerardog/gsudo
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ Windows 版须藤
 
 ---
 
-### 9303. robinvdvleuten/vuex-persistedstate
+### 9302. robinvdvleuten/vuex-persistedstate
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ Windows 版须藤
 
 ---
 
-### 9304. brick-design/brick-design
+### 9303. brick-design/brick-design
 
 | 属性 | 信息 |
 |---|---|
@@ -111,7 +85,7 @@ Windows 版须藤
 
 ---
 
-### 9305. tencentmusic/supersonic
+### 9304. tencentmusic/supersonic
 
 | 属性 | 信息 |
 |---|---|
@@ -137,7 +111,7 @@ SuperSonic 是下一代 AI+BI 平台，统一了 Chat BI（由 LLM 提供支持�
 
 ---
 
-### 9306. jacoco/jacoco
+### 9305. jacoco/jacoco
 
 | 属性 | 信息 |
 |---|---|
@@ -163,7 +137,7 @@ SuperSonic 是下一代 AI+BI 平台，统一了 Chat BI（由 LLM 提供支持�
 
 ---
 
-### 9307. Live-Charts/LiveCharts2
+### 9306. Live-Charts/LiveCharts2
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +163,7 @@ Beautiful, interactive charts, maps, and gauges. One API for every .NET UI frame
 
 ---
 
-### 9308. jellyfin-archive/jellyfin-desktop-qt
+### 9307. jellyfin-archive/jellyfin-desktop-qt
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +189,7 @@ Jellyfin 桌面客户端
 
 ---
 
-### 9309. justinfrankel/licecap
+### 9308. justinfrankel/licecap
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +215,7 @@ LICEcap simple animated screen capture tool for Windows and OS X
 
 ---
 
-### 9310. xxh/xxh
+### 9309. xxh/xxh
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +241,7 @@ LICEcap simple animated screen capture tool for Windows and OS X
 
 ---
 
-### 9311. apache/opendal
+### 9310. apache/opendal
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +267,7 @@ Apache OpenDAL：一层，所有存储。
 
 ---
 
-### 9312. KubeOperator/KubeOperator
+### 9311. KubeOperator/KubeOperator
 
 | 属性 | 信息 |
 |---|---|
@@ -317,7 +291,7 @@ KubeOperator 是一个开源的轻量级 Kubernetes 发行版，专注于帮助�
 
 ---
 
-### 9313. ryanoasis/vim-devicons
+### 9312. ryanoasis/vim-devicons
 
 | 属性 | 信息 |
 |---|---|
@@ -343,7 +317,7 @@ Adds file type icons to Vim plugins such as: NERDTree, vim-airline, CtrlP, unite
 
 ---
 
-### 9314. komodorio/helm-dashboard
+### 9313. komodorio/helm-dashboard
 
 | 属性 | 信息 |
 |---|---|
@@ -369,7 +343,7 @@ Helm 缺失的 UI - 可视化您的发布
 
 ---
 
-### 9315. mpdf/mpdf
+### 9314. mpdf/mpdf
 
 | 属性 | 信息 |
 |---|---|
@@ -395,7 +369,7 @@ PHP 库从 UTF-8 编码的 HTML 生成 PDF 文件
 
 ---
 
-### 9316. CodeGenieApp/serverless-express
+### 9315. CodeGenieApp/serverless-express
 
 | 属性 | 信息 |
 |---|---|
@@ -421,7 +395,7 @@ Run Express and other Node.js frameworks on AWS Serverless technologies such as 
 
 ---
 
-### 9317. aleksey-hoffman/sigma-file-manager
+### 9316. aleksey-hoffman/sigma-file-manager
 
 | 属性 | 信息 |
 |---|---|
@@ -447,7 +421,7 @@ Run Express and other Node.js frameworks on AWS Serverless technologies such as 
 
 ---
 
-### 9318. cgoldsby/LoginCritter
+### 9317. cgoldsby/LoginCritter
 
 | 属性 | 信息 |
 |---|---|
@@ -473,7 +447,7 @@ An animated avatar that responds to text field interactions
 
 ---
 
-### 9319. bentrevett/pytorch-sentiment-analysis
+### 9318. bentrevett/pytorch-sentiment-analysis
 
 | 属性 | 信息 |
 |---|---|
@@ -499,7 +473,7 @@ Tutorials on getting started with PyTorch and TorchText for sentiment analysis.
 
 ---
 
-### 9320. Chanda-Abdul/Several-Coding-Patterns-for-Solving-Data-Structures-and-Algorithms-Problems-during-Interviews
+### 9319. Chanda-Abdul/Several-Coding-Patterns-for-Solving-Data-Structures-and-Algorithms-Problems-during-Interviews
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +499,7 @@ Several Coding Patterns for Solving Data Structures and Algorithms Problems duri
 
 ---
 
-### 9321. ngo5/IPTV
+### 9320. ngo5/IPTV
 
 | 属性 | 信息 |
 |---|---|
@@ -549,7 +523,7 @@ IPV4/IPV6 TVBOX 电视直播点播源收集
 
 ---
 
-### 9322. justadudewhohacks/opencv4nodejs
+### 9321. justadudewhohacks/opencv4nodejs
 
 | 属性 | 信息 |
 |---|---|
@@ -575,7 +549,7 @@ Nodejs 与 OpenCV 3 和 OpenCV 4 的绑定
 
 ---
 
-### 9323. FeralInteractive/gamemode
+### 9322. FeralInteractive/gamemode
 
 | 属性 | 信息 |
 |---|---|
@@ -601,7 +575,7 @@ Optimise Linux system performance on demand
 
 ---
 
-### 9324. unkeyed/unkey
+### 9323. unkeyed/unkey
 
 | 属性 | 信息 |
 |---|---|
@@ -627,7 +601,7 @@ The Developer Platform for Modern APIs
 
 ---
 
-### 9325. TheLastGimbus/GooglePhotosTakeoutHelper
+### 9324. TheLastGimbus/GooglePhotosTakeoutHelper
 
 | 属性 | 信息 |
 |---|---|
@@ -653,7 +627,7 @@ Script that organizes the Google Takeout archive into one big chronological fold
 
 ---
 
-### 9326. jmpews/Dobby
+### 9325. jmpews/Dobby
 
 | 属性 | 信息 |
 |---|---|
@@ -679,7 +653,7 @@ a lightweight, multi-platform, multi-architecture hook framework.
 
 ---
 
-### 9327. openai/tart
+### 9326. openai/tart
 
 | 属性 | 信息 |
 |---|---|
@@ -705,7 +679,7 @@ Apple Silicon 上的 macOS 和 Linux 虚拟机可用于 CI 和其他自动化
 
 ---
 
-### 9328. leizongmin/js-xss
+### 9327. leizongmin/js-xss
 
 | 属性 | 信息 |
 |---|---|
@@ -731,7 +705,7 @@ Sanitize untrusted HTML (to prevent XSS) with a configuration specified by a Whi
 
 ---
 
-### 9329. Beingpax/VoiceInk
+### 9328. Beingpax/VoiceInk
 
 | 属性 | 信息 |
 |---|---|
@@ -757,7 +731,7 @@ Superwhisper 和 Wispr Flow 的最佳开源替代品。适用于 macOS 的语音
 
 ---
 
-### 9330. awesome-css-group/awesome-css
+### 9329. awesome-css-group/awesome-css
 
 | 属性 | 信息 |
 |---|---|
@@ -783,7 +757,7 @@ Superwhisper 和 Wispr Flow 的最佳开源替代品。适用于 macOS 的语音
 
 ---
 
-### 9331. CloudCompare/CloudCompare
+### 9330. CloudCompare/CloudCompare
 
 | 属性 | 信息 |
 |---|---|
@@ -809,7 +783,7 @@ CloudCompare主存储库
 
 ---
 
-### 9332. chiphuyen/dmls-book
+### 9331. chiphuyen/dmls-book
 
 | 属性 | 信息 |
 |---|---|
@@ -835,7 +809,7 @@ Summaries and resources for Designing Machine Learning Systems book (Chip Huyen,
 
 ---
 
-### 9333. mysticatea/npm-run-all
+### 9332. mysticatea/npm-run-all
 
 | 属性 | 信息 |
 |---|---|
@@ -861,7 +835,7 @@ A CLI tool to run multiple npm-scripts in parallel or sequential.
 
 ---
 
-### 9334. diogobernardino/williamchart
+### 9333. diogobernardino/williamchart
 
 | 属性 | 信息 |
 |---|---|
@@ -887,7 +861,7 @@ Android 库可在 Android 应用程序中快速开发有吸引力且富有洞察
 
 ---
 
-### 9335. PyCQA/pycodestyle
+### 9334. PyCQA/pycodestyle
 
 | 属性 | 信息 |
 |---|---|
@@ -913,7 +887,7 @@ Simple Python style checker in one Python file
 
 ---
 
-### 9336. showlab/Awesome-Video-Diffusion
+### 9335. showlab/Awesome-Video-Diffusion
 
 | 属性 | 信息 |
 |---|---|
@@ -939,7 +913,7 @@ A curated list of recent diffusion models for video generation, editing, and var
 
 ---
 
-### 9337. canonical/lxd
+### 9336. canonical/lxd
 
 | 属性 | 信息 |
 |---|---|
@@ -965,7 +939,7 @@ Powerful system container and virtual machine manager
 
 ---
 
-### 9338. miaomiaosoft/PandaOCR
+### 9337. miaomiaosoft/PandaOCR
 
 | 属性 | 信息 |
 |---|---|
@@ -989,7 +963,7 @@ PandaOCR - 多功能OCR图文识别+翻译+朗读+弹窗+公式+表格+图床+�
 
 ---
 
-### 9339. korfuri/awesome-monorepo
+### 9338. korfuri/awesome-monorepo
 
 | 属性 | 信息 |
 |---|---|
@@ -1015,7 +989,7 @@ A curated list of awesome Monorepo tools, software and architectures.
 
 ---
 
-### 9340. alibaba/AliOS-Things
+### 9339. alibaba/AliOS-Things
 
 | 属性 | 信息 |
 |---|---|
@@ -1039,7 +1013,7 @@ A curated list of awesome Monorepo tools, software and architectures.
 
 ---
 
-### 9341. flink-china/flink-training-course
+### 9340. flink-china/flink-training-course
 
 | 属性 | 信息 |
 |---|---|
@@ -1063,7 +1037,7 @@ Flink 中文视频课程（持续更新...）
 
 ---
 
-### 9342. Qihoo360/Atlas
+### 9341. Qihoo360/Atlas
 
 | 属性 | 信息 |
 |---|---|
@@ -1089,7 +1063,7 @@ A high-performance and stable proxy for MySQL, it is developed by Qihoo's DBA a
 
 ---
 
-### 9343. varletjs/varlet
+### 9342. varletjs/varlet
 
 | 属性 | 信息 |
 |---|---|
@@ -1115,7 +1089,7 @@ A Vue3 component library based on Material Design 2 and 3, supporting mobile and
 
 ---
 
-### 9344. bellard/mquickjs
+### 9343. bellard/mquickjs
 
 | 属性 | 信息 |
 |---|---|
@@ -1141,7 +1115,7 @@ Micro QuickJS Javascript 引擎的公共存储库
 
 ---
 
-### 9345. phan/phan
+### 9344. phan/phan
 
 | 属性 | 信息 |
 |---|---|
@@ -1167,7 +1141,7 @@ Phan 是 PHP 的静态分析器。潘更喜欢避免误报，并试图证明错�
 
 ---
 
-### 9346. antirez/sds
+### 9345. antirez/sds
 
 | 属性 | 信息 |
 |---|---|
@@ -1193,7 +1167,7 @@ C 的简单动态字符串库
 
 ---
 
-### 9347. ownthink/KnowledgeGraphData
+### 9346. ownthink/KnowledgeGraphData
 
 | 属性 | 信息 |
 |---|---|
@@ -1217,7 +1191,7 @@ C 的简单动态字符串库
 
 ---
 
-### 9348. dnhkng/GLaDOS
+### 9347. dnhkng/GLaDOS
 
 | 属性 | 信息 |
 |---|---|
@@ -1243,7 +1217,7 @@ This is the Personality Core for GLaDOS, the first steps towards a real-life imp
 
 ---
 
-### 9349. dlt-hub/dlt
+### 9348. dlt-hub/dlt
 
 | 属性 | 信息 |
 |---|---|
@@ -1269,7 +1243,7 @@ data load tool (dlt) is an open source Python library that makes data loading ea
 
 ---
 
-### 9350. cinit/QAuxiliary
+### 9349. cinit/QAuxiliary
 
 | 属性 | 信息 |
 |---|---|
@@ -1295,7 +1269,7 @@ QNotified phoenix - 让 OICQ 再次伟大
 
 ---
 
-### 9351. soapyigu/LeetCode-Swift
+### 9350. soapyigu/LeetCode-Swift
 
 | 属性 | 信息 |
 |---|---|
@@ -1321,7 +1295,7 @@ Swift 的 LeetCode 解决方案
 
 ---
 
-### 9352. mozillazg/python-pinyin
+### 9351. mozillazg/python-pinyin
 
 | 属性 | 信息 |
 |---|---|
@@ -1345,7 +1319,7 @@ Swift 的 LeetCode 解决方案
 
 ---
 
-### 9353. jagenjo/webglstudio.js
+### 9352. jagenjo/webglstudio.js
 
 | 属性 | 信息 |
 |---|---|
@@ -1371,7 +1345,7 @@ A full open source 3D graphics editor in the browser, with scene editor, coding 
 
 ---
 
-### 9354. s0md3v/AwesomeXSS
+### 9353. s0md3v/AwesomeXSS
 
 | 属性 | 信息 |
 |---|---|
@@ -1397,7 +1371,7 @@ Awesome XSS stuff
 
 ---
 
-### 9355. Cocoon-AI/architecture-diagram-generator
+### 9354. Cocoon-AI/architecture-diagram-generator
 
 | 属性 | 信息 |
 |---|---|
@@ -1423,7 +1397,7 @@ Generate beautiful dark-themed system architecture diagrams as standalone HTML/S
 
 ---
 
-### 9356. JakubOnderka/PHP-Console-Color
+### 9355. JakubOnderka/PHP-Console-Color
 
 | 属性 | 信息 |
 |---|---|
@@ -1449,7 +1423,7 @@ Simple library for creating colored console ouput
 
 ---
 
-### 9357. kelvins/awesome-mlops
+### 9356. kelvins/awesome-mlops
 
 | 属性 | 信息 |
 |---|---|
@@ -1475,7 +1449,7 @@ Simple library for creating colored console ouput
 
 ---
 
-### 9358. pytorch/executorch
+### 9357. pytorch/executorch
 
 | 属性 | 信息 |
 |---|---|
@@ -1501,7 +1475,7 @@ On-device AI across mobile, embedded and edge for PyTorch
 
 ---
 
-### 9359. Devlight/NavigationTabBar
+### 9358. Devlight/NavigationTabBar
 
 | 属性 | 信息 |
 |---|---|
@@ -1527,7 +1501,7 @@ Navigation tab bar with colorful interactions.
 
 ---
 
-### 9360. OpenBMB/UltraRAG
+### 9359. OpenBMB/UltraRAG
 
 | 属性 | 信息 |
 |---|---|
@@ -1553,7 +1527,7 @@ A Low-Code MCP Framework for Building Complex and Innovative RAG Pipelines
 
 ---
 
-### 9361. alphaSeclab/awesome-reverse-engineering
+### 9360. alphaSeclab/awesome-reverse-engineering
 
 | 属性 | 信息 |
 |---|---|
@@ -1579,7 +1553,7 @@ Reverse Engineering Resources About All Platforms(Windows/Linux/macOS/Android/iO
 
 ---
 
-### 9362. remoteinterview/zero
+### 9361. remoteinterview/zero
 
 | 属性 | 信息 |
 |---|---|
@@ -1605,7 +1579,7 @@ Zero 是一个用于简化 Web 开发的 Web 服务器。
 
 ---
 
-### 9363. orientechnologies/orientdb
+### 9362. orientechnologies/orientdb
 
 | 属性 | 信息 |
 |---|---|
@@ -1631,7 +1605,7 @@ OrientDB 是最通用的 DBMS，在一个多模型产品中支持图形、文档
 
 ---
 
-### 9364. LogRocket/redux-logger
+### 9363. LogRocket/redux-logger
 
 | 属性 | 信息 |
 |---|---|
@@ -1657,7 +1631,7 @@ Redux 记录器
 
 ---
 
-### 9365. iodefog/VipVideo
+### 9364. iodefog/VipVideo
 
 | 属性 | 信息 |
 |---|---|
@@ -1681,7 +1655,7 @@ Redux 记录器
 
 ---
 
-### 9366. david-gpu/srez
+### 9365. david-gpu/srez
 
 | 属性 | 信息 |
 |---|---|
@@ -1707,7 +1681,7 @@ Image super-resolution through deep learning
 
 ---
 
-### 9367. Jinxiansen/SwiftUI
+### 9366. Jinxiansen/SwiftUI
 
 | 属性 | 信息 |
 |---|---|
@@ -1733,7 +1707,7 @@ Image super-resolution through deep learning
 
 ---
 
-### 9368. saiwu-bigkoo/Android-ConvenientBanner
+### 9367. saiwu-bigkoo/Android-ConvenientBanner
 
 | 属性 | 信息 |
 |---|---|
@@ -1759,7 +1733,7 @@ Simple and convenient banner, loop viewpager with 3D effects
 
 ---
 
-### 9369. NVlabs/stylegan2-ada-pytorch
+### 9368. NVlabs/stylegan2-ada-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -1785,7 +1759,7 @@ StyleGAN2-ADA - 官方 PyTorch 实现
 
 ---
 
-### 9370. epicweb-dev/epic-stack
+### 9369. epicweb-dev/epic-stack
 
 | 属性 | 信息 |
 |---|---|
@@ -1811,7 +1785,7 @@ This is a Full Stack app starter with the foundational things setup and configur
 
 ---
 
-### 9371. xxv/android-lifecycle
+### 9370. xxv/android-lifecycle
 
 | 属性 | 信息 |
 |---|---|
@@ -1837,7 +1811,7 @@ Android Activity/Fragment 生命周期图
 
 ---
 
-### 9372. yisol/IDM-VTON
+### 9371. yisol/IDM-VTON
 
 | 属性 | 信息 |
 |---|---|
@@ -1863,7 +1837,7 @@ Android Activity/Fragment 生命周期图
 
 ---
 
-### 9373. frappe/books
+### 9372. frappe/books
 
 | 属性 | 信息 |
 |---|---|
@@ -1889,7 +1863,7 @@ Free Accounting Software
 
 ---
 
-### 9374. google/grr
+### 9373. google/grr
 
 | 属性 | 信息 |
 |---|---|
@@ -1915,7 +1889,7 @@ GRR 快速响应：事件响应的远程实时取证
 
 ---
 
-### 9375. windtf/wireproxy
+### 9374. windtf/wireproxy
 
 | 属性 | 信息 |
 |---|---|
@@ -1941,7 +1915,7 @@ Wireguard 客户端将自身暴露为socks5 代理
 
 ---
 
-### 9376. MrLesk/Backlog.md
+### 9375. MrLesk/Backlog.md
 
 | 属性 | 信息 |
 |---|---|
@@ -1967,7 +1941,7 @@ Backlog.md - 用于管理 git 生态系统中人类和 AI 代理之间的项目�
 
 ---
 
-### 9377. gilbertchen/duplicacy
+### 9376. gilbertchen/duplicacy
 
 | 属性 | 信息 |
 |---|---|
@@ -1993,7 +1967,7 @@ A new generation cloud backup tool
 
 ---
 
-### 9378. microsoft/fara
+### 9377. microsoft/fara
 
 | 属性 | 信息 |
 |---|---|
@@ -2019,7 +1993,7 @@ Fara-7B：一种用于计算机使用的高效代理模型
 
 ---
 
-### 9379. django-crispy-forms/django-crispy-forms
+### 9378. django-crispy-forms/django-crispy-forms
 
 | 属性 | 信息 |
 |---|---|
@@ -2045,7 +2019,7 @@ The best way to have DRY Django forms. The app provides a tag and filter that le
 
 ---
 
-### 9380. querydsl/querydsl
+### 9379. querydsl/querydsl
 
 | 属性 | 信息 |
 |---|---|
@@ -2071,7 +2045,7 @@ Java 统一查询
 
 ---
 
-### 9381. outerbase/studio
+### 9380. outerbase/studio
 
 | 属性 | 信息 |
 |---|---|
@@ -2097,7 +2071,7 @@ A lightweight Database GUI in your browser. It supports connecting to Postgres, 
 
 ---
 
-### 9382. 0xGF/boneyard
+### 9381. 0xGF/boneyard
 
 | 属性 | 信息 |
 |---|---|
@@ -2123,7 +2097,7 @@ Auto generated skeleton loading framework
 
 ---
 
-### 9383. clusterzx/paperless-ai
+### 9382. clusterzx/paperless-ai
 
 | 属性 | 信息 |
 |---|---|
@@ -2149,7 +2123,7 @@ An automated document analyzer for Paperless-ngx using OpenAI API, Ollama, Deeps
 
 ---
 
-### 9384. 666OS/ClashMac
+### 9383. 666OS/ClashMac
 
 | 属性 | 信息 |
 |---|---|
@@ -2175,7 +2149,7 @@ Native Proxy Experience Built for macOS
 
 ---
 
-### 9385. gnunn1/tilix
+### 9384. gnunn1/tilix
 
 | 属性 | 信息 |
 |---|---|
@@ -2201,7 +2175,7 @@ A tiling terminal emulator for Linux using GTK+ 3
 
 ---
 
-### 9386. XiaoMi/mace
+### 9385. XiaoMi/mace
 
 | 属性 | 信息 |
 |---|---|
@@ -2227,7 +2201,7 @@ MACE是一个针对移动异构计算平台优化的深度学习推理框架。
 
 ---
 
-### 9387. ynqa/jnv
+### 9386. ynqa/jnv
 
 | 属性 | 信息 |
 |---|---|
@@ -2253,7 +2227,7 @@ Interactive JSON filter using jq
 
 ---
 
-### 9388. sql-machine-learning/sqlflow
+### 9387. sql-machine-learning/sqlflow
 
 | 属性 | 信息 |
 |---|---|
@@ -2279,7 +2253,7 @@ Brings SQL and AI together.
 
 ---
 
-### 9389. AboutRSS/ALL-about-RSS
+### 9388. AboutRSS/ALL-about-RSS
 
 | 属性 | 信息 |
 |---|---|
@@ -2305,7 +2279,7 @@ RSS 相关内容的列表：工具、服务、社区和教程等。
 
 ---
 
-### 9390. deepfence/ThreatMapper
+### 9389. deepfence/ThreatMapper
 
 | 属性 | 信息 |
 |---|---|
@@ -2331,7 +2305,7 @@ Open Source Cloud Native Application Protection Platform (CNAPP)
 
 ---
 
-### 9391. vim-polyglot/vim-polyglot
+### 9390. vim-polyglot/vim-polyglot
 
 | 属性 | 信息 |
 |---|---|
@@ -2357,7 +2331,7 @@ Vim 的可靠语言包。
 
 ---
 
-### 9392. dgiot/dgiot
+### 9391. dgiot/dgiot
 
 | 属性 | 信息 |
 |---|---|
@@ -2383,7 +2357,7 @@ Open source platform for iot , 6 min Quick Deployment,10M devices connection,Car
 
 ---
 
-### 9393. ichord/At.js
+### 9392. ichord/At.js
 
 | 属性 | 信息 |
 |---|---|
@@ -2409,7 +2383,7 @@ Add Github like mentions autocomplete to your application.
 
 ---
 
-### 9394. shareAI-lab/Kode-CLI
+### 9393. shareAI-lab/Kode-CLI
 
 | 属性 | 信息 |
 |---|---|
@@ -2435,7 +2409,7 @@ Kode CLI — 为后人类工作流程而设计。每项人类和计算机任务�
 
 ---
 
-### 9395. clinicjs/node-clinic
+### 9394. clinicjs/node-clinic
 
 | 属性 | 信息 |
 |---|---|
@@ -2461,7 +2435,7 @@ Clinic.js 诊断您的 Node.js 性能问题
 
 ---
 
-### 9396. Nyandwi/machine_learning_complete
+### 9395. Nyandwi/machine_learning_complete
 
 | 属性 | 信息 |
 |---|---|
@@ -2487,7 +2461,7 @@ A comprehensive machine learning repository containing 30+ notebooks on differen
 
 ---
 
-### 9397. gfx-rs/gfx
+### 9396. gfx-rs/gfx
 
 | 属性 | 信息 |
 |---|---|
@@ -2513,7 +2487,7 @@ A comprehensive machine learning repository containing 30+ notebooks on differen
 
 ---
 
-### 9398. haugene/docker-transmission-openvpn
+### 9397. haugene/docker-transmission-openvpn
 
 | 属性 | 信息 |
 |---|---|
@@ -2539,7 +2513,7 @@ Docker 容器通过 OpenVPN 隧道运行带有 WebUI 的 Transmission torrent �
 
 ---
 
-### 9399. samchon/typia
+### 9398. samchon/typia
 
 | 属性 | 信息 |
 |---|---|
@@ -2565,7 +2539,7 @@ Super-fast/easy runtime validators and serializers via transformation
 
 ---
 
-### 9400. andrewngu/sound-redux
+### 9399. andrewngu/sound-redux
 
 | 属性 | 信息 |
 |---|---|
@@ -2588,6 +2562,30 @@ A Soundcloud client built with React / Redux
 
 
 **Topics**：music, react, redux, soundcloud
+
+---
+
+### 9400. ffhelicopter/Go42
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/ffhelicopter/Go42](https://github.com/ffhelicopter/Go42) |
+| ⭐ Stars | 5186 |
+| 🍴 Forks | 703 |
+| 👀 Watchers | 5186 |
+| 📝 Open Issues | 6 |
+| 💻 主语言 | Go |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2018-09-01 |
+| 🔄 最后更新 | 2026-06-05 |
+| 📜 License | 未知 |
+
+**简介**：
+《Go语言四十二章经》详细讲述Go语言规范与语法细节及开发中常见的误区，通过研读标准库等经典代码设计模式，启发读者深刻理解Go语言的核心思维，进入Go语言开发的更高阶段。
+
+
+
+**Topics**：book, go, go42, golang, gopher
 
 ---
 

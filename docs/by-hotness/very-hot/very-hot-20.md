@@ -1,41 +1,15 @@
 # ⭐⭐ 非常热门 - 第 20 页
 
 > ⭐⭐ 非常热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2006** 个项目
+共收录 **2005** 个项目
 （第 20/21 页）
 
 ## 项目列表
 
 
-### 1901. openai/skills
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/openai/skills](https://github.com/openai/skills) |
-| ⭐ Stars | 21466 |
-| 🍴 Forks | 1451 |
-| 👀 Watchers | 21466 |
-| 📝 Open Issues | 272 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2025-11-25 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | 未知 |
-
-**简介**：
-Skills Catalog for Codex
-
-**中文简介**：
-法典技能目录
-
-
-**Topics**：-
-
----
-
-### 1902. iv-org/invidious
+### 1901. iv-org/invidious
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ Invidious 是 YouTube 的替代前端
 
 ---
 
-### 1903. SBoudrias/Inquirer.js
+### 1902. SBoudrias/Inquirer.js
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ A collection of common interactive command line user interfaces.
 
 ---
 
-### 1904. FiloSottile/age
+### 1903. FiloSottile/age
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ A simple, modern and secure encryption tool (and Go library) with small explicit
 
 ---
 
-### 1905. bee-san/Ciphey
+### 1904. bee-san/Ciphey
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ A simple, modern and secure encryption tool (and Go library) with small explicit
 
 ---
 
-### 1906. chaitin/SafeLine
+### 1905. chaitin/SafeLine
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ SafeLine 是一个自托管 WAF（Web 应用程序防火墙）/反向代理，�
 
 ---
 
-### 1907. chriskiehl/Gooey
+### 1906. chriskiehl/Gooey
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ Turn (almost) any Python command line program into a full GUI application with o
 
 ---
 
-### 1908. XiaoMi/ha_xiaomi_home
+### 1907. XiaoMi/ha_xiaomi_home
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +191,7 @@ Xiaomi Home Integration for Home Assistant
 
 ---
 
-### 1909. knex/knex
+### 1908. knex/knex
 
 | 属性 | 信息 |
 |---|---|
@@ -243,7 +217,7 @@ A query builder for PostgreSQL, MySQL, CockroachDB, SQL Server, SQLite3 and Orac
 
 ---
 
-### 1910. be5invis/Iosevka
+### 1909. be5invis/Iosevka
 
 | 属性 | 信息 |
 |---|---|
@@ -269,7 +243,7 @@ Versatile typeface for code, from code.
 
 ---
 
-### 1911. gildas-lormeau/SingleFile
+### 1910. gildas-lormeau/SingleFile
 
 | 属性 | 信息 |
 |---|---|
@@ -295,7 +269,7 @@ Web 扩展，用于在单个 HTML 文件中保存完整网页的忠实副本
 
 ---
 
-### 1912. xtermjs/xterm.js
+### 1911. xtermjs/xterm.js
 
 | 属性 | 信息 |
 |---|---|
@@ -321,7 +295,7 @@ A terminal for the web
 
 ---
 
-### 1913. pgvector/pgvector
+### 1912. pgvector/pgvector
 
 | 属性 | 信息 |
 |---|---|
@@ -347,7 +321,7 @@ Postgres 的开源向量相似度搜索
 
 ---
 
-### 1914. hapijs/joi
+### 1913. hapijs/joi
 
 | 属性 | 信息 |
 |---|---|
@@ -373,7 +347,7 @@ The most powerful data validation library for JS
 
 ---
 
-### 1915. qax-os/excelize
+### 1914. qax-os/excelize
 
 | 属性 | 信息 |
 |---|---|
@@ -399,7 +373,7 @@ Go language library for reading and writing Microsoft Excel™ (XLAM / XLSM / XL
 
 ---
 
-### 1916. google-research/timesfm
+### 1915. google-research/timesfm
 
 | 属性 | 信息 |
 |---|---|
@@ -425,7 +399,7 @@ TimesFM（时间序列基础模型）是 Google Research 开发的用于时间�
 
 ---
 
-### 1917. FallibleInc/security-guide-for-developers
+### 1916. FallibleInc/security-guide-for-developers
 
 | 属性 | 信息 |
 |---|---|
@@ -451,7 +425,7 @@ Security Guide for Developers
 
 ---
 
-### 1918. WeNeedHome/SummaryOfLoanSuspension
+### 1917. WeNeedHome/SummaryOfLoanSuspension
 
 | 属性 | 信息 |
 |---|---|
@@ -475,7 +449,7 @@ Security Guide for Developers
 
 ---
 
-### 1919. lit/lit
+### 1918. lit/lit
 
 | 属性 | 信息 |
 |---|---|
@@ -501,7 +475,7 @@ Lit 是一个简单的库，用于构建快速、轻量级的 Web 组件。
 
 ---
 
-### 1920. FreeTubeApp/FreeTube
+### 1919. FreeTubeApp/FreeTube
 
 | 属性 | 信息 |
 |---|---|
@@ -527,7 +501,7 @@ An Open Source YouTube app for privacy
 
 ---
 
-### 1921. tpope/vim-fugitive
+### 1920. tpope/vim-fugitive
 
 | 属性 | 信息 |
 |---|---|
@@ -553,7 +527,7 @@ fugitive.vim：一个非常棒的 Git 包装器，它应该是非法的
 
 ---
 
-### 1922. graphql/graphql-js
+### 1921. graphql/graphql-js
 
 | 属性 | 信息 |
 |---|---|
@@ -579,7 +553,7 @@ JavaScript 的 GraphQL 参考实现
 
 ---
 
-### 1923. SnapKit/SnapKit
+### 1922. SnapKit/SnapKit
 
 | 属性 | 信息 |
 |---|---|
@@ -605,7 +579,7 @@ A Swift Autolayout DSL for iOS & OS X
 
 ---
 
-### 1924. gitui-org/gitui
+### 1923. gitui-org/gitui
 
 | 属性 | 信息 |
 |---|---|
@@ -631,7 +605,7 @@ Blazing 💥 fast terminal-ui for git written in rust 🦀
 
 ---
 
-### 1925. m1k1o/neko
+### 1924. m1k1o/neko
 
 | 属性 | 信息 |
 |---|---|
@@ -657,7 +631,7 @@ A self hosted virtual browser that runs in docker and uses WebRTC.
 
 ---
 
-### 1926. guidance-ai/guidance
+### 1925. guidance-ai/guidance
 
 | 属性 | 信息 |
 |---|---|
@@ -683,7 +657,7 @@ A guidance language for controlling large language models.
 
 ---
 
-### 1927. google/filament
+### 1926. google/filament
 
 | 属性 | 信息 |
 |---|---|
@@ -709,7 +683,7 @@ Filament 是一个基于物理的实时渲染引擎，适用于 Android、iOS、
 
 ---
 
-### 1928. yjs/yjs
+### 1927. yjs/yjs
 
 | 属性 | 信息 |
 |---|---|
@@ -735,7 +709,7 @@ Shared data types for building collaborative software
 
 ---
 
-### 1929. temporalio/temporal
+### 1928. temporalio/temporal
 
 | 属性 | 信息 |
 |---|---|
@@ -761,7 +735,7 @@ Temporal service
 
 ---
 
-### 1930. teableio/teable
+### 1929. teableio/teable
 
 | 属性 | 信息 |
 |---|---|
@@ -787,7 +761,7 @@ Temporal service
 
 ---
 
-### 1931. Meituan-Dianping/mpvue
+### 1930. Meituan-Dianping/mpvue
 
 | 属性 | 信息 |
 |---|---|
@@ -811,7 +785,7 @@ Temporal service
 
 ---
 
-### 1932. sebastianbergmann/phpunit
+### 1931. sebastianbergmann/phpunit
 
 | 属性 | 信息 |
 |---|---|
@@ -837,7 +811,7 @@ PHP 单元测试框架。
 
 ---
 
-### 1933. LiLittleCat/awesome-free-chatgpt
+### 1932. LiLittleCat/awesome-free-chatgpt
 
 | 属性 | 信息 |
 |---|---|
@@ -863,7 +837,7 @@ PHP 单元测试框架。
 
 ---
 
-### 1934. openai/gpt-oss
+### 1933. openai/gpt-oss
 
 | 属性 | 信息 |
 |---|---|
@@ -889,7 +863,7 @@ gpt-oss-120b 和 gpt-oss-20b 是 OpenAI 的两个开放权重语言模型
 
 ---
 
-### 1935. oxc-project/oxc
+### 1934. oxc-project/oxc
 
 | 属性 | 信息 |
 |---|---|
@@ -915,7 +889,7 @@ gpt-oss-120b 和 gpt-oss-20b 是 OpenAI 的两个开放权重语言模型
 
 ---
 
-### 1936. cube-js/cube
+### 1935. cube-js/cube
 
 | 属性 | 信息 |
 |---|---|
@@ -941,7 +915,7 @@ gpt-oss-120b 和 gpt-oss-20b 是 OpenAI 的两个开放权重语言模型
 
 ---
 
-### 1937. bloc97/Anime4K
+### 1936. bloc97/Anime4K
 
 | 属性 | 信息 |
 |---|---|
@@ -967,7 +941,7 @@ A High-Quality Real Time Upscaler for Anime Video
 
 ---
 
-### 1938. gleam-lang/gleam
+### 1937. gleam-lang/gleam
 
 | 属性 | 信息 |
 |---|---|
@@ -993,7 +967,7 @@ A High-Quality Real Time Upscaler for Anime Video
 
 ---
 
-### 1939. marimo-team/marimo
+### 1938. marimo-team/marimo
 
 | 属性 | 信息 |
 |---|---|
@@ -1019,7 +993,7 @@ Python 的反应式笔记本 — 运行可重复的实验，使用 SQL 查询，
 
 ---
 
-### 1940. liriliri/eruda
+### 1939. liriliri/eruda
 
 | 属性 | 信息 |
 |---|---|
@@ -1045,7 +1019,7 @@ Console for mobile browsers
 
 ---
 
-### 1941. mihonapp/mihon
+### 1940. mihonapp/mihon
 
 | 属性 | 信息 |
 |---|---|
@@ -1071,7 +1045,7 @@ Free and open source manga reader for Android
 
 ---
 
-### 1942. readest/readest
+### 1941. readest/readest
 
 | 属性 | 信息 |
 |---|---|
@@ -1097,7 +1071,7 @@ Readest 是一款功能丰富的现代电子书阅读器，专为狂热读者而
 
 ---
 
-### 1943. eza-community/eza
+### 1942. eza-community/eza
 
 | 属性 | 信息 |
 |---|---|
@@ -1123,7 +1097,7 @@ ls 的现代替代品
 
 ---
 
-### 1944. verekia/js-stack-from-scratch
+### 1943. verekia/js-stack-from-scratch
 
 | 属性 | 信息 |
 |---|---|
@@ -1149,7 +1123,7 @@ ls 的现代替代品
 
 ---
 
-### 1945. avajs/ava
+### 1944. avajs/ava
 
 | 属性 | 信息 |
 |---|---|
@@ -1175,7 +1149,7 @@ Node.js 测试运行器让您充满信心地进行开发🚀
 
 ---
 
-### 1946. Dujltqzv/Some-Many-Books
+### 1945. Dujltqzv/Some-Many-Books
 
 | 属性 | 信息 |
 |---|---|
@@ -1199,7 +1173,7 @@ Node.js 测试运行器让您充满信心地进行开发🚀
 
 ---
 
-### 1947. zarazhangrui/frontend-slides
+### 1946. zarazhangrui/frontend-slides
 
 | 属性 | 信息 |
 |---|---|
@@ -1225,7 +1199,7 @@ Create beautiful slides on the web using a coding agent's frontend skills
 
 ---
 
-### 1948. jarun/nnn
+### 1947. jarun/nnn
 
 | 属性 | 信息 |
 |---|---|
@@ -1251,7 +1225,7 @@ n³ 非正统的终端文件管理器
 
 ---
 
-### 1949. crystal-lang/crystal
+### 1948. crystal-lang/crystal
 
 | 属性 | 信息 |
 |---|---|
@@ -1277,7 +1251,7 @@ The Crystal Programming Language
 
 ---
 
-### 1950. datalab-to/surya
+### 1949. datalab-to/surya
 
 | 属性 | 信息 |
 |---|---|
@@ -1303,7 +1277,7 @@ OCR、布局分析、阅读顺序、90 多种语言的表格识别
 
 ---
 
-### 1951. adobe-fonts/source-code-pro
+### 1950. adobe-fonts/source-code-pro
 
 | 属性 | 信息 |
 |---|---|
@@ -1329,7 +1303,7 @@ Monospaced font family for user interface and coding environments
 
 ---
 
-### 1952. SpotX-Official/SpotX
+### 1951. SpotX-Official/SpotX
 
 | 属性 | 信息 |
 |---|---|
@@ -1355,7 +1329,7 @@ SpotX 修补程序用于修补桌面版 Spotify
 
 ---
 
-### 1953. huggingface/candle
+### 1952. huggingface/candle
 
 | 属性 | 信息 |
 |---|---|
@@ -1381,7 +1355,7 @@ Rust 的极简机器学习框架
 
 ---
 
-### 1954. samber/lo
+### 1953. samber/lo
 
 | 属性 | 信息 |
 |---|---|
@@ -1407,7 +1381,7 @@ Rust 的极简机器学习框架
 
 ---
 
-### 1955. ayangweb/BongoCat
+### 1954. ayangweb/BongoCat
 
 | 属性 | 信息 |
 |---|---|
@@ -1431,7 +1405,7 @@ Rust 的极简机器学习框架
 
 ---
 
-### 1956. magicuidesign/magicui
+### 1955. magicuidesign/magicui
 
 | 属性 | 信息 |
 |---|---|
@@ -1457,7 +1431,7 @@ UI Library for Design Engineers. Animated components and effects you can copy an
 
 ---
 
-### 1957. anderspitman/awesome-tunneling
+### 1956. anderspitman/awesome-tunneling
 
 | 属性 | 信息 |
 |---|---|
@@ -1483,7 +1457,7 @@ ngrok、Cloudflare Tunnel、Tailscale 和 ZeroTier 替代品以及其他隧道�
 
 ---
 
-### 1958. you-dont-need/You-Dont-Need-JavaScript
+### 1957. you-dont-need/You-Dont-Need-JavaScript
 
 | 属性 | 信息 |
 |---|---|
@@ -1509,7 +1483,7 @@ CSS很强大，不需要JS也能做很多事情。
 
 ---
 
-### 1959. apache/casbin
+### 1958. apache/casbin
 
 | 属性 | 信息 |
 |---|---|
@@ -1535,7 +1509,7 @@ Apache Casbin：一个授权库，支持 ACL、RBAC、ABAC 等访问控制模型
 
 ---
 
-### 1960. pavlobu/deskreen
+### 1959. pavlobu/deskreen
 
 | 属性 | 信息 |
 |---|---|
@@ -1561,7 +1535,7 @@ Deskreen 将任何带有网络浏览器的设备变成计算机的辅助屏幕�
 
 ---
 
-### 1961. Universidade-Livre/ciencia-da-computacao
+### 1960. Universidade-Livre/ciencia-da-computacao
 
 | 属性 | 信息 |
 |---|---|
@@ -1587,7 +1561,7 @@ Deskreen 将任何带有网络浏览器的设备变成计算机的辅助屏幕�
 
 ---
 
-### 1962. camsong/You-Dont-Need-jQuery
+### 1961. camsong/You-Dont-Need-jQuery
 
 | 属性 | 信息 |
 |---|---|
@@ -1613,7 +1587,7 @@ Examples of how to do query, style, dom, ajax, event etc like jQuery with plain 
 
 ---
 
-### 1963. k4yt3x/video2x
+### 1962. k4yt3x/video2x
 
 | 属性 | 信息 |
 |---|---|
@@ -1639,7 +1613,7 @@ A machine learning-based video super resolution and frame interpolation framewor
 
 ---
 
-### 1964. TibixDev/winboat
+### 1963. TibixDev/winboat
 
 | 属性 | 信息 |
 |---|---|
@@ -1665,7 +1639,7 @@ Run Windows apps on 🐧 Linux with ✨ seamless integration
 
 ---
 
-### 1965. wavetermdev/waveterm
+### 1964. wavetermdev/waveterm
 
 | 属性 | 信息 |
 |---|---|
@@ -1691,7 +1665,7 @@ An open-source, AI-integrated, cross-platform terminal for seamless workflows
 
 ---
 
-### 1966. lima-vm/lima
+### 1965. lima-vm/lima
 
 | 属性 | 信息 |
 |---|---|
@@ -1717,7 +1691,7 @@ Linux虚拟机，重点是运行容器
 
 ---
 
-### 1967. tabler/tabler-icons
+### 1966. tabler/tabler-icons
 
 | 属性 | 信息 |
 |---|---|
@@ -1743,7 +1717,7 @@ A set of over 6000 free MIT-licensed high-quality SVG icons for you to use in yo
 
 ---
 
-### 1968. JohnCoates/Aerial
+### 1967. JohnCoates/Aerial
 
 | 属性 | 信息 |
 |---|---|
@@ -1769,7 +1743,7 @@ Apple TV Aerial Screensaver for Mac
 
 ---
 
-### 1969. docmost/docmost
+### 1968. docmost/docmost
 
 | 属性 | 信息 |
 |---|---|
@@ -1795,7 +1769,7 @@ Docmost 是一个开源协作维基和文档软件。它是 Confluence 和 Notio
 
 ---
 
-### 1970. rockerBOO/awesome-neovim
+### 1969. rockerBOO/awesome-neovim
 
 | 属性 | 信息 |
 |---|---|
@@ -1821,7 +1795,7 @@ Collections of awesome neovim plugins.
 
 ---
 
-### 1971. gitbutlerapp/gitbutler
+### 1970. gitbutlerapp/gitbutler
 
 | 属性 | 信息 |
 |---|---|
@@ -1847,7 +1821,7 @@ GitButler 版本控制客户端，由 Git 支持，由 Tauri/Rust/Svelte 提供�
 
 ---
 
-### 1972. nikivdev/flow
+### 1971. nikivdev/flow
 
 | 属性 | 信息 |
 |---|---|
@@ -1873,7 +1847,7 @@ Everything you need to move your project faster
 
 ---
 
-### 1973. allinurl/goaccess
+### 1972. allinurl/goaccess
 
 | 属性 | 信息 |
 |---|---|
@@ -1899,7 +1873,7 @@ GoAccess 是一个实时 Web 日志分析器和交互式查看器，可在 *nix 
 
 ---
 
-### 1974. pmndrs/jotai
+### 1973. pmndrs/jotai
 
 | 属性 | 信息 |
 |---|---|
@@ -1925,7 +1899,7 @@ GoAccess 是一个实时 Web 日志分析器和交互式查看器，可在 *nix 
 
 ---
 
-### 1975. wsdjeg/SpaceVim
+### 1974. wsdjeg/SpaceVim
 
 | 属性 | 信息 |
 |---|---|
@@ -1951,7 +1925,7 @@ Vim 和 Neovim 的模块化配置
 
 ---
 
-### 1976. wasmerio/wasmer
+### 1975. wasmerio/wasmer
 
 | 属性 | 信息 |
 |---|---|
@@ -1977,7 +1951,7 @@ Vim 和 Neovim 的模块化配置
 
 ---
 
-### 1977. valeriansaliou/sonic
+### 1976. valeriansaliou/sonic
 
 | 属性 | 信息 |
 |---|---|
@@ -2003,7 +1977,7 @@ Vim 和 Neovim 的模块化配置
 
 ---
 
-### 1978. EveryInc/compound-engineering-plugin
+### 1977. EveryInc/compound-engineering-plugin
 
 | 属性 | 信息 |
 |---|---|
@@ -2029,7 +2003,7 @@ Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more
 
 ---
 
-### 1979. leptos-rs/leptos
+### 1978. leptos-rs/leptos
 
 | 属性 | 信息 |
 |---|---|
@@ -2055,7 +2029,7 @@ Build fast web applications with Rust.
 
 ---
 
-### 1980. preservim/nerdtree
+### 1979. preservim/nerdtree
 
 | 属性 | 信息 |
 |---|---|
@@ -2081,7 +2055,7 @@ vim 的树浏览器插件。
 
 ---
 
-### 1981. openai/codex-plugin-cc
+### 1980. openai/codex-plugin-cc
 
 | 属性 | 信息 |
 |---|---|
@@ -2107,7 +2081,7 @@ Use Codex from Claude Code to review code or delegate tasks.
 
 ---
 
-### 1982. paularmstrong/normalizr
+### 1981. paularmstrong/normalizr
 
 | 属性 | 信息 |
 |---|---|
@@ -2133,7 +2107,7 @@ Normalizes nested JSON according to a schema
 
 ---
 
-### 1983. fosrl/pangolin
+### 1982. fosrl/pangolin
 
 | 属性 | 信息 |
 |---|---|
@@ -2159,7 +2133,7 @@ Identity-aware VPN and tunneled reverse proxy for remote access based on WireGua
 
 ---
 
-### 1984. KaTeX/KaTeX
+### 1983. KaTeX/KaTeX
 
 | 属性 | 信息 |
 |---|---|
@@ -2185,7 +2159,7 @@ Fast math typesetting for the web.
 
 ---
 
-### 1985. jart/cosmopolitan
+### 1984. jart/cosmopolitan
 
 | 属性 | 信息 |
 |---|---|
@@ -2211,7 +2185,7 @@ build-once run-anywhere c library
 
 ---
 
-### 1986. rough-stuff/rough
+### 1985. rough-stuff/rough
 
 | 属性 | 信息 |
 |---|---|
@@ -2237,7 +2211,7 @@ Create graphics with a hand-drawn, sketchy, appearance
 
 ---
 
-### 1987. airbnb/visx
+### 1986. airbnb/visx
 
 | 属性 | 信息 |
 |---|---|
@@ -2263,7 +2237,7 @@ Create graphics with a hand-drawn, sketchy, appearance
 
 ---
 
-### 1988. aidenybai/react-scan
+### 1987. aidenybai/react-scan
 
 | 属性 | 信息 |
 |---|---|
@@ -2289,7 +2263,7 @@ Scan and fix React performance issues
 
 ---
 
-### 1989. ratatui/ratatui
+### 1988. ratatui/ratatui
 
 | 属性 | 信息 |
 |---|---|
@@ -2315,7 +2289,7 @@ A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 http
 
 ---
 
-### 1990. rakyll/hey
+### 1989. rakyll/hey
 
 | 属性 | 信息 |
 |---|---|
@@ -2341,7 +2315,7 @@ HTTP 负载生成器、ApacheBench (ab) 替换
 
 ---
 
-### 1991. folke/lazy.nvim
+### 1990. folke/lazy.nvim
 
 | 属性 | 信息 |
 |---|---|
@@ -2367,7 +2341,7 @@ HTTP 负载生成器、ApacheBench (ab) 替换
 
 ---
 
-### 1992. nikitabobko/AeroSpace
+### 1991. nikitabobko/AeroSpace
 
 | 属性 | 信息 |
 |---|---|
@@ -2393,7 +2367,7 @@ AeroSpace 是一款类似 i3 的 macOS 平铺窗口管理器
 
 ---
 
-### 1993. spaceship-prompt/spaceship-prompt
+### 1992. spaceship-prompt/spaceship-prompt
 
 | 属性 | 信息 |
 |---|---|
@@ -2419,7 +2393,7 @@ AeroSpace 是一款类似 i3 的 macOS 平铺窗口管理器
 
 ---
 
-### 1994. Atlas-OS/Atlas
+### 1993. Atlas-OS/Atlas
 
 | 属性 | 信息 |
 |---|---|
@@ -2445,7 +2419,7 @@ AeroSpace 是一款类似 i3 的 macOS 平铺窗口管理器
 
 ---
 
-### 1995. wenyan-lang/wenyan
+### 1994. wenyan-lang/wenyan
 
 | 属性 | 信息 |
 |---|---|
@@ -2471,7 +2445,7 @@ AeroSpace 是一款类似 i3 的 macOS 平铺窗口管理器
 
 ---
 
-### 1996. motdotla/dotenv
+### 1995. motdotla/dotenv
 
 | 属性 | 信息 |
 |---|---|
@@ -2497,7 +2471,7 @@ Loads environment variables from .env for nodejs projects.
 
 ---
 
-### 1997. toml-lang/toml
+### 1996. toml-lang/toml
 
 | 属性 | 信息 |
 |---|---|
@@ -2523,7 +2497,7 @@ Tom's Obvious, Minimal Language
 
 ---
 
-### 1998. agentskills/agentskills
+### 1997. agentskills/agentskills
 
 | 属性 | 信息 |
 |---|---|
@@ -2549,7 +2523,7 @@ agent skill规范和文档
 
 ---
 
-### 1999. mikeroyal/Self-Hosting-Guide
+### 1998. mikeroyal/Self-Hosting-Guide
 
 | 属性 | 信息 |
 |---|---|
@@ -2575,7 +2549,7 @@ Self-Hosting Guide. Learn all about  locally hosting (on premises & private web 
 
 ---
 
-### 2000. p0deje/Maccy
+### 1999. p0deje/Maccy
 
 | 属性 | 信息 |
 |---|---|
@@ -2598,6 +2572,32 @@ Lightweight clipboard manager for macOS
 
 
 **Topics**：clipboard-manager, maccy, macos
+
+---
+
+### 2000. dockur/macos
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/dockur/macos](https://github.com/dockur/macos) |
+| ⭐ Stars | 20092 |
+| 🍴 Forks | 1003 |
+| 👀 Watchers | 20092 |
+| 📝 Open Issues | 33 |
+| 💻 主语言 | Shell |
+| 🔥 热度等级 | very-hot |
+| 📅 创建时间 | 2024-06-02 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | MIT |
+
+**简介**：
+MacOS inside a Docker container.
+
+**中文简介**：
+Docker 容器内的 MacOS。
+
+
+**Topics**：docker, docker-container, mac, macos, macos-virtual-machine, macos-vm, macosx, osx, osx-virtual-machine, virtualization
 
 ---
 

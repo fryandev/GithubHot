@@ -1,41 +1,15 @@
 # 💻 Python 热门项目 - 第 12 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2507** 个项目
+共收录 **2508** 个项目
 （第 12/26 页）
 
 ## 项目列表
 
 
-### 1101. houtianze/bypy
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/houtianze/bypy](https://github.com/houtianze/bypy) |
-| ⭐ Stars | 8545 |
-| 🍴 Forks | 1413 |
-| 👀 Watchers | 8545 |
-| 📝 Open Issues | 49 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2013-12-30 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | MIT |
-
-**简介**：
-Python client for Baidu Yun (Personal Cloud Storage) 百度云/百度网盘Python客户端
-
-**中文简介**：
-百度云（个人云存储）Python客户端 百度云/百度网盘Python客户端
-
-
-**Topics**：-
-
----
-
-### 1102. canonical/microk8s
+### 1101. canonical/microk8s
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ MicroK8s 是一种小型、快速、单包 Kubernetes，适用于数据中心和
 
 ---
 
-### 1103. MoonshotAI/kimi-cli
+### 1102. MoonshotAI/kimi-cli
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ Kimi Code CLI 是您的下一个 CLI 代理。
 
 ---
 
-### 1104. seatgeek/fuzzywuzzy
+### 1103. seatgeek/fuzzywuzzy
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ Python 中的模糊字符串匹配
 
 ---
 
-### 1105. Sitoi/dailycheckin
+### 1104. Sitoi/dailycheckin
 
 | 属性 | 信息 |
 |---|---|
@@ -137,7 +111,7 @@ Python 中的模糊字符串匹配
 
 ---
 
-### 1106. BlinkDL/ChatRWKV
+### 1105. BlinkDL/ChatRWKV
 
 | 属性 | 信息 |
 |---|---|
@@ -163,7 +137,7 @@ ChatRWKV 类似于 ChatGPT，但由 RWKV（100% RNN）语言模型提供支持�
 
 ---
 
-### 1107. khuedoan/homelab
+### 1106. khuedoan/homelab
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +163,7 @@ Fully automated homelab from empty disk to running services with a single comman
 
 ---
 
-### 1108. davidkimai/Context-Engineering
+### 1107. davidkimai/Context-Engineering
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +189,7 @@ Fully automated homelab from empty disk to running services with a single comman
 
 ---
 
-### 1109. Atarity/deploy-your-own-saas
+### 1108. Atarity/deploy-your-own-saas
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +215,7 @@ List of "only yours" cloud services for everyday needs :black_flag:
 
 ---
 
-### 1110. python-visualization/folium
+### 1109. python-visualization/folium
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +241,7 @@ Python 数据。 Leaflet.js 地图。
 
 ---
 
-### 1111. vvbbnn00/WARP-Clash-API
+### 1110. vvbbnn00/WARP-Clash-API
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +267,7 @@ Python 数据。 Leaflet.js 地图。
 
 ---
 
-### 1112. pyro-ppl/pyro
+### 1111. pyro-ppl/pyro
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +293,7 @@ Deep universal probabilistic programming with Python and PyTorch
 
 ---
 
-### 1113. conda/conda
+### 1112. conda/conda
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +319,7 @@ A system-level, binary package and environment manager running on all major oper
 
 ---
 
-### 1114. Kozea/WeasyPrint
+### 1113. Kozea/WeasyPrint
 
 | 属性 | 信息 |
 |---|---|
@@ -371,7 +345,7 @@ The awesome document factory
 
 ---
 
-### 1115. gruns/icecream
+### 1114. gruns/icecream
 
 | 属性 | 信息 |
 |---|---|
@@ -397,7 +371,7 @@ The awesome document factory
 
 ---
 
-### 1116. TingsongYu/PyTorch_Tutorial
+### 1115. TingsongYu/PyTorch_Tutorial
 
 | 属性 | 信息 |
 |---|---|
@@ -421,7 +395,7 @@ The awesome document factory
 
 ---
 
-### 1117. hiddify/Hiddify-Manager
+### 1116. hiddify/Hiddify-Manager
 
 | 属性 | 信息 |
 |---|---|
@@ -447,7 +421,7 @@ Multi-user anti-filtering panel, with an effortless installation and supporting 
 
 ---
 
-### 1118. YelpArchive/elastalert
+### 1117. YelpArchive/elastalert
 
 | 属性 | 信息 |
 |---|---|
@@ -473,7 +447,7 @@ Easy & Flexible Alerting With ElasticSearch
 
 ---
 
-### 1119. oumi-ai/oumi
+### 1118. oumi-ai/oumi
 
 | 属性 | 信息 |
 |---|---|
@@ -499,7 +473,7 @@ Easily fine-tune, evaluate and deploy Gemma 4, Qwen3.5, Qwen3.6, gpt-oss, DeepSe
 
 ---
 
-### 1120. nbedos/termtosvg
+### 1119. nbedos/termtosvg
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +499,7 @@ Record terminal sessions as SVG animations
 
 ---
 
-### 1121. liuhuanyong/QASystemOnMedicalKG
+### 1120. liuhuanyong/QASystemOnMedicalKG
 
 | 属性 | 信息 |
 |---|---|
@@ -551,7 +525,7 @@ A tutorial and implement of disease centered Medical knowledge graph and qa syst
 
 ---
 
-### 1122. togethercomputer/OpenChatKit
+### 1121. togethercomputer/OpenChatKit
 
 | 属性 | 信息 |
 |---|---|
@@ -575,7 +549,7 @@ A tutorial and implement of disease centered Medical knowledge graph and qa syst
 
 ---
 
-### 1123. lining0806/PythonSpiderNotes
+### 1122. lining0806/PythonSpiderNotes
 
 | 属性 | 信息 |
 |---|---|
@@ -599,7 +573,7 @@ Python入门网络爬虫之精华版
 
 ---
 
-### 1124. NVIDIA/vid2vid
+### 1123. NVIDIA/vid2vid
 
 | 属性 | 信息 |
 |---|---|
@@ -625,7 +599,7 @@ Pytorch implementation of our method for high-resolution (e.g. 2048x1024) photor
 
 ---
 
-### 1125. CTFd/CTFd
+### 1124. CTFd/CTFd
 
 | 属性 | 信息 |
 |---|---|
@@ -651,7 +625,7 @@ CTFs as you need them
 
 ---
 
-### 1126. Project-MONAI/MONAI
+### 1125. Project-MONAI/MONAI
 
 | 属性 | 信息 |
 |---|---|
@@ -677,7 +651,7 @@ AI Toolkit for Healthcare Imaging
 
 ---
 
-### 1127. snakers4/silero-vad
+### 1126. snakers4/silero-vad
 
 | 属性 | 信息 |
 |---|---|
@@ -703,7 +677,7 @@ Silero VAD：预先训练的企业级语音活动检测器
 
 ---
 
-### 1128. lukemelas/EfficientNet-PyTorch
+### 1127. lukemelas/EfficientNet-PyTorch
 
 | 属性 | 信息 |
 |---|---|
@@ -729,7 +703,7 @@ EfficientNet 的 PyTorch 实现
 
 ---
 
-### 1129. microsoft/UFO
+### 1128. microsoft/UFO
 
 | 属性 | 信息 |
 |---|---|
@@ -755,7 +729,7 @@ UFO³：编织数字特工银河
 
 ---
 
-### 1130. jianchang512/clone-voice
+### 1129. jianchang512/clone-voice
 
 | 属性 | 信息 |
 |---|---|
@@ -781,7 +755,7 @@ A sound cloning tool with a web interface, using your voice or any sound to reco
 
 ---
 
-### 1131. bytedance/monolith
+### 1130. bytedance/monolith
 
 | 属性 | 信息 |
 |---|---|
@@ -807,7 +781,7 @@ A Lightweight Recommendation System
 
 ---
 
-### 1132. PyGithub/PyGithub
+### 1131. PyGithub/PyGithub
 
 | 属性 | 信息 |
 |---|---|
@@ -833,7 +807,7 @@ Typed interactions with the GitHub API v3
 
 ---
 
-### 1133. ml-explore/mlx-examples
+### 1132. ml-explore/mlx-examples
 
 | 属性 | 信息 |
 |---|---|
@@ -859,7 +833,7 @@ MLX 框架中的示例
 
 ---
 
-### 1134. microsoft/Mastering-GitHub-Copilot-for-Paired-Programming
+### 1133. microsoft/Mastering-GitHub-Copilot-for-Paired-Programming
 
 | 属性 | 信息 |
 |---|---|
@@ -885,7 +859,7 @@ A multi-module course teaching everything you need to know about using GitHub Co
 
 ---
 
-### 1135. ChristianLempa/boilerplates
+### 1134. ChristianLempa/boilerplates
 
 | 属性 | 信息 |
 |---|---|
@@ -911,7 +885,7 @@ Create reusable templates and turn them into configurable workloads for homelabs
 
 ---
 
-### 1136. sammchardy/python-binance
+### 1135. sammchardy/python-binance
 
 | 属性 | 信息 |
 |---|---|
@@ -937,7 +911,7 @@ Binance Exchange API python implementation for automated trading
 
 ---
 
-### 1137. facebook/chisel
+### 1136. facebook/chisel
 
 | 属性 | 信息 |
 |---|---|
@@ -963,7 +937,7 @@ Chisel 是 LLDB 命令的集合，用于协助调试 iOS 应用程序。
 
 ---
 
-### 1138. modelscope/modelscope
+### 1137. modelscope/modelscope
 
 | 属性 | 信息 |
 |---|---|
@@ -989,7 +963,7 @@ ModelScope：将模型即服务的概念变为现实。
 
 ---
 
-### 1139. openatx/uiautomator2
+### 1138. openatx/uiautomator2
 
 | 属性 | 信息 |
 |---|---|
@@ -1015,7 +989,7 @@ Android Uiautomator2 Python 包装器
 
 ---
 
-### 1140. utkuozbulak/pytorch-cnn-visualizations
+### 1139. utkuozbulak/pytorch-cnn-visualizations
 
 | 属性 | 信息 |
 |---|---|
@@ -1041,7 +1015,7 @@ Pytorch implementation of convolutional neural network visualization techniques
 
 ---
 
-### 1141. shadowsocksr-backup/shadowsocksr
+### 1140. shadowsocksr-backup/shadowsocksr
 
 | 属性 | 信息 |
 |---|---|
@@ -1067,7 +1041,7 @@ ShadowsocksR 的 Python 端口
 
 ---
 
-### 1142. kangvcar/InfoSpider
+### 1141. kangvcar/InfoSpider
 
 | 属性 | 信息 |
 |---|---|
@@ -1091,7 +1065,7 @@ INFO-SPIDER 是一个集众多数据源于一身的爬虫工具箱🧰，旨在�
 
 ---
 
-### 1143. mailpile/Mailpile
+### 1142. mailpile/Mailpile
 
 | 属性 | 信息 |
 |---|---|
@@ -1117,7 +1091,7 @@ A free & open modern, fast email client with user-friendly encryption and privac
 
 ---
 
-### 1144. xingyizhou/CenterNet
+### 1143. xingyizhou/CenterNet
 
 | 属性 | 信息 |
 |---|---|
@@ -1143,7 +1117,7 @@ Object detection, 3D detection, and pose estimation using center point detection
 
 ---
 
-### 1145. wiseodd/generative-models
+### 1144. wiseodd/generative-models
 
 | 属性 | 信息 |
 |---|---|
@@ -1169,7 +1143,7 @@ Collection of generative models, e.g. GAN, VAE in Pytorch and Tensorflow.
 
 ---
 
-### 1146. YaoFANGUK/video-subtitle-extractor
+### 1145. YaoFANGUK/video-subtitle-extractor
 
 | 属性 | 信息 |
 |---|---|
@@ -1195,7 +1169,7 @@ Collection of generative models, e.g. GAN, VAE in Pytorch and Tensorflow.
 
 ---
 
-### 1147. XPixelGroup/BasicSR
+### 1146. XPixelGroup/BasicSR
 
 | 属性 | 信息 |
 |---|---|
@@ -1221,7 +1195,7 @@ Open Source Image and Video Restoration Toolbox for Super-resolution, Denoise, D
 
 ---
 
-### 1148. facebookresearch/ImageBind
+### 1147. facebookresearch/ImageBind
 
 | 属性 | 信息 |
 |---|---|
@@ -1247,7 +1221,7 @@ ImageBind 一个嵌入空间将它们全部绑定
 
 ---
 
-### 1149. ogx-ai/ogx
+### 1148. ogx-ai/ogx
 
 | 属性 | 信息 |
 |---|---|
@@ -1273,7 +1247,7 @@ Open GenAI Stack
 
 ---
 
-### 1150. FMInference/FlexLLMGen
+### 1149. FMInference/FlexLLMGen
 
 | 属性 | 信息 |
 |---|---|
@@ -1299,7 +1273,7 @@ Running large language models on a single GPU for throughput-oriented scenarios.
 
 ---
 
-### 1151. stamparm/maltrail
+### 1150. stamparm/maltrail
 
 | 属性 | 信息 |
 |---|---|
@@ -1325,7 +1299,7 @@ Malicious traffic detection system
 
 ---
 
-### 1152. apify/crawlee-python
+### 1151. apify/crawlee-python
 
 | 属性 | 信息 |
 |---|---|
@@ -1351,7 +1325,7 @@ Crawlee——一个用于 Python 的网络抓取和浏览器自动化库，用�
 
 ---
 
-### 1153. derv82/wifite2
+### 1152. derv82/wifite2
 
 | 属性 | 信息 |
 |---|---|
@@ -1377,7 +1351,7 @@ Rewrite of the popular wireless network auditor, "wifite"
 
 ---
 
-### 1154. fudan-generative-vision/hallo
+### 1153. fudan-generative-vision/hallo
 
 | 属性 | 信息 |
 |---|---|
@@ -1403,7 +1377,7 @@ Hallo：用于肖像图像动画的分层音频驱动视觉合成
 
 ---
 
-### 1155. luyishisi/Anti-Anti-Spider
+### 1154. luyishisi/Anti-Anti-Spider
 
 | 属性 | 信息 |
 |---|---|
@@ -1429,7 +1403,7 @@ Hallo：用于肖像图像动画的分层音频驱动视觉合成
 
 ---
 
-### 1156. facebookresearch/mae
+### 1155. facebookresearch/mae
 
 | 属性 | 信息 |
 |---|---|
@@ -1455,7 +1429,7 @@ MAE 的 PyTorch 实现 https://arxiv.org/abs/2111.06377
 
 ---
 
-### 1157. Jrohy/multi-v2ray
+### 1156. Jrohy/multi-v2ray
 
 | 属性 | 信息 |
 |---|---|
@@ -1479,7 +1453,7 @@ v2ray/xray多用户管理部署程序
 
 ---
 
-### 1158. tgalal/yowsup
+### 1157. tgalal/yowsup
 
 | 属性 | 信息 |
 |---|---|
@@ -1505,7 +1479,7 @@ WhatsApp 库
 
 ---
 
-### 1159. freemocap/freemocap
+### 1158. freemocap/freemocap
 
 | 属性 | 信息 |
 |---|---|
@@ -1531,7 +1505,7 @@ Free Motion Capture for Everyone 💀✨
 
 ---
 
-### 1160. Ultimaker/Cura
+### 1159. Ultimaker/Cura
 
 | 属性 | 信息 |
 |---|---|
@@ -1557,7 +1531,7 @@ Free Motion Capture for Everyone 💀✨
 
 ---
 
-### 1161. LMCache/LMCache
+### 1160. LMCache/LMCache
 
 | 属性 | 信息 |
 |---|---|
@@ -1583,7 +1557,7 @@ LMCache：用最快的 KV 缓存层增强您的 LLM
 
 ---
 
-### 1162. tssovi/grokking-the-object-oriented-design-interview
+### 1161. tssovi/grokking-the-object-oriented-design-interview
 
 | 属性 | 信息 |
 |---|---|
@@ -1607,7 +1581,7 @@ LMCache：用最快的 KV 缓存层增强您的 LLM
 
 ---
 
-### 1163. tkipf/gcn
+### 1162. tkipf/gcn
 
 | 属性 | 信息 |
 |---|---|
@@ -1633,7 +1607,7 @@ Implementation of Graph Convolutional Networks in TensorFlow
 
 ---
 
-### 1164. mage-ai/mage-ai
+### 1163. mage-ai/mage-ai
 
 | 属性 | 信息 |
 |---|---|
@@ -1659,7 +1633,7 @@ Implementation of Graph Convolutional Networks in TensorFlow
 
 ---
 
-### 1165. seemoo-lab/opendrop
+### 1164. seemoo-lab/opendrop
 
 | 属性 | 信息 |
 |---|---|
@@ -1685,7 +1659,7 @@ An open Apple AirDrop implementation written in Python
 
 ---
 
-### 1166. arrow-py/arrow
+### 1165. arrow-py/arrow
 
 | 属性 | 信息 |
 |---|---|
@@ -1711,7 +1685,7 @@ An open Apple AirDrop implementation written in Python
 
 ---
 
-### 1167. anthropics/claude-for-legal
+### 1166. anthropics/claude-for-legal
 
 | 属性 | 信息 |
 |---|---|
@@ -1737,7 +1711,7 @@ A suite of plugins for legal workflows
 
 ---
 
-### 1168. arogozhnikov/einops
+### 1167. arogozhnikov/einops
 
 | 属性 | 信息 |
 |---|---|
@@ -1763,7 +1737,7 @@ Flexible and powerful tensor operations for readable and reliable code (for pyto
 
 ---
 
-### 1169. Azure/azure-sdk-for-python
+### 1168. Azure/azure-sdk-for-python
 
 | 属性 | 信息 |
 |---|---|
@@ -1789,7 +1763,7 @@ This repository is for active development of the Azure SDK for Python. For consu
 
 ---
 
-### 1170. garrettj403/SciencePlots
+### 1169. garrettj403/SciencePlots
 
 | 属性 | 信息 |
 |---|---|
@@ -1815,7 +1789,7 @@ Matplotlib styles for scientific plotting
 
 ---
 
-### 1171. bytedance/Dolphin
+### 1170. bytedance/Dolphin
 
 | 属性 | 信息 |
 |---|---|
@@ -1841,7 +1815,7 @@ The official repo for “Dolphin: Document Image Parsing via Heterogeneous Ancho
 
 ---
 
-### 1172. Urinx/WeixinBot
+### 1171. Urinx/WeixinBot
 
 | 属性 | 信息 |
 |---|---|
@@ -1865,7 +1839,7 @@ The official repo for “Dolphin: Document Image Parsing via Heterogeneous Ancho
 
 ---
 
-### 1173. OpenNMT/OpenNMT-py
+### 1172. OpenNMT/OpenNMT-py
 
 | 属性 | 信息 |
 |---|---|
@@ -1891,7 +1865,7 @@ PyTorch 中的开源神经机器翻译和（大型）语言模型
 
 ---
 
-### 1174. alex-damian/pulse
+### 1173. alex-damian/pulse
 
 | 属性 | 信息 |
 |---|---|
@@ -1917,7 +1891,7 @@ PULSE：通过生成模型的潜在空间探索进行自监督照片上采样
 
 ---
 
-### 1175. openai/jukebox
+### 1174. openai/jukebox
 
 | 属性 | 信息 |
 |---|---|
@@ -1943,7 +1917,7 @@ Code for the paper "Jukebox: A Generative Model for Music"
 
 ---
 
-### 1176. wepe/MachineLearning
+### 1175. wepe/MachineLearning
 
 | 属性 | 信息 |
 |---|---|
@@ -1969,7 +1943,7 @@ Basic Machine Learning and Deep Learning
 
 ---
 
-### 1177. rednote-hilab/dots.ocr
+### 1176. rednote-hilab/dots.ocr
 
 | 属性 | 信息 |
 |---|---|
@@ -1995,7 +1969,7 @@ Multilingual Document Layout Parsing in a Single Vision-Language Model
 
 ---
 
-### 1178. pyca/cryptography
+### 1177. pyca/cryptography
 
 | 属性 | 信息 |
 |---|---|
@@ -2021,7 +1995,7 @@ cryptography 是一个旨在向 Python 开发人员公开加密原语和配方�
 
 ---
 
-### 1179. AgriciDaniel/claude-seo
+### 1178. AgriciDaniel/claude-seo
 
 | 属性 | 信息 |
 |---|---|
@@ -2047,7 +2021,7 @@ Claude Code 的通用 SEO 技能。 25 个子技能 + 18 个子代理，涵盖�
 
 ---
 
-### 1180. X-PLUG/MobileAgent
+### 1179. X-PLUG/MobileAgent
 
 | 属性 | 信息 |
 |---|---|
@@ -2073,7 +2047,7 @@ Mobile-Agent：强大的 GUI 代理系列
 
 ---
 
-### 1181. bentoml/BentoML
+### 1180. bentoml/BentoML
 
 | 属性 | 信息 |
 |---|---|
@@ -2099,7 +2073,7 @@ The easiest way to serve AI apps and models - Build Model Inference APIs, Job qu
 
 ---
 
-### 1182. nashsu/FreeAskInternet
+### 1181. nashsu/FreeAskInternet
 
 | 属性 | 信息 |
 |---|---|
@@ -2125,7 +2099,7 @@ FreeAskInternet 是一个完全免费、私有且本地运行的搜索聚合器�
 
 ---
 
-### 1183. gelstudios/gitfiti
+### 1182. gelstudios/gitfiti
 
 | 属性 | 信息 |
 |---|---|
@@ -2151,7 +2125,7 @@ abusing github commit history for the lulz
 
 ---
 
-### 1184. microsoft/presidio
+### 1183. microsoft/presidio
 
 | 属性 | 信息 |
 |---|---|
@@ -2177,7 +2151,7 @@ An open-source framework for detecting, redacting, masking, and anonymizing sens
 
 ---
 
-### 1185. ermaozi/get_subscribe
+### 1184. ermaozi/get_subscribe
 
 | 属性 | 信息 |
 |---|---|
@@ -2201,7 +2175,7 @@ An open-source framework for detecting, redacting, masking, and anonymizing sens
 
 ---
 
-### 1186. wbt5/real-url
+### 1185. wbt5/real-url
 
 | 属性 | 信息 |
 |---|---|
@@ -2225,7 +2199,7 @@ An open-source framework for detecting, redacting, masking, and anonymizing sens
 
 ---
 
-### 1187. vitalik/django-ninja
+### 1186. vitalik/django-ninja
 
 | 属性 | 信息 |
 |---|---|
@@ -2251,7 +2225,7 @@ An open-source framework for detecting, redacting, masking, and anonymizing sens
 
 ---
 
-### 1188. automl/auto-sklearn
+### 1187. automl/auto-sklearn
 
 | 属性 | 信息 |
 |---|---|
@@ -2277,7 +2251,7 @@ Automated Machine Learning with scikit-learn
 
 ---
 
-### 1189. ashawkey/stable-dreamfusion
+### 1188. ashawkey/stable-dreamfusion
 
 | 属性 | 信息 |
 |---|---|
@@ -2303,7 +2277,7 @@ Text-to-3D & Image-to-3D & Mesh Exportation with NeRF + Diffusion.
 
 ---
 
-### 1190. paperswithbacktest/awesome-systematic-trading
+### 1189. paperswithbacktest/awesome-systematic-trading
 
 | 属性 | 信息 |
 |---|---|
@@ -2329,7 +2303,7 @@ A curated list of awesome libraries, packages, strategies, books, blogs, tutoria
 
 ---
 
-### 1191. librosa/librosa
+### 1190. librosa/librosa
 
 | 属性 | 信息 |
 |---|---|
@@ -2355,7 +2329,7 @@ Python library for audio and music analysis
 
 ---
 
-### 1192. Morizeyao/GPT2-Chinese
+### 1191. Morizeyao/GPT2-Chinese
 
 | 属性 | 信息 |
 |---|---|
@@ -2381,7 +2355,7 @@ Chinese version of GPT2 training code, using BERT tokenizer.
 
 ---
 
-### 1193. deepchem/deepchem
+### 1192. deepchem/deepchem
 
 | 属性 | 信息 |
 |---|---|
@@ -2407,7 +2381,7 @@ Democratizing Deep-Learning for Drug Discovery, Quantum Chemistry, Materials Sci
 
 ---
 
-### 1194. google-deepmind/pysc2
+### 1193. google-deepmind/pysc2
 
 | 属性 | 信息 |
 |---|---|
@@ -2433,7 +2407,7 @@ StarCraft II Learning Environment
 
 ---
 
-### 1195. patroni/patroni
+### 1194. patroni/patroni
 
 | 属性 | 信息 |
 |---|---|
@@ -2459,7 +2433,7 @@ A template for PostgreSQL High Availability with Etcd, Consul, ZooKeeper, or Kub
 
 ---
 
-### 1196. django-commons/django-debug-toolbar
+### 1195. django-commons/django-debug-toolbar
 
 | 属性 | 信息 |
 |---|---|
@@ -2485,7 +2459,7 @@ A configurable set of panels that display various debug information about the cu
 
 ---
 
-### 1197. TheLastBen/fast-stable-diffusion
+### 1196. TheLastBen/fast-stable-diffusion
 
 | 属性 | 信息 |
 |---|---|
@@ -2511,7 +2485,7 @@ fast-stable-diffusion + DreamBooth
 
 ---
 
-### 1198. volatilityfoundation/volatility
+### 1197. volatilityfoundation/volatility
 
 | 属性 | 信息 |
 |---|---|
@@ -2537,7 +2511,7 @@ An advanced memory forensics framework
 
 ---
 
-### 1199. Future-House/paper-qa
+### 1198. Future-House/paper-qa
 
 | 属性 | 信息 |
 |---|---|
@@ -2563,7 +2537,7 @@ High accuracy RAG for answering questions from scientific documents with citatio
 
 ---
 
-### 1200. jzhang38/TinyLlama
+### 1199. jzhang38/TinyLlama
 
 | 属性 | 信息 |
 |---|---|
@@ -2583,6 +2557,32 @@ The TinyLlama project is an open endeavor to pretrain a 1.1B Llama model on 3 tr
 
 **中文简介**：
 TinyLlama 项目是一项开放项目，旨在在 3 万亿代币上预训练 1.1B Llama 模型。
+
+
+**Topics**：-
+
+---
+
+### 1200. google-deepmind/alphafold3
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/google-deepmind/alphafold3](https://github.com/google-deepmind/alphafold3) |
+| ⭐ Stars | 8141 |
+| 🍴 Forks | 1246 |
+| 👀 Watchers | 8141 |
+| 📝 Open Issues | 21 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2024-11-11 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+AlphaFold 3 inference pipeline.
+
+**中文简介**：
+AlphaFold 3 推理管道。
 
 
 **Topics**：-

@@ -1,9 +1,9 @@
 # 游戏开发 - 第 3 页
 
 > 游戏开发 相关的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **216** 个项目
+共收录 **218** 个项目
 （第 3/3 页）
 
 ## 项目列表
@@ -422,6 +422,54 @@ Open-source, community-driven agent harness
 
 
 **Topics**：cli, deepseek, llm, rust, terminal, tui
+
+---
+
+### 217. superdesigndev/treg
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/superdesigndev/treg](https://github.com/superdesigndev/treg) |
+| ⭐ Stars | 9609 |
+| 🍴 Forks | 979 |
+| 👀 Watchers | 9609 |
+| 📝 Open Issues | 412 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-07-15 |
+| 🔄 最后更新 | 2026-11-27 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn
+
+
+
+**Topics**：agents, api-keys, cli, credentials, developer-tools, dsh-plugin, mcp, proxy, python, registry, secrets
+
+---
+
+### 218. 4lwayz/portwatch-vi
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) |
+| ⭐ Stars | 5929 |
+| 🍴 Forks | 171 |
+| 👀 Watchers | 5929 |
+| 📝 Open Issues | 207 |
+| 💻 主语言 | JavaScript |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-11-21 |
+| 🔄 最后更新 | 2026-11-27 |
+| 📜 License | 未知 |
+
+**简介**：
+Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
+
+
+
+**Topics**：-
 
 ---
 

@@ -1,67 +1,15 @@
 # 💻 Python 热门项目 - 第 18 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2507** 个项目
+共收录 **2508** 个项目
 （第 18/26 页）
 
 ## 项目列表
 
 
-### 1701. ufoym/deepo
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/ufoym/deepo](https://github.com/ufoym/deepo) |
-| ⭐ Stars | 6275 |
-| 🍴 Forks | 741 |
-| 👀 Watchers | 6275 |
-| 📝 Open Issues | 0 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2017-10-27 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | MIT |
-
-**简介**：
-Setup and customize deep learning environment in seconds.
-
-**中文简介**：
-在几秒钟内设置和定制深度学习环境。
-
-
-**Topics**：caffe, caffe2, chainer, cntk, deep-learning, docker-image, dockerfile-generator, jupyter, keras, lasagne, mxnet, onnx, pytorch, sonnet, tensorflow, theano, torch
-
----
-
-### 1702. python-pendulum/pendulum
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/python-pendulum/pendulum](https://github.com/python-pendulum/pendulum) |
-| ⭐ Stars | 6668 |
-| 🍴 Forks | 429 |
-| 👀 Watchers | 6668 |
-| 📝 Open Issues | 253 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2016-06-27 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | MIT |
-
-**简介**：
-Python datetimes made easy
-
-**中文简介**：
-Python 日期时间变得简单
-
-
-**Topics**：date, datetime, python, python3, time, timezones
-
----
-
-### 1703. multimodal-art-projection/YuE
+### 1701. multimodal-art-projection/YuE
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +35,7 @@ YuE：开放全曲音乐生成基础模型，类似于Suno.ai，但开放
 
 ---
 
-### 1704. XuehaiPan/nvitop
+### 1702. XuehaiPan/nvitop
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +61,7 @@ An interactive NVIDIA-GPU process viewer and beyond, the one-stop solution for G
 
 ---
 
-### 1705. SkalskiP/courses
+### 1703. SkalskiP/courses
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +87,7 @@ This repository is a curated collection of links to various courses and resource
 
 ---
 
-### 1706. ramon-victor/freegpt-webui
+### 1704. ramon-victor/freegpt-webui
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +113,7 @@ GPT 3.5/4，带有聊天 Web UI。无需 API 密钥。
 
 ---
 
-### 1707. longld/peda
+### 1705. longld/peda
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +139,7 @@ PEDA - GDB 的 Python 漏洞利用开发协助
 
 ---
 
-### 1708. strands-agents/harness-sdk
+### 1706. strands-agents/harness-sdk
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +165,7 @@ A model-driven approach to building AI agents in just a few lines of code.
 
 ---
 
-### 1709. AILab-CVC/YOLO-World
+### 1707. AILab-CVC/YOLO-World
 
 | 属性 | 信息 |
 |---|---|
@@ -243,7 +191,7 @@ A model-driven approach to building AI agents in just a few lines of code.
 
 ---
 
-### 1710. trustedsec/ptf
+### 1708. trustedsec/ptf
 
 | 属性 | 信息 |
 |---|---|
@@ -269,7 +217,7 @@ The Penetration Testers Framework (PTF) is a way for modular support for up-to-d
 
 ---
 
-### 1711. gxcuizy/Python
+### 1709. gxcuizy/Python
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +241,7 @@ Python3编写的各种大小程序，包含从零学Python系列、12306抢票�
 
 ---
 
-### 1712. tile-ai/tilelang
+### 1710. tile-ai/tilelang
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +267,7 @@ Python3编写的各种大小程序，包含从零学Python系列、12306抢票�
 
 ---
 
-### 1713. huashengdun/webssh
+### 1711. huashengdun/webssh
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +293,7 @@ Python3编写的各种大小程序，包含从零学Python系列、12306抢票�
 
 ---
 
-### 1714. yl4579/StyleTTS2
+### 1712. yl4579/StyleTTS2
 
 | 属性 | 信息 |
 |---|---|
@@ -371,7 +319,7 @@ StyleTTS 2：通过大型语音语言模型的风格扩散和对抗性训练实�
 
 ---
 
-### 1715. Yuliang-Liu/MonkeyOCR
+### 1713. Yuliang-Liu/MonkeyOCR
 
 | 属性 | 信息 |
 |---|---|
@@ -397,7 +345,7 @@ A lightweight LMM-based Document Parsing Model
 
 ---
 
-### 1716. KevinMusgrave/pytorch-metric-learning
+### 1714. KevinMusgrave/pytorch-metric-learning
 
 | 属性 | 信息 |
 |---|---|
@@ -423,7 +371,7 @@ The easiest way to use deep metric learning in your application. Modular, flexib
 
 ---
 
-### 1717. microsoft/TaskWeaver
+### 1715. microsoft/TaskWeaver
 
 | 属性 | 信息 |
 |---|---|
@@ -449,7 +397,7 @@ The first "code-first" agent framework for seamlessly planning and executing dat
 
 ---
 
-### 1718. LionSec/katoolin
+### 1716. LionSec/katoolin
 
 | 属性 | 信息 |
 |---|---|
@@ -475,7 +423,7 @@ Automatically install all Kali linux tools
 
 ---
 
-### 1719. THUDM/slime
+### 1717. THUDM/slime
 
 | 属性 | 信息 |
 |---|---|
@@ -501,7 +449,7 @@ slime 是一个用于 RL Scaling 的 LLM 后训练框架。
 
 ---
 
-### 1720. SevaSk/ecoute
+### 1718. SevaSk/ecoute
 
 | 属性 | 信息 |
 |---|---|
@@ -527,7 +475,7 @@ Ecoute 是一种实时转录工具，可在文本框中提供用户麦克风输�
 
 ---
 
-### 1721. flashinfer-ai/flashinfer
+### 1719. flashinfer-ai/flashinfer
 
 | 属性 | 信息 |
 |---|---|
@@ -553,7 +501,7 @@ FlashInfer：LLM 服务的内核库
 
 ---
 
-### 1722. lebinh/ngxtop
+### 1720. lebinh/ngxtop
 
 | 属性 | 信息 |
 |---|---|
@@ -579,7 +527,7 @@ nginx 服务器的实时指标
 
 ---
 
-### 1723. nlweb-ai/NLWeb
+### 1721. nlweb-ai/NLWeb
 
 | 属性 | 信息 |
 |---|---|
@@ -605,7 +553,7 @@ NLWeb 的主要参考实现，用 Python 实现。
 
 ---
 
-### 1724. Flagsmith/flagsmith
+### 1722. Flagsmith/flagsmith
 
 | 属性 | 信息 |
 |---|---|
@@ -631,7 +579,7 @@ Flagsmith 是一个开源功能标记和远程配置服务。自托管或使用�
 
 ---
 
-### 1725. linkedin/Liger-Kernel
+### 1723. linkedin/Liger-Kernel
 
 | 属性 | 信息 |
 |---|---|
@@ -657,7 +605,7 @@ Efficient Triton Kernels for LLM Training
 
 ---
 
-### 1726. AgriciDaniel/claude-obsidian
+### 1724. AgriciDaniel/claude-obsidian
 
 | 属性 | 信息 |
 |---|---|
@@ -683,7 +631,7 @@ Obsidian + Claude Code 的自组织 AI 第二大脑。放下任何源代码，Cl
 
 ---
 
-### 1727. ibab/tensorflow-wavenet
+### 1725. ibab/tensorflow-wavenet
 
 | 属性 | 信息 |
 |---|---|
@@ -709,7 +657,7 @@ DeepMind WaveNet 论文的 TensorFlow 实现
 
 ---
 
-### 1728. facebookresearch/Kats
+### 1726. facebookresearch/Kats
 
 | 属性 | 信息 |
 |---|---|
@@ -735,7 +683,7 @@ Kats，一个分析时间序列数据的工具包，一个轻量级、易于使�
 
 ---
 
-### 1729. pywinauto/pywinauto
+### 1727. pywinauto/pywinauto
 
 | 属性 | 信息 |
 |---|---|
@@ -761,7 +709,7 @@ Windows GUI Automation with Python (based on text properties)
 
 ---
 
-### 1730. lavague-ai/LaVague
+### 1728. lavague-ai/LaVague
 
 | 属性 | 信息 |
 |---|---|
@@ -787,7 +735,7 @@ Large Action Model framework to develop AI Web Agents
 
 ---
 
-### 1731. fogleman/Minecraft
+### 1729. fogleman/Minecraft
 
 | 属性 | 信息 |
 |---|---|
@@ -813,7 +761,7 @@ Simple Minecraft-inspired program using Python and Pyglet
 
 ---
 
-### 1732. dwzhu-pku/PaperBanana
+### 1730. dwzhu-pku/PaperBanana
 
 | 属性 | 信息 |
 |---|---|
@@ -839,7 +787,7 @@ PaperBanana：为人工智能科学家自动化学术插图
 
 ---
 
-### 1733. snorkel-team/snorkel
+### 1731. snorkel-team/snorkel
 
 | 属性 | 信息 |
 |---|---|
@@ -865,7 +813,7 @@ A system for quickly generating training data with weak supervision
 
 ---
 
-### 1734. tangqiaoboy/iOSBlogCN
+### 1732. tangqiaoboy/iOSBlogCN
 
 | 属性 | 信息 |
 |---|---|
@@ -889,7 +837,7 @@ A system for quickly generating training data with weak supervision
 
 ---
 
-### 1735. microsoft/MMdnn
+### 1733. microsoft/MMdnn
 
 | 属性 | 信息 |
 |---|---|
@@ -915,7 +863,7 @@ MMdnn 是一组帮助用户在不同深度学习框架之间进行互操作的�
 
 ---
 
-### 1736. biolab/orange3
+### 1734. biolab/orange3
 
 | 属性 | 信息 |
 |---|---|
@@ -941,7 +889,7 @@ MMdnn 是一组帮助用户在不同深度学习框架之间进行互操作的�
 
 ---
 
-### 1737. freqtrade/freqtrade-strategies
+### 1735. freqtrade/freqtrade-strategies
 
 | 属性 | 信息 |
 |---|---|
@@ -967,7 +915,7 @@ Freqtrade 机器人的免费交易策略
 
 ---
 
-### 1738. yanshengjia/ml-road
+### 1736. yanshengjia/ml-road
 
 | 属性 | 信息 |
 |---|---|
@@ -993,7 +941,7 @@ Machine Learning and Agentic AI Resources, Practice and Research
 
 ---
 
-### 1739. TMElyralab/MuseTalk
+### 1737. TMElyralab/MuseTalk
 
 | 属性 | 信息 |
 |---|---|
@@ -1019,7 +967,7 @@ MuseTalk：实时高质量唇形同步与潜在空间修复
 
 ---
 
-### 1740. open-edge-platform/anomalib
+### 1738. open-edge-platform/anomalib
 
 | 属性 | 信息 |
 |---|---|
@@ -1045,7 +993,7 @@ An anomaly detection library comprising state-of-the-art algorithms and features
 
 ---
 
-### 1741. openai/consistency_models
+### 1739. openai/consistency_models
 
 | 属性 | 信息 |
 |---|---|
@@ -1071,7 +1019,7 @@ Official repo for consistency models.
 
 ---
 
-### 1742. netalertx/NetAlertX
+### 1740. netalertx/NetAlertX
 
 | 属性 | 信息 |
 |---|---|
@@ -1097,7 +1045,7 @@ Centralized network visibility and continuous asset discovery.  Monitor devices,
 
 ---
 
-### 1743. nteract/papermill
+### 1741. nteract/papermill
 
 | 属性 | 信息 |
 |---|---|
@@ -1123,7 +1071,7 @@ Centralized network visibility and continuous asset discovery.  Monitor devices,
 
 ---
 
-### 1744. miguelgrinberg/microblog
+### 1742. miguelgrinberg/microblog
 
 | 属性 | 信息 |
 |---|---|
@@ -1149,7 +1097,7 @@ The microblogging application developed in my Flask Mega-Tutorial series. This v
 
 ---
 
-### 1745. al-one/hass-xiaomi-miot
+### 1743. al-one/hass-xiaomi-miot
 
 | 属性 | 信息 |
 |---|---|
@@ -1175,7 +1123,7 @@ Automatic integrate all Xiaomi devices to HomeAssistant via miot-spec, support W
 
 ---
 
-### 1746. zhouxiaoka/autoclip
+### 1744. zhouxiaoka/autoclip
 
 | 属性 | 信息 |
 |---|---|
@@ -1201,7 +1149,7 @@ AutoClip : AI驱动的视频剪辑和精彩片段生成 · 一款智能高光提
 
 ---
 
-### 1747. zhaochenyang20/Awesome-ML-SYS-Tutorial
+### 1745. zhaochenyang20/Awesome-ML-SYS-Tutorial
 
 | 属性 | 信息 |
 |---|---|
@@ -1227,7 +1175,7 @@ My learning notes for ML SYS.
 
 ---
 
-### 1748. deis/deis
+### 1746. deis/deis
 
 | 属性 | 信息 |
 |---|---|
@@ -1253,7 +1201,7 @@ Deis v1、CoreOS 和 Docker PaaS：您的 PaaS。你的规则。
 
 ---
 
-### 1749. mesop-dev/mesop
+### 1747. mesop-dev/mesop
 
 | 属性 | 信息 |
 |---|---|
@@ -1279,7 +1227,7 @@ Rapidly build AI apps in Python
 
 ---
 
-### 1750. tkipf/pygcn
+### 1748. tkipf/pygcn
 
 | 属性 | 信息 |
 |---|---|
@@ -1305,7 +1253,7 @@ PyTorch 中的图卷积网络
 
 ---
 
-### 1751. p1ngul1n0/blackbird
+### 1749. p1ngul1n0/blackbird
 
 | 属性 | 信息 |
 |---|---|
@@ -1331,7 +1279,7 @@ An OSINT tool to search for accounts by username and email in social networks.
 
 ---
 
-### 1752. chrissimpkins/codeface
+### 1750. chrissimpkins/codeface
 
 | 属性 | 信息 |
 |---|---|
@@ -1357,7 +1305,7 @@ Typefaces for source code beautification
 
 ---
 
-### 1753. dbolya/yolact
+### 1751. dbolya/yolact
 
 | 属性 | 信息 |
 |---|---|
@@ -1383,7 +1331,7 @@ A simple, fully convolutional model for real-time instance segmentation.
 
 ---
 
-### 1754. bytedance/LatentSync
+### 1752. bytedance/LatentSync
 
 | 属性 | 信息 |
 |---|---|
@@ -1409,7 +1357,7 @@ Taming Stable Diffusion for Lip Sync!
 
 ---
 
-### 1755. HackSoftware/Django-Styleguide
+### 1753. HackSoftware/Django-Styleguide
 
 | 属性 | 信息 |
 |---|---|
@@ -1435,7 +1383,7 @@ HackSoft 项目中使用的 Django 样式指南
 
 ---
 
-### 1756. AzeemIdrisi/PhoneSploit-Pro
+### 1754. AzeemIdrisi/PhoneSploit-Pro
 
 | 属性 | 信息 |
 |---|---|
@@ -1461,7 +1409,7 @@ An all-in-one hacking tool to remotely exploit Android devices using ADB and Met
 
 ---
 
-### 1757. USArmyResearchLab/Dshell
+### 1755. USArmyResearchLab/Dshell
 
 | 属性 | 信息 |
 |---|---|
@@ -1487,7 +1435,7 @@ Dshell 是一个网络取证分析框架。
 
 ---
 
-### 1758. uber/causalml
+### 1756. uber/causalml
 
 | 属性 | 信息 |
 |---|---|
@@ -1513,7 +1461,7 @@ Uplift modeling and causal inference with machine learning algorithms
 
 ---
 
-### 1759. hzy46/Deep-Learning-21-Examples
+### 1757. hzy46/Deep-Learning-21-Examples
 
 | 属性 | 信息 |
 |---|---|
@@ -1537,7 +1485,7 @@ Uplift modeling and causal inference with machine learning algorithms
 
 ---
 
-### 1760. aiogram/aiogram
+### 1758. aiogram/aiogram
 
 | 属性 | 信息 |
 |---|---|
@@ -1563,7 +1511,7 @@ aiogram 是一个现代且完全异步的 Telegram Bot API 框架，使用 async
 
 ---
 
-### 1761. qbittorrent/search-plugins
+### 1759. qbittorrent/search-plugins
 
 | 属性 | 信息 |
 |---|---|
@@ -1589,7 +1537,7 @@ qBittorrent 搜索功能的搜索插件
 
 ---
 
-### 1762. ok-oldking/ok-wuthering-waves
+### 1760. ok-oldking/ok-wuthering-waves
 
 | 属性 | 信息 |
 |---|---|
@@ -1613,7 +1561,7 @@ qBittorrent 搜索功能的搜索插件
 
 ---
 
-### 1763. mandiant/capa
+### 1761. mandiant/capa
 
 | 属性 | 信息 |
 |---|---|
@@ -1639,7 +1587,7 @@ FLARE 团队的开源工具，用于识别可执行文件中的功能。
 
 ---
 
-### 1764. datajuicer/data-juicer
+### 1762. datajuicer/data-juicer
 
 | 属性 | 信息 |
 |---|---|
@@ -1665,7 +1613,7 @@ Data processing for and with foundation models!  🍎 🍋 🌽 ➡️ ➡️�
 
 ---
 
-### 1765. grapeot/devin.cursorrules
+### 1763. grapeot/devin.cursorrules
 
 | 属性 | 信息 |
 |---|---|
@@ -1691,7 +1639,7 @@ Magic to turn Cursor/Windsurf as 90% of Devin
 
 ---
 
-### 1766. qilingframework/qiling
+### 1764. qilingframework/qiling
 
 | 属性 | 信息 |
 |---|---|
@@ -1717,7 +1665,7 @@ A True Instrumentable Binary Emulation Framework
 
 ---
 
-### 1767. commixproject/commix
+### 1765. commixproject/commix
 
 | 属性 | 信息 |
 |---|---|
@@ -1743,7 +1691,7 @@ Automated All-in-One OS Command Injection Exploitation Tool
 
 ---
 
-### 1768. sooperset/mcp-atlassian
+### 1766. sooperset/mcp-atlassian
 
 | 属性 | 信息 |
 |---|---|
@@ -1769,7 +1717,7 @@ MCP server for Atlassian tools (Confluence, Jira)
 
 ---
 
-### 1769. meta-pytorch/gpt-fast
+### 1767. meta-pytorch/gpt-fast
 
 | 属性 | 信息 |
 |---|---|
@@ -1795,7 +1743,7 @@ Simple and efficient pytorch-native transformer text generation in <1000 LOC of 
 
 ---
 
-### 1770. mindee/doctr
+### 1768. mindee/doctr
 
 | 属性 | 信息 |
 |---|---|
@@ -1821,7 +1769,7 @@ docTR（文档文本识别）- 一个无缝、高性能且可访问的库，用�
 
 ---
 
-### 1771. Akegarasu/lora-scripts
+### 1769. Akegarasu/lora-scripts
 
 | 属性 | 信息 |
 |---|---|
@@ -1847,7 +1795,7 @@ SD 培训师。 LoRA 和 Dreambooth 训练脚本和 GUI 使用 kohya-ss 的训�
 
 ---
 
-### 1772. audreyfeldroy/cookiecutter-pypackage
+### 1770. audreyfeldroy/cookiecutter-pypackage
 
 | 属性 | 信息 |
 |---|---|
@@ -1873,7 +1821,7 @@ Python 包的 Cookiecutter 模板。
 
 ---
 
-### 1773. stephenmcd/mezzanine
+### 1771. stephenmcd/mezzanine
 
 | 属性 | 信息 |
 |---|---|
@@ -1899,7 +1847,7 @@ Django 的 CMS 框架
 
 ---
 
-### 1774. docker/genai-stack
+### 1772. docker/genai-stack
 
 | 属性 | 信息 |
 |---|---|
@@ -1923,7 +1871,7 @@ Langchain + Docker + Neo4j + Ollama
 
 ---
 
-### 1775. Abdess/retrobios
+### 1773. Abdess/retrobios
 
 | 属性 | 信息 |
 |---|---|
@@ -1949,7 +1897,7 @@ Complete BIOS and firmware packs for RetroArch, Batocera, Recalbox, Lakka, Retro
 
 ---
 
-### 1776. fizyr/keras-retinanet
+### 1774. fizyr/keras-retinanet
 
 | 属性 | 信息 |
 |---|---|
@@ -1975,7 +1923,7 @@ RetinaNet 对象检测的 Keras 实现。
 
 ---
 
-### 1777. IAmTomShaw/f1-race-replay
+### 1775. IAmTomShaw/f1-race-replay
 
 | 属性 | 信息 |
 |---|---|
@@ -2001,7 +1949,7 @@ An interactive Formula 1 race visualisation and data analysis tool built with Py
 
 ---
 
-### 1778. RedSiege/EyeWitness
+### 1776. RedSiege/EyeWitness
 
 | 属性 | 信息 |
 |---|---|
@@ -2027,7 +1975,7 @@ EyeWitness 旨在截取网站屏幕截图，提供一些服务器标头信息，
 
 ---
 
-### 1779. agiresearch/AIOS
+### 1777. agiresearch/AIOS
 
 | 属性 | 信息 |
 |---|---|
@@ -2053,7 +2001,7 @@ AIOS：人工智能代理操作系统
 
 ---
 
-### 1780. facundoolano/software-papers
+### 1778. facundoolano/software-papers
 
 | 属性 | 信息 |
 |---|---|
@@ -2079,7 +2027,7 @@ AIOS：人工智能代理操作系统
 
 ---
 
-### 1781. reorx/awesome-chatgpt-api
+### 1779. reorx/awesome-chatgpt-api
 
 | 属性 | 信息 |
 |---|---|
@@ -2105,7 +2053,7 @@ Curated list of apps and tools that not only use the new ChatGPT API, but also a
 
 ---
 
-### 1782. containers/podman-compose
+### 1780. containers/podman-compose
 
 | 属性 | 信息 |
 |---|---|
@@ -2131,7 +2079,7 @@ a script to run docker-compose.yml using podman
 
 ---
 
-### 1783. ReaVNaiL/New-Grad-2024
+### 1781. ReaVNaiL/New-Grad-2024
 
 | 属性 | 信息 |
 |---|---|
@@ -2157,7 +2105,7 @@ a script to run docker-compose.yml using podman
 
 ---
 
-### 1784. jarun/googler
+### 1782. jarun/googler
 
 | 属性 | 信息 |
 |---|---|
@@ -2183,7 +2131,7 @@ a script to run docker-compose.yml using podman
 
 ---
 
-### 1785. snare/voltron
+### 1783. snare/voltron
 
 | 属性 | 信息 |
 |---|---|
@@ -2209,7 +2157,7 @@ A hacky debugger UI for hackers
 
 ---
 
-### 1786. wb14123/seq2seq-couplet
+### 1784. wb14123/seq2seq-couplet
 
 | 属性 | 信息 |
 |---|---|
@@ -2235,7 +2183,7 @@ Play couplet with seq2seq model. 用深度学习对对联。
 
 ---
 
-### 1787. facebookresearch/mmf
+### 1785. facebookresearch/mmf
 
 | 属性 | 信息 |
 |---|---|
@@ -2261,7 +2209,7 @@ Facebook AI Research (FAIR) 的视觉和语言多模态研究模块化框架
 
 ---
 
-### 1788. dpgaspar/Flask-AppBuilder
+### 1786. dpgaspar/Flask-AppBuilder
 
 | 属性 | 信息 |
 |---|---|
@@ -2287,7 +2235,7 @@ Simple and rapid application development framework, built on top of Flask. inclu
 
 ---
 
-### 1789. AgriciDaniel/claude-ads
+### 1787. AgriciDaniel/claude-ads
 
 | 属性 | 信息 |
 |---|---|
@@ -2313,7 +2261,7 @@ Claude Code 的全面付费广告审核和优化技能。对 Google、Meta、You
 
 ---
 
-### 1790. erikbern/ann-benchmarks
+### 1788. erikbern/ann-benchmarks
 
 | 属性 | 信息 |
 |---|---|
@@ -2339,7 +2287,7 @@ Python 中近似最近邻库的基准
 
 ---
 
-### 1791. open-mmlab/mmaction2
+### 1789. open-mmlab/mmaction2
 
 | 属性 | 信息 |
 |---|---|
@@ -2365,7 +2313,7 @@ OpenMMLab 的下一代视频理解工具箱和基准
 
 ---
 
-### 1792. canopyai/Orpheus-TTS
+### 1790. canopyai/Orpheus-TTS
 
 | 属性 | 信息 |
 |---|---|
@@ -2391,7 +2339,7 @@ Towards Human-Sounding Speech
 
 ---
 
-### 1793. CursorTouch/Windows-MCP
+### 1791. CursorTouch/Windows-MCP
 
 | 属性 | 信息 |
 |---|---|
@@ -2417,7 +2365,7 @@ MCP Server for Computer Use in Windows
 
 ---
 
-### 1794. davidhalter/jedi
+### 1792. davidhalter/jedi
 
 | 属性 | 信息 |
 |---|---|
@@ -2443,7 +2391,7 @@ Awesome autocompletion, static analysis and refactoring library for python
 
 ---
 
-### 1795. dwisiswant0/apkleaks
+### 1793. dwisiswant0/apkleaks
 
 | 属性 | 信息 |
 |---|---|
@@ -2469,7 +2417,7 @@ Scanning APK file for URIs, endpoints & secrets.
 
 ---
 
-### 1796. gboeing/osmnx
+### 1794. gboeing/osmnx
 
 | 属性 | 信息 |
 |---|---|
@@ -2495,7 +2443,7 @@ Download, model, analyze, and visualize street networks and other geospatial fea
 
 ---
 
-### 1797. lanmaster53/recon-ng
+### 1795. lanmaster53/recon-ng
 
 | 属性 | 信息 |
 |---|---|
@@ -2521,7 +2469,7 @@ Open Source Intelligence gathering tool aimed at reducing the time spent harvest
 
 ---
 
-### 1798. moranzcw/Computer-Networking-A-Top-Down-Approach-NOTES
+### 1796. moranzcw/Computer-Networking-A-Top-Down-Approach-NOTES
 
 | 属性 | 信息 |
 |---|---|
@@ -2545,7 +2493,7 @@ Open Source Intelligence gathering tool aimed at reducing the time spent harvest
 
 ---
 
-### 1799. neuphonic/neutts
+### 1797. neuphonic/neutts
 
 | 属性 | 信息 |
 |---|---|
@@ -2571,7 +2519,7 @@ Neuphonic 的设备上 TTS 模型
 
 ---
 
-### 1800. cloudtools/troposphere
+### 1798. cloudtools/troposphere
 
 | 属性 | 信息 |
 |---|---|
@@ -2594,6 +2542,58 @@ troposphere - Python library to create AWS CloudFormation descriptions
 
 
 **Topics**：aws-cloudformation, cloudformation, python, python3, troposphere
+
+---
+
+### 1799. fastapi-users/fastapi-users
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/fastapi-users/fastapi-users](https://github.com/fastapi-users/fastapi-users) |
+| ⭐ Stars | 6159 |
+| 🍴 Forks | 505 |
+| 👀 Watchers | 6159 |
+| 📝 Open Issues | 6 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2019-10-05 |
+| 🔄 最后更新 | 2026-06-05 |
+| 📜 License | MIT |
+
+**简介**：
+Ready-to-use and customizable users management for FastAPI
+
+**中文简介**：
+FastAPI 的即用型和可定制用户管理
+
+
+**Topics**：async, asyncio, fastapi, fastapi-users, python, starlette, users
+
+---
+
+### 1800. NullArray/AutoSploit
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/NullArray/AutoSploit](https://github.com/NullArray/AutoSploit) |
+| ⭐ Stars | 5239 |
+| 🍴 Forks | 1187 |
+| 👀 Watchers | 5239 |
+| 📝 Open Issues | 132 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2018-01-30 |
+| 🔄 最后更新 | 2026-06-05 |
+| 📜 License | GPL-3.0 |
+
+**简介**：
+Automated Mass Exploiter
+
+**中文简介**：
+自动大规模利用者
+
+
+**Topics**：automation, exploit, exploitation, metasploit, offsec, python, security, security-tools
 
 ---
 

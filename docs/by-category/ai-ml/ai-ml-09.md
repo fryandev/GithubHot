@@ -1,41 +1,15 @@
 # AI / 机器学习 - 第 9 页
 
 > AI / 机器学习 相关的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **1051** 个项目
+共收录 **1050** 个项目
 （第 9/11 页）
 
 ## 项目列表
 
 
-### 801. thx/gogocode
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/thx/gogocode](https://github.com/thx/gogocode) |
-| ⭐ Stars | 6088 |
-| 🍴 Forks | 462 |
-| 👀 Watchers | 6088 |
-| 📝 Open Issues | 97 |
-| 💻 主语言 | JavaScript |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2021-03-03 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | MIT |
-
-**简介**：
-GoGoCode is a transformer for JavaScript/Typescript/HTML based on AST but providing a more intuitive API.
-
-**中文简介**：
-GoGoCode 是一个基于 AST 的 JavaScript/Typescript/HTML 转换器，但提供了更直观的 API。
-
-
-**Topics**：ast, babel, jscodeshift, recast, vue
-
----
-
-### 802. openai-php/client
+### 801. openai-php/client
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ GoGoCode 是一个基于 AST 的 JavaScript/Typescript/HTML 转换器，但提�
 
 ---
 
-### 803. modelscope/FunClip
+### 802. modelscope/FunClip
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ Open-source, accurate and easy-to-use video speech recognition & clipping tool. 
 
 ---
 
-### 804. online-ml/river
+### 803. online-ml/river
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ Open-source, accurate and easy-to-use video speech recognition & clipping tool. 
 
 ---
 
-### 805. bojone/bert4keras
+### 804. bojone/bert4keras
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ keras 人类变形金刚的实现
 
 ---
 
-### 806. rustformers/llm
+### 805. rustformers/llm
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ keras 人类变形金刚的实现
 
 ---
 
-### 807. kvcache-ai/Mooncake
+### 806. kvcache-ai/Mooncake
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ Mooncake是Moonshot AI提供的领先LLM服务Kimi的服务平台。
 
 ---
 
-### 808. google-deepmind/gemma
+### 807. google-deepmind/gemma
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +191,7 @@ Gemma 开放权 LLM 库，来自 Google DeepMind
 
 ---
 
-### 809. langchain-ai/open-canvas
+### 808. langchain-ai/open-canvas
 
 | 属性 | 信息 |
 |---|---|
@@ -243,7 +217,7 @@ Gemma 开放权 LLM 库，来自 Google DeepMind
 
 ---
 
-### 810. NVIDIA/DALI
+### 809. NVIDIA/DALI
 
 | 属性 | 信息 |
 |---|---|
@@ -269,7 +243,7 @@ GPU 加速库包含高度优化的构建块和用于数据处理的执行引擎�
 
 ---
 
-### 811. su-kaka/gcli2api
+### 810. su-kaka/gcli2api
 
 | 属性 | 信息 |
 |---|---|
@@ -295,7 +269,7 @@ GPU 加速库包含高度优化的构建块和用于数据处理的执行引擎�
 
 ---
 
-### 812. yeemachine/kalidokit
+### 811. yeemachine/kalidokit
 
 | 属性 | 信息 |
 |---|---|
@@ -321,7 +295,7 @@ Blendshape and kinematics calculator for Mediapipe/Tensorflow.js Face, Eyes, Pos
 
 ---
 
-### 813. pytorch/torchtitan
+### 812. pytorch/torchtitan
 
 | 属性 | 信息 |
 |---|---|
@@ -347,7 +321,7 @@ A PyTorch native platform for training generative AI models
 
 ---
 
-### 814. Helicone/helicone
+### 813. Helicone/helicone
 
 | 属性 | 信息 |
 |---|---|
@@ -373,7 +347,7 @@ A PyTorch native platform for training generative AI models
 
 ---
 
-### 815. macanv/BERT-BiLSTM-CRF-NER
+### 814. macanv/BERT-BiLSTM-CRF-NER
 
 | 属性 | 信息 |
 |---|---|
@@ -399,7 +373,7 @@ NER任务的Tensorflow解决方案使用BiLSTM-CRF模型与Google BERT微调和�
 
 ---
 
-### 816. victoresque/pytorch-template
+### 815. victoresque/pytorch-template
 
 | 属性 | 信息 |
 |---|---|
@@ -425,7 +399,7 @@ PyTorch 深度学习项目变得简单。
 
 ---
 
-### 817. lucidrains/x-transformers
+### 816. lucidrains/x-transformers
 
 | 属性 | 信息 |
 |---|---|
@@ -451,7 +425,7 @@ A concise but complete full-attention transformer with a set of promising experi
 
 ---
 
-### 818. yunjey/stargan
+### 817. yunjey/stargan
 
 | 属性 | 信息 |
 |---|---|
@@ -477,7 +451,7 @@ StarGAN - 官方 PyTorch 实施 (CVPR 2018)
 
 ---
 
-### 819. CSAILVision/semantic-segmentation-pytorch
+### 818. CSAILVision/semantic-segmentation-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -503,7 +477,7 @@ Pytorch 在 MIT ADE20K 数据集上实现语义分割/场景解析
 
 ---
 
-### 820. ml-explore/mlx-lm
+### 819. ml-explore/mlx-lm
 
 | 属性 | 信息 |
 |---|---|
@@ -529,7 +503,7 @@ Run LLMs with MLX
 
 ---
 
-### 821. jacobeisenstein/gt-nlp-class
+### 820. jacobeisenstein/gt-nlp-class
 
 | 属性 | 信息 |
 |---|---|
@@ -555,7 +529,7 @@ Course materials for Georgia Tech CS 4650 and 7650, "Natural Language"
 
 ---
 
-### 822. Tianxiaomo/pytorch-YOLOv4
+### 821. Tianxiaomo/pytorch-YOLOv4
 
 | 属性 | 信息 |
 |---|---|
@@ -581,7 +555,7 @@ YOLOv4 的 PyTorch、ONNX 和 TensorRT 实现
 
 ---
 
-### 823. linuxhsj/openclaw-zero-token
+### 822. linuxhsj/openclaw-zero-token
 
 | 属性 | 信息 |
 |---|---|
@@ -607,7 +581,7 @@ OpenClaw：使用所有主要 AI 模型，无需 API 令牌！Claude/ChatGPT/Gem
 
 ---
 
-### 824. gorgonia/gorgonia
+### 823. gorgonia/gorgonia
 
 | 属性 | 信息 |
 |---|---|
@@ -633,7 +607,7 @@ Gorgonia 是一个有助于促进 Go 机器学习的库。
 
 ---
 
-### 825. hudson-and-thames/mlfinlab
+### 824. hudson-and-thames/mlfinlab
 
 | 属性 | 信息 |
 |---|---|
@@ -659,7 +633,7 @@ MlFinLab 通过提供可重复、可解释且易于使用的工具，帮助想�
 
 ---
 
-### 826. Sylinko/Everywhere
+### 825. Sylinko/Everywhere
 
 | 属性 | 信息 |
 |---|---|
@@ -685,7 +659,7 @@ Context-aware AI assistant for your desktop. Ready to respond intelligently, sea
 
 ---
 
-### 827. maximhq/bifrost
+### 826. maximhq/bifrost
 
 | 属性 | 信息 |
 |---|---|
@@ -711,7 +685,7 @@ Fastest enterprise AI gateway (50x faster than LiteLLM) with adaptive load balan
 
 ---
 
-### 828. shibing624/MedicalGPT
+### 827. shibing624/MedicalGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -737,7 +711,7 @@ MedicalGPT：使用 ChatGPT 训练管道训练您自己的医疗 GPT 模型。 �
 
 ---
 
-### 829. lucidrains/DALLE-pytorch
+### 828. lucidrains/DALLE-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -763,7 +737,7 @@ Implementation / replication of DALL-E, OpenAI's Text to Image Transformer, in P
 
 ---
 
-### 830. timesler/facenet-pytorch
+### 829. timesler/facenet-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -789,7 +763,7 @@ Pretrained Pytorch face detection (MTCNN) and facial recognition (InceptionResne
 
 ---
 
-### 831. Turing-Project/WriteGPT
+### 830. Turing-Project/WriteGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -813,7 +787,7 @@ Pretrained Pytorch face detection (MTCNN) and facial recognition (InceptionResne
 
 ---
 
-### 832. google/gemma_pytorch
+### 831. google/gemma_pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -839,7 +813,7 @@ Google Gemma 模型的官方 PyTorch 实现
 
 ---
 
-### 833. jeinlee1991/chinese-llm-benchmark
+### 832. jeinlee1991/chinese-llm-benchmark
 
 | 属性 | 信息 |
 |---|---|
@@ -865,7 +839,7 @@ Google Gemma 模型的官方 PyTorch 实现
 
 ---
 
-### 834. Layout-Parser/layout-parser
+### 833. Layout-Parser/layout-parser
 
 | 属性 | 信息 |
 |---|---|
@@ -891,7 +865,7 @@ A Unified Toolkit for Deep Learning Based Document Image Analysis
 
 ---
 
-### 835. KaiyangZhou/deep-person-reid
+### 834. KaiyangZhou/deep-person-reid
 
 | 属性 | 信息 |
 |---|---|
@@ -917,7 +891,7 @@ Torchreid：PyTorch 中的深度学习人员重新识别。
 
 ---
 
-### 836. probml/pml-book
+### 835. probml/pml-book
 
 | 属性 | 信息 |
 |---|---|
@@ -943,7 +917,7 @@ Torchreid：PyTorch 中的深度学习人员重新识别。
 
 ---
 
-### 837. nilsherzig/LLocalSearch
+### 836. nilsherzig/LLocalSearch
 
 | 属性 | 信息 |
 |---|---|
@@ -969,7 +943,7 @@ LLocalSearch 是一个使用 LLM 代理的完全本地运行的搜索聚合器�
 
 ---
 
-### 838. vllm-project/vllm-omni
+### 837. vllm-project/vllm-omni
 
 | 属性 | 信息 |
 |---|---|
@@ -995,7 +969,7 @@ A framework for efficient model inference with omni-modality models
 
 ---
 
-### 839. google-deepmind/graph_nets
+### 838. google-deepmind/graph_nets
 
 | 属性 | 信息 |
 |---|---|
@@ -1021,7 +995,7 @@ Build Graph Nets in Tensorflow
 
 ---
 
-### 840. aaronwangy/Data-Science-Cheatsheet
+### 839. aaronwangy/Data-Science-Cheatsheet
 
 | 属性 | 信息 |
 |---|---|
@@ -1047,7 +1021,7 @@ A helpful 5-page machine learning cheatsheet to assist with exam reviews, interv
 
 ---
 
-### 841. microsoft/SynapseML
+### 840. microsoft/SynapseML
 
 | 属性 | 信息 |
 |---|---|
@@ -1073,7 +1047,7 @@ Simple and Distributed Machine Learning
 
 ---
 
-### 842. AgentOps-AI/agentops
+### 841. AgentOps-AI/agentops
 
 | 属性 | 信息 |
 |---|---|
@@ -1099,7 +1073,7 @@ Python SDK for AI agent monitoring, LLM cost tracking, benchmarking, and more. I
 
 ---
 
-### 843. meta-pytorch/captum
+### 842. meta-pytorch/captum
 
 | 属性 | 信息 |
 |---|---|
@@ -1125,7 +1099,7 @@ PyTorch 的模型可解释性和理解
 
 ---
 
-### 844. JingyunLiang/SwinIR
+### 843. JingyunLiang/SwinIR
 
 | 属性 | 信息 |
 |---|---|
@@ -1151,7 +1125,7 @@ SwinIR：使用 Swin Transformer 进行图像恢复（官方存储库）
 
 ---
 
-### 845. weiaicunzai/pytorch-cifar100
+### 844. weiaicunzai/pytorch-cifar100
 
 | 属性 | 信息 |
 |---|---|
@@ -1177,7 +1151,7 @@ cifar100上的练习(ResNet, DenseNet, VGG, GoogleNet, InceptionV3, InceptionV4,
 
 ---
 
-### 846. mindcraft-bots/mindcraft
+### 845. mindcraft-bots/mindcraft
 
 | 属性 | 信息 |
 |---|---|
@@ -1203,7 +1177,7 @@ Minecraft AI LLM+Mineflayer
 
 ---
 
-### 847. adongwanai/AgentGuide
+### 846. adongwanai/AgentGuide
 
 | 属性 | 信息 |
 |---|---|
@@ -1229,7 +1203,7 @@ https://adongwanai.github.io/AgentGuide | AI Agent 开发指南 | LangGraph实�
 
 ---
 
-### 848. rasbt/mlxtend
+### 847. rasbt/mlxtend
 
 | 属性 | 信息 |
 |---|---|
@@ -1255,7 +1229,7 @@ A library of extension and helper modules for Python's data analysis and machine
 
 ---
 
-### 849. rllm-org/rllm
+### 848. rllm-org/rllm
 
 | 属性 | 信息 |
 |---|---|
@@ -1281,7 +1255,7 @@ LLM的强化学习民主化
 
 ---
 
-### 850. qubvel/segmentation_models
+### 849. qubvel/segmentation_models
 
 | 属性 | 信息 |
 |---|---|
@@ -1307,7 +1281,7 @@ Segmentation models with pretrained backbones. Keras and TensorFlow Keras.
 
 ---
 
-### 851. TheoKanning/openai-java
+### 850. TheoKanning/openai-java
 
 | 属性 | 信息 |
 |---|---|
@@ -1333,7 +1307,7 @@ Java 中的 OpenAI Api 客户端
 
 ---
 
-### 852. HaujetZhao/CapsWriter-Offline
+### 851. HaujetZhao/CapsWriter-Offline
 
 | 属性 | 信息 |
 |---|---|
@@ -1357,7 +1331,7 @@ PC 端语音输入工具，离线识别，高准确率、低延迟，支持热�
 
 ---
 
-### 853. mdbloice/Augmentor
+### 852. mdbloice/Augmentor
 
 | 属性 | 信息 |
 |---|---|
@@ -1383,7 +1357,7 @@ Image augmentation library in Python for machine learning.
 
 ---
 
-### 854. google/tf-quant-finance
+### 853. google/tf-quant-finance
 
 | 属性 | 信息 |
 |---|---|
@@ -1409,7 +1383,7 @@ High-performance TensorFlow library for quantitative finance.
 
 ---
 
-### 855. ashleve/lightning-hydra-template
+### 854. ashleve/lightning-hydra-template
 
 | 属性 | 信息 |
 |---|---|
@@ -1435,7 +1409,7 @@ PyTorch 闪电 + Hydra。一个非常用户友好的 ML 实验模板。  ⚡🔥
 
 ---
 
-### 856. openvinotoolkit/open_model_zoo
+### 855. openvinotoolkit/open_model_zoo
 
 | 属性 | 信息 |
 |---|---|
@@ -1461,7 +1435,7 @@ Pre-trained Deep Learning models and demos (high quality and extremely fast)
 
 ---
 
-### 857. bbycroft/llm-viz
+### 856. bbycroft/llm-viz
 
 | 属性 | 信息 |
 |---|---|
@@ -1487,7 +1461,7 @@ GPT 式 LLM 的 3D 可视化
 
 ---
 
-### 858. lonePatient/awesome-pretrained-chinese-nlp-models
+### 857. lonePatient/awesome-pretrained-chinese-nlp-models
 
 | 属性 | 信息 |
 |---|---|
@@ -1511,7 +1485,7 @@ Awesome Pretrained Chinese NLP Models，高质量中文预训练模型&大模型
 
 ---
 
-### 859. gaussic/text-classification-cnn-rnn
+### 858. gaussic/text-classification-cnn-rnn
 
 | 属性 | 信息 |
 |---|---|
@@ -1535,7 +1509,7 @@ CNN-RNN中文文本分类，基于TensorFlow
 
 ---
 
-### 860. yanx27/Pointnet_Pointnet2_pytorch
+### 859. yanx27/Pointnet_Pointnet2_pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -1561,7 +1535,7 @@ PointNet 和 PointNet++ 由 pytorch（纯 python）在 ModelNet、ShapeNet 和 S
 
 ---
 
-### 861. tencentmusic/cube-studio
+### 860. tencentmusic/cube-studio
 
 | 属性 | 信息 |
 |---|---|
@@ -1585,7 +1559,7 @@ cube studio开源云原生一站式机器学习/深度学习/大模型AI平台�
 
 ---
 
-### 862. MahmoudAshraf97/whisper-diarization
+### 861. MahmoudAshraf97/whisper-diarization
 
 | 属性 | 信息 |
 |---|---|
@@ -1611,7 +1585,7 @@ Automatic Speech Recognition with Speaker Diarization based on OpenAI Whisper
 
 ---
 
-### 863. Kyubyong/transformer
+### 862. Kyubyong/transformer
 
 | 属性 | 信息 |
 |---|---|
@@ -1637,7 +1611,7 @@ Transformer 的 TensorFlow 实现：您所需要的就是注意力
 
 ---
 
-### 864. ashishpatel26/Tools-to-Design-or-Visualize-Architecture-of-Neural-Network
+### 863. ashishpatel26/Tools-to-Design-or-Visualize-Architecture-of-Neural-Network
 
 | 属性 | 信息 |
 |---|---|
@@ -1663,7 +1637,7 @@ Tools to Design or Visualize Architecture of Neural Network
 
 ---
 
-### 865. facebookresearch/moco
+### 864. facebookresearch/moco
 
 | 属性 | 信息 |
 |---|---|
@@ -1689,7 +1663,7 @@ MoCo 的 PyTorch 实现：https://arxiv.org/abs/1911.05722
 
 ---
 
-### 866. louisfb01/start-machine-learning
+### 865. louisfb01/start-machine-learning
 
 | 属性 | 信息 |
 |---|---|
@@ -1715,7 +1689,7 @@ A complete guide to start and improve in machine learning (ML), artificial intel
 
 ---
 
-### 867. smol-ai/GodMode
+### 866. smol-ai/GodMode
 
 | 属性 | 信息 |
 |---|---|
@@ -1741,7 +1715,7 @@ AI 聊天浏览器：快速、完整的网络应用程序访问 ChatGPT / Claude
 
 ---
 
-### 868. tencentmusic/supersonic
+### 867. tencentmusic/supersonic
 
 | 属性 | 信息 |
 |---|---|
@@ -1767,7 +1741,7 @@ SuperSonic 是下一代 AI+BI 平台，统一了 Chat BI（由 LLM 提供支持�
 
 ---
 
-### 869. bentrevett/pytorch-sentiment-analysis
+### 868. bentrevett/pytorch-sentiment-analysis
 
 | 属性 | 信息 |
 |---|---|
@@ -1793,7 +1767,7 @@ Tutorials on getting started with PyTorch and TorchText for sentiment analysis.
 
 ---
 
-### 870. chiphuyen/dmls-book
+### 869. chiphuyen/dmls-book
 
 | 属性 | 信息 |
 |---|---|
@@ -1819,7 +1793,7 @@ Summaries and resources for Designing Machine Learning Systems book (Chip Huyen,
 
 ---
 
-### 871. pytorch/executorch
+### 870. pytorch/executorch
 
 | 属性 | 信息 |
 |---|---|
@@ -1845,7 +1819,7 @@ On-device AI across mobile, embedded and edge for PyTorch
 
 ---
 
-### 872. david-gpu/srez
+### 871. david-gpu/srez
 
 | 属性 | 信息 |
 |---|---|
@@ -1871,7 +1845,7 @@ Image super-resolution through deep learning
 
 ---
 
-### 873. NVlabs/stylegan2-ada-pytorch
+### 872. NVlabs/stylegan2-ada-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -1897,7 +1871,7 @@ StyleGAN2-ADA - 官方 PyTorch 实现
 
 ---
 
-### 874. clusterzx/paperless-ai
+### 873. clusterzx/paperless-ai
 
 | 属性 | 信息 |
 |---|---|
@@ -1923,7 +1897,7 @@ An automated document analyzer for Paperless-ngx using OpenAI API, Ollama, Deeps
 
 ---
 
-### 875. XiaoMi/mace
+### 874. XiaoMi/mace
 
 | 属性 | 信息 |
 |---|---|
@@ -1949,7 +1923,7 @@ MACE是一个针对移动异构计算平台优化的深度学习推理框架。
 
 ---
 
-### 876. Nyandwi/machine_learning_complete
+### 875. Nyandwi/machine_learning_complete
 
 | 属性 | 信息 |
 |---|---|
@@ -1975,7 +1949,7 @@ A comprehensive machine learning repository containing 30+ notebooks on differen
 
 ---
 
-### 877. sktime/pytorch-forecasting
+### 876. sktime/pytorch-forecasting
 
 | 属性 | 信息 |
 |---|---|
@@ -2001,7 +1975,7 @@ Time series forecasting with PyTorch
 
 ---
 
-### 878. jcjohnson/pytorch-examples
+### 877. jcjohnson/pytorch-examples
 
 | 属性 | 信息 |
 |---|---|
@@ -2027,7 +2001,7 @@ Simple examples to introduce PyTorch
 
 ---
 
-### 879. lyuwenyu/RT-DETR
+### 878. lyuwenyu/RT-DETR
 
 | 属性 | 信息 |
 |---|---|
@@ -2053,7 +2027,7 @@ Simple examples to introduce PyTorch
 
 ---
 
-### 880. flashlight/flashlight
+### 879. flashlight/flashlight
 
 | 属性 | 信息 |
 |---|---|
@@ -2079,7 +2053,7 @@ A C++ standalone library for machine learning
 
 ---
 
-### 881. naganandy/graph-based-deep-learning-literature
+### 880. naganandy/graph-based-deep-learning-literature
 
 | 属性 | 信息 |
 |---|---|
@@ -2105,7 +2079,7 @@ links to conference publications in graph-based deep learning
 
 ---
 
-### 882. opencx-labs/OpenChat
+### 881. opencx-labs/OpenChat
 
 | 属性 | 信息 |
 |---|---|
@@ -2131,7 +2105,7 @@ LLM定制聊天机器人控制台 ⚡
 
 ---
 
-### 883. rapidsai/cuml
+### 882. rapidsai/cuml
 
 | 属性 | 信息 |
 |---|---|
@@ -2157,7 +2131,7 @@ cuML - RAPIDS 机器学习库
 
 ---
 
-### 884. yangjian102621/geekai
+### 883. yangjian102621/geekai
 
 | 属性 | 信息 |
 |---|---|
@@ -2181,7 +2155,7 @@ AI 助手全套开源解决方案，自带运营管理后台，开箱即用。�
 
 ---
 
-### 885. yonggekkk/warp-yg
+### 884. yonggekkk/warp-yg
 
 | 属性 | 信息 |
 |---|---|
@@ -2205,7 +2179,7 @@ warp多功能一键脚本，支持warp-go与wgcf切换，无限生成warp配置�
 
 ---
 
-### 886. developersdigest/llm-answer-engine
+### 885. developersdigest/llm-answer-engine
 
 | 属性 | 信息 |
 |---|---|
@@ -2231,7 +2205,7 @@ Perplexity Inspired Answer Engine
 
 ---
 
-### 887. tensorflow/rust
+### 886. tensorflow/rust
 
 | 属性 | 信息 |
 |---|---|
@@ -2257,7 +2231,7 @@ TensorFlow 的 Rust 语言绑定
 
 ---
 
-### 888. remsky/Kokoro-FastAPI
+### 887. remsky/Kokoro-FastAPI
 
 | 属性 | 信息 |
 |---|---|
@@ -2283,7 +2257,7 @@ Dockerized FastAPI wrapper for Kokoro-82M text-to-speech model w/multiplatform C
 
 ---
 
-### 889. Giskard-AI/giskard-oss
+### 888. Giskard-AI/giskard-oss
 
 | 属性 | 信息 |
 |---|---|
@@ -2309,7 +2283,7 @@ Dockerized FastAPI wrapper for Kokoro-82M text-to-speech model w/multiplatform C
 
 ---
 
-### 890. iCSToCS/CSBook
+### 889. iCSToCS/CSBook
 
 | 属性 | 信息 |
 |---|---|
@@ -2333,7 +2307,7 @@ Dockerized FastAPI wrapper for Kokoro-82M text-to-speech model w/multiplatform C
 
 ---
 
-### 891. 0xeb/TheBigPromptLibrary
+### 890. 0xeb/TheBigPromptLibrary
 
 | 属性 | 信息 |
 |---|---|
@@ -2359,7 +2333,7 @@ A collection of prompts, system prompts and LLM instructions
 
 ---
 
-### 892. AutumnWhj/ChatGPT-wechat-bot
+### 891. AutumnWhj/ChatGPT-wechat-bot
 
 | 属性 | 信息 |
 |---|---|
@@ -2385,7 +2359,7 @@ ChatGPT 微信 https://github.com/AutumnWhj/ChatGPT-wechat-bot
 
 ---
 
-### 893. jasonmayes/Real-Time-Person-Removal
+### 892. jasonmayes/Real-Time-Person-Removal
 
 | 属性 | 信息 |
 |---|---|
@@ -2411,7 +2385,7 @@ Removing people from complex backgrounds in real time using TensorFlow.js in the
 
 ---
 
-### 894. BinRoot/TensorFlow-Book
+### 893. BinRoot/TensorFlow-Book
 
 | 属性 | 信息 |
 |---|---|
@@ -2437,7 +2411,7 @@ Accompanying source code for Machine Learning with TensorFlow. Refer to the book
 
 ---
 
-### 895. u14app/deep-research
+### 894. u14app/deep-research
 
 | 属性 | 信息 |
 |---|---|
@@ -2463,7 +2437,7 @@ Use any LLMs (Large Language Models) for Deep Research. Support SSE API and MCP 
 
 ---
 
-### 896. Michael-A-Kuykendall/shimmy
+### 895. Michael-A-Kuykendall/shimmy
 
 | 属性 | 信息 |
 |---|---|
@@ -2489,7 +2463,7 @@ Use any LLMs (Large Language Models) for Deep Research. Support SSE API and MCP 
 
 ---
 
-### 897. spro/practical-pytorch
+### 896. spro/practical-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -2515,7 +2489,7 @@ Go to https://github.com/pytorch/tutorials - this repo is deprecated and no long
 
 ---
 
-### 898. dsgiitr/d2l-pytorch
+### 897. dsgiitr/d2l-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -2541,7 +2515,7 @@ This project reproduces the book Dive Into Deep Learning (https://d2l.ai/), adap
 
 ---
 
-### 899. LaurentMazare/tch-rs
+### 898. LaurentMazare/tch-rs
 
 | 属性 | 信息 |
 |---|---|
@@ -2567,7 +2541,7 @@ PyTorch 的 C++ api 的 Rust 绑定。
 
 ---
 
-### 900. phodal/understand-prompt
+### 899. phodal/understand-prompt
 
 | 属性 | 信息 |
 |---|---|
@@ -2588,6 +2562,30 @@ PyTorch 的 C++ api 的 Rust 绑定。
 
 
 **Topics**：ai, aigc, chatgpt, github-copilot, stable-diffusion
+
+---
+
+### 900. nextai-translator/bob-plugin-openai-translator
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/nextai-translator/bob-plugin-openai-translator](https://github.com/nextai-translator/bob-plugin-openai-translator) |
+| ⭐ Stars | 5649 |
+| 🍴 Forks | 258 |
+| 👀 Watchers | 5649 |
+| 📝 Open Issues | 7 |
+| 💻 主语言 | TypeScript |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2023-02-19 |
+| 🔄 最后更新 | 2026-06-04 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+基于 LLM 的文本翻译、文本润色、语法纠错 Bob 插件，让我们一起迎接不需要巴别塔的新时代！Licensed under CC BY-NC-SA 4.0
+
+
+
+**Topics**：bobplugin, chatgpt, gpt, openai, translator
 
 ---
 

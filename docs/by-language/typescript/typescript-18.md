@@ -1,9 +1,9 @@
 # 💻 TypeScript 热门项目 - 第 18 页
 
 > 使用 TypeScript 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **1751** 个项目
+共收录 **1752** 个项目
 （第 18/18 页）
 
 ## 项目列表
@@ -1298,6 +1298,30 @@ Towards a More Autonomous Agent System
 
 
 **Topics**：ai-agents, automation, claude-code, cli, codex, event-driven, mcp, nodejs, self-hosted, typescript, workflow
+
+---
+
+### 1752. deepseek-ai/chat-demo
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) |
+| ⭐ Stars | 5490 |
+| 🍴 Forks | 1319 |
+| 👀 Watchers | 5490 |
+| 📝 Open Issues | 1 |
+| 💻 主语言 | TypeScript |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-11-12 |
+| 🔄 最后更新 | 2026-11-27 |
+| 📜 License | MIT |
+
+**简介**：
+Chat Demo
+
+
+
+**Topics**：-
 
 ---
 

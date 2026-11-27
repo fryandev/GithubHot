@@ -1,41 +1,15 @@
 # ⭐⭐ 非常热门 - 第 21 页
 
 > ⭐⭐ 非常热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2006** 个项目
+共收录 **2005** 个项目
 （第 21/21 页）
 
 ## 项目列表
 
 
-### 2001. dockur/macos
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/dockur/macos](https://github.com/dockur/macos) |
-| ⭐ Stars | 20092 |
-| 🍴 Forks | 1003 |
-| 👀 Watchers | 20092 |
-| 📝 Open Issues | 33 |
-| 💻 主语言 | Shell |
-| 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2024-06-02 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | MIT |
-
-**简介**：
-MacOS inside a Docker container.
-
-**中文简介**：
-Docker 容器内的 MacOS。
-
-
-**Topics**：docker, docker-container, mac, macos, macos-virtual-machine, macos-vm, macosx, osx, osx-virtual-machine, virtualization
-
----
-
-### 2002. krisk/Fuse
+### 2001. krisk/Fuse
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ JavaScript 中的轻量级模糊搜索
 
 ---
 
-### 2003. Caldis/Mos
+### 2002. Caldis/Mos
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ JavaScript 中的轻量级模糊搜索
 
 ---
 
-### 2004. antonmedv/fx
+### 2003. antonmedv/fx
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ Terminal JSON viewer & processor
 
 ---
 
-### 2005. Popmotion/popmotion
+### 2004. Popmotion/popmotion
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ Simple animation libraries for delightful user interfaces
 
 ---
 
-### 2006. twpayne/chezmoi
+### 2005. twpayne/chezmoi
 
 | 属性 | 信息 |
 |---|---|

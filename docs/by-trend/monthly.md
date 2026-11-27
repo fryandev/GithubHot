@@ -1,9 +1,9 @@
 # 📉 月飙升榜
 
 > 📉 月飙升榜 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **28** 个项目
+共收录 **29** 个项目
 
 
 ## 项目列表
@@ -57,7 +57,33 @@ Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
 
 ---
 
-### 3. cloudflare/security-audit-skill
+### 3. debpalash/VoiceStudio
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) |
+| ⭐ Stars | 118954 |
+| 🍴 Forks | 13278 |
+| 👀 Watchers | 118954 |
+| 📝 Open Issues | 16 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-04-09 |
+| 🔄 最后更新 | 2026-11-27 |
+| 📜 License | AGPL-3.0 |
+
+**简介**：
+VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+
+**中文简介**：
+用于本地语音克隆、设计、创建、配音和听写桌面应用程序的开源 ElevenLabs 替代方案
+
+
+**Topics**：ai, audiobook, cuda, dubbing, elevenlabs-alternative, huggingface, local-first, mlx, omnivoice-studio, speech-to-text, text-to-speech, transcription, translate, tts, voice-ai, voice-cloning, voice-generation, voicestudio, workflow
+
+---
+
+### 4. cloudflare/security-audit-skill
 
 | 属性 | 信息 |
 |---|---|
@@ -81,7 +107,7 @@ A coding-agent skill for multi-phase security audits with independently verified
 
 ---
 
-### 4. storytold/artcraft
+### 5. storytold/artcraft
 
 | 属性 | 信息 |
 |---|---|
@@ -105,7 +131,7 @@ ArtCraft is an intentional crafting engine for artists, designers, and filmmaker
 
 ---
 
-### 5. pbakaus/impeccable
+### 6. pbakaus/impeccable
 
 | 属性 | 信息 |
 |---|---|
@@ -131,7 +157,7 @@ The design language that makes your AI harness better at design.
 
 ---
 
-### 6. heygen-com/hyperframes
+### 7. heygen-com/hyperframes
 
 | 属性 | 信息 |
 |---|---|
@@ -157,7 +183,7 @@ Write HTML. Render video. Built for agents.
 
 ---
 
-### 7. cathrynlavery/diagram-design
+### 8. cathrynlavery/diagram-design
 
 | 属性 | 信息 |
 |---|---|
@@ -183,7 +209,7 @@ Claude Code 用的 27 种编辑级图表类型。独立的 HTML 与 SVG，没有
 
 ---
 
-### 8. tt-a1i/archify
+### 9. tt-a1i/archify
 
 | 属性 | 信息 |
 |---|---|
@@ -209,7 +235,7 @@ Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flo
 
 ---
 
-### 9. wheresryan22/anatomy
+### 10. wheresryan22/anatomy
 
 | 属性 | 信息 |
 |---|---|
@@ -233,7 +259,7 @@ An agent skill for creating detailed, interactive isometric illustrations of rea
 
 ---
 
-### 10. bilawalsidhu/gods-eye-view
+### 11. bilawalsidhu/gods-eye-view
 
 | 属性 | 信息 |
 |---|---|
@@ -257,7 +283,7 @@ A spy satellite simulator in your browser, except the data is real. Live open so
 
 ---
 
-### 11. NationalSecurityAgency/ghidra
+### 12. NationalSecurityAgency/ghidra
 
 | 属性 | 信息 |
 |---|---|
@@ -283,7 +309,7 @@ Ghidra 是一款软件逆向工程（SRE）框架
 
 ---
 
-### 12. hugohe3/ppt-master
+### 13. hugohe3/ppt-master
 
 | 属性 | 信息 |
 |---|---|
@@ -309,7 +335,7 @@ AI 从任何文档生成真实的、可编辑的 PowerPoint — 原生形状和�
 
 ---
 
-### 13. tashfeenahmed/freellmapi
+### 14. tashfeenahmed/freellmapi
 
 | 属性 | 信息 |
 |---|---|
@@ -335,7 +361,7 @@ OpenAI 兼容代理，将 16 个 LLM 提供商的免费层（约 1.7B 代币/月
 
 ---
 
-### 14. storytold/wordcraft
+### 15. storytold/wordcraft
 
 | 属性 | 信息 |
 |---|---|
@@ -359,7 +385,7 @@ An open-source, clean-room reimplementation of Microsoft Word in pure Rust
 
 ---
 
-### 15. DuarteSantos8/openGym
+### 16. DuarteSantos8/openGym
 
 | 属性 | 信息 |
 |---|---|
@@ -383,7 +409,7 @@ Self-hosted gym & body-weight tracker — plan routines, log workouts (supersets
 
 ---
 
-### 16. deepseek-ai/DeepInfer
+### 17. deepseek-ai/DeepInfer
 
 | 属性 | 信息 |
 |---|---|
@@ -407,7 +433,7 @@ DeepInfer: High-performance, large-scale inference framework for DeepSeek models
 
 ---
 
-### 17. diegosouzapw/OmniRoute
+### 18. diegosouzapw/OmniRoute
 
 | 属性 | 信息 |
 |---|---|
@@ -433,7 +459,7 @@ Never stop coding. Free AI gateway: one endpoint, 160+ providers (50+ free), con
 
 ---
 
-### 18. calesthio/OpenMontage
+### 19. calesthio/OpenMontage
 
 | 属性 | 信息 |
 |---|---|
@@ -459,7 +485,7 @@ World's first open-source, agentic video production system. 12 pipelines, 52 too
 
 ---
 
-### 19. HKUDS/DeepTutor
+### 20. HKUDS/DeepTutor
 
 | 属性 | 信息 |
 |---|---|
@@ -485,7 +511,7 @@ DeepTutor：代理原生、开源的个性化辅导。 https://deeptutor.info/�
 
 ---
 
-### 20. rohitg00/ai-engineering-from-scratch
+### 21. rohitg00/ai-engineering-from-scratch
 
 | 属性 | 信息 |
 |---|---|
@@ -511,7 +537,7 @@ Learn it. Build it. Ship it for others.
 
 ---
 
-### 21. emilkowalski/skills
+### 22. emilkowalski/skills
 
 | 属性 | 信息 |
 |---|---|
@@ -537,7 +563,7 @@ Skills for Designers and Engineers.
 
 ---
 
-### 22. blader/humanizer
+### 23. blader/humanizer
 
 | 属性 | 信息 |
 |---|---|
@@ -563,7 +589,7 @@ Claude Code技能可从文本中消除人工智能生成的书写痕迹
 
 ---
 
-### 23. hypit-ai/hypit
+### 24. hypit-ai/hypit
 
 | 属性 | 信息 |
 |---|---|
@@ -587,7 +613,7 @@ Clone any viral video with AI agents. Not just a script, the whole workflow: swa
 
 ---
 
-### 24. NVIDIA/OpenShell
+### 25. NVIDIA/OpenShell
 
 | 属性 | 信息 |
 |---|---|
@@ -613,7 +639,7 @@ OpenShell 是自主 AI 代理的安全、私有运行时。
 
 ---
 
-### 25. NandhaKishorM/laya
+### 26. NandhaKishorM/laya
 
 | 属性 | 信息 |
 |---|---|
@@ -637,7 +663,7 @@ Non-autoregressive System 1 decision engine. Typed choice, score and yes/no deci
 
 ---
 
-### 26. vorssaint/vorssaint-utils
+### 27. vorssaint/vorssaint-utils
 
 | 属性 | 信息 |
 |---|---|
@@ -661,7 +687,7 @@ Free and open-source macOS menu bar toolkit.
 
 ---
 
-### 27. tester-army/e2e
+### 28. tester-army/e2e
 
 | 属性 | 信息 |
 |---|---|
@@ -685,7 +711,7 @@ Next generation e2e testing framework for web and mobile apps.
 
 ---
 
-### 28. Alishahryar1/free-claude-code
+### 29. Alishahryar1/free-claude-code
 
 | 属性 | 信息 |
 |---|---|

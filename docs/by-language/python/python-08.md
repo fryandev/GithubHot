@@ -1,39 +1,15 @@
 # 💻 Python 热门项目 - 第 8 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2507** 个项目
+共收录 **2508** 个项目
 （第 8/26 页）
 
 ## 项目列表
 
 
-### 701. dreammis/social-auto-upload
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/dreammis/social-auto-upload](https://github.com/dreammis/social-auto-upload) |
-| ⭐ Stars | 12328 |
-| 🍴 Forks | 2162 |
-| 👀 Watchers | 12328 |
-| 📝 Open Issues | 53 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2023-12-04 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | 未知 |
-
-**简介**：
-自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili
-
-
-
-**Topics**：bilibili, douyin, tiktok, xiaohongshu, youtube
-
----
-
-### 702. google/yapf
+### 701. google/yapf
 
 | 属性 | 信息 |
 |---|---|
@@ -59,7 +35,7 @@ Python 文件的格式化程序
 
 ---
 
-### 703. idank/explainshell
+### 702. idank/explainshell
 
 | 属性 | 信息 |
 |---|---|
@@ -85,7 +61,7 @@ match command-line arguments to their help text
 
 ---
 
-### 704. psf/requests-html
+### 703. psf/requests-html
 
 | 属性 | 信息 |
 |---|---|
@@ -111,7 +87,7 @@ Pythonic HTML Parsing for Humans™
 
 ---
 
-### 705. livekit/agents
+### 704. livekit/agents
 
 | 属性 | 信息 |
 |---|---|
@@ -137,7 +113,7 @@ A framework for building realtime voice AI agents 🤖🎙️📹
 
 ---
 
-### 706. s0md3v/Photon
+### 705. s0md3v/Photon
 
 | 属性 | 信息 |
 |---|---|
@@ -163,7 +139,7 @@ Incredibly fast crawler designed for OSINT.
 
 ---
 
-### 707. NevaMind-AI/memU
+### 706. NevaMind-AI/memU
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +165,7 @@ The memory harness for proactive AI agents — structured storage, intent captur
 
 ---
 
-### 708. yutiansut/QUANTAXIS
+### 707. yutiansut/QUANTAXIS
 
 | 属性 | 信息 |
 |---|---|
@@ -213,7 +189,7 @@ QUANTAXIS 支持任务调度 分布式部署的 股票/期货/期权  数据/回
 
 ---
 
-### 709. milesial/Pytorch-UNet
+### 708. milesial/Pytorch-UNet
 
 | 属性 | 信息 |
 |---|---|
@@ -239,7 +215,7 @@ U-Net 的 PyTorch 实现，用于高质量图像的图像语义分割
 
 ---
 
-### 710. ultralytics/yolov3
+### 709. ultralytics/yolov3
 
 | 属性 | 信息 |
 |---|---|
@@ -265,7 +241,7 @@ PyTorch 中的 YOLOv3 > ONNX > CoreML > TFLite
 
 ---
 
-### 711. pwxcoo/chinese-xinhua
+### 710. pwxcoo/chinese-xinhua
 
 | 属性 | 信息 |
 |---|---|
@@ -289,7 +265,7 @@ PyTorch 中的 YOLOv3 > ONNX > CoreML > TFLite
 
 ---
 
-### 712. jacobgil/pytorch-grad-cam
+### 711. jacobgil/pytorch-grad-cam
 
 | 属性 | 信息 |
 |---|---|
@@ -315,7 +291,7 @@ Advanced AI Explainability for computer vision.  Support for CNNs, Vision Transf
 
 ---
 
-### 713. alexta69/metube
+### 712. alexta69/metube
 
 | 属性 | 信息 |
 |---|---|
@@ -341,7 +317,7 @@ Self-hosted video downloader for YouTube and other sites (web UI for youtube-dl 
 
 ---
 
-### 714. robotframework/robotframework
+### 713. robotframework/robotframework
 
 | 属性 | 信息 |
 |---|---|
@@ -367,7 +343,7 @@ Generic automation framework for acceptance testing and RPA
 
 ---
 
-### 715. KittenML/KittenTTS
+### 714. KittenML/KittenTTS
 
 | 属性 | 信息 |
 |---|---|
@@ -393,7 +369,7 @@ Generic automation framework for acceptance testing and RPA
 
 ---
 
-### 716. openai/spinningup
+### 715. openai/spinningup
 
 | 属性 | 信息 |
 |---|---|
@@ -419,7 +395,7 @@ An educational resource to help anyone learn deep reinforcement learning.
 
 ---
 
-### 717. pytorch/tutorials
+### 716. pytorch/tutorials
 
 | 属性 | 信息 |
 |---|---|
@@ -445,7 +421,7 @@ PyTorch 教程。
 
 ---
 
-### 718. hoya012/deep_learning_object_detection
+### 717. hoya012/deep_learning_object_detection
 
 | 属性 | 信息 |
 |---|---|
@@ -471,7 +447,7 @@ A paper list of object detection using deep learning.
 
 ---
 
-### 719. originalankur/maptoposter
+### 718. originalankur/maptoposter
 
 | 属性 | 信息 |
 |---|---|
@@ -497,7 +473,7 @@ Transform your favorite cities into beautiful, minimalist designs. MapToPoster l
 
 ---
 
-### 720. matrix-org/synapse
+### 719. matrix-org/synapse
 
 | 属性 | 信息 |
 |---|---|
@@ -523,7 +499,7 @@ Synapse：用 Python/Twisted 编写的 Matrix 主服务器。
 
 ---
 
-### 721. thuml/Time-Series-Library
+### 720. thuml/Time-Series-Library
 
 | 属性 | 信息 |
 |---|---|
@@ -549,7 +525,7 @@ A Library for Advanced Deep Time Series Models for General Time Series Analysis.
 
 ---
 
-### 722. Azure-Samples/azure-search-openai-demo
+### 721. Azure-Samples/azure-search-openai-demo
 
 | 属性 | 信息 |
 |---|---|
@@ -575,7 +551,7 @@ A sample app for the Retrieval-Augmented Generation pattern running in Azure, us
 
 ---
 
-### 723. TomSchimansky/CustomTkinter
+### 722. TomSchimansky/CustomTkinter
 
 | 属性 | 信息 |
 |---|---|
@@ -601,7 +577,7 @@ A modern and customizable python UI-library based on Tkinter
 
 ---
 
-### 724. sapientinc/HRM
+### 723. sapientinc/HRM
 
 | 属性 | 信息 |
 |---|---|
@@ -627,7 +603,7 @@ Hierarchical Reasoning Model Official Release
 
 ---
 
-### 725. nikopueringer/CorridorKey
+### 724. nikopueringer/CorridorKey
 
 | 属性 | 信息 |
 |---|---|
@@ -653,7 +629,7 @@ Perfect Green Screen Keys
 
 ---
 
-### 726. Physical-Intelligence/openpi
+### 725. Physical-Intelligence/openpi
 
 | 属性 | 信息 |
 |---|---|
@@ -677,7 +653,7 @@ Perfect Green Screen Keys
 
 ---
 
-### 727. Manisso/fsociety
+### 726. Manisso/fsociety
 
 | 属性 | 信息 |
 |---|---|
@@ -703,7 +679,7 @@ fsociety 黑客工具包 – 渗透测试框架
 
 ---
 
-### 728. lllyasviel/stable-diffusion-webui-forge
+### 727. lllyasviel/stable-diffusion-webui-forge
 
 | 属性 | 信息 |
 |---|---|
@@ -727,7 +703,7 @@ fsociety 黑客工具包 – 渗透测试框架
 
 ---
 
-### 729. django-cms/django-cms
+### 728. django-cms/django-cms
 
 | 属性 | 信息 |
 |---|---|
@@ -753,7 +729,7 @@ The easy-to-use and developer-friendly enterprise CMS powered by Django
 
 ---
 
-### 730. dottxt-ai/outlines
+### 729. dottxt-ai/outlines
 
 | 属性 | 信息 |
 |---|---|
@@ -779,7 +755,7 @@ Structured Outputs
 
 ---
 
-### 731. seleniumbase/SeleniumBase
+### 730. seleniumbase/SeleniumBase
 
 | 属性 | 信息 |
 |---|---|
@@ -805,7 +781,7 @@ Structured Outputs
 
 ---
 
-### 732. allenai/allennlp
+### 731. allenai/allennlp
 
 | 属性 | 信息 |
 |---|---|
@@ -831,7 +807,7 @@ An open-source NLP research library, built on PyTorch.
 
 ---
 
-### 733. dwyl/english-words
+### 732. dwyl/english-words
 
 | 属性 | 信息 |
 |---|---|
@@ -857,7 +833,7 @@ An open-source NLP research library, built on PyTorch.
 
 ---
 
-### 734. geerlingguy/ansible-for-devops
+### 733. geerlingguy/ansible-for-devops
 
 | 属性 | 信息 |
 |---|---|
@@ -883,7 +859,7 @@ Ansible for DevOps examples.
 
 ---
 
-### 735. ComposioHQ/awesome-codex-skills
+### 734. ComposioHQ/awesome-codex-skills
 
 | 属性 | 信息 |
 |---|---|
@@ -909,7 +885,7 @@ A curated list of practical Codex skills for automating workflows across the Cod
 
 ---
 
-### 736. microsoft/LoRA
+### 735. microsoft/LoRA
 
 | 属性 | 信息 |
 |---|---|
@@ -935,7 +911,7 @@ loralib 的代码，“LoRA：大型语言模型的低阶适应”的实现
 
 ---
 
-### 737. xmu-xiaoma666/External-Attention-pytorch
+### 736. xmu-xiaoma666/External-Attention-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -961,7 +937,7 @@ loralib 的代码，“LoRA：大型语言模型的低阶适应”的实现
 
 ---
 
-### 738. Arindam200/awesome-ai-apps
+### 737. Arindam200/awesome-ai-apps
 
 | 属性 | 信息 |
 |---|---|
@@ -987,7 +963,7 @@ A collection of projects showcasing RAG, agents, workflows, and other AI use cas
 
 ---
 
-### 739. geldata/gel
+### 738. geldata/gel
 
 | 属性 | 信息 |
 |---|---|
@@ -1013,7 +989,7 @@ Gel 通过现代数据模型、图形查询、身份验证和人工智能解决�
 
 ---
 
-### 740. krishnaik06/The-Grand-Complete-Data-Science-Materials
+### 739. krishnaik06/The-Grand-Complete-Data-Science-Materials
 
 | 属性 | 信息 |
 |---|---|
@@ -1037,7 +1013,7 @@ Gel 通过现代数据模型、图形查询、身份验证和人工智能解决�
 
 ---
 
-### 741. ShishirPatil/gorilla
+### 740. ShishirPatil/gorilla
 
 | 属性 | 信息 |
 |---|---|
@@ -1063,7 +1039,7 @@ Gorilla：训练和评估函数调用（工具调用）的LLM
 
 ---
 
-### 742. Usagi-org/ai-goofish-monitor
+### 741. Usagi-org/ai-goofish-monitor
 
 | 属性 | 信息 |
 |---|---|
@@ -1087,7 +1063,7 @@ Gorilla：训练和评估函数调用（工具调用）的LLM
 
 ---
 
-### 743. guofei9987/blind_watermark
+### 742. guofei9987/blind_watermark
 
 | 属性 | 信息 |
 |---|---|
@@ -1111,7 +1087,7 @@ Blind&Invisible Watermark ，图片盲水印，提取水印无须原图！
 
 ---
 
-### 744. pypa/pip
+### 743. pypa/pip
 
 | 属性 | 信息 |
 |---|---|
@@ -1137,7 +1113,7 @@ Python 包安装程序
 
 ---
 
-### 745. lsdefine/GenericAgent
+### 744. lsdefine/GenericAgent
 
 | 属性 | 信息 |
 |---|---|
@@ -1163,7 +1139,7 @@ Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system
 
 ---
 
-### 746. evilsocket/opensnitch
+### 745. evilsocket/opensnitch
 
 | 属性 | 信息 |
 |---|---|
@@ -1189,7 +1165,7 @@ OpenSnitch 是一个受 Little Snitch 启发的 GNU/Linux 交互式应用程序�
 
 ---
 
-### 747. instaloader/instaloader
+### 746. instaloader/instaloader
 
 | 属性 | 信息 |
 |---|---|
@@ -1215,7 +1191,7 @@ Download pictures (or videos) along with their captions and other metadata from 
 
 ---
 
-### 748. borgbackup/borg
+### 747. borgbackup/borg
 
 | 属性 | 信息 |
 |---|---|
@@ -1241,7 +1217,7 @@ Deduplicating archiver with compression and authenticated encryption.
 
 ---
 
-### 749. 567-labs/instructor
+### 748. 567-labs/instructor
 
 | 属性 | 信息 |
 |---|---|
@@ -1267,7 +1243,7 @@ LLMS 的结构化输出
 
 ---
 
-### 750. ultrafunkamsterdam/undetected-chromedriver
+### 749. ultrafunkamsterdam/undetected-chromedriver
 
 | 属性 | 信息 |
 |---|---|
@@ -1293,7 +1269,7 @@ Custom Selenium Chromedriver | Zero-Config | Passes ALL bot mitigation systems (
 
 ---
 
-### 751. NVlabs/stylegan2
+### 750. NVlabs/stylegan2
 
 | 属性 | 信息 |
 |---|---|
@@ -1319,7 +1295,7 @@ StyleGAN2 - 官方 TensorFlow 实现
 
 ---
 
-### 752. zai-org/CogVideo
+### 751. zai-org/CogVideo
 
 | 属性 | 信息 |
 |---|---|
@@ -1345,7 +1321,7 @@ text and image to video generation: CogVideoX (2024) and CogVideo (ICLR 2023)
 
 ---
 
-### 753. bmaltais/kohya_ss
+### 752. bmaltais/kohya_ss
 
 | 属性 | 信息 |
 |---|---|
@@ -1369,7 +1345,7 @@ text and image to video generation: CogVideoX (2024) and CogVideo (ICLR 2023)
 
 ---
 
-### 754. microsoft/TRELLIS
+### 753. microsoft/TRELLIS
 
 | 属性 | 信息 |
 |---|---|
@@ -1395,7 +1371,7 @@ Official repo for paper "Structured 3D Latents for Scalable and Versatile 3D Gen
 
 ---
 
-### 755. pennersr/django-allauth
+### 754. pennersr/django-allauth
 
 | 属性 | 信息 |
 |---|---|
@@ -1421,7 +1397,7 @@ Integrated set of Django applications addressing authentication, registration, a
 
 ---
 
-### 756. asweigart/pyautogui
+### 755. asweigart/pyautogui
 
 | 属性 | 信息 |
 |---|---|
@@ -1447,7 +1423,7 @@ A cross-platform GUI automation Python module for human beings. Used to programm
 
 ---
 
-### 757. Chainlit/chainlit
+### 756. Chainlit/chainlit
 
 | 属性 | 信息 |
 |---|---|
@@ -1473,7 +1449,7 @@ Build Conversational AI in minutes ⚡️
 
 ---
 
-### 758. miguelgrinberg/flasky
+### 757. miguelgrinberg/flasky
 
 | 属性 | 信息 |
 |---|---|
@@ -1499,7 +1475,7 @@ Companion code to my O'Reilly book "Flask Web Development", second edition.
 
 ---
 
-### 759. sshuttle/sshuttle
+### 758. sshuttle/sshuttle
 
 | 属性 | 信息 |
 |---|---|
@@ -1525,7 +1501,7 @@ Transparent proxy server that works as a poor man's VPN.  Forwards over ssh.  Do
 
 ---
 
-### 760. alicevision/Meshroom
+### 759. alicevision/Meshroom
 
 | 属性 | 信息 |
 |---|---|
@@ -1551,7 +1527,7 @@ Node-based Visual Programming Toolbox
 
 ---
 
-### 761. vipstone/faceai
+### 760. vipstone/faceai
 
 | 属性 | 信息 |
 |---|---|
@@ -1575,7 +1551,7 @@ Node-based Visual Programming Toolbox
 
 ---
 
-### 762. digitalinnovationone/trilha-python-dio
+### 761. digitalinnovationone/trilha-python-dio
 
 | 属性 | 信息 |
 |---|---|
@@ -1599,7 +1575,7 @@ Node-based Visual Programming Toolbox
 
 ---
 
-### 763. lengstrom/fast-style-transfer
+### 762. lengstrom/fast-style-transfer
 
 | 属性 | 信息 |
 |---|---|
@@ -1625,7 +1601,7 @@ TensorFlow CNN for fast style transfer ⚡🖥🎨🖼
 
 ---
 
-### 764. facebookresearch/AnimatedDrawings
+### 763. facebookresearch/AnimatedDrawings
 
 | 属性 | 信息 |
 |---|---|
@@ -1651,7 +1627,7 @@ Code to accompany "A Method for Animating Children's Drawings of the Human Figur
 
 ---
 
-### 765. jbiaojerry/ebook-treasure-chest
+### 764. jbiaojerry/ebook-treasure-chest
 
 | 属性 | 信息 |
 |---|---|
@@ -1675,7 +1651,7 @@ Code to accompany "A Method for Animating Children's Drawings of the Human Figur
 
 ---
 
-### 766. bobeff/open-source-games
+### 765. bobeff/open-source-games
 
 | 属性 | 信息 |
 |---|---|
@@ -1701,7 +1677,7 @@ A list of open source games.
 
 ---
 
-### 767. oppia/oppia
+### 766. oppia/oppia
 
 | 属性 | 信息 |
 |---|---|
@@ -1727,7 +1703,7 @@ A free, online learning platform to make quality education accessible for all.
 
 ---
 
-### 768. The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge
+### 767. The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge
 
 | 属性 | 信息 |
 |---|---|
@@ -1753,7 +1729,7 @@ Pocket Flow：从代码库到教程
 
 ---
 
-### 769. modelscope/DiffSynth-Studio
+### 768. modelscope/DiffSynth-Studio
 
 | 属性 | 信息 |
 |---|---|
@@ -1779,7 +1755,7 @@ Enjoy the magic of Diffusion models!
 
 ---
 
-### 770. LonamiWebs/Telethon
+### 769. LonamiWebs/Telethon
 
 | 属性 | 信息 |
 |---|---|
@@ -1805,7 +1781,7 @@ Pure Python 3 MTProto API Telegram client library, for bots too!
 
 ---
 
-### 771. sqlalchemy/sqlalchemy
+### 770. sqlalchemy/sqlalchemy
 
 | 属性 | 信息 |
 |---|---|
@@ -1831,7 +1807,7 @@ Python 数据库工具包
 
 ---
 
-### 772. mealie-recipes/mealie
+### 771. mealie-recipes/mealie
 
 | 属性 | 信息 |
 |---|---|
@@ -1857,7 +1833,7 @@ Mealie 是一款自托管食谱管理器和膳食计划器，具有 RestAPI 后�
 
 ---
 
-### 773. mvt-project/mvt
+### 772. mvt-project/mvt
 
 | 属性 | 信息 |
 |---|---|
@@ -1883,7 +1859,7 @@ MVT（移动验证工具包）有助于对移动设备进行取证，以发现�
 
 ---
 
-### 774. SigmaHQ/sigma
+### 773. SigmaHQ/sigma
 
 | 属性 | 信息 |
 |---|---|
@@ -1909,7 +1885,7 @@ Main Sigma Rule Repository
 
 ---
 
-### 775. qubvel-org/segmentation_models.pytorch
+### 774. qubvel-org/segmentation_models.pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -1935,7 +1911,7 @@ Semantic segmentation models with 500+ pretrained convolutional and transformer-
 
 ---
 
-### 776. plasma-umass/scalene
+### 775. plasma-umass/scalene
 
 | 属性 | 信息 |
 |---|---|
@@ -1961,7 +1937,7 @@ Scalene：适用于 Python 的高性能、高精度 CPU、GPU 和内存分析器
 
 ---
 
-### 777. dbcli/pgcli
+### 776. dbcli/pgcli
 
 | 属性 | 信息 |
 |---|---|
@@ -1987,7 +1963,7 @@ Postgres CLI with autocompletion and syntax highlighting
 
 ---
 
-### 778. pallets/jinja
+### 777. pallets/jinja
 
 | 属性 | 信息 |
 |---|---|
@@ -2013,7 +1989,7 @@ A very fast and expressive template engine.
 
 ---
 
-### 779. Kludex/starlette
+### 778. Kludex/starlette
 
 | 属性 | 信息 |
 |---|---|
@@ -2039,7 +2015,7 @@ The little ASGI framework that shines. 🌟
 
 ---
 
-### 780. wzdnzd/aggregator
+### 779. wzdnzd/aggregator
 
 | 属性 | 信息 |
 |---|---|
@@ -2065,7 +2041,7 @@ One-stop Proxies Crawling and Aggregation Platform
 
 ---
 
-### 781. tonybeltramelli/pix2code
+### 780. tonybeltramelli/pix2code
 
 | 属性 | 信息 |
 |---|---|
@@ -2091,7 +2067,7 @@ pix2code：从图形用户界面屏幕截图生成代码
 
 ---
 
-### 782. aboul3la/Sublist3r
+### 781. aboul3la/Sublist3r
 
 | 属性 | 信息 |
 |---|---|
@@ -2117,7 +2093,7 @@ Fast subdomains enumeration tool for penetration testers
 
 ---
 
-### 783. nerfstudio-project/nerfstudio
+### 782. nerfstudio-project/nerfstudio
 
 | 属性 | 信息 |
 |---|---|
@@ -2143,7 +2119,7 @@ NeRF 的协作友好工作室
 
 ---
 
-### 784. great-expectations/great_expectations
+### 783. great-expectations/great_expectations
 
 | 属性 | 信息 |
 |---|---|
@@ -2169,7 +2145,7 @@ Always know what to expect from your data.
 
 ---
 
-### 785. openedx/openedx-platform
+### 784. openedx/openedx-platform
 
 | 属性 | 信息 |
 |---|---|
@@ -2195,7 +2171,7 @@ Open edX LMS 和 Studio，为世界各地的教育网站提供支持！
 
 ---
 
-### 786. speechbrain/speechbrain
+### 785. speechbrain/speechbrain
 
 | 属性 | 信息 |
 |---|---|
@@ -2221,7 +2197,7 @@ A PyTorch-based Speech Toolkit
 
 ---
 
-### 787. Tencent-Hunyuan/HunyuanVideo
+### 786. Tencent-Hunyuan/HunyuanVideo
 
 | 属性 | 信息 |
 |---|---|
@@ -2247,7 +2223,7 @@ HunyuanVideo: A Systematic Framework For Large Video Generation Model
 
 ---
 
-### 788. axolotl-ai-cloud/axolotl
+### 787. axolotl-ai-cloud/axolotl
 
 | 属性 | 信息 |
 |---|---|
@@ -2273,7 +2249,7 @@ Go ahead and axolotl questions
 
 ---
 
-### 789. Megvii-BaseDetection/YOLOX
+### 788. Megvii-BaseDetection/YOLOX
 
 | 属性 | 信息 |
 |---|---|
@@ -2299,7 +2275,7 @@ YOLOX是一款高性能无锚定YOLO，超越yolov3~v5，支持MegEngine、ONNX�
 
 ---
 
-### 790. langchain-ai/open_deep_research
+### 789. langchain-ai/open_deep_research
 
 | 属性 | 信息 |
 |---|---|
@@ -2323,7 +2299,7 @@ YOLOX是一款高性能无锚定YOLO，超越yolov3~v5，支持MegEngine、ONNX�
 
 ---
 
-### 791. newren/git-filter-repo
+### 790. newren/git-filter-repo
 
 | 属性 | 信息 |
 |---|---|
@@ -2349,7 +2325,7 @@ Quickly rewrite git repository history (filter-branch replacement)
 
 ---
 
-### 792. shidenggui/easytrader
+### 791. shidenggui/easytrader
 
 | 属性 | 信息 |
 |---|---|
@@ -2373,7 +2349,7 @@ Quickly rewrite git repository history (filter-branch replacement)
 
 ---
 
-### 793. QwenLM/Qwen3-TTS
+### 792. QwenLM/Qwen3-TTS
 
 | 属性 | 信息 |
 |---|---|
@@ -2399,7 +2375,7 @@ Qwen3-TTS是阿里云Qwen团队开发的开源TTS模型系列，支持稳定、�
 
 ---
 
-### 794. Farama-Foundation/Gymnasium
+### 793. Farama-Foundation/Gymnasium
 
 | 属性 | 信息 |
 |---|---|
@@ -2425,7 +2401,7 @@ An API standard for single-agent reinforcement learning environments, with popul
 
 ---
 
-### 795. coleifer/peewee
+### 794. coleifer/peewee
 
 | 属性 | 信息 |
 |---|---|
@@ -2451,7 +2427,7 @@ a small, expressive orm -- supports postgresql, mysql, sqlite
 
 ---
 
-### 796. keephq/keep
+### 795. keephq/keep
 
 | 属性 | 信息 |
 |---|---|
@@ -2477,7 +2453,7 @@ The open-source AIOps and alert management platform
 
 ---
 
-### 797. HKUDS/Vibe-Trading
+### 796. HKUDS/Vibe-Trading
 
 | 属性 | 信息 |
 |---|---|
@@ -2503,7 +2479,7 @@ The open-source AIOps and alert management platform
 
 ---
 
-### 798. datawhalechina/all-in-rag
+### 797. datawhalechina/all-in-rag
 
 | 属性 | 信息 |
 |---|---|
@@ -2529,7 +2505,7 @@ The open-source AIOps and alert management platform
 
 ---
 
-### 799. jopohl/urh
+### 798. jopohl/urh
 
 | 属性 | 信息 |
 |---|---|
@@ -2555,7 +2531,7 @@ Universal Radio Hacker: Investigate Wireless Protocols Like A Boss
 
 ---
 
-### 800. rbgirshick/py-faster-rcnn
+### 799. rbgirshick/py-faster-rcnn
 
 | 属性 | 信息 |
 |---|---|
@@ -2578,6 +2554,32 @@ Faster R-CNN（Python实现）——官方MATLAB版本请参见https://github.co
 
 
 **Topics**：-
+
+---
+
+### 800. h2oai/h2ogpt
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/h2oai/h2ogpt](https://github.com/h2oai/h2ogpt) |
+| ⭐ Stars | 11987 |
+| 🍴 Forks | 1309 |
+| 👀 Watchers | 11987 |
+| 📝 Open Issues | 329 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2023-03-24 |
+| 🔄 最后更新 | 2026-06-03 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+Private chat with local GPT with document, images, video, etc. 100% private, Apache 2.0. Supports oLLaMa, Mixtral, llama.cpp, and more. Demo: https://gpt.h2o.ai/ https://gpt-docs.h2o.ai/
+
+**中文简介**：
+与本地 GPT 进行私密聊天，包含文档、图像、视频等。100% 私密，Apache 2.0。支持 oLLaMa、Mixtral、llama.cpp 等。演示：https://gpt.h2o.ai/ https://gpt-docs.h2o.ai/
+
+
+**Topics**：ai, chatgpt, embeddings, fedramp, generative, gpt, gpt4all, llama2, llm, mixtral, pdf, private, privategpt, vectorstore
 
 ---
 

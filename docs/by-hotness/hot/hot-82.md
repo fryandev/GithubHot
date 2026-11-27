@@ -1,41 +1,15 @@
 # ⭐ 热门 - 第 82 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 82/123 页）
 
 ## 项目列表
 
 
-### 8101. lauragift21/awesome-learning-resources
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/lauragift21/awesome-learning-resources](https://github.com/lauragift21/awesome-learning-resources) |
-| ⭐ Stars | 5737 |
-| 🍴 Forks | 836 |
-| 👀 Watchers | 5737 |
-| 📝 Open Issues | 22 |
-| 💻 主语言 | 未知 |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2018-01-19 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | MIT |
-
-**简介**：
-🔥 Awesome list of resources on Web Development.
-
-**中文简介**：
-🔥 有关 Web 开发的精彩资源列表。
-
-
-**Topics**：ai, awesome-list, css, developer-stories, javascript, machine-learning, open-source, podcast, pwa, serverless, vue
-
----
-
-### 8102. CreditTone/hooker
+### 8101. CreditTone/hooker
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@
 
 ---
 
-### 8103. redux-utilities/redux-actions
+### 8102. redux-utilities/redux-actions
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ Redux 的 Flux 标准操作实用程序。
 
 ---
 
-### 8104. nesbox/TIC-80
+### 8103. nesbox/TIC-80
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ TIC-80 是一款用于制作、玩和分享小游戏的奇幻计算机。
 
 ---
 
-### 8105. busyloop/lolcat
+### 8104. busyloop/lolcat
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ Rainbows and unicorns!
 
 ---
 
-### 8106. go-pay/gopay
+### 8105. go-pay/gopay
 
 | 属性 | 信息 |
 |---|---|
@@ -163,7 +137,7 @@ Rainbows and unicorns!
 
 ---
 
-### 8107. log4js-node/log4js-node
+### 8106. log4js-node/log4js-node
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +163,7 @@ log4js 到 node.js 的端口
 
 ---
 
-### 8108. binance/binance-spot-api-docs
+### 8107. binance/binance-spot-api-docs
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +189,7 @@ Binance Spot API 和 Streams 的官方文档
 
 ---
 
-### 8109. IonicaBizau/git-stats
+### 8108. IonicaBizau/git-stats
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +215,7 @@ Binance Spot API 和 Streams 的官方文档
 
 ---
 
-### 8110. win-acme/win-acme
+### 8109. win-acme/win-acme
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +241,7 @@ Automate SSL/TLS certificates on Windows with ease
 
 ---
 
-### 8111. gboeing/osmnx
+### 8110. gboeing/osmnx
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +267,7 @@ Download, model, analyze, and visualize street networks and other geospatial fea
 
 ---
 
-### 8112. lanmaster53/recon-ng
+### 8111. lanmaster53/recon-ng
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +293,7 @@ Open Source Intelligence gathering tool aimed at reducing the time spent harvest
 
 ---
 
-### 8113. athensresearch/athens
+### 8112. athensresearch/athens
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +319,7 @@ Athens is no longer maintainted. Athens was an open-source, collaborative knowle
 
 ---
 
-### 8114. angular/flex-layout
+### 8113. angular/flex-layout
 
 | 属性 | 信息 |
 |---|---|
@@ -371,7 +345,7 @@ Provides HTML UI layout for Angular applications; using Flexbox and a Responsive
 
 ---
 
-### 8115. andreamazz/AMScrollingNavbar
+### 8114. andreamazz/AMScrollingNavbar
 
 | 属性 | 信息 |
 |---|---|
@@ -397,7 +371,7 @@ Scrollable UINavigationBar that follows the scrolling of a UIScrollView
 
 ---
 
-### 8116. CJex/regulex
+### 8115. CJex/regulex
 
 | 属性 | 信息 |
 |---|---|
@@ -423,7 +397,7 @@ Scrollable UINavigationBar that follows the scrolling of a UIScrollView
 
 ---
 
-### 8117. JakeWharton/u2020
+### 8116. JakeWharton/u2020
 
 | 属性 | 信息 |
 |---|---|
@@ -449,7 +423,7 @@ A sample Android app which showcases advanced usage of Dagger among other open s
 
 ---
 
-### 8118. cmus/cmus
+### 8117. cmus/cmus
 
 | 属性 | 信息 |
 |---|---|
@@ -475,7 +449,7 @@ Small, fast and powerful console music player for Unix-like operating systems.
 
 ---
 
-### 8119. qibaoguang/Spring-Boot-Reference-Guide
+### 8118. qibaoguang/Spring-Boot-Reference-Guide
 
 | 属性 | 信息 |
 |---|---|
@@ -501,7 +475,7 @@ Spring Boot参考指南中文翻译 -《Spring Boot参考指南》
 
 ---
 
-### 8120. bisq-network/bisq
+### 8119. bisq-network/bisq
 
 | 属性 | 信息 |
 |---|---|
@@ -527,7 +501,7 @@ A decentralized bitcoin exchange network
 
 ---
 
-### 8121. google/physical-web
+### 8120. google/physical-web
 
 | 属性 | 信息 |
 |---|---|
@@ -553,7 +527,7 @@ The Physical Web: walk up and use anything
 
 ---
 
-### 8122. mislav/will_paginate
+### 8121. mislav/will_paginate
 
 | 属性 | 信息 |
 |---|---|
@@ -579,7 +553,7 @@ Rails 和其他 Ruby 应用程序的分页库
 
 ---
 
-### 8123. moranzcw/Computer-Networking-A-Top-Down-Approach-NOTES
+### 8122. moranzcw/Computer-Networking-A-Top-Down-Approach-NOTES
 
 | 属性 | 信息 |
 |---|---|
@@ -603,7 +577,7 @@ Rails 和其他 Ruby 应用程序的分页库
 
 ---
 
-### 8124. CaffeineMC/sodium
+### 8123. CaffeineMC/sodium
 
 | 属性 | 信息 |
 |---|---|
@@ -629,7 +603,7 @@ Minecraft 的高性能渲染引擎替代品，可大幅提高帧速率并减少�
 
 ---
 
-### 8125. supertuxkart/stk-code
+### 8124. supertuxkart/stk-code
 
 | 属性 | 信息 |
 |---|---|
@@ -655,7 +629,7 @@ SuperTuxKart 的代码库
 
 ---
 
-### 8126. Kotlin/kotlinx.serialization
+### 8125. Kotlin/kotlinx.serialization
 
 | 属性 | 信息 |
 |---|---|
@@ -681,7 +655,7 @@ Kotlin 多平台/多格式序列化
 
 ---
 
-### 8127. spatie/laravel-activitylog
+### 8126. spatie/laravel-activitylog
 
 | 属性 | 信息 |
 |---|---|
@@ -707,7 +681,7 @@ Log activity inside your Laravel app
 
 ---
 
-### 8128. eranyanay/1m-go-websockets
+### 8127. eranyanay/1m-go-websockets
 
 | 属性 | 信息 |
 |---|---|
@@ -733,7 +707,7 @@ handling 1M websockets connections in Go
 
 ---
 
-### 8129. Neargye/magic_enum
+### 8128. Neargye/magic_enum
 
 | 属性 | 信息 |
 |---|---|
@@ -759,7 +733,7 @@ Static reflection for enums (to string, from string, iteration) for modern C++, 
 
 ---
 
-### 8130. jinzhu/copier
+### 8129. jinzhu/copier
 
 | 属性 | 信息 |
 |---|---|
@@ -785,7 +759,7 @@ golang 的复制器，将值从结构复制到结构等等
 
 ---
 
-### 8131. mcxiaoke/mqtt
+### 8130. mcxiaoke/mqtt
 
 | 属性 | 信息 |
 |---|---|
@@ -809,7 +783,7 @@ MQTT协议3.1.1中文翻译版，IoT，物联网
 
 ---
 
-### 8132. hku-mars/FAST_LIO
+### 8131. hku-mars/FAST_LIO
 
 | 属性 | 信息 |
 |---|---|
@@ -835,7 +809,7 @@ A computationally efficient and robust LiDAR-inertial odometry (LIO) package
 
 ---
 
-### 8133. cinder/Cinder
+### 8132. cinder/Cinder
 
 | 属性 | 信息 |
 |---|---|
@@ -861,7 +835,7 @@ Cinder 是一个社区开发的免费开源库，用于使用 C++ 进行专业�
 
 ---
 
-### 8134. neuphonic/neutts
+### 8133. neuphonic/neutts
 
 | 属性 | 信息 |
 |---|---|
@@ -887,7 +861,7 @@ Neuphonic 的设备上 TTS 模型
 
 ---
 
-### 8135. op7418/CodePilot
+### 8134. op7418/CodePilot
 
 | 属性 | 信息 |
 |---|---|
@@ -913,7 +887,7 @@ A multi-model AI agent desktop client — connect any AI provider, extend with M
 
 ---
 
-### 8136. cloudtools/troposphere
+### 8135. cloudtools/troposphere
 
 | 属性 | 信息 |
 |---|---|
@@ -939,7 +913,7 @@ troposphere - Python library to create AWS CloudFormation descriptions
 
 ---
 
-### 8137. toddmotto/angularjs-styleguide
+### 8136. toddmotto/angularjs-styleguide
 
 | 属性 | 信息 |
 |---|---|
@@ -965,7 +939,7 @@ AngularJS 团队风格指南
 
 ---
 
-### 8138. baomidou/dynamic-datasource
+### 8137. baomidou/dynamic-datasource
 
 | 属性 | 信息 |
 |---|---|
@@ -991,7 +965,7 @@ dynamic datasource for springboot 多数据源 动态数据源 主从分离 读�
 
 ---
 
-### 8139. lervag/vimtex
+### 8138. lervag/vimtex
 
 | 属性 | 信息 |
 |---|---|
@@ -1017,7 +991,7 @@ VimTeX：用于 LaTeX 文件的现代 Vim 和 neovim 文件类型插件。
 
 ---
 
-### 8140. fastapi-users/fastapi-users
+### 8139. fastapi-users/fastapi-users
 
 | 属性 | 信息 |
 |---|---|
@@ -1043,7 +1017,7 @@ FastAPI 的即用型和可定制用户管理
 
 ---
 
-### 8141. stlink-org/stlink
+### 8140. stlink-org/stlink
 
 | 属性 | 信息 |
 |---|---|
@@ -1069,7 +1043,7 @@ Open source STM32 MCU programming toolset
 
 ---
 
-### 8142. mviereck/x11docker
+### 8141. mviereck/x11docker
 
 | 属性 | 信息 |
 |---|---|
@@ -1095,7 +1069,7 @@ Run GUI applications and desktops in docker and podman containers. Focus on secu
 
 ---
 
-### 8143. ganqqwerty/123-Essential-JavaScript-Interview-Questions
+### 8142. ganqqwerty/123-Essential-JavaScript-Interview-Questions
 
 | 属性 | 信息 |
 |---|---|
@@ -1121,7 +1095,7 @@ JavaScript 面试问题
 
 ---
 
-### 8144. Daymychen/art-design-pro
+### 8143. Daymychen/art-design-pro
 
 | 属性 | 信息 |
 |---|---|
@@ -1147,7 +1121,7 @@ A Vue 3 admin dashboard template using Vite + TypeScript + Element Plus | vue3 a
 
 ---
 
-### 8145. NullArray/AutoSploit
+### 8144. NullArray/AutoSploit
 
 | 属性 | 信息 |
 |---|---|
@@ -1173,7 +1147,7 @@ Automated Mass Exploiter
 
 ---
 
-### 8146. DMQ/mvvm
+### 8145. DMQ/mvvm
 
 | 属性 | 信息 |
 |---|---|
@@ -1197,7 +1171,7 @@ Automated Mass Exploiter
 
 ---
 
-### 8147. dtolnay/anyhow
+### 8146. dtolnay/anyhow
 
 | 属性 | 信息 |
 |---|---|
@@ -1223,7 +1197,7 @@ Flexible concrete Error type built on std::error::Error
 
 ---
 
-### 8148. flutterchina/flukit
+### 8147. flutterchina/flukit
 
 | 属性 | 信息 |
 |---|---|
@@ -1249,7 +1223,7 @@ Flexible concrete Error type built on std::error::Error
 
 ---
 
-### 8149. walkccc/CLRS
+### 8148. walkccc/CLRS
 
 | 属性 | 信息 |
 |---|---|
@@ -1275,7 +1249,7 @@ Flexible concrete Error type built on std::error::Error
 
 ---
 
-### 8150. yarolegovich/DiscreteScrollView
+### 8149. yarolegovich/DiscreteScrollView
 
 | 属性 | 信息 |
 |---|---|
@@ -1301,7 +1275,7 @@ A scrollable list of items that centers the current element and provides easy-to
 
 ---
 
-### 8151. rizsotto/Bear
+### 8150. rizsotto/Bear
 
 | 属性 | 信息 |
 |---|---|
@@ -1327,7 +1301,7 @@ Bear 是一个为 clang 工具生成编译数据库的工具。
 
 ---
 
-### 8152. frogermcs/InstaMaterial
+### 8151. frogermcs/InstaMaterial
 
 | 属性 | 信息 |
 |---|---|
@@ -1353,7 +1327,7 @@ Implementation of Instagram with Material Design (originally based on Emmanuel P
 
 ---
 
-### 8153. jakiestfu/Snap.js
+### 8152. jakiestfu/Snap.js
 
 | 属性 | 信息 |
 |---|---|
@@ -1379,7 +1353,7 @@ A Library for creating beautiful mobile shelfs in Javascript (Facebook and Path 
 
 ---
 
-### 8154. sebastianbergmann/environment
+### 8153. sebastianbergmann/environment
 
 | 属性 | 信息 |
 |---|---|
@@ -1405,7 +1379,7 @@ Provides functionality that helps writing PHP code that has runtime-specific exe
 
 ---
 
-### 8155. upspin/upspin
+### 8154. upspin/upspin
 
 | 属性 | 信息 |
 |---|---|
@@ -1431,7 +1405,7 @@ Upspin：一个为每个人的一切命名的框架。
 
 ---
 
-### 8156. killbill/killbill
+### 8155. killbill/killbill
 
 | 属性 | 信息 |
 |---|---|
@@ -1457,7 +1431,7 @@ Open-Source Subscription Billing & Payments Platform
 
 ---
 
-### 8157. dariusk/corpora
+### 8156. dariusk/corpora
 
 | 属性 | 信息 |
 |---|---|
@@ -1483,7 +1457,7 @@ A collection of small corpuses of interesting data for the creation of bots and 
 
 ---
 
-### 8158. gotson/komga
+### 8157. gotson/komga
 
 | 属性 | 信息 |
 |---|---|
@@ -1509,7 +1483,7 @@ Media server for comics/mangas/BDs/magazines/eBooks with API, OPDS, Kobo Sync an
 
 ---
 
-### 8159. yaelwrites/Big-Ass-Data-Broker-Opt-Out-List
+### 8158. yaelwrites/Big-Ass-Data-Broker-Opt-Out-List
 
 | 属性 | 信息 |
 |---|---|
@@ -1533,7 +1507,7 @@ Media server for comics/mangas/BDs/magazines/eBooks with API, OPDS, Kobo Sync an
 
 ---
 
-### 8160. ros2/ros2
+### 8159. ros2/ros2
 
 | 属性 | 信息 |
 |---|---|
@@ -1559,7 +1533,7 @@ The Robot Operating System, is a meta operating system for robots.
 
 ---
 
-### 8161. papercups-io/papercups
+### 8160. papercups-io/papercups
 
 | 属性 | 信息 |
 |---|---|
@@ -1585,7 +1559,7 @@ Open-source live customer chat
 
 ---
 
-### 8162. OpenShot/openshot-qt
+### 8161. OpenShot/openshot-qt
 
 | 属性 | 信息 |
 |---|---|
@@ -1611,7 +1585,7 @@ OpenShot Video Editor 是一款屡获殊荣的免费开源视频编辑器，适�
 
 ---
 
-### 8163. eatmoreapple/openwechat
+### 8162. eatmoreapple/openwechat
 
 | 属性 | 信息 |
 |---|---|
@@ -1635,7 +1609,7 @@ golang微信SDK
 
 ---
 
-### 8164. google/bbr
+### 8163. google/bbr
 
 | 属性 | 信息 |
 |---|---|
@@ -1659,7 +1633,7 @@ golang微信SDK
 
 ---
 
-### 8165. datreeio/datree
+### 8164. datreeio/datree
 
 | 属性 | 信息 |
 |---|---|
@@ -1685,7 +1659,7 @@ Prevent Kubernetes misconfigurations from reaching production (again 😤 )! Fro
 
 ---
 
-### 8166. kokke/tiny-AES-c
+### 8165. kokke/tiny-AES-c
 
 | 属性 | 信息 |
 |---|---|
@@ -1711,7 +1685,7 @@ Small portable AES128/192/256 in C
 
 ---
 
-### 8167. Archmage83/tvapk
+### 8166. Archmage83/tvapk
 
 | 属性 | 信息 |
 |---|---|
@@ -1735,7 +1709,7 @@ Small portable AES128/192/256 in C
 
 ---
 
-### 8168. cteamx/Thief
+### 8167. cteamx/Thief
 
 | 属性 | 信息 |
 |---|---|
@@ -1759,7 +1733,7 @@ Small portable AES128/192/256 in C
 
 ---
 
-### 8169. exyte/Macaw
+### 8168. exyte/Macaw
 
 | 属性 | 信息 |
 |---|---|
@@ -1785,7 +1759,7 @@ Powerful and easy-to-use vector graphics Swift library with SVG support
 
 ---
 
-### 8170. saghen/blink.cmp
+### 8169. saghen/blink.cmp
 
 | 属性 | 信息 |
 |---|---|
@@ -1811,7 +1785,7 @@ Performant, batteries-included completion plugin for Neovim
 
 ---
 
-### 8171. tailwindlabs/tailwindcss-typography
+### 8170. tailwindlabs/tailwindcss-typography
 
 | 属性 | 信息 |
 |---|---|
@@ -1837,7 +1811,7 @@ Beautiful typographic defaults for HTML you don't control.
 
 ---
 
-### 8172. ddy-ddy/cs-408
+### 8171. ddy-ddy/cs-408
 
 | 属性 | 信息 |
 |---|---|
@@ -1861,7 +1835,7 @@ Beautiful typographic defaults for HTML you don't control.
 
 ---
 
-### 8173. sysadminsmedia/homebox
+### 8172. sysadminsmedia/homebox
 
 | 属性 | 信息 |
 |---|---|
@@ -1887,7 +1861,7 @@ HomeBox 的延续，为家庭用户构建的库存和组织系统
 
 ---
 
-### 8174. elceef/dnstwist
+### 8173. elceef/dnstwist
 
 | 属性 | 信息 |
 |---|---|
@@ -1913,7 +1887,7 @@ Domain name permutation engine for detecting homograph phishing attacks, typo sq
 
 ---
 
-### 8175. ribot/android-guidelines
+### 8174. ribot/android-guidelines
 
 | 属性 | 信息 |
 |---|---|
@@ -1939,7 +1913,7 @@ Architecture and code guidelines we use at ribot when developing for Android
 
 ---
 
-### 8176. lifei6671/interview-go
+### 8175. lifei6671/interview-go
 
 | 属性 | 信息 |
 |---|---|
@@ -1963,7 +1937,7 @@ golang面试题集合https://interview.disign.me/
 
 ---
 
-### 8177. cucumber/cucumber-js
+### 8176. cucumber/cucumber-js
 
 | 属性 | 信息 |
 |---|---|
@@ -1989,7 +1963,7 @@ Cucumber for JavaScript
 
 ---
 
-### 8178. apptension/developer-handbook
+### 8177. apptension/developer-handbook
 
 | 属性 | 信息 |
 |---|---|
@@ -2015,7 +1989,7 @@ An opinionated guide on how to become a professional Web/Mobile App Developer.
 
 ---
 
-### 8179. ikaijua/Awesome-AITools
+### 8178. ikaijua/Awesome-AITools
 
 | 属性 | 信息 |
 |---|---|
@@ -2041,7 +2015,7 @@ Collection of AI-related utilities. Welcome to submit pull requests /收藏AI相
 
 ---
 
-### 8180. t3-oss/create-t3-turbo
+### 8179. t3-oss/create-t3-turbo
 
 | 属性 | 信息 |
 |---|---|
@@ -2067,7 +2041,7 @@ Clean and simple starter repo using the T3 Stack along with Expo React Native
 
 ---
 
-### 8181. BrambleXu/pydata-notebook
+### 8180. BrambleXu/pydata-notebook
 
 | 属性 | 信息 |
 |---|---|
@@ -2091,7 +2065,7 @@ Clean and simple starter repo using the T3 Stack along with Expo React Native
 
 ---
 
-### 8182. fuzhengwei/small-spring
+### 8181. fuzhengwei/small-spring
 
 | 属性 | 信息 |
 |---|---|
@@ -2115,7 +2089,7 @@ Clean and simple starter repo using the T3 Stack along with Expo React Native
 
 ---
 
-### 8183. google/ios-webkit-debug-proxy
+### 8182. google/ios-webkit-debug-proxy
 
 | 属性 | 信息 |
 |---|---|
@@ -2141,7 +2115,7 @@ A DevTools proxy (Chrome Remote Debugging Protocol) for iOS devices (Safari Remo
 
 ---
 
-### 8184. ChartsCSS/charts.css
+### 8183. ChartsCSS/charts.css
 
 | 属性 | 信息 |
 |---|---|
@@ -2167,7 +2141,7 @@ Open source CSS framework for data visualization.
 
 ---
 
-### 8185. EdOverflow/can-i-take-over-xyz
+### 8184. EdOverflow/can-i-take-over-xyz
 
 | 属性 | 信息 |
 |---|---|
@@ -2193,7 +2167,7 @@ Open source CSS framework for data visualization.
 
 ---
 
-### 8186. princeton-nlp/tree-of-thought-llm
+### 8185. princeton-nlp/tree-of-thought-llm
 
 | 属性 | 信息 |
 |---|---|
@@ -2219,7 +2193,7 @@ Open source CSS framework for data visualization.
 
 ---
 
-### 8187. affinelayer/pix2pix-tensorflow
+### 8186. affinelayer/pix2pix-tensorflow
 
 | 属性 | 信息 |
 |---|---|
@@ -2245,7 +2219,7 @@ Tensorflow port of Image-to-Image Translation with Conditional Adversarial Nets 
 
 ---
 
-### 8188. ChilliCream/graphql-platform
+### 8187. ChilliCream/graphql-platform
 
 | 属性 | 信息 |
 |---|---|
@@ -2271,7 +2245,7 @@ Welcome to the home of the Hot Chocolate GraphQL server for .NET, the Strawberry
 
 ---
 
-### 8189. petyosi/react-virtuoso
+### 8188. petyosi/react-virtuoso
 
 | 属性 | 信息 |
 |---|---|
@@ -2297,7 +2271,7 @@ React 最强大的虚拟列表组件
 
 ---
 
-### 8190. TencentCloud/CubeSandbox
+### 8189. TencentCloud/CubeSandbox
 
 | 属性 | 信息 |
 |---|---|
@@ -2323,7 +2297,7 @@ Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.
 
 ---
 
-### 8191. navdeep-G/samplemod
+### 8190. navdeep-G/samplemod
 
 | 属性 | 信息 |
 |---|---|
@@ -2347,7 +2321,7 @@ Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.
 
 ---
 
-### 8192. youlookwhat/CloudReader
+### 8191. youlookwhat/CloudReader
 
 | 属性 | 信息 |
 |---|---|
@@ -2373,7 +2347,7 @@ Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.
 
 ---
 
-### 8193. dokan-dev/dokany
+### 8192. dokan-dev/dokany
 
 | 属性 | 信息 |
 |---|---|
@@ -2399,7 +2373,7 @@ User mode file system library for windows with FUSE Wrapper
 
 ---
 
-### 8194. apertureless/vue-chartjs
+### 8193. apertureless/vue-chartjs
 
 | 属性 | 信息 |
 |---|---|
@@ -2425,7 +2399,7 @@ User mode file system library for windows with FUSE Wrapper
 
 ---
 
-### 8195. raulriera/TextFieldEffects
+### 8194. raulriera/TextFieldEffects
 
 | 属性 | 信息 |
 |---|---|
@@ -2451,7 +2425,7 @@ Custom UITextFields effects inspired by Codrops, built using Swift
 
 ---
 
-### 8196. Ceelog/DictionaryByGPT4
+### 8195. Ceelog/DictionaryByGPT4
 
 | 属性 | 信息 |
 |---|---|
@@ -2475,7 +2449,7 @@ Custom UITextFields effects inspired by Codrops, built using Swift
 
 ---
 
-### 8197. codesandbox/sandpack
+### 8196. codesandbox/sandpack
 
 | 属性 | 信息 |
 |---|---|
@@ -2501,7 +2475,7 @@ A component toolkit for creating live-running code editing experiences, using th
 
 ---
 
-### 8198. rust-lang/futures-rs
+### 8197. rust-lang/futures-rs
 
 | 属性 | 信息 |
 |---|---|
@@ -2527,7 +2501,7 @@ Rust 中的零成本异步编程
 
 ---
 
-### 8199. phpseclib/phpseclib
+### 8198. phpseclib/phpseclib
 
 | 属性 | 信息 |
 |---|---|
@@ -2553,7 +2527,7 @@ PHP 安全通信库
 
 ---
 
-### 8200. LeDragoX/Win-Debloat-Tools
+### 8199. LeDragoX/Win-Debloat-Tools
 
 | 属性 | 信息 |
 |---|---|
@@ -2576,6 +2550,32 @@ Re-imagining Windows like a minimal OS install, already debloated with minimal i
 
 
 **Topics**：bloatware-removal, chocolatey, gui-application, powershell, powershell-scripts, software-installation, tweaks, virus-scanning, windows, windows-10-debloat, windows-11-debloat, windows-debloat, winget
+
+---
+
+### 8200. nanopb/nanopb
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/nanopb/nanopb](https://github.com/nanopb/nanopb) |
+| ⭐ Stars | 5428 |
+| 🍴 Forks | 1024 |
+| 👀 Watchers | 5428 |
+| 📝 Open Issues | 79 |
+| 💻 主语言 | C |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2015-04-29 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | Zlib |
+
+**简介**：
+Protocol Buffers with small code size
+
+**中文简介**：
+代码大小较小的 Protocol Buffer
+
+
+**Topics**：c, embedded, embedded-c, nanopb, protocol-buffers
 
 ---
 

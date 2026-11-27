@@ -1,67 +1,15 @@
 # 💻 Python 热门项目 - 第 22 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2507** 个项目
+共收录 **2508** 个项目
 （第 22/26 页）
 
 ## 项目列表
 
 
-### 2101. permitio/opal
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/permitio/opal](https://github.com/permitio/opal) |
-| ⭐ Stars | 5458 |
-| 🍴 Forks | 284 |
-| 👀 Watchers | 5458 |
-| 📝 Open Issues | 100 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2021-02-14 |
-| 🔄 最后更新 | 2026-06-05 |
-| 📜 License | Apache-2.0 |
-
-**简介**：
-Policy and data administration, distribution, and real-time updates on top of Policy Agents (OPA, Cedar, ...)
-
-**中文简介**：
-基于策略代理（OPA、Cedar 等）的策略和数据管理、分发和实时更新
-
-
-**Topics**：authorization, cedar, hacktoberfest, microservices, opa, opal, open-policy-agent, openfga, policy, policy-as-code, pubsub, realtime, websocket
-
----
-
-### 2102. wkentaro/gdown
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/wkentaro/gdown](https://github.com/wkentaro/gdown) |
-| ⭐ Stars | 5285 |
-| 🍴 Forks | 417 |
-| 👀 Watchers | 5285 |
-| 📝 Open Issues | 0 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2015-10-17 |
-| 🔄 最后更新 | 2026-06-05 |
-| 📜 License | MIT |
-
-**简介**：
-Google Drive public file downloader when curl/wget fails.
-
-**中文简介**：
-当curl/wget 失败时，Google Drive 公共文件下载器。
-
-
-**Topics**：curl, download, downloader, google-drive, python, wget
-
----
-
-### 2103. openinterpreter/01
+### 2101. openinterpreter/01
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +35,7 @@ The #1 open-source voice interface for desktop, mobile, and ESP32 chips.
 
 ---
 
-### 2104. prompt-toolkit/ptpython
+### 2102. prompt-toolkit/ptpython
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +61,7 @@ A better Python REPL
 
 ---
 
-### 2105. NVIDIA-AI-IOT/torch2trt
+### 2103. NVIDIA-AI-IOT/torch2trt
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +87,7 @@ An easy to use PyTorch to TensorRT converter
 
 ---
 
-### 2106. microsoft/SkillOpt
+### 2104. microsoft/SkillOpt
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +113,7 @@ SkillOpt 是一个文本空间优化器，通过轨迹驱动的编辑、验证�
 
 ---
 
-### 2107. sweetice/Deep-reinforcement-learning-with-pytorch
+### 2105. sweetice/Deep-reinforcement-learning-with-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +139,7 @@ PyTorch 实现 DQN、AC、ACER、A2C、A3C、PG、DDPG、TRPO、PPO、SAC、TD3 
 
 ---
 
-### 2108. roboflow/sports
+### 2106. roboflow/sports
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +165,7 @@ computer vision and sports
 
 ---
 
-### 2109. humphd/have-fun-with-machine-learning
+### 2107. humphd/have-fun-with-machine-learning
 
 | 属性 | 信息 |
 |---|---|
@@ -243,7 +191,7 @@ An absolute beginner's guide to Machine Learning and Image Classification with N
 
 ---
 
-### 2110. Mai-with-u/MaiBot
+### 2108. Mai-with-u/MaiBot
 
 | 属性 | 信息 |
 |---|---|
@@ -269,7 +217,7 @@ MaiSaka 是一位基于LLM的智能代理，它是一种数字生命形式，致
 
 ---
 
-### 2111. CharlesPikachu/musicdl
+### 2109. CharlesPikachu/musicdl
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +241,7 @@ Musicdl: A lightweight music downloader written in pure python. (轻量级无损
 
 ---
 
-### 2112. AutoGPTQ/AutoGPTQ
+### 2110. AutoGPTQ/AutoGPTQ
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +267,7 @@ An easy-to-use LLMs quantization package with user-friendly apis, based on GPTQ 
 
 ---
 
-### 2113. hluwa/frida-dexdump
+### 2111. hluwa/frida-dexdump
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +293,7 @@ frida 工具，可将 dex 转储到内存中，以支持安全工程师分析恶
 
 ---
 
-### 2114. facebookresearch/sapiens
+### 2112. facebookresearch/sapiens
 
 | 属性 | 信息 |
 |---|---|
@@ -371,7 +319,7 @@ High-resolution models for human tasks.
 
 ---
 
-### 2115. GreaterWMS/GreaterWMS
+### 2113. GreaterWMS/GreaterWMS
 
 | 属性 | 信息 |
 |---|---|
@@ -397,7 +345,7 @@ This Inventory management system is the currently Ford Asia Pacific after-sales 
 
 ---
 
-### 2116. layumi/Person_reID_baseline_pytorch
+### 2114. layumi/Person_reID_baseline_pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -423,7 +371,7 @@ This Inventory management system is the currently Ford Asia Pacific after-sales 
 
 ---
 
-### 2117. zq1997/deepin-wine
+### 2115. zq1997/deepin-wine
 
 | 属性 | 信息 |
 |---|---|
@@ -447,7 +395,7 @@ This Inventory management system is the currently Ford Asia Pacific after-sales 
 
 ---
 
-### 2118. davidhalter/jedi-vim
+### 2116. davidhalter/jedi-vim
 
 | 属性 | 信息 |
 |---|---|
@@ -473,7 +421,7 @@ Using the jedi autocompletion library for VIM.
 
 ---
 
-### 2119. khast3x/h8mail
+### 2117. khast3x/h8mail
 
 | 属性 | 信息 |
 |---|---|
@@ -499,7 +447,7 @@ Email OSINT & Password breach hunting tool, locally or using premium services. S
 
 ---
 
-### 2120. transformerlab/transformerlab-app
+### 2118. transformerlab/transformerlab-app
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +473,7 @@ The open source research environment for AI researchers to seamlessly train, eva
 
 ---
 
-### 2121. Lyken17/pytorch-OpCounter
+### 2119. Lyken17/pytorch-OpCounter
 
 | 属性 | 信息 |
 |---|---|
@@ -551,7 +499,7 @@ Count the MACs / FLOPs of your PyTorch model.
 
 ---
 
-### 2122. newton-physics/newton
+### 2120. newton-physics/newton
 
 | 属性 | 信息 |
 |---|---|
@@ -577,7 +525,7 @@ An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp
 
 ---
 
-### 2123. navdeep-G/setup.py
+### 2121. navdeep-G/setup.py
 
 | 属性 | 信息 |
 |---|---|
@@ -603,7 +551,7 @@ An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp
 
 ---
 
-### 2124. open-mmlab/mmocr
+### 2122. open-mmlab/mmocr
 
 | 属性 | 信息 |
 |---|---|
@@ -629,7 +577,7 @@ OpenMMLab 文本检测、识别和理解工具箱
 
 ---
 
-### 2125. xlite-dev/Awesome-LLM-Inference
+### 2123. xlite-dev/Awesome-LLM-Inference
 
 | 属性 | 信息 |
 |---|---|
@@ -655,7 +603,7 @@ OpenMMLab 文本检测、识别和理解工具箱
 
 ---
 
-### 2126. python-jsonschema/jsonschema
+### 2124. python-jsonschema/jsonschema
 
 | 属性 | 信息 |
 |---|---|
@@ -681,7 +629,7 @@ Python 的 JSON Schema 规范的实现
 
 ---
 
-### 2127. ModelEngine-Group/nexent
+### 2125. ModelEngine-Group/nexent
 
 | 属性 | 信息 |
 |---|---|
@@ -707,7 +655,7 @@ Nexent 是一个零代码平台，用于使用 Harness Engineering 原理（统�
 
 ---
 
-### 2128. CollegesChat/university-information
+### 2126. CollegesChat/university-information
 
 | 属性 | 信息 |
 |---|---|
@@ -731,7 +679,7 @@ Nexent 是一个零代码平台，用于使用 Harness Engineering 原理（统�
 
 ---
 
-### 2129. philz1337x/clarity-upscaler
+### 2127. philz1337x/clarity-upscaler
 
 | 属性 | 信息 |
 |---|---|
@@ -757,7 +705,7 @@ Clarity AI | AI Image Upscaler & Enhancer - free and open-source Magnific Altern
 
 ---
 
-### 2130. SublimeCodeIntel/SublimeCodeIntel
+### 2128. SublimeCodeIntel/SublimeCodeIntel
 
 | 属性 | 信息 |
 |---|---|
@@ -783,7 +731,7 @@ Clarity AI | AI Image Upscaler & Enhancer - free and open-source Magnific Altern
 
 ---
 
-### 2131. benedekrozemberczki/awesome-graph-classification
+### 2129. benedekrozemberczki/awesome-graph-classification
 
 | 属性 | 信息 |
 |---|---|
@@ -809,7 +757,7 @@ A collection of important graph embedding, classification and representation lea
 
 ---
 
-### 2132. shinnytech/tqsdk-python
+### 2130. shinnytech/tqsdk-python
 
 | 属性 | 信息 |
 |---|---|
@@ -833,7 +781,7 @@ A collection of important graph embedding, classification and representation lea
 
 ---
 
-### 2133. cookiecutter-flask/cookiecutter-flask
+### 2131. cookiecutter-flask/cookiecutter-flask
 
 | 属性 | 信息 |
 |---|---|
@@ -859,7 +807,7 @@ A flask template with Bootstrap, asset bundling+minification with webpack, start
 
 ---
 
-### 2134. BIT-DataLab/Edit-Banana
+### 2132. BIT-DataLab/Edit-Banana
 
 | 属性 | 信息 |
 |---|---|
@@ -885,7 +833,7 @@ Edit Banana：将统计格式转换为可编辑的框架。
 
 ---
 
-### 2135. ct-Open-Source/tuya-convert
+### 2133. ct-Open-Source/tuya-convert
 
 | 属性 | 信息 |
 |---|---|
@@ -911,7 +859,7 @@ A collection of scripts to flash Tuya IoT devices to alternative firmwares
 
 ---
 
-### 2136. jacob-bd/notebooklm-mcp-cli
+### 2134. jacob-bd/notebooklm-mcp-cli
 
 | 属性 | 信息 |
 |---|---|
@@ -935,7 +883,7 @@ A collection of scripts to flash Tuya IoT devices to alternative firmwares
 
 ---
 
-### 2137. google/google-ctf
+### 2135. google/google-ctf
 
 | 属性 | 信息 |
 |---|---|
@@ -961,7 +909,7 @@ Google CTF
 
 ---
 
-### 2138. Bogdanp/dramatiq
+### 2136. Bogdanp/dramatiq
 
 | 属性 | 信息 |
 |---|---|
@@ -987,7 +935,7 @@ A fast and reliable background task processing library for Python 3.
 
 ---
 
-### 2139. spotify/basic-pitch
+### 2137. spotify/basic-pitch
 
 | 属性 | 信息 |
 |---|---|
@@ -1013,7 +961,7 @@ A lightweight yet powerful audio-to-MIDI converter with pitch bend detection
 
 ---
 
-### 2140. salesforce/CodeGen
+### 2138. salesforce/CodeGen
 
 | 属性 | 信息 |
 |---|---|
@@ -1039,7 +987,7 @@ CodeGen 是一系列用于程序综合的开源模型。在 TPU-v4 上进行训�
 
 ---
 
-### 2141. InternLM/xtuner
+### 2139. InternLM/xtuner
 
 | 属性 | 信息 |
 |---|---|
@@ -1065,7 +1013,7 @@ A Next-Generation Training Engine Built for Ultra-Large MoE Models
 
 ---
 
-### 2142. Blaizzy/mlx-vlm
+### 2140. Blaizzy/mlx-vlm
 
 | 属性 | 信息 |
 |---|---|
@@ -1091,7 +1039,7 @@ MLX-VLM 是一个使用 MLX 在 Mac 上推理和微调视觉语言模型 (VLM) �
 
 ---
 
-### 2143. dataabc/weibo-crawler
+### 2141. dataabc/weibo-crawler
 
 | 属性 | 信息 |
 |---|---|
@@ -1115,7 +1063,7 @@ MLX-VLM 是一个使用 MLX 在 Mac 上推理和微调视觉语言模型 (VLM) �
 
 ---
 
-### 2144. theOehrly/Fast-F1
+### 2142. theOehrly/Fast-F1
 
 | 属性 | 信息 |
 |---|---|
@@ -1141,7 +1089,7 @@ FastF1 是一个 Python 包，用于访问和分析一级方程式赛车结果�
 
 ---
 
-### 2145. zhzyker/exphub
+### 2143. zhzyker/exphub
 
 | 属性 | 信息 |
 |---|---|
@@ -1167,7 +1115,7 @@ Exphub[漏洞利用脚本库]包括Webloigc、Struts2、Tomcat、Nexus、Solr、
 
 ---
 
-### 2146. carltongibson/django-filter
+### 2144. carltongibson/django-filter
 
 | 属性 | 信息 |
 |---|---|
@@ -1193,7 +1141,7 @@ A generic system for filtering Django QuerySets based on user selections
 
 ---
 
-### 2147. OTRF/ThreatHunter-Playbook
+### 2145. OTRF/ThreatHunter-Playbook
 
 | 属性 | 信息 |
 |---|---|
@@ -1219,7 +1167,7 @@ A community-driven, open-source project to share detection logic, adversary trad
 
 ---
 
-### 2148. locuslab/TCN
+### 2146. locuslab/TCN
 
 | 属性 | 信息 |
 |---|---|
@@ -1245,7 +1193,7 @@ Sequence modeling benchmarks and temporal convolutional networks
 
 ---
 
-### 2149. lllyasviel/ControlNet-v1-1-nightly
+### 2147. lllyasviel/ControlNet-v1-1-nightly
 
 | 属性 | 信息 |
 |---|---|
@@ -1271,7 +1219,7 @@ ControlNet 1.1 每晚发布
 
 ---
 
-### 2150. pytorch/ignite
+### 2148. pytorch/ignite
 
 | 属性 | 信息 |
 |---|---|
@@ -1297,7 +1245,7 @@ High-level library to help with training and evaluating neural networks in PyTor
 
 ---
 
-### 2151. geopy/geopy
+### 2149. geopy/geopy
 
 | 属性 | 信息 |
 |---|---|
@@ -1323,7 +1271,7 @@ Python 的地理编码库。
 
 ---
 
-### 2152. phodal/awesome-iot
+### 2150. phodal/awesome-iot
 
 | 属性 | 信息 |
 |---|---|
@@ -1349,7 +1297,7 @@ Awesome IoT. A collaborative list of great resources about IoT Framework, Librar
 
 ---
 
-### 2153. IrisRainbowNeko/genshin_auto_fish
+### 2151. IrisRainbowNeko/genshin_auto_fish
 
 | 属性 | 信息 |
 |---|---|
@@ -1373,7 +1321,7 @@ Awesome IoT. A collaborative list of great resources about IoT Framework, Librar
 
 ---
 
-### 2154. aigc-apps/sd-webui-EasyPhoto
+### 2152. aigc-apps/sd-webui-EasyPhoto
 
 | 属性 | 信息 |
 |---|---|
@@ -1399,7 +1347,7 @@ Awesome IoT. A collaborative list of great resources about IoT Framework, Librar
 
 ---
 
-### 2155. h2oai/h2o-llmstudio
+### 2153. h2oai/h2o-llmstudio
 
 | 属性 | 信息 |
 |---|---|
@@ -1425,7 +1373,7 @@ H2O LLM Studio - 用于微调 LLM 的框架和无代码 GUI。文档：https://d
 
 ---
 
-### 2156. ag2ai/faststream
+### 2154. ag2ai/faststream
 
 | 属性 | 信息 |
 |---|---|
@@ -1451,7 +1399,7 @@ FastStream 是一个异步 Python 框架，用于构建事件驱动的应用程�
 
 ---
 
-### 2157. hyperknot/openfreemap
+### 2155. hyperknot/openfreemap
 
 | 属性 | 信息 |
 |---|---|
@@ -1477,7 +1425,7 @@ Free and open-source map hosting solution with custom styles for websites and ap
 
 ---
 
-### 2158. donnemartin/saws
+### 2156. donnemartin/saws
 
 | 属性 | 信息 |
 |---|---|
@@ -1503,7 +1451,7 @@ A supercharged AWS command line interface (CLI).
 
 ---
 
-### 2159. sjvasquez/handwriting-synthesis
+### 2157. sjvasquez/handwriting-synthesis
 
 | 属性 | 信息 |
 |---|---|
@@ -1529,7 +1477,7 @@ Handwriting Synthesis with RNNs ✏️
 
 ---
 
-### 2160. XiaoYouChR/Ghost-Downloader-3
+### 2158. XiaoYouChR/Ghost-Downloader-3
 
 | 属性 | 信息 |
 |---|---|
@@ -1555,7 +1503,7 @@ An AI-boost cross-platform multi-protocol fluent-design concurrent downloader bu
 
 ---
 
-### 2161. 649453932/Bert-Chinese-Text-Classification-Pytorch
+### 2159. 649453932/Bert-Chinese-Text-Classification-Pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -1579,7 +1527,7 @@ An AI-boost cross-platform multi-protocol fluent-design concurrent downloader bu
 
 ---
 
-### 2162. bitsadmin/wesng
+### 2160. bitsadmin/wesng
 
 | 属性 | 信息 |
 |---|---|
@@ -1605,7 +1553,7 @@ Windows 漏洞利用建议器 - 下一代
 
 ---
 
-### 2163. spec-first/connexion
+### 2161. spec-first/connexion
 
 | 属性 | 信息 |
 |---|---|
@@ -1631,7 +1579,7 @@ Connexion 是一个现代 Python Web 框架，使规范优先和 API 优先的�
 
 ---
 
-### 2164. ciromattia/kcc
+### 2162. ciromattia/kcc
 
 | 属性 | 信息 |
 |---|---|
@@ -1657,7 +1605,7 @@ KCC（又名 Kindle Comic Converter）是一款适用于电子书阅读器的漫
 
 ---
 
-### 2165. senguptaumd/Background-Matting
+### 2163. senguptaumd/Background-Matting
 
 | 属性 | 信息 |
 |---|---|
@@ -1683,7 +1631,7 @@ Background Matting: The World is Your Green Screen
 
 ---
 
-### 2166. facebookresearch/DrQA
+### 2164. facebookresearch/DrQA
 
 | 属性 | 信息 |
 |---|---|
@@ -1709,7 +1657,7 @@ Reading Wikipedia to Answer Open-Domain Questions
 
 ---
 
-### 2167. argilla-io/argilla
+### 2165. argilla-io/argilla
 
 | 属性 | 信息 |
 |---|---|
@@ -1735,7 +1683,7 @@ Argilla 是人工智能工程师和领域专家构建高质量数据集的协作
 
 ---
 
-### 2168. AI4Finance-Foundation/ElegantRL
+### 2166. AI4Finance-Foundation/ElegantRL
 
 | 属性 | 信息 |
 |---|---|
@@ -1761,7 +1709,7 @@ Massively Parallel Deep Reinforcement Learning. 🔥
 
 ---
 
-### 2169. Yuukiy/JavSP
+### 2167. Yuukiy/JavSP
 
 | 属性 | 信息 |
 |---|---|
@@ -1785,7 +1733,7 @@ Massively Parallel Deep Reinforcement Learning. 🔥
 
 ---
 
-### 2170. InsaneLife/ChineseNLPCorpus
+### 2168. InsaneLife/ChineseNLPCorpus
 
 | 属性 | 信息 |
 |---|---|
@@ -1809,7 +1757,7 @@ Massively Parallel Deep Reinforcement Learning. 🔥
 
 ---
 
-### 2171. plastic-labs/honcho
+### 2169. plastic-labs/honcho
 
 | 属性 | 信息 |
 |---|---|
@@ -1835,7 +1783,7 @@ Massively Parallel Deep Reinforcement Learning. 🔥
 
 ---
 
-### 2172. calesthio/OpenMontage
+### 2170. calesthio/OpenMontage
 
 | 属性 | 信息 |
 |---|---|
@@ -1861,7 +1809,7 @@ World's first open-source, agentic video production system. 12 pipelines, 52 too
 
 ---
 
-### 2173. ReversecLabs/drozer
+### 2171. ReversecLabs/drozer
 
 | 属性 | 信息 |
 |---|---|
@@ -1887,7 +1835,7 @@ The Leading Security Assessment Framework for Android.
 
 ---
 
-### 2174. JerBouma/FinanceToolkit
+### 2172. JerBouma/FinanceToolkit
 
 | 属性 | 信息 |
 |---|---|
@@ -1913,7 +1861,7 @@ Transparent and Efficient Financial Analysis
 
 ---
 
-### 2175. google-deepmind/alphageometry
+### 2173. google-deepmind/alphageometry
 
 | 属性 | 信息 |
 |---|---|
@@ -1937,7 +1885,7 @@ Transparent and Efficient Financial Analysis
 
 ---
 
-### 2176. joeseesun/qiaomu-anything-to-notebooklm
+### 2174. joeseesun/qiaomu-anything-to-notebooklm
 
 | 属性 | 信息 |
 |---|---|
@@ -1963,7 +1911,7 @@ Claude Skill：NotebookLM 的多源内容处理器。支持微信文章、网页
 
 ---
 
-### 2177. SCIR-HI/Huatuo-Llama-Med-Chinese
+### 2175. SCIR-HI/Huatuo-Llama-Med-Chinese
 
 | 属性 | 信息 |
 |---|---|
@@ -1989,7 +1937,7 @@ BenCao [原名：HuaTuo (华驼)] 的存储库，用中医知识调整大型语�
 
 ---
 
-### 2178. huggingface/speech-to-speech
+### 2176. huggingface/speech-to-speech
 
 | 属性 | 信息 |
 |---|---|
@@ -2015,7 +1963,7 @@ Build local voice agents with open-source models
 
 ---
 
-### 2179. JakeWharton/pidcat
+### 2177. JakeWharton/pidcat
 
 | 属性 | 信息 |
 |---|---|
@@ -2041,7 +1989,7 @@ Colored logcat script which only shows log entries for a specific application pa
 
 ---
 
-### 2180. anthropics/claude-code-security-review
+### 2178. anthropics/claude-code-security-review
 
 | 属性 | 信息 |
 |---|---|
@@ -2067,7 +2015,7 @@ An AI-powered security review GitHub Action using Claude to analyze code changes
 
 ---
 
-### 2181. google-deepmind/dm_control
+### 2179. google-deepmind/dm_control
 
 | 属性 | 信息 |
 |---|---|
@@ -2093,7 +2041,7 @@ Google DeepMind 使用 MuJoCo 的软件堆栈，用于基于物理的模拟和�
 
 ---
 
-### 2182. AILab-CVC/VideoCrafter
+### 2180. AILab-CVC/VideoCrafter
 
 | 属性 | 信息 |
 |---|---|
@@ -2119,7 +2067,7 @@ VideoCrafter2：克服高质量视频扩散模型的数据限制
 
 ---
 
-### 2183. Kr1s77/Python-crawler-tutorial-starts-from-zero
+### 2181. Kr1s77/Python-crawler-tutorial-starts-from-zero
 
 | 属性 | 信息 |
 |---|---|
@@ -2143,7 +2091,7 @@ python爬虫教程，带你从零到一，包含js逆向，selenium, tesseract O
 
 ---
 
-### 2184. Picovoice/porcupine
+### 2182. Picovoice/porcupine
 
 | 属性 | 信息 |
 |---|---|
@@ -2169,7 +2117,7 @@ On-device wake word detection powered by deep learning
 
 ---
 
-### 2185. ladaapp/lada
+### 2183. ladaapp/lada
 
 | 属性 | 信息 |
 |---|---|
@@ -2195,7 +2143,7 @@ Restore videos with pixelated/mosaic regions
 
 ---
 
-### 2186. motioneye-project/motioneye
+### 2184. motioneye-project/motioneye
 
 | 属性 | 信息 |
 |---|---|
@@ -2221,7 +2169,7 @@ A web frontend for the motion daemon.
 
 ---
 
-### 2187. realpython/discover-flask
+### 2185. realpython/discover-flask
 
 | 属性 | 信息 |
 |---|---|
@@ -2247,7 +2195,7 @@ Full Stack Web Development with Flask.
 
 ---
 
-### 2188. facebook/PathPicker
+### 2186. facebook/PathPicker
 
 | 属性 | 信息 |
 |---|---|
@@ -2273,7 +2221,7 @@ PathPicker 接受广泛的输入——来自 git 命令的输出、grep 结果�
 
 ---
 
-### 2189. microsoft/muzic
+### 2187. microsoft/muzic
 
 | 属性 | 信息 |
 |---|---|
@@ -2299,7 +2247,7 @@ Muzic：人工智能音乐理解和生成
 
 ---
 
-### 2190. OpenGVLab/DragGAN
+### 2188. OpenGVLab/DragGAN
 
 | 属性 | 信息 |
 |---|---|
@@ -2325,7 +2273,7 @@ DragGAN的非官方实现 - “Drag Your GAN: Interactive Point-based Manipulati
 
 ---
 
-### 2191. ai-dawang/PlugNPlay-Modules
+### 2189. ai-dawang/PlugNPlay-Modules
 
 | 属性 | 信息 |
 |---|---|
@@ -2349,7 +2297,7 @@ DragGAN的非官方实现 - “Drag Your GAN: Interactive Point-based Manipulati
 
 ---
 
-### 2192. NewFuture/DDNS
+### 2190. NewFuture/DDNS
 
 | 属性 | 信息 |
 |---|---|
@@ -2373,7 +2321,7 @@ DragGAN的非官方实现 - “Drag Your GAN: Interactive Point-based Manipulati
 
 ---
 
-### 2193. dashingsoft/pyarmor
+### 2191. dashingsoft/pyarmor
 
 | 属性 | 信息 |
 |---|---|
@@ -2399,7 +2347,7 @@ A tool used to obfuscate python scripts, bind obfuscated scripts to fixed machin
 
 ---
 
-### 2194. commonmark/commonmark-spec
+### 2192. commonmark/commonmark-spec
 
 | 属性 | 信息 |
 |---|---|
@@ -2425,7 +2373,7 @@ CommonMark 规范，带有 C 和 JavaScript 参考实现
 
 ---
 
-### 2195. pluwen/awesome-testflight-link
+### 2193. pluwen/awesome-testflight-link
 
 | 属性 | 信息 |
 |---|---|
@@ -2451,7 +2399,7 @@ Testflight公共应用链接合集（iOS/iPad OS/macOS/tvOS）
 
 ---
 
-### 2196. ParisNeo/lollms-webui
+### 2194. ParisNeo/lollms-webui
 
 | 属性 | 信息 |
 |---|---|
@@ -2477,7 +2425,7 @@ Lord of Large Language and Multi modal Systems Web User Interface
 
 ---
 
-### 2197. wireviz/WireViz
+### 2195. wireviz/WireViz
 
 | 属性 | 信息 |
 |---|---|
@@ -2503,7 +2451,7 @@ Easily document cables and wiring harnesses.
 
 ---
 
-### 2198. FlorianBruniaux/claude-code-ultimate-guide
+### 2196. FlorianBruniaux/claude-code-ultimate-guide
 
 | 属性 | 信息 |
 |---|---|
@@ -2529,7 +2477,7 @@ A tremendous feat of documentation, this guide covers Claude Code from beginner 
 
 ---
 
-### 2199. Breakthrough/PySceneDetect
+### 2197. Breakthrough/PySceneDetect
 
 | 属性 | 信息 |
 |---|---|
@@ -2555,7 +2503,7 @@ A tremendous feat of documentation, this guide covers Claude Code from beginner 
 
 ---
 
-### 2200. strawberry-graphql/strawberry
+### 2198. strawberry-graphql/strawberry
 
 | 属性 | 信息 |
 |---|---|
@@ -2578,6 +2526,58 @@ A GraphQL library for Python that leverages type annotations 🍓
 
 
 **Topics**：asgi, asyncio, django, fastapi, graphql, graphql-library, graphql-schema, graphql-server, hacktoberfest, mypy, python, starlette, strawberry
+
+---
+
+### 2199. huggingface/nanoVLM
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/huggingface/nanoVLM](https://github.com/huggingface/nanoVLM) |
+| ⭐ Stars | 4891 |
+| 🍴 Forks | 494 |
+| 👀 Watchers | 4891 |
+| 📝 Open Issues | 56 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2025-05-02 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+The simplest, fastest repository for training/finetuning small-sized VLMs.
+
+**中文简介**：
+用于训练/微调小型 VLM 的最简单、最快的存储库。
+
+
+**Topics**：-
+
+---
+
+### 2200. deepseek-ai/smallpond
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/deepseek-ai/smallpond](https://github.com/deepseek-ai/smallpond) |
+| ⭐ Stars | 4959 |
+| 🍴 Forks | 444 |
+| 👀 Watchers | 4959 |
+| 📝 Open Issues | 32 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2025-02-24 |
+| 🔄 最后更新 | 2026-06-05 |
+| 📜 License | MIT |
+
+**简介**：
+A lightweight data processing framework built on DuckDB and 3FS.
+
+**中文简介**：
+基于DuckDB和3FS构建的轻量级数据处理框架。
+
+
+**Topics**：data-processing, duckdb
 
 ---
 

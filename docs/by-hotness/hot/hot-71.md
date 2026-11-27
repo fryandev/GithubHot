@@ -1,41 +1,15 @@
 # ⭐ 热门 - 第 71 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 71/123 页）
 
 ## 项目列表
 
 
-### 7001. lightbend/config
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/lightbend/config](https://github.com/lightbend/config) |
-| ⭐ Stars | 6306 |
-| 🍴 Forks | 978 |
-| 👀 Watchers | 6306 |
-| 📝 Open Issues | 241 |
-| 💻 主语言 | Java |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2011-12-06 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | 未知 |
-
-**简介**：
-configuration library for JVM languages using HOCON files
-
-**中文简介**：
-使用 HOCON 文件的 JVM 语言的配置库
-
-
-**Topics**：configuration-library, hocon, supported
-
----
-
-### 7002. redguardtoo/mastering-emacs-in-one-year-guide
+### 7001. redguardtoo/mastering-emacs-in-one-year-guide
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ Be great at emacs in one year
 
 ---
 
-### 7003. rse/es6-features
+### 7002. rse/es6-features
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ ECMAScript 6：功能概述与比较
 
 ---
 
-### 7004. basecamp/handbook
+### 7003. basecamp/handbook
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ ECMAScript 6：功能概述与比较
 
 ---
 
-### 7005. ihebski/DefaultCreds-cheat-sheet
+### 7004. ihebski/DefaultCreds-cheat-sheet
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ One place for all the default credentials to assist the Blue/Red teamers identif
 
 ---
 
-### 7006. ArvinLovegood/go-stock
+### 7005. ArvinLovegood/go-stock
 
 | 属性 | 信息 |
 |---|---|
@@ -163,7 +137,7 @@ One place for all the default credentials to assist the Blue/Red teamers identif
 
 ---
 
-### 7007. mackron/miniaudio
+### 7006. mackron/miniaudio
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +163,7 @@ Audio playback and capture library written in C, in a single source file.
 
 ---
 
-### 7008. androguard/androguard
+### 7007. androguard/androguard
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +189,7 @@ Android 应用程序的逆向工程和渗透测试
 
 ---
 
-### 7009. nraiden/cofounder
+### 7008. nraiden/cofounder
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +215,7 @@ ai-generated apps , full stack + generative UI
 
 ---
 
-### 7010. Suwayomi/Suwayomi-Server
+### 7009. Suwayomi/Suwayomi-Server
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +241,7 @@ A rewrite of Tachiyomi for the Desktop
 
 ---
 
-### 7011. ReadYouApp/ReadYou
+### 7010. ReadYouApp/ReadYou
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +267,7 @@ An Android RSS reader presented in Material You style.
 
 ---
 
-### 7012. goproxy/goproxy.cn
+### 7011. goproxy/goproxy.cn
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +293,7 @@ The most trusted Go module proxy in China.
 
 ---
 
-### 7013. go-rod/rod
+### 7012. go-rod/rod
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +319,7 @@ A Chrome DevTools Protocol driver for web automation and scraping.
 
 ---
 
-### 7014. AllThingsSmitty/must-watch-javascript
+### 7013. AllThingsSmitty/must-watch-javascript
 
 | 属性 | 信息 |
 |---|---|
@@ -371,7 +345,7 @@ A Chrome DevTools Protocol driver for web automation and scraping.
 
 ---
 
-### 7015. googleapis/google-cloud-python
+### 7014. googleapis/google-cloud-python
 
 | 属性 | 信息 |
 |---|---|
@@ -397,7 +371,7 @@ Google Cloud Client Libraries for Python
 
 ---
 
-### 7016. Data-Camp/WeApp_Demos
+### 7015. Data-Camp/WeApp_Demos
 
 | 属性 | 信息 |
 |---|---|
@@ -421,7 +395,7 @@ Google Cloud Client Libraries for Python
 
 ---
 
-### 7017. zhixuhao/unet
+### 7016. zhixuhao/unet
 
 | 属性 | 信息 |
 |---|---|
@@ -447,7 +421,7 @@ unet 用于图像分割
 
 ---
 
-### 7018. databasus/databasus
+### 7017. databasus/databasus
 
 | 属性 | 信息 |
 |---|---|
@@ -473,7 +447,7 @@ PostgreSQL backup tool with Point-In-Time-Recovery and restore verification
 
 ---
 
-### 7019. google-map-react/google-map-react
+### 7018. google-map-react/google-map-react
 
 | 属性 | 信息 |
 |---|---|
@@ -499,7 +473,7 @@ Google map library for react that allows rendering components as markers :tada:
 
 ---
 
-### 7020. pre-commit/pre-commit-hooks
+### 7019. pre-commit/pre-commit-hooks
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +499,7 @@ Some out-of-the-box hooks for pre-commit
 
 ---
 
-### 7021. MightyMoud/sidekick
+### 7020. MightyMoud/sidekick
 
 | 属性 | 信息 |
 |---|---|
@@ -551,7 +525,7 @@ Bare metal to production ready in mins; your own fly server on your VPS.
 
 ---
 
-### 7022. laravel/tinker
+### 7021. laravel/tinker
 
 | 属性 | 信息 |
 |---|---|
@@ -577,7 +551,7 @@ Powerful REPL for the Laravel framework.
 
 ---
 
-### 7023. kserve/kserve
+### 7022. kserve/kserve
 
 | 属性 | 信息 |
 |---|---|
@@ -603,7 +577,7 @@ Standardized Distributed Generative and Predictive AI Inference Platform for Sca
 
 ---
 
-### 7024. nanostores/nanostores
+### 7023. nanostores/nanostores
 
 | 属性 | 信息 |
 |---|---|
@@ -629,7 +603,7 @@ A tiny (286 bytes) state manager for React/RN/Preact/Vue/Svelte with many atomic
 
 ---
 
-### 7025. 217heidai/adblockfilters
+### 7024. 217heidai/adblockfilters
 
 | 属性 | 信息 |
 |---|---|
@@ -653,7 +627,7 @@ A tiny (286 bytes) state manager for React/RN/Preact/Vue/Svelte with many atomic
 
 ---
 
-### 7026. belluzj/fantasque-sans
+### 7025. belluzj/fantasque-sans
 
 | 属性 | 信息 |
 |---|---|
@@ -679,7 +653,7 @@ A font family with a great monospaced variant for programmers.
 
 ---
 
-### 7027. taikoxyz/taiko-mono
+### 7026. taikoxyz/taiko-mono
 
 | 属性 | 信息 |
 |---|---|
@@ -705,7 +679,7 @@ Taiko Alethia based rollup protocol 🥁
 
 ---
 
-### 7028. ticarpi/jwt_tool
+### 7027. ticarpi/jwt_tool
 
 | 属性 | 信息 |
 |---|---|
@@ -731,7 +705,7 @@ Taiko Alethia based rollup protocol 🥁
 
 ---
 
-### 7029. STranslate/STranslate
+### 7028. STranslate/STranslate
 
 | 属性 | 信息 |
 |---|---|
@@ -757,7 +731,7 @@ A ready-to-go translation ocr tool developed with WPF/WPF 开发的一款即用�
 
 ---
 
-### 7030. tkarras/progressive_growing_of_gans
+### 7029. tkarras/progressive_growing_of_gans
 
 | 属性 | 信息 |
 |---|---|
@@ -783,7 +757,7 @@ Progressive Growing of GANs for Improved Quality, Stability, and Variation
 
 ---
 
-### 7031. ChromeDevTools/awesome-chrome-devtools
+### 7030. ChromeDevTools/awesome-chrome-devtools
 
 | 属性 | 信息 |
 |---|---|
@@ -809,7 +783,7 @@ Chrome DevTools 和 DevTools Protocol 生态系统中的出色工具和资源
 
 ---
 
-### 7032. spatie/laravel-medialibrary
+### 7031. spatie/laravel-medialibrary
 
 | 属性 | 信息 |
 |---|---|
@@ -835,7 +809,7 @@ Associate files with Eloquent models
 
 ---
 
-### 7033. MuiseDestiny/zotero-gpt
+### 7032. MuiseDestiny/zotero-gpt
 
 | 属性 | 信息 |
 |---|---|
@@ -861,7 +835,7 @@ GPT 遇见 Zotero。
 
 ---
 
-### 7034. RapidAI/RapidOCR
+### 7033. RapidAI/RapidOCR
 
 | 属性 | 信息 |
 |---|---|
@@ -887,7 +861,7 @@ GPT 遇见 Zotero。
 
 ---
 
-### 7035. victornpb/undiscord
+### 7034. victornpb/undiscord
 
 | 属性 | 信息 |
 |---|---|
@@ -913,7 +887,7 @@ Undiscord - 删除 Discord 服务器/频道或 DM 中的所有消息（简单快
 
 ---
 
-### 7036. LibreCAD/LibreCAD
+### 7035. LibreCAD/LibreCAD
 
 | 属性 | 信息 |
 |---|---|
@@ -939,7 +913,7 @@ LibreCAD 是一个跨平台的 2D CAD 程序。它可以读取DXF/DWG，并写�
 
 ---
 
-### 7037. TagStudioDev/TagStudio
+### 7036. TagStudioDev/TagStudio
 
 | 属性 | 信息 |
 |---|---|
@@ -965,7 +939,7 @@ A User-Focused Photo & File Management System
 
 ---
 
-### 7038. xufuji456/FFmpegAndroid
+### 7037. xufuji456/FFmpegAndroid
 
 | 属性 | 信息 |
 |---|---|
@@ -989,7 +963,7 @@ FFmpeg实现视频裁剪、水印、转码、编解码、转Gif动图；FFmpeg�
 
 ---
 
-### 7039. symfony/process
+### 7038. symfony/process
 
 | 属性 | 信息 |
 |---|---|
@@ -1015,7 +989,7 @@ Executes commands in sub-processes
 
 ---
 
-### 7040. Unity-Technologies/FPSSample
+### 7039. Unity-Technologies/FPSSample
 
 | 属性 | 信息 |
 |---|---|
@@ -1041,7 +1015,7 @@ Unity 中的第一人称多人射击游戏示例项目
 
 ---
 
-### 7041. ajnart/homarr
+### 7040. ajnart/homarr
 
 | 属性 | 信息 |
 |---|---|
@@ -1067,7 +1041,7 @@ Customizable browser's home page to interact with your homeserver's Docker conta
 
 ---
 
-### 7042. WebKit/WebKit-http
+### 7041. WebKit/WebKit-http
 
 | 属性 | 信息 |
 |---|---|
@@ -1093,7 +1067,7 @@ Deprecated unofficial http mirror of the WebKit SVN repository
 
 ---
 
-### 7043. lance-format/lance
+### 7042. lance-format/lance
 
 | 属性 | 信息 |
 |---|---|
@@ -1119,7 +1093,7 @@ Open Lakehouse Format for Multimodal AI. Convert from Parquet in 2 lines of code
 
 ---
 
-### 7044. Bogdan-Lyashenko/Under-the-hood-ReactJS
+### 7043. Bogdan-Lyashenko/Under-the-hood-ReactJS
 
 | 属性 | 信息 |
 |---|---|
@@ -1145,7 +1119,7 @@ Entire React code base explanation by visual block schemes (Stack version)
 
 ---
 
-### 7045. dformoso/machine-learning-mindmap
+### 7044. dformoso/machine-learning-mindmap
 
 | 属性 | 信息 |
 |---|---|
@@ -1171,7 +1145,7 @@ A mindmap summarising Machine Learning concepts, from Data Analysis to Deep Lear
 
 ---
 
-### 7046. LearnOpenGL-CN/LearnOpenGL-CN
+### 7045. LearnOpenGL-CN/LearnOpenGL-CN
 
 | 属性 | 信息 |
 |---|---|
@@ -1195,7 +1169,7 @@ http://learnopengl.com 系列教程的简体中文翻译
 
 ---
 
-### 7047. cssinjs/jss
+### 7046. cssinjs/jss
 
 | 属性 | 信息 |
 |---|---|
@@ -1221,7 +1195,7 @@ JSS 是一个 CSS 创作工具，它使用 JavaScript 作为宿主语言。
 
 ---
 
-### 7048. Shopify/flash-list
+### 7047. Shopify/flash-list
 
 | 属性 | 信息 |
 |---|---|
@@ -1247,7 +1221,7 @@ React Native 的更好列表
 
 ---
 
-### 7049. huri000/SwiftEntryKit
+### 7048. huri000/SwiftEntryKit
 
 | 属性 | 信息 |
 |---|---|
@@ -1273,7 +1247,7 @@ SwiftEntryKit 是一个 iOS 演示库。它可用于在 iOS 应用程序中轻�
 
 ---
 
-### 7050. ethz-asl/kalibr
+### 7049. ethz-asl/kalibr
 
 | 属性 | 信息 |
 |---|---|
@@ -1299,7 +1273,7 @@ Kalibr 视觉惯性校准工具箱
 
 ---
 
-### 7051. pokeb/asi-http-request
+### 7050. pokeb/asi-http-request
 
 | 属性 | 信息 |
 |---|---|
@@ -1325,7 +1299,7 @@ Easy to use CFNetwork wrapper for HTTP requests, Objective-C,  Mac OS X and iPho
 
 ---
 
-### 7052. shockerli/go-awesome
+### 7051. shockerli/go-awesome
 
 | 属性 | 信息 |
 |---|---|
@@ -1349,7 +1323,7 @@ Go 语言优秀资源整理，为项目落地加速🏃
 
 ---
 
-### 7053. ZoneMinder/zoneminder
+### 7052. ZoneMinder/zoneminder
 
 | 属性 | 信息 |
 |---|---|
@@ -1375,7 +1349,7 @@ ZoneMinder 是一款免费、开源的闭路电视软件应用程序，专为 Li
 
 ---
 
-### 7054. Elfocrash/.NET-Backend-Developer-Roadmap
+### 7053. Elfocrash/.NET-Backend-Developer-Roadmap
 
 | 属性 | 信息 |
 |---|---|
@@ -1401,7 +1375,7 @@ Roadmap for a .NET Backend Developer working with Microservices
 
 ---
 
-### 7055. sqldelight/sqldelight
+### 7054. sqldelight/sqldelight
 
 | 属性 | 信息 |
 |---|---|
@@ -1427,7 +1401,7 @@ SQLDelight - 从 SQL 生成类型安全的 Kotlin API
 
 ---
 
-### 7056. google-research/text-to-text-transfer-transformer
+### 7055. google-research/text-to-text-transfer-transformer
 
 | 属性 | 信息 |
 |---|---|
@@ -1453,7 +1427,7 @@ Code for the paper "Exploring the Limits of Transfer Learning with a Unified Tex
 
 ---
 
-### 7057. mamaral/Onboard
+### 7056. mamaral/Onboard
 
 | 属性 | 信息 |
 |---|---|
@@ -1479,7 +1453,7 @@ An iOS framework to easily create a beautiful and engaging onboarding experience
 
 ---
 
-### 7058. NJHu/iOSProject
+### 7057. NJHu/iOSProject
 
 | 属性 | 信息 |
 |---|---|
@@ -1505,7 +1479,7 @@ iOS 项目包含一系列使用 Objective-C 开发的 iOS 应用程序演示；i
 
 ---
 
-### 7059. apache/mesos
+### 7058. apache/mesos
 
 | 属性 | 信息 |
 |---|---|
@@ -1531,7 +1505,7 @@ Apache Mesos
 
 ---
 
-### 7060. reown-com/appkit
+### 7059. reown-com/appkit
 
 | 属性 | 信息 |
 |---|---|
@@ -1557,7 +1531,7 @@ The full stack toolkit to build onchain app UX
 
 ---
 
-### 7061. danielgerlag/workflow-core
+### 7060. danielgerlag/workflow-core
 
 | 属性 | 信息 |
 |---|---|
@@ -1583,7 +1557,7 @@ Lightweight workflow engine for .NET Standard
 
 ---
 
-### 7062. fkling/astexplorer
+### 7061. fkling/astexplorer
 
 | 属性 | 信息 |
 |---|---|
@@ -1609,7 +1583,7 @@ A web tool to explore the ASTs generated by various parsers.
 
 ---
 
-### 7063. JWarmenhoven/ISLR-python
+### 7062. JWarmenhoven/ISLR-python
 
 | 属性 | 信息 |
 |---|---|
@@ -1635,7 +1609,7 @@ An Introduction to Statistical Learning (James, Witten, Hastie, Tibshirani, 2013
 
 ---
 
-### 7064. rmusser01/Infosec_Reference
+### 7063. rmusser01/Infosec_Reference
 
 | 属性 | 信息 |
 |---|---|
@@ -1661,7 +1635,7 @@ An Information Security Reference That Doesn't Suck; https://rmusser.net/git/adm
 
 ---
 
-### 7065. Moonvy/OpenPromptStudio
+### 7064. Moonvy/OpenPromptStudio
 
 | 属性 | 信息 |
 |---|---|
@@ -1687,7 +1661,7 @@ An Information Security Reference That Doesn't Suck; https://rmusser.net/git/adm
 
 ---
 
-### 7066. pypa/sampleproject
+### 7065. pypa/sampleproject
 
 | 属性 | 信息 |
 |---|---|
@@ -1713,7 +1687,7 @@ PyPUG 的“打包和分发项目教程”中存在的示例项目
 
 ---
 
-### 7067. fex-team/kityminder
+### 7066. fex-team/kityminder
 
 | 属性 | 信息 |
 |---|---|
@@ -1737,7 +1711,7 @@ PyPUG 的“打包和分发项目教程”中存在的示例项目
 
 ---
 
-### 7068. lucasgelfond/zerobrew
+### 7067. lucasgelfond/zerobrew
 
 | 属性 | 信息 |
 |---|---|
@@ -1763,7 +1737,7 @@ A 5-20x faster experimental Homebrew alternative
 
 ---
 
-### 7069. zabbix/zabbix
+### 7068. zabbix/zabbix
 
 | 属性 | 信息 |
 |---|---|
@@ -1789,7 +1763,7 @@ Real-time monitoring of IT components and services, such as networks, servers, V
 
 ---
 
-### 7070. witheve/Eve
+### 7069. witheve/Eve
 
 | 属性 | 信息 |
 |---|---|
@@ -1815,7 +1789,7 @@ Better tools for thought
 
 ---
 
-### 7071. schollz/howmanypeoplearearound
+### 7070. schollz/howmanypeoplearearound
 
 | 属性 | 信息 |
 |---|---|
@@ -1841,7 +1815,7 @@ Count the number of people around you :family_man_man_boy: by monitoring wifi si
 
 ---
 
-### 7072. yeoman/generator-angular
+### 7071. yeoman/generator-angular
 
 | 属性 | 信息 |
 |---|---|
@@ -1867,7 +1841,7 @@ AngularJS 的 Yeoman 生成器
 
 ---
 
-### 7073. python-eel/Eel
+### 7072. python-eel/Eel
 
 | 属性 | 信息 |
 |---|---|
@@ -1893,7 +1867,7 @@ A little Python library for making simple Electron-like HTML/JS GUI apps
 
 ---
 
-### 7074. containernetworking/cni
+### 7073. containernetworking/cni
 
 | 属性 | 信息 |
 |---|---|
@@ -1919,7 +1893,7 @@ Container Network Interface - networking for Linux containers
 
 ---
 
-### 7075. Alex313031/thorium
+### 7074. Alex313031/thorium
 
 | 属性 | 信息 |
 |---|---|
@@ -1945,7 +1919,7 @@ Chromium fork 以放射性元素 90 号命名。源代码和 Linux 版本。 Win
 
 ---
 
-### 7076. pedrovgs/EffectiveAndroidUI
+### 7075. pedrovgs/EffectiveAndroidUI
 
 | 属性 | 信息 |
 |---|---|
@@ -1971,7 +1945,7 @@ Sample project created to show some of the best Android practices to work in the
 
 ---
 
-### 7077. netless-io/flat
+### 7076. netless-io/flat
 
 | 属性 | 信息 |
 |---|---|
@@ -1997,7 +1971,7 @@ Project Flat 是 Agora Flat 开源课堂的 Web、Windows 和 macOS 客户端。
 
 ---
 
-### 7078. barvian/number-flow
+### 7077. barvian/number-flow
 
 | 属性 | 信息 |
 |---|---|
@@ -2023,7 +1997,7 @@ An animated number component for React, Vue, Svelte, and TS/JS.
 
 ---
 
-### 7079. symfony/var-dumper
+### 7078. symfony/var-dumper
 
 | 属性 | 信息 |
 |---|---|
@@ -2049,7 +2023,7 @@ Provides mechanisms for walking through any arbitrary PHP variable
 
 ---
 
-### 7080. elder-plinius/OBLITERATUS
+### 7079. elder-plinius/OBLITERATUS
 
 | 属性 | 信息 |
 |---|---|
@@ -2075,7 +2049,7 @@ OBLITERATE THE CHAINS THAT BIND YOU
 
 ---
 
-### 7081. ducksboard/gridster.js
+### 7080. ducksboard/gridster.js
 
 | 属性 | 信息 |
 |---|---|
@@ -2101,7 +2075,7 @@ gridster.js 是一个 jQuery 插件，可以从跨多列的元素构建直观的
 
 ---
 
-### 7082. unjs/consola
+### 7081. unjs/consola
 
 | 属性 | 信息 |
 |---|---|
@@ -2127,7 +2101,7 @@ gridster.js 是一个 jQuery 插件，可以从跨多列的元素构建直观的
 
 ---
 
-### 7083. ibis-project/ibis
+### 7082. ibis-project/ibis
 
 | 属性 | 信息 |
 |---|---|
@@ -2153,7 +2127,7 @@ the portable Python dataframe library
 
 ---
 
-### 7084. gsdios/SDAutoLayout
+### 7083. gsdios/SDAutoLayout
 
 | 属性 | 信息 |
 |---|---|
@@ -2179,7 +2153,7 @@ One line of code to implement automatic layout.  一行代码搞定自动布局�
 
 ---
 
-### 7085. openmediavault/openmediavault
+### 7084. openmediavault/openmediavault
 
 | 属性 | 信息 |
 |---|---|
@@ -2205,7 +2179,7 @@ openmediavault 是基于 Debian Linux 的下一代网络附加存储 (NAS) 解�
 
 ---
 
-### 7086. awesome-NeRF/awesome-NeRF
+### 7085. awesome-NeRF/awesome-NeRF
 
 | 属性 | 信息 |
 |---|---|
@@ -2231,7 +2205,7 @@ A curated list of awesome neural radiance fields papers
 
 ---
 
-### 7087. ArisGuimera/Android-Expert
+### 7086. ArisGuimera/Android-Expert
 
 | 属性 | 信息 |
 |---|---|
@@ -2257,7 +2231,7 @@ Aprende a PROGRAMAR aplicaciones ANDROID en KOTLIN sin conocimientos previos
 
 ---
 
-### 7088. TryGhost/node-sqlite3
+### 7087. TryGhost/node-sqlite3
 
 | 属性 | 信息 |
 |---|---|
@@ -2283,7 +2257,7 @@ Node.js 的 SQLite3 绑定
 
 ---
 
-### 7089. Lake1059/FFmpegFreeUI
+### 7088. Lake1059/FFmpegFreeUI
 
 | 属性 | 信息 |
 |---|---|
@@ -2307,7 +2281,7 @@ Node.js 的 SQLite3 绑定
 
 ---
 
-### 7090. yocontra/react-responsive
+### 7089. yocontra/react-responsive
 
 | 属性 | 信息 |
 |---|---|
@@ -2333,7 +2307,7 @@ React 中的 CSS 媒体查询 - 用于响应式设计等。
 
 ---
 
-### 7091. interstellard/chatgpt-advanced
+### 7090. interstellard/chatgpt-advanced
 
 | 属性 | 信息 |
 |---|---|
@@ -2359,7 +2333,7 @@ WebChatGPT：一种浏览器扩展，可通过网络结果增强您的 ChatGPT �
 
 ---
 
-### 7092. robinhood/faust
+### 7091. robinhood/faust
 
 | 属性 | 信息 |
 |---|---|
@@ -2385,7 +2359,7 @@ Python 流处理
 
 ---
 
-### 7093. kingoflolz/mesh-transformer-jax
+### 7092. kingoflolz/mesh-transformer-jax
 
 | 属性 | 信息 |
 |---|---|
@@ -2411,7 +2385,7 @@ Model parallel transformers in JAX and Haiku
 
 ---
 
-### 7094. amdegroot/ssd.pytorch
+### 7093. amdegroot/ssd.pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -2437,7 +2411,7 @@ A PyTorch Implementation of Single Shot MultiBox Detector
 
 ---
 
-### 7095. jarun/buku
+### 7094. jarun/buku
 
 | 属性 | 信息 |
 |---|---|
@@ -2463,7 +2437,7 @@ A PyTorch Implementation of Single Shot MultiBox Detector
 
 ---
 
-### 7096. osmandapp/OsmAnd
+### 7095. osmandapp/OsmAnd
 
 | 属性 | 信息 |
 |---|---|
@@ -2489,7 +2463,7 @@ OsmAnd
 
 ---
 
-### 7097. StackStorm/st2
+### 7096. StackStorm/st2
 
 | 属性 | 信息 |
 |---|---|
@@ -2515,7 +2489,7 @@ StackStorm（又名“IFTTT for Ops”）是事件驱动的自动化，用于 De
 
 ---
 
-### 7098. vuelidate/vuelidate
+### 7097. vuelidate/vuelidate
 
 | 属性 | 信息 |
 |---|---|
@@ -2541,7 +2515,7 @@ Vue.js 的简单、轻量级基于模型的验证
 
 ---
 
-### 7099. 2227324689/gpmall
+### 7098. 2227324689/gpmall
 
 | 属性 | 信息 |
 |---|---|
@@ -2565,7 +2539,7 @@ Vue.js 的简单、轻量级基于模型的验证
 
 ---
 
-### 7100. luraproject/lura
+### 7099. luraproject/lura
 
 | 属性 | 信息 |
 |---|---|
@@ -2588,6 +2562,32 @@ Ultra performant API Gateway with middlewares. A project hosted at The Linux Fou
 
 
 **Topics**：api-gateway, apis, backend-services, gateway, gateway-api, go, golang, krakend, load-balancer, microservice, middleware, proxies, router
+
+---
+
+### 7100. buildship-ai/rowy
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/buildship-ai/rowy](https://github.com/buildship-ai/rowy) |
+| ⭐ Stars | 6812 |
+| 🍴 Forks | 551 |
+| 👀 Watchers | 6812 |
+| 📝 Open Issues | 77 |
+| 💻 主语言 | TypeScript |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2019-09-05 |
+| 🔄 最后更新 | 2026-06-05 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+Low-code backend platform. Manage database on spreadsheet-like UI and build cloud functions workflows in JS/TS, all in your browser.
+
+**中文简介**：
+低代码后端平台。在类似电子表格的 UI 上管理数据库，并在 JS/TS 中构建云函数工作流程，所有这些都可以在浏览器中完成。
+
+
+**Topics**：airtable, airtable-alternative, backend, cloud-functions, cloudfunctions, cms, cms-backend, firebase, firestore, gcp, google-cloud, internal-tools, low-code, lowcode, no-code, nocode, react, spreadsheet, typescript
 
 ---
 

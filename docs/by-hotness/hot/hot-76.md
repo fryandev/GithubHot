@@ -1,41 +1,15 @@
 # ⭐ 热门 - 第 76 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 76/123 页）
 
 ## 项目列表
 
 
-### 7501. ufoym/deepo
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/ufoym/deepo](https://github.com/ufoym/deepo) |
-| ⭐ Stars | 6275 |
-| 🍴 Forks | 741 |
-| 👀 Watchers | 6275 |
-| 📝 Open Issues | 0 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2017-10-27 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | MIT |
-
-**简介**：
-Setup and customize deep learning environment in seconds.
-
-**中文简介**：
-在几秒钟内设置和定制深度学习环境。
-
-
-**Topics**：caffe, caffe2, chainer, cntk, deep-learning, docker-image, dockerfile-generator, jupyter, keras, lasagne, mxnet, onnx, pytorch, sonnet, tensorflow, theano, torch
-
----
-
-### 7502. golang-design/go-questions
+### 7501. golang-design/go-questions
 
 | 属性 | 信息 |
 |---|---|
@@ -59,7 +33,7 @@ Setup and customize deep learning environment in seconds.
 
 ---
 
-### 7503. dotnet-state-machine/stateless
+### 7502. dotnet-state-machine/stateless
 
 | 属性 | 信息 |
 |---|---|
@@ -85,7 +59,7 @@ A simple library for creating state machines in C# code
 
 ---
 
-### 7504. btraceio/btrace
+### 7503. btraceio/btrace
 
 | 属性 | 信息 |
 |---|---|
@@ -111,7 +85,7 @@ BTrace - 用于 Java 平台的安全、动态跟踪工具
 
 ---
 
-### 7505. pardeike/Harmony
+### 7504. pardeike/Harmony
 
 | 属性 | 信息 |
 |---|---|
@@ -137,7 +111,7 @@ A library for patching, replacing and decorating .NET and Mono methods during ru
 
 ---
 
-### 7506. graphql-dotnet/graphql-dotnet
+### 7505. graphql-dotnet/graphql-dotnet
 
 | 属性 | 信息 |
 |---|---|
@@ -163,7 +137,7 @@ GraphQL for .NET
 
 ---
 
-### 7507. VueTorrent/VueTorrent
+### 7506. VueTorrent/VueTorrent
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +163,7 @@ The sleekest looking WEBUI for qBittorrent made with Vuejs!
 
 ---
 
-### 7508. waditu/czsc
+### 7507. waditu/czsc
 
 | 属性 | 信息 |
 |---|---|
@@ -213,7 +187,7 @@ The sleekest looking WEBUI for qBittorrent made with Vuejs!
 
 ---
 
-### 7509. google/lovefield
+### 7508. google/lovefield
 
 | 属性 | 信息 |
 |---|---|
@@ -239,7 +213,7 @@ Lovefield 是一个用于网络应用程序的关系数据库。用 JavaScript �
 
 ---
 
-### 7510. ryanb/cancan
+### 7509. ryanb/cancan
 
 | 属性 | 信息 |
 |---|---|
@@ -265,7 +239,7 @@ Ruby on Rails 的授权 Gem。
 
 ---
 
-### 7511. DefectDojo/django-DefectDojo
+### 7510. DefectDojo/django-DefectDojo
 
 | 属性 | 信息 |
 |---|---|
@@ -291,7 +265,7 @@ Open-Source Unified Vulnerability Management, DevSecOps & ASPM
 
 ---
 
-### 7512. chaifeng/ufw-docker
+### 7511. chaifeng/ufw-docker
 
 | 属性 | 信息 |
 |---|---|
@@ -317,7 +291,7 @@ To fix the Docker and UFW security flaw without disabling iptables
 
 ---
 
-### 7513. golang-china/gopl-zh
+### 7512. golang-china/gopl-zh
 
 | 属性 | 信息 |
 |---|---|
@@ -341,7 +315,7 @@ To fix the Docker and UFW security flaw without disabling iptables
 
 ---
 
-### 7514. python-pendulum/pendulum
+### 7513. python-pendulum/pendulum
 
 | 属性 | 信息 |
 |---|---|
@@ -367,7 +341,7 @@ Python 日期时间变得简单
 
 ---
 
-### 7515. farizdotid/DAFTAR-API-LOKAL-INDONESIA
+### 7514. farizdotid/DAFTAR-API-LOKAL-INDONESIA
 
 | 属性 | 信息 |
 |---|---|
@@ -393,7 +367,7 @@ Berisi API tentang Data 印度尼西亚 ataupun API yang dibuat oleh 开发商 �
 
 ---
 
-### 7516. Ji4n1ng/OpenInTerminal
+### 7515. Ji4n1ng/OpenInTerminal
 
 | 属性 | 信息 |
 |---|---|
@@ -419,7 +393,7 @@ Berisi API tentang Data 印度尼西亚 ataupun API yang dibuat oleh 开发商 �
 
 ---
 
-### 7517. multimodal-art-projection/YuE
+### 7516. multimodal-art-projection/YuE
 
 | 属性 | 信息 |
 |---|---|
@@ -445,7 +419,7 @@ YuE：开放全曲音乐生成基础模型，类似于Suno.ai，但开放
 
 ---
 
-### 7518. typehero/typehero
+### 7517. typehero/typehero
 
 | 属性 | 信息 |
 |---|---|
@@ -471,7 +445,7 @@ Connect, collaborate, and grow with a community of TypeScript developers
 
 ---
 
-### 7519. IFTTT/JazzHands
+### 7518. IFTTT/JazzHands
 
 | 属性 | 信息 |
 |---|---|
@@ -497,7 +471,7 @@ A simple keyframe-based animation framework for UIKit. Perfect for scrolling app
 
 ---
 
-### 7520. al1abb/invoify
+### 7519. al1abb/invoify
 
 | 属性 | 信息 |
 |---|---|
@@ -523,7 +497,7 @@ An invoice generator app built using Next.js, Typescript, and Shadcn
 
 ---
 
-### 7521. LukeMathWalker/zero-to-production
+### 7520. LukeMathWalker/zero-to-production
 
 | 属性 | 信息 |
 |---|---|
@@ -549,7 +523,7 @@ Code for "Zero To Production In Rust", a book on API development using Rust.
 
 ---
 
-### 7522. botman/botman
+### 7521. botman/botman
 
 | 属性 | 信息 |
 |---|---|
@@ -575,7 +549,7 @@ A framework agnostic PHP library to build chat bots
 
 ---
 
-### 7523. XuehaiPan/nvitop
+### 7522. XuehaiPan/nvitop
 
 | 属性 | 信息 |
 |---|---|
@@ -601,7 +575,7 @@ An interactive NVIDIA-GPU process viewer and beyond, the one-stop solution for G
 
 ---
 
-### 7524. Shaunwei/RealChar
+### 7523. Shaunwei/RealChar
 
 | 属性 | 信息 |
 |---|---|
@@ -627,7 +601,7 @@ An interactive NVIDIA-GPU process viewer and beyond, the one-stop solution for G
 
 ---
 
-### 7525. henrythe9th/AI-Crash-Course
+### 7524. henrythe9th/AI-Crash-Course
 
 | 属性 | 信息 |
 |---|---|
@@ -653,7 +627,7 @@ AI 速成课程可帮助忙碌的构建者在两周内赶上 AI 研究的公共�
 
 ---
 
-### 7526. Facepunch/sbox-public
+### 7525. Facepunch/sbox-public
 
 | 属性 | 信息 |
 |---|---|
@@ -679,7 +653,7 @@ s&box 是一款现代游戏引擎，基于 Valve 的 Source 2 和最新的 .NET 
 
 ---
 
-### 7527. alexazhou/VeryNginx
+### 7526. alexazhou/VeryNginx
 
 | 属性 | 信息 |
 |---|---|
@@ -705,7 +679,7 @@ s&box 是一款现代游戏引擎，基于 Valve 的 Source 2 和最新的 .NET 
 
 ---
 
-### 7528. SkalskiP/courses
+### 7527. SkalskiP/courses
 
 | 属性 | 信息 |
 |---|---|
@@ -731,7 +705,7 @@ This repository is a curated collection of links to various courses and resource
 
 ---
 
-### 7529. symfony/debug
+### 7528. symfony/debug
 
 | 属性 | 信息 |
 |---|---|
@@ -757,7 +731,7 @@ Provides tools to ease debugging PHP code
 
 ---
 
-### 7530. a16z-infra/companion-app
+### 7529. a16z-infra/companion-app
 
 | 属性 | 信息 |
 |---|---|
@@ -783,7 +757,7 @@ AI companions with memory: a lightweight stack to create and host your own AI co
 
 ---
 
-### 7531. gcanti/io-ts
+### 7530. gcanti/io-ts
 
 | 属性 | 信息 |
 |---|---|
@@ -809,7 +783,7 @@ Runtime type system for IO decoding/encoding
 
 ---
 
-### 7532. jo-inc/camofox-browser
+### 7531. jo-inc/camofox-browser
 
 | 属性 | 信息 |
 |---|---|
@@ -835,7 +809,7 @@ Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and
 
 ---
 
-### 7533. ramon-victor/freegpt-webui
+### 7532. ramon-victor/freegpt-webui
 
 | 属性 | 信息 |
 |---|---|
@@ -861,7 +835,7 @@ GPT 3.5/4，带有聊天 Web UI。无需 API 密钥。
 
 ---
 
-### 7534. amlcurran/ShowcaseView
+### 7533. amlcurran/ShowcaseView
 
 | 属性 | 信息 |
 |---|---|
@@ -887,7 +861,7 @@ GPT 3.5/4，带有聊天 Web UI。无需 API 密钥。
 
 ---
 
-### 7535. Stability-AI/StableCascade
+### 7534. Stability-AI/StableCascade
 
 | 属性 | 信息 |
 |---|---|
@@ -913,7 +887,7 @@ Official Code for Stable Cascade
 
 ---
 
-### 7536. Consensys/ethereum-developer-tools-list
+### 7535. Consensys/ethereum-developer-tools-list
 
 | 属性 | 信息 |
 |---|---|
@@ -939,7 +913,7 @@ A guide to available tools and platforms for developing on Ethereum.
 
 ---
 
-### 7537. LokerL/tts-vue
+### 7536. LokerL/tts-vue
 
 | 属性 | 信息 |
 |---|---|
@@ -965,7 +939,7 @@ A guide to available tools and platforms for developing on Ethereum.
 
 ---
 
-### 7538. decalage2/awesome-security-hardening
+### 7537. decalage2/awesome-security-hardening
 
 | 属性 | 信息 |
 |---|---|
@@ -991,7 +965,7 @@ A collection of awesome security hardening guides, tools and other resources
 
 ---
 
-### 7539. andrewmd5/Borderless-Gaming
+### 7538. andrewmd5/Borderless-Gaming
 
 | 属性 | 信息 |
 |---|---|
@@ -1017,7 +991,7 @@ Play your favorite games in a borderless window; no more time consuming alt-tabs
 
 ---
 
-### 7540. HackerPoet/NonEuclidean
+### 7539. HackerPoet/NonEuclidean
 
 | 属性 | 信息 |
 |---|---|
@@ -1043,7 +1017,7 @@ A Non-Euclidean Rendering Engine for 3D scenes.
 
 ---
 
-### 7541. longld/peda
+### 7540. longld/peda
 
 | 属性 | 信息 |
 |---|---|
@@ -1069,7 +1043,7 @@ PEDA - GDB 的 Python 漏洞利用开发协助
 
 ---
 
-### 7542. strands-agents/harness-sdk
+### 7541. strands-agents/harness-sdk
 
 | 属性 | 信息 |
 |---|---|
@@ -1095,7 +1069,7 @@ A model-driven approach to building AI agents in just a few lines of code.
 
 ---
 
-### 7543. OlivierLaflamme/Cheatsheet-God
+### 7542. OlivierLaflamme/Cheatsheet-God
 
 | 属性 | 信息 |
 |---|---|
@@ -1121,7 +1095,7 @@ Penetration Testing Reference Bank - OSCP / PTP & PTX  Cheatsheet
 
 ---
 
-### 7544. unovue/reka-ui
+### 7543. unovue/reka-ui
 
 | 属性 | 信息 |
 |---|---|
@@ -1147,7 +1121,7 @@ An open-source UI component library for building high-quality, accessible design
 
 ---
 
-### 7545. CodebuffAI/codebuff
+### 7544. CodebuffAI/codebuff
 
 | 属性 | 信息 |
 |---|---|
@@ -1173,7 +1147,7 @@ Generate code from the terminal!
 
 ---
 
-### 7546. wilsonpage/fastdom
+### 7545. wilsonpage/fastdom
 
 | 属性 | 信息 |
 |---|---|
@@ -1199,7 +1173,7 @@ Eliminates layout thrashing by batching DOM measurement and mutation tasks
 
 ---
 
-### 7547. codesenberg/bombardier
+### 7546. codesenberg/bombardier
 
 | 属性 | 信息 |
 |---|---|
@@ -1225,7 +1199,7 @@ Fast cross-platform HTTP benchmarking tool written in Go
 
 ---
 
-### 7548. JuanCrg90/Clean-Code-Notes
+### 7547. JuanCrg90/Clean-Code-Notes
 
 | 属性 | 信息 |
 |---|---|
@@ -1251,7 +1225,7 @@ My notes of Clean Code book
 
 ---
 
-### 7549. AILab-CVC/YOLO-World
+### 7548. AILab-CVC/YOLO-World
 
 | 属性 | 信息 |
 |---|---|
@@ -1277,7 +1251,7 @@ My notes of Clean Code book
 
 ---
 
-### 7550. jerosoler/Drawflow
+### 7549. jerosoler/Drawflow
 
 | 属性 | 信息 |
 |---|---|
@@ -1303,7 +1277,7 @@ Simple flow library 🖥️🖱️
 
 ---
 
-### 7551. trustedsec/ptf
+### 7550. trustedsec/ptf
 
 | 属性 | 信息 |
 |---|---|
@@ -1329,7 +1303,7 @@ The Penetration Testers Framework (PTF) is a way for modular support for up-to-d
 
 ---
 
-### 7552. gxcuizy/Python
+### 7551. gxcuizy/Python
 
 | 属性 | 信息 |
 |---|---|
@@ -1353,7 +1327,7 @@ Python3编写的各种大小程序，包含从零学Python系列、12306抢票�
 
 ---
 
-### 7553. nickscamara/open-deep-research
+### 7552. nickscamara/open-deep-research
 
 | 属性 | 信息 |
 |---|---|
@@ -1379,7 +1353,7 @@ An open source deep research clone. AI Agent that reasons large amounts of web d
 
 ---
 
-### 7554. electerious/Lychee
+### 7553. electerious/Lychee
 
 | 属性 | 信息 |
 |---|---|
@@ -1405,7 +1379,7 @@ A great looking and easy-to-use photo-management-system you can run on your serv
 
 ---
 
-### 7555. punkpeye/awesome-mcp-clients
+### 7554. punkpeye/awesome-mcp-clients
 
 | 属性 | 信息 |
 |---|---|
@@ -1431,7 +1405,7 @@ MCP 客户端的集合。
 
 ---
 
-### 7556. KalyanM45/AI-Project-Gallery
+### 7555. KalyanM45/AI-Project-Gallery
 
 | 属性 | 信息 |
 |---|---|
@@ -1457,7 +1431,7 @@ This Repository Contain All the Artificial Intelligence Projects such as Machine
 
 ---
 
-### 7557. PawanOsman/ChatGPT
+### 7556. PawanOsman/ChatGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -1483,7 +1457,7 @@ OpenAI API 免费反向代理
 
 ---
 
-### 7558. wenda-LLM/wenda
+### 7557. wenda-LLM/wenda
 
 | 属性 | 信息 |
 |---|---|
@@ -1507,7 +1481,7 @@ OpenAI API 免费反向代理
 
 ---
 
-### 7559. accord-net/framework
+### 7558. accord-net/framework
 
 | 属性 | 信息 |
 |---|---|
@@ -1533,7 +1507,7 @@ Machine learning, computer vision, statistics and general scientific computing f
 
 ---
 
-### 7560. hydro-dev/Hydro
+### 7559. hydro-dev/Hydro
 
 | 属性 | 信息 |
 |---|---|
@@ -1559,7 +1533,7 @@ Hydro - 新一代高性能在线评审平台 - 新一代强大的信息学在线
 
 ---
 
-### 7561. tile-ai/tilelang
+### 7560. tile-ai/tilelang
 
 | 属性 | 信息 |
 |---|---|
@@ -1585,7 +1559,7 @@ Hydro - 新一代高性能在线评审平台 - 新一代强大的信息学在线
 
 ---
 
-### 7562. wklken/k-vim
+### 7561. wklken/k-vim
 
 | 属性 | 信息 |
 |---|---|
@@ -1609,7 +1583,7 @@ vim配置
 
 ---
 
-### 7563. RomuloOliveira/commit-messages-guide
+### 7562. RomuloOliveira/commit-messages-guide
 
 | 属性 | 信息 |
 |---|---|
@@ -1635,7 +1609,7 @@ A guide to understand the importance of commit messages and how to write them we
 
 ---
 
-### 7564. huashengdun/webssh
+### 7563. huashengdun/webssh
 
 | 属性 | 信息 |
 |---|---|
@@ -1661,7 +1635,7 @@ A guide to understand the importance of commit messages and how to write them we
 
 ---
 
-### 7565. remy/html5demos
+### 7564. remy/html5demos
 
 | 属性 | 信息 |
 |---|---|
@@ -1687,7 +1661,7 @@ Collection of hacks and demos showing capability of HTML5 apps
 
 ---
 
-### 7566. W4RH4WK/Debloat-Windows-10
+### 7565. W4RH4WK/Debloat-Windows-10
 
 | 属性 | 信息 |
 |---|---|
@@ -1713,7 +1687,7 @@ A Collection of Scripts Which Disable / Remove Windows 10 Features and Apps
 
 ---
 
-### 7567. adamschwartz/magic-of-css
+### 7566. adamschwartz/magic-of-css
 
 | 属性 | 信息 |
 |---|---|
@@ -1739,7 +1713,7 @@ CSS 课程让你成为魔术师。
 
 ---
 
-### 7568. immense/Remotely
+### 7567. immense/Remotely
 
 | 属性 | 信息 |
 |---|---|
@@ -1765,7 +1739,7 @@ A remote control and remote scripting solution, built with .NET 8, Blazor, and S
 
 ---
 
-### 7569. amitshekhariitbhu/Fast-Android-Networking
+### 7568. amitshekhariitbhu/Fast-Android-Networking
 
 | 属性 | 信息 |
 |---|---|
@@ -1791,7 +1765,7 @@ A remote control and remote scripting solution, built with .NET 8, Blazor, and S
 
 ---
 
-### 7570. LaravelDaily/Laravel-Roadmap-Learning-Path
+### 7569. LaravelDaily/Laravel-Roadmap-Learning-Path
 
 | 属性 | 信息 |
 |---|---|
@@ -1815,7 +1789,7 @@ A remote control and remote scripting solution, built with .NET 8, Blazor, and S
 
 ---
 
-### 7571. pheralb/svgl
+### 7570. pheralb/svgl
 
 | 属性 | 信息 |
 |---|---|
@@ -1841,7 +1815,7 @@ A remote control and remote scripting solution, built with .NET 8, Blazor, and S
 
 ---
 
-### 7572. Tencent/puerts
+### 7571. Tencent/puerts
 
 | 属性 | 信息 |
 |---|---|
@@ -1867,7 +1841,7 @@ PUER（普洱）打字稿。让我们使用 TypeScript 在 UE 或 Unity 中编�
 
 ---
 
-### 7573. Prince-Mendiratta/BotsApp
+### 7572. Prince-Mendiratta/BotsApp
 
 | 属性 | 信息 |
 |---|---|
@@ -1893,7 +1867,7 @@ Your personal assistant, on WhatsApp! The most user friendly userbot for the pla
 
 ---
 
-### 7574. Meituan-Dianping/Logan
+### 7573. Meituan-Dianping/Logan
 
 | 属性 | 信息 |
 |---|---|
@@ -1919,7 +1893,7 @@ Logan是一个基于移动平台的轻量级案例记录系统。
 
 ---
 
-### 7575. jgilfelt/SystemBarTint
+### 7574. jgilfelt/SystemBarTint
 
 | 属性 | 信息 |
 |---|---|
@@ -1945,7 +1919,7 @@ Logan是一个基于移动平台的轻量级案例记录系统。
 
 ---
 
-### 7576. pkmital/tensorflow_tutorials
+### 7575. pkmital/tensorflow_tutorials
 
 | 属性 | 信息 |
 |---|---|
@@ -1971,7 +1945,7 @@ From the basics to slightly more interesting applications of Tensorflow
 
 ---
 
-### 7577. gibsjose/cpp-cheat-sheet
+### 7576. gibsjose/cpp-cheat-sheet
 
 | 属性 | 信息 |
 |---|---|
@@ -1997,7 +1971,7 @@ C++ 语法、数据结构和算法备忘单
 
 ---
 
-### 7578. popjane/free_chatgpt_api
+### 7577. popjane/free_chatgpt_api
 
 | 属性 | 信息 |
 |---|---|
@@ -2023,7 +1997,7 @@ C++ 语法、数据结构和算法备忘单
 
 ---
 
-### 7579. TsudaKageyu/minhook
+### 7578. TsudaKageyu/minhook
 
 | 属性 | 信息 |
 |---|---|
@@ -2049,7 +2023,7 @@ The Minimalistic x86/x64 API Hooking Library for Windows
 
 ---
 
-### 7580. EZLippi/practical-programming-books
+### 7579. EZLippi/practical-programming-books
 
 | 属性 | 信息 |
 |---|---|
@@ -2073,7 +2047,7 @@ The Minimalistic x86/x64 API Hooking Library for Windows
 
 ---
 
-### 7581. rethinkdb/horizon
+### 7580. rethinkdb/horizon
 
 | 属性 | 信息 |
 |---|---|
@@ -2099,7 +2073,7 @@ Horizo​​n 是 JavaScript 应用程序的实时开源后端。
 
 ---
 
-### 7582. masonr/yet-another-bench-script
+### 7581. masonr/yet-another-bench-script
 
 | 属性 | 信息 |
 |---|---|
@@ -2125,7 +2099,7 @@ YABS - 一个简单的 bash 脚本，用于使用 fio、iperf3 和 Geekbench 估
 
 ---
 
-### 7583. fulldecent/system-bus-radio
+### 7582. fulldecent/system-bus-radio
 
 | 属性 | 信息 |
 |---|---|
@@ -2151,7 +2125,7 @@ Transmits AM radio on computers without radio transmitting hardware.
 
 ---
 
-### 7584. fujiapple852/trippy
+### 7583. fujiapple852/trippy
 
 | 属性 | 信息 |
 |---|---|
@@ -2177,7 +2151,7 @@ A network diagnostic tool
 
 ---
 
-### 7585. Droid-ify/client
+### 7584. Droid-ify/client
 
 | 属性 | 信息 |
 |---|---|
@@ -2203,7 +2177,7 @@ Clutterfree F-Droid client
 
 ---
 
-### 7586. flightjs/flight
+### 7585. flightjs/flight
 
 | 属性 | 信息 |
 |---|---|
@@ -2229,7 +2203,7 @@ Twitter 的基于组件、事件驱动的 JavaScript 框架
 
 ---
 
-### 7587. rails/webpacker
+### 7586. rails/webpacker
 
 | 属性 | 信息 |
 |---|---|
@@ -2255,7 +2229,7 @@ Use Webpack to manage app-like JavaScript modules in Rails
 
 ---
 
-### 7588. yl4579/StyleTTS2
+### 7587. yl4579/StyleTTS2
 
 | 属性 | 信息 |
 |---|---|
@@ -2281,7 +2255,7 @@ StyleTTS 2：通过大型语音语言模型的风格扩散和对抗性训练实�
 
 ---
 
-### 7589. xiaolin3303/wx-charts
+### 7588. xiaolin3303/wx-charts
 
 | 属性 | 信息 |
 |---|---|
@@ -2307,7 +2281,7 @@ StyleTTS 2：通过大型语音语言模型的风格扩散和对抗性训练实�
 
 ---
 
-### 7590. alibaba/QLExpress
+### 7589. alibaba/QLExpress
 
 | 属性 | 信息 |
 |---|---|
@@ -2333,7 +2307,7 @@ QLExpress 是一种强大的、轻量级的、动态的 Java 平台语言，旨�
 
 ---
 
-### 7591. Yuliang-Liu/MonkeyOCR
+### 7590. Yuliang-Liu/MonkeyOCR
 
 | 属性 | 信息 |
 |---|---|
@@ -2359,7 +2333,7 @@ A lightweight LMM-based Document Parsing Model
 
 ---
 
-### 7592. KevinMusgrave/pytorch-metric-learning
+### 7591. KevinMusgrave/pytorch-metric-learning
 
 | 属性 | 信息 |
 |---|---|
@@ -2385,7 +2359,7 @@ The easiest way to use deep metric learning in your application. Modular, flexib
 
 ---
 
-### 7593. geohot/fromthetransistor
+### 7592. geohot/fromthetransistor
 
 | 属性 | 信息 |
 |---|---|
@@ -2411,7 +2385,7 @@ From the Transistor to the Web Browser, a rough outline for a 12 week course
 
 ---
 
-### 7594. standardnotes/app
+### 7593. standardnotes/app
 
 | 属性 | 信息 |
 |---|---|
@@ -2437,7 +2411,7 @@ Think fearlessly with end-to-end encrypted notes and files. For issues, visit ht
 
 ---
 
-### 7595. olimorris/codecompanion.nvim
+### 7594. olimorris/codecompanion.nvim
 
 | 属性 | 信息 |
 |---|---|
@@ -2463,7 +2437,7 @@ Think fearlessly with end-to-end encrypted notes and files. For issues, visit ht
 
 ---
 
-### 7596. microsoft/TaskWeaver
+### 7595. microsoft/TaskWeaver
 
 | 属性 | 信息 |
 |---|---|
@@ -2489,7 +2463,7 @@ The first "code-first" agent framework for seamlessly planning and executing dat
 
 ---
 
-### 7597. NVIDIA/tacotron2
+### 7596. NVIDIA/tacotron2
 
 | 属性 | 信息 |
 |---|---|
@@ -2515,7 +2489,7 @@ Tacotron 2 - 具有比实时推理更快的 PyTorch 实现
 
 ---
 
-### 7598. facebook/redex
+### 7597. facebook/redex
 
 | 属性 | 信息 |
 |---|---|
@@ -2541,7 +2515,7 @@ Android 应用程序的字节码优化器
 
 ---
 
-### 7599. id-Software/DOOM-3-BFG
+### 7598. id-Software/DOOM-3-BFG
 
 | 属性 | 信息 |
 |---|---|
@@ -2567,7 +2541,7 @@ Doom 3 BFG Edition
 
 ---
 
-### 7600. LionSec/katoolin
+### 7599. LionSec/katoolin
 
 | 属性 | 信息 |
 |---|---|
@@ -2590,6 +2564,32 @@ Automatically install all Kali linux tools
 
 
 **Topics**：-
+
+---
+
+### 7600. eksctl-io/eksctl
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/eksctl-io/eksctl](https://github.com/eksctl-io/eksctl) |
+| ⭐ Stars | 5201 |
+| 🍴 Forks | 1496 |
+| 👀 Watchers | 5201 |
+| 📝 Open Issues | 120 |
+| 💻 主语言 | Go |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2018-05-23 |
+| 🔄 最后更新 | 2026-06-03 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+The official CLI for Amazon EKS
+
+**中文简介**：
+Amazon EKS 的官方 CLI
+
+
+**Topics**：amazon-web-services, aws-cloudformation, aws-ec2, aws-eks, eks, kubernetes, kubernetes-cluster, kubernetes-deployment, kubernetes-setup
 
 ---
 

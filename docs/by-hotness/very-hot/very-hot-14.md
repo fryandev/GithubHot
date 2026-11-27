@@ -1,41 +1,15 @@
 # ⭐⭐ 非常热门 - 第 14 页
 
 > ⭐⭐ 非常热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2006** 个项目
+共收录 **2005** 个项目
 （第 14/21 页）
 
 ## 项目列表
 
 
-### 1301. shap/shap
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/shap/shap](https://github.com/shap/shap) |
-| ⭐ Stars | 25508 |
-| 🍴 Forks | 3726 |
-| 👀 Watchers | 25508 |
-| 📝 Open Issues | 1035 |
-| 💻 主语言 | Jupyter Notebook |
-| 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2016-11-22 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | MIT |
-
-**简介**：
-A game theoretic approach to explain the output of any machine learning model.
-
-**中文简介**：
-一种解释任何机器学习模型输出的博弈论方法。
-
-
-**Topics**：deep-learning, explainability, gradient-boosting, interpretability, machine-learning, shap, shapley
-
----
-
-### 1302. powerline/fonts
+### 1301. powerline/fonts
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ Patched fonts for Powerline users.
 
 ---
 
-### 1303. kestra-io/kestra
+### 1302. kestra-io/kestra
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ Event Driven Orchestration & Scheduling Platform for Mission Critical Applicatio
 
 ---
 
-### 1304. BabylonJS/Babylon.js
+### 1303. BabylonJS/Babylon.js
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ Babylon.js 是一个强大、美观、简单且开放的游戏和渲染引擎，
 
 ---
 
-### 1305. android/compose-samples
+### 1304. android/compose-samples
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ Official Jetpack Compose samples.
 
 ---
 
-### 1306. ColorlibHQ/gentelella
+### 1305. ColorlibHQ/gentelella
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ Free Bootstrap 5 Admin Dashboard Template
 
 ---
 
-### 1307. rxhanson/Rectangle
+### 1306. rxhanson/Rectangle
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ Move and resize windows on macOS with keyboard shortcuts and snap areas
 
 ---
 
-### 1308. modood/Administrative-divisions-of-China
+### 1307. modood/Administrative-divisions-of-China
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +189,7 @@ Move and resize windows on macOS with keyboard shortcuts and snap areas
 
 ---
 
-### 1309. Fosowl/agenticSeek
+### 1308. Fosowl/agenticSeek
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +215,7 @@ Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent 
 
 ---
 
-### 1310. fyne-io/fyne
+### 1309. fyne-io/fyne
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +241,7 @@ Cross platform GUI toolkit in Go inspired by Material Design
 
 ---
 
-### 1311. rwaldron/idiomatic.js
+### 1310. rwaldron/idiomatic.js
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +267,7 @@ Principles of Writing Consistent, Idiomatic JavaScript
 
 ---
 
-### 1312. Leey21/awesome-ai-research-writing
+### 1311. Leey21/awesome-ai-research-writing
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +293,7 @@ Elevate your AI research writing, no more tedious polishing ✨
 
 ---
 
-### 1313. gitleaks/gitleaks
+### 1312. gitleaks/gitleaks
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +319,7 @@ Find secrets with Gitleaks 🔑
 
 ---
 
-### 1314. Hannibal046/Awesome-LLM
+### 1313. Hannibal046/Awesome-LLM
 
 | 属性 | 信息 |
 |---|---|
@@ -371,7 +345,7 @@ Awesome-LLM：大型语言模型精选列表
 
 ---
 
-### 1315. nvie/gitflow
+### 1314. nvie/gitflow
 
 | 属性 | 信息 |
 |---|---|
@@ -397,7 +371,7 @@ Git extensions to provide high-level repository operations for Vincent Driessen'
 
 ---
 
-### 1316. PanJiaChen/vue-admin-template
+### 1315. PanJiaChen/vue-admin-template
 
 | 属性 | 信息 |
 |---|---|
@@ -423,7 +397,7 @@ a vue2.0 minimal admin template
 
 ---
 
-### 1317. oldj/SwitchHosts
+### 1316. oldj/SwitchHosts
 
 | 属性 | 信息 |
 |---|---|
@@ -449,7 +423,7 @@ Switch hosts quickly!
 
 ---
 
-### 1318. Fincept-Corporation/FinceptTerminal
+### 1317. Fincept-Corporation/FinceptTerminal
 
 | 属性 | 信息 |
 |---|---|
@@ -475,7 +449,7 @@ FinceptTerminal 是一款现代金融应用程序，提供先进的市场分析�
 
 ---
 
-### 1319. pppscn/SmsForwarder
+### 1318. pppscn/SmsForwarder
 
 | 属性 | 信息 |
 |---|---|
@@ -499,7 +473,7 @@ FinceptTerminal 是一款现代金融应用程序，提供先进的市场分析�
 
 ---
 
-### 1320. thingsboard/thingsboard
+### 1319. thingsboard/thingsboard
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +499,7 @@ Open-source IoT Platform - Device management, data collection, processing and vi
 
 ---
 
-### 1321. agentscope-ai/agentscope
+### 1320. agentscope-ai/agentscope
 
 | 属性 | 信息 |
 |---|---|
@@ -551,7 +525,7 @@ Build and run agents you can see, understand and trust.
 
 ---
 
-### 1322. vuejs/devtools-v6
+### 1321. vuejs/devtools-v6
 
 | 属性 | 信息 |
 |---|---|
@@ -577,7 +551,7 @@ Build and run agents you can see, understand and trust.
 
 ---
 
-### 1323. SigNoz/signoz
+### 1322. SigNoz/signoz
 
 | 属性 | 信息 |
 |---|---|
@@ -603,7 +577,7 @@ SigNoz 是 OpenTelemetry 原生的开源可观察性平台，在单个应用程�
 
 ---
 
-### 1324. icsharpcode/ILSpy
+### 1323. icsharpcode/ILSpy
 
 | 属性 | 信息 |
 |---|---|
@@ -629,7 +603,7 @@ SigNoz 是 OpenTelemetry 原生的开源可观察性平台，在单个应用程�
 
 ---
 
-### 1325. actualbudget/actual
+### 1324. actualbudget/actual
 
 | 属性 | 信息 |
 |---|---|
@@ -655,7 +629,7 @@ A local-first personal finance app
 
 ---
 
-### 1326. checkcheckzz/system-design-interview
+### 1325. checkcheckzz/system-design-interview
 
 | 属性 | 信息 |
 |---|---|
@@ -681,7 +655,7 @@ IT公司系统设计面试
 
 ---
 
-### 1327. matteocrippa/awesome-swift
+### 1326. matteocrippa/awesome-swift
 
 | 属性 | 信息 |
 |---|---|
@@ -707,7 +681,7 @@ A collaborative list of awesome Swift libraries and resources. Feel free to cont
 
 ---
 
-### 1328. emmabostian/developer-portfolios
+### 1327. emmabostian/developer-portfolios
 
 | 属性 | 信息 |
 |---|---|
@@ -733,7 +707,7 @@ A list of developer portfolios for your inspiration
 
 ---
 
-### 1329. dennybritz/reinforcement-learning
+### 1328. dennybritz/reinforcement-learning
 
 | 属性 | 信息 |
 |---|---|
@@ -759,7 +733,7 @@ Implementation of Reinforcement Learning Algorithms. Python, OpenAI Gym, Tensorf
 
 ---
 
-### 1330. tailwindlabs/headlessui
+### 1329. tailwindlabs/headlessui
 
 | 属性 | 信息 |
 |---|---|
@@ -785,7 +759,7 @@ Completely unstyled, fully accessible UI components, designed to integrate beaut
 
 ---
 
-### 1331. Wox-launcher/Wox
+### 1330. Wox-launcher/Wox
 
 | 属性 | 信息 |
 |---|---|
@@ -811,7 +785,7 @@ A cross-platform launcher that simply works
 
 ---
 
-### 1332. ReactiveX/RxSwift
+### 1331. ReactiveX/RxSwift
 
 | 属性 | 信息 |
 |---|---|
@@ -837,7 +811,7 @@ Swift 中的响应式编程
 
 ---
 
-### 1333. NickeManarin/ScreenToGif
+### 1332. NickeManarin/ScreenToGif
 
 | 属性 | 信息 |
 |---|---|
@@ -863,7 +837,7 @@ Swift 中的响应式编程
 
 ---
 
-### 1334. google/python-fire
+### 1333. google/python-fire
 
 | 属性 | 信息 |
 |---|---|
@@ -889,7 +863,7 @@ Python Fire 是一个用于从任何 Python 对象自动生成命令行界面 (C
 
 ---
 
-### 1335. imthenachoman/How-To-Secure-A-Linux-Server
+### 1334. imthenachoman/How-To-Secure-A-Linux-Server
 
 | 属性 | 信息 |
 |---|---|
@@ -915,7 +889,7 @@ An evolving how-to guide for securing a Linux server.
 
 ---
 
-### 1336. trekhleb/homemade-machine-learning
+### 1335. trekhleb/homemade-machine-learning
 
 | 属性 | 信息 |
 |---|---|
@@ -941,7 +915,7 @@ An evolving how-to guide for securing a Linux server.
 
 ---
 
-### 1337. modular/modular
+### 1336. modular/modular
 
 | 属性 | 信息 |
 |---|---|
@@ -967,7 +941,7 @@ Modular 平台（包含 MAX 和 Mojo）
 
 ---
 
-### 1338. rancher/rancher
+### 1337. rancher/rancher
 
 | 属性 | 信息 |
 |---|---|
@@ -993,7 +967,7 @@ Complete container management platform
 
 ---
 
-### 1339. google/gson
+### 1338. google/gson
 
 | 属性 | 信息 |
 |---|---|
@@ -1019,7 +993,7 @@ A Java serialization/deserialization library to convert Java Objects into JSON a
 
 ---
 
-### 1340. inconshreveable/ngrok
+### 1339. inconshreveable/ngrok
 
 | 属性 | 信息 |
 |---|---|
@@ -1045,7 +1019,7 @@ Unified ingress for developers
 
 ---
 
-### 1341. rustfs/rustfs
+### 1340. rustfs/rustfs
 
 | 属性 | 信息 |
 |---|---|
@@ -1071,7 +1045,7 @@ Unified ingress for developers
 
 ---
 
-### 1342. sdras/awesome-actions
+### 1341. sdras/awesome-actions
 
 | 属性 | 信息 |
 |---|---|
@@ -1097,7 +1071,7 @@ A curated list of awesome actions to use on GitHub
 
 ---
 
-### 1343. immerjs/immer
+### 1342. immerjs/immer
 
 | 属性 | 信息 |
 |---|---|
@@ -1123,7 +1097,7 @@ Create the next immutable state by mutating the current one
 
 ---
 
-### 1344. ScrapeGraphAI/Scrapegraph-ai
+### 1343. ScrapeGraphAI/Scrapegraph-ai
 
 | 属性 | 信息 |
 |---|---|
@@ -1149,7 +1123,7 @@ Python scraper based on AI
 
 ---
 
-### 1345. robertdavidgraham/masscan
+### 1344. robertdavidgraham/masscan
 
 | 属性 | 信息 |
 |---|---|
@@ -1175,7 +1149,7 @@ TCP 端口扫描器，异步发出 SYN 数据包，在 5 分钟内扫描整个�
 
 ---
 
-### 1346. philc/vimium
+### 1345. philc/vimium
 
 | 属性 | 信息 |
 |---|---|
@@ -1201,7 +1175,7 @@ The hacker's browser.
 
 ---
 
-### 1347. linlinjava/litemall
+### 1346. linlinjava/litemall
 
 | 属性 | 信息 |
 |---|---|
@@ -1225,7 +1199,7 @@ The hacker's browser.
 
 ---
 
-### 1348. keepassxreboot/keepassxc
+### 1347. keepassxreboot/keepassxc
 
 | 属性 | 信息 |
 |---|---|
@@ -1251,7 +1225,7 @@ KeePassXC 是 Windows 应用程序“KeePass Password Safe”的跨平台社区�
 
 ---
 
-### 1349. asmvik/yabai
+### 1348. asmvik/yabai
 
 | 属性 | 信息 |
 |---|---|
@@ -1277,7 +1251,7 @@ A tiling window manager for macOS based on binary space partitioning
 
 ---
 
-### 1350. appium/appium
+### 1349. appium/appium
 
 | 属性 | 信息 |
 |---|---|
@@ -1303,7 +1277,7 @@ Cross-platform automation framework for all kinds of apps, built on top of the W
 
 ---
 
-### 1351. abiosoft/colima
+### 1350. abiosoft/colima
 
 | 属性 | 信息 |
 |---|---|
@@ -1329,7 +1303,7 @@ Container runtimes on macOS (and Linux) with minimal setup
 
 ---
 
-### 1352. google/ExoPlayer
+### 1351. google/ExoPlayer
 
 | 属性 | 信息 |
 |---|---|
@@ -1355,7 +1329,7 @@ This project is deprecated and stale. The latest ExoPlayer code is available in 
 
 ---
 
-### 1353. lucidrains/vit-pytorch
+### 1352. lucidrains/vit-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -1381,7 +1355,7 @@ Implementation of Vision Transformer, a simple way to achieve SOTA in vision cla
 
 ---
 
-### 1354. iBotPeaches/Apktool
+### 1353. iBotPeaches/Apktool
 
 | 属性 | 信息 |
 |---|---|
@@ -1407,7 +1381,7 @@ Android apk文件逆向工程工具
 
 ---
 
-### 1355. trufflesecurity/trufflehog
+### 1354. trufflesecurity/trufflehog
 
 | 属性 | 信息 |
 |---|---|
@@ -1433,7 +1407,7 @@ Find, verify, and analyze leaked credentials
 
 ---
 
-### 1356. QwenLM/Qwen3
+### 1355. QwenLM/Qwen3
 
 | 属性 | 信息 |
 |---|---|
@@ -1459,7 +1433,7 @@ Qwen3是阿里云Qwen团队开发的大型语言模型系列。
 
 ---
 
-### 1357. apache/shardingsphere
+### 1356. apache/shardingsphere
 
 | 属性 | 信息 |
 |---|---|
@@ -1485,7 +1459,7 @@ Empowering Data Intelligence with Distributed SQL for Sharding, Scalability, and
 
 ---
 
-### 1358. sindresorhus/awesome-electron
+### 1357. sindresorhus/awesome-electron
 
 | 属性 | 信息 |
 |---|---|
@@ -1511,7 +1485,7 @@ Useful resources for creating apps with Electron [SUBMISSIONS ARE TEMPORARILY PA
 
 ---
 
-### 1359. highlightjs/highlight.js
+### 1358. highlightjs/highlight.js
 
 | 属性 | 信息 |
 |---|---|
@@ -1537,7 +1511,7 @@ JavaScript 语法荧光笔，具有语言自动检测和零依赖性。
 
 ---
 
-### 1360. authelia/authelia
+### 1359. authelia/authelia
 
 | 属性 | 信息 |
 |---|---|
@@ -1563,7 +1537,7 @@ The Single Sign-On Multi-Factor portal for web apps, now OpenID Certified™
 
 ---
 
-### 1361. Molunerfinn/PicGo
+### 1360. Molunerfinn/PicGo
 
 | 属性 | 信息 |
 |---|---|
@@ -1589,7 +1563,7 @@ The Single Sign-On Multi-Factor portal for web apps, now OpenID Certified™
 
 ---
 
-### 1362. Infisical/infisical
+### 1361. Infisical/infisical
 
 | 属性 | 信息 |
 |---|---|
@@ -1615,7 +1589,7 @@ Infisical 是用于秘密、证书和特权访问管理的开源平台。
 
 ---
 
-### 1363. apache/mxnet
+### 1362. apache/mxnet
 
 | 属性 | 信息 |
 |---|---|
@@ -1641,7 +1615,7 @@ Lightweight, Portable, Flexible Distributed/Mobile Deep Learning with Dynamic, M
 
 ---
 
-### 1364. systemdesign42/system-design-academy
+### 1363. systemdesign42/system-design-academy
 
 | 属性 | 信息 |
 |---|---|
@@ -1667,7 +1641,7 @@ If you want to become good at system design, join this newsletter now 👇
 
 ---
 
-### 1365. mbeaudru/modern-js-cheatsheet
+### 1364. mbeaudru/modern-js-cheatsheet
 
 | 属性 | 信息 |
 |---|---|
@@ -1693,7 +1667,7 @@ Cheatsheet for the JavaScript knowledge you will frequently encounter in modern 
 
 ---
 
-### 1366. koodo-reader/koodo-reader
+### 1365. koodo-reader/koodo-reader
 
 | 属性 | 信息 |
 |---|---|
@@ -1719,7 +1693,7 @@ A modern ebook manager and reader with sync and backup capacities for Windows, m
 
 ---
 
-### 1367. gpakosz/.tmux
+### 1366. gpakosz/.tmux
 
 | 属性 | 信息 |
 |---|---|
@@ -1745,7 +1719,7 @@ Oh my tmux! My self-contained, pretty & versatile tmux configuration made with �
 
 ---
 
-### 1368. recharts/recharts
+### 1367. recharts/recharts
 
 | 属性 | 信息 |
 |---|---|
@@ -1771,7 +1745,7 @@ Redefined chart library built with React and D3
 
 ---
 
-### 1369. google/iosched
+### 1368. google/iosched
 
 | 属性 | 信息 |
 |---|---|
@@ -1797,7 +1771,7 @@ Google I/O Android 应用
 
 ---
 
-### 1370. Igglybuff/awesome-piracy
+### 1369. Igglybuff/awesome-piracy
 
 | 属性 | 信息 |
 |---|---|
@@ -1823,7 +1797,7 @@ A curated list of awesome warez and piracy links
 
 ---
 
-### 1371. request/request
+### 1370. request/request
 
 | 属性 | 信息 |
 |---|---|
@@ -1849,7 +1823,7 @@ A curated list of awesome warez and piracy links
 
 ---
 
-### 1372. Loyalsoldier/clash-rules
+### 1371. Loyalsoldier/clash-rules
 
 | 属性 | 信息 |
 |---|---|
@@ -1875,7 +1849,7 @@ A curated list of awesome warez and piracy links
 
 ---
 
-### 1373. AlexsJones/llmfit
+### 1372. AlexsJones/llmfit
 
 | 属性 | 信息 |
 |---|---|
@@ -1901,7 +1875,7 @@ Hundreds of models & providers. One command to find what runs on your hardware.
 
 ---
 
-### 1374. usestrix/strix
+### 1373. usestrix/strix
 
 | 属性 | 信息 |
 |---|---|
@@ -1927,7 +1901,7 @@ Open-source AI hackers to find and fix your app’s vulnerabilities.
 
 ---
 
-### 1375. ArchiveBox/ArchiveBox
+### 1374. ArchiveBox/ArchiveBox
 
 | 属性 | 信息 |
 |---|---|
@@ -1953,7 +1927,7 @@ Open-source AI hackers to find and fix your app’s vulnerabilities.
 
 ---
 
-### 1376. changkun/modern-cpp-tutorial
+### 1375. changkun/modern-cpp-tutorial
 
 | 属性 | 信息 |
 |---|---|
@@ -1979,7 +1953,7 @@ Open-source AI hackers to find and fix your app’s vulnerabilities.
 
 ---
 
-### 1377. cmderdev/cmder
+### 1376. cmderdev/cmder
 
 | 属性 | 信息 |
 |---|---|
@@ -2005,7 +1979,7 @@ Windows 下美观的控制台模拟器套件
 
 ---
 
-### 1378. mattermost-community/focalboard
+### 1377. mattermost-community/focalboard
 
 | 属性 | 信息 |
 |---|---|
@@ -2031,7 +2005,7 @@ Focalboard 是 Trello、Notion 和 Asana 的开源自托管替代品
 
 ---
 
-### 1379. JakeChampion/fetch
+### 1378. JakeChampion/fetch
 
 | 属性 | 信息 |
 |---|---|
@@ -2057,7 +2031,7 @@ window.fetch JavaScript 填充。
 
 ---
 
-### 1380. MagicMirrorOrg/MagicMirror
+### 1379. MagicMirrorOrg/MagicMirror
 
 | 属性 | 信息 |
 |---|---|
@@ -2083,7 +2057,7 @@ MagicMirror² 是一个开源模块化智能镜子平台。随着可安装模块
 
 ---
 
-### 1381. ReVanced/revanced-manager
+### 1380. ReVanced/revanced-manager
 
 | 属性 | 信息 |
 |---|---|
@@ -2109,7 +2083,7 @@ MagicMirror² 是一个开源模块化智能镜子平台。随着可安装模块
 
 ---
 
-### 1382. cilium/cilium
+### 1381. cilium/cilium
 
 | 属性 | 信息 |
 |---|---|
@@ -2135,7 +2109,7 @@ eBPF-based Networking, Security, and Observability
 
 ---
 
-### 1383. Modernizr/Modernizr
+### 1382. Modernizr/Modernizr
 
 | 属性 | 信息 |
 |---|---|
@@ -2161,7 +2135,7 @@ Modernizr 是一个 JavaScript 库，可检测用户浏览器中的 HTML5 和 CS
 
 ---
 
-### 1384. MLEveryday/100-Days-Of-ML-Code
+### 1383. MLEveryday/100-Days-Of-ML-Code
 
 | 属性 | 信息 |
 |---|---|
@@ -2187,7 +2161,7 @@ ML 代码 100 天英文版
 
 ---
 
-### 1385. nsqio/nsq
+### 1384. nsqio/nsq
 
 | 属性 | 信息 |
 |---|---|
@@ -2213,7 +2187,7 @@ A realtime distributed messaging platform
 
 ---
 
-### 1386. ycm-core/YouCompleteMe
+### 1385. ycm-core/YouCompleteMe
 
 | 属性 | 信息 |
 |---|---|
@@ -2239,7 +2213,7 @@ Vim 的代码完成引擎
 
 ---
 
-### 1387. electron-react-boilerplate/electron-react-boilerplate
+### 1386. electron-react-boilerplate/electron-react-boilerplate
 
 | 属性 | 信息 |
 |---|---|
@@ -2265,7 +2239,7 @@ A Foundation for Scalable Cross-Platform Apps
 
 ---
 
-### 1388. tornadoweb/tornado
+### 1387. tornadoweb/tornado
 
 | 属性 | 信息 |
 |---|---|
@@ -2291,7 +2265,7 @@ Tornado 是一个 Python Web 框架和异步网络库，最初由 FriendFeed 开
 
 ---
 
-### 1389. Vision-CAIR/MiniGPT-4
+### 1388. Vision-CAIR/MiniGPT-4
 
 | 属性 | 信息 |
 |---|---|
@@ -2317,7 +2291,7 @@ MiniGPT-4 和 MiniGPT-v2 的开源代码（https://minigpt-4.github.io、https:/
 
 ---
 
-### 1390. dimsemenov/PhotoSwipe
+### 1389. dimsemenov/PhotoSwipe
 
 | 属性 | 信息 |
 |---|---|
@@ -2343,7 +2317,7 @@ JavaScript image gallery for mobile and desktop, modular, framework independent
 
 ---
 
-### 1391. rethinkdb/rethinkdb
+### 1390. rethinkdb/rethinkdb
 
 | 属性 | 信息 |
 |---|---|
@@ -2369,7 +2343,7 @@ The open-source database for the realtime web.
 
 ---
 
-### 1392. xbmc/xbmc
+### 1391. xbmc/xbmc
 
 | 属性 | 信息 |
 |---|---|
@@ -2395,7 +2369,7 @@ Kodi 是一款屡获殊荣的免费开源家庭影院/媒体中心软件和数�
 
 ---
 
-### 1393. koreader/koreader
+### 1392. koreader/koreader
 
 | 属性 | 信息 |
 |---|---|
@@ -2421,7 +2395,7 @@ An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more format
 
 ---
 
-### 1394. gorilla/websocket
+### 1393. gorilla/websocket
 
 | 属性 | 信息 |
 |---|---|
@@ -2447,7 +2421,7 @@ gorilla/websocket 包是一个快速、经过充分测试且广泛使用的 Go W
 
 ---
 
-### 1395. OtterMind/Chat2DB
+### 1394. OtterMind/Chat2DB
 
 | 属性 | 信息 |
 |---|---|
@@ -2473,7 +2447,7 @@ AI驱动的数据库工具和SQL客户端，最热门的GUI客户端，支持MyS
 
 ---
 
-### 1396. dataease/dataease
+### 1395. dataease/dataease
 
 | 属性 | 信息 |
 |---|---|
@@ -2499,7 +2473,7 @@ AI驱动的数据库工具和SQL客户端，最热门的GUI客户端，支持MyS
 
 ---
 
-### 1397. leereilly/games
+### 1396. leereilly/games
 
 | 属性 | 信息 |
 |---|---|
@@ -2525,7 +2499,7 @@ Archived — A list of games, add-ons, maps, etc. hosted on GitHub. Any genre. A
 
 ---
 
-### 1398. resemble-ai/chatterbox
+### 1397. resemble-ai/chatterbox
 
 | 属性 | 信息 |
 |---|---|
@@ -2551,7 +2525,7 @@ SoTA 开源 TTS
 
 ---
 
-### 1399. simple-icons/simple-icons
+### 1398. simple-icons/simple-icons
 
 | 属性 | 信息 |
 |---|---|
@@ -2577,7 +2551,7 @@ SVG icons for popular brands
 
 ---
 
-### 1400. lvgl/lvgl
+### 1399. lvgl/lvgl
 
 | 属性 | 信息 |
 |---|---|
@@ -2600,6 +2574,32 @@ Embedded graphics library to create beautiful UIs for any MCU, MPU and display t
 
 
 **Topics**：c, embedded, graphics, gui, mcu, microcontroller, tft
+
+---
+
+### 1400. permissionlesstech/bitchat
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) |
+| ⭐ Stars | 26005 |
+| 🍴 Forks | 2486 |
+| 👀 Watchers | 26005 |
+| 📝 Open Issues | 285 |
+| 💻 主语言 | Swift |
+| 🔥 热度等级 | very-hot |
+| 📅 创建时间 | 2025-07-04 |
+| 🔄 最后更新 | 2026-06-05 |
+| 📜 License | Unlicense |
+
+**简介**：
+bluetooth mesh chat, IRC vibes
+
+**中文简介**：
+蓝牙网状聊天、IRC 氛围
+
+
+**Topics**：-
 
 ---
 

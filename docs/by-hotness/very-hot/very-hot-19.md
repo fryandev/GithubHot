@@ -1,41 +1,15 @@
 # ⭐⭐ 非常热门 - 第 19 页
 
 > ⭐⭐ 非常热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2006** 个项目
+共收录 **2005** 个项目
 （第 19/21 页）
 
 ## 项目列表
 
 
-### 1801. krayin/laravel-crm
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/krayin/laravel-crm](https://github.com/krayin/laravel-crm) |
-| ⭐ Stars | 22713 |
-| 🍴 Forks | 1484 |
-| 👀 Watchers | 22713 |
-| 📝 Open Issues | 132 |
-| 💻 主语言 | Blade |
-| 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2021-06-05 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | MIT |
-
-**简介**：
-Free & Opensource Laravel CRM solution for SMEs and Enterprises for complete customer lifecycle management.
-
-**中文简介**：
-适用于中小企业和企业的免费开源 Laravel CRM 解决方案，可实现完整的客户生命周期管理。
-
-
-**Topics**：cloud, cloudhosting, crm, crm-multi-tenant-saas, crm-platform, hacktoberfest, laravel, laravel-application, laravel-crm, laravel-framework, laravel-package, opensource, opensource-crm, opensource-crm-framework, php, vue, vuejs
-
----
-
-### 1802. didi/DoKit
+### 1801. didi/DoKit
 
 | 属性 | 信息 |
 |---|---|
@@ -59,7 +33,7 @@ Free & Opensource Laravel CRM solution for SMEs and Enterprises for complete cus
 
 ---
 
-### 1803. Polymer/polymer
+### 1802. Polymer/polymer
 
 | 属性 | 信息 |
 |---|---|
@@ -85,7 +59,7 @@ Our original Web Component library.
 
 ---
 
-### 1804. charmbracelet/gum
+### 1803. charmbracelet/gum
 
 | 属性 | 信息 |
 |---|---|
@@ -111,7 +85,7 @@ A tool for glamorous shell scripts 🎀
 
 ---
 
-### 1805. openai/swarm
+### 1804. openai/swarm
 
 | 属性 | 信息 |
 |---|---|
@@ -137,7 +111,7 @@ Educational framework exploring ergonomic, lightweight multi-agent orchestration
 
 ---
 
-### 1806. apernet/hysteria
+### 1805. apernet/hysteria
 
 | 属性 | 信息 |
 |---|---|
@@ -163,7 +137,7 @@ Hysteria 是一个强大、快如闪电且抗审查的代理。
 
 ---
 
-### 1807. AlDanial/cloc
+### 1806. AlDanial/cloc
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +163,7 @@ cloc 对许多编程语言中的空白行、注释行和源代码的物理行进
 
 ---
 
-### 1808. VoltAgent/awesome-claude-code-subagents
+### 1807. VoltAgent/awesome-claude-code-subagents
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +189,7 @@ A collection of 100+ specialized Claude Code subagents covering a wide range of 
 
 ---
 
-### 1809. 2025Emma/vibe-coding-cn
+### 1808. 2025Emma/vibe-coding-cn
 
 | 属性 | 信息 |
 |---|---|
@@ -239,7 +213,7 @@ A collection of 100+ specialized Claude Code subagents covering a wide range of 
 
 ---
 
-### 1810. GoogleContainerTools/distroless
+### 1809. GoogleContainerTools/distroless
 
 | 属性 | 信息 |
 |---|---|
@@ -265,7 +239,7 @@ A collection of 100+ specialized Claude Code subagents covering a wide range of 
 
 ---
 
-### 1811. necolas/react-native-web
+### 1810. necolas/react-native-web
 
 | 属性 | 信息 |
 |---|---|
@@ -291,7 +265,7 @@ Cross-platform React UI packages
 
 ---
 
-### 1812. Skyvern-AI/skyvern
+### 1811. Skyvern-AI/skyvern
 
 | 属性 | 信息 |
 |---|---|
@@ -317,7 +291,7 @@ Automate browser based workflows with AI
 
 ---
 
-### 1813. chalk/chalk
+### 1812. chalk/chalk
 
 | 属性 | 信息 |
 |---|---|
@@ -343,7 +317,7 @@ Automate browser based workflows with AI
 
 ---
 
-### 1814. promptfoo/promptfoo
+### 1813. promptfoo/promptfoo
 
 | 属性 | 信息 |
 |---|---|
@@ -369,7 +343,7 @@ Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanni
 
 ---
 
-### 1815. zsh-users/zsh-syntax-highlighting
+### 1814. zsh-users/zsh-syntax-highlighting
 
 | 属性 | 信息 |
 |---|---|
@@ -395,7 +369,7 @@ Zsh 的类似于 Fish shell 的语法突出显示。
 
 ---
 
-### 1816. Panniantong/Agent-Reach
+### 1815. Panniantong/Agent-Reach
 
 | 属性 | 信息 |
 |---|---|
@@ -421,7 +395,7 @@ Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddi
 
 ---
 
-### 1817. spicetify/cli
+### 1816. spicetify/cli
 
 | 属性 | 信息 |
 |---|---|
@@ -447,7 +421,7 @@ Command-line tool to customize Spotify client. Supports Windows, macOS, and Linu
 
 ---
 
-### 1818. conwnet/github1s
+### 1817. conwnet/github1s
 
 | 属性 | 信息 |
 |---|---|
@@ -473,7 +447,7 @@ One second to read GitHub code with VS Code.
 
 ---
 
-### 1819. AutomaApp/automa
+### 1818. AutomaApp/automa
 
 | 属性 | 信息 |
 |---|---|
@@ -499,7 +473,7 @@ A browser extension for automating your browser by connecting blocks
 
 ---
 
-### 1820. index-tts/index-tts
+### 1819. index-tts/index-tts
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +499,7 @@ An Industrial-Level Controllable and Efficient Zero-Shot Text-To-Speech System
 
 ---
 
-### 1821. svg/svgo
+### 1820. svg/svgo
 
 | 属性 | 信息 |
 |---|---|
@@ -551,7 +525,7 @@ An Industrial-Level Controllable and Efficient Zero-Shot Text-To-Speech System
 
 ---
 
-### 1822. CodeEditApp/CodeEdit
+### 1821. CodeEditApp/CodeEdit
 
 | 属性 | 信息 |
 |---|---|
@@ -577,7 +551,7 @@ An Industrial-Level Controllable and Efficient Zero-Shot Text-To-Speech System
 
 ---
 
-### 1823. pugjs/pug
+### 1822. pugjs/pug
 
 | 属性 | 信息 |
 |---|---|
@@ -603,7 +577,7 @@ Pug – 健壮、优雅、功能丰富的 Node.js 模板引擎
 
 ---
 
-### 1824. monkeytypegame/monkeytype
+### 1823. monkeytypegame/monkeytype
 
 | 属性 | 信息 |
 |---|---|
@@ -629,7 +603,7 @@ The most customizable typing website with a minimalistic design and a ton of fea
 
 ---
 
-### 1825. knadh/listmonk
+### 1824. knadh/listmonk
 
 | 属性 | 信息 |
 |---|---|
@@ -655,7 +629,7 @@ High performance, self-hosted, newsletter and mailing list manager with a modern
 
 ---
 
-### 1826. louislam/dockge
+### 1825. louislam/dockge
 
 | 属性 | 信息 |
 |---|---|
@@ -681,7 +655,7 @@ A fancy, easy-to-use and reactive self-hosted docker compose.yaml stack-oriented
 
 ---
 
-### 1827. SortableJS/Vue.Draggable
+### 1826. SortableJS/Vue.Draggable
 
 | 属性 | 信息 |
 |---|---|
@@ -707,7 +681,7 @@ Vue drag-and-drop component based on Sortable.js
 
 ---
 
-### 1828. akfamily/akshare
+### 1827. akfamily/akshare
 
 | 属性 | 信息 |
 |---|---|
@@ -733,7 +707,7 @@ AKShare 是一个优雅而简单的 Python 金融数据接口库，为人类而�
 
 ---
 
-### 1829. slimtoolkit/slim
+### 1828. slimtoolkit/slim
 
 | 属性 | 信息 |
 |---|---|
@@ -759,7 +733,7 @@ Slim（工具包）：不要更改容器映像中的任何内容，并将其缩�
 
 ---
 
-### 1830. hagezi/dns-blocklists
+### 1829. hagezi/dns-blocklists
 
 | 属性 | 信息 |
 |---|---|
@@ -785,7 +759,7 @@ DNS 阻止列表：为了更好的互联网 - 保持互联网清洁！
 
 ---
 
-### 1831. localtunnel/localtunnel
+### 1830. localtunnel/localtunnel
 
 | 属性 | 信息 |
 |---|---|
@@ -811,7 +785,7 @@ expose yourself
 
 ---
 
-### 1832. Zeyi-Lin/HivisionIDPhotos
+### 1831. Zeyi-Lin/HivisionIDPhotos
 
 | 属性 | 信息 |
 |---|---|
@@ -837,7 +811,7 @@ expose yourself
 
 ---
 
-### 1833. drduh/macOS-Security-and-Privacy-Guide
+### 1832. drduh/macOS-Security-and-Privacy-Guide
 
 | 属性 | 信息 |
 |---|---|
@@ -863,7 +837,7 @@ Community guide to securing and improving privacy on macOS.
 
 ---
 
-### 1834. chai2010/advanced-go-programming-book
+### 1833. chai2010/advanced-go-programming-book
 
 | 属性 | 信息 |
 |---|---|
@@ -887,7 +861,7 @@ Community guide to securing and improving privacy on macOS.
 
 ---
 
-### 1835. react-dnd/react-dnd
+### 1834. react-dnd/react-dnd
 
 | 属性 | 信息 |
 |---|---|
@@ -913,7 +887,7 @@ Drag and Drop for React
 
 ---
 
-### 1836. gorilla/mux
+### 1835. gorilla/mux
 
 | 属性 | 信息 |
 |---|---|
@@ -939,7 +913,7 @@ Package gorilla/mux is a powerful HTTP router and URL matcher for building Go we
 
 ---
 
-### 1837. huggingface/peft
+### 1836. huggingface/peft
 
 | 属性 | 信息 |
 |---|---|
@@ -965,7 +939,7 @@ Package gorilla/mux is a powerful HTTP router and URL matcher for building Go we
 
 ---
 
-### 1838. timescale/timescaledb
+### 1837. timescale/timescaledb
 
 | 属性 | 信息 |
 |---|---|
@@ -991,7 +965,7 @@ A time-series database for high-performance real-time analytics packaged as a Po
 
 ---
 
-### 1839. dolthub/dolt
+### 1838. dolthub/dolt
 
 | 属性 | 信息 |
 |---|---|
@@ -1017,7 +991,7 @@ Dolt – 用于数据的 Git
 
 ---
 
-### 1840. winfunc/opcode
+### 1839. winfunc/opcode
 
 | 属性 | 信息 |
 |---|---|
@@ -1043,7 +1017,7 @@ A powerful GUI app and Toolkit for Claude Code - Create custom agents, manage in
 
 ---
 
-### 1841. rome/tools
+### 1840. rome/tools
 
 | 属性 | 信息 |
 |---|---|
@@ -1069,7 +1043,7 @@ Unified developer tools for JavaScript, TypeScript, and the web
 
 ---
 
-### 1842. AI4Finance-Foundation/FinGPT
+### 1841. AI4Finance-Foundation/FinGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -1095,7 +1069,7 @@ FinGPT：开源金融大语言模型！  革新 🔥 我们在 HuggingFace 上�
 
 ---
 
-### 1843. NirDiamant/agents-towards-production
+### 1842. NirDiamant/agents-towards-production
 
 | 属性 | 信息 |
 |---|---|
@@ -1121,7 +1095,7 @@ End-to-end, code-first tutorials for building production-grade GenAI agents. Fro
 
 ---
 
-### 1844. rust-lang/mdBook
+### 1843. rust-lang/mdBook
 
 | 属性 | 信息 |
 |---|---|
@@ -1147,7 +1121,7 @@ Create book from markdown files. Like Gitbook but implemented in Rust
 
 ---
 
-### 1845. HKUDS/RAG-Anything
+### 1844. HKUDS/RAG-Anything
 
 | 属性 | 信息 |
 |---|---|
@@ -1173,7 +1147,7 @@ Create book from markdown files. Like Gitbook but implemented in Rust
 
 ---
 
-### 1846. chartdb/chartdb
+### 1845. chartdb/chartdb
 
 | 属性 | 信息 |
 |---|---|
@@ -1199,7 +1173,7 @@ Database diagrams editor that allows you to visualize and design your DB with a 
 
 ---
 
-### 1847. DarkFlippers/unleashed-firmware
+### 1846. DarkFlippers/unleashed-firmware
 
 | 属性 | 信息 |
 |---|---|
@@ -1225,7 +1199,7 @@ Flipper Zero 释放固件
 
 ---
 
-### 1848. vitessio/vitess
+### 1847. vitessio/vitess
 
 | 属性 | 信息 |
 |---|---|
@@ -1251,7 +1225,7 @@ Vitess是一个用于MySQL水平扩展的数据库集群系统。
 
 ---
 
-### 1849. agentsmd/agents.md
+### 1848. agentsmd/agents.md
 
 | 属性 | 信息 |
 |---|---|
@@ -1277,7 +1251,7 @@ AGENTS.md — 一种简单、开放的格式，用于指导编码代理
 
 ---
 
-### 1850. fastfetch-cli/fastfetch
+### 1849. fastfetch-cli/fastfetch
 
 | 属性 | 信息 |
 |---|---|
@@ -1303,7 +1277,7 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 
 ---
 
-### 1851. goauthentik/authentik
+### 1850. goauthentik/authentik
 
 | 属性 | 信息 |
 |---|---|
@@ -1329,7 +1303,7 @@ The authentication glue you need.
 
 ---
 
-### 1852. slopus/happy
+### 1851. slopus/happy
 
 | 属性 | 信息 |
 |---|---|
@@ -1355,7 +1329,7 @@ Codex 和 Claude Code 的移动和 Web 客户端，具有实时语音、加密�
 
 ---
 
-### 1853. SocialSisterYi/bilibili-API-collect
+### 1852. SocialSisterYi/bilibili-API-collect
 
 | 属性 | 信息 |
 |---|---|
@@ -1379,7 +1353,7 @@ Codex 和 Claude Code 的移动和 Web 客户端，具有实时语音、加密�
 
 ---
 
-### 1854. google/fonts
+### 1853. google/fonts
 
 | 属性 | 信息 |
 |---|---|
@@ -1405,7 +1379,7 @@ Font files available from Google Fonts, and a public issue tracker for all thing
 
 ---
 
-### 1855. slint-ui/slint
+### 1854. slint-ui/slint
 
 | 属性 | 信息 |
 |---|---|
@@ -1431,7 +1405,7 @@ Slint 是一个开源声明式 GUI 工具包，用于为 Rust、C++、JavaScript
 
 ---
 
-### 1856. RustPython/RustPython
+### 1855. RustPython/RustPython
 
 | 属性 | 信息 |
 |---|---|
@@ -1457,7 +1431,7 @@ A Python Interpreter written in Rust
 
 ---
 
-### 1857. EthicalML/awesome-production-machine-learning
+### 1856. EthicalML/awesome-production-machine-learning
 
 | 属性 | 信息 |
 |---|---|
@@ -1483,7 +1457,7 @@ A curated list of awesome open source libraries to deploy, monitor, version and 
 
 ---
 
-### 1858. oracle/graal
+### 1857. oracle/graal
 
 | 属性 | 信息 |
 |---|---|
@@ -1509,7 +1483,7 @@ GraalVM 将应用程序编译为本机可执行文件，可立即启动、快速
 
 ---
 
-### 1859. nostalgic-css/NES.css
+### 1858. nostalgic-css/NES.css
 
 | 属性 | 信息 |
 |---|---|
@@ -1535,7 +1509,7 @@ NES 风格的 CSS 框架 | 流行CSSfureームワーク
 
 ---
 
-### 1860. git-tips/tips
+### 1859. git-tips/tips
 
 | 属性 | 信息 |
 |---|---|
@@ -1561,7 +1535,7 @@ Most commonly used git tips and tricks.
 
 ---
 
-### 1861. jsdom/jsdom
+### 1860. jsdom/jsdom
 
 | 属性 | 信息 |
 |---|---|
@@ -1587,7 +1561,7 @@ A JavaScript implementation of various web standards, for use with Node.js
 
 ---
 
-### 1862. yanue/V2rayU
+### 1861. yanue/V2rayU
 
 | 属性 | 信息 |
 |---|---|
@@ -1611,7 +1585,7 @@ V2rayU,基于v2ray核心的mac版客户端,用于科学上网,使用swift编写,
 
 ---
 
-### 1863. postcss/autoprefixer
+### 1862. postcss/autoprefixer
 
 | 属性 | 信息 |
 |---|---|
@@ -1637,7 +1611,7 @@ V2rayU,基于v2ray核心的mac版客户端,用于科学上网,使用swift编写,
 
 ---
 
-### 1864. markdown-it/markdown-it
+### 1863. markdown-it/markdown-it
 
 | 属性 | 信息 |
 |---|---|
@@ -1663,7 +1637,7 @@ Markdown 解析器，做得对。 100% CommonMark 支持、扩展、语法插件
 
 ---
 
-### 1865. microsoft/fluentui
+### 1864. microsoft/fluentui
 
 | 属性 | 信息 |
 |---|---|
@@ -1689,7 +1663,7 @@ Fluent UI Web 代表了用于构建 Web 应用程序的实用程序、React 组�
 
 ---
 
-### 1866. Seldaek/monolog
+### 1865. Seldaek/monolog
 
 | 属性 | 信息 |
 |---|---|
@@ -1715,7 +1689,7 @@ Sends your logs to files, sockets, inboxes, databases and various web services
 
 ---
 
-### 1867. rohitg00/agentmemory
+### 1866. rohitg00/agentmemory
 
 | 属性 | 信息 |
 |---|---|
@@ -1741,7 +1715,7 @@ Sends your logs to files, sockets, inboxes, databases and various web services
 
 ---
 
-### 1868. QwikDev/qwik
+### 1867. QwikDev/qwik
 
 | 属性 | 信息 |
 |---|---|
@@ -1767,7 +1741,7 @@ Instant-loading web apps, without effort
 
 ---
 
-### 1869. JimLiu/baoyu-skills
+### 1868. JimLiu/baoyu-skills
 
 | 属性 | 信息 |
 |---|---|
@@ -1791,7 +1765,7 @@ Instant-loading web apps, without effort
 
 ---
 
-### 1870. frida/frida
+### 1869. frida/frida
 
 | 属性 | 信息 |
 |---|---|
@@ -1817,7 +1791,7 @@ Clone this repo to build Frida
 
 ---
 
-### 1871. vercel-labs/skills
+### 1870. vercel-labs/skills
 
 | 属性 | 信息 |
 |---|---|
@@ -1843,7 +1817,7 @@ The open agent skills tool - npx skills
 
 ---
 
-### 1872. typicode/lowdb
+### 1871. typicode/lowdb
 
 | 属性 | 信息 |
 |---|---|
@@ -1869,7 +1843,7 @@ Simple and fast JSON database
 
 ---
 
-### 1873. dgraph-io/dgraph
+### 1872. dgraph-io/dgraph
 
 | 属性 | 信息 |
 |---|---|
@@ -1895,7 +1869,7 @@ high-performance graph database for real-time use cases
 
 ---
 
-### 1874. go-chi/chi
+### 1873. go-chi/chi
 
 | 属性 | 信息 |
 |---|---|
@@ -1921,7 +1895,7 @@ lightweight, idiomatic and composable router for building Go HTTP services
 
 ---
 
-### 1875. dyad-sh/dyad
+### 1874. dyad-sh/dyad
 
 | 属性 | 信息 |
 |---|---|
@@ -1947,7 +1921,7 @@ Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bo
 
 ---
 
-### 1876. zijie0/HumanSystemOptimization
+### 1875. zijie0/HumanSystemOptimization
 
 | 属性 | 信息 |
 |---|---|
@@ -1971,7 +1945,7 @@ Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bo
 
 ---
 
-### 1877. gofr-dev/gofr
+### 1876. gofr-dev/gofr
 
 | 属性 | 信息 |
 |---|---|
@@ -1997,7 +1971,7 @@ An opinionated GoLang framework for accelerated microservice development. Built 
 
 ---
 
-### 1878. QwenLM/Qwen
+### 1877. QwenLM/Qwen
 
 | 属性 | 信息 |
 |---|---|
@@ -2023,7 +1997,7 @@ The official repo of Qwen (通义千问) chat & pretrained large language model 
 
 ---
 
-### 1879. inancgumus/learngo
+### 1878. inancgumus/learngo
 
 | 属性 | 信息 |
 |---|---|
@@ -2049,7 +2023,7 @@ The official repo of Qwen (通义千问) chat & pretrained large language model 
 
 ---
 
-### 1880. magic-wormhole/magic-wormhole
+### 1879. magic-wormhole/magic-wormhole
 
 | 属性 | 信息 |
 |---|---|
@@ -2075,7 +2049,7 @@ get things from one computer to another, safely
 
 ---
 
-### 1881. cat-milk/Anime-Girls-Holding-Programming-Books
+### 1880. cat-milk/Anime-Girls-Holding-Programming-Books
 
 | 属性 | 信息 |
 |---|---|
@@ -2101,7 +2075,7 @@ Anime Girls Holding Programming Books
 
 ---
 
-### 1882. sveltejs/kit
+### 1881. sveltejs/kit
 
 | 属性 | 信息 |
 |---|---|
@@ -2127,7 +2101,7 @@ web development, streamlined
 
 ---
 
-### 1883. opa334/TrollStore
+### 1882. opa334/TrollStore
 
 | 属性 | 信息 |
 |---|---|
@@ -2153,7 +2127,7 @@ Jailed iOS app that can install IPAs permanently with arbitary entitlements and 
 
 ---
 
-### 1884. GeekyAnts/NativeBase
+### 1883. GeekyAnts/NativeBase
 
 | 属性 | 信息 |
 |---|---|
@@ -2179,7 +2153,7 @@ React Native 和 Web 的移动优先、可访问组件可跨 Android、iOS 和 W
 
 ---
 
-### 1885. petkaantonov/bluebird
+### 1884. petkaantonov/bluebird
 
 | 属性 | 信息 |
 |---|---|
@@ -2205,7 +2179,7 @@ React Native 和 Web 的移动优先、可访问组件可跨 Android、iOS 和 W
 
 ---
 
-### 1886. henrygd/beszel
+### 1885. henrygd/beszel
 
 | 属性 | 信息 |
 |---|---|
@@ -2231,7 +2205,7 @@ Lightweight server monitoring with historical data, docker stats, and alerts.
 
 ---
 
-### 1887. manaflow-ai/cmux
+### 1886. manaflow-ai/cmux
 
 | 属性 | 信息 |
 |---|---|
@@ -2257,7 +2231,7 @@ Ghostty-based macOS terminal with vertical tabs and notifications for AI coding 
 
 ---
 
-### 1888. lissy93/personal-security-checklist
+### 1887. lissy93/personal-security-checklist
 
 | 属性 | 信息 |
 |---|---|
@@ -2283,7 +2257,7 @@ Ghostty-based macOS terminal with vertical tabs and notifications for AI coding 
 
 ---
 
-### 1889. scottbez1/smartknob
+### 1888. scottbez1/smartknob
 
 | 属性 | 信息 |
 |---|---|
@@ -2309,7 +2283,7 @@ Haptic input knob with software-defined endstops and virtual detents
 
 ---
 
-### 1890. navidrome/navidrome
+### 1889. navidrome/navidrome
 
 | 属性 | 信息 |
 |---|---|
@@ -2335,7 +2309,7 @@ Haptic input knob with software-defined endstops and virtual detents
 
 ---
 
-### 1891. w-okada/voice-changer
+### 1890. w-okada/voice-changer
 
 | 属性 | 信息 |
 |---|---|
@@ -2361,7 +2335,7 @@ riaルタイムボイシチェンジャー 实时变声器
 
 ---
 
-### 1892. neondatabase/neon
+### 1891. neondatabase/neon
 
 | 属性 | 信息 |
 |---|---|
@@ -2387,7 +2361,7 @@ Neon：无服务器 Postgres。我们将存储和计算分开，以提供自动�
 
 ---
 
-### 1893. pqrs-org/Karabiner-Elements
+### 1892. pqrs-org/Karabiner-Elements
 
 | 属性 | 信息 |
 |---|---|
@@ -2413,7 +2387,7 @@ Karabiner-Elements 是一款用于在 macOS 上自定义键盘的强大工具
 
 ---
 
-### 1894. AZeC4/TelegramGroup
+### 1893. AZeC4/TelegramGroup
 
 | 属性 | 信息 |
 |---|---|
@@ -2437,7 +2411,7 @@ Karabiner-Elements 是一款用于在 macOS 上自定义键盘的强大工具
 
 ---
 
-### 1895. chenglou/react-motion
+### 1894. chenglou/react-motion
 
 | 属性 | 信息 |
 |---|---|
@@ -2463,7 +2437,7 @@ A spring that solves your animation problems.
 
 ---
 
-### 1896. gravitational/teleport
+### 1895. gravitational/teleport
 
 | 属性 | 信息 |
 |---|---|
@@ -2489,7 +2463,7 @@ The easiest, and most secure way to access and protect all of your infrastructur
 
 ---
 
-### 1897. chokcoco/iCSS
+### 1896. chokcoco/iCSS
 
 | 属性 | 信息 |
 |---|---|
@@ -2513,7 +2487,7 @@ The easiest, and most secure way to access and protect all of your infrastructur
 
 ---
 
-### 1898. MatsuriDayo/NekoBoxForAndroid
+### 1897. MatsuriDayo/NekoBoxForAndroid
 
 | 属性 | 信息 |
 |---|---|
@@ -2539,7 +2513,7 @@ NekoBox for Android / single-box / Android 通用代理工具链
 
 ---
 
-### 1899. CodeHubApp/CodeHub
+### 1898. CodeHubApp/CodeHub
 
 | 属性 | 信息 |
 |---|---|
@@ -2565,7 +2539,7 @@ CodeHub 是一个使用 Xamarin 编写的 iOS 应用程序
 
 ---
 
-### 1900. getsops/sops
+### 1899. getsops/sops
 
 | 属性 | 信息 |
 |---|---|
@@ -2588,6 +2562,32 @@ Simple and flexible tool for managing secrets
 
 
 **Topics**：aws, azure, devops, gcp, pgp, secret-distribution, secret-management, security, sops
+
+---
+
+### 1900. openai/skills
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/openai/skills](https://github.com/openai/skills) |
+| ⭐ Stars | 21466 |
+| 🍴 Forks | 1451 |
+| 👀 Watchers | 21466 |
+| 📝 Open Issues | 272 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | very-hot |
+| 📅 创建时间 | 2025-11-25 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | 未知 |
+
+**简介**：
+Skills Catalog for Codex
+
+**中文简介**：
+法典技能目录
+
+
+**Topics**：-
 
 ---
 

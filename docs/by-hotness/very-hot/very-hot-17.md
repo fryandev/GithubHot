@@ -1,41 +1,15 @@
 # ⭐⭐ 非常热门 - 第 17 页
 
 > ⭐⭐ 非常热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2006** 个项目
+共收录 **2005** 个项目
 （第 17/21 页）
 
 ## 项目列表
 
 
-### 1601. mochajs/mocha
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/mochajs/mocha](https://github.com/mochajs/mocha) |
-| ⭐ Stars | 22899 |
-| 🍴 Forks | 3075 |
-| 👀 Watchers | 22899 |
-| 📝 Open Issues | 257 |
-| 💻 主语言 | JavaScript |
-| 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2011-03-07 |
-| 🔄 最后更新 | 2026-06-05 |
-| 📜 License | MIT |
-
-**简介**：
-☕️ Classic, reliable, trusted test framework for Node.js and the browser
-
-**中文简介**：
-☕️ 用于 Node.js 和浏览器的经典、可靠、值得信赖的测试框架
-
-
-**Topics**：bdd, browser, javascript, mocha, mochajs, node, nodejs, tdd, test, test-framework, testing, testing-tools
-
----
-
-### 1602. GopeedLab/gopeed
+### 1601. GopeedLab/gopeed
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@
 
 ---
 
-### 1603. mihomo-party-org/clash-party
+### 1602. mihomo-party-org/clash-party
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@
 
 ---
 
-### 1604. wistbean/learn_python3_spider
+### 1603. wistbean/learn_python3_spider
 
 | 属性 | 信息 |
 |---|---|
@@ -111,7 +85,7 @@ python爬虫教程系列、从0到1学习python爬虫，包括浏览器抓包，
 
 ---
 
-### 1605. Swordfish90/cool-retro-term
+### 1604. Swordfish90/cool-retro-term
 
 | 属性 | 信息 |
 |---|---|
@@ -137,7 +111,7 @@ A good looking terminal emulator which mimics the old cathode display...
 
 ---
 
-### 1606. tsenart/vegeta
+### 1605. tsenart/vegeta
 
 | 属性 | 信息 |
 |---|---|
@@ -163,7 +137,7 @@ HTTP 负载测试工具和库。已经9000多了！
 
 ---
 
-### 1607. pure-css/pure
+### 1606. pure-css/pure
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +163,7 @@ A set of small, responsive CSS modules that you can use in every web project.
 
 ---
 
-### 1608. winstonjs/winston
+### 1607. winstonjs/winston
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +189,7 @@ A logger for just about everything.
 
 ---
 
-### 1609. microsoft/typescript-go
+### 1608. microsoft/typescript-go
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +215,7 @@ Staging repo for development of native port of TypeScript
 
 ---
 
-### 1610. CloakHQ/CloakBrowser
+### 1609. CloakHQ/CloakBrowser
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +241,7 @@ Stealth Chromium 通过了所有机器人检测测试。使用源级指纹补丁
 
 ---
 
-### 1611. mxgmn/WaveFunctionCollapse
+### 1610. mxgmn/WaveFunctionCollapse
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +267,7 @@ Bitmap & tilemap generation from a single example with the help of ideas from qu
 
 ---
 
-### 1612. google-ai-edge/gallery
+### 1611. google-ai-edge/gallery
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +293,7 @@ A gallery that showcases on-device ML/GenAI use cases and allows people to try a
 
 ---
 
-### 1613. usablica/intro.js
+### 1612. usablica/intro.js
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +319,7 @@ Lightweight, user-friendly onboarding tour library
 
 ---
 
-### 1614. microsoft/api-guidelines
+### 1613. microsoft/api-guidelines
 
 | 属性 | 信息 |
 |---|---|
@@ -371,7 +345,7 @@ Microsoft REST API Guidelines
 
 ---
 
-### 1615. facebookresearch/audiocraft
+### 1614. facebookresearch/audiocraft
 
 | 属性 | 信息 |
 |---|---|
@@ -397,7 +371,7 @@ Audiocraft 是一个通过深度学习进行音频处理和生成的库。它具
 
 ---
 
-### 1616. opendataloader-project/opendataloader-pdf
+### 1615. opendataloader-project/opendataloader-pdf
 
 | 属性 | 信息 |
 |---|---|
@@ -423,7 +397,7 @@ PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 
 ---
 
-### 1617. responsively-org/responsively-app
+### 1616. responsively-org/responsively-app
 
 | 属性 | 信息 |
 |---|---|
@@ -449,7 +423,7 @@ A modified web browser that helps in responsive web development. A web developer
 
 ---
 
-### 1618. timqian/chinese-independent-blogs
+### 1617. timqian/chinese-independent-blogs
 
 | 属性 | 信息 |
 |---|---|
@@ -473,7 +447,7 @@ A modified web browser that helps in responsive web development. A web developer
 
 ---
 
-### 1619. jackwener/OpenCLI
+### 1618. jackwener/OpenCLI
 
 | 属性 | 信息 |
 |---|---|
@@ -499,7 +473,7 @@ Make Any Website into CLI & Use your logged-in browser by AI agent.
 
 ---
 
-### 1620. vanna-ai/vanna
+### 1619. vanna-ai/vanna
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +499,7 @@ Make Any Website into CLI & Use your logged-in browser by AI agent.
 
 ---
 
-### 1621. benweet/stackedit
+### 1620. benweet/stackedit
 
 | 属性 | 信息 |
 |---|---|
@@ -551,7 +525,7 @@ In-browser Markdown editor
 
 ---
 
-### 1622. shieldfy/API-Security-Checklist
+### 1621. shieldfy/API-Security-Checklist
 
 | 属性 | 信息 |
 |---|---|
@@ -577,7 +551,7 @@ Checklist of the most important security countermeasures when designing, testing
 
 ---
 
-### 1623. jaegertracing/jaeger
+### 1622. jaegertracing/jaeger
 
 | 属性 | 信息 |
 |---|---|
@@ -603,7 +577,7 @@ CNCF Jaeger，分布式追踪平台
 
 ---
 
-### 1624. vueComponent/ant-design-vue
+### 1623. vueComponent/ant-design-vue
 
 | 属性 | 信息 |
 |---|---|
@@ -629,7 +603,7 @@ CNCF Jaeger，分布式追踪平台
 
 ---
 
-### 1625. osquery/osquery
+### 1624. osquery/osquery
 
 | 属性 | 信息 |
 |---|---|
@@ -655,7 +629,7 @@ SQL 支持的操作系统检测、监控和分析。
 
 ---
 
-### 1626. Gar-b-age/CookLikeHOC
+### 1625. Gar-b-age/CookLikeHOC
 
 | 属性 | 信息 |
 |---|---|
@@ -679,7 +653,7 @@ SQL 支持的操作系统检测、监控和分析。
 
 ---
 
-### 1627. Schniz/fnm
+### 1626. Schniz/fnm
 
 | 属性 | 信息 |
 |---|---|
@@ -705,7 +679,7 @@ SQL 支持的操作系统检测、监控和分析。
 
 ---
 
-### 1628. basecamp/omarchy
+### 1627. basecamp/omarchy
 
 | 属性 | 信息 |
 |---|---|
@@ -731,7 +705,7 @@ Beautiful, Modern & Opinionated Linux
 
 ---
 
-### 1629. coleam00/Archon
+### 1628. coleam00/Archon
 
 | 属性 | 信息 |
 |---|---|
@@ -757,7 +731,7 @@ The first open-source harness builder for AI coding. Make AI coding deterministi
 
 ---
 
-### 1630. sinaptik-ai/pandas-ai
+### 1629. sinaptik-ai/pandas-ai
 
 | 属性 | 信息 |
 |---|---|
@@ -783,7 +757,7 @@ Chat with your database or your datalake (SQL, CSV, parquet). PandasAI makes dat
 
 ---
 
-### 1631. Tencent/wepy
+### 1630. Tencent/wepy
 
 | 属性 | 信息 |
 |---|---|
@@ -807,7 +781,7 @@ Chat with your database or your datalake (SQL, CSV, parquet). PandasAI makes dat
 
 ---
 
-### 1632. ssloy/tinyrenderer
+### 1631. ssloy/tinyrenderer
 
 | 属性 | 信息 |
 |---|---|
@@ -833,7 +807,7 @@ A brief computer graphics / rendering course
 
 ---
 
-### 1633. asdf-vm/asdf
+### 1632. asdf-vm/asdf
 
 | 属性 | 信息 |
 |---|---|
@@ -859,7 +833,7 @@ Extendable version manager with support for Ruby, Node.js, Elixir, Erlang & more
 
 ---
 
-### 1634. guzzle/guzzle
+### 1633. guzzle/guzzle
 
 | 属性 | 信息 |
 |---|---|
@@ -885,7 +859,7 @@ Guzzle，可扩展的 PHP HTTP 客户端
 
 ---
 
-### 1635. graphdeco-inria/gaussian-splatting
+### 1634. graphdeco-inria/gaussian-splatting
 
 | 属性 | 信息 |
 |---|---|
@@ -911,7 +885,7 @@ Original reference implementation of "3D Gaussian Splatting for Real-Time Radian
 
 ---
 
-### 1636. nylas/nylas-mail
+### 1635. nylas/nylas-mail
 
 | 属性 | 信息 |
 |---|---|
@@ -937,7 +911,7 @@ Original reference implementation of "3D Gaussian Splatting for Real-Time Radian
 
 ---
 
-### 1637. wechaty/wechaty
+### 1636. wechaty/wechaty
 
 | 属性 | 信息 |
 |---|---|
@@ -963,7 +937,7 @@ Conversational RPA SDK for Chatbot Makers. Join our Discord: https://discord.gg/
 
 ---
 
-### 1638. charmbracelet/glow
+### 1637. charmbracelet/glow
 
 | 属性 | 信息 |
 |---|---|
@@ -989,7 +963,7 @@ Render markdown on the CLI, with pizzazz! 💅🏻
 
 ---
 
-### 1639. gastownhall/beads
+### 1638. gastownhall/beads
 
 | 属性 | 信息 |
 |---|---|
@@ -1015,7 +989,7 @@ Beads - 编码代理的内存升级
 
 ---
 
-### 1640. iampawan/FlutterExampleApps
+### 1639. iampawan/FlutterExampleApps
 
 | 属性 | 信息 |
 |---|---|
@@ -1041,7 +1015,7 @@ Beads - 编码代理的内存升级
 
 ---
 
-### 1641. dotnet/roslyn
+### 1640. dotnet/roslyn
 
 | 属性 | 信息 |
 |---|---|
@@ -1067,7 +1041,7 @@ Roslyn .NET 编译器为 C# 和 Visual Basic 语言提供丰富的代码分析 A
 
 ---
 
-### 1642. firefly-iii/firefly-iii
+### 1641. firefly-iii/firefly-iii
 
 | 属性 | 信息 |
 |---|---|
@@ -1093,7 +1067,7 @@ Firefly III：个人财务管家
 
 ---
 
-### 1643. izackwu/TeachYourselfCS-CN
+### 1642. izackwu/TeachYourselfCS-CN
 
 | 属性 | 信息 |
 |---|---|
@@ -1119,7 +1093,7 @@ TeachYourselfCS 的中文翻译 |  TeachYourselfCS 的中文翻译
 
 ---
 
-### 1644. uber-go/zap
+### 1643. uber-go/zap
 
 | 属性 | 信息 |
 |---|---|
@@ -1145,7 +1119,7 @@ Go 中的快速、结构化、分级日志记录。
 
 ---
 
-### 1645. mozilla-ai/llamafile
+### 1644. mozilla-ai/llamafile
 
 | 属性 | 信息 |
 |---|---|
@@ -1171,7 +1145,7 @@ Distribute and run LLMs with a single file.
 
 ---
 
-### 1646. urfave/cli
+### 1645. urfave/cli
 
 | 属性 | 信息 |
 |---|---|
@@ -1197,7 +1171,7 @@ A declarative, simple, fast, and fun package for building command line tools in 
 
 ---
 
-### 1647. Sanster/IOPaint
+### 1646. Sanster/IOPaint
 
 | 属性 | 信息 |
 |---|---|
@@ -1223,7 +1197,7 @@ Image inpainting tool powered by SOTA AI Model. Remove any unwanted object, defe
 
 ---
 
-### 1648. doomemacs/doomemacs
+### 1647. doomemacs/doomemacs
 
 | 属性 | 信息 |
 |---|---|
@@ -1249,7 +1223,7 @@ An Emacs framework for the stubborn martian hacker
 
 ---
 
-### 1649. letta-ai/letta
+### 1648. letta-ai/letta
 
 | 属性 | 信息 |
 |---|---|
@@ -1275,7 +1249,7 @@ Letta 是构建有状态代理的平台：具有高级记忆的人工智能，�
 
 ---
 
-### 1650. dracula/dracula-theme
+### 1649. dracula/dracula-theme
 
 | 属性 | 信息 |
 |---|---|
@@ -1301,7 +1275,7 @@ Letta 是构建有状态代理的平台：具有高级记忆的人工智能，�
 
 ---
 
-### 1651. BradLarson/GPUImage
+### 1650. BradLarson/GPUImage
 
 | 属性 | 信息 |
 |---|---|
@@ -1327,7 +1301,7 @@ An open source iOS framework for GPU-based image and video processing
 
 ---
 
-### 1652. wagtail/wagtail
+### 1651. wagtail/wagtail
 
 | 属性 | 信息 |
 |---|---|
@@ -1353,7 +1327,7 @@ A Django content management system focused on flexibility and user experience
 
 ---
 
-### 1653. neoclide/coc.nvim
+### 1652. neoclide/coc.nvim
 
 | 属性 | 信息 |
 |---|---|
@@ -1379,7 +1353,7 @@ Nodejs extension host for vim & neovim, load extensions like VSCode and host lan
 
 ---
 
-### 1654. facebook/lexical
+### 1653. facebook/lexical
 
 | 属性 | 信息 |
 |---|---|
@@ -1405,7 +1379,7 @@ Lexical 是一个可扩展的文本编辑器框架，提供出色的可靠性、
 
 ---
 
-### 1655. facebook/prophet
+### 1654. facebook/prophet
 
 | 属性 | 信息 |
 |---|---|
@@ -1431,7 +1405,7 @@ Tool for producing high quality forecasts for time series data that has multiple
 
 ---
 
-### 1656. JanDeDobbeleer/oh-my-posh
+### 1655. JanDeDobbeleer/oh-my-posh
 
 | 属性 | 信息 |
 |---|---|
@@ -1457,7 +1431,7 @@ The most customisable and low-latency cross platform/shell prompt renderer
 
 ---
 
-### 1657. github/copilot-docs
+### 1656. github/copilot-docs
 
 | 属性 | 信息 |
 |---|---|
@@ -1483,7 +1457,7 @@ GitHub Copilot 的文档
 
 ---
 
-### 1658. amusi/CVPR2026-Papers-with-Code
+### 1657. amusi/CVPR2026-Papers-with-Code
 
 | 属性 | 信息 |
 |---|---|
@@ -1507,7 +1481,7 @@ CVPR 2026 论文和开源项目合集
 
 ---
 
-### 1659. containrrr/watchtower
+### 1658. containrrr/watchtower
 
 | 属性 | 信息 |
 |---|---|
@@ -1533,7 +1507,7 @@ A process for automating Docker container base image updates.
 
 ---
 
-### 1660. MostlyAdequate/mostly-adequate-guide
+### 1659. MostlyAdequate/mostly-adequate-guide
 
 | 属性 | 信息 |
 |---|---|
@@ -1559,7 +1533,7 @@ Mostly adequate guide to FP (in javascript)
 
 ---
 
-### 1661. dibingfa/flash-linux0.11-talk
+### 1660. dibingfa/flash-linux0.11-talk
 
 | 属性 | 信息 |
 |---|---|
@@ -1583,7 +1557,7 @@ Mostly adequate guide to FP (in javascript)
 
 ---
 
-### 1662. danielgatis/rembg
+### 1661. danielgatis/rembg
 
 | 属性 | 信息 |
 |---|---|
@@ -1609,7 +1583,7 @@ Rembg是一款去除图片背景的工具
 
 ---
 
-### 1663. docmirror/dev-sidecar
+### 1662. docmirror/dev-sidecar
 
 | 属性 | 信息 |
 |---|---|
@@ -1635,7 +1609,7 @@ Rembg是一款去除图片背景的工具
 
 ---
 
-### 1664. ScoopInstaller/Scoop
+### 1663. ScoopInstaller/Scoop
 
 | 属性 | 信息 |
 |---|---|
@@ -1661,7 +1635,7 @@ A command-line installer for Windows.
 
 ---
 
-### 1665. matiassingers/awesome-readme
+### 1664. matiassingers/awesome-readme
 
 | 属性 | 信息 |
 |---|---|
@@ -1687,7 +1661,7 @@ A curated list of awesome READMEs
 
 ---
 
-### 1666. zzzgydi/clash-verge
+### 1665. zzzgydi/clash-verge
 
 | 属性 | 信息 |
 |---|---|
@@ -1713,7 +1687,7 @@ A Clash GUI based on tauri. Supports Windows, macOS and Linux.
 
 ---
 
-### 1667. biomejs/biome
+### 1666. biomejs/biome
 
 | 属性 | 信息 |
 |---|---|
@@ -1739,7 +1713,7 @@ A toolchain for web projects, aimed to provide functionalities to maintain them.
 
 ---
 
-### 1668. czlonkowski/n8n-mcp
+### 1667. czlonkowski/n8n-mcp
 
 | 属性 | 信息 |
 |---|---|
@@ -1765,7 +1739,7 @@ A MCP for Claude Desktop / Claude Code / Windsurf / Cursor to build n8n workflow
 
 ---
 
-### 1669. onnx/onnx
+### 1668. onnx/onnx
 
 | 属性 | 信息 |
 |---|---|
@@ -1791,7 +1765,7 @@ Open standard for machine learning interoperability
 
 ---
 
-### 1670. niri-wm/niri
+### 1669. niri-wm/niri
 
 | 属性 | 信息 |
 |---|---|
@@ -1817,7 +1791,7 @@ A scrollable-tiling Wayland compositor.
 
 ---
 
-### 1671. nocobase/nocobase
+### 1670. nocobase/nocobase
 
 | 属性 | 信息 |
 |---|---|
@@ -1843,7 +1817,7 @@ NocoBase是一个开源AI+无代码平台，用于快速构建业务系统。人
 
 ---
 
-### 1672. recommenders-team/recommenders
+### 1671. recommenders-team/recommenders
 
 | 属性 | 信息 |
 |---|---|
@@ -1869,7 +1843,7 @@ Best Practices on Recommendation Systems
 
 ---
 
-### 1673. facebookarchive/draft-js
+### 1672. facebookarchive/draft-js
 
 | 属性 | 信息 |
 |---|---|
@@ -1895,7 +1869,7 @@ A React framework for building text editors.
 
 ---
 
-### 1674. handsontable/handsontable
+### 1673. handsontable/handsontable
 
 | 属性 | 信息 |
 |---|---|
@@ -1921,7 +1895,7 @@ JavaScript Data Grid / Data Table with a Spreadsheet Look & Feel. Works with Rea
 
 ---
 
-### 1675. semantic-release/semantic-release
+### 1674. semantic-release/semantic-release
 
 | 属性 | 信息 |
 |---|---|
@@ -1947,7 +1921,7 @@ JavaScript Data Grid / Data Table with a Spreadsheet Look & Feel. Works with Rea
 
 ---
 
-### 1676. websockets/ws
+### 1675. websockets/ws
 
 | 属性 | 信息 |
 |---|---|
@@ -1973,7 +1947,7 @@ Simple to use, blazing fast and thoroughly tested WebSocket client and server fo
 
 ---
 
-### 1677. vueuse/vueuse
+### 1676. vueuse/vueuse
 
 | 属性 | 信息 |
 |---|---|
@@ -1999,7 +1973,7 @@ Vue 3 的基本 Vue 组合实用程序集合
 
 ---
 
-### 1678. n0shake/Public-APIs
+### 1677. n0shake/Public-APIs
 
 | 属性 | 信息 |
 |---|---|
@@ -2025,7 +1999,7 @@ Vue 3 的基本 Vue 组合实用程序集合
 
 ---
 
-### 1679. bokeh/bokeh
+### 1678. bokeh/bokeh
 
 | 属性 | 信息 |
 |---|---|
@@ -2051,7 +2025,7 @@ Interactive Data Visualization in the browser, from  Python
 
 ---
 
-### 1680. clockworklabs/SpacetimeDB
+### 1679. clockworklabs/SpacetimeDB
 
 | 属性 | 信息 |
 |---|---|
@@ -2077,7 +2051,7 @@ Development at the speed of light
 
 ---
 
-### 1681. dotnet/maui
+### 1680. dotnet/maui
 
 | 属性 | 信息 |
 |---|---|
@@ -2103,7 +2077,7 @@ Development at the speed of light
 
 ---
 
-### 1682. deepseek-ai/DeepSeek-OCR
+### 1681. deepseek-ai/DeepSeek-OCR
 
 | 属性 | 信息 |
 |---|---|
@@ -2129,7 +2103,7 @@ Contexts Optical Compression
 
 ---
 
-### 1683. containerd/containerd
+### 1682. containerd/containerd
 
 | 属性 | 信息 |
 |---|---|
@@ -2155,7 +2129,7 @@ An open and reliable container runtime
 
 ---
 
-### 1684. Wilfred/difftastic
+### 1683. Wilfred/difftastic
 
 | 属性 | 信息 |
 |---|---|
@@ -2181,7 +2155,7 @@ a structural diff that understands syntax 🟥🟩
 
 ---
 
-### 1685. microsoft/onnxruntime
+### 1684. microsoft/onnxruntime
 
 | 属性 | 信息 |
 |---|---|
@@ -2207,7 +2181,7 @@ ONNX Runtime：跨平台、高性能机器学习推理和训练加速器
 
 ---
 
-### 1686. google/eng-practices
+### 1685. google/eng-practices
 
 | 属性 | 信息 |
 |---|---|
@@ -2233,7 +2207,7 @@ Google 的工程实践文档
 
 ---
 
-### 1687. cheahjs/free-llm-api-resources
+### 1686. cheahjs/free-llm-api-resources
 
 | 属性 | 信息 |
 |---|---|
@@ -2259,7 +2233,7 @@ A list of free LLM inference resources accessible via API.
 
 ---
 
-### 1688. PicoTrex/Awesome-Nano-Banana-images
+### 1687. PicoTrex/Awesome-Nano-Banana-images
 
 | 属性 | 信息 |
 |---|---|
@@ -2285,7 +2259,7 @@ A curated collection of fun and creative examples generated with Nano Banana & N
 
 ---
 
-### 1689. yoheinakajima/babyagi
+### 1688. yoheinakajima/babyagi
 
 | 属性 | 信息 |
 |---|---|
@@ -2309,7 +2283,7 @@ A curated collection of fun and creative examples generated with Nano Banana & N
 
 ---
 
-### 1690. dylanaraps/neofetch
+### 1689. dylanaraps/neofetch
 
 | 属性 | 信息 |
 |---|---|
@@ -2335,7 +2309,7 @@ A curated collection of fun and creative examples generated with Nano Banana & N
 
 ---
 
-### 1691. StreisandEffect/streisand
+### 1690. StreisandEffect/streisand
 
 | 属性 | 信息 |
 |---|---|
@@ -2361,7 +2335,7 @@ Streisand 设置一个新服务器，运行您选择的 WireGuard、OpenConnect�
 
 ---
 
-### 1692. uutils/coreutils
+### 1691. uutils/coreutils
 
 | 属性 | 信息 |
 |---|---|
@@ -2387,7 +2361,7 @@ GNU coreutils 的跨平台 Rust 重写
 
 ---
 
-### 1693. jarrodwatts/claude-hud
+### 1692. jarrodwatts/claude-hud
 
 | 属性 | 信息 |
 |---|---|
@@ -2413,7 +2387,7 @@ A Claude Code plugin that shows what's happening - context usage, active tools, 
 
 ---
 
-### 1694. MobSF/Mobile-Security-Framework-MobSF
+### 1693. MobSF/Mobile-Security-Framework-MobSF
 
 | 属性 | 信息 |
 |---|---|
@@ -2439,7 +2413,7 @@ Mobile Security Framework (MobSF) is an automated, all-in-one mobile application
 
 ---
 
-### 1695. kholia/OSX-KVM
+### 1694. kholia/OSX-KVM
 
 | 属性 | 信息 |
 |---|---|
@@ -2465,7 +2439,7 @@ Run macOS on QEMU/KVM. With OpenCore + Monterey + Ventura + Sonoma support now! 
 
 ---
 
-### 1696. openai/chatgpt-retrieval-plugin
+### 1695. openai/chatgpt-retrieval-plugin
 
 | 属性 | 信息 |
 |---|---|
@@ -2491,7 +2465,7 @@ ChatGPT 检索插件可让您通过以自然语言提问来轻松查找个人或
 
 ---
 
-### 1697. SYSTRAN/faster-whisper
+### 1696. SYSTRAN/faster-whisper
 
 | 属性 | 信息 |
 |---|---|
@@ -2517,7 +2491,7 @@ Faster Whisper transcription with CTranslate2
 
 ---
 
-### 1698. ramda/ramda
+### 1697. ramda/ramda
 
 | 属性 | 信息 |
 |---|---|
@@ -2543,7 +2517,7 @@ Faster Whisper transcription with CTranslate2
 
 ---
 
-### 1699. t4t5/sweetalert
+### 1698. t4t5/sweetalert
 
 | 属性 | 信息 |
 |---|---|
@@ -2569,7 +2543,7 @@ JavaScript“警报”的完美替代品
 
 ---
 
-### 1700. huggingface/datasets
+### 1699. huggingface/datasets
 
 | 属性 | 信息 |
 |---|---|
@@ -2592,6 +2566,32 @@ JavaScript“警报”的完美替代品
 
 
 **Topics**：ai, artificial-intelligence, computer-vision, dataset-hub, datasets, deep-learning, huggingface, llm, machine-learning, natural-language-processing, nlp, numpy, pandas, pytorch, speech, tensorflow
+
+---
+
+### 1700. micro/go-micro
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/micro/go-micro](https://github.com/micro/go-micro) |
+| ⭐ Stars | 22761 |
+| 🍴 Forks | 2404 |
+| 👀 Watchers | 22761 |
+| 📝 Open Issues | 2 |
+| 💻 主语言 | Go |
+| 🔥 热度等级 | very-hot |
+| 📅 创建时间 | 2015-01-13 |
+| 🔄 最后更新 | 2026-06-05 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+A Go microservices framework for AI agents
+
+**中文简介**：
+用于 AI 代理的 Go 微服务框架
+
+
+**Topics**：distributed-systems, go, golang, micro, microservices, rpc
 
 ---
 

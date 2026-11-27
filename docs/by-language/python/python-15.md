@@ -1,41 +1,15 @@
 # 💻 Python 热门项目 - 第 15 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2507** 个项目
+共收录 **2508** 个项目
 （第 15/26 页）
 
 ## 项目列表
 
 
-### 1401. QingdaoU/OnlineJudge
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/QingdaoU/OnlineJudge](https://github.com/QingdaoU/OnlineJudge) |
-| ⭐ Stars | 6530 |
-| 🍴 Forks | 1541 |
-| 👀 Watchers | 6530 |
-| 📝 Open Issues | 158 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2015-08-15 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | MIT |
-
-**简介**：
-Open source online judge based on Vue, Django and Docker. | 青岛大学开源 Online Judge | QQ群 496710125 | admin@qduoj.com
-
-**中文简介**：
-基于Vue、Django和Docker的开源在线裁判。 | 青岛大学开源在线评委| QQ群496710125 | admin@qduoj.com
-
-
-**Topics**：django, django-rest-framework, onlinejudge, python
-
----
-
-### 1402. SirVer/ultisnips
+### 1401. SirVer/ultisnips
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ UltiSnips - Vim 的终极代码片段解决方案。向 SirVer/ultisnips 发送�
 
 ---
 
-### 1403. Mebus/cupp
+### 1402. Mebus/cupp
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ Common User Passwords Profiler (CUPP)
 
 ---
 
-### 1404. vt-vl-lab/3d-photo-inpainting
+### 1403. vt-vl-lab/3d-photo-inpainting
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ Common User Passwords Profiler (CUPP)
 
 ---
 
-### 1405. NVlabs/stylegan3
+### 1404. NVlabs/stylegan3
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ StyleGAN3 的官方 PyTorch 实现
 
 ---
 
-### 1406. reactive-python/reactpy
+### 1405. reactive-python/reactpy
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ It's React, but in Python
 
 ---
 
-### 1407. chyroc/WechatSogou
+### 1406. chyroc/WechatSogou
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +163,7 @@ It's React, but in Python
 
 ---
 
-### 1408. mbadry1/DeepLearning.ai-Summary
+### 1407. mbadry1/DeepLearning.ai-Summary
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +189,7 @@ This repository contains my personal notes and summaries on DeepLearning.ai spec
 
 ---
 
-### 1409. deeppavlov/DeepPavlov
+### 1408. deeppavlov/DeepPavlov
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +215,7 @@ An open source library for deep learning end-to-end dialog systems and chatbots.
 
 ---
 
-### 1410. agronholm/apscheduler
+### 1409. agronholm/apscheduler
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +241,7 @@ Python 的任务调度库
 
 ---
 
-### 1411. flwrlabs/flower
+### 1410. flwrlabs/flower
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +267,7 @@ Flower：一个友好的联合人工智能框架
 
 ---
 
-### 1412. traceloop/openllmetry
+### 1411. traceloop/openllmetry
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +293,7 @@ Open-source observability for your GenAI or LLM application, based on OpenTeleme
 
 ---
 
-### 1413. deep-floyd/IF
+### 1412. deep-floyd/IF
 
 | 属性 | 信息 |
 |---|---|
@@ -343,7 +317,7 @@ Open-source observability for your GenAI or LLM application, based on OpenTeleme
 
 ---
 
-### 1414. ijl/orjson
+### 1413. ijl/orjson
 
 | 属性 | 信息 |
 |---|---|
@@ -369,7 +343,7 @@ Fast, correct Python JSON library supporting dataclasses, datetimes, and numpy
 
 ---
 
-### 1415. LibrePhotos/librephotos
+### 1414. LibrePhotos/librephotos
 
 | 属性 | 信息 |
 |---|---|
@@ -395,7 +369,7 @@ A self-hosted open source photo management service.
 
 ---
 
-### 1416. xchaoinfo/fuck-login
+### 1415. xchaoinfo/fuck-login
 
 | 属性 | 信息 |
 |---|---|
@@ -419,7 +393,7 @@ A self-hosted open source photo management service.
 
 ---
 
-### 1417. tubearchivist/tubearchivist
+### 1416. tubearchivist/tubearchivist
 
 | 属性 | 信息 |
 |---|---|
@@ -445,7 +419,7 @@ Your self hosted YouTube media server
 
 ---
 
-### 1418. datawhalechina/fun-rec
+### 1417. datawhalechina/fun-rec
 
 | 属性 | 信息 |
 |---|---|
@@ -469,7 +443,7 @@ Your self hosted YouTube media server
 
 ---
 
-### 1419. ronreiter/interactive-tutorials
+### 1418. ronreiter/interactive-tutorials
 
 | 属性 | 信息 |
 |---|---|
@@ -495,7 +469,7 @@ Interactive Tutorials
 
 ---
 
-### 1420. zai-org/GLM-130B
+### 1419. zai-org/GLM-130B
 
 | 属性 | 信息 |
 |---|---|
@@ -521,7 +495,7 @@ GLM-130B：开放式双语预训练模型（ICLR 2023）
 
 ---
 
-### 1421. francescopace/espectre
+### 1420. francescopace/espectre
 
 | 属性 | 信息 |
 |---|---|
@@ -547,7 +521,7 @@ GLM-130B：开放式双语预训练模型（ICLR 2023）
 
 ---
 
-### 1422. PeterL1n/BackgroundMattingV2
+### 1421. PeterL1n/BackgroundMattingV2
 
 | 属性 | 信息 |
 |---|---|
@@ -573,7 +547,7 @@ Real-Time High-Resolution Background Matting
 
 ---
 
-### 1423. fluentpython/example-code
+### 1422. fluentpython/example-code
 
 | 属性 | 信息 |
 |---|---|
@@ -599,7 +573,7 @@ Fluent Python，第一版（O'Reilly，2015）一书的示例代码
 
 ---
 
-### 1424. GoogleCloudPlatform/agent-starter-pack
+### 1423. GoogleCloudPlatform/agent-starter-pack
 
 | 属性 | 信息 |
 |---|---|
@@ -625,7 +599,7 @@ Ship AI Agents to Google Cloud in minutes, not months. Production-ready template
 
 ---
 
-### 1425. CharlesPikachu/Games
+### 1424. CharlesPikachu/Games
 
 | 属性 | 信息 |
 |---|---|
@@ -651,7 +625,7 @@ Games: Create interesting games in pure python.
 
 ---
 
-### 1426. spack/spack
+### 1425. spack/spack
 
 | 属性 | 信息 |
 |---|---|
@@ -677,7 +651,7 @@ A flexible package manager that supports multiple versions, configurations, plat
 
 ---
 
-### 1427. nonebot/nonebot2
+### 1426. nonebot/nonebot2
 
 | 属性 | 信息 |
 |---|---|
@@ -703,7 +677,7 @@ A flexible package manager that supports multiple versions, configurations, plat
 
 ---
 
-### 1428. isnowfy/snownlp
+### 1427. isnowfy/snownlp
 
 | 属性 | 信息 |
 |---|---|
@@ -729,7 +703,7 @@ Python library for processing Chinese text
 
 ---
 
-### 1429. WenDesi/lihang_book_algorithm
+### 1428. WenDesi/lihang_book_algorithm
 
 | 属性 | 信息 |
 |---|---|
@@ -753,7 +727,7 @@ Python library for processing Chinese text
 
 ---
 
-### 1430. numenta/nupic-legacy
+### 1429. numenta/nupic-legacy
 
 | 属性 | 信息 |
 |---|---|
@@ -779,7 +753,7 @@ Numenta 智能计算平台是分层时序记忆 (HTM) 的实现，这是一种�
 
 ---
 
-### 1431. chineseocr/chineseocr
+### 1430. chineseocr/chineseocr
 
 | 属性 | 信息 |
 |---|---|
@@ -803,7 +777,7 @@ yolo3+ocr
 
 ---
 
-### 1432. MeiGen-AI/InfiniteTalk
+### 1431. MeiGen-AI/InfiniteTalk
 
 | 属性 | 信息 |
 |---|---|
@@ -829,7 +803,7 @@ yolo3+ocr
 
 ---
 
-### 1433. SmirkCao/Lihang
+### 1432. SmirkCao/Lihang
 
 | 属性 | 信息 |
 |---|---|
@@ -855,7 +829,7 @@ Statistical learning methods, 统计学习方法(第2版)[李航]  [笔记, 代�
 
 ---
 
-### 1434. awslabs/aws-shell
+### 1433. awslabs/aws-shell
 
 | 属性 | 信息 |
 |---|---|
@@ -881,7 +855,7 @@ An integrated shell for working with the AWS CLI.
 
 ---
 
-### 1435. django-extensions/django-extensions
+### 1434. django-extensions/django-extensions
 
 | 属性 | 信息 |
 |---|---|
@@ -907,7 +881,7 @@ This is a repository for collecting global custom management extensions for the 
 
 ---
 
-### 1436. xmendez/wfuzz
+### 1435. xmendez/wfuzz
 
 | 属性 | 信息 |
 |---|---|
@@ -933,7 +907,7 @@ Web 应用程序模糊器
 
 ---
 
-### 1437. aws/aws-sam-cli
+### 1436. aws/aws-sam-cli
 
 | 属性 | 信息 |
 |---|---|
@@ -959,7 +933,7 @@ CLI tool to build, test, debug, and deploy Serverless applications using AWS SAM
 
 ---
 
-### 1438. adithya-s-k/omniparse
+### 1437. adithya-s-k/omniparse
 
 | 属性 | 信息 |
 |---|---|
@@ -985,7 +959,7 @@ Ingest, parse, and optimize any data format ➡️ from documents to multimedia 
 
 ---
 
-### 1439. a1studmuffin/SpaceshipGenerator
+### 1438. a1studmuffin/SpaceshipGenerator
 
 | 属性 | 信息 |
 |---|---|
@@ -1011,7 +985,7 @@ A Blender script to procedurally generate 3D spaceships
 
 ---
 
-### 1440. pdfminer/pdfminer.six
+### 1439. pdfminer/pdfminer.six
 
 | 属性 | 信息 |
 |---|---|
@@ -1037,7 +1011,7 @@ Community maintained fork of pdfminer - we fathom PDF
 
 ---
 
-### 1441. gorakhargosh/watchdog
+### 1440. gorakhargosh/watchdog
 
 | 属性 | 信息 |
 |---|---|
@@ -1063,7 +1037,7 @@ Python library and shell utilities to monitor filesystem events.
 
 ---
 
-### 1442. linyiLYi/street-fighter-ai
+### 1441. linyiLYi/street-fighter-ai
 
 | 属性 | 信息 |
 |---|---|
@@ -1089,7 +1063,7 @@ This is an AI agent for Street Fighter II Champion Edition.
 
 ---
 
-### 1443. crisxuan/bestJavaer
+### 1442. crisxuan/bestJavaer
 
 | 属性 | 信息 |
 |---|---|
@@ -1113,7 +1087,7 @@ This is an AI agent for Street Fighter II Champion Edition.
 
 ---
 
-### 1444. TheCraigHewitt/seomachine
+### 1443. TheCraigHewitt/seomachine
 
 | 属性 | 信息 |
 |---|---|
@@ -1139,7 +1113,7 @@ A specialized Claude Code workspace for creating long-form, SEO-optimized blog c
 
 ---
 
-### 1445. anishathalye/dotbot
+### 1444. anishathalye/dotbot
 
 | 属性 | 信息 |
 |---|---|
@@ -1165,7 +1139,7 @@ A tool that bootstraps your dotfiles ⚡️
 
 ---
 
-### 1446. MycroftAI/mycroft-core
+### 1445. MycroftAI/mycroft-core
 
 | 属性 | 信息 |
 |---|---|
@@ -1191,7 +1165,7 @@ Mycroft Core，Mycroft 人工智能平台。
 
 ---
 
-### 1447. msiemens/tinydb
+### 1446. msiemens/tinydb
 
 | 属性 | 信息 |
 |---|---|
@@ -1217,7 +1191,7 @@ TinyDB 是一个轻量级的面向文档的数据库，专为您的幸福而优�
 
 ---
 
-### 1448. espressif/esptool
+### 1447. espressif/esptool
 
 | 属性 | 信息 |
 |---|---|
@@ -1243,7 +1217,7 @@ Serial utility for flashing, provisioning, and interacting with Espressif SoCs
 
 ---
 
-### 1449. deepspeedai/DeepSpeedExamples
+### 1448. deepspeedai/DeepSpeedExamples
 
 | 属性 | 信息 |
 |---|---|
@@ -1269,7 +1243,7 @@ Example models using DeepSpeed
 
 ---
 
-### 1450. corpnewt/gibMacOS
+### 1449. corpnewt/gibMacOS
 
 | 属性 | 信息 |
 |---|---|
@@ -1295,7 +1269,7 @@ Py2/py3 script that can download macOS components direct from Apple
 
 ---
 
-### 1451. arsenetar/dupeguru
+### 1450. arsenetar/dupeguru
 
 | 属性 | 信息 |
 |---|---|
@@ -1321,7 +1295,7 @@ Find duplicate files
 
 ---
 
-### 1452. persepolisdm/persepolis
+### 1451. persepolisdm/persepolis
 
 | 属性 | 信息 |
 |---|---|
@@ -1347,7 +1321,7 @@ Persepolis 是一个用 Python 编写的下载管理器。
 
 ---
 
-### 1453. flask-restful/flask-restful
+### 1452. flask-restful/flask-restful
 
 | 属性 | 信息 |
 |---|---|
@@ -1373,7 +1347,7 @@ Simple framework for creating REST APIs
 
 ---
 
-### 1454. raspberrypi/documentation
+### 1453. raspberrypi/documentation
 
 | 属性 | 信息 |
 |---|---|
@@ -1399,7 +1373,7 @@ Raspberry Pi 计算机和微控制器的官方文档
 
 ---
 
-### 1455. joerick/pyinstrument
+### 1454. joerick/pyinstrument
 
 | 属性 | 信息 |
 |---|---|
@@ -1425,7 +1399,7 @@ Raspberry Pi 计算机和微控制器的官方文档
 
 ---
 
-### 1456. Zyphra/Zonos
+### 1455. Zyphra/Zonos
 
 | 属性 | 信息 |
 |---|---|
@@ -1451,7 +1425,7 @@ Zonos-v0.1 是一种领先的开放式文本转语音模型，经过超过 20 �
 
 ---
 
-### 1457. RsaCtfTool/RsaCtfTool
+### 1456. RsaCtfTool/RsaCtfTool
 
 | 属性 | 信息 |
 |---|---|
@@ -1477,7 +1451,7 @@ RSA攻击工具（主要针对ctf）——从弱公钥和/或解密数据中检�
 
 ---
 
-### 1458. codertimo/BERT-pytorch
+### 1457. codertimo/BERT-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -1503,7 +1477,7 @@ Google AI 2018 BERT pytorch 实现
 
 ---
 
-### 1459. pallets-eco/flask-admin
+### 1458. pallets-eco/flask-admin
 
 | 属性 | 信息 |
 |---|---|
@@ -1529,7 +1503,7 @@ Flask 的简单且可扩展的管理界面框架
 
 ---
 
-### 1460. zai-org/CodeGeeX2
+### 1459. zai-org/CodeGeeX2
 
 | 属性 | 信息 |
 |---|---|
@@ -1555,7 +1529,7 @@ CodeGeeX2：更强大的多语言代码生成模型
 
 ---
 
-### 1461. bhaskatripathi/pdfGPT
+### 1460. bhaskatripathi/pdfGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -1581,7 +1555,7 @@ PDF GPT 允许您使用 GPT 功能与 PDF 文件的内容进行聊天。在聊�
 
 ---
 
-### 1462. gaogaotiantian/viztracer
+### 1461. gaogaotiantian/viztracer
 
 | 属性 | 信息 |
 |---|---|
@@ -1607,7 +1581,7 @@ A debugging and profiling tool that can trace and visualize python code executio
 
 ---
 
-### 1463. cloud-custodian/cloud-custodian
+### 1462. cloud-custodian/cloud-custodian
 
 | 属性 | 信息 |
 |---|---|
@@ -1633,7 +1607,7 @@ Rules engine for cloud security, cost optimization, and governance, DSL in yaml 
 
 ---
 
-### 1464. donnemartin/gitsome
+### 1463. donnemartin/gitsome
 
 | 属性 | 信息 |
 |---|---|
@@ -1659,7 +1633,7 @@ A supercharged Git/GitHub command line interface (CLI).  An official integration
 
 ---
 
-### 1465. PriorLabs/TabPFN
+### 1464. PriorLabs/TabPFN
 
 | 属性 | 信息 |
 |---|---|
@@ -1685,7 +1659,7 @@ A supercharged Git/GitHub command line interface (CLI).  An official integration
 
 ---
 
-### 1466. yizhiyanhua-ai/fireworks-tech-graph
+### 1465. yizhiyanhua-ai/fireworks-tech-graph
 
 | 属性 | 信息 |
 |---|---|
@@ -1711,7 +1685,7 @@ Generate production-quality SVG+PNG technical diagrams from natural language. 7 
 
 ---
 
-### 1467. zhouhaoyi/Informer2020
+### 1466. zhouhaoyi/Informer2020
 
 | 属性 | 信息 |
 |---|---|
@@ -1737,7 +1711,7 @@ AAAI 2021 接受的论文“Informer”的 GitHub 存储库。
 
 ---
 
-### 1468. mininet/mininet
+### 1467. mininet/mininet
 
 | 属性 | 信息 |
 |---|---|
@@ -1763,7 +1737,7 @@ Emulator for rapid prototyping of Software Defined Networks
 
 ---
 
-### 1469. nwojke/deep_sort
+### 1468. nwojke/deep_sort
 
 | 属性 | 信息 |
 |---|---|
@@ -1789,7 +1763,7 @@ Simple Online Realtime Tracking with a Deep Association Metric
 
 ---
 
-### 1470. lcdevelop/ChatBotCourse
+### 1469. lcdevelop/ChatBotCourse
 
 | 属性 | 信息 |
 |---|---|
@@ -1813,7 +1787,7 @@ Simple Online Realtime Tracking with a Deep Association Metric
 
 ---
 
-### 1471. bigcode-project/starcoder
+### 1470. bigcode-project/starcoder
 
 | 属性 | 信息 |
 |---|---|
@@ -1839,7 +1813,7 @@ StarCoder之家：微调和推理！
 
 ---
 
-### 1472. TechXueXi/TechXueXi
+### 1471. TechXueXi/TechXueXi
 
 | 属性 | 信息 |
 |---|---|
@@ -1863,7 +1837,7 @@ StarCoder之家：微调和推理！
 
 ---
 
-### 1473. lllyasviel/Omost
+### 1472. lllyasviel/Omost
 
 | 属性 | 信息 |
 |---|---|
@@ -1889,7 +1863,7 @@ Your image is almost there!
 
 ---
 
-### 1474. coleam00/ottomator-agents
+### 1473. coleam00/ottomator-agents
 
 | 属性 | 信息 |
 |---|---|
@@ -1915,7 +1889,7 @@ All the open source AI Agents hosted on the oTTomator Live Agent Studio platform
 
 ---
 
-### 1475. larsenwork/monoid
+### 1474. larsenwork/monoid
 
 | 属性 | 信息 |
 |---|---|
@@ -1941,7 +1915,7 @@ Customisable coding font with alternates, ligatures and contextual positioning. 
 
 ---
 
-### 1476. NicolasHug/Surprise
+### 1475. NicolasHug/Surprise
 
 | 属性 | 信息 |
 |---|---|
@@ -1967,7 +1941,7 @@ A Python scikit for building and analyzing recommender systems
 
 ---
 
-### 1477. naver/dust3r
+### 1476. naver/dust3r
 
 | 属性 | 信息 |
 |---|---|
@@ -1993,7 +1967,7 @@ DUSt3R：几何 3D 视觉变得简单
 
 ---
 
-### 1478. marshmallow-code/marshmallow
+### 1477. marshmallow-code/marshmallow
 
 | 属性 | 信息 |
 |---|---|
@@ -2019,7 +1993,7 @@ A lightweight library for converting complex objects to and from simple Python d
 
 ---
 
-### 1479. google/latexify_py
+### 1478. google/latexify_py
 
 | 属性 | 信息 |
 |---|---|
@@ -2045,7 +2019,7 @@ A library to generate LaTeX expression from Python code.
 
 ---
 
-### 1480. FederatedAI/FATE
+### 1479. FederatedAI/FATE
 
 | 属性 | 信息 |
 |---|---|
@@ -2071,7 +2045,7 @@ An Industrial Grade Federated Learning Framework
 
 ---
 
-### 1481. LargeWorldModel/LWM
+### 1480. LargeWorldModel/LWM
 
 | 属性 | 信息 |
 |---|---|
@@ -2097,7 +2071,7 @@ Large World Model -- Modeling Text and Video with Millions Context
 
 ---
 
-### 1482. smacke/ffsubsync
+### 1481. smacke/ffsubsync
 
 | 属性 | 信息 |
 |---|---|
@@ -2123,7 +2097,7 @@ Automagically synchronize subtitles with video.
 
 ---
 
-### 1483. alirezamika/autoscraper
+### 1482. alirezamika/autoscraper
 
 | 属性 | 信息 |
 |---|---|
@@ -2149,7 +2123,7 @@ A Smart, Automatic, Fast and Lightweight Web Scraper for Python
 
 ---
 
-### 1484. open-compass/opencompass
+### 1483. open-compass/opencompass
 
 | 属性 | 信息 |
 |---|---|
@@ -2175,7 +2149,7 @@ OpenCompass 是一个 LLM 评估平台，支持各种模型（Llama3、Mistral�
 
 ---
 
-### 1485. TheTom/turboquant_plus
+### 1484. TheTom/turboquant_plus
 
 | 属性 | 信息 |
 |---|---|
@@ -2199,7 +2173,7 @@ OpenCompass 是一个 LLM 评估平台，支持各种模型（Llama3、Mistral�
 
 ---
 
-### 1486. FQrabbit/SSTap-Rule
+### 1485. FQrabbit/SSTap-Rule
 
 | 属性 | 信息 |
 |---|---|
@@ -2223,7 +2197,7 @@ OpenCompass 是一个 LLM 评估平台，支持各种模型（Llama3、Mistral�
 
 ---
 
-### 1487. Gozargah/Marzban
+### 1486. Gozargah/Marzban
 
 | 属性 | 信息 |
 |---|---|
@@ -2249,7 +2223,7 @@ Unified GUI Censorship Resistant Solution Powered by Xray
 
 ---
 
-### 1488. guardicore/monkey
+### 1487. guardicore/monkey
 
 | 属性 | 信息 |
 |---|---|
@@ -2275,7 +2249,7 @@ Infection Monkey - 开源对手仿真平台
 
 ---
 
-### 1489. yihong0618/xiaogpt
+### 1488. yihong0618/xiaogpt
 
 | 属性 | 信息 |
 |---|---|
@@ -2301,7 +2275,7 @@ Play ChatGPT and other LLM with Xiaomi AI Speaker
 
 ---
 
-### 1490. samshadwell/TrumpScript
+### 1489. samshadwell/TrumpScript
 
 | 属性 | 信息 |
 |---|---|
@@ -2327,7 +2301,7 @@ Make Python great again
 
 ---
 
-### 1491. boltgolt/howdy
+### 1490. boltgolt/howdy
 
 | 属性 | 信息 |
 |---|---|
@@ -2353,7 +2327,7 @@ Make Python great again
 
 ---
 
-### 1492. nndl/llm-beginner
+### 1491. nndl/llm-beginner
 
 | 属性 | 信息 |
 |---|---|
@@ -2377,7 +2351,7 @@ LLM、Agent上手教程
 
 ---
 
-### 1493. apple/ml-fastvlm
+### 1492. apple/ml-fastvlm
 
 | 属性 | 信息 |
 |---|---|
@@ -2403,7 +2377,7 @@ This repository contains the official implementation of "FastVLM: Efficient Visi
 
 ---
 
-### 1494. arcee-ai/mergekit
+### 1493. arcee-ai/mergekit
 
 | 属性 | 信息 |
 |---|---|
@@ -2429,7 +2403,7 @@ Tools for merging pretrained large language models.
 
 ---
 
-### 1495. openstack/openstack
+### 1494. openstack/openstack
 
 | 属性 | 信息 |
 |---|---|
@@ -2455,7 +2429,7 @@ Repository tracking all OpenStack repositories as submodules. Mirror of code mai
 
 ---
 
-### 1496. astropy/astropy
+### 1495. astropy/astropy
 
 | 属性 | 信息 |
 |---|---|
@@ -2481,7 +2455,7 @@ Astronomy and astrophysics core library
 
 ---
 
-### 1497. kyegomez/swarms
+### 1496. kyegomez/swarms
 
 | 属性 | 信息 |
 |---|---|
@@ -2507,7 +2481,7 @@ The Enterprise-Grade Production-Ready Multi-Agent Orchestration Framework. Websi
 
 ---
 
-### 1498. father-bot/chatgpt_telegram_bot
+### 1497. father-bot/chatgpt_telegram_bot
 
 | 属性 | 信息 |
 |---|---|
@@ -2533,7 +2507,7 @@ The Enterprise-Grade Production-Ready Multi-Agent Orchestration Framework. Websi
 
 ---
 
-### 1499. guofei9987/scikit-opt
+### 1498. guofei9987/scikit-opt
 
 | 属性 | 信息 |
 |---|---|
@@ -2559,7 +2533,7 @@ Genetic Algorithm, Particle Swarm Optimization, Simulated Annealing, Ant Colony 
 
 ---
 
-### 1500. SerpentAI/SerpentAI
+### 1499. SerpentAI/SerpentAI
 
 | 属性 | 信息 |
 |---|---|
@@ -2582,6 +2556,32 @@ Game Agent Framework. Helping you create AIs / Bots that learn to play any game 
 
 
 **Topics**：artificial-intelligence, computer-vision, deep-learning, framework, machine-learning, python, video-games
+
+---
+
+### 1500. AdnanHodzic/auto-cpufreq
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/AdnanHodzic/auto-cpufreq](https://github.com/AdnanHodzic/auto-cpufreq) |
+| ⭐ Stars | 7574 |
+| 🍴 Forks | 356 |
+| 👀 Watchers | 7574 |
+| 📝 Open Issues | 80 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2019-12-29 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | LGPL-3.0 |
+
+**简介**：
+Automatic CPU speed & power optimizer for Linux
+
+**中文简介**：
+适用于 Linux 的自动 CPU 速度和功耗优化器
+
+
+**Topics**：automatic, battery, boost, cli, cpu, daemon, frequency, governor, hacktoberfest, laptop, linux, management, monitor, monitoring, power, speed, tool, turbo
 
 ---
 

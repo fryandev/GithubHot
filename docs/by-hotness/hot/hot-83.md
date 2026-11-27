@@ -1,41 +1,15 @@
 # ⭐ 热门 - 第 83 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 83/123 页）
 
 ## 项目列表
 
 
-### 8201. nanopb/nanopb
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/nanopb/nanopb](https://github.com/nanopb/nanopb) |
-| ⭐ Stars | 5428 |
-| 🍴 Forks | 1024 |
-| 👀 Watchers | 5428 |
-| 📝 Open Issues | 79 |
-| 💻 主语言 | C |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2015-04-29 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | Zlib |
-
-**简介**：
-Protocol Buffers with small code size
-
-**中文简介**：
-代码大小较小的 Protocol Buffer
-
-
-**Topics**：c, embedded, embedded-c, nanopb, protocol-buffers
-
----
-
-### 8202. thecodingmachine/react-native-boilerplate
+### 8201. thecodingmachine/react-native-boilerplate
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ A React Native template for building solid applications 🐙, using JavaScript �
 
 ---
 
-### 8203. DominicBreuker/pspy
+### 8202. DominicBreuker/pspy
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ Monitor linux processes without root permissions
 
 ---
 
-### 8204. PaulLeCam/react-leaflet
+### 8203. PaulLeCam/react-leaflet
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ Leaflet 地图的 React 组件
 
 ---
 
-### 8205. piku/piku
+### 8204. piku/piku
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ The tiniest PaaS you've ever seen. Piku allows you to do git push deployments to
 
 ---
 
-### 8206. gnea/grbl
+### 8205. gnea/grbl
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ An open source, embedded, high performance g-code-parser and CNC milling control
 
 ---
 
-### 8207. overtone/overtone
+### 8206. overtone/overtone
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ Collaborative Programmable Music
 
 ---
 
-### 8208. Vanilagy/mediabunny
+### 8207. Vanilagy/mediabunny
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +191,7 @@ Pure TypeScript media toolkit for reading, writing, and converting video and aud
 
 ---
 
-### 8209. w37fhy/QuantumultX
+### 8208. w37fhy/QuantumultX
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +215,7 @@ Pure TypeScript media toolkit for reading, writing, and converting video and aud
 
 ---
 
-### 8210. sghall/react-move
+### 8209. sghall/react-move
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +241,7 @@ React Move | Beautiful, data-driven animations for React
 
 ---
 
-### 8211. euske/pdfminer
+### 8210. euske/pdfminer
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +267,7 @@ Python PDF 解析器（未积极维护）。查看 pdfminer.6。
 
 ---
 
-### 8212. pengxiao-song/LaWGPT
+### 8211. pengxiao-song/LaWGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +293,7 @@ Python PDF 解析器（未积极维护）。查看 pdfminer.6。
 
 ---
 
-### 8213. ombharatiya/FAANG-Coding-Interview-Questions
+### 8212. ombharatiya/FAANG-Coding-Interview-Questions
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +319,7 @@ FAANG 采访中提出的编码问题精选列表
 
 ---
 
-### 8214. Devlight/InfiniteCycleViewPager
+### 8213. Devlight/InfiniteCycleViewPager
 
 | 属性 | 信息 |
 |---|---|
@@ -371,7 +345,7 @@ Infinite cycle ViewPager with two-way orientation and interactive effect.
 
 ---
 
-### 8215. otale/tale
+### 8214. otale/tale
 
 | 属性 | 信息 |
 |---|---|
@@ -397,7 +371,7 @@ Infinite cycle ViewPager with two-way orientation and interactive effect.
 
 ---
 
-### 8216. ros-navigation/navigation2
+### 8215. ros-navigation/navigation2
 
 | 属性 | 信息 |
 |---|---|
@@ -423,7 +397,7 @@ ROS 2导航框架和系统
 
 ---
 
-### 8217. silenceper/wechat
+### 8216. silenceper/wechat
 
 | 属性 | 信息 |
 |---|---|
@@ -449,7 +423,7 @@ WeChat SDK for Go （微信SDK：简单、易用）
 
 ---
 
-### 8218. lhartikk/naivechain
+### 8217. lhartikk/naivechain
 
 | 属性 | 信息 |
 |---|---|
@@ -475,7 +449,7 @@ A blockchain implementation in 200 lines of code
 
 ---
 
-### 8219. nativescript-vue/nativescript-vue
+### 8218. nativescript-vue/nativescript-vue
 
 | 属性 | 信息 |
 |---|---|
@@ -501,7 +475,7 @@ Native mobile applications using Vue and NativeScript.
 
 ---
 
-### 8220. kaieye/2022-Machine-Learning-Specialization
+### 8219. kaieye/2022-Machine-Learning-Specialization
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +499,7 @@ Native mobile applications using Vue and NativeScript.
 
 ---
 
-### 8221. TixiaoShan/LIO-SAM
+### 8220. TixiaoShan/LIO-SAM
 
 | 属性 | 信息 |
 |---|---|
@@ -551,7 +525,7 @@ LIO-SAM：通过平滑和映射的紧耦合激光雷达惯性里程计
 
 ---
 
-### 8222. MorvanZhou/Tensorflow-Tutorial
+### 8221. MorvanZhou/Tensorflow-Tutorial
 
 | 属性 | 信息 |
 |---|---|
@@ -577,7 +551,7 @@ Tensorflow教程从基础到难，莫烦Python中文AI教学
 
 ---
 
-### 8223. mob-sakai/ParticleEffectForUGUI
+### 8222. mob-sakai/ParticleEffectForUGUI
 
 | 属性 | 信息 |
 |---|---|
@@ -603,7 +577,7 @@ Render particle effect in UnityUI(uGUI). Maskable, sortable, and no extra Camera
 
 ---
 
-### 8224. Swift-AI/Swift-AI
+### 8223. Swift-AI/Swift-AI
 
 | 属性 | 信息 |
 |---|---|
@@ -629,7 +603,7 @@ Swift 机器学习库。
 
 ---
 
-### 8225. signalapp/libsignal
+### 8224. signalapp/libsignal
 
 | 属性 | 信息 |
 |---|---|
@@ -655,7 +629,7 @@ Home to the Signal Protocol as well as other cryptographic primitives which make
 
 ---
 
-### 8226. microsoft/LLMLingua
+### 8225. microsoft/LLMLingua
 
 | 属性 | 信息 |
 |---|---|
@@ -681,7 +655,7 @@ Home to the Signal Protocol as well as other cryptographic primitives which make
 
 ---
 
-### 8227. Lightning-AI/lit-llama
+### 8226. Lightning-AI/lit-llama
 
 | 属性 | 信息 |
 |---|---|
@@ -707,7 +681,7 @@ Implementation of the LLaMA language model based on nanoGPT. Supports flash atte
 
 ---
 
-### 8228. google-deepmind/open_spiel
+### 8227. google-deepmind/open_spiel
 
 | 属性 | 信息 |
 |---|---|
@@ -733,7 +707,7 @@ OpenSpiel 是用于研究一般强化学习和游戏中搜索/规划的环境和
 
 ---
 
-### 8229. ThinkInAIXYZ/deepchat
+### 8228. ThinkInAIXYZ/deepchat
 
 | 属性 | 信息 |
 |---|---|
@@ -759,7 +733,7 @@ OpenSpiel 是用于研究一般强化学习和游戏中搜索/规划的环境和
 
 ---
 
-### 8230. nikolaeu/numi
+### 8229. nikolaeu/numi
 
 | 属性 | 信息 |
 |---|---|
@@ -785,7 +759,7 @@ Beautiful calculator app for macOS, Linux & Windows
 
 ---
 
-### 8231. elves/elvish
+### 8230. elves/elvish
 
 | 属性 | 信息 |
 |---|---|
@@ -811,7 +785,7 @@ Powerful scripting language & versatile interactive shell
 
 ---
 
-### 8232. lpereira/lwan
+### 8231. lpereira/lwan
 
 | 属性 | 信息 |
 |---|---|
@@ -837,7 +811,7 @@ Experimental, scalable, high performance HTTP server
 
 ---
 
-### 8233. windicss/windicss
+### 8232. windicss/windicss
 
 | 属性 | 信息 |
 |---|---|
@@ -863,7 +837,7 @@ Next generation utility-first CSS framework.
 
 ---
 
-### 8234. jaredreich/notie
+### 8233. jaredreich/notie
 
 | 属性 | 信息 |
 |---|---|
@@ -889,7 +863,7 @@ Next generation utility-first CSS framework.
 
 ---
 
-### 8235. christophM/interpretable-ml-book
+### 8234. christophM/interpretable-ml-book
 
 | 属性 | 信息 |
 |---|---|
@@ -915,7 +889,7 @@ Book about interpretable machine learning
 
 ---
 
-### 8236. lxc/lxc
+### 8235. lxc/lxc
 
 | 属性 | 信息 |
 |---|---|
@@ -941,7 +915,7 @@ LXC——Linux 容器
 
 ---
 
-### 8237. googlemaps/google-maps-services-python
+### 8236. googlemaps/google-maps-services-python
 
 | 属性 | 信息 |
 |---|---|
@@ -967,7 +941,7 @@ Python client library for Google Maps API Web Services
 
 ---
 
-### 8238. 0x5e/wechat-deleted-friends
+### 8237. 0x5e/wechat-deleted-friends
 
 | 属性 | 信息 |
 |---|---|
@@ -991,7 +965,7 @@ Python client library for Google Maps API Web Services
 
 ---
 
-### 8239. langgptai/wonderful-prompts
+### 8238. langgptai/wonderful-prompts
 
 | 属性 | 信息 |
 |---|---|
@@ -1015,7 +989,7 @@ Python client library for Google Maps API Web Services
 
 ---
 
-### 8240. angrave/SystemProgramming
+### 8239. angrave/SystemProgramming
 
 | 属性 | 信息 |
 |---|---|
@@ -1041,7 +1015,7 @@ UIUC 使用 Angrave 的众包系统编程书籍
 
 ---
 
-### 8241. openblocks-dev/openblocks
+### 8240. openblocks-dev/openblocks
 
 | 属性 | 信息 |
 |---|---|
@@ -1067,7 +1041,7 @@ UIUC 使用 Angrave 的众包系统编程书籍
 
 ---
 
-### 8242. meta-pytorch/torchtune
+### 8241. meta-pytorch/torchtune
 
 | 属性 | 信息 |
 |---|---|
@@ -1093,7 +1067,7 @@ PyTorch 原生后训练库
 
 ---
 
-### 8243. rebuy-de/aws-nuke
+### 8242. rebuy-de/aws-nuke
 
 | 属性 | 信息 |
 |---|---|
@@ -1119,7 +1093,7 @@ Nuke 整个 AWS 账户并删除其所有资源。
 
 ---
 
-### 8244. igareck/vpn-configs-for-russia
+### 8243. igareck/vpn-configs-for-russia
 
 | 属性 | 信息 |
 |---|---|
@@ -1145,7 +1119,7 @@ Nuke 整个 AWS 账户并删除其所有资源。
 
 ---
 
-### 8245. canton7/SyncTrayzor
+### 8244. canton7/SyncTrayzor
 
 | 属性 | 信息 |
 |---|---|
@@ -1171,7 +1145,7 @@ Windows 托盘实用程序/文件系统观察程序/Syncthing 启动程序
 
 ---
 
-### 8246. Tatsu-syo/noMeiryoUI
+### 8245. Tatsu-syo/noMeiryoUI
 
 | 属性 | 信息 |
 |---|---|
@@ -1197,7 +1171,7 @@ No!! MeiryoUI is Windows system font setting tool on Windows 8.1/10/11.
 
 ---
 
-### 8247. microsoft/vscode-recipes
+### 8246. microsoft/vscode-recipes
 
 | 属性 | 信息 |
 |---|---|
@@ -1221,7 +1195,7 @@ No!! MeiryoUI is Windows system font setting tool on Windows 8.1/10/11.
 
 ---
 
-### 8248. adi1090x/polybar-themes
+### 8247. adi1090x/polybar-themes
 
 | 属性 | 信息 |
 |---|---|
@@ -1247,7 +1221,7 @@ A huge collection of polybar themes with different styles, colors and variants.
 
 ---
 
-### 8249. gitbrent/PptxGenJS
+### 8248. gitbrent/PptxGenJS
 
 | 属性 | 信息 |
 |---|---|
@@ -1273,7 +1247,7 @@ Build PowerPoint presentations with JavaScript. Works with Node, React, web brow
 
 ---
 
-### 8250. gogo/protobuf
+### 8249. gogo/protobuf
 
 | 属性 | 信息 |
 |---|---|
@@ -1299,7 +1273,7 @@ Build PowerPoint presentations with JavaScript. Works with Node, React, web brow
 
 ---
 
-### 8251. sirredbeard/awesome-wsl
+### 8250. sirredbeard/awesome-wsl
 
 | 属性 | 信息 |
 |---|---|
@@ -1325,7 +1299,7 @@ Awesome list dedicated to Windows Subsystem for Linux
 
 ---
 
-### 8252. drakeet/MultiType
+### 8251. drakeet/MultiType
 
 | 属性 | 信息 |
 |---|---|
@@ -1351,7 +1325,7 @@ Android RecyclerView 灵活多种类型。
 
 ---
 
-### 8253. evcxr/evcxr
+### 8252. evcxr/evcxr
 
 | 属性 | 信息 |
 |---|---|
@@ -1375,7 +1349,7 @@ Android RecyclerView 灵活多种类型。
 
 ---
 
-### 8254. zhinianboke/xianyu-auto-reply
+### 8253. zhinianboke/xianyu-auto-reply
 
 | 属性 | 信息 |
 |---|---|
@@ -1399,7 +1373,7 @@ Android RecyclerView 灵活多种类型。
 
 ---
 
-### 8255. mscdex/ssh2
+### 8254. mscdex/ssh2
 
 | 属性 | 信息 |
 |---|---|
@@ -1425,7 +1399,7 @@ SSH2 client and server modules written in pure JavaScript for node.js
 
 ---
 
-### 8256. sofastack/sofa-boot
+### 8255. sofastack/sofa-boot
 
 | 属性 | 信息 |
 |---|---|
@@ -1451,7 +1425,7 @@ SOFABoot 是一个增强 Spring Boot 并与其完全兼容的框架，提供就�
 
 ---
 
-### 8257. vcr/vcr
+### 8256. vcr/vcr
 
 | 属性 | 信息 |
 |---|---|
@@ -1477,7 +1451,7 @@ Record your test suite's HTTP interactions and replay them during future test ru
 
 ---
 
-### 8258. microsoft/vscode-go
+### 8257. microsoft/vscode-go
 
 | 属性 | 信息 |
 |---|---|
@@ -1503,7 +1477,7 @@ VS Code 的扩展，提供对 Go 语言的支持。我们已移至 https://githu
 
 ---
 
-### 8259. reqable/reqable-app
+### 8258. reqable/reqable-app
 
 | 属性 | 信息 |
 |---|---|
@@ -1529,7 +1503,7 @@ Reqable 问题跟踪存储库
 
 ---
 
-### 8260. OpenTSDB/opentsdb
+### 8259. OpenTSDB/opentsdb
 
 | 属性 | 信息 |
 |---|---|
@@ -1555,7 +1529,7 @@ A scalable, distributed Time Series Database.
 
 ---
 
-### 8261. lmarzen/esp32-weather-epd
+### 8260. lmarzen/esp32-weather-epd
 
 | 属性 | 信息 |
 |---|---|
@@ -1581,7 +1555,7 @@ A low-power E-Paper weather display powered by an ESP32 microcontroller. Utilize
 
 ---
 
-### 8262. ohld/igbot
+### 8261. ohld/igbot
 
 | 属性 | 信息 |
 |---|---|
@@ -1607,7 +1581,7 @@ A low-power E-Paper weather display powered by an ESP32 microcontroller. Utilize
 
 ---
 
-### 8263. ngxson/smolvlm-realtime-webcam
+### 8262. ngxson/smolvlm-realtime-webcam
 
 | 属性 | 信息 |
 |---|---|
@@ -1633,7 +1607,7 @@ Real-time webcam demo with SmolVLM and llama.cpp server
 
 ---
 
-### 8264. imba/imba
+### 8263. imba/imba
 
 | 属性 | 信息 |
 |---|---|
@@ -1659,7 +1633,7 @@ Real-time webcam demo with SmolVLM and llama.cpp server
 
 ---
 
-### 8265. r0x0r/pywebview
+### 8264. r0x0r/pywebview
 
 | 属性 | 信息 |
 |---|---|
@@ -1685,7 +1659,7 @@ Build GUI for your Python program with JavaScript, HTML, and CSS
 
 ---
 
-### 8266. vuejs/apollo
+### 8265. vuejs/apollo
 
 | 属性 | 信息 |
 |---|---|
@@ -1711,7 +1685,7 @@ Build GUI for your Python program with JavaScript, HTML, and CSS
 
 ---
 
-### 8267. Doikki/DKVideoPlayer
+### 8266. Doikki/DKVideoPlayer
 
 | 属性 | 信息 |
 |---|---|
@@ -1735,7 +1709,7 @@ Android Video Player. 安卓视频播放器，封装MediaPlayer、ExoPlayer、Ij
 
 ---
 
-### 8268. apurvsinghgautam/robin
+### 8267. apurvsinghgautam/robin
 
 | 属性 | 信息 |
 |---|---|
@@ -1761,7 +1735,7 @@ AI-Powered Dark Web OSINT Tool
 
 ---
 
-### 8269. jonkykong/SideMenu
+### 8268. jonkykong/SideMenu
 
 | 属性 | 信息 |
 |---|---|
@@ -1787,7 +1761,7 @@ Simple side/slide menu control for iOS, no code necessary! Lots of customization
 
 ---
 
-### 8270. SawyerHood/dev-browser
+### 8269. SawyerHood/dev-browser
 
 | 属性 | 信息 |
 |---|---|
@@ -1813,7 +1787,7 @@ Claude skill，让您的代理能够使用网络浏览器
 
 ---
 
-### 8271. argosopentech/argos-translate
+### 8270. argosopentech/argos-translate
 
 | 属性 | 信息 |
 |---|---|
@@ -1839,7 +1813,7 @@ Open-source offline translation library written in Python
 
 ---
 
-### 8272. FilipePS/Traduzir-paginas-web
+### 8271. FilipePS/Traduzir-paginas-web
 
 | 属性 | 信息 |
 |---|---|
@@ -1865,7 +1839,7 @@ Translate your page in real time using Google, Bing or Yandex
 
 ---
 
-### 8273. sharpbracket/redshift
+### 8272. sharpbracket/redshift
 
 | 属性 | 信息 |
 |---|---|
@@ -1891,7 +1865,7 @@ Redshift 可根据周围环境调整屏幕的色温。如果您晚上在屏幕�
 
 ---
 
-### 8274. JoeDog/siege
+### 8273. JoeDog/siege
 
 | 属性 | 信息 |
 |---|---|
@@ -1917,7 +1891,7 @@ Siege 是一个 http 负载测试器和基准测试实用程序
 
 ---
 
-### 8275. spotipy-dev/spotipy
+### 8274. spotipy-dev/spotipy
 
 | 属性 | 信息 |
 |---|---|
@@ -1943,7 +1917,7 @@ A light weight Python library for the Spotify Web API
 
 ---
 
-### 8276. TideSec/BypassAntiVirus
+### 8275. TideSec/BypassAntiVirus
 
 | 属性 | 信息 |
 |---|---|
@@ -1967,7 +1941,7 @@ A light weight Python library for the Spotify Web API
 
 ---
 
-### 8277. yansongda/pay
+### 8276. yansongda/pay
 
 | 属性 | 信息 |
 |---|---|
@@ -1991,7 +1965,7 @@ A light weight Python library for the Spotify Web API
 
 ---
 
-### 8278. knative/docs
+### 8277. knative/docs
 
 | 属性 | 信息 |
 |---|---|
@@ -2017,7 +1991,7 @@ Knative 组件的用户文档。
 
 ---
 
-### 8279. JanVanRyswyck/awesome-talks
+### 8278. JanVanRyswyck/awesome-talks
 
 | 属性 | 信息 |
 |---|---|
@@ -2043,7 +2017,7 @@ Awesome online talks and screencasts
 
 ---
 
-### 8280. konvajs/react-konva
+### 8279. konvajs/react-konva
 
 | 属性 | 信息 |
 |---|---|
@@ -2069,7 +2043,7 @@ React + Canvas = Love. JavaScript library for drawing complex canvas graphics us
 
 ---
 
-### 8281. PokeAPI/pokeapi
+### 8280. PokeAPI/pokeapi
 
 | 属性 | 信息 |
 |---|---|
@@ -2095,7 +2069,7 @@ The Pokémon API
 
 ---
 
-### 8282. microsoft/VFSForGit
+### 8281. microsoft/VFSForGit
 
 | 属性 | 信息 |
 |---|---|
@@ -2121,7 +2095,7 @@ Git 的虚拟文件系统：在企业规模启用 Git
 
 ---
 
-### 8283. derailed/popeye
+### 8282. derailed/popeye
 
 | 属性 | 信息 |
 |---|---|
@@ -2147,7 +2121,7 @@ Git 的虚拟文件系统：在企业规模启用 Git
 
 ---
 
-### 8284. MakiNaruto/Automatic_ticket_purchase
+### 8283. MakiNaruto/Automatic_ticket_purchase
 
 | 属性 | 信息 |
 |---|---|
@@ -2171,7 +2145,7 @@ Git 的虚拟文件系统：在企业规模启用 Git
 
 ---
 
-### 8285. bats-core/bats-core
+### 8284. bats-core/bats-core
 
 | 属性 | 信息 |
 |---|---|
@@ -2197,7 +2171,7 @@ Bash自动化测试系统
 
 ---
 
-### 8286. rime/squirrel
+### 8285. rime/squirrel
 
 | 属性 | 信息 |
 |---|---|
@@ -2223,7 +2197,7 @@ Bash自动化测试系统
 
 ---
 
-### 8287. lldap/lldap
+### 8286. lldap/lldap
 
 | 属性 | 信息 |
 |---|---|
@@ -2249,7 +2223,7 @@ Light LDAP implementation
 
 ---
 
-### 8288. SpiderClub/haipproxy
+### 8287. SpiderClub/haipproxy
 
 | 属性 | 信息 |
 |---|---|
@@ -2275,7 +2249,7 @@ Light LDAP implementation
 
 ---
 
-### 8289. ThrowTheSwitch/Unity
+### 8288. ThrowTheSwitch/Unity
 
 | 属性 | 信息 |
 |---|---|
@@ -2301,7 +2275,7 @@ C 的简单单元测试
 
 ---
 
-### 8290. aidlearning/AidLearning-FrameWork
+### 8289. aidlearning/AidLearning-FrameWork
 
 | 属性 | 信息 |
 |---|---|
@@ -2327,7 +2301,7 @@ C 的简单单元测试
 
 ---
 
-### 8291. PhilippC/keepass2android
+### 8290. PhilippC/keepass2android
 
 | 属性 | 信息 |
 |---|---|
@@ -2353,7 +2327,7 @@ Password manager app for Android
 
 ---
 
-### 8292. vvo/gifify
+### 8291. vvo/gifify
 
 | 属性 | 信息 |
 |---|---|
@@ -2379,7 +2353,7 @@ Password manager app for Android
 
 ---
 
-### 8293. memononen/nanovg
+### 8292. memononen/nanovg
 
 | 属性 | 信息 |
 |---|---|
@@ -2405,7 +2379,7 @@ Antialiased 2D vector drawing library on top of OpenGL for UI and visualizations
 
 ---
 
-### 8294. workadventure/workadventure
+### 8293. workadventure/workadventure
 
 | 属性 | 信息 |
 |---|---|
@@ -2431,7 +2405,7 @@ A collaborative web application (virtual office) presented as a 16-bit RPG video
 
 ---
 
-### 8295. Huachao/vscode-restclient
+### 8294. Huachao/vscode-restclient
 
 | 属性 | 信息 |
 |---|---|
@@ -2457,7 +2431,7 @@ Visual Studio Code 的 REST 客户端扩展
 
 ---
 
-### 8296. EwingYangs/awesome-open-gpt
+### 8295. EwingYangs/awesome-open-gpt
 
 | 属性 | 信息 |
 |---|---|
@@ -2483,7 +2457,7 @@ GPT相关开源项目合集，GPT开源相关项目合集🚀、精选🔥🔥
 
 ---
 
-### 8297. mhammond/pywin32
+### 8296. mhammond/pywin32
 
 | 属性 | 信息 |
 |---|---|
@@ -2509,7 +2483,7 @@ Windows 版 Python (pywin32) 扩展
 
 ---
 
-### 8298. nlp-with-transformers/notebooks
+### 8297. nlp-with-transformers/notebooks
 
 | 属性 | 信息 |
 |---|---|
@@ -2535,7 +2509,7 @@ Jupyter notebooks for the Natural Language Processing with Transformers book
 
 ---
 
-### 8299. CellularPrivacy/Android-IMSI-Catcher-Detector
+### 8298. CellularPrivacy/Android-IMSI-Catcher-Detector
 
 | 属性 | 信息 |
 |---|---|
@@ -2561,7 +2535,7 @@ AIMSICD • 对抗IMSI-Catcher、StingRay 和无声短信！
 
 ---
 
-### 8300. react-native-webrtc/react-native-webrtc
+### 8299. react-native-webrtc/react-native-webrtc
 
 | 属性 | 信息 |
 |---|---|
@@ -2584,6 +2558,32 @@ React Native 的 WebRTC 模块
 
 
 **Topics**：react, react-native, webrtc
+
+---
+
+### 8300. tensorflow/datasets
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/tensorflow/datasets](https://github.com/tensorflow/datasets) |
+| ⭐ Stars | 4566 |
+| 🍴 Forks | 1592 |
+| 👀 Watchers | 4566 |
+| 📝 Open Issues | 695 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2018-09-10 |
+| 🔄 最后更新 | 2026-06-05 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+TFDS is a collection of datasets ready to use with TensorFlow, Jax, ...
+
+**中文简介**：
+TFDS 是可与 TensorFlow、Jax 等一起使用的数据集集合。
+
+
+**Topics**：data, dataset, datasets, jax, machine-learning, numpy, tensorflow
 
 ---
 

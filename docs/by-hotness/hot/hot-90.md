@@ -1,41 +1,15 @@
 # ⭐ 热门 - 第 90 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 90/123 页）
 
 ## 项目列表
 
 
-### 8901. Threekiii/Awesome-POC
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/Threekiii/Awesome-POC](https://github.com/Threekiii/Awesome-POC) |
-| ⭐ Stars | 5018 |
-| 🍴 Forks | 1031 |
-| 👀 Watchers | 5018 |
-| 📝 Open Issues | 2 |
-| 💻 主语言 | Java |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2022-02-20 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | 未知 |
-
-**简介**：
-一个漏洞 PoC 知识库。A knowledge base for vulnerability PoCs(Proof of Concept),  with 1k+ vulnerabilities.
-
-**中文简介**：
-一个漏洞PoC知识库。漏洞PoC(Proof of Concept)知识库，包含1k+漏洞。
-
-
-**Topics**：poc
-
----
-
-### 8902. huangyanbin/smartTable
+### 8901. huangyanbin/smartTable
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@
 
 ---
 
-### 8903. Redth/PushSharp
+### 8902. Redth/PushSharp
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ A server-side library for sending Push Notifications to iOS (iPhone/iPad APNS), 
 
 ---
 
-### 8904. itsgoingd/clockwork
+### 8903. itsgoingd/clockwork
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ Clockwork - 浏览器中的 php 开发工具 - 服务器端组件
 
 ---
 
-### 8905. KieSun/all-of-frontend
+### 8904. KieSun/all-of-frontend
 
 | 属性 | 信息 |
 |---|---|
@@ -137,7 +111,7 @@ Clockwork - 浏览器中的 php 开发工具 - 服务器端组件
 
 ---
 
-### 8906. ossf/scorecard
+### 8905. ossf/scorecard
 
 | 属性 | 信息 |
 |---|---|
@@ -163,7 +137,7 @@ OpenSSF 记分卡 - 开源的安全健康指标
 
 ---
 
-### 8907. iconify/iconify
+### 8906. iconify/iconify
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +163,7 @@ Universal icon framework. One syntax for FontAwesome, Material Design Icons, Das
 
 ---
 
-### 8908. proxifly/free-proxy-list
+### 8907. proxifly/free-proxy-list
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +189,7 @@ Universal icon framework. One syntax for FontAwesome, Material Design Icons, Das
 
 ---
 
-### 8909. sathishvj/awesome-gcp-certifications
+### 8908. sathishvj/awesome-gcp-certifications
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +215,7 @@ Google Cloud Platform 认证资源。
 
 ---
 
-### 8910. JingyunLiang/SwinIR
+### 8909. JingyunLiang/SwinIR
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +241,7 @@ SwinIR：使用 Swin Transformer 进行图像恢复（官方存储库）
 
 ---
 
-### 8911. bootboxjs/bootbox
+### 8910. bootboxjs/bootbox
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +267,7 @@ Wrappers for JavaScript alert(), confirm() and other flexible dialogs using Twit
 
 ---
 
-### 8912. sqreen/awesome-nodejs-projects
+### 8911. sqreen/awesome-nodejs-projects
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +293,7 @@ Curated list of awesome open-source applications made with Node.js
 
 ---
 
-### 8913. HQarroum/docker-android
+### 8912. HQarroum/docker-android
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +319,7 @@ Curated list of awesome open-source applications made with Node.js
 
 ---
 
-### 8914. schneiderandre/popping
+### 8913. schneiderandre/popping
 
 | 属性 | 信息 |
 |---|---|
@@ -371,7 +345,7 @@ iOS 应用程序的动画示例集合。
 
 ---
 
-### 8915. weiaicunzai/pytorch-cifar100
+### 8914. weiaicunzai/pytorch-cifar100
 
 | 属性 | 信息 |
 |---|---|
@@ -397,7 +371,7 @@ cifar100上的练习(ResNet, DenseNet, VGG, GoogleNet, InceptionV3, InceptionV4,
 
 ---
 
-### 8916. mindcraft-bots/mindcraft
+### 8915. mindcraft-bots/mindcraft
 
 | 属性 | 信息 |
 |---|---|
@@ -423,7 +397,7 @@ Minecraft AI LLM+Mineflayer
 
 ---
 
-### 8917. xerrors/Yuxi
+### 8916. xerrors/Yuxi
 
 | 属性 | 信息 |
 |---|---|
@@ -449,7 +423,7 @@ Minecraft AI LLM+Mineflayer
 
 ---
 
-### 8918. adongwanai/AgentGuide
+### 8917. adongwanai/AgentGuide
 
 | 属性 | 信息 |
 |---|---|
@@ -475,7 +449,7 @@ https://adongwanai.github.io/AgentGuide | AI Agent 开发指南 | LangGraph实�
 
 ---
 
-### 8919. riccardoscalco/textures
+### 8918. riccardoscalco/textures
 
 | 属性 | 信息 |
 |---|---|
@@ -501,7 +475,7 @@ Textures.js 是一个用于创建 SVG 图案的 JavaScript 库
 
 ---
 
-### 8920. husthuke/awesome-knowledge-graph
+### 8919. husthuke/awesome-knowledge-graph
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +499,7 @@ Textures.js 是一个用于创建 SVG 图案的 JavaScript 库
 
 ---
 
-### 8921. theos/theos
+### 8920. theos/theos
 
 | 属性 | 信息 |
 |---|---|
@@ -551,7 +525,7 @@ A cross-platform suite of tools for building and deploying software for iOS and 
 
 ---
 
-### 8922. ruby-concurrency/concurrent-ruby
+### 8921. ruby-concurrency/concurrent-ruby
 
 | 属性 | 信息 |
 |---|---|
@@ -577,7 +551,7 @@ Modern concurrency tools including agents, futures, promises, thread pools, supe
 
 ---
 
-### 8923. chai2010/go-ast-book
+### 8922. chai2010/go-ast-book
 
 | 属性 | 信息 |
 |---|---|
@@ -601,7 +575,7 @@ Modern concurrency tools including agents, futures, promises, thread pools, supe
 
 ---
 
-### 8924. langren1353/GM_script
+### 8923. langren1353/GM_script
 
 | 属性 | 信息 |
 |---|---|
@@ -625,7 +599,7 @@ Modern concurrency tools including agents, futures, promises, thread pools, supe
 
 ---
 
-### 8925. ivanvorobei/SwiftUI
+### 8924. ivanvorobei/SwiftUI
 
 | 属性 | 信息 |
 |---|---|
@@ -651,7 +625,7 @@ Examples projects using SwiftUI released by WWDC2019. Include Layout, UI, Animat
 
 ---
 
-### 8926. nix-darwin/nix-darwin
+### 8925. nix-darwin/nix-darwin
 
 | 属性 | 信息 |
 |---|---|
@@ -677,7 +651,7 @@ Manage your macOS using Nix
 
 ---
 
-### 8927. riscv-collab/riscv-gnu-toolchain
+### 8926. riscv-collab/riscv-gnu-toolchain
 
 | 属性 | 信息 |
 |---|---|
@@ -703,7 +677,7 @@ GNU toolchain for RISC-V, including GCC
 
 ---
 
-### 8928. isaacs/node-lru-cache
+### 8927. isaacs/node-lru-cache
 
 | 属性 | 信息 |
 |---|---|
@@ -729,7 +703,7 @@ A fast cache that automatically deletes the least recently used items
 
 ---
 
-### 8929. praeclarum/sqlite-net
+### 8928. praeclarum/sqlite-net
 
 | 属性 | 信息 |
 |---|---|
@@ -755,7 +729,7 @@ Simple, powerful, cross-platform SQLite client and ORM for .NET
 
 ---
 
-### 8930. go-mysql-org/go-mysql
+### 8929. go-mysql-org/go-mysql
 
 | 属性 | 信息 |
 |---|---|
@@ -781,7 +755,7 @@ a powerful mysql toolset with Go
 
 ---
 
-### 8931. ProtonMail/WebClients
+### 8930. ProtonMail/WebClients
 
 | 属性 | 信息 |
 |---|---|
@@ -807,7 +781,7 @@ Monorepo 托管质子网络客户端
 
 ---
 
-### 8932. firebase/firebaseui-web
+### 8931. firebase/firebaseui-web
 
 | 属性 | 信息 |
 |---|---|
@@ -833,7 +807,7 @@ FirebaseUI 是一个面向 Web 的开源 JavaScript 库，它在 Firebase SDK �
 
 ---
 
-### 8933. isl-org/MiDaS
+### 8932. isl-org/MiDaS
 
 | 属性 | 信息 |
 |---|---|
@@ -859,7 +833,7 @@ Code for robust monocular depth estimation described in "Ranftl et. al., Towards
 
 ---
 
-### 8934. netease-youdao/LobsterAI
+### 8933. netease-youdao/LobsterAI
 
 | 属性 | 信息 |
 |---|---|
@@ -885,7 +859,7 @@ Your 24/7 all-scenario AI agent that gets work done for you.
 
 ---
 
-### 8935. KhronosGroup/Vulkan-Samples
+### 8934. KhronosGroup/Vulkan-Samples
 
 | 属性 | 信息 |
 |---|---|
@@ -911,7 +885,7 @@ One stop solution for all Vulkan samples
 
 ---
 
-### 8936. nmslib/hnswlib
+### 8935. nmslib/hnswlib
 
 | 属性 | 信息 |
 |---|---|
@@ -937,7 +911,7 @@ Header-only C++/python library for fast approximate nearest neighbors
 
 ---
 
-### 8937. mimecorg/vuido
+### 8936. mimecorg/vuido
 
 | 属性 | 信息 |
 |---|---|
@@ -963,7 +937,7 @@ Native desktop applications using Vue.js.
 
 ---
 
-### 8938. TachibanaYoshino/AnimeGANv2
+### 8937. TachibanaYoshino/AnimeGANv2
 
 | 属性 | 信息 |
 |---|---|
@@ -989,7 +963,7 @@ Native desktop applications using Vue.js.
 
 ---
 
-### 8939. rasbt/mlxtend
+### 8938. rasbt/mlxtend
 
 | 属性 | 信息 |
 |---|---|
@@ -1015,7 +989,7 @@ A library of extension and helper modules for Python's data analysis and machine
 
 ---
 
-### 8940. SpiderClub/weibospider
+### 8939. SpiderClub/weibospider
 
 | 属性 | 信息 |
 |---|---|
@@ -1041,7 +1015,7 @@ A library of extension and helper modules for Python's data analysis and machine
 
 ---
 
-### 8941. Jackpopc/CS-Books-Store
+### 8940. Jackpopc/CS-Books-Store
 
 | 属性 | 信息 |
 |---|---|
@@ -1065,7 +1039,7 @@ A library of extension and helper modules for Python's data analysis and machine
 
 ---
 
-### 8942. lingui/js-lingui
+### 8941. lingui/js-lingui
 
 | 属性 | 信息 |
 |---|---|
@@ -1091,7 +1065,7 @@ A library of extension and helper modules for Python's data analysis and machine
 
 ---
 
-### 8943. matthewmueller/x-ray
+### 8942. matthewmueller/x-ray
 
 | 属性 | 信息 |
 |---|---|
@@ -1117,7 +1091,7 @@ The next web scraper. See through the <html> noise.
 
 ---
 
-### 8944. martinblech/xmltodict
+### 8943. martinblech/xmltodict
 
 | 属性 | 信息 |
 |---|---|
@@ -1143,7 +1117,7 @@ Python 模块使使用 XML 感觉像使用 JSON
 
 ---
 
-### 8945. armink/EasyLogger
+### 8944. armink/EasyLogger
 
 | 属性 | 信息 |
 |---|---|
@@ -1169,7 +1143,7 @@ An ultra-lightweight(ROM<1.6K, RAM<0.3k), high-performance C/C++ log library. | 
 
 ---
 
-### 8946. sapegin/jest-cheat-sheet
+### 8945. sapegin/jest-cheat-sheet
 
 | 属性 | 信息 |
 |---|---|
@@ -1195,7 +1169,7 @@ Jest cheat sheet
 
 ---
 
-### 8947. RetroMusicPlayer/RetroMusicPlayer
+### 8946. RetroMusicPlayer/RetroMusicPlayer
 
 | 属性 | 信息 |
 |---|---|
@@ -1221,7 +1195,7 @@ Best Material You Design music player for Android
 
 ---
 
-### 8948. huggingface/parler-tts
+### 8947. huggingface/parler-tts
 
 | 属性 | 信息 |
 |---|---|
@@ -1247,7 +1221,7 @@ Inference and training library for high-quality TTS models.
 
 ---
 
-### 8949. KhronosGroup/MoltenVK
+### 8948. KhronosGroup/MoltenVK
 
 | 属性 | 信息 |
 |---|---|
@@ -1273,7 +1247,7 @@ MoltenVK 是 Vulkan 可移植性实现。它将高性能、行业标准的 Vulka
 
 ---
 
-### 8950. aisuhua/restful-api-design-references
+### 8949. aisuhua/restful-api-design-references
 
 | 属性 | 信息 |
 |---|---|
@@ -1297,7 +1271,7 @@ RESTful API 设计参考文献列表，可帮助你更加彻底的了解REST风�
 
 ---
 
-### 8951. steipete/agent-rules
+### 8950. steipete/agent-rules
 
 | 属性 | 信息 |
 |---|---|
@@ -1323,7 +1297,7 @@ Rules and Knowledge to work better with agents such as Claude Code or Cursor
 
 ---
 
-### 8952. gopl-zh/gopl-zh.github.com
+### 8951. gopl-zh/gopl-zh.github.com
 
 | 属性 | 信息 |
 |---|---|
@@ -1347,7 +1321,7 @@ Rules and Knowledge to work better with agents such as Claude Code or Cursor
 
 ---
 
-### 8953. rllm-org/rllm
+### 8952. rllm-org/rllm
 
 | 属性 | 信息 |
 |---|---|
@@ -1373,7 +1347,7 @@ LLM的强化学习民主化
 
 ---
 
-### 8954. russellsamora/scrollama
+### 8953. russellsamora/scrollama
 
 | 属性 | 信息 |
 |---|---|
@@ -1399,7 +1373,7 @@ Scrollytelling with IntersectionObserver.
 
 ---
 
-### 8955. ipython-contrib/jupyter_contrib_nbextensions
+### 8954. ipython-contrib/jupyter_contrib_nbextensions
 
 | 属性 | 信息 |
 |---|---|
@@ -1425,7 +1399,7 @@ Jupyter 的各种笔记本扩展的集合
 
 ---
 
-### 8956. jvalen/pixel-art-react
+### 8955. jvalen/pixel-art-react
 
 | 属性 | 信息 |
 |---|---|
@@ -1451,7 +1425,7 @@ Pixel art animation and drawing web app powered by React
 
 ---
 
-### 8957. apple/coremltools
+### 8956. apple/coremltools
 
 | 属性 | 信息 |
 |---|---|
@@ -1477,7 +1451,7 @@ Core ML 工具包含用于 Core ML 模型转换、编辑和验证的支持工具
 
 ---
 
-### 8958. mqtt/mqtt.org
+### 8957. mqtt/mqtt.org
 
 | 属性 | 信息 |
 |---|---|
@@ -1503,7 +1477,7 @@ mqtt.org 网站
 
 ---
 
-### 8959. vk-com/kphp-kdb
+### 8958. vk-com/kphp-kdb
 
 | 属性 | 信息 |
 |---|---|
@@ -1529,7 +1503,7 @@ VK-KittenPHP/DB/引擎套件
 
 ---
 
-### 8960. benoitvallon/react-native-nw-react-calculator
+### 8959. benoitvallon/react-native-nw-react-calculator
 
 | 属性 | 信息 |
 |---|---|
@@ -1555,7 +1529,7 @@ Mobile, desktop and website Apps with the same code
 
 ---
 
-### 8961. disintegration/imaging
+### 8960. disintegration/imaging
 
 | 属性 | 信息 |
 |---|---|
@@ -1581,7 +1555,7 @@ Imaging 是一个简单的 Go 图像处理包
 
 ---
 
-### 8962. fogleman/nes
+### 8961. fogleman/nes
 
 | 属性 | 信息 |
 |---|---|
@@ -1607,7 +1581,7 @@ NES emulator written in Go.
 
 ---
 
-### 8963. Tapadoo/Alerter
+### 8962. Tapadoo/Alerter
 
 | 属性 | 信息 |
 |---|---|
@@ -1633,7 +1607,7 @@ Android 警报库
 
 ---
 
-### 8964. mock-server/mockserver-monorepo
+### 8963. mock-server/mockserver-monorepo
 
 | 属性 | 信息 |
 |---|---|
@@ -1659,7 +1633,7 @@ MockServer 可以轻松模拟通过 HTTP 或 HTTPS 与用 Java、JavaScript 和 
 
 ---
 
-### 8965. goproxyio/goproxy
+### 8964. goproxyio/goproxy
 
 | 属性 | 信息 |
 |---|---|
@@ -1685,7 +1659,7 @@ Go 模块的全局代理。
 
 ---
 
-### 8966. solstice23/argon-theme
+### 8965. solstice23/argon-theme
 
 | 属性 | 信息 |
 |---|---|
@@ -1711,7 +1685,7 @@ Go 模块的全局代理。
 
 ---
 
-### 8967. flutter-webrtc/flutter-webrtc
+### 8966. flutter-webrtc/flutter-webrtc
 
 | 属性 | 信息 |
 |---|---|
@@ -1737,7 +1711,7 @@ WebRTC plugin for Flutter Mobile/Desktop/Web
 
 ---
 
-### 8968. lava/matplotlib-cpp
+### 8967. lava/matplotlib-cpp
 
 | 属性 | 信息 |
 |---|---|
@@ -1763,7 +1737,7 @@ Extremely simple yet powerful header-only C++ plotting library built on the popu
 
 ---
 
-### 8969. 21st-dev/1code
+### 8968. 21st-dev/1code
 
 | 属性 | 信息 |
 |---|---|
@@ -1789,7 +1763,7 @@ Orchestration layer for coding agents (Claude Code, Codex)
 
 ---
 
-### 8970. facebookarchive/WebDriverAgent
+### 8969. facebookarchive/WebDriverAgent
 
 | 属性 | 信息 |
 |---|---|
@@ -1815,7 +1789,7 @@ A WebDriver server for iOS that runs inside the Simulator.
 
 ---
 
-### 8971. hirak/prestissimo
+### 8970. hirak/prestissimo
 
 | 属性 | 信息 |
 |---|---|
@@ -1841,7 +1815,7 @@ composer parallel install plugin
 
 ---
 
-### 8972. lijigang/ljg-skills
+### 8971. lijigang/ljg-skills
 
 | 属性 | 信息 |
 |---|---|
@@ -1865,7 +1839,7 @@ composer parallel install plugin
 
 ---
 
-### 8973. h2database/h2database
+### 8972. h2database/h2database
 
 | 属性 | 信息 |
 |---|---|
@@ -1891,7 +1865,7 @@ H2 是一个用 Java 编写的嵌入式 RDBMS。
 
 ---
 
-### 8974. microsoft/TypeScript-Handbook
+### 8973. microsoft/TypeScript-Handbook
 
 | 属性 | 信息 |
 |---|---|
@@ -1917,7 +1891,7 @@ Deprecated, please use the TypeScript-Website repo instead
 
 ---
 
-### 8975. gatieme/CodingInterviews
+### 8974. gatieme/CodingInterviews
 
 | 属性 | 信息 |
 |---|---|
@@ -1941,7 +1915,7 @@ Deprecated, please use the TypeScript-Website repo instead
 
 ---
 
-### 8976. fengyuanchen/compressorjs
+### 8975. fengyuanchen/compressorjs
 
 | 属性 | 信息 |
 |---|---|
@@ -1967,7 +1941,7 @@ JavaScript 图像压缩器。
 
 ---
 
-### 8977. go-pg/pg
+### 8976. go-pg/pg
 
 | 属性 | 信息 |
 |---|---|
@@ -1993,7 +1967,7 @@ Golang ORM 专注于 PostgreSQL 功能和性能
 
 ---
 
-### 8978. google/seesaw
+### 8977. google/seesaw
 
 | 属性 | 信息 |
 |---|---|
@@ -2019,7 +1993,7 @@ Seesaw v2 是一个基于 Linux 虚拟服务器 (LVS) 的负载平衡平台。
 
 ---
 
-### 8979. yihong0618/running_page
+### 8978. yihong0618/running_page
 
 | 属性 | 信息 |
 |---|---|
@@ -2045,7 +2019,7 @@ Make your own running home page
 
 ---
 
-### 8980. npryce/adr-tools
+### 8979. npryce/adr-tools
 
 | 属性 | 信息 |
 |---|---|
@@ -2071,7 +2045,7 @@ Command-line tools for working with Architecture Decision Records
 
 ---
 
-### 8981. JodaOrg/joda-time
+### 8980. JodaOrg/joda-time
 
 | 属性 | 信息 |
 |---|---|
@@ -2097,7 +2071,7 @@ Joda-Time 是 Java SE 8 之前广泛使用的 Java 日期和时间类的替代�
 
 ---
 
-### 8982. tconbeer/harlequin
+### 8981. tconbeer/harlequin
 
 | 属性 | 信息 |
 |---|---|
@@ -2123,7 +2097,7 @@ The SQL IDE for Your Terminal.
 
 ---
 
-### 8983. remzi-arpacidusseau/ostep-code
+### 8982. remzi-arpacidusseau/ostep-code
 
 | 属性 | 信息 |
 |---|---|
@@ -2149,7 +2123,7 @@ OSTEP (http://www.ostep.org) 中各个章节的代码
 
 ---
 
-### 8984. tianshiyeben/wgcloud
+### 8983. tianshiyeben/wgcloud
 
 | 属性 | 信息 |
 |---|---|
@@ -2173,7 +2147,7 @@ Linux运维监控工具，支持系统硬件信息，内存，CPU，温度，磁
 
 ---
 
-### 8985. vega/vega-lite
+### 8984. vega/vega-lite
 
 | 属性 | 信息 |
 |---|---|
@@ -2199,7 +2173,7 @@ A concise grammar of interactive graphics, built on Vega.
 
 ---
 
-### 8986. vuejs/router
+### 8985. vuejs/router
 
 | 属性 | 信息 |
 |---|---|
@@ -2225,7 +2199,7 @@ A concise grammar of interactive graphics, built on Vega.
 
 ---
 
-### 8987. MadcowD/ell
+### 8986. MadcowD/ell
 
 | 属性 | 信息 |
 |---|---|
@@ -2251,7 +2225,7 @@ A language model programming library.
 
 ---
 
-### 8988. asciidoctor/asciidoctor
+### 8987. asciidoctor/asciidoctor
 
 | 属性 | 信息 |
 |---|---|
@@ -2277,7 +2251,7 @@ A language model programming library.
 
 ---
 
-### 8989. longitachi/ZLPhotoBrowser
+### 8988. longitachi/ZLPhotoBrowser
 
 | 属性 | 信息 |
 |---|---|
@@ -2303,7 +2277,7 @@ Wechat-like image picker. Support select photos, videos, gif and livePhoto. Supp
 
 ---
 
-### 8990. portapack-mayhem/mayhem-firmware
+### 8989. portapack-mayhem/mayhem-firmware
 
 | 属性 | 信息 |
 |---|---|
@@ -2329,7 +2303,7 @@ HackRF+PortaPack H1/H2/H4/H4M 的固件
 
 ---
 
-### 8991. vuejs/vue-class-component
+### 8990. vuejs/vue-class-component
 
 | 属性 | 信息 |
 |---|---|
@@ -2355,7 +2329,7 @@ ES / TypeScript decorator for class-style Vue components.
 
 ---
 
-### 8992. dherault/serverless-offline
+### 8991. dherault/serverless-offline
 
 | 属性 | 信息 |
 |---|---|
@@ -2381,7 +2355,7 @@ Emulate AWS λ and API Gateway locally when developing your Serverless project
 
 ---
 
-### 8993. bleachbit/bleachbit
+### 8992. bleachbit/bleachbit
 
 | 属性 | 信息 |
 |---|---|
@@ -2407,7 +2381,7 @@ BleachBit system cleaner for Windows and Linux
 
 ---
 
-### 8994. rlidwka/sinopia
+### 8993. rlidwka/sinopia
 
 | 属性 | 信息 |
 |---|---|
@@ -2433,7 +2407,7 @@ Private npm repository server
 
 ---
 
-### 8995. karpathy/build-nanogpt
+### 8994. karpathy/build-nanogpt
 
 | 属性 | 信息 |
 |---|---|
@@ -2459,7 +2433,7 @@ Video+code lecture on building nanoGPT from scratch
 
 ---
 
-### 8996. OUCMachineLearning/OUCML
+### 8995. OUCMachineLearning/OUCML
 
 | 属性 | 信息 |
 |---|---|
@@ -2483,7 +2457,7 @@ Video+code lecture on building nanoGPT from scratch
 
 ---
 
-### 8997. CL0610/Java-concurrency
+### 8996. CL0610/Java-concurrency
 
 | 属性 | 信息 |
 |---|---|
@@ -2509,7 +2483,7 @@ concurrency
 
 ---
 
-### 8998. qubvel/segmentation_models
+### 8997. qubvel/segmentation_models
 
 | 属性 | 信息 |
 |---|---|
@@ -2535,7 +2509,7 @@ Segmentation models with pretrained backbones. Keras and TensorFlow Keras.
 
 ---
 
-### 8999. jonschlinkert/remarkable
+### 8998. jonschlinkert/remarkable
 
 | 属性 | 信息 |
 |---|---|
@@ -2561,7 +2535,7 @@ Markdown 解析器，做得对。 Commonmark 支持、扩展、语法插件、�
 
 ---
 
-### 9000. google/clasp
+### 8999. google/clasp
 
 | 属性 | 信息 |
 |---|---|
@@ -2584,6 +2558,32 @@ Markdown 解析器，做得对。 Commonmark 支持、扩展、语法插件、�
 
 
 **Topics**：apps-script, cli, javascript, typescript
+
+---
+
+### 9000. janestreet/magic-trace
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/janestreet/magic-trace](https://github.com/janestreet/magic-trace) |
+| ⭐ Stars | 6080 |
+| 🍴 Forks | 191 |
+| 👀 Watchers | 6080 |
+| 📝 Open Issues | 58 |
+| 💻 主语言 | OCaml |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2022-01-26 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | MIT |
+
+**简介**：
+magic-trace collects and displays high-resolution traces of what a process is doing
+
+**中文简介**：
+magic-trace 收集并显示进程正在执行的操作的高分辨率跟踪
+
+
+**Topics**：intel, introspection, performance-tools, profile, tracing, visualizer, x86
 
 ---
 

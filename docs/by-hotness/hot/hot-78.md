@@ -1,41 +1,15 @@
 # ⭐ 热门 - 第 78 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 78/123 页）
 
 ## 项目列表
 
 
-### 7701. SagerNet/SagerNet
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/SagerNet/SagerNet](https://github.com/SagerNet/SagerNet) |
-| ⭐ Stars | 5749 |
-| 🍴 Forks | 1034 |
-| 👀 Watchers | 5749 |
-| 📝 Open Issues | 104 |
-| 💻 主语言 | Kotlin |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2021-04-19 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | NOASSERTION |
-
-**简介**：
-The universal proxy toolchain for Android
-
-**中文简介**：
-适用于 Android 的通用代理工具链
-
-
-**Topics**：android, anti-censorship
-
----
-
-### 7702. LorisYounger/VPet
+### 7701. LorisYounger/VPet
 
 | 属性 | 信息 |
 |---|---|
@@ -59,7 +33,7 @@ The universal proxy toolchain for Android
 
 ---
 
-### 7703. 623637646/996.Leave
+### 7702. 623637646/996.Leave
 
 | 属性 | 信息 |
 |---|---|
@@ -83,7 +57,7 @@ The universal proxy toolchain for Android
 
 ---
 
-### 7704. bookshelf/bookshelf
+### 7703. bookshelf/bookshelf
 
 | 属性 | 信息 |
 |---|---|
@@ -109,7 +83,7 @@ A simple Node.js ORM for PostgreSQL, MySQL and SQLite3 built on top of Knex.js
 
 ---
 
-### 7705. id-Software/Quake
+### 7704. id-Software/Quake
 
 | 属性 | 信息 |
 |---|---|
@@ -135,7 +109,7 @@ Quake GPL Source Release
 
 ---
 
-### 7706. pywinauto/pywinauto
+### 7705. pywinauto/pywinauto
 
 | 属性 | 信息 |
 |---|---|
@@ -161,7 +135,7 @@ Windows GUI Automation with Python (based on text properties)
 
 ---
 
-### 7707. edwardtufte/tufte-css
+### 7706. edwardtufte/tufte-css
 
 | 属性 | 信息 |
 |---|---|
@@ -187,7 +161,7 @@ Style your webpage like Edward Tufte’s handouts.
 
 ---
 
-### 7708. jgraph/drawio
+### 7707. jgraph/drawio
 
 | 属性 | 信息 |
 |---|---|
@@ -213,7 +187,7 @@ draw.io 是一个用于一般图表绘制的 JavaScript 客户端编辑器。
 
 ---
 
-### 7709. lavague-ai/LaVague
+### 7708. lavague-ai/LaVague
 
 | 属性 | 信息 |
 |---|---|
@@ -239,7 +213,7 @@ Large Action Model framework to develop AI Web Agents
 
 ---
 
-### 7710. unisonweb/unison
+### 7709. unisonweb/unison
 
 | 属性 | 信息 |
 |---|---|
@@ -265,7 +239,7 @@ A friendly programming language from the future
 
 ---
 
-### 7711. stubbornella/oocss
+### 7710. stubbornella/oocss
 
 | 属性 | 信息 |
 |---|---|
@@ -291,7 +265,7 @@ Object Oriented CSS Framework
 
 ---
 
-### 7712. diegosouzapw/OmniRoute
+### 7711. diegosouzapw/OmniRoute
 
 | 属性 | 信息 |
 |---|---|
@@ -317,7 +291,7 @@ Never stop coding. Free AI gateway: one endpoint, 160+ providers (50+ free), con
 
 ---
 
-### 7713. EnzeD/vibe-coding
+### 7712. EnzeD/vibe-coding
 
 | 属性 | 信息 |
 |---|---|
@@ -341,7 +315,7 @@ Never stop coding. Free AI gateway: one endpoint, 160+ providers (50+ free), con
 
 ---
 
-### 7714. braziljs/eloquente-javascript
+### 7713. braziljs/eloquente-javascript
 
 | 属性 | 信息 |
 |---|---|
@@ -367,7 +341,7 @@ Tradução do livro "Eloquent JavaScript" 4ª edição, por Marijn Haverbeke
 
 ---
 
-### 7715. Famous/famous
+### 7714. Famous/famous
 
 | 属性 | 信息 |
 |---|---|
@@ -393,7 +367,7 @@ This repo is being deprecated. Please check out http://github.com/famous/engine
 
 ---
 
-### 7716. phuocng/html-dom
+### 7715. phuocng/html-dom
 
 | 属性 | 信息 |
 |---|---|
@@ -419,7 +393,7 @@ Common tasks of managing HTML DOM with vanilla JavaScript. Give me 1 ⭐if it’
 
 ---
 
-### 7717. googlecreativelab/anypixel
+### 7716. googlecreativelab/anypixel
 
 | 属性 | 信息 |
 |---|---|
@@ -445,7 +419,7 @@ A web-friendly way for anyone to build unusual displays
 
 ---
 
-### 7718. typelevel/cats
+### 7717. typelevel/cats
 
 | 属性 | 信息 |
 |---|---|
@@ -471,7 +445,7 @@ Lightweight, modular, and extensible library for functional programming.
 
 ---
 
-### 7719. RubyMetric/chsrc
+### 7718. RubyMetric/chsrc
 
 | 属性 | 信息 |
 |---|---|
@@ -497,7 +471,7 @@ chsrc 全平台通用换源工具与框架。随处更改每个软件的源
 
 ---
 
-### 7720. fogleman/Minecraft
+### 7719. fogleman/Minecraft
 
 | 属性 | 信息 |
 |---|---|
@@ -523,7 +497,7 @@ Simple Minecraft-inspired program using Python and Pyglet
 
 ---
 
-### 7721. pachyderm/pachyderm
+### 7720. pachyderm/pachyderm
 
 | 属性 | 信息 |
 |---|---|
@@ -549,7 +523,7 @@ Data-Centric Pipelines and Data Versioning
 
 ---
 
-### 7722. Grsmto/simplebar
+### 7721. Grsmto/simplebar
 
 | 属性 | 信息 |
 |---|---|
@@ -575,7 +549,7 @@ Custom scrollbars vanilla javascript library with native scroll, done simple, li
 
 ---
 
-### 7723. CodingDocs/springboot-guide
+### 7722. CodingDocs/springboot-guide
 
 | 属性 | 信息 |
 |---|---|
@@ -599,7 +573,7 @@ SpringBoot2.0+从入门到实战！
 
 ---
 
-### 7724. google/perfetto
+### 7723. google/perfetto
 
 | 属性 | 信息 |
 |---|---|
@@ -625,7 +599,7 @@ Production-grade client-side tracing, profiling, and analysis for complex softwa
 
 ---
 
-### 7725. dwzhu-pku/PaperBanana
+### 7724. dwzhu-pku/PaperBanana
 
 | 属性 | 信息 |
 |---|---|
@@ -651,7 +625,7 @@ PaperBanana：为人工智能科学家自动化学术插图
 
 ---
 
-### 7726. GoogleCloudPlatform/golang-samples
+### 7725. GoogleCloudPlatform/golang-samples
 
 | 属性 | 信息 |
 |---|---|
@@ -677,7 +651,7 @@ Sample apps and code written for Google Cloud in the Go programming language.
 
 ---
 
-### 7727. EdoStra/Marketing-for-Founders
+### 7726. EdoStra/Marketing-for-Founders
 
 | 属性 | 信息 |
 |---|---|
@@ -703,7 +677,7 @@ Practical marketing resources to get the first 10 / 100 / 1000 users for your Sa
 
 ---
 
-### 7728. snorkel-team/snorkel
+### 7727. snorkel-team/snorkel
 
 | 属性 | 信息 |
 |---|---|
@@ -729,7 +703,7 @@ A system for quickly generating training data with weak supervision
 
 ---
 
-### 7729. tangqiaoboy/iOSBlogCN
+### 7728. tangqiaoboy/iOSBlogCN
 
 | 属性 | 信息 |
 |---|---|
@@ -753,7 +727,7 @@ A system for quickly generating training data with weak supervision
 
 ---
 
-### 7730. uBlockOrigin/uAssets
+### 7729. uBlockOrigin/uAssets
 
 | 属性 | 信息 |
 |---|---|
@@ -779,7 +753,7 @@ uBlock Origin 和 uBlock Origin Lite 的过滤器列表
 
 ---
 
-### 7731. phosphor-icons/homepage
+### 7730. phosphor-icons/homepage
 
 | 属性 | 信息 |
 |---|---|
@@ -805,7 +779,7 @@ Phosphor Icons 的主页，一个适合所有人的灵活图标系列
 
 ---
 
-### 7732. cyberbotics/webots
+### 7731. cyberbotics/webots
 
 | 属性 | 信息 |
 |---|---|
@@ -831,7 +805,7 @@ Webots 机器人模拟器
 
 ---
 
-### 7733. open-source-ideas/ideas
+### 7732. open-source-ideas/ideas
 
 | 属性 | 信息 |
 |---|---|
@@ -857,7 +831,7 @@ Webots 机器人模拟器
 
 ---
 
-### 7734. wszqkzqk/deepin-wine-ubuntu
+### 7733. wszqkzqk/deepin-wine-ubuntu
 
 | 属性 | 信息 |
 |---|---|
@@ -883,7 +857,7 @@ Ubuntu/Debian 版 Deepin Wine
 
 ---
 
-### 7735. sourcerer-io/sourcerer-app
+### 7734. sourcerer-io/sourcerer-app
 
 | 属性 | 信息 |
 |---|---|
@@ -909,7 +883,7 @@ Ubuntu/Debian 版 Deepin Wine
 
 ---
 
-### 7736. sverweij/dependency-cruiser
+### 7735. sverweij/dependency-cruiser
 
 | 属性 | 信息 |
 |---|---|
@@ -935,7 +909,7 @@ Validate and visualize dependencies. Your rules. JavaScript, TypeScript, CoffeeS
 
 ---
 
-### 7737. guard/guard
+### 7736. guard/guard
 
 | 属性 | 信息 |
 |---|---|
@@ -961,7 +935,7 @@ Guard 是一个命令行工具，可以轻松处理文件系统修改事件。
 
 ---
 
-### 7738. githubvpn007/v2rayNvpn
+### 7737. githubvpn007/v2rayNvpn
 
 | 属性 | 信息 |
 |---|---|
@@ -987,7 +961,7 @@ Guard 是一个命令行工具，可以轻松处理文件系统修改事件。
 
 ---
 
-### 7739. LuaJIT/LuaJIT
+### 7738. LuaJIT/LuaJIT
 
 | 属性 | 信息 |
 |---|---|
@@ -1013,7 +987,7 @@ LuaJIT git 存储库的镜像
 
 ---
 
-### 7740. jasontaylordev/NorthwindTraders
+### 7739. jasontaylordev/NorthwindTraders
 
 | 属性 | 信息 |
 |---|---|
@@ -1039,7 +1013,7 @@ Northwind Traders 是一个使用 ASP.NET Core 和 Entity Framework Core 构建�
 
 ---
 
-### 7741. mwilliamson/mammoth.js
+### 7740. mwilliamson/mammoth.js
 
 | 属性 | 信息 |
 |---|---|
@@ -1065,7 +1039,7 @@ Convert Word documents (.docx files) to HTML
 
 ---
 
-### 7742. microsoft/MMdnn
+### 7741. microsoft/MMdnn
 
 | 属性 | 信息 |
 |---|---|
@@ -1091,7 +1065,7 @@ MMdnn 是一组帮助用户在不同深度学习框架之间进行互操作的�
 
 ---
 
-### 7743. AlexandreRouma/SDRPlusPlus
+### 7742. AlexandreRouma/SDRPlusPlus
 
 | 属性 | 信息 |
 |---|---|
@@ -1117,7 +1091,7 @@ Cross-Platform SDR Software
 
 ---
 
-### 7744. briangonzalez/jquery.adaptive-backgrounds.js
+### 7743. briangonzalez/jquery.adaptive-backgrounds.js
 
 | 属性 | 信息 |
 |---|---|
@@ -1143,7 +1117,7 @@ Cross-Platform SDR Software
 
 ---
 
-### 7745. omcljs/om
+### 7744. omcljs/om
 
 | 属性 | 信息 |
 |---|---|
@@ -1169,7 +1143,7 @@ Facebook 的 React 的 ClojureScript 接口
 
 ---
 
-### 7746. node-config/node-config
+### 7745. node-config/node-config
 
 | 属性 | 信息 |
 |---|---|
@@ -1195,7 +1169,7 @@ Node.js 应用程序配置
 
 ---
 
-### 7747. alibaba/BizCharts
+### 7746. alibaba/BizCharts
 
 | 属性 | 信息 |
 |---|---|
@@ -1221,7 +1195,7 @@ Powerful data visualization library based on G2 and React.
 
 ---
 
-### 7748. hanami/hanami
+### 7747. hanami/hanami
 
 | 属性 | 信息 |
 |---|---|
@@ -1247,7 +1221,7 @@ A flexible framework for maintainable Ruby apps
 
 ---
 
-### 7749. kickstarter/android-oss
+### 7748. kickstarter/android-oss
 
 | 属性 | 信息 |
 |---|---|
@@ -1273,7 +1247,7 @@ Android 版 Kickstarter。随时随地将新创意带入生活。
 
 ---
 
-### 7750. DATA-DOG/go-sqlmock
+### 7749. DATA-DOG/go-sqlmock
 
 | 属性 | 信息 |
 |---|---|
@@ -1299,7 +1273,7 @@ golang 的 Sql 模拟驱动程序用于测试数据库交互
 
 ---
 
-### 7751. biolab/orange3
+### 7750. biolab/orange3
 
 | 属性 | 信息 |
 |---|---|
@@ -1325,7 +1299,7 @@ golang 的 Sql 模拟驱动程序用于测试数据库交互
 
 ---
 
-### 7752. Prowlarr/Prowlarr
+### 7751. Prowlarr/Prowlarr
 
 | 属性 | 信息 |
 |---|---|
@@ -1351,7 +1325,7 @@ Prowlarr 是一个索引器管理器/代理，构建在流行的 *arr .net/react
 
 ---
 
-### 7753. ThreeDotsLabs/wild-workouts-go-ddd-example
+### 7752. ThreeDotsLabs/wild-workouts-go-ddd-example
 
 | 属性 | 信息 |
 |---|---|
@@ -1377,7 +1351,7 @@ Go DDD 示例应用程序。完整的项目展示如何通过实际重构应用 
 
 ---
 
-### 7754. iGaoWei/BigDataView
+### 7753. iGaoWei/BigDataView
 
 | 属性 | 信息 |
 |---|---|
@@ -1401,7 +1375,7 @@ Go DDD 示例应用程序。完整的项目展示如何通过实际重构应用 
 
 ---
 
-### 7755. sabrogden/Ditto
+### 7754. sabrogden/Ditto
 
 | 属性 | 信息 |
 |---|---|
@@ -1427,7 +1401,7 @@ Ditto 是 Windows 剪贴板的扩展。您将某些内容复制到剪贴板，Di
 
 ---
 
-### 7756. djadmin/awesome-bug-bounty
+### 7755. djadmin/awesome-bug-bounty
 
 | 属性 | 信息 |
 |---|---|
@@ -1453,7 +1427,7 @@ A comprehensive curated list of available Bug Bounty & Disclosure Programs and W
 
 ---
 
-### 7757. webslides/WebSlides
+### 7756. webslides/WebSlides
 
 | 属性 | 信息 |
 |---|---|
@@ -1479,7 +1453,7 @@ Create HTML presentations in seconds —
 
 ---
 
-### 7758. uber/h3
+### 7757. uber/h3
 
 | 属性 | 信息 |
 |---|---|
@@ -1505,7 +1479,7 @@ Hexagonal hierarchical geospatial indexing system
 
 ---
 
-### 7759. jd-opensource/micro-app
+### 7758. jd-opensource/micro-app
 
 | 属性 | 信息 |
 |---|---|
@@ -1531,7 +1505,7 @@ A simple, efficient and powerful micro front-end framework. 一款简约、高�
 
 ---
 
-### 7760. freqtrade/freqtrade-strategies
+### 7759. freqtrade/freqtrade-strategies
 
 | 属性 | 信息 |
 |---|---|
@@ -1557,7 +1531,7 @@ Freqtrade 机器人的免费交易策略
 
 ---
 
-### 7761. todotxt/todo.txt-cli
+### 7760. todotxt/todo.txt-cli
 
 | 属性 | 信息 |
 |---|---|
@@ -1583,7 +1557,7 @@ Freqtrade 机器人的免费交易策略
 
 ---
 
-### 7762. WXRIW/Lyricify-App
+### 7761. WXRIW/Lyricify-App
 
 | 属性 | 信息 |
 |---|---|
@@ -1609,7 +1583,7 @@ Lyricify (/lɪ'rɪsəfaɪ/)，一款出色的应用程序，可为 Spotify 和�
 
 ---
 
-### 7763. dair-ai/Mathematics-for-ML
+### 7762. dair-ai/Mathematics-for-ML
 
 | 属性 | 信息 |
 |---|---|
@@ -1635,7 +1609,7 @@ Lyricify (/lɪ'rɪsəfaɪ/)，一款出色的应用程序，可为 Spotify 和�
 
 ---
 
-### 7764. wonderwhy-er/DesktopCommanderMCP
+### 7763. wonderwhy-er/DesktopCommanderMCP
 
 | 属性 | 信息 |
 |---|---|
@@ -1661,7 +1635,7 @@ This is MCP server for Claude that gives it terminal control, file system search
 
 ---
 
-### 7765. folke/trouble.nvim
+### 7764. folke/trouble.nvim
 
 | 属性 | 信息 |
 |---|---|
@@ -1687,7 +1661,7 @@ This is MCP server for Claude that gives it terminal control, file system search
 
 ---
 
-### 7766. anyrtcIO-Community/anyRTC-RTMP-OpenSource
+### 7765. anyrtcIO-Community/anyRTC-RTMP-OpenSource
 
 | 属性 | 信息 |
 |---|---|
@@ -1711,7 +1685,7 @@ RTMP 推流器，RTMP(HLS)秒开播放器，直播点播，跨平台（Win,IOS,A
 
 ---
 
-### 7767. chrisleekr/binance-trading-bot
+### 7766. chrisleekr/binance-trading-bot
 
 | 属性 | 信息 |
 |---|---|
@@ -1737,7 +1711,7 @@ Automated Binance trading bot -  Trade multiple cryptocurrencies. Buy low/sell h
 
 ---
 
-### 7768. ruanyf/jstutorial
+### 7767. ruanyf/jstutorial
 
 | 属性 | 信息 |
 |---|---|
@@ -1763,7 +1737,7 @@ JavaScript 教程书
 
 ---
 
-### 7769. octref/polacode
+### 7768. octref/polacode
 
 | 属性 | 信息 |
 |---|---|
@@ -1789,7 +1763,7 @@ JavaScript 教程书
 
 ---
 
-### 7770. overtake/TelegramSwift
+### 7769. overtake/TelegramSwift
 
 | 属性 | 信息 |
 |---|---|
@@ -1815,7 +1789,7 @@ Swift 5.0 上 Mac 版 Telegram 的源代码
 
 ---
 
-### 7771. mbrlabs/Lorien
+### 7770. mbrlabs/Lorien
 
 | 属性 | 信息 |
 |---|---|
@@ -1841,7 +1815,7 @@ Infinite canvas drawing/whiteboarding app for Windows, Linux and macOS. Made wit
 
 ---
 
-### 7772. yanshengjia/ml-road
+### 7771. yanshengjia/ml-road
 
 | 属性 | 信息 |
 |---|---|
@@ -1867,7 +1841,7 @@ Machine Learning and Agentic AI Resources, Practice and Research
 
 ---
 
-### 7773. bytecodealliance/wasm-micro-runtime
+### 7772. bytecodealliance/wasm-micro-runtime
 
 | 属性 | 信息 |
 |---|---|
@@ -1893,7 +1867,7 @@ WebAssembly 微运行时 (WAMR)
 
 ---
 
-### 7774. sivan/heti
+### 7773. sivan/heti
 
 | 属性 | 信息 |
 |---|---|
@@ -1917,7 +1891,7 @@ WebAssembly 微运行时 (WAMR)
 
 ---
 
-### 7775. FilledStacks/flutter-tutorials
+### 7774. FilledStacks/flutter-tutorials
 
 | 属性 | 信息 |
 |---|---|
@@ -1943,7 +1917,7 @@ The repo contains the source code for all the tutorials on the FilledStacks Yout
 
 ---
 
-### 7776. nordtheme/nord
+### 7775. nordtheme/nord
 
 | 属性 | 信息 |
 |---|---|
@@ -1969,7 +1943,7 @@ An arctic, north-bluish color palette.
 
 ---
 
-### 7777. express-validator/express-validator
+### 7776. express-validator/express-validator
 
 | 属性 | 信息 |
 |---|---|
@@ -1995,7 +1969,7 @@ validator.js 的express.js 中间件。
 
 ---
 
-### 7778. larastan/larastan
+### 7777. larastan/larastan
 
 | 属性 | 信息 |
 |---|---|
@@ -2021,7 +1995,7 @@ validator.js 的express.js 中间件。
 
 ---
 
-### 7779. tbphp/gpt-load
+### 7778. tbphp/gpt-load
 
 | 属性 | 信息 |
 |---|---|
@@ -2047,7 +2021,7 @@ Multi-channel AI proxy with intelligent key rotation. 智能密钥轮询的多�
 
 ---
 
-### 7780. TMElyralab/MuseTalk
+### 7779. TMElyralab/MuseTalk
 
 | 属性 | 信息 |
 |---|---|
@@ -2073,7 +2047,7 @@ MuseTalk：实时高质量唇形同步与潜在空间修复
 
 ---
 
-### 7781. xiangyuecn/Recorder
+### 7780. xiangyuecn/Recorder
 
 | 属性 | 信息 |
 |---|---|
@@ -2099,7 +2073,7 @@ html5 js 录音 mp3 wav ogg webm amr g711a g711u 格式，支持pc和Android、i
 
 ---
 
-### 7782. tealeg/xlsx
+### 7781. tealeg/xlsx
 
 | 属性 | 信息 |
 |---|---|
@@ -2125,7 +2099,7 @@ Go library for reading and writing XLSX files.
 
 ---
 
-### 7783. GhostTroops/scan4all
+### 7782. GhostTroops/scan4all
 
 | 属性 | 信息 |
 |---|---|
@@ -2151,7 +2125,7 @@ Official repository  vuls Scan: 15000+PoCs; 23 kinds of application password cra
 
 ---
 
-### 7784. photoview/photoview
+### 7783. photoview/photoview
 
 | 属性 | 信息 |
 |---|---|
@@ -2177,7 +2151,7 @@ Photo gallery for self-hosted personal servers
 
 ---
 
-### 7785. hamcrest/hamcrest-php
+### 7784. hamcrest/hamcrest-php
 
 | 属性 | 信息 |
 |---|---|
@@ -2203,7 +2177,7 @@ PHP Hamcrest 实现 [官方]
 
 ---
 
-### 7786. youlookwhat/DesignPattern
+### 7785. youlookwhat/DesignPattern
 
 | 属性 | 信息 |
 |---|---|
@@ -2227,7 +2201,7 @@ PHP Hamcrest 实现 [官方]
 
 ---
 
-### 7787. TheSpeedX/PROXY-List
+### 7786. TheSpeedX/PROXY-List
 
 | 属性 | 信息 |
 |---|---|
@@ -2253,7 +2227,7 @@ Get PROXY List  that gets updated everyday
 
 ---
 
-### 7788. danikula/AndroidVideoCache
+### 7787. danikula/AndroidVideoCache
 
 | 属性 | 信息 |
 |---|---|
@@ -2279,7 +2253,7 @@ Cache support for any video player with help of single line
 
 ---
 
-### 7789. open-edge-platform/anomalib
+### 7788. open-edge-platform/anomalib
 
 | 属性 | 信息 |
 |---|---|
@@ -2305,7 +2279,7 @@ An anomaly detection library comprising state-of-the-art algorithms and features
 
 ---
 
-### 7790. denysdovhan/bash-handbook
+### 7789. denysdovhan/bash-handbook
 
 | 属性 | 信息 |
 |---|---|
@@ -2331,7 +2305,7 @@ An anomaly detection library comprising state-of-the-art algorithms and features
 
 ---
 
-### 7791. jlfwong/speedscope
+### 7790. jlfwong/speedscope
 
 | 属性 | 信息 |
 |---|---|
@@ -2357,7 +2331,7 @@ An anomaly detection library comprising state-of-the-art algorithms and features
 
 ---
 
-### 7792. palantir/tslint
+### 7791. palantir/tslint
 
 | 属性 | 信息 |
 |---|---|
@@ -2383,7 +2357,7 @@ An anomaly detection library comprising state-of-the-art algorithms and features
 
 ---
 
-### 7793. openai/consistency_models
+### 7792. openai/consistency_models
 
 | 属性 | 信息 |
 |---|---|
@@ -2409,7 +2383,7 @@ Official repo for consistency models.
 
 ---
 
-### 7794. netalertx/NetAlertX
+### 7793. netalertx/NetAlertX
 
 | 属性 | 信息 |
 |---|---|
@@ -2435,7 +2409,7 @@ Centralized network visibility and continuous asset discovery.  Monitor devices,
 
 ---
 
-### 7795. actions/setup-node
+### 7794. actions/setup-node
 
 | 属性 | 信息 |
 |---|---|
@@ -2461,7 +2435,7 @@ Set up your GitHub Actions workflow with a specific version of node.js
 
 ---
 
-### 7796. ondrajz/go-callvis
+### 7795. ondrajz/go-callvis
 
 | 属性 | 信息 |
 |---|---|
@@ -2487,7 +2461,7 @@ Visualize call graph of a Go program using Graphviz
 
 ---
 
-### 7797. nteract/papermill
+### 7796. nteract/papermill
 
 | 属性 | 信息 |
 |---|---|
@@ -2513,7 +2487,7 @@ Visualize call graph of a Go program using Graphviz
 
 ---
 
-### 7798. openark/orchestrator
+### 7797. openark/orchestrator
 
 | 属性 | 信息 |
 |---|---|
@@ -2539,7 +2513,7 @@ MySQL 复制拓扑管理和 HA
 
 ---
 
-### 7799. Orbmu2k/nvidiaProfileInspector
+### 7798. Orbmu2k/nvidiaProfileInspector
 
 | 属性 | 信息 |
 |---|---|
@@ -2563,7 +2537,7 @@ MySQL 复制拓扑管理和 HA
 
 ---
 
-### 7800. miguelgrinberg/microblog
+### 7799. miguelgrinberg/microblog
 
 | 属性 | 信息 |
 |---|---|
@@ -2586,6 +2560,32 @@ The microblogging application developed in my Flask Mega-Tutorial series. This v
 
 
 **Topics**：flask, python, webapp
+
+---
+
+### 7800. xushengfeng/eSearch
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/xushengfeng/eSearch](https://github.com/xushengfeng/eSearch) |
+| ⭐ Stars | 6422 |
+| 🍴 Forks | 476 |
+| 👀 Watchers | 6422 |
+| 📝 Open Issues | 76 |
+| 💻 主语言 | TypeScript |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2021-10-06 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | GPL-3.0 |
+
+**简介**：
+截屏 离线OCR 搜索翻译 以图搜图 贴图 录屏 万向滚动截屏 屏幕翻译   Screenshot  Offline OCR   Search   Translate   Search for picture   Paste the picture on the screen   Screen recorder   Omnidirectional scrolling screenshot   Screen translator  支持Windows Linux macOS
+
+**中文简介**：
+截屏离线OCR搜索翻译以图图搜贴图录屏万向滚动截屏屏幕翻译屏幕截图离线OCR搜索翻译搜索图片将图片粘贴到屏幕上屏幕录像机全方位滚动截图屏幕翻译器支持Windows Linux macOS
+
+
+**Topics**：clipboard, color-picker, cross-platform, electron, image-editing, image-editor, linux, live-text, macos, ocr, paddleocr, recorder, screen-capture, screen-recorder, screenshot, search, search-photos, translate, translator, windows
 
 ---
 

@@ -1,67 +1,15 @@
 # 💻 Python 热门项目 - 第 23 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2507** 个项目
+共收录 **2508** 个项目
 （第 23/26 页）
 
 ## 项目列表
 
 
-### 2201. huggingface/nanoVLM
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/huggingface/nanoVLM](https://github.com/huggingface/nanoVLM) |
-| ⭐ Stars | 4891 |
-| 🍴 Forks | 494 |
-| 👀 Watchers | 4891 |
-| 📝 Open Issues | 56 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2025-05-02 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | Apache-2.0 |
-
-**简介**：
-The simplest, fastest repository for training/finetuning small-sized VLMs.
-
-**中文简介**：
-用于训练/微调小型 VLM 的最简单、最快的存储库。
-
-
-**Topics**：-
-
----
-
-### 2202. deepseek-ai/smallpond
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/deepseek-ai/smallpond](https://github.com/deepseek-ai/smallpond) |
-| ⭐ Stars | 4959 |
-| 🍴 Forks | 444 |
-| 👀 Watchers | 4959 |
-| 📝 Open Issues | 32 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2025-02-24 |
-| 🔄 最后更新 | 2026-06-05 |
-| 📜 License | MIT |
-
-**简介**：
-A lightweight data processing framework built on DuckDB and 3FS.
-
-**中文简介**：
-基于DuckDB和3FS构建的轻量级数据处理框架。
-
-
-**Topics**：data-processing, duckdb
-
----
-
-### 2203. jazzband/tablib
+### 2201. jazzband/tablib
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +35,7 @@ Python Module for Tabular Datasets in XLS, CSV, JSON, YAML, &c.
 
 ---
 
-### 2204. xlang-ai/OpenAgents
+### 2202. xlang-ai/OpenAgents
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +61,7 @@ Python Module for Tabular Datasets in XLS, CSV, JSON, YAML, &c.
 
 ---
 
-### 2205. metabrainz/picard
+### 2203. metabrainz/picard
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +87,7 @@ Picard 是一款由 MusicBrainz 数据库提供支持的跨平台音乐标记器
 
 ---
 
-### 2206. shibing624/text2vec
+### 2204. shibing624/text2vec
 
 | 属性 | 信息 |
 |---|---|
@@ -163,7 +111,7 @@ text2vec, text to vector. 文本向量表征工具，把文本转化为向量矩
 
 ---
 
-### 2207. going-doer/Paper2Code
+### 2205. going-doer/Paper2Code
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +137,7 @@ Paper2Code：从机器学习中的科学论文自动生成代码
 
 ---
 
-### 2208. ajalt/fuckitpy
+### 2206. ajalt/fuckitpy
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +163,7 @@ Python 错误压路机。
 
 ---
 
-### 2209. diafygi/acme-tiny
+### 2207. diafygi/acme-tiny
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +189,7 @@ A tiny script to issue and renew TLS certs from Let's Encrypt
 
 ---
 
-### 2210. ecthros/uncaptcha2
+### 2208. ecthros/uncaptcha2
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +215,7 @@ defeating the latest version of ReCaptcha with 91% accuracy
 
 ---
 
-### 2211. llm-attacks/llm-attacks
+### 2209. llm-attacks/llm-attacks
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +241,7 @@ Universal and Transferable Attacks on Aligned Language Models
 
 ---
 
-### 2212. charles2gan/GDA-android-reversing-Tool
+### 2210. charles2gan/GDA-android-reversing-Tool
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +267,7 @@ the fastest and most powerful android decompiler(native tool working without Jav
 
 ---
 
-### 2213. pallets-eco/flask-sqlalchemy
+### 2211. pallets-eco/flask-sqlalchemy
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +293,7 @@ Adds SQLAlchemy support to Flask
 
 ---
 
-### 2214. novnc/websockify
+### 2212. novnc/websockify
 
 | 属性 | 信息 |
 |---|---|
@@ -371,7 +319,7 @@ Websockify 是一个 WebSocket 到 TCP 代理/桥接器。这允许浏览器连�
 
 ---
 
-### 2215. thunlp/OpenPrompt
+### 2213. thunlp/OpenPrompt
 
 | 属性 | 信息 |
 |---|---|
@@ -397,7 +345,7 @@ An Open-Source Framework for Prompt-Learning.
 
 ---
 
-### 2216. pytoolz/toolz
+### 2214. pytoolz/toolz
 
 | 属性 | 信息 |
 |---|---|
@@ -423,7 +371,7 @@ Python 的功能标准库。
 
 ---
 
-### 2217. rbreaves/kinto
+### 2215. rbreaves/kinto
 
 | 属性 | 信息 |
 |---|---|
@@ -449,7 +397,7 @@ Mac-style shortcut keys for Linux & Windows.
 
 ---
 
-### 2218. microsoft/Webwright
+### 2216. microsoft/Webwright
 
 | 属性 | 信息 |
 |---|---|
@@ -475,7 +423,7 @@ A simple SWE style browser agent framework that achieves SOTA results on long ho
 
 ---
 
-### 2219. instillai/deep-learning-roadmap
+### 2217. instillai/deep-learning-roadmap
 
 | 属性 | 信息 |
 |---|---|
@@ -501,7 +449,7 @@ A simple SWE style browser agent framework that achieves SOTA results on long ho
 
 ---
 
-### 2220. ag2ai/ag2
+### 2218. ag2ai/ag2
 
 | 属性 | 信息 |
 |---|---|
@@ -527,7 +475,7 @@ AG2（以前称为 AutoGen）：开源 AgentOS。加入我们：https://discord.
 
 ---
 
-### 2221. camel-ai/oasis
+### 2219. camel-ai/oasis
 
 | 属性 | 信息 |
 |---|---|
@@ -553,7 +501,7 @@ AG2（以前称为 AutoGen）：开源 AgentOS。加入我们：https://discord.
 
 ---
 
-### 2222. ReactiveX/RxPY
+### 2220. ReactiveX/RxPY
 
 | 属性 | 信息 |
 |---|---|
@@ -579,7 +527,7 @@ Python 的 ReactiveX
 
 ---
 
-### 2223. facebookresearch/AugLy
+### 2221. facebookresearch/AugLy
 
 | 属性 | 信息 |
 |---|---|
@@ -605,7 +553,7 @@ A data augmentations library for audio, image, text, and video.
 
 ---
 
-### 2224. 1nchaos/adata
+### 2222. 1nchaos/adata
 
 | 属性 | 信息 |
 |---|---|
@@ -629,7 +577,7 @@ A data augmentations library for audio, image, text, and video.
 
 ---
 
-### 2225. lm-sys/RouteLLM
+### 2223. lm-sys/RouteLLM
 
 | 属性 | 信息 |
 |---|---|
@@ -655,7 +603,7 @@ A framework for serving and evaluating LLM routers - save LLM costs without comp
 
 ---
 
-### 2226. TachibanaYoshino/AnimeGAN
+### 2224. TachibanaYoshino/AnimeGAN
 
 | 属性 | 信息 |
 |---|---|
@@ -681,7 +629,7 @@ AnimeGAN 的 Tensorflow 实现，可实现快速照片动画！这是论文《An
 
 ---
 
-### 2227. RUCAIBox/RecBole
+### 2225. RUCAIBox/RecBole
 
 | 属性 | 信息 |
 |---|---|
@@ -707,7 +655,7 @@ A unified, comprehensive and efficient recommendation library
 
 ---
 
-### 2228. agent-infra/sandbox
+### 2226. agent-infra/sandbox
 
 | 属性 | 信息 |
 |---|---|
@@ -733,7 +681,7 @@ All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSC
 
 ---
 
-### 2229. gusmanb/logicanalyzer
+### 2227. gusmanb/logicanalyzer
 
 | 属性 | 信息 |
 |---|---|
@@ -759,7 +707,7 @@ All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSC
 
 ---
 
-### 2230. legendary-gl/legendary
+### 2228. legendary-gl/legendary
 
 | 属性 | 信息 |
 |---|---|
@@ -785,7 +733,7 @@ Legendary - Epic Games Launcher 的免费开源替代品
 
 ---
 
-### 2231. hiyouga/EasyR1
+### 2229. hiyouga/EasyR1
 
 | 属性 | 信息 |
 |---|---|
@@ -811,7 +759,7 @@ EasyR1：基于 veRL 的高效、可扩展、多模态 RL 训练框架
 
 ---
 
-### 2232. getzep/zep
+### 2230. getzep/zep
 
 | 属性 | 信息 |
 |---|---|
@@ -837,7 +785,7 @@ Zep | Examples, Integrations, & More
 
 ---
 
-### 2233. gd3kr/BlenderGPT
+### 2231. gd3kr/BlenderGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -863,7 +811,7 @@ Use commands in English to control Blender with OpenAI's GPT-4
 
 ---
 
-### 2234. fundamentalvision/BEVFormer
+### 2232. fundamentalvision/BEVFormer
 
 | 属性 | 信息 |
 |---|---|
@@ -889,7 +837,7 @@ Use commands in English to control Blender with OpenAI's GPT-4
 
 ---
 
-### 2235. prometheus/client_python
+### 2233. prometheus/client_python
 
 | 属性 | 信息 |
 |---|---|
@@ -915,7 +863,7 @@ Prometheus instrumentation library for Python applications
 
 ---
 
-### 2236. automatic-ripping-machine/automatic-ripping-machine
+### 2234. automatic-ripping-machine/automatic-ripping-machine
 
 | 属性 | 信息 |
 |---|---|
@@ -941,7 +889,7 @@ Automatic Ripping Machine (ARM) Scripts
 
 ---
 
-### 2237. googlefonts/noto-emoji
+### 2235. googlefonts/noto-emoji
 
 | 属性 | 信息 |
 |---|---|
@@ -967,7 +915,7 @@ Noto 表情符号字体
 
 ---
 
-### 2238. kootenpv/whereami
+### 2236. kootenpv/whereami
 
 | 属性 | 信息 |
 |---|---|
@@ -993,7 +941,7 @@ Uses WiFi signals :signal_strength: and machine learning to predict where you ar
 
 ---
 
-### 2239. r0ysue/AndroidSecurityStudy
+### 2237. r0ysue/AndroidSecurityStudy
 
 | 属性 | 信息 |
 |---|---|
@@ -1017,7 +965,7 @@ Uses WiFi signals :signal_strength: and machine learning to predict where you ar
 
 ---
 
-### 2240. jazzband/django-silk
+### 2238. jazzband/django-silk
 
 | 属性 | 信息 |
 |---|---|
@@ -1043,7 +991,7 @@ Silky smooth profiling for Django
 
 ---
 
-### 2241. okfn-brasil/serenata-de-amor
+### 2239. okfn-brasil/serenata-de-amor
 
 | 属性 | 信息 |
 |---|---|
@@ -1069,7 +1017,7 @@ Silky smooth profiling for Django
 
 ---
 
-### 2242. emissary-ingress/emissary
+### 2240. emissary-ingress/emissary
 
 | 属性 | 信息 |
 |---|---|
@@ -1095,7 +1043,7 @@ open source Kubernetes-native API gateway for microservices built on the Envoy P
 
 ---
 
-### 2243. pkuliyi2015/multidiffusion-upscaler-for-automatic1111
+### 2241. pkuliyi2015/multidiffusion-upscaler-for-automatic1111
 
 | 属性 | 信息 |
 |---|---|
@@ -1121,7 +1069,7 @@ Tiled Diffusion and VAE optimize, licensed under CC BY-NC-SA 4.0
 
 ---
 
-### 2244. alexzhang13/rlm
+### 2242. alexzhang13/rlm
 
 | 属性 | 信息 |
 |---|---|
@@ -1147,7 +1095,7 @@ General plug-and-play inference library for Recursive Language Models (RLMs), su
 
 ---
 
-### 2245. PeterGriffinJin/Search-R1
+### 2243. PeterGriffinJin/Search-R1
 
 | 属性 | 信息 |
 |---|---|
@@ -1173,7 +1121,7 @@ Search-R1：一种高效、可扩展的 RL 训练框架，用于基于 veRL 的�
 
 ---
 
-### 2246. midoks/mdserver-web
+### 2244. midoks/mdserver-web
 
 | 属性 | 信息 |
 |---|---|
@@ -1199,7 +1147,7 @@ Simple Linux Panel
 
 ---
 
-### 2247. Guake/guake
+### 2245. Guake/guake
 
 | 属性 | 信息 |
 |---|---|
@@ -1225,7 +1173,7 @@ GNOME 的下拉终端
 
 ---
 
-### 2248. tschellenbach/Stream-Framework
+### 2246. tschellenbach/Stream-Framework
 
 | 属性 | 信息 |
 |---|---|
@@ -1251,7 +1199,7 @@ Stream Framework 是一个 Python 库，允许您使用 Cassandra 和/或 Redis 
 
 ---
 
-### 2249. intelowlproject/IntelOwl
+### 2247. intelowlproject/IntelOwl
 
 | 属性 | 信息 |
 |---|---|
@@ -1277,7 +1225,7 @@ IntelOwl：大规模管理您的威胁情报
 
 ---
 
-### 2250. jorgebastida/awslogs
+### 2248. jorgebastida/awslogs
 
 | 属性 | 信息 |
 |---|---|
@@ -1303,7 +1251,7 @@ AWS CloudWatch logs for Humans™
 
 ---
 
-### 2251. listen1/listen1
+### 2249. listen1/listen1
 
 | 属性 | 信息 |
 |---|---|
@@ -1329,7 +1277,7 @@ one for all free music in china (origin edition)
 
 ---
 
-### 2252. togethercomputer/RedPajama-Data
+### 2250. togethercomputer/RedPajama-Data
 
 | 属性 | 信息 |
 |---|---|
@@ -1355,7 +1303,7 @@ RedPajama-Data 存储库包含用于准备大型数据集以训练大型语言�
 
 ---
 
-### 2253. kwai/DouZero
+### 2251. kwai/DouZero
 
 | 属性 | 信息 |
 |---|---|
@@ -1381,7 +1329,7 @@ RedPajama-Data 存储库包含用于准备大型数据集以训练大型语言�
 
 ---
 
-### 2254. osm-search/Nominatim
+### 2252. osm-search/Nominatim
 
 | 属性 | 信息 |
 |---|---|
@@ -1407,7 +1355,7 @@ Open Source search based on OpenStreetMap data
 
 ---
 
-### 2255. hyunwoongko/transformer
+### 2253. hyunwoongko/transformer
 
 | 属性 | 信息 |
 |---|---|
@@ -1433,7 +1381,7 @@ Transformer：“Attention Is All You Need”的 PyTorch 实现
 
 ---
 
-### 2256. zas023/JdBuyer
+### 2254. zas023/JdBuyer
 
 | 属性 | 信息 |
 |---|---|
@@ -1457,7 +1405,7 @@ Transformer：“Attention Is All You Need”的 PyTorch 实现
 
 ---
 
-### 2257. z-lab/dflash
+### 2255. z-lab/dflash
 
 | 属性 | 信息 |
 |---|---|
@@ -1483,7 +1431,7 @@ DFlash：用于闪存推测解码的块扩散
 
 ---
 
-### 2258. blocklistproject/Lists
+### 2256. blocklistproject/Lists
 
 | 属性 | 信息 |
 |---|---|
@@ -1509,7 +1457,7 @@ Primary Block Lists
 
 ---
 
-### 2259. PurpleAILAB/Decepticon
+### 2257. PurpleAILAB/Decepticon
 
 | 属性 | 信息 |
 |---|---|
@@ -1535,7 +1483,7 @@ Autonomous Hacking Agent for Red Team
 
 ---
 
-### 2260. google/pytype
+### 2258. google/pytype
 
 | 属性 | 信息 |
 |---|---|
@@ -1561,7 +1509,7 @@ Python 代码的静态类型分析器
 
 ---
 
-### 2261. graphql-python/graphene-django
+### 2259. graphql-python/graphene-django
 
 | 属性 | 信息 |
 |---|---|
@@ -1587,7 +1535,7 @@ Build powerful, efficient, and flexible GraphQL APIs with seamless Django integr
 
 ---
 
-### 2262. Netflix/security_monkey
+### 2260. Netflix/security_monkey
 
 | 属性 | 信息 |
 |---|---|
@@ -1613,7 +1561,7 @@ Security Monkey 监控 AWS、GCP、OpenStack 和 GitHub 组织的资产及其随
 
 ---
 
-### 2263. aipotheosis-labs/aci
+### 2261. aipotheosis-labs/aci
 
 | 属性 | 信息 |
 |---|---|
@@ -1639,7 +1587,7 @@ ACI.dev 是开源工具调用平台，可通过直接函数调用或统一的 MC
 
 ---
 
-### 2264. huggingface/autotrain-advanced
+### 2262. huggingface/autotrain-advanced
 
 | 属性 | 信息 |
 |---|---|
@@ -1665,7 +1613,7 @@ ACI.dev 是开源工具调用平台，可通过直接函数调用或统一的 MC
 
 ---
 
-### 2265. UX-Decoder/Segment-Everything-Everywhere-All-At-Once
+### 2263. UX-Decoder/Segment-Everything-Everywhere-All-At-Once
 
 | 属性 | 信息 |
 |---|---|
@@ -1691,7 +1639,7 @@ ACI.dev 是开源工具调用平台，可通过直接函数调用或统一的 MC
 
 ---
 
-### 2266. zjunlp/DeepKE
+### 2264. zjunlp/DeepKE
 
 | 属性 | 信息 |
 |---|---|
@@ -1717,7 +1665,7 @@ ACI.dev 是开源工具调用平台，可通过直接函数调用或统一的 MC
 
 ---
 
-### 2267. huawei-noah/Efficient-AI-Backbones
+### 2265. huawei-noah/Efficient-AI-Backbones
 
 | 属性 | 信息 |
 |---|---|
@@ -1743,7 +1691,7 @@ Efficient AI Backbones including GhostNet, TNT and MLP, developed by Huawei Noah
 
 ---
 
-### 2268. Kozea/Radicale
+### 2266. Kozea/Radicale
 
 | 属性 | 信息 |
 |---|---|
@@ -1769,7 +1717,7 @@ A simple CalDAV (calendar) and CardDAV (contact) server.
 
 ---
 
-### 2269. 10se1ucgo/DisableWinTracking
+### 2267. 10se1ucgo/DisableWinTracking
 
 | 属性 | 信息 |
 |---|---|
@@ -1795,7 +1743,7 @@ Uses some known methods that attempt to minimize tracking in Windows 10
 
 ---
 
-### 2270. liuzhao1225/YouDub-webui
+### 2268. liuzhao1225/YouDub-webui
 
 | 属性 | 信息 |
 |---|---|
@@ -1819,7 +1767,7 @@ Uses some known methods that attempt to minimize tracking in Windows 10
 
 ---
 
-### 2271. CarperAI/trlx
+### 2269. CarperAI/trlx
 
 | 属性 | 信息 |
 |---|---|
@@ -1845,7 +1793,7 @@ A repo for distributed training of language models with Reinforcement Learning v
 
 ---
 
-### 2272. wechatpy/wechatpy
+### 2270. wechatpy/wechatpy
 
 | 属性 | 信息 |
 |---|---|
@@ -1871,7 +1819,7 @@ WeChat SDK for Python
 
 ---
 
-### 2273. moshstudio/TAICHI-flet
+### 2271. moshstudio/TAICHI-flet
 
 | 属性 | 信息 |
 |---|---|
@@ -1895,7 +1843,7 @@ WeChat SDK for Python
 
 ---
 
-### 2274. MechanicalSoup/MechanicalSoup
+### 2272. MechanicalSoup/MechanicalSoup
 
 | 属性 | 信息 |
 |---|---|
@@ -1921,7 +1869,7 @@ A Python library for automating interaction with websites.
 
 ---
 
-### 2275. zju3dv/EasyMocap
+### 2273. zju3dv/EasyMocap
 
 | 属性 | 信息 |
 |---|---|
@@ -1947,7 +1895,7 @@ Make human motion capture easier.
 
 ---
 
-### 2276. nameko/nameko
+### 2274. nameko/nameko
 
 | 属性 | 信息 |
 |---|---|
@@ -1973,7 +1921,7 @@ Python framework for building microservices
 
 ---
 
-### 2277. corna/me_cleaner
+### 2275. corna/me_cleaner
 
 | 属性 | 信息 |
 |---|---|
@@ -1999,7 +1947,7 @@ Tool for partial deblobbing of Intel ME/TXE firmware images
 
 ---
 
-### 2278. OpenDriveLab/UniAD
+### 2276. OpenDriveLab/UniAD
 
 | 属性 | 信息 |
 |---|---|
@@ -2025,7 +1973,7 @@ Tool for partial deblobbing of Intel ME/TXE firmware images
 
 ---
 
-### 2279. Kiln-AI/Kiln
+### 2277. Kiln-AI/Kiln
 
 | 属性 | 信息 |
 |---|---|
@@ -2051,7 +1999,7 @@ Build, Evaluate, and Optimize AI Systems. Includes evals, RAG, agents, fine-tuni
 
 ---
 
-### 2280. ant-research/CoDeF
+### 2278. ant-research/CoDeF
 
 | 属性 | 信息 |
 |---|---|
@@ -2077,7 +2025,7 @@ Build, Evaluate, and Optimize AI Systems. Includes evals, RAG, agents, fine-tuni
 
 ---
 
-### 2281. Marker-Inc-Korea/AutoRAG
+### 2279. Marker-Inc-Korea/AutoRAG
 
 | 属性 | 信息 |
 |---|---|
@@ -2103,7 +2051,7 @@ AutoRAG：使用 AutoML 式自动化进行检索增强生成 (RAG) 评估和优�
 
 ---
 
-### 2282. ets-labs/python-dependency-injector
+### 2280. ets-labs/python-dependency-injector
 
 | 属性 | 信息 |
 |---|---|
@@ -2129,7 +2077,7 @@ Python 的依赖注入框架
 
 ---
 
-### 2283. RyanCodrai/turbovec
+### 2281. RyanCodrai/turbovec
 
 | 属性 | 信息 |
 |---|---|
@@ -2155,7 +2103,7 @@ A vector index built on TurboQuant, written in Rust with Python bindings
 
 ---
 
-### 2284. RICHQAQ/PasteMD
+### 2282. RICHQAQ/PasteMD
 
 | 属性 | 信息 |
 |---|---|
@@ -2181,7 +2129,7 @@ A vector index built on TurboQuant, written in Rust with Python bindings
 
 ---
 
-### 2285. ConsenSysDiligence/mythril
+### 2283. ConsenSysDiligence/mythril
 
 | 属性 | 信息 |
 |---|---|
@@ -2207,7 +2155,7 @@ Mythril 是一种基于符号执行的 EVM 字节码安全分析工具。它检�
 
 ---
 
-### 2286. marqo-ai/marqo
+### 2284. marqo-ai/marqo
 
 | 属性 | 信息 |
 |---|---|
@@ -2233,7 +2181,7 @@ Ecommerce Search and Discovery - marqo.ai
 
 ---
 
-### 2287. tonquer/picacg-qt
+### 2285. tonquer/picacg-qt
 
 | 属性 | 信息 |
 |---|---|
@@ -2259,7 +2207,7 @@ Ecommerce Search and Discovery - marqo.ai
 
 ---
 
-### 2288. pywebio/PyWebIO
+### 2286. pywebio/PyWebIO
 
 | 属性 | 信息 |
 |---|---|
@@ -2285,7 +2233,7 @@ Write interactive web app in script way.
 
 ---
 
-### 2289. net4people/bbs
+### 2287. net4people/bbs
 
 | 属性 | 信息 |
 |---|---|
@@ -2311,7 +2259,7 @@ Forum for discussing Internet censorship circumvention
 
 ---
 
-### 2290. ace-step/ACE-Step
+### 2288. ace-step/ACE-Step
 
 | 属性 | 信息 |
 |---|---|
@@ -2337,7 +2285,7 @@ ACE-Step：迈向音乐生成基础模型的一步
 
 ---
 
-### 2291. PKU-Alignment/align-anything
+### 2289. PKU-Alignment/align-anything
 
 | 属性 | 信息 |
 |---|---|
@@ -2363,7 +2311,7 @@ Align Anything: Training All-modality Model with Feedback
 
 ---
 
-### 2292. icip-cas/PPTAgent
+### 2290. icip-cas/PPTAgent
 
 | 属性 | 信息 |
 |---|---|
@@ -2389,7 +2337,7 @@ An Agentic Framework for Reflective PowerPoint Generation
 
 ---
 
-### 2293. LLaVA-VL/LLaVA-NeXT
+### 2291. LLaVA-VL/LLaVA-NeXT
 
 | 属性 | 信息 |
 |---|---|
@@ -2413,7 +2361,7 @@ An Agentic Framework for Reflective PowerPoint Generation
 
 ---
 
-### 2294. decodingai-magazine/llm-twin-course
+### 2292. decodingai-magazine/llm-twin-course
 
 | 属性 | 信息 |
 |---|---|
@@ -2439,7 +2387,7 @@ An Agentic Framework for Reflective PowerPoint Generation
 
 ---
 
-### 2295. extremecoders-re/pyinstxtractor
+### 2293. extremecoders-re/pyinstxtractor
 
 | 属性 | 信息 |
 |---|---|
@@ -2465,7 +2413,7 @@ PyInstaller 提取器
 
 ---
 
-### 2296. DanMcInerney/wifijammer
+### 2294. DanMcInerney/wifijammer
 
 | 属性 | 信息 |
 |---|---|
@@ -2491,7 +2439,7 @@ Continuously jam all wifi clients/routers
 
 ---
 
-### 2297. omkarcloud/botasaurus
+### 2295. omkarcloud/botasaurus
 
 | 属性 | 信息 |
 |---|---|
@@ -2517,7 +2465,7 @@ The All in One Framework to Build Undefeatable Scrapers
 
 ---
 
-### 2298. pyinvoke/invoke
+### 2296. pyinvoke/invoke
 
 | 属性 | 信息 |
 |---|---|
@@ -2543,7 +2491,7 @@ Pythonic 任务管理和命令执行。
 
 ---
 
-### 2299. cirosantilli/linux-kernel-module-cheat
+### 2297. cirosantilli/linux-kernel-module-cheat
 
 | 属性 | 信息 |
 |---|---|
@@ -2569,7 +2517,7 @@ The perfect emulation setup to study and develop the Linux kernel, kernel module
 
 ---
 
-### 2300. mzucker/noteshrink
+### 2298. mzucker/noteshrink
 
 | 属性 | 信息 |
 |---|---|
@@ -2592,6 +2540,58 @@ Convert scans of handwritten notes to beautiful, compact PDFs
 
 
 **Topics**：-
+
+---
+
+### 2299. cvg/LightGlue
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/cvg/LightGlue](https://github.com/cvg/LightGlue) |
+| ⭐ Stars | 4589 |
+| 🍴 Forks | 533 |
+| 👀 Watchers | 4589 |
+| 📝 Open Issues | 98 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2023-06-25 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+LightGlue: Local Feature Matching at Light Speed (ICCV 2023)
+
+**中文简介**：
+LightGlue：光速局部特征匹配 (ICCV 2023)
+
+
+**Topics**：deep-learning, image-matching, pose-estimation, transformers
+
+---
+
+### 2300. t3l3machus/Villain
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/t3l3machus/Villain](https://github.com/t3l3machus/Villain) |
+| ⭐ Stars | 4386 |
+| 🍴 Forks | 688 |
+| 👀 Watchers | 4386 |
+| 📝 Open Issues | 26 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2022-10-25 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+Villain is a high level stage 0/1 C2 framework that can handle multiple reverse TCP & HoaxShell-based shells, enhance their functionality with additional features (commands, utilities) and share them among connected sibling servers (Villain instances running on different machines).
+
+**中文简介**：
+Villain 是一个高级阶段 0/1 C2 框架，可以处理多个反向 TCP 和基于 HoaxShell 的 shell，通过附加功能（命令、实用程序）增强其功能，并在连接的兄弟服务器之间共享它们（在不同计算机上运行的 Villain 实例）。
+
+
+**Topics**：c2, cybersecurity, hacking, hacking-tool, offensive-security, open-source, penetration-testing, penetration-testing-tools, pentest, pentesting, readteaming, redteam, redteam-tools
 
 ---
 

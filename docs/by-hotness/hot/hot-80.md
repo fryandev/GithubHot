@@ -1,39 +1,15 @@
 # ⭐ 热门 - 第 80 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 80/123 页）
 
 ## 项目列表
 
 
-### 7901. zlt2000/microservices-platform
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/zlt2000/microservices-platform](https://github.com/zlt2000/microservices-platform) |
-| ⭐ Stars | 4740 |
-| 🍴 Forks | 1685 |
-| 👀 Watchers | 4740 |
-| 📝 Open Issues | 16 |
-| 💻 主语言 | Java |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2019-03-07 |
-| 🔄 最后更新 | 2026-06-05 |
-| 📜 License | Apache-2.0 |
-
-**简介**：
-基于SpringBoot2.x、SpringCloud和SpringCloudAlibaba并采用前后端分离的企业级微服务多租户系统架构。并引入组件化的思想实现高内聚低耦合，项目代码简洁注释丰富上手容易，适合学习和企业中使用。真正实现了基于RBAC、jwt和oauth2的无状态统一权限认证的解决方案，面向互联网设计同时适合B端和C端用户，支持CI/CD多环境部署，并提供应用管理方便第三方系统接入；同时还集合各种微服务治理功能和监控功能。模块包括:企业级的认证系统、开发平台、应用监控、慢sql监控、统一日志、单点登录、Redis分布式高速缓存、配置中心、分布式任务调度、接口文档、代码生成等等。
-
-
-
-**Topics**：elk, gpe, java, jwt, microservices, nacos, oauth2, platform, rbac, sentiel, spring-boot, spring-cloud, spring-cloud-alibaba, zuul
-
----
-
-### 7902. meta-pytorch/gpt-fast
+### 7901. meta-pytorch/gpt-fast
 
 | 属性 | 信息 |
 |---|---|
@@ -59,7 +35,7 @@ Simple and efficient pytorch-native transformer text generation in <1000 LOC of 
 
 ---
 
-### 7903. hovancik/stretchly
+### 7902. hovancik/stretchly
 
 | 属性 | 信息 |
 |---|---|
@@ -85,7 +61,7 @@ The break time reminder app
 
 ---
 
-### 7904. Acode-Foundation/Acode
+### 7903. Acode-Foundation/Acode
 
 | 属性 | 信息 |
 |---|---|
@@ -111,7 +87,7 @@ Acode - 适用于 Android 的强大文本/代码编辑器
 
 ---
 
-### 7905. gobwas/ws
+### 7904. gobwas/ws
 
 | 属性 | 信息 |
 |---|---|
@@ -137,7 +113,7 @@ A tiny WebSocket library for Go.
 
 ---
 
-### 7906. ecrmnn/collect.js
+### 7905. ecrmnn/collect.js
 
 | 属性 | 信息 |
 |---|---|
@@ -163,7 +139,7 @@ A tiny WebSocket library for Go.
 
 ---
 
-### 7907. mindee/doctr
+### 7906. mindee/doctr
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +165,7 @@ docTR（文档文本识别）- 一个无缝、高性能且可访问的库，用�
 
 ---
 
-### 7908. RediSearch/RediSearch
+### 7907. RediSearch/RediSearch
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +191,7 @@ Redis 的查询和索引引擎，提供二级索引、全文搜索、向量相�
 
 ---
 
-### 7909. learntocloud/learn-to-cloud
+### 7908. learntocloud/learn-to-cloud
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +217,7 @@ A courseware built on the belief that anyone can learn foundational cloud engine
 
 ---
 
-### 7910. Akegarasu/lora-scripts
+### 7909. Akegarasu/lora-scripts
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +243,7 @@ SD 培训师。 LoRA 和 Dreambooth 训练脚本和 GUI 使用 kohya-ss 的训�
 
 ---
 
-### 7911. audreyfeldroy/cookiecutter-pypackage
+### 7910. audreyfeldroy/cookiecutter-pypackage
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +269,7 @@ Python 包的 Cookiecutter 模板。
 
 ---
 
-### 7912. YunYouJun/cook
+### 7911. YunYouJun/cook
 
 | 属性 | 信息 |
 |---|---|
@@ -317,7 +293,7 @@ Python 包的 Cookiecutter 模板。
 
 ---
 
-### 7913. XRecyclerView/XRecyclerView
+### 7912. XRecyclerView/XRecyclerView
 
 | 属性 | 信息 |
 |---|---|
@@ -343,7 +319,7 @@ A RecyclerView that implements pullrefresh and loadingmore featrues.you can use 
 
 ---
 
-### 7914. Meloong-Git/PCL
+### 7913. Meloong-Git/PCL
 
 | 属性 | 信息 |
 |---|---|
@@ -369,7 +345,7 @@ Minecraft启动器 Plain Craft Launcher（PCL）。
 
 ---
 
-### 7915. gpu-mode/lectures
+### 7914. gpu-mode/lectures
 
 | 属性 | 信息 |
 |---|---|
@@ -395,7 +371,7 @@ GPU 模式讲座材料
 
 ---
 
-### 7916. hartator/wayback-machine-downloader
+### 7915. hartator/wayback-machine-downloader
 
 | 属性 | 信息 |
 |---|---|
@@ -421,7 +397,7 @@ Download an entire website from the Wayback Machine.
 
 ---
 
-### 7917. square/maximum-awesome
+### 7916. square/maximum-awesome
 
 | 属性 | 信息 |
 |---|---|
@@ -447,7 +423,7 @@ vim 和 tmux 的配​​置文件。
 
 ---
 
-### 7918. amusi/AI-Job-Notes
+### 7917. amusi/AI-Job-Notes
 
 | 属性 | 信息 |
 |---|---|
@@ -471,7 +447,7 @@ AI算法岗求职攻略（涵盖准备攻略、刷题指南、内推和AI公司�
 
 ---
 
-### 7919. graphql/express-graphql
+### 7918. graphql/express-graphql
 
 | 属性 | 信息 |
 |---|---|
@@ -497,7 +473,7 @@ Create a GraphQL HTTP server with Express.
 
 ---
 
-### 7920. eooce/Sing-box
+### 7919. eooce/Sing-box
 
 | 属性 | 信息 |
 |---|---|
@@ -523,7 +499,7 @@ Create a GraphQL HTTP server with Express.
 
 ---
 
-### 7921. race2infinity/The-Documentation-Compendium
+### 7920. race2infinity/The-Documentation-Compendium
 
 | 属性 | 信息 |
 |---|---|
@@ -549,7 +525,7 @@ Create a GraphQL HTTP server with Express.
 
 ---
 
-### 7922. activerecord-hackery/ransack
+### 7921. activerecord-hackery/ransack
 
 | 属性 | 信息 |
 |---|---|
@@ -575,7 +551,7 @@ Object-based searching.
 
 ---
 
-### 7923. olexale/flutter_roadmap
+### 7922. olexale/flutter_roadmap
 
 | 属性 | 信息 |
 |---|---|
@@ -601,7 +577,7 @@ Flutter 开发的高度主观路线图
 
 ---
 
-### 7924. stephenmcd/mezzanine
+### 7923. stephenmcd/mezzanine
 
 | 属性 | 信息 |
 |---|---|
@@ -627,7 +603,7 @@ Django 的 CMS 框架
 
 ---
 
-### 7925. dylang/npm-check
+### 7924. dylang/npm-check
 
 | 属性 | 信息 |
 |---|---|
@@ -653,7 +629,7 @@ Check for outdated, incorrect, and unused dependencies.
 
 ---
 
-### 7926. antfu/eslint-config
+### 7925. antfu/eslint-config
 
 | 属性 | 信息 |
 |---|---|
@@ -679,7 +655,7 @@ Anthony 的 ESLint 配置预设
 
 ---
 
-### 7927. spacebarchat/spacebarchat
+### 7926. spacebarchat/spacebarchat
 
 | 属性 | 信息 |
 |---|---|
@@ -705,7 +681,7 @@ Anthony 的 ESLint 配置预设
 
 ---
 
-### 7928. tenacityteam/tenacity-legacy
+### 7927. tenacityteam/tenacity-legacy
 
 | 属性 | 信息 |
 |---|---|
@@ -731,7 +707,7 @@ Anthony 的 ESLint 配置预设
 
 ---
 
-### 7929. cezaraugusto/You-Dont-Know-JS
+### 7928. cezaraugusto/You-Dont-Know-JS
 
 | 属性 | 信息 |
 |---|---|
@@ -757,7 +733,7 @@ Anthony 的 ESLint 配置预设
 
 ---
 
-### 7930. georgezouq/awesome-ai-in-finance
+### 7929. georgezouq/awesome-ai-in-finance
 
 | 属性 | 信息 |
 |---|---|
@@ -783,7 +759,7 @@ Anthony 的 ESLint 配置预设
 
 ---
 
-### 7931. cortexproject/cortex
+### 7930. cortexproject/cortex
 
 | 属性 | 信息 |
 |---|---|
@@ -809,7 +785,7 @@ A horizontally scalable, highly available, multi-tenant, long term Prometheus.
 
 ---
 
-### 7932. hwanz/SSR-V2ray-Trojan-vpn
+### 7931. hwanz/SSR-V2ray-Trojan-vpn
 
 | 属性 | 信息 |
 |---|---|
@@ -833,7 +809,7 @@ A horizontally scalable, highly available, multi-tenant, long term Prometheus.
 
 ---
 
-### 7933. newmarcel/KeepingYouAwake
+### 7932. newmarcel/KeepingYouAwake
 
 | 属性 | 信息 |
 |---|---|
@@ -859,7 +835,7 @@ Prevents your Mac from going to sleep.
 
 ---
 
-### 7934. asaskevich/govalidator
+### 7933. asaskevich/govalidator
 
 | 属性 | 信息 |
 |---|---|
@@ -885,7 +861,7 @@ Prevents your Mac from going to sleep.
 
 ---
 
-### 7935. fancy88/iBook
+### 7934. fancy88/iBook
 
 | 属性 | 信息 |
 |---|---|
@@ -909,7 +885,7 @@ Prevents your Mac from going to sleep.
 
 ---
 
-### 7936. dragonflyoss/dragonfly-archived
+### 7935. dragonflyoss/dragonfly-archived
 
 | 属性 | 信息 |
 |---|---|
@@ -935,7 +911,7 @@ This repository has be archived and moved to the new repository https://github.c
 
 ---
 
-### 7937. googlearchive/code-prettify
+### 7936. googlearchive/code-prettify
 
 | 属性 | 信息 |
 |---|---|
@@ -961,7 +937,7 @@ An embeddable script that makes source-code snippets in HTML prettier.
 
 ---
 
-### 7938. binance-exchange/binance-official-api-docs
+### 7937. binance-exchange/binance-official-api-docs
 
 | 属性 | 信息 |
 |---|---|
@@ -987,7 +963,7 @@ Binance API 和 Streams 的官方文档
 
 ---
 
-### 7939. hanc00l/wooyun_public
+### 7938. hanc00l/wooyun_public
 
 | 属性 | 信息 |
 |---|---|
@@ -1013,7 +989,7 @@ This repo is archived. Thanks for wooyun!  乌云公开漏洞、知识库爬虫�
 
 ---
 
-### 7940. swyxio/ai-notes
+### 7939. swyxio/ai-notes
 
 | 属性 | 信息 |
 |---|---|
@@ -1039,7 +1015,7 @@ notes for software engineers getting up to speed on new AI developments. Serves 
 
 ---
 
-### 7941. svaarala/duktape
+### 7940. svaarala/duktape
 
 | 属性 | 信息 |
 |---|---|
@@ -1065,7 +1041,7 @@ Duktape - 可嵌入的 Javascript 引擎，专注于可移植性和紧凑的占�
 
 ---
 
-### 7942. moudey/Shell
+### 7941. moudey/Shell
 
 | 属性 | 信息 |
 |---|---|
@@ -1091,7 +1067,7 @@ Powerful context menu manager for Windows File Explorer
 
 ---
 
-### 7943. docker/genai-stack
+### 7942. docker/genai-stack
 
 | 属性 | 信息 |
 |---|---|
@@ -1115,7 +1091,7 @@ Langchain + Docker + Neo4j + Ollama
 
 ---
 
-### 7944. swimlane/ngx-datatable
+### 7943. swimlane/ngx-datatable
 
 | 属性 | 信息 |
 |---|---|
@@ -1141,7 +1117,7 @@ Langchain + Docker + Neo4j + Ollama
 
 ---
 
-### 7945. tanprathan/MobileApp-Pentest-Cheatsheet
+### 7944. tanprathan/MobileApp-Pentest-Cheatsheet
 
 | 属性 | 信息 |
 |---|---|
@@ -1167,7 +1143,7 @@ The Mobile App Pentest cheat sheet was created to provide concise collection of 
 
 ---
 
-### 7946. Abdess/retrobios
+### 7945. Abdess/retrobios
 
 | 属性 | 信息 |
 |---|---|
@@ -1193,7 +1169,7 @@ Complete BIOS and firmware packs for RetroArch, Batocera, Recalbox, Lakka, Retro
 
 ---
 
-### 7947. leela-zero/leela-zero
+### 7946. leela-zero/leela-zero
 
 | 属性 | 信息 |
 |---|---|
@@ -1219,7 +1195,7 @@ Go engine with no human-provided knowledge, modeled after the AlphaGo Zero paper
 
 ---
 
-### 7948. TTimo/doom3.gpl
+### 7947. TTimo/doom3.gpl
 
 | 属性 | 信息 |
 |---|---|
@@ -1245,7 +1221,7 @@ Doom 3 GPL source release
 
 ---
 
-### 7949. lightdash/lightdash
+### 7948. lightdash/lightdash
 
 | 属性 | 信息 |
 |---|---|
@@ -1271,7 +1247,7 @@ Agentic BI. Analytics at the speed of code ⚡️
 
 ---
 
-### 7950. giantray/stackoverflow-java-top-qa
+### 7949. giantray/stackoverflow-java-top-qa
 
 | 属性 | 信息 |
 |---|---|
@@ -1295,7 +1271,7 @@ stackoverflow上Java相关回答整理翻译
 
 ---
 
-### 7951. surmon-china/videojs-player
+### 7950. surmon-china/videojs-player
 
 | 属性 | 信息 |
 |---|---|
@@ -1321,7 +1297,7 @@ stackoverflow上Java相关回答整理翻译
 
 ---
 
-### 7952. puikinsh/Adminator-admin-dashboard
+### 7951. puikinsh/Adminator-admin-dashboard
 
 | 属性 | 信息 |
 |---|---|
@@ -1347,7 +1323,7 @@ Adminator is easy to use and well design admin dashboard template with dark mode
 
 ---
 
-### 7953. nicolashery/mac-dev-setup
+### 7952. nicolashery/mac-dev-setup
 
 | 属性 | 信息 |
 |---|---|
@@ -1373,7 +1349,7 @@ A beginner's guide to setting up a development environment on macOS
 
 ---
 
-### 7954. fizyr/keras-retinanet
+### 7953. fizyr/keras-retinanet
 
 | 属性 | 信息 |
 |---|---|
@@ -1399,7 +1375,7 @@ RetinaNet 对象检测的 Keras 实现。
 
 ---
 
-### 7955. rcmaehl/WhyNotWin11
+### 7954. rcmaehl/WhyNotWin11
 
 | 属性 | 信息 |
 |---|---|
@@ -1425,7 +1401,7 @@ Detection Script to help identify why your PC is not Windows 11 Release Ready. N
 
 ---
 
-### 7956. kkuchta/css-only-chat
+### 7955. kkuchta/css-only-chat
 
 | 属性 | 信息 |
 |---|---|
@@ -1451,7 +1427,7 @@ A truly monstrous async web chat using no JS whatsoever on the frontend
 
 ---
 
-### 7957. beeradmoore/dlss-swapper
+### 7956. beeradmoore/dlss-swapper
 
 | 属性 | 信息 |
 |---|---|
@@ -1475,7 +1451,7 @@ A truly monstrous async web chat using no JS whatsoever on the frontend
 
 ---
 
-### 7958. IAmTomShaw/f1-race-replay
+### 7957. IAmTomShaw/f1-race-replay
 
 | 属性 | 信息 |
 |---|---|
@@ -1501,7 +1477,7 @@ An interactive Formula 1 race visualisation and data analysis tool built with Py
 
 ---
 
-### 7959. rizonesoft/Notepad3
+### 7958. rizonesoft/Notepad3
 
 | 属性 | 信息 |
 |---|---|
@@ -1527,7 +1503,7 @@ Notepad like text editor based on the Scintilla source code. Notepad3 based on c
 
 ---
 
-### 7960. tensorflow/swift
+### 7959. tensorflow/swift
 
 | 属性 | 信息 |
 |---|---|
@@ -1553,7 +1529,7 @@ Swift for TensorFlow
 
 ---
 
-### 7961. secfigo/Awesome-Fuzzing
+### 7960. secfigo/Awesome-Fuzzing
 
 | 属性 | 信息 |
 |---|---|
@@ -1579,7 +1555,7 @@ A curated list of fuzzing resources ( Books, courses - free and paid, videos, to
 
 ---
 
-### 7962. nishant-Tiwari24/company-wise-dsa
+### 7961. nishant-Tiwari24/company-wise-dsa
 
 | 属性 | 信息 |
 |---|---|
@@ -1603,7 +1579,7 @@ A curated list of fuzzing resources ( Books, courses - free and paid, videos, to
 
 ---
 
-### 7963. RedSiege/EyeWitness
+### 7962. RedSiege/EyeWitness
 
 | 属性 | 信息 |
 |---|---|
@@ -1629,7 +1605,7 @@ EyeWitness 旨在截取网站屏幕截图，提供一些服务器标头信息，
 
 ---
 
-### 7964. apple/swift-algorithms
+### 7963. apple/swift-algorithms
 
 | 属性 | 信息 |
 |---|---|
@@ -1655,7 +1631,7 @@ Swift 常用的序列和集合算法
 
 ---
 
-### 7965. ogham/dog
+### 7964. ogham/dog
 
 | 属性 | 信息 |
 |---|---|
@@ -1681,7 +1657,7 @@ A command-line DNS client.
 
 ---
 
-### 7966. shadowsocksr-backup/shadowsocksr-csharp
+### 7965. shadowsocksr-backup/shadowsocksr-csharp
 
 | 属性 | 信息 |
 |---|---|
@@ -1705,7 +1681,7 @@ A command-line DNS client.
 
 ---
 
-### 7967. stevearc/oil.nvim
+### 7966. stevearc/oil.nvim
 
 | 属性 | 信息 |
 |---|---|
@@ -1731,7 +1707,7 @@ Neovim 文件浏览器：像缓冲区一样编辑文件系统
 
 ---
 
-### 7968. argmaxinc/argmax-oss-swift
+### 7967. argmaxinc/argmax-oss-swift
 
 | 属性 | 信息 |
 |---|---|
@@ -1757,7 +1733,7 @@ On-device Speech AI for Apple Silicon
 
 ---
 
-### 7969. Azgaar/Fantasy-Map-Generator
+### 7968. Azgaar/Fantasy-Map-Generator
 
 | 属性 | 信息 |
 |---|---|
@@ -1783,7 +1759,7 @@ Web 应用程序生成交互式和高度可定制的地图
 
 ---
 
-### 7970. stonerl/Thaw
+### 7969. stonerl/Thaw
 
 | 属性 | 信息 |
 |---|---|
@@ -1809,7 +1785,7 @@ macOS 26 的菜单栏管理器
 
 ---
 
-### 7971. flybywiresim/aircraft
+### 7970. flybywiresim/aircraft
 
 | 属性 | 信息 |
 |---|---|
@@ -1835,7 +1811,7 @@ A32NX 和 A380X 项目是社区驱动的开源项目，旨在在 Microsoft 飞�
 
 ---
 
-### 7972. agiresearch/AIOS
+### 7971. agiresearch/AIOS
 
 | 属性 | 信息 |
 |---|---|
@@ -1861,7 +1837,7 @@ AIOS：人工智能代理操作系统
 
 ---
 
-### 7973. manga-download/hakuneko
+### 7972. manga-download/hakuneko
 
 | 属性 | 信息 |
 |---|---|
@@ -1887,7 +1863,7 @@ Manga & Anime Downloader for Linux, Windows & MacOS
 
 ---
 
-### 7974. doorkeeper-gem/doorkeeper
+### 7973. doorkeeper-gem/doorkeeper
 
 | 属性 | 信息 |
 |---|---|
@@ -1913,7 +1889,7 @@ Doorkeeper 是 Ruby on Rails / Grape 的 OAuth 2 提供程序。
 
 ---
 
-### 7975. Bttstrp/bootstrap-switch
+### 7974. Bttstrp/bootstrap-switch
 
 | 属性 | 信息 |
 |---|---|
@@ -1939,7 +1915,7 @@ Turn checkboxes and radio buttons in toggle switches.
 
 ---
 
-### 7976. ZheC/Realtime_Multi-Person_Pose_Estimation
+### 7975. ZheC/Realtime_Multi-Person_Pose_Estimation
 
 | 属性 | 信息 |
 |---|---|
@@ -1965,7 +1941,7 @@ CVPR'17 中实时多人姿态估计的代码库（口头）
 
 ---
 
-### 7977. facundoolano/software-papers
+### 7976. facundoolano/software-papers
 
 | 属性 | 信息 |
 |---|---|
@@ -1991,7 +1967,7 @@ CVPR'17 中实时多人姿态估计的代码库（口头）
 
 ---
 
-### 7978. promptslab/Awesome-Prompt-Engineering
+### 7977. promptslab/Awesome-Prompt-Engineering
 
 | 属性 | 信息 |
 |---|---|
@@ -2017,7 +1993,7 @@ This repository contains a hand-curated resources for Prompt Engineering with a 
 
 ---
 
-### 7979. SAWARATSUKI/KawaiiLogos
+### 7978. SAWARATSUKI/KawaiiLogos
 
 | 属性 | 信息 |
 |---|---|
@@ -2041,7 +2017,7 @@ This repository contains a hand-curated resources for Prompt Engineering with a 
 
 ---
 
-### 7980. zylo117/Yet-Another-EfficientDet-Pytorch
+### 7979. zylo117/Yet-Another-EfficientDet-Pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -2067,7 +2043,7 @@ Pytorch 重新实现了官方的 effectivedet，具有 SOTA 实时性能和预�
 
 ---
 
-### 7981. amitshekhariitbhu/go-backend-clean-architecture
+### 7980. amitshekhariitbhu/go-backend-clean-architecture
 
 | 属性 | 信息 |
 |---|---|
@@ -2093,7 +2069,7 @@ A Go (Golang) Backend Clean Architecture project with Gin, MongoDB, JWT Authenti
 
 ---
 
-### 7982. rust-lang/miri
+### 7981. rust-lang/miri
 
 | 属性 | 信息 |
 |---|---|
@@ -2119,7 +2095,7 @@ Rust 中级中间表示的解释器
 
 ---
 
-### 7983. google-ar/arcore-android-sdk
+### 7982. google-ar/arcore-android-sdk
 
 | 属性 | 信息 |
 |---|---|
@@ -2145,7 +2121,7 @@ ARCore SDK for Android Studio
 
 ---
 
-### 7984. deezertidal/shadowrocket-rules
+### 7983. deezertidal/shadowrocket-rules
 
 | 属性 | 信息 |
 |---|---|
@@ -2169,7 +2145,7 @@ ARCore SDK for Android Studio
 
 ---
 
-### 7985. vincelwt/chatgpt-mac
+### 7984. vincelwt/chatgpt-mac
 
 | 属性 | 信息 |
 |---|---|
@@ -2195,7 +2171,7 @@ Mac 版 ChatGPT，就在您的菜单栏中。
 
 ---
 
-### 7986. thewh1teagle/vibe
+### 7985. thewh1teagle/vibe
 
 | 属性 | 信息 |
 |---|---|
@@ -2221,7 +2197,7 @@ Transcribe on your own!
 
 ---
 
-### 7987. tuna/thuthesis
+### 7986. tuna/thuthesis
 
 | 属性 | 信息 |
 |---|---|
@@ -2247,7 +2223,7 @@ LaTeX Thesis Template for Tsinghua University
 
 ---
 
-### 7988. reorx/awesome-chatgpt-api
+### 7987. reorx/awesome-chatgpt-api
 
 | 属性 | 信息 |
 |---|---|
@@ -2273,7 +2249,7 @@ Curated list of apps and tools that not only use the new ChatGPT API, but also a
 
 ---
 
-### 7989. kuafuai/DevOpsGPT
+### 7988. kuafuai/DevOpsGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -2299,7 +2275,7 @@ Multi agent system for AI-driven software development. Combine LLM with DevOps t
 
 ---
 
-### 7990. houbb/sensitive-word
+### 7989. houbb/sensitive-word
 
 | 属性 | 信息 |
 |---|---|
@@ -2325,7 +2301,7 @@ Multi agent system for AI-driven software development. Combine LLM with DevOps t
 
 ---
 
-### 7991. containers/podman-compose
+### 7990. containers/podman-compose
 
 | 属性 | 信息 |
 |---|---|
@@ -2351,7 +2327,7 @@ a script to run docker-compose.yml using podman
 
 ---
 
-### 7992. anacrolix/torrent
+### 7991. anacrolix/torrent
 
 | 属性 | 信息 |
 |---|---|
@@ -2377,7 +2353,7 @@ Full-featured BitTorrent client package and utilities
 
 ---
 
-### 7993. mishakorzik/AllHackingTools
+### 7992. mishakorzik/AllHackingTools
 
 | 属性 | 信息 |
 |---|---|
@@ -2403,7 +2379,7 @@ Full-featured BitTorrent client package and utilities
 
 ---
 
-### 7994. cnr-isti-vclab/meshlab
+### 7993. cnr-isti-vclab/meshlab
 
 | 属性 | 信息 |
 |---|---|
@@ -2429,7 +2405,7 @@ The open source mesh processing system
 
 ---
 
-### 7995. evidence-dev/evidence
+### 7994. evidence-dev/evidence
 
 | 属性 | 信息 |
 |---|---|
@@ -2455,7 +2431,7 @@ Business intelligence as code: build fast, interactive data visualizations in SQ
 
 ---
 
-### 7996. iOfficeAI/OfficeCLI
+### 7995. iOfficeAI/OfficeCLI
 
 | 属性 | 信息 |
 |---|---|
@@ -2481,7 +2457,7 @@ OfficeCLI 是第一个也是最好的 Office 套件，专为 AI 代理构建，�
 
 ---
 
-### 7997. muesli/beehive
+### 7996. muesli/beehive
 
 | 属性 | 信息 |
 |---|---|
@@ -2507,7 +2483,7 @@ A flexible event/agent & automation system with lots of bees 🐝
 
 ---
 
-### 7998. vimeo/psalm
+### 7997. vimeo/psalm
 
 | 属性 | 信息 |
 |---|---|
@@ -2533,7 +2509,7 @@ PHP静态分析工具，用于查找PHP应用程序中的错误和安全漏洞
 
 ---
 
-### 7999. machyve/xhyve
+### 7998. machyve/xhyve
 
 | 属性 | 信息 |
 |---|---|
@@ -2559,7 +2535,7 @@ xhyve，轻量级 OS X 虚拟化解决方案
 
 ---
 
-### 8000. hugo2046/QuantsPlaybook
+### 7999. hugo2046/QuantsPlaybook
 
 | 属性 | 信息 |
 |---|---|
@@ -2580,6 +2556,32 @@ xhyve，轻量级 OS X 虚拟化解决方案
 
 
 **Topics**：quant, quantitative-finance, stock-analysis, trading-algorithms
+
+---
+
+### 8000. chassing/linux-sysadmin-interview-questions
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/chassing/linux-sysadmin-interview-questions](https://github.com/chassing/linux-sysadmin-interview-questions) |
+| ⭐ Stars | 5313 |
+| 🍴 Forks | 1204 |
+| 👀 Watchers | 5313 |
+| 📝 Open Issues | 7 |
+| 💻 主语言 | 未知 |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2014-02-11 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | Unlicense |
+
+**简介**：
+Collection of Linux Sysadmin/DevOps interview questions
+
+**中文简介**：
+Linux Sysadmin/DevOps 面试问题合集
+
+
+**Topics**：-
 
 ---
 

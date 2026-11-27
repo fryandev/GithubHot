@@ -1,41 +1,15 @@
 # 💻 Python 热门项目 - 第 5 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2507** 个项目
+共收录 **2508** 个项目
 （第 5/26 页）
 
 ## 项目列表
 
 
-### 401. chriskiehl/Gooey
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/chriskiehl/Gooey](https://github.com/chriskiehl/Gooey) |
-| ⭐ Stars | 21893 |
-| 🍴 Forks | 1042 |
-| 👀 Watchers | 21893 |
-| 📝 Open Issues | 180 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2014-01-01 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | MIT |
-
-**简介**：
-Turn (almost) any Python command line program into a full GUI application with one line
-
-**中文简介**：
-只需一行即可将（几乎）任何 Python 命令行程序转换为完整的 GUI 应用程序
-
-
-**Topics**：-
-
----
-
-### 402. XiaoMi/ha_xiaomi_home
+### 401. XiaoMi/ha_xiaomi_home
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ Xiaomi Home Integration for Home Assistant
 
 ---
 
-### 403. HKUDS/AI-Trader
+### 402. HKUDS/AI-Trader
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ Xiaomi Home Integration for Home Assistant
 
 ---
 
-### 404. kivy/kivy
+### 403. kivy/kivy
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ Open source UI framework written in Python, running on Windows, Linux, macOS, An
 
 ---
 
-### 405. google-research/timesfm
+### 404. google-research/timesfm
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ TimesFM（时间序列基础模型）是 Google Research 开发的用于时间�
 
 ---
 
-### 406. rougier/numpy-100
+### 405. rougier/numpy-100
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ TimesFM（时间序列基础模型）是 Google Research 开发的用于时间�
 
 ---
 
-### 407. aws/aws-cli
+### 406. aws/aws-cli
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ Amazon Web Services 的通用命令行界面
 
 ---
 
-### 408. InstaPy/InstaPy
+### 407. InstaPy/InstaPy
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +191,7 @@ Amazon Web Services 的通用命令行界面
 
 ---
 
-### 409. saltstack/salt
+### 408. saltstack/salt
 
 | 属性 | 信息 |
 |---|---|
@@ -243,7 +217,7 @@ Software to automate the management and configuration of infrastructure and appl
 
 ---
 
-### 410. stitionai/devika
+### 409. stitionai/devika
 
 | 属性 | 信息 |
 |---|---|
@@ -269,7 +243,7 @@ Devika 是 Agentic 软件工程师的第一个开源实现。最初是作为 Dev
 
 ---
 
-### 411. sczhou/CodeFormer
+### 410. sczhou/CodeFormer
 
 | 属性 | 信息 |
 |---|---|
@@ -295,7 +269,7 @@ Devika 是 Agentic 软件工程师的第一个开源实现。最初是作为 Dev
 
 ---
 
-### 412. LiLittleCat/awesome-free-chatgpt
+### 411. LiLittleCat/awesome-free-chatgpt
 
 | 属性 | 信息 |
 |---|---|
@@ -321,7 +295,7 @@ Devika 是 Agentic 软件工程师的第一个开源实现。最初是作为 Dev
 
 ---
 
-### 413. openai/gpt-oss
+### 412. openai/gpt-oss
 
 | 属性 | 信息 |
 |---|---|
@@ -347,7 +321,7 @@ gpt-oss-120b 和 gpt-oss-20b 是 OpenAI 的两个开放权重语言模型
 
 ---
 
-### 414. eriklindernoren/PyTorch-GAN
+### 413. eriklindernoren/PyTorch-GAN
 
 | 属性 | 信息 |
 |---|---|
@@ -373,7 +347,7 @@ PyTorch implementations of Generative Adversarial Networks.
 
 ---
 
-### 415. camel-ai/owl
+### 414. camel-ai/owl
 
 | 属性 | 信息 |
 |---|---|
@@ -399,7 +373,7 @@ PyTorch implementations of Generative Adversarial Networks.
 
 ---
 
-### 416. marimo-team/marimo
+### 415. marimo-team/marimo
 
 | 属性 | 信息 |
 |---|---|
@@ -425,7 +399,7 @@ Python 的反应式笔记本 — 运行可重复的实验，使用 SQL 查询，
 
 ---
 
-### 417. agent0ai/agent-zero
+### 416. agent0ai/agent-zero
 
 | 属性 | 信息 |
 |---|---|
@@ -451,7 +425,7 @@ Agent Zero AI framework
 
 ---
 
-### 418. ipython/ipython
+### 417. ipython/ipython
 
 | 属性 | 信息 |
 |---|---|
@@ -477,7 +451,7 @@ IPython 本身的官方存储库。 IPython 组织中的其他存储库包含网
 
 ---
 
-### 419. datalab-to/surya
+### 418. datalab-to/surya
 
 | 属性 | 信息 |
 |---|---|
@@ -503,7 +477,7 @@ OCR、布局分析、阅读顺序、90 多种语言的表格识别
 
 ---
 
-### 420. openai/evals
+### 419. openai/evals
 
 | 属性 | 信息 |
 |---|---|
@@ -529,7 +503,7 @@ Evals 是一个用于评估LLM和LLM系统的框架，也是一个开源基准�
 
 ---
 
-### 421. huggingface/sentence-transformers
+### 420. huggingface/sentence-transformers
 
 | 属性 | 信息 |
 |---|---|
@@ -555,7 +529,7 @@ State-of-the-Art Embeddings, Retrieval, and Reranking
 
 ---
 
-### 422. eosphoros-ai/DB-GPT
+### 421. eosphoros-ai/DB-GPT
 
 | 属性 | 信息 |
 |---|---|
@@ -581,7 +555,7 @@ open-source agentic AI data assistant for the next generation of AI + Data produ
 
 ---
 
-### 423. scipy/scipy
+### 422. scipy/scipy
 
 | 属性 | 信息 |
 |---|---|
@@ -607,7 +581,7 @@ SciPy 库主存储库
 
 ---
 
-### 424. anthropics/knowledge-work-plugins
+### 423. anthropics/knowledge-work-plugins
 
 | 属性 | 信息 |
 |---|---|
@@ -633,7 +607,7 @@ Open source repository of plugins primarily intended for knowledge workers to us
 
 ---
 
-### 425. plotly/plotly.py
+### 424. plotly/plotly.py
 
 | 属性 | 信息 |
 |---|---|
@@ -659,7 +633,7 @@ Python 的交互式图形库：sparkles：
 
 ---
 
-### 426. tensorflow/tensor2tensor
+### 425. tensorflow/tensor2tensor
 
 | 属性 | 信息 |
 |---|---|
@@ -685,7 +659,7 @@ Library of deep learning models and datasets designed to make deep learning more
 
 ---
 
-### 427. piskvorky/gensim
+### 426. piskvorky/gensim
 
 | 属性 | 信息 |
 |---|---|
@@ -711,7 +685,7 @@ Topic Modelling for Humans
 
 ---
 
-### 428. huggingface/trl
+### 427. huggingface/trl
 
 | 属性 | 信息 |
 |---|---|
@@ -737,7 +711,7 @@ Train transformer language models with reinforcement learning.
 
 ---
 
-### 429. alievk/avatarify-python
+### 428. alievk/avatarify-python
 
 | 属性 | 信息 |
 |---|---|
@@ -763,7 +737,7 @@ Zoom、Skype 和其他视频会议应用程序的头像。
 
 ---
 
-### 430. SWE-agent/SWE-agent
+### 429. SWE-agent/SWE-agent
 
 | 属性 | 信息 |
 |---|---|
@@ -789,7 +763,7 @@ SWE-agent 接收 GitHub 问题并尝试使用您选择的 LM 自动修复它。�
 
 ---
 
-### 431. kaixindelele/ChatPaper
+### 430. kaixindelele/ChatPaper
 
 | 属性 | 信息 |
 |---|---|
@@ -813,7 +787,7 @@ Use ChatGPT to summarize the arXiv papers. 全流程加速科研，利用chatgpt
 
 ---
 
-### 432. sympy/sympy
+### 431. sympy/sympy
 
 | 属性 | 信息 |
 |---|---|
@@ -839,7 +813,7 @@ A computer algebra system written in pure Python
 
 ---
 
-### 433. smicallef/spiderfoot
+### 432. smicallef/spiderfoot
 
 | 属性 | 信息 |
 |---|---|
@@ -865,7 +839,7 @@ SpiderFoot 自动化 OSINT 以获取威胁情报并绘制攻击面图。
 
 ---
 
-### 434. NVIDIA/Megatron-LM
+### 433. NVIDIA/Megatron-LM
 
 | 属性 | 信息 |
 |---|---|
@@ -891,7 +865,7 @@ Ongoing research training transformer models at scale
 
 ---
 
-### 435. joke2k/faker
+### 434. joke2k/faker
 
 | 属性 | 信息 |
 |---|---|
@@ -917,7 +891,7 @@ Faker 是一个为你生成假数据的 Python 包。
 
 ---
 
-### 436. jantic/DeOldify
+### 435. jantic/DeOldify
 
 | 属性 | 信息 |
 |---|---|
@@ -943,7 +917,7 @@ A Deep Learning based project for colorizing and restoring old images (and video
 
 ---
 
-### 437. spotify/luigi
+### 436. spotify/luigi
 
 | 属性 | 信息 |
 |---|---|
@@ -969,7 +943,7 @@ Luigi 是一个 Python 模块，可帮助您构建复杂的批处理作业管道
 
 ---
 
-### 438. trekhleb/learn-python
+### 437. trekhleb/learn-python
 
 | 属性 | 信息 |
 |---|---|
@@ -995,7 +969,7 @@ Luigi 是一个 Python 模块，可帮助您构建复杂的批处理作业管道
 
 ---
 
-### 439. NVIDIA-NeMo/NeMo
+### 438. NVIDIA-NeMo/NeMo
 
 | 属性 | 信息 |
 |---|---|
@@ -1021,7 +995,7 @@ A scalable generative AI framework built for researchers and developers working 
 
 ---
 
-### 440. Avaiga/taipy
+### 439. Avaiga/taipy
 
 | 属性 | 信息 |
 |---|---|
@@ -1047,7 +1021,7 @@ Turns Data and AI algorithms into production-ready web applications in no time.
 
 ---
 
-### 441. Evil0ctal/Douyin_TikTok_Download_API
+### 440. Evil0ctal/Douyin_TikTok_Download_API
 
 | 属性 | 信息 |
 |---|---|
@@ -1071,7 +1045,7 @@ Turns Data and AI algorithms into production-ready web applications in no time.
 
 ---
 
-### 442. networkx/networkx
+### 441. networkx/networkx
 
 | 属性 | 信息 |
 |---|---|
@@ -1097,7 +1071,7 @@ Python 中的网络分析
 
 ---
 
-### 443. agentskills/agentskills
+### 442. agentskills/agentskills
 
 | 属性 | 信息 |
 |---|---|
@@ -1123,7 +1097,7 @@ agent skill规范和文档
 
 ---
 
-### 444. binux/pyspider
+### 443. binux/pyspider
 
 | 属性 | 信息 |
 |---|---|
@@ -1149,7 +1123,7 @@ A Powerful Spider(Web Crawler) System in Python.
 
 ---
 
-### 445. titanwings/colleague-skill
+### 444. titanwings/colleague-skill
 
 | 属性 | 信息 |
 |---|---|
@@ -1175,7 +1149,7 @@ A Powerful Spider(Web Crawler) System in Python.
 
 ---
 
-### 446. unifyai/ivy
+### 445. unifyai/ivy
 
 | 属性 | 信息 |
 |---|---|
@@ -1201,7 +1175,7 @@ Convert Machine Learning Code Between Frameworks
 
 ---
 
-### 447. nari-labs/dia
+### 446. nari-labs/dia
 
 | 属性 | 信息 |
 |---|---|
@@ -1227,7 +1201,7 @@ A TTS model capable of generating ultra-realistic dialogue in one pass.
 
 ---
 
-### 448. chidiwilliams/buzz
+### 447. chidiwilliams/buzz
 
 | 属性 | 信息 |
 |---|---|
@@ -1253,7 +1227,7 @@ Buzz 可在您的个人计算机上离线转录和翻译音频。由 OpenAI 的 
 
 ---
 
-### 449. comet-ml/opik
+### 448. comet-ml/opik
 
 | 属性 | 信息 |
 |---|---|
@@ -1279,7 +1253,7 @@ Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic wor
 
 ---
 
-### 450. miloyip/game-programmer
+### 449. miloyip/game-programmer
 
 | 属性 | 信息 |
 |---|---|
@@ -1305,7 +1279,7 @@ A Study Path for Game Programmer
 
 ---
 
-### 451. ymcui/Chinese-LLaMA-Alpaca
+### 450. ymcui/Chinese-LLaMA-Alpaca
 
 | 属性 | 信息 |
 |---|---|
@@ -1331,7 +1305,7 @@ A Study Path for Game Programmer
 
 ---
 
-### 452. ddbourgin/numpy-ml
+### 451. ddbourgin/numpy-ml
 
 | 属性 | 信息 |
 |---|---|
@@ -1357,7 +1331,7 @@ Machine learning, in numpy
 
 ---
 
-### 453. Rapptz/discord.py
+### 452. Rapptz/discord.py
 
 | 属性 | 信息 |
 |---|---|
@@ -1383,7 +1357,7 @@ An API wrapper for Discord written in Python.
 
 ---
 
-### 454. jupyter/jupyter
+### 453. jupyter/jupyter
 
 | 属性 | 信息 |
 |---|---|
@@ -1409,7 +1383,7 @@ Jupyter metapackage for installation and documentation
 
 ---
 
-### 455. DrewThomasson/ebook2audiobook
+### 454. DrewThomasson/ebook2audiobook
 
 | 属性 | 信息 |
 |---|---|
@@ -1435,7 +1409,7 @@ Generate audiobooks from e-books, voice cloning & 1158+ languages!
 
 ---
 
-### 456. ShangtongZhang/reinforcement-learning-an-introduction
+### 455. ShangtongZhang/reinforcement-learning-an-introduction
 
 | 属性 | 信息 |
 |---|---|
@@ -1461,7 +1435,7 @@ Python Implementation of Reinforcement Learning: An Introduction
 
 ---
 
-### 457. Alibaba-NLP/DeepResearch
+### 456. Alibaba-NLP/DeepResearch
 
 | 属性 | 信息 |
 |---|---|
@@ -1487,7 +1461,7 @@ Tongyi Deep Research, the Leading Open-source Deep Research Agent
 
 ---
 
-### 458. mxrch/GHunt
+### 457. mxrch/GHunt
 
 | 属性 | 信息 |
 |---|---|
@@ -1513,7 +1487,7 @@ Tongyi Deep Research, the Leading Open-source Deep Research Agent
 
 ---
 
-### 459. lss233/kirara-ai
+### 458. lss233/kirara-ai
 
 | 属性 | 信息 |
 |---|---|
@@ -1539,7 +1513,7 @@ Tongyi Deep Research, the Leading Open-source Deep Research Agent
 
 ---
 
-### 460. KlingAIResearch/LivePortrait
+### 459. KlingAIResearch/LivePortrait
 
 | 属性 | 信息 |
 |---|---|
@@ -1565,7 +1539,7 @@ Bring portraits to life!
 
 ---
 
-### 461. waditu/tushare
+### 460. waditu/tushare
 
 | 属性 | 信息 |
 |---|---|
@@ -1591,7 +1565,7 @@ TuShare是一款爬取中概股历史数据的工具
 
 ---
 
-### 462. fortra/impacket
+### 461. fortra/impacket
 
 | 属性 | 信息 |
 |---|---|
@@ -1617,7 +1591,7 @@ Impacket 是用于处理网络协议的 Python 类的集合。
 
 ---
 
-### 463. raga-ai-hub/RagaAI-Catalyst
+### 462. raga-ai-hub/RagaAI-Catalyst
 
 | 属性 | 信息 |
 |---|---|
@@ -1643,7 +1617,7 @@ Python SDK for Agent AI Observability, Monitoring and Evaluation Framework. Incl
 
 ---
 
-### 464. cvat-ai/cvat
+### 463. cvat-ai/cvat
 
 | 属性 | 信息 |
 |---|---|
@@ -1669,7 +1643,7 @@ Computer Vision Annotation Tool (CVAT) is a leading platform for building high-q
 
 ---
 
-### 465. MatrixTM/MHDDoS
+### 464. MatrixTM/MHDDoS
 
 | 属性 | 信息 |
 |---|---|
@@ -1695,7 +1669,7 @@ Best DDoS Attack Script  Python3, (Cyber / DDos) Attack With 56 Methods
 
 ---
 
-### 466. wkentaro/labelme
+### 465. wkentaro/labelme
 
 | 属性 | 信息 |
 |---|---|
@@ -1721,7 +1695,7 @@ Image annotation with Python. Supports polygon, rectangle, circle, line, point, 
 
 ---
 
-### 467. anthropics/claude-quickstarts
+### 466. anthropics/claude-quickstarts
 
 | 属性 | 信息 |
 |---|---|
@@ -1747,7 +1721,7 @@ A collection of projects designed to help developers quickly get started with bu
 
 ---
 
-### 468. reddit-archive/reddit
+### 467. reddit-archive/reddit
 
 | 属性 | 信息 |
 |---|---|
@@ -1773,7 +1747,7 @@ historical code from reddit.com
 
 ---
 
-### 469. agentscope-ai/QwenPaw
+### 468. agentscope-ai/QwenPaw
 
 | 属性 | 信息 |
 |---|---|
@@ -1799,7 +1773,7 @@ Your Personal AI Assistant; easy to install, deploy on your own machine or on th
 
 ---
 
-### 470. state-spaces/mamba
+### 469. state-spaces/mamba
 
 | 属性 | 信息 |
 |---|---|
@@ -1825,7 +1799,7 @@ Mamba SSM architecture
 
 ---
 
-### 471. sanic-org/sanic
+### 470. sanic-org/sanic
 
 | 属性 | 信息 |
 |---|---|
@@ -1851,7 +1825,7 @@ Mamba SSM architecture
 
 ---
 
-### 472. jianchang512/pyvideotrans
+### 471. jianchang512/pyvideotrans
 
 | 属性 | 信息 |
 |---|---|
@@ -1877,7 +1851,7 @@ Translate the video from one language to another and embed dubbing & subtitles.
 
 ---
 
-### 473. davidsandberg/facenet
+### 472. davidsandberg/facenet
 
 | 属性 | 信息 |
 |---|---|
@@ -1903,7 +1877,7 @@ Face recognition using Tensorflow
 
 ---
 
-### 474. deepseek-ai/Janus
+### 473. deepseek-ai/Janus
 
 | 属性 | 信息 |
 |---|---|
@@ -1929,7 +1903,7 @@ Janus 系列：统一多模态理解和生成模型
 
 ---
 
-### 475. fastapi/typer
+### 474. fastapi/typer
 
 | 属性 | 信息 |
 |---|---|
@@ -1955,7 +1929,7 @@ Typer，构建出色的 CLI。易于编码。基于 Python 类型提示。
 
 ---
 
-### 476. tirth8205/code-review-graph
+### 475. tirth8205/code-review-graph
 
 | 属性 | 信息 |
 |---|---|
@@ -1981,7 +1955,7 @@ MCP 和 CLI 的本地优先代码智能图。构建代码库的持久地图，�
 
 ---
 
-### 477. arc53/DocsGPT
+### 476. arc53/DocsGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -2007,7 +1981,7 @@ Private AI platform for agents, assistants and enterprise search. Built-in Agent
 
 ---
 
-### 478. pyscript/pyscript
+### 477. pyscript/pyscript
 
 | 属性 | 信息 |
 |---|---|
@@ -2033,7 +2007,7 @@ An open source platform for Python in the browser. https://pyscript.net Docs: ht
 
 ---
 
-### 479. MustardChef/WSABuilds
+### 478. MustardChef/WSABuilds
 
 | 属性 | 信息 |
 |---|---|
@@ -2059,7 +2033,7 @@ Run Windows Subsystem For Android on your Windows 10 and Windows 11 PC using pre
 
 ---
 
-### 480. RunaCapital/awesome-oss-alternatives
+### 479. RunaCapital/awesome-oss-alternatives
 
 | 属性 | 信息 |
 |---|---|
@@ -2085,7 +2059,7 @@ Awesome list of open-source startup alternatives to well-known SaaS products �
 
 ---
 
-### 481. Kr1s77/awesome-python-login-model
+### 480. Kr1s77/awesome-python-login-model
 
 | 属性 | 信息 |
 |---|---|
@@ -2109,7 +2083,7 @@ Awesome list of open-source startup alternatives to well-known SaaS products �
 
 ---
 
-### 482. Mikubill/sd-webui-controlnet
+### 481. Mikubill/sd-webui-controlnet
 
 | 属性 | 信息 |
 |---|---|
@@ -2135,7 +2109,7 @@ ControlNet 的 WebUI 扩展
 
 ---
 
-### 483. TransformerOptimus/SuperAGI
+### 482. TransformerOptimus/SuperAGI
 
 | 属性 | 信息 |
 |---|---|
@@ -2161,7 +2135,7 @@ ControlNet 的 WebUI 扩展
 
 ---
 
-### 484. MorvanZhou/tutorials
+### 483. MorvanZhou/tutorials
 
 | 属性 | 信息 |
 |---|---|
@@ -2185,7 +2159,7 @@ ControlNet 的 WebUI 扩展
 
 ---
 
-### 485. pydantic/pydantic-ai
+### 484. pydantic/pydantic-ai
 
 | 属性 | 信息 |
 |---|---|
@@ -2211,7 +2185,7 @@ AI 代理框架，Pydantic 方式
 
 ---
 
-### 486. alirezarezvani/claude-skills
+### 485. alirezarezvani/claude-skills
 
 | 属性 | 信息 |
 |---|---|
@@ -2237,7 +2211,7 @@ AI 代理框架，Pydantic 方式
 
 ---
 
-### 487. iperov/DeepFaceLab
+### 486. iperov/DeepFaceLab
 
 | 属性 | 信息 |
 |---|---|
@@ -2263,7 +2237,7 @@ DeepFaceLab 是用于创建深度伪造品的领先软件。
 
 ---
 
-### 488. openai/tiktoken
+### 487. openai/tiktoken
 
 | 属性 | 信息 |
 |---|---|
@@ -2289,7 +2263,7 @@ tiktoken 是一种快速 BPE 标记器，可与 OpenAI 模型一起使用。
 
 ---
 
-### 489. ansible/awx
+### 488. ansible/awx
 
 | 属性 | 信息 |
 |---|---|
@@ -2315,7 +2289,7 @@ AWX 提供基于 Web 的用户界面、REST API 和构建在 Ansible 之上的�
 
 ---
 
-### 490. gunthercox/ChatterBot
+### 489. gunthercox/ChatterBot
 
 | 属性 | 信息 |
 |---|---|
@@ -2341,7 +2315,7 @@ ChatterBot 是一个机器学习、对话式对话引擎，用于创建聊天机
 
 ---
 
-### 491. mikf/gallery-dl
+### 490. mikf/gallery-dl
 
 | 属性 | 信息 |
 |---|---|
@@ -2367,7 +2341,7 @@ Command-line program to download image galleries and collections from several im
 
 ---
 
-### 492. dabeaz-course/practical-python
+### 491. dabeaz-course/practical-python
 
 | 属性 | 信息 |
 |---|---|
@@ -2393,7 +2367,7 @@ Practical Python Programming (course by @dabeaz)
 
 ---
 
-### 493. topoteretes/cognee
+### 492. topoteretes/cognee
 
 | 属性 | 信息 |
 |---|---|
@@ -2419,7 +2393,7 @@ Memory platform for AI Agents in 6 lines of code
 
 ---
 
-### 494. rsms/inter
+### 493. rsms/inter
 
 | 属性 | 信息 |
 |---|---|
@@ -2445,7 +2419,7 @@ Inter 字体系列
 
 ---
 
-### 495. emcie-co/parlant
+### 494. emcie-co/parlant
 
 | 属性 | 信息 |
 |---|---|
@@ -2471,7 +2445,7 @@ Build reliable customer-facing AI agents with Parlant: an interaction control ha
 
 ---
 
-### 496. twintproject/twint
+### 495. twintproject/twint
 
 | 属性 | 信息 |
 |---|---|
@@ -2497,7 +2471,7 @@ An advanced Twitter scraping & OSINT tool written in Python that doesn't use Twi
 
 ---
 
-### 497. hect0x7/JMComic-Crawler-Python
+### 496. hect0x7/JMComic-Crawler-Python
 
 | 属性 | 信息 |
 |---|---|
@@ -2521,7 +2495,7 @@ Python API for JMComic | 提供Python API访问禁漫天堂，同时支持网页
 
 ---
 
-### 498. dortania/OpenCore-Legacy-Patcher
+### 497. dortania/OpenCore-Legacy-Patcher
 
 | 属性 | 信息 |
 |---|---|
@@ -2547,7 +2521,7 @@ Experience macOS just like before
 
 ---
 
-### 499. xming521/WeClone
+### 498. xming521/WeClone
 
 | 属性 | 信息 |
 |---|---|
@@ -2573,7 +2547,7 @@ Experience macOS just like before
 
 ---
 
-### 500. OpenEthan/SMSBoom
+### 499. OpenEthan/SMSBoom
 
 | 属性 | 信息 |
 |---|---|
@@ -2596,6 +2570,32 @@ SMSBoom - 弃用：由于司法原因，存储库已被暂停！
 
 
 **Topics**：deprecated
+
+---
+
+### 500. Wan-Video/Wan2.1
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/Wan-Video/Wan2.1](https://github.com/Wan-Video/Wan2.1) |
+| ⭐ Stars | 16181 |
+| 🍴 Forks | 2805 |
+| 👀 Watchers | 16181 |
+| 📝 Open Issues | 361 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2025-02-25 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+Wan: Open and Advanced Large-Scale Video Generative Models
+
+**中文简介**：
+Wan：开放且先进的大规模视频生成模型
+
+
+**Topics**：aigc, videogeneration
 
 ---
 

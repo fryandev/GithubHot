@@ -1,41 +1,15 @@
 # ⭐ 热门 - 第 96 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 96/123 页）
 
 ## 项目列表
 
 
-### 9501. google/gumbo-parser
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/google/gumbo-parser](https://github.com/google/gumbo-parser) |
-| ⭐ Stars | 5188 |
-| 🍴 Forks | 663 |
-| 👀 Watchers | 5188 |
-| 📝 Open Issues | 23 |
-| 💻 主语言 | HTML |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2013-08-02 |
-| 🔄 最后更新 | 2026-05-31 |
-| 📜 License | Apache-2.0 |
-
-**简介**：
-An HTML5 parsing library in pure C99
-
-**中文简介**：
-纯C99的HTML5解析库
-
-
-**Topics**：-
-
----
-
-### 9502. HuolalaTech/page-spy-web
+### 9501. HuolalaTech/page-spy-web
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ A remote debugging platform you'll definitely find useful. Lightweight, cross-pl
 
 ---
 
-### 9503. UnigramDev/Unigram
+### 9502. UnigramDev/Unigram
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ Windows 版电报
 
 ---
 
-### 9504. lni/dragonboat
+### 9503. lni/dragonboat
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ Go 中功能完整且高性能的多组 Raft 库。
 
 ---
 
-### 9505. eggswift/ESTabBarController
+### 9504. eggswift/ESTabBarController
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ Go 中功能完整且高性能的多组 Raft 库。
 
 ---
 
-### 9506. yonggekkk/warp-yg
+### 9505. yonggekkk/warp-yg
 
 | 属性 | 信息 |
 |---|---|
@@ -163,7 +137,7 @@ warp多功能一键脚本，支持warp-go与wgcf切换，无限生成warp配置�
 
 ---
 
-### 9507. developersdigest/llm-answer-engine
+### 9506. developersdigest/llm-answer-engine
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +163,7 @@ Perplexity Inspired Answer Engine
 
 ---
 
-### 9508. imagemin/imagemin
+### 9507. imagemin/imagemin
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +189,7 @@ Minify images seamlessly
 
 ---
 
-### 9509. xjasonlyu/tun2socks
+### 9508. xjasonlyu/tun2socks
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +215,7 @@ tun2socks - 由 gVisor TCP/IP 堆栈提供支持
 
 ---
 
-### 9510. clown-coding/vpn
+### 9509. clown-coding/vpn
 
 | 属性 | 信息 |
 |---|---|
@@ -265,7 +239,7 @@ tun2socks - 由 gVisor TCP/IP 堆栈提供支持
 
 ---
 
-### 9511. joshuaclayton/blueprint-css
+### 9510. joshuaclayton/blueprint-css
 
 | 属性 | 信息 |
 |---|---|
@@ -291,7 +265,7 @@ A CSS framework that aims to cut down on your CSS development time
 
 ---
 
-### 9512. DiUS/java-faker
+### 9511. DiUS/java-faker
 
 | 属性 | 信息 |
 |---|---|
@@ -317,7 +291,7 @@ Brings the popular ruby faker gem to Java
 
 ---
 
-### 9513. nginx/unit
+### 9512. nginx/unit
 
 | 属性 | 信息 |
 |---|---|
@@ -343,7 +317,7 @@ NGINX Unit - 通用 Web 应用程序服务器 - 一种轻量级、多功能的�
 
 ---
 
-### 9514. laravel/telescope
+### 9513. laravel/telescope
 
 | 属性 | 信息 |
 |---|---|
@@ -369,7 +343,7 @@ Laravel 框架的优雅调试助手。
 
 ---
 
-### 9515. cugu/awesome-forensics
+### 9514. cugu/awesome-forensics
 
 | 属性 | 信息 |
 |---|---|
@@ -395,7 +369,7 @@ Laravel 框架的优雅调试助手。
 
 ---
 
-### 9516. obfuscator-llvm/obfuscator
+### 9515. obfuscator-llvm/obfuscator
 
 | 属性 | 信息 |
 |---|---|
@@ -419,7 +393,7 @@ Laravel 框架的优雅调试助手。
 
 ---
 
-### 9517. RitikPatni/Front-End-Web-Development-Resources
+### 9516. RitikPatni/Front-End-Web-Development-Resources
 
 | 属性 | 信息 |
 |---|---|
@@ -445,7 +419,7 @@ This repository contains content which will be helpful in your journey as a fron
 
 ---
 
-### 9518. alangpierce/sucrase
+### 9517. alangpierce/sucrase
 
 | 属性 | 信息 |
 |---|---|
@@ -471,7 +445,7 @@ Super-fast alternative to Babel for when you can target modern JS runtimes
 
 ---
 
-### 9519. tensorflow/rust
+### 9518. tensorflow/rust
 
 | 属性 | 信息 |
 |---|---|
@@ -497,7 +471,7 @@ TensorFlow 的 Rust 语言绑定
 
 ---
 
-### 9520. amundsen-io/amundsen
+### 9519. amundsen-io/amundsen
 
 | 属性 | 信息 |
 |---|---|
@@ -523,7 +497,7 @@ Amundsen 是一款元数据驱动的应用程序，用于提高数据分析师�
 
 ---
 
-### 9521. imoneoi/openchat
+### 9520. imoneoi/openchat
 
 | 属性 | 信息 |
 |---|---|
@@ -549,7 +523,7 @@ OpenChat：利用不完美的数据推进开源语言模型
 
 ---
 
-### 9522. lyst/lightfm
+### 9521. lyst/lightfm
 
 | 属性 | 信息 |
 |---|---|
@@ -575,7 +549,7 @@ LightFM（一种混合推荐算法）的 Python 实现。
 
 ---
 
-### 9523. android10/Android-CleanArchitecture-Kotlin
+### 9522. android10/Android-CleanArchitecture-Kotlin
 
 | 属性 | 信息 |
 |---|---|
@@ -601,7 +575,7 @@ This is a movies sample app in Kotlin, which is part of a serie of blog posts I 
 
 ---
 
-### 9524. antiwork/shortest
+### 9523. antiwork/shortest
 
 | 属性 | 信息 |
 |---|---|
@@ -627,7 +601,7 @@ QA via natural language AI tests
 
 ---
 
-### 9525. seriousm4x/UpSnap
+### 9524. seriousm4x/UpSnap
 
 | 属性 | 信息 |
 |---|---|
@@ -653,7 +627,7 @@ A simple wake on lan web app written with SvelteKit, Go and PocketBase.
 
 ---
 
-### 9526. authlib/authlib
+### 9525. authlib/authlib
 
 | 属性 | 信息 |
 |---|---|
@@ -679,7 +653,7 @@ The ultimate Python library in building OAuth, OpenID Connect clients and server
 
 ---
 
-### 9527. Hufe921/canvas-editor
+### 9526. Hufe921/canvas-editor
 
 | 属性 | 信息 |
 |---|---|
@@ -705,7 +679,7 @@ A Canvas/SVG-based rich text editor
 
 ---
 
-### 9528. remsky/Kokoro-FastAPI
+### 9527. remsky/Kokoro-FastAPI
 
 | 属性 | 信息 |
 |---|---|
@@ -731,7 +705,7 @@ Dockerized FastAPI wrapper for Kokoro-82M text-to-speech model w/multiplatform C
 
 ---
 
-### 9529. mycolorway/simditor
+### 9528. mycolorway/simditor
 
 | 属性 | 信息 |
 |---|---|
@@ -757,7 +731,7 @@ An Easy and Fast WYSIWYG Editor
 
 ---
 
-### 9530. moezbhatti/qksms
+### 9529. moezbhatti/qksms
 
 | 属性 | 信息 |
 |---|---|
@@ -783,7 +757,7 @@ Android 上最漂亮的短信使者
 
 ---
 
-### 9531. goq/telegram-list
+### 9530. goq/telegram-list
 
 | 属性 | 信息 |
 |---|---|
@@ -809,7 +783,7 @@ List of telegram groups, channels & bots // Список интересных г
 
 ---
 
-### 9532. darjun/go-daily-lib
+### 9531. darjun/go-daily-lib
 
 | 属性 | 信息 |
 |---|---|
@@ -833,7 +807,7 @@ Go 每日一库
 
 ---
 
-### 9533. kimlimjustin/xplorer
+### 9532. kimlimjustin/xplorer
 
 | 属性 | 信息 |
 |---|---|
@@ -859,7 +833,7 @@ Xplorer，可定制的现代文件管理器
 
 ---
 
-### 9534. zhanghai/Douya
+### 9533. zhanghai/Douya
 
 | 属性 | 信息 |
 |---|---|
@@ -885,7 +859,7 @@ Xplorer，可定制的现代文件管理器
 
 ---
 
-### 9535. ashnkumar/sketch-code
+### 9534. ashnkumar/sketch-code
 
 | 属性 | 信息 |
 |---|---|
@@ -911,7 +885,7 @@ Keras 模型从手绘网站模型生成 HTML 代码。为绘制的源图像实�
 
 ---
 
-### 9536. biliup/biliup
+### 9535. biliup/biliup
 
 | 属性 | 信息 |
 |---|---|
@@ -935,7 +909,7 @@ Keras 模型从手绘网站模型生成 HTML 代码。为绘制的源图像实�
 
 ---
 
-### 9537. brunosimon/folio-2019
+### 9536. brunosimon/folio-2019
 
 | 属性 | 信息 |
 |---|---|
@@ -959,7 +933,7 @@ Keras 模型从手绘网站模型生成 HTML 代码。为绘制的源图像实�
 
 ---
 
-### 9538. ng-alain/ng-alain
+### 9537. ng-alain/ng-alain
 
 | 属性 | 信息 |
 |---|---|
@@ -985,7 +959,7 @@ NG-ZORRO管理面板前端框架
 
 ---
 
-### 9539. quantopian/alphalens
+### 9538. quantopian/alphalens
 
 | 属性 | 信息 |
 |---|---|
@@ -1011,7 +985,7 @@ Performance analysis of predictive (alpha) stock factors
 
 ---
 
-### 9540. dylang/shortid
+### 9539. dylang/shortid
 
 | 属性 | 信息 |
 |---|---|
@@ -1037,7 +1011,7 @@ Short id generator. Url-friendly. Non-predictable. Cluster-compatible.
 
 ---
 
-### 9541. emailmonday/Cerberus
+### 9540. emailmonday/Cerberus
 
 | 属性 | 信息 |
 |---|---|
@@ -1063,7 +1037,7 @@ A few simple, but solid patterns for responsive HTML email templates and newslet
 
 ---
 
-### 9542. NaoTu/DesktopNaotu
+### 9541. NaoTu/DesktopNaotu
 
 | 属性 | 信息 |
 |---|---|
@@ -1089,7 +1063,7 @@ A few simple, but solid patterns for responsive HTML email templates and newslet
 
 ---
 
-### 9543. nadbm/react-datasheet
+### 9542. nadbm/react-datasheet
 
 | 属性 | 信息 |
 |---|---|
@@ -1115,7 +1089,7 @@ React 类似 Excel 的数据网格（表）组件
 
 ---
 
-### 9544. pardom-zz/ActiveAndroid
+### 9543. pardom-zz/ActiveAndroid
 
 | 属性 | 信息 |
 |---|---|
@@ -1141,7 +1115,7 @@ Active record style SQLite persistence for Android
 
 ---
 
-### 9545. formtastic/formtastic
+### 9544. formtastic/formtastic
 
 | 属性 | 信息 |
 |---|---|
@@ -1167,7 +1141,7 @@ A Rails form builder plugin with semantically rich and accessible markup.
 
 ---
 
-### 9546. Giskard-AI/giskard-oss
+### 9545. Giskard-AI/giskard-oss
 
 | 属性 | 信息 |
 |---|---|
@@ -1193,7 +1167,7 @@ A Rails form builder plugin with semantically rich and accessible markup.
 
 ---
 
-### 9547. iCSToCS/CSBook
+### 9546. iCSToCS/CSBook
 
 | 属性 | 信息 |
 |---|---|
@@ -1217,7 +1191,7 @@ A Rails form builder plugin with semantically rich and accessible markup.
 
 ---
 
-### 9548. paulirish/dotfiles
+### 9547. paulirish/dotfiles
 
 | 属性 | 信息 |
 |---|---|
@@ -1243,7 +1217,7 @@ paul 的 Fish、bash、git 等配置文件。好东西。
 
 ---
 
-### 9549. getbem/getbem.github.io
+### 9548. getbem/getbem.github.io
 
 | 属性 | 信息 |
 |---|---|
@@ -1269,7 +1243,7 @@ Get BEM to all people in simplest way
 
 ---
 
-### 9550. sacridini/Awesome-Geospatial
+### 9549. sacridini/Awesome-Geospatial
 
 | 属性 | 信息 |
 |---|---|
@@ -1295,7 +1269,7 @@ Long list of geospatial tools and resources
 
 ---
 
-### 9551. rmcrackan/Libation
+### 9550. rmcrackan/Libation
 
 | 属性 | 信息 |
 |---|---|
@@ -1321,7 +1295,7 @@ Libation: Liberate your Library
 
 ---
 
-### 9552. session-replay-tools/tcpcopy
+### 9551. session-replay-tools/tcpcopy
 
 | 属性 | 信息 |
 |---|---|
@@ -1347,7 +1321,7 @@ An online request replication and TCP stream replay tool, ideal for real testing
 
 ---
 
-### 9553. tonhowtf/omniget
+### 9552. tonhowtf/omniget
 
 | 属性 | 信息 |
 |---|---|
@@ -1373,7 +1347,7 @@ Open-source desktop app for downloading, organizing and studying media. Native c
 
 ---
 
-### 9554. typicode/jsonplaceholder
+### 9553. typicode/jsonplaceholder
 
 | 属性 | 信息 |
 |---|---|
@@ -1399,7 +1373,7 @@ A simple online fake REST API server
 
 ---
 
-### 9555. ChanChiChoi/awesome-Face_Recognition
+### 9554. ChanChiChoi/awesome-Face_Recognition
 
 | 属性 | 信息 |
 |---|---|
@@ -1425,7 +1399,7 @@ papers about Face Detection; Face Alignment; Face Recognition && Face Identifica
 
 ---
 
-### 9556. Flipkart/recyclerlistview
+### 9555. Flipkart/recyclerlistview
 
 | 属性 | 信息 |
 |---|---|
@@ -1451,7 +1425,7 @@ React Native 和 Web 的高性能列表视图！
 
 ---
 
-### 9557. ant-design/x
+### 9556. ant-design/x
 
 | 属性 | 信息 |
 |---|---|
@@ -1477,7 +1451,7 @@ Craft AI-driven interface effortlessly🤖
 
 ---
 
-### 9558. sylar-yin/sylar
+### 9557. sylar-yin/sylar
 
 | 属性 | 信息 |
 |---|---|
@@ -1501,7 +1475,7 @@ C++高性能分布式服务器框架,webserver,websocket server,自定义tcp_ser
 
 ---
 
-### 9559. holaboss-ai/holaOS
+### 9558. holaboss-ai/holaOS
 
 | 属性 | 信息 |
 |---|---|
@@ -1527,7 +1501,7 @@ Your super agent for work: local-first, learn your working context in mins and n
 
 ---
 
-### 9560. dmunozv04/iSponsorBlockTV
+### 9559. dmunozv04/iSponsorBlockTV
 
 | 属性 | 信息 |
 |---|---|
@@ -1553,7 +1527,7 @@ SponsorBlock client for all YouTube TV clients.
 
 ---
 
-### 9561. awslabs/mountpoint-s3
+### 9560. awslabs/mountpoint-s3
 
 | 属性 | 信息 |
 |---|---|
@@ -1579,7 +1553,7 @@ A simple, high-throughput file client for mounting an Amazon S3 bucket as a loca
 
 ---
 
-### 9562. shakacode/react_on_rails
+### 9561. shakacode/react_on_rails
 
 | 属性 | 信息 |
 |---|---|
@@ -1605,7 +1579,7 @@ React + Webpack + Rails 的集成，包括 React 的服务器端渲染，可实�
 
 ---
 
-### 9563. ptitSeb/box64
+### 9562. ptitSeb/box64
 
 | 属性 | 信息 |
 |---|---|
@@ -1631,7 +1605,7 @@ Box64 - Linux 用户空间 x86_64 模拟器，针对 ARM64、RV64 和 LoongArch 
 
 ---
 
-### 9564. slim-template/slim
+### 9563. slim-template/slim
 
 | 属性 | 信息 |
 |---|---|
@@ -1657,7 +1631,7 @@ Slim 是一种模板语言，其目标是将语法减少到基本部分而不变
 
 ---
 
-### 9565. Disassembler0/Win10-Initial-Setup-Script
+### 9564. Disassembler0/Win10-Initial-Setup-Script
 
 | 属性 | 信息 |
 |---|---|
@@ -1683,7 +1657,7 @@ PowerShell script for automation of routine tasks done after fresh installations
 
 ---
 
-### 9566. c3lang/c3c
+### 9565. c3lang/c3c
 
 | 属性 | 信息 |
 |---|---|
@@ -1709,7 +1683,7 @@ C3语言的编译器
 
 ---
 
-### 9567. ConsenSys-archive/ganache-ui
+### 9566. ConsenSys-archive/ganache-ui
 
 | 属性 | 信息 |
 |---|---|
@@ -1735,7 +1709,7 @@ Personal blockchain for Ethereum development
 
 ---
 
-### 9568. fikovnik/ShiftIt
+### 9567. fikovnik/ShiftIt
 
 | 属性 | 信息 |
 |---|---|
@@ -1761,7 +1735,7 @@ Managing windows size and position in OSX
 
 ---
 
-### 9569. Ridter/Intranet_Penetration_Tips
+### 9568. Ridter/Intranet_Penetration_Tips
 
 | 属性 | 信息 |
 |---|---|
@@ -1785,7 +1759,7 @@ Managing windows size and position in OSX
 
 ---
 
-### 9570. onqtam/awesome-cmake
+### 9569. onqtam/awesome-cmake
 
 | 属性 | 信息 |
 |---|---|
@@ -1811,7 +1785,7 @@ A curated list of awesome CMake resources, scripts, modules and examples.
 
 ---
 
-### 9571. sger/RustBooks
+### 9570. sger/RustBooks
 
 | 属性 | 信息 |
 |---|---|
@@ -1837,7 +1811,7 @@ Rust 书籍列表
 
 ---
 
-### 9572. ShameCom/ShameCom
+### 9571. ShameCom/ShameCom
 
 | 属性 | 信息 |
 |---|---|
@@ -1861,7 +1835,7 @@ Rust 书籍列表
 
 ---
 
-### 9573. flosse/rust-web-framework-comparison
+### 9572. flosse/rust-web-framework-comparison
 
 | 属性 | 信息 |
 |---|---|
@@ -1887,7 +1861,7 @@ A comparison of some web frameworks and libs written in Rust
 
 ---
 
-### 9574. kucherenko/jscpd
+### 9573. kucherenko/jscpd
 
 | 属性 | 信息 |
 |---|---|
@@ -1913,7 +1887,7 @@ Copy/paste detector for programming source code, supports 223 formats. AI-ready 
 
 ---
 
-### 9575. satnaing/astro-paper
+### 9574. satnaing/astro-paper
 
 | 属性 | 信息 |
 |---|---|
@@ -1939,7 +1913,7 @@ A minimal, accessible and SEO-friendly Astro blog theme.
 
 ---
 
-### 9576. treeverse/lakeFS
+### 9575. treeverse/lakeFS
 
 | 属性 | 信息 |
 |---|---|
@@ -1965,7 +1939,7 @@ LakeFS - 数据湖的数据版本控制 | Git 获取数据
 
 ---
 
-### 9577. Slackadays/Clipboard
+### 9576. Slackadays/Clipboard
 
 | 属性 | 信息 |
 |---|---|
@@ -1991,7 +1965,7 @@ LakeFS - 数据湖的数据版本控制 | Git 获取数据
 
 ---
 
-### 9578. R3nzTheCodeGOD/R3nzSkin
+### 9577. R3nzTheCodeGOD/R3nzSkin
 
 | 属性 | 信息 |
 |---|---|
@@ -2017,7 +1991,7 @@ Skin changer for League of Legends (LOL)
 
 ---
 
-### 9579. MediaBrowser/Emby
+### 9578. MediaBrowser/Emby
 
 | 属性 | 信息 |
 |---|---|
@@ -2043,7 +2017,7 @@ Emby Server 是一款个人媒体服务器，几乎所有设备上都有应用�
 
 ---
 
-### 9580. Docile-Alligator/Infinity-For-Reddit
+### 9579. Docile-Alligator/Infinity-For-Reddit
 
 | 属性 | 信息 |
 |---|---|
@@ -2069,7 +2043,7 @@ A Reddit client for Android
 
 ---
 
-### 9581. 0xeb/TheBigPromptLibrary
+### 9580. 0xeb/TheBigPromptLibrary
 
 | 属性 | 信息 |
 |---|---|
@@ -2095,7 +2069,7 @@ A collection of prompts, system prompts and LLM instructions
 
 ---
 
-### 9582. fengshao1227/ccg-workflow
+### 9581. fengshao1227/ccg-workflow
 
 | 属性 | 信息 |
 |---|---|
@@ -2119,7 +2093,7 @@ A collection of prompts, system prompts and LLM instructions
 
 ---
 
-### 9583. Dr-TSNG/Hide-My-Applist
+### 9582. Dr-TSNG/Hide-My-Applist
 
 | 属性 | 信息 |
 |---|---|
@@ -2145,7 +2119,7 @@ An Xposed module to intercept applist detections
 
 ---
 
-### 9584. googleapis/google-api-go-client
+### 9583. googleapis/google-api-go-client
 
 | 属性 | 信息 |
 |---|---|
@@ -2171,7 +2145,7 @@ Auto-generated Google APIs for Go.
 
 ---
 
-### 9585. brentvollebregt/auto-py-to-exe
+### 9584. brentvollebregt/auto-py-to-exe
 
 | 属性 | 信息 |
 |---|---|
@@ -2197,7 +2171,7 @@ Converts .py to .exe using a simple graphical interface
 
 ---
 
-### 9586. Automattic/simplenote-electron
+### 9585. Automattic/simplenote-electron
 
 | 属性 | 信息 |
 |---|---|
@@ -2223,7 +2197,7 @@ Simplenote for Web, Windows, and Linux
 
 ---
 
-### 9587. heilcheng/awesome-agent-skills
+### 9586. heilcheng/awesome-agent-skills
 
 | 属性 | 信息 |
 |---|---|
@@ -2249,7 +2223,7 @@ Tutorials, Guides and Agent Skills Directories
 
 ---
 
-### 9588. httprunner/httprunner
+### 9587. httprunner/httprunner
 
 | 属性 | 信息 |
 |---|---|
@@ -2273,7 +2247,7 @@ HttpRunner 是一款开源的 API/UI 测试框架，简单易用，功能强大�
 
 ---
 
-### 9589. dunst-project/dunst
+### 9588. dunst-project/dunst
 
 | 属性 | 信息 |
 |---|---|
@@ -2299,7 +2273,7 @@ Lightweight and customizable notification daemon
 
 ---
 
-### 9590. ThoughtfulDev/EagleEye
+### 9589. ThoughtfulDev/EagleEye
 
 | 属性 | 信息 |
 |---|---|
@@ -2325,7 +2299,7 @@ Stalk your Friends. Find their Instagram, FB and Twitter Profiles using Image Re
 
 ---
 
-### 9591. tsuru/tsuru
+### 9590. tsuru/tsuru
 
 | 属性 | 信息 |
 |---|---|
@@ -2351,7 +2325,7 @@ Open source and extensible Platform as a Service (PaaS).
 
 ---
 
-### 9592. zongzibinbin/MallChat
+### 9591. zongzibinbin/MallChat
 
 | 属性 | 信息 |
 |---|---|
@@ -2375,7 +2349,7 @@ mallchat的后端项目，是一个既能购物又能聊天的电商系统。以
 
 ---
 
-### 9593. shader-slang/slang
+### 9592. shader-slang/slang
 
 | 属性 | 信息 |
 |---|---|
@@ -2401,7 +2375,7 @@ Making it easier to work with shaders
 
 ---
 
-### 9594. phpbrew/phpbrew
+### 9593. phpbrew/phpbrew
 
 | 属性 | 信息 |
 |---|---|
@@ -2427,7 +2401,7 @@ Brew & manage PHP versions in pure PHP at HOME
 
 ---
 
-### 9595. emicklei/go-restful
+### 9594. emicklei/go-restful
 
 | 属性 | 信息 |
 |---|---|
@@ -2453,7 +2427,7 @@ package for building REST-style Web Services using Go
 
 ---
 
-### 9596. jacklandrin/OnlySwitch
+### 9595. jacklandrin/OnlySwitch
 
 | 属性 | 信息 |
 |---|---|
@@ -2479,7 +2453,7 @@ package for building REST-style Web Services using Go
 
 ---
 
-### 9597. troydhanson/uthash
+### 9596. troydhanson/uthash
 
 | 属性 | 信息 |
 |---|---|
@@ -2505,7 +2479,7 @@ C macros for hash tables and more
 
 ---
 
-### 9598. QianMo/Unity-Design-Pattern
+### 9597. QianMo/Unity-Design-Pattern
 
 | 属性 | 信息 |
 |---|---|
@@ -2531,7 +2505,7 @@ C macros for hash tables and more
 
 ---
 
-### 9599. burrowers/garble
+### 9598. burrowers/garble
 
 | 属性 | 信息 |
 |---|---|
@@ -2557,7 +2531,7 @@ Obfuscate Go builds
 
 ---
 
-### 9600. zapplyjobs/Research-Internships-for-Undergraduates
+### 9599. zapplyjobs/Research-Internships-for-Undergraduates
 
 | 属性 | 信息 |
 |---|---|
@@ -2580,6 +2554,32 @@ List of Research Internships for Undergraduate Students
 
 
 **Topics**：internship, scholars, summer, undergraduate-students
+
+---
+
+### 9600. TheLartians/ModernCppStarter
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/TheLartians/ModernCppStarter](https://github.com/TheLartians/ModernCppStarter) |
+| ⭐ Stars | 5363 |
+| 🍴 Forks | 490 |
+| 👀 Watchers | 5363 |
+| 📝 Open Issues | 25 |
+| 💻 主语言 | CMake |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2020-04-11 |
+| 🔄 最后更新 | 2026-06-05 |
+| 📜 License | Unlicense |
+
+**简介**：
+🚀 Kick-start your C++! A template for modern C++ projects using CMake, CI, code coverage, clang-format, reproducible dependency management and much more.
+
+**中文简介**：
+🚀 启动您的 C++！使用 CMake、CI、代码覆盖率、clang 格式、可重现的依赖管理等的现代 C++ 项目的模板。
+
+
+**Topics**：bootstrap, c, ccache, ci, clang-format, cmake, cmakelists, codecov, continuous-integration, coverage, cpp, dependency-manager, free, github-workflows, modern-cmake, modern-cmake-template, open-source, sanitizers, starter, template
 
 ---
 

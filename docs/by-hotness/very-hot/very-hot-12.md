@@ -1,41 +1,15 @@
 # ⭐⭐ 非常热门 - 第 12 页
 
 > ⭐⭐ 非常热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2006** 个项目
+共收录 **2005** 个项目
 （第 12/21 页）
 
 ## 项目列表
 
 
-### 1101. anthropics/claude-plugins-official
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) |
-| ⭐ Stars | 29478 |
-| 🍴 Forks | 3162 |
-| 👀 Watchers | 29478 |
-| 📝 Open Issues | 728 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2025-11-20 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | Apache-2.0 |
-
-**简介**：
-Official, Anthropic-managed directory of high quality Claude Code Plugins.
-
-**中文简介**：
-由 Anthropic 管理的官方高品质 Claude 代码插件目录。
-
-
-**Topics**：claude-code, mcp, skills
-
----
-
-### 1102. GoogleCloudPlatform/microservices-demo
+### 1101. GoogleCloudPlatform/microservices-demo
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ Sample cloud-first application with 10 microservices showcasing Kubernetes, Isti
 
 ---
 
-### 1103. srbhr/Resume-Matcher
+### 1102. srbhr/Resume-Matcher
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ Improve your resumes with Resume Matcher. Get insights, keyword suggestions and 
 
 ---
 
-### 1104. StevenBlack/hosts
+### 1103. StevenBlack/hosts
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ Improve your resumes with Resume Matcher. Get insights, keyword suggestions and 
 
 ---
 
-### 1105. micropython/micropython
+### 1104. micropython/micropython
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ MicroPython - 适用于微控制器和受限系统的精益且高效的 Python �
 
 ---
 
-### 1106. projectdiscovery/nuclei
+### 1105. projectdiscovery/nuclei
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ Nuclei 是一款快速、可定制的漏洞扫描器，由全球安全社区提�
 
 ---
 
-### 1107. nextauthjs/next-auth
+### 1106. nextauthjs/next-auth
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ Web 身份验证。
 
 ---
 
-### 1108. Yeachan-Heo/oh-my-codex
+### 1107. Yeachan-Heo/oh-my-codex
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +191,7 @@ OmX - 哦我的 codeX：你的法典并不孤单。添加挂钩、代理团队�
 
 ---
 
-### 1109. fanmingming/live
+### 1108. fanmingming/live
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +215,7 @@ OmX - 哦我的 codeX：你的法典并不孤单。添加挂钩、代理团队�
 
 ---
 
-### 1110. elsewhencode/project-guidelines
+### 1109. elsewhencode/project-guidelines
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +241,7 @@ JavaScript 项目的一组最佳实践
 
 ---
 
-### 1111. apache/skywalking
+### 1110. apache/skywalking
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +267,7 @@ APM，应用程序性能监控系统
 
 ---
 
-### 1112. walter201230/Python
+### 1111. walter201230/Python
 
 | 属性 | 信息 |
 |---|---|
@@ -317,7 +291,7 @@ APM，应用程序性能监控系统
 
 ---
 
-### 1113. vercel/turborepo
+### 1112. vercel/turborepo
 
 | 属性 | 信息 |
 |---|---|
@@ -343,7 +317,7 @@ Build system optimized for JavaScript and TypeScript, written in Rust
 
 ---
 
-### 1114. SDWebImage/SDWebImage
+### 1113. SDWebImage/SDWebImage
 
 | 属性 | 信息 |
 |---|---|
@@ -369,7 +343,7 @@ Asynchronous image downloader with cache support as a UIImageView category
 
 ---
 
-### 1115. transloadit/uppy
+### 1114. transloadit/uppy
 
 | 属性 | 信息 |
 |---|---|
@@ -395,7 +369,7 @@ The next open source file uploader for web browsers :dog:
 
 ---
 
-### 1116. simstudioai/sim
+### 1115. simstudioai/sim
 
 | 属性 | 信息 |
 |---|---|
@@ -421,7 +395,7 @@ Build, deploy, and orchestrate AI agents. Sim is the central intelligence layer 
 
 ---
 
-### 1117. facebookresearch/Detectron
+### 1116. facebookresearch/Detectron
 
 | 属性 | 信息 |
 |---|---|
@@ -447,7 +421,7 @@ FAIR 的目标检测研究平台，实现了 Mask R-CNN 和 RetinaNet 等主流�
 
 ---
 
-### 1118. The-Art-of-Hacking/h4cker
+### 1117. The-Art-of-Hacking/h4cker
 
 | 属性 | 信息 |
 |---|---|
@@ -473,7 +447,7 @@ This repository is maintained by Omar Santos (@santosomar) and includes thousand
 
 ---
 
-### 1119. JedWatson/react-select
+### 1118. JedWatson/react-select
 
 | 属性 | 信息 |
 |---|---|
@@ -499,7 +473,7 @@ React.js 的选择组件
 
 ---
 
-### 1120. elastic/kibana
+### 1119. elastic/kibana
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +499,7 @@ Your window into all of your data
 
 ---
 
-### 1121. firecrawl/open-lovable
+### 1120. firecrawl/open-lovable
 
 | 属性 | 信息 |
 |---|---|
@@ -551,7 +525,7 @@ Your window into all of your data
 
 ---
 
-### 1122. pmndrs/react-three-fiber
+### 1121. pmndrs/react-three-fiber
 
 | 属性 | 信息 |
 |---|---|
@@ -577,7 +551,7 @@ Your window into all of your data
 
 ---
 
-### 1123. bitcoinbook/bitcoinbook
+### 1122. bitcoinbook/bitcoinbook
 
 | 属性 | 信息 |
 |---|---|
@@ -603,7 +577,7 @@ Mastering Bitcoin 3rd Edition - Programming the Open Blockchain
 
 ---
 
-### 1124. alpinejs/alpine
+### 1123. alpinejs/alpine
 
 | 属性 | 信息 |
 |---|---|
@@ -629,7 +603,7 @@ A rugged, minimal framework for composing JavaScript behavior in your markup.
 
 ---
 
-### 1125. trailofbits/algo
+### 1124. trailofbits/algo
 
 | 属性 | 信息 |
 |---|---|
@@ -655,7 +629,7 @@ Set up a personal VPN in the cloud
 
 ---
 
-### 1126. google-research/tuning_playbook
+### 1125. google-research/tuning_playbook
 
 | 属性 | 信息 |
 |---|---|
@@ -681,7 +655,7 @@ A playbook for systematically maximizing the performance of deep learning models
 
 ---
 
-### 1127. Guovin/iptv-api
+### 1126. Guovin/iptv-api
 
 | 属性 | 信息 |
 |---|---|
@@ -705,7 +679,7 @@ A playbook for systematically maximizing the performance of deep learning models
 
 ---
 
-### 1128. ruanyf/es6tutorial
+### 1127. ruanyf/es6tutorial
 
 | 属性 | 信息 |
 |---|---|
@@ -729,7 +703,7 @@ A playbook for systematically maximizing the performance of deep learning models
 
 ---
 
-### 1129. tqdm/tqdm
+### 1128. tqdm/tqdm
 
 | 属性 | 信息 |
 |---|---|
@@ -755,7 +729,7 @@ A playbook for systematically maximizing the performance of deep learning models
 
 ---
 
-### 1130. gethomepage/homepage
+### 1129. gethomepage/homepage
 
 | 属性 | 信息 |
 |---|---|
@@ -781,7 +755,7 @@ A highly customizable homepage (or startpage / application dashboard) with Docke
 
 ---
 
-### 1131. cloudreve/cloudreve
+### 1130. cloudreve/cloudreve
 
 | 属性 | 信息 |
 |---|---|
@@ -807,7 +781,7 @@ A highly customizable homepage (or startpage / application dashboard) with Docke
 
 ---
 
-### 1132. conductor-oss/conductor
+### 1131. conductor-oss/conductor
 
 | 属性 | 信息 |
 |---|---|
@@ -833,7 +807,7 @@ Conductor 是一个事件驱动的智能体工作流引擎，为应用和 AI 智
 
 ---
 
-### 1133. spf13/viper
+### 1132. spf13/viper
 
 | 属性 | 信息 |
 |---|---|
@@ -859,7 +833,7 @@ Go configuration with fangs
 
 ---
 
-### 1134. hashicorp/vagrant
+### 1133. hashicorp/vagrant
 
 | 属性 | 信息 |
 |---|---|
@@ -885,7 +859,7 @@ Vagrant 是一个用于构建和分发开发环境的工具。
 
 ---
 
-### 1135. Crosstalk-Solutions/project-nomad
+### 1134. Crosstalk-Solutions/project-nomad
 
 | 属性 | 信息 |
 |---|---|
@@ -911,7 +885,7 @@ N.O.M.A.D 项目是一款独立的离线生存计算机，配备了关键工具�
 
 ---
 
-### 1136. argoproj/argo-cd
+### 1135. argoproj/argo-cd
 
 | 属性 | 信息 |
 |---|---|
@@ -937,7 +911,7 @@ Kubernetes 声明式持续部署
 
 ---
 
-### 1137. AllThingsSmitty/css-protips
+### 1136. AllThingsSmitty/css-protips
 
 | 属性 | 信息 |
 |---|---|
@@ -963,7 +937,7 @@ Kubernetes 声明式持续部署
 
 ---
 
-### 1138. hpcaitech/Open-Sora
+### 1137. hpcaitech/Open-Sora
 
 | 属性 | 信息 |
 |---|---|
@@ -989,7 +963,7 @@ Open-Sora：全民高效视频制作
 
 ---
 
-### 1139. facebookresearch/fastText
+### 1138. facebookresearch/fastText
 
 | 属性 | 信息 |
 |---|---|
@@ -1015,7 +989,7 @@ Library for fast text representation and classification.
 
 ---
 
-### 1140. Genesis-Embodied-AI/genesis-world
+### 1139. Genesis-Embodied-AI/genesis-world
 
 | 属性 | 信息 |
 |---|---|
@@ -1041,7 +1015,7 @@ Simulation platform for general-purpose robotics & embodied AI learning.
 
 ---
 
-### 1141. waydabber/BetterDisplay
+### 1140. waydabber/BetterDisplay
 
 | 属性 | 信息 |
 |---|---|
@@ -1067,7 +1041,7 @@ Unlock your displays on your Mac! Flexible HiDPI scaling, XDR/HDR extra brightne
 
 ---
 
-### 1142. grafana/k6
+### 1141. grafana/k6
 
 | 属性 | 信息 |
 |---|---|
@@ -1093,7 +1067,7 @@ A modern load testing tool, using Go and JavaScript
 
 ---
 
-### 1143. joshbuchea/HEAD
+### 1142. joshbuchea/HEAD
 
 | 属性 | 信息 |
 |---|---|
@@ -1119,7 +1093,7 @@ HTML <head> 元素的简单指南
 
 ---
 
-### 1144. Automattic/mongoose
+### 1143. Automattic/mongoose
 
 | 属性 | 信息 |
 |---|---|
@@ -1145,7 +1119,7 @@ MongoDB 对象建模设计用于异步环境。
 
 ---
 
-### 1145. qarmin/czkawka
+### 1144. qarmin/czkawka
 
 | 属性 | 信息 |
 |---|---|
@@ -1171,7 +1145,7 @@ Multi functional app to find duplicates, empty folders, similar images etc.
 
 ---
 
-### 1146. iced-rs/iced
+### 1145. iced-rs/iced
 
 | 属性 | 信息 |
 |---|---|
@@ -1197,7 +1171,7 @@ A cross-platform GUI library for Rust, inspired by Elm
 
 ---
 
-### 1147. lukehoban/es6features
+### 1146. lukehoban/es6features
 
 | 属性 | 信息 |
 |---|---|
@@ -1223,7 +1197,7 @@ ECMAScript 6 功能概述
 
 ---
 
-### 1148. TanStack/table
+### 1147. TanStack/table
 
 | 属性 | 信息 |
 |---|---|
@@ -1249,7 +1223,7 @@ ECMAScript 6 功能概述
 
 ---
 
-### 1149. enaqx/awesome-pentest
+### 1148. enaqx/awesome-pentest
 
 | 属性 | 信息 |
 |---|---|
@@ -1275,7 +1249,7 @@ A collection of awesome penetration testing resources, tools and other shiny thi
 
 ---
 
-### 1150. openai/gpt-2
+### 1149. openai/gpt-2
 
 | 属性 | 信息 |
 |---|---|
@@ -1301,7 +1275,7 @@ Code for the paper "Language Models are Unsupervised Multitask Learners"
 
 ---
 
-### 1151. requarks/wiki
+### 1150. requarks/wiki
 
 | 属性 | 信息 |
 |---|---|
@@ -1327,7 +1301,7 @@ Wiki.js | A modern and powerful wiki app built on Node.js
 
 ---
 
-### 1152. elder-plinius/CL4R1T4S
+### 1151. elder-plinius/CL4R1T4S
 
 | 属性 | 信息 |
 |---|---|
@@ -1353,7 +1327,7 @@ CHATGPT、CLAUDE、GEMINI、GROK、PERPLEXITY、CURSOR、LOVABLE、REPLIT 等 AI
 
 ---
 
-### 1153. flameshot-org/flameshot
+### 1152. flameshot-org/flameshot
 
 | 属性 | 信息 |
 |---|---|
@@ -1379,7 +1353,7 @@ Powerful yet simple to use screenshot software :desktop_computer: :camera_flash:
 
 ---
 
-### 1154. yuliskov/SmartTube
+### 1153. yuliskov/SmartTube
 
 | 属性 | 信息 |
 |---|---|
@@ -1405,7 +1379,7 @@ Browse media content with your own rules on Android TV
 
 ---
 
-### 1155. lightpanda-io/browser
+### 1154. lightpanda-io/browser
 
 | 属性 | 信息 |
 |---|---|
@@ -1431,7 +1405,7 @@ Lightpanda：专为人工智能和自动化设计的无头浏览器
 
 ---
 
-### 1156. cheeriojs/cheerio
+### 1155. cheeriojs/cheerio
 
 | 属性 | 信息 |
 |---|---|
@@ -1457,7 +1431,7 @@ The fast, flexible, and elegant library for parsing and manipulating HTML and XM
 
 ---
 
-### 1157. langfuse/langfuse
+### 1156. langfuse/langfuse
 
 | 属性 | 信息 |
 |---|---|
@@ -1483,7 +1457,7 @@ The fast, flexible, and elegant library for parsing and manipulating HTML and XM
 
 ---
 
-### 1158. iperov/DeepFaceLive
+### 1157. iperov/DeepFaceLive
 
 | 属性 | 信息 |
 |---|---|
@@ -1509,7 +1483,7 @@ Real-time face swap for PC streaming or video calls
 
 ---
 
-### 1159. Z-Siqi/Clash-for-Windows_Chinese
+### 1158. Z-Siqi/Clash-for-Windows_Chinese
 
 | 属性 | 信息 |
 |---|---|
@@ -1533,7 +1507,7 @@ clash for windows汉化版. 提供clash for windows的汉化版, 汉化补丁及
 
 ---
 
-### 1160. hollischuang/toBeTopJavaer
+### 1159. hollischuang/toBeTopJavaer
 
 | 属性 | 信息 |
 |---|---|
@@ -1559,7 +1533,7 @@ To Be Top Javaer - Java工程师成神之路
 
 ---
 
-### 1161. herrbischoff/awesome-macos-command-line
+### 1160. herrbischoff/awesome-macos-command-line
 
 | 属性 | 信息 |
 |---|---|
@@ -1585,7 +1559,7 @@ Use your macOS terminal shell to do awesome things.
 
 ---
 
-### 1162. coder2gwy/coder2gwy
+### 1161. coder2gwy/coder2gwy
 
 | 属性 | 信息 |
 |---|---|
@@ -1609,7 +1583,7 @@ Use your macOS terminal shell to do awesome things.
 
 ---
 
-### 1163. nrwl/nx
+### 1162. nrwl/nx
 
 | 属性 | 信息 |
 |---|---|
@@ -1635,7 +1609,7 @@ Monorepo 平台可以增强开发人员和人工智能代理的能力。 Nx 会�
 
 ---
 
-### 1164. openai/openai-agents-python
+### 1163. openai/openai-agents-python
 
 | 属性 | 信息 |
 |---|---|
@@ -1661,7 +1635,7 @@ A lightweight, powerful framework for multi-agent workflows
 
 ---
 
-### 1165. standard/standard
+### 1164. standard/standard
 
 | 属性 | 信息 |
 |---|---|
@@ -1687,7 +1661,7 @@ A lightweight, powerful framework for multi-agent workflows
 
 ---
 
-### 1166. wangzheng0822/algo
+### 1165. wangzheng0822/algo
 
 | 属性 | 信息 |
 |---|---|
@@ -1711,7 +1685,7 @@ A lightweight, powerful framework for multi-agent workflows
 
 ---
 
-### 1167. deskflow/deskflow
+### 1166. deskflow/deskflow
 
 | 属性 | 信息 |
 |---|---|
@@ -1737,7 +1711,7 @@ Share a single keyboard and mouse between multiple computers.
 
 ---
 
-### 1168. withfig/autocomplete
+### 1167. withfig/autocomplete
 
 | 属性 | 信息 |
 |---|---|
@@ -1763,7 +1737,7 @@ IDE-style autocomplete for your existing terminal & shell
 
 ---
 
-### 1169. assafelovic/gpt-researcher
+### 1168. assafelovic/gpt-researcher
 
 | 属性 | 信息 |
 |---|---|
@@ -1789,7 +1763,7 @@ An autonomous agent that conducts deep research on any data using any LLM provid
 
 ---
 
-### 1170. 521xueweihan/GitHub520
+### 1169. 521xueweihan/GitHub520
 
 | 属性 | 信息 |
 |---|---|
@@ -1813,7 +1787,7 @@ An autonomous agent that conducts deep research on any data using any LLM provid
 
 ---
 
-### 1171. heroui-inc/heroui
+### 1170. heroui-inc/heroui
 
 | 属性 | 信息 |
 |---|---|
@@ -1839,7 +1813,7 @@ An autonomous agent that conducts deep research on any data using any LLM provid
 
 ---
 
-### 1172. ashishps1/awesome-low-level-design
+### 1171. ashishps1/awesome-low-level-design
 
 | 属性 | 信息 |
 |---|---|
@@ -1865,7 +1839,7 @@ Learn Low Level Design (LLD) and prepare for interviews using free resources.
 
 ---
 
-### 1173. ankitects/anki
+### 1172. ankitects/anki
 
 | 属性 | 信息 |
 |---|---|
@@ -1891,7 +1865,7 @@ Anki 是一款智能间隔重复抽认卡程序
 
 ---
 
-### 1174. forthespada/CS-Books
+### 1173. forthespada/CS-Books
 
 | 属性 | 信息 |
 |---|---|
@@ -1915,7 +1889,7 @@ Anki 是一款智能间隔重复抽认卡程序
 
 ---
 
-### 1175. Anuken/Mindustry
+### 1174. Anuken/Mindustry
 
 | 属性 | 信息 |
 |---|---|
@@ -1941,7 +1915,7 @@ The automation tower defense RTS
 
 ---
 
-### 1176. Wei-Shaw/sub2api
+### 1175. Wei-Shaw/sub2api
 
 | 属性 | 信息 |
 |---|---|
@@ -1965,7 +1939,7 @@ Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Antigravit
 
 ---
 
-### 1177. binwiederhier/ntfy
+### 1176. binwiederhier/ntfy
 
 | 属性 | 信息 |
 |---|---|
@@ -1991,7 +1965,7 @@ Send push notifications to your phone or desktop using PUT/POST
 
 ---
 
-### 1178. shardeum/shardeum
+### 1177. shardeum/shardeum
 
 | 属性 | 信息 |
 |---|---|
@@ -2017,7 +1991,7 @@ Shardeum 是一个基于 EVM 的自动缩放区块链
 
 ---
 
-### 1179. jamiebuilds/the-super-tiny-compiler
+### 1178. jamiebuilds/the-super-tiny-compiler
 
 | 属性 | 信息 |
 |---|---|
@@ -2043,7 +2017,7 @@ Shardeum 是一个基于 EVM 的自动缩放区块链
 
 ---
 
-### 1180. honojs/hono
+### 1179. honojs/hono
 
 | 属性 | 信息 |
 |---|---|
@@ -2069,7 +2043,7 @@ Web framework built on Web Standards
 
 ---
 
-### 1181. deezer/spleeter
+### 1180. deezer/spleeter
 
 | 属性 | 信息 |
 |---|---|
@@ -2095,7 +2069,7 @@ Deezer 源分离库包括预训练模型。
 
 ---
 
-### 1182. HumanSignal/label-studio
+### 1181. HumanSignal/label-studio
 
 | 属性 | 信息 |
 |---|---|
@@ -2121,7 +2095,7 @@ Label Studio是一款具有标准化输出格式的多类型数据标注和注�
 
 ---
 
-### 1183. squidfunk/mkdocs-material
+### 1182. squidfunk/mkdocs-material
 
 | 属性 | 信息 |
 |---|---|
@@ -2147,7 +2121,7 @@ Documentation that simply works
 
 ---
 
-### 1184. OI-wiki/OI-wiki
+### 1183. OI-wiki/OI-wiki
 
 | 属性 | 信息 |
 |---|---|
@@ -2173,7 +2147,7 @@ Documentation that simply works
 
 ---
 
-### 1185. datawhalechina/pumpkin-book
+### 1184. datawhalechina/pumpkin-book
 
 | 属性 | 信息 |
 |---|---|
@@ -2197,7 +2171,7 @@ Documentation that simply works
 
 ---
 
-### 1186. emscripten-core/emscripten
+### 1185. emscripten-core/emscripten
 
 | 属性 | 信息 |
 |---|---|
@@ -2223,7 +2197,7 @@ Emscripten：LLVM 到 WebAssembly 编译器
 
 ---
 
-### 1187. Flowseal/zapret-discord-youtube
+### 1186. Flowseal/zapret-discord-youtube
 
 | 属性 | 信息 |
 |---|---|
@@ -2247,7 +2221,7 @@ Emscripten：LLVM 到 WebAssembly 编译器
 
 ---
 
-### 1188. NirDiamant/RAG_Techniques
+### 1187. NirDiamant/RAG_Techniques
 
 | 属性 | 信息 |
 |---|---|
@@ -2273,7 +2247,7 @@ This repository showcases various advanced techniques for Retrieval-Augmented Ge
 
 ---
 
-### 1189. mozilla/DeepSpeech
+### 1188. mozilla/DeepSpeech
 
 | 属性 | 信息 |
 |---|---|
@@ -2299,7 +2273,7 @@ DeepSpeech 是一款开源嵌入式（离线、设备端）语音转文字引擎
 
 ---
 
-### 1190. dragonflydb/dragonfly
+### 1189. dragonflydb/dragonfly
 
 | 属性 | 信息 |
 |---|---|
@@ -2325,7 +2299,7 @@ Redis 和 Memcached 的现代替代品
 
 ---
 
-### 1191. fchollet/deep-learning-with-python-notebooks
+### 1190. fchollet/deep-learning-with-python-notebooks
 
 | 属性 | 信息 |
 |---|---|
@@ -2351,7 +2325,7 @@ Jupyter notebooks for the code samples of the book "Deep Learning with Python"
 
 ---
 
-### 1192. e2b-dev/awesome-ai-agents
+### 1191. e2b-dev/awesome-ai-agents
 
 | 属性 | 信息 |
 |---|---|
@@ -2377,7 +2351,7 @@ AI自主代理列表
 
 ---
 
-### 1193. voideditor/void
+### 1192. voideditor/void
 
 | 属性 | 信息 |
 |---|---|
@@ -2401,7 +2375,7 @@ AI自主代理列表
 
 ---
 
-### 1194. discordjs/discord.js
+### 1193. discordjs/discord.js
 
 | 属性 | 信息 |
 |---|---|
@@ -2427,7 +2401,7 @@ A powerful JavaScript library for interacting with the Discord API
 
 ---
 
-### 1195. locustio/locust
+### 1194. locustio/locust
 
 | 属性 | 信息 |
 |---|---|
@@ -2453,7 +2427,7 @@ Write scalable load tests in plain Python 🚗💨
 
 ---
 
-### 1196. emilk/egui
+### 1195. emilk/egui
 
 | 属性 | 信息 |
 |---|---|
@@ -2479,7 +2453,7 @@ egui：Rust 中易于使用的即时模式 GUI，可在 Web 和本机上运行
 
 ---
 
-### 1197. quasarframework/quasar
+### 1196. quasarframework/quasar
 
 | 属性 | 信息 |
 |---|---|
@@ -2505,7 +2479,7 @@ Quasar Framework - 在创纪录的时间内构建高性能 VueJS 用户界面
 
 ---
 
-### 1198. better-auth/better-auth
+### 1197. better-auth/better-auth
 
 | 属性 | 信息 |
 |---|---|
@@ -2531,7 +2505,7 @@ The most comprehensive authentication framework
 
 ---
 
-### 1199. gitlabhq/gitlabhq
+### 1198. gitlabhq/gitlabhq
 
 | 属性 | 信息 |
 |---|---|
@@ -2557,7 +2531,7 @@ GitLab CE Mirror | Please open new issues in our issue tracker on GitLab.com
 
 ---
 
-### 1200. react-native-elements/react-native-elements
+### 1199. react-native-elements/react-native-elements
 
 | 属性 | 信息 |
 |---|---|
@@ -2580,6 +2554,32 @@ Cross-Platform React Native UI Toolkit
 
 
 **Topics**：android, cross-platform, hacktoberfest, ios, mobile-app, react, react-native, ui, ui-components
+
+---
+
+### 1200. libuv/libuv
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/libuv/libuv](https://github.com/libuv/libuv) |
+| ⭐ Stars | 26889 |
+| 🍴 Forks | 3881 |
+| 👀 Watchers | 26889 |
+| 📝 Open Issues | 207 |
+| 💻 主语言 | C |
+| 🔥 热度等级 | very-hot |
+| 📅 创建时间 | 2013-11-30 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | MIT |
+
+**简介**：
+Cross-platform asynchronous I/O
+
+**中文简介**：
+跨平台异步 I/O 库
+
+
+**Topics**：asynchronous, deep-io, io, networking, unicorns, unix, velociraptors, windows
 
 ---
 

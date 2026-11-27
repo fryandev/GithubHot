@@ -1,41 +1,15 @@
 # 💻 Python 热门项目 - 第 14 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2507** 个项目
+共收录 **2508** 个项目
 （第 14/26 页）
 
 ## 项目列表
 
 
-### 1301. yandex/gixy
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/yandex/gixy](https://github.com/yandex/gixy) |
-| ⭐ Stars | 8566 |
-| 🍴 Forks | 451 |
-| 👀 Watchers | 8566 |
-| 📝 Open Issues | 58 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2017-03-15 |
-| 🔄 最后更新 | 2026-06-05 |
-| 📜 License | NOASSERTION |
-
-**简介**：
-Nginx configuration static analyzer
-
-**中文简介**：
-Nginx 配置静态分析器
-
-
-**Topics**：-
-
----
-
-### 1302. nebuly-ai/optimate
+### 1301. nebuly-ai/optimate
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ A collection of libraries to optimise AI model performances
 
 ---
 
-### 1303. lllyasviel/IC-Light
+### 1302. lllyasviel/IC-Light
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ More relighting!
 
 ---
 
-### 1304. vietnh1009/ASCII-generator
+### 1303. vietnh1009/ASCII-generator
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ ASCII 生成器（图像到文本、图像到图像、视频到视频）
 
 ---
 
-### 1305. polakowo/vectorbt
+### 1304. polakowo/vectorbt
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ The backtesting engine that gives you an unfair advantage. Run thousands of trad
 
 ---
 
-### 1306. lanpa/tensorboardX
+### 1305. lanpa/tensorboardX
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ pytorch 的张量板（以及 chainer、mxnet、numpy，...）
 
 ---
 
-### 1307. facebookresearch/SlowFast
+### 1306. facebookresearch/SlowFast
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ PySlowFast：来自 FAIR 的视频理解代码库，用于再现最先进的视�
 
 ---
 
-### 1308. PyCQA/bandit
+### 1307. PyCQA/bandit
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +191,7 @@ Bandit 是一款旨在查找 Python 代码中常见安全问题的工具。
 
 ---
 
-### 1309. DA-southampton/NLP_ability
+### 1308. DA-southampton/NLP_ability
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +215,7 @@ Bandit 是一款旨在查找 Python 代码中常见安全问题的工具。
 
 ---
 
-### 1310. ajenti/ajenti
+### 1309. ajenti/ajenti
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +241,7 @@ Ajenti 核心和库存插件
 
 ---
 
-### 1311. MiroMindAI/MiroThinker
+### 1310. MiroMindAI/MiroThinker
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +267,7 @@ MiroThinker 是一款针对复杂研究和预测任务进行优化的深度研�
 
 ---
 
-### 1312. Ucas-HaoranWei/GOT-OCR2.0
+### 1311. Ucas-HaoranWei/GOT-OCR2.0
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +293,7 @@ Official code implementation of General OCR Theory:  Towards OCR-2.0 via a Unifi
 
 ---
 
-### 1313. jd/tenacity
+### 1312. jd/tenacity
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +319,7 @@ Python 重试库
 
 ---
 
-### 1314. internetarchive/openlibrary
+### 1313. internetarchive/openlibrary
 
 | 属性 | 信息 |
 |---|---|
@@ -371,7 +345,7 @@ One webpage for every book ever published!
 
 ---
 
-### 1315. stanfordnlp/stanza
+### 1314. stanfordnlp/stanza
 
 | 属性 | 信息 |
 |---|---|
@@ -397,7 +371,7 @@ Stanford NLP Python library for tokenization, sentence segmentation, NER, and pa
 
 ---
 
-### 1316. tensorflow/nmt
+### 1315. tensorflow/nmt
 
 | 属性 | 信息 |
 |---|---|
@@ -423,7 +397,7 @@ TensorFlow 神经机器翻译教程
 
 ---
 
-### 1317. rootphantomer/Blasting_dictionary
+### 1316. rootphantomer/Blasting_dictionary
 
 | 属性 | 信息 |
 |---|---|
@@ -447,7 +421,7 @@ TensorFlow 神经机器翻译教程
 
 ---
 
-### 1318. 0xInfection/Awesome-WAF
+### 1317. 0xInfection/Awesome-WAF
 
 | 属性 | 信息 |
 |---|---|
@@ -473,7 +447,7 @@ Everything about Web Application Firewalls (WAFs) from Security Standpoint! 🔥
 
 ---
 
-### 1319. Sygil-Dev/sygil-webui
+### 1318. Sygil-Dev/sygil-webui
 
 | 属性 | 信息 |
 |---|---|
@@ -499,7 +473,7 @@ Stable Diffusion web UI
 
 ---
 
-### 1320. acheong08/EdgeGPT
+### 1319. acheong08/EdgeGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +499,7 @@ Reverse engineered API of Microsoft's Bing Chat AI
 
 ---
 
-### 1321. SkyworkAI/SkyReels-V2
+### 1320. SkyworkAI/SkyReels-V2
 
 | 属性 | 信息 |
 |---|---|
@@ -551,7 +525,7 @@ SkyReels-V2：无限长度胶片生成模型
 
 ---
 
-### 1322. litestar-org/litestar
+### 1321. litestar-org/litestar
 
 | 属性 | 信息 |
 |---|---|
@@ -577,7 +551,7 @@ Light, flexible and extensible ASGI framework | Built to scale
 
 ---
 
-### 1323. NVlabs/SPADE
+### 1322. NVlabs/SPADE
 
 | 属性 | 信息 |
 |---|---|
@@ -603,7 +577,7 @@ Semantic Image Synthesis with SPADE
 
 ---
 
-### 1324. hyperopt/hyperopt
+### 1323. hyperopt/hyperopt
 
 | 属性 | 信息 |
 |---|---|
@@ -629,7 +603,7 @@ Python 中的分布式异步超参数优化
 
 ---
 
-### 1325. wzpan/wukong-robot
+### 1324. wzpan/wukong-robot
 
 | 属性 | 信息 |
 |---|---|
@@ -653,7 +627,7 @@ Python 中的分布式异步超参数优化
 
 ---
 
-### 1326. NVlabs/Sana
+### 1325. NVlabs/Sana
 
 | 属性 | 信息 |
 |---|---|
@@ -679,7 +653,7 @@ SANA：使用线性扩散变压器进行高效高分辨率图像合成
 
 ---
 
-### 1327. inventree/InvenTree
+### 1326. inventree/InvenTree
 
 | 属性 | 信息 |
 |---|---|
@@ -705,7 +679,7 @@ Open Source Inventory Management System
 
 ---
 
-### 1328. mherrmann/helium
+### 1327. mherrmann/helium
 
 | 属性 | 信息 |
 |---|---|
@@ -731,7 +705,7 @@ Lighter web automation with Python
 
 ---
 
-### 1329. facebookresearch/dino
+### 1328. facebookresearch/dino
 
 | 属性 | 信息 |
 |---|---|
@@ -757,7 +731,7 @@ PyTorch code for Vision Transformers training with the Self-Supervised learning 
 
 ---
 
-### 1330. Plachtaa/VALL-E-X
+### 1329. Plachtaa/VALL-E-X
 
 | 属性 | 信息 |
 |---|---|
@@ -783,7 +757,7 @@ Microsoft VALL-E X 零样本 TTS 模型的开源实现。演示位于 https://pl
 
 ---
 
-### 1331. bottlesdevs/Bottles
+### 1330. bottlesdevs/Bottles
 
 | 属性 | 信息 |
 |---|---|
@@ -809,7 +783,7 @@ Run Windows software and games on Linux
 
 ---
 
-### 1332. boson-ai/higgs-audio
+### 1331. boson-ai/higgs-audio
 
 | 属性 | 信息 |
 |---|---|
@@ -835,7 +809,7 @@ Boson AI 的文本音频基础模型
 
 ---
 
-### 1333. zhiyiYo/PyQt-Fluent-Widgets
+### 1332. zhiyiYo/PyQt-Fluent-Widgets
 
 | 属性 | 信息 |
 |---|---|
@@ -861,7 +835,7 @@ A fluent design widgets library based on C++ Qt/PyQt/PySide. Make Qt Great Again
 
 ---
 
-### 1334. kellyjonbrazil/jc
+### 1333. kellyjonbrazil/jc
 
 | 属性 | 信息 |
 |---|---|
@@ -887,7 +861,7 @@ CLI 工具和 python 库，可将流行的命令行工具、文件类型和常�
 
 ---
 
-### 1335. LiheYoung/Depth-Anything
+### 1334. LiheYoung/Depth-Anything
 
 | 属性 | 信息 |
 |---|---|
@@ -913,7 +887,7 @@ CLI 工具和 python 库，可将流行的命令行工具、文件类型和常�
 
 ---
 
-### 1336. NVIDIA/Isaac-GR00T
+### 1335. NVIDIA/Isaac-GR00T
 
 | 属性 | 信息 |
 |---|---|
@@ -939,7 +913,7 @@ NVIDIA Isaac GR00T N1.7 - 通用机器人的基础模型。
 
 ---
 
-### 1337. EleutherAI/gpt-neox
+### 1336. EleutherAI/gpt-neox
 
 | 属性 | 信息 |
 |---|---|
@@ -965,7 +939,7 @@ An implementation of model parallel autoregressive transformers on GPUs, based o
 
 ---
 
-### 1338. matplotlib/cheatsheets
+### 1337. matplotlib/cheatsheets
 
 | 属性 | 信息 |
 |---|---|
@@ -991,7 +965,7 @@ Official Matplotlib cheat sheets
 
 ---
 
-### 1339. JerBouma/FinanceDatabase
+### 1338. JerBouma/FinanceDatabase
 
 | 属性 | 信息 |
 |---|---|
@@ -1017,7 +991,7 @@ This is a database of 300.000+ symbols containing Equities, ETFs, Funds, Indices
 
 ---
 
-### 1340. scikit-learn-contrib/imbalanced-learn
+### 1339. scikit-learn-contrib/imbalanced-learn
 
 | 属性 | 信息 |
 |---|---|
@@ -1043,7 +1017,7 @@ This is a database of 300.000+ symbols containing Equities, ETFs, Funds, Indices
 
 ---
 
-### 1341. cluic/wxauto
+### 1340. cluic/wxauto
 
 | 属性 | 信息 |
 |---|---|
@@ -1067,7 +1041,7 @@ Windows版本微信客户端（非网页版）自动化，可实现简单的发�
 
 ---
 
-### 1342. MaartenGr/BERTopic
+### 1341. MaartenGr/BERTopic
 
 | 属性 | 信息 |
 |---|---|
@@ -1093,7 +1067,7 @@ Leveraging BERT and c-TF-IDF to create easily interpretable topics.
 
 ---
 
-### 1343. jazzband/pip-tools
+### 1342. jazzband/pip-tools
 
 | 属性 | 信息 |
 |---|---|
@@ -1119,7 +1093,7 @@ A set of tools to keep your pinned Python dependencies fresh.
 
 ---
 
-### 1344. gregmalcolm/python_koans
+### 1343. gregmalcolm/python_koans
 
 | 属性 | 信息 |
 |---|---|
@@ -1145,7 +1119,7 @@ Python Koans - 通过 TDD 学习 Python
 
 ---
 
-### 1345. aws-samples/aws-cdk-examples
+### 1344. aws-samples/aws-cdk-examples
 
 | 属性 | 信息 |
 |---|---|
@@ -1171,7 +1145,7 @@ Example projects using the AWS CDK
 
 ---
 
-### 1346. thtrieu/darkflow
+### 1345. thtrieu/darkflow
 
 | 属性 | 信息 |
 |---|---|
@@ -1197,7 +1171,7 @@ Translate darknet to tensorflow. Load trained weights, retrain/fine-tune using t
 
 ---
 
-### 1347. alteryx/featuretools
+### 1346. alteryx/featuretools
 
 | 属性 | 信息 |
 |---|---|
@@ -1223,7 +1197,7 @@ An open source python library for automated feature engineering
 
 ---
 
-### 1348. samuelclay/NewsBlur
+### 1347. samuelclay/NewsBlur
 
 | 属性 | 信息 |
 |---|---|
@@ -1249,7 +1223,7 @@ NewsBlur 是一款个人新闻阅读器，可让人们聚集在一起谈论世�
 
 ---
 
-### 1349. myshell-ai/MeloTTS
+### 1348. myshell-ai/MeloTTS
 
 | 属性 | 信息 |
 |---|---|
@@ -1275,7 +1249,7 @@ MyShell.ai 提供的高质量多语言文本转语音库。支持英语、西班
 
 ---
 
-### 1350. roboflow/rf-detr
+### 1349. roboflow/rf-detr
 
 | 属性 | 信息 |
 |---|---|
@@ -1301,7 +1275,7 @@ RF-DETR是Roboflow开发的实时目标检测和分割模型架构，SOTA on COC
 
 ---
 
-### 1351. feast-dev/feast
+### 1350. feast-dev/feast
 
 | 属性 | 信息 |
 |---|---|
@@ -1327,7 +1301,7 @@ AI/ML 的开源特征库
 
 ---
 
-### 1352. zilliztech/deep-searcher
+### 1351. zilliztech/deep-searcher
 
 | 属性 | 信息 |
 |---|---|
@@ -1353,7 +1327,7 @@ Open Source Deep Research Alternative to Reason and Search on Private Data. Writ
 
 ---
 
-### 1353. xiaolai/regular-investing-in-box
+### 1352. xiaolai/regular-investing-in-box
 
 | 属性 | 信息 |
 |---|---|
@@ -1379,7 +1353,7 @@ Open Source Deep Research Alternative to Reason and Search on Private Data. Writ
 
 ---
 
-### 1354. InternLM/lmdeploy
+### 1353. InternLM/lmdeploy
 
 | 属性 | 信息 |
 |---|---|
@@ -1405,7 +1379,7 @@ LMDeploy 是一个用于压缩、部署和服务 LLM 的工具包。
 
 ---
 
-### 1355. Cog-Creators/Red-DiscordBot
+### 1354. Cog-Creators/Red-DiscordBot
 
 | 属性 | 信息 |
 |---|---|
@@ -1431,7 +1405,7 @@ A multi-function Discord bot
 
 ---
 
-### 1356. weaviate/Verba
+### 1355. weaviate/Verba
 
 | 属性 | 信息 |
 |---|---|
@@ -1457,7 +1431,7 @@ Retrieval Augmented Generation (RAG) chatbot powered by Weaviate
 
 ---
 
-### 1357. Upsonic/Upsonic
+### 1356. Upsonic/Upsonic
 
 | 属性 | 信息 |
 |---|---|
@@ -1483,7 +1457,7 @@ Build autonomous AI agents in Python.
 
 ---
 
-### 1358. open-mmlab/mmdetection3d
+### 1357. open-mmlab/mmdetection3d
 
 | 属性 | 信息 |
 |---|---|
@@ -1509,7 +1483,7 @@ OpenMMLab 用于通用 3D 对象检测的下一代平台。
 
 ---
 
-### 1359. zilliztech/GPTCache
+### 1358. zilliztech/GPTCache
 
 | 属性 | 信息 |
 |---|---|
@@ -1535,7 +1509,7 @@ LLM 的语义缓存。与LangChain和llama_index完全集成。
 
 ---
 
-### 1360. open-mmlab/mmcv
+### 1359. open-mmlab/mmcv
 
 | 属性 | 信息 |
 |---|---|
@@ -1561,7 +1535,7 @@ OpenMMLab 计算机视觉基金会
 
 ---
 
-### 1361. home-assistant/operating-system
+### 1360. home-assistant/operating-system
 
 | 属性 | 信息 |
 |---|---|
@@ -1587,7 +1561,7 @@ OpenMMLab 计算机视觉基金会
 
 ---
 
-### 1362. apache/caldera
+### 1361. apache/caldera
 
 | 属性 | 信息 |
 |---|---|
@@ -1613,7 +1587,7 @@ Automated Adversary Emulation Platform
 
 ---
 
-### 1363. jianchang512/ChatTTS-ui
+### 1362. jianchang512/ChatTTS-ui
 
 | 属性 | 信息 |
 |---|---|
@@ -1639,7 +1613,7 @@ Automated Adversary Emulation Platform
 
 ---
 
-### 1364. NVIDIA/pix2pixHD
+### 1363. NVIDIA/pix2pixHD
 
 | 属性 | 信息 |
 |---|---|
@@ -1665,7 +1639,7 @@ Synthesizing and manipulating 2048x1024 images with conditional GANs
 
 ---
 
-### 1365. mli/autocut
+### 1364. mli/autocut
 
 | 属性 | 信息 |
 |---|---|
@@ -1689,7 +1663,7 @@ Synthesizing and manipulating 2048x1024 images with conditional GANs
 
 ---
 
-### 1366. ranaroussi/quantstats
+### 1365. ranaroussi/quantstats
 
 | 属性 | 信息 |
 |---|---|
@@ -1715,7 +1689,7 @@ Portfolio analytics for quants, written in Python
 
 ---
 
-### 1367. jamwithai/production-agentic-rag-course
+### 1366. jamwithai/production-agentic-rag-course
 
 | 属性 | 信息 |
 |---|---|
@@ -1739,7 +1713,7 @@ Portfolio analytics for quants, written in Python
 
 ---
 
-### 1368. brycedrennan/imaginAIry
+### 1367. brycedrennan/imaginAIry
 
 | 属性 | 信息 |
 |---|---|
@@ -1765,7 +1739,7 @@ Pythonic AI 生成图像和视频
 
 ---
 
-### 1369. openai/universe
+### 1368. openai/universe
 
 | 属性 | 信息 |
 |---|---|
@@ -1791,7 +1765,7 @@ Universe：一个软件平台，用于测量和训练人工智能在全球范围
 
 ---
 
-### 1370. ricequant/rqalpha
+### 1369. ricequant/rqalpha
 
 | 属性 | 信息 |
 |---|---|
@@ -1817,7 +1791,7 @@ A extendable, replaceable Python algorithmic backtest && trading framework suppo
 
 ---
 
-### 1371. burnash/gspread
+### 1370. burnash/gspread
 
 | 属性 | 信息 |
 |---|---|
@@ -1843,7 +1817,7 @@ Google 表格 Python API
 
 ---
 
-### 1372. GetStream/Vision-Agents
+### 1371. GetStream/Vision-Agents
 
 | 属性 | 信息 |
 |---|---|
@@ -1869,7 +1843,7 @@ Open Vision Agents by Stream. Build voice and vision agents quickly with any mod
 
 ---
 
-### 1373. RayVentura/ShortGPT
+### 1372. RayVentura/ShortGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -1895,7 +1869,7 @@ Open Vision Agents by Stream. Build voice and vision agents quickly with any mod
 
 ---
 
-### 1374. nadermx/backgroundremover
+### 1373. nadermx/backgroundremover
 
 | 属性 | 信息 |
 |---|---|
@@ -1921,7 +1895,7 @@ Background Remover lets you Remove Background from images and video using AI wit
 
 ---
 
-### 1375. ACL4SSR/ACL4SSR
+### 1374. ACL4SSR/ACL4SSR
 
 | 属性 | 信息 |
 |---|---|
@@ -1945,7 +1919,7 @@ SSR 去广告ACL规则/SS完整GFWList规则/Clash规则碎片，Telegram频道�
 
 ---
 
-### 1376. docopt/docopt
+### 1375. docopt/docopt
 
 | 属性 | 信息 |
 |---|---|
@@ -1971,7 +1945,7 @@ Create *beautiful* command-line interfaces with Python
 
 ---
 
-### 1377. lucidrains/PaLM-rlhf-pytorch
+### 1376. lucidrains/PaLM-rlhf-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -1997,7 +1971,7 @@ Implementation of RLHF (Reinforcement Learning with Human Feedback) on top of th
 
 ---
 
-### 1378. HIPS/autograd
+### 1377. HIPS/autograd
 
 | 属性 | 信息 |
 |---|---|
@@ -2023,7 +1997,7 @@ Efficiently computes derivatives of NumPy code.
 
 ---
 
-### 1379. kohya-ss/sd-scripts
+### 1378. kohya-ss/sd-scripts
 
 | 属性 | 信息 |
 |---|---|
@@ -2047,7 +2021,7 @@ Efficiently computes derivatives of NumPy code.
 
 ---
 
-### 1380. jdepoix/youtube-transcript-api
+### 1379. jdepoix/youtube-transcript-api
 
 | 属性 | 信息 |
 |---|---|
@@ -2073,7 +2047,7 @@ This is a python API which allows you to get the transcript/subtitles for a give
 
 ---
 
-### 1381. carson-katri/dream-textures
+### 1380. carson-katri/dream-textures
 
 | 属性 | 信息 |
 |---|---|
@@ -2099,7 +2073,7 @@ Blender 内置稳定扩散
 
 ---
 
-### 1382. mher/flower
+### 1381. mher/flower
 
 | 属性 | 信息 |
 |---|---|
@@ -2125,7 +2099,7 @@ Celery分布式任务队列的实时监控和Web管理
 
 ---
 
-### 1383. SciPhi-AI/R2R
+### 1382. SciPhi-AI/R2R
 
 | 属性 | 信息 |
 |---|---|
@@ -2151,7 +2125,7 @@ SoTA 生产就绪的人工智能检索系统。使用 RESTful API 的代理检�
 
 ---
 
-### 1384. worldveil/dejavu
+### 1383. worldveil/dejavu
 
 | 属性 | 信息 |
 |---|---|
@@ -2177,7 +2151,7 @@ Python 中的音频指纹识别和识别
 
 ---
 
-### 1385. Maciek-roboblog/Claude-Code-Usage-Monitor
+### 1384. Maciek-roboblog/Claude-Code-Usage-Monitor
 
 | 属性 | 信息 |
 |---|---|
@@ -2203,7 +2177,7 @@ Real-time Claude Code usage monitor with predictions and warnings
 
 ---
 
-### 1386. rushter/data-science-blogs
+### 1385. rushter/data-science-blogs
 
 | 属性 | 信息 |
 |---|---|
@@ -2229,7 +2203,7 @@ A curated list of data science blogs
 
 ---
 
-### 1387. Lightricks/LTX-2
+### 1386. Lightricks/LTX-2
 
 | 属性 | 信息 |
 |---|---|
@@ -2255,7 +2229,7 @@ LTX-2 音视频生成模型的官方 Python 推理和 LoRA 训练包。
 
 ---
 
-### 1388. instillai/machine-learning-course
+### 1387. instillai/machine-learning-course
 
 | 属性 | 信息 |
 |---|---|
@@ -2281,7 +2255,7 @@ LTX-2 音视频生成模型的官方 Python 推理和 LoRA 训练包。
 
 ---
 
-### 1389. OpenTalker/video-retalking
+### 1388. OpenTalker/video-retalking
 
 | 属性 | 信息 |
 |---|---|
@@ -2307,7 +2281,7 @@ LTX-2 音视频生成模型的官方 Python 推理和 LoRA 训练包。
 
 ---
 
-### 1390. tensorpack/tensorpack
+### 1389. tensorpack/tensorpack
 
 | 属性 | 信息 |
 |---|---|
@@ -2333,7 +2307,7 @@ TensorFlow 上的神经网络训练接口，注重速度 + 灵活性
 
 ---
 
-### 1391. frenck/awesome-home-assistant
+### 1390. frenck/awesome-home-assistant
 
 | 属性 | 信息 |
 |---|---|
@@ -2359,7 +2333,7 @@ A curated list of amazingly awesome Home Assistant resources.
 
 ---
 
-### 1392. anthropics/claude-agent-sdk-python
+### 1391. anthropics/claude-agent-sdk-python
 
 | 属性 | 信息 |
 |---|---|
@@ -2383,7 +2357,7 @@ A curated list of amazingly awesome Home Assistant resources.
 
 ---
 
-### 1393. MagicStack/asyncpg
+### 1392. MagicStack/asyncpg
 
 | 属性 | 信息 |
 |---|---|
@@ -2409,7 +2383,7 @@ A fast PostgreSQL Database Client Library for Python/asyncio.
 
 ---
 
-### 1394. QwenLM/Qwen-Image
+### 1393. QwenLM/Qwen-Image
 
 | 属性 | 信息 |
 |---|---|
@@ -2435,7 +2409,7 @@ Qwen-Image是一个强大的图像生成基础模型，能够进行复杂的文�
 
 ---
 
-### 1395. EstrellaXD/Auto_Bangumi
+### 1394. EstrellaXD/Auto_Bangumi
 
 | 属性 | 信息 |
 |---|---|
@@ -2459,7 +2433,7 @@ AutoBangumi - 全自动追番工具
 
 ---
 
-### 1396. k2-fsa/OmniVoice
+### 1395. k2-fsa/OmniVoice
 
 | 属性 | 信息 |
 |---|---|
@@ -2485,7 +2459,7 @@ High-Quality Voice Cloning TTS for 600+ Languages
 
 ---
 
-### 1397. Mailu/Mailu
+### 1396. Mailu/Mailu
 
 | 属性 | 信息 |
 |---|---|
@@ -2511,7 +2485,7 @@ Insular 电子邮件分发 - 作为 Docker 镜像的邮件服务器
 
 ---
 
-### 1398. 2FastLabs/agent-squad
+### 1397. 2FastLabs/agent-squad
 
 | 属性 | 信息 |
 |---|---|
@@ -2537,7 +2511,7 @@ Flexible and powerful framework for managing multiple AI agents and handling com
 
 ---
 
-### 1399. openai/guided-diffusion
+### 1398. openai/guided-diffusion
 
 | 属性 | 信息 |
 |---|---|
@@ -2561,7 +2535,7 @@ Flexible and powerful framework for managing multiple AI agents and handling com
 
 ---
 
-### 1400. the-paperless-project/paperless
+### 1399. the-paperless-project/paperless
 
 | 属性 | 信息 |
 |---|---|
@@ -2584,6 +2558,32 @@ Scan, index, and archive all of your paper documents
 
 
 **Topics**：archiving, documents, ocr, paper, search
+
+---
+
+### 1400. QingdaoU/OnlineJudge
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/QingdaoU/OnlineJudge](https://github.com/QingdaoU/OnlineJudge) |
+| ⭐ Stars | 6530 |
+| 🍴 Forks | 1541 |
+| 👀 Watchers | 6530 |
+| 📝 Open Issues | 158 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2015-08-15 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | MIT |
+
+**简介**：
+Open source online judge based on Vue, Django and Docker. | 青岛大学开源 Online Judge | QQ群 496710125 | admin@qduoj.com
+
+**中文简介**：
+基于Vue、Django和Docker的开源在线裁判。 | 青岛大学开源在线评委| QQ群496710125 | admin@qduoj.com
+
+
+**Topics**：django, django-rest-framework, onlinejudge, python
 
 ---
 

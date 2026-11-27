@@ -1,41 +1,15 @@
 # ⭐ 热门 - 第 91 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 91/123 页）
 
 ## 项目列表
 
 
-### 9001. janestreet/magic-trace
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/janestreet/magic-trace](https://github.com/janestreet/magic-trace) |
-| ⭐ Stars | 6080 |
-| 🍴 Forks | 191 |
-| 👀 Watchers | 6080 |
-| 📝 Open Issues | 58 |
-| 💻 主语言 | OCaml |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2022-01-26 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | MIT |
-
-**简介**：
-magic-trace collects and displays high-resolution traces of what a process is doing
-
-**中文简介**：
-magic-trace 收集并显示进程正在执行的操作的高分辨率跟踪
-
-
-**Topics**：intel, introspection, performance-tools, profile, tracing, visualizer, x86
-
----
-
-### 9002. sbt/sbt
+### 9001. sbt/sbt
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ sbt，交互式构建工具
 
 ---
 
-### 9003. danger/danger
+### 9002. danger/danger
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ sbt，交互式构建工具
 
 ---
 
-### 9004. laruence/yaf
+### 9003. laruence/yaf
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ Fast php framework written in c, built in php extension
 
 ---
 
-### 9005. php-webdriver/php-webdriver
+### 9004. php-webdriver/php-webdriver
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ Selenium/WebDriver 协议的 PHP 客户端。以前的 facebook/php-webdriver
 
 ---
 
-### 9006. lambci/docker-lambda
+### 9005. lambci/docker-lambda
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ Docker images and test runners that replicate the live AWS Lambda environment
 
 ---
 
-### 9007. microsoft/typespec
+### 9006. microsoft/typespec
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +163,7 @@ Docker images and test runners that replicate the live AWS Lambda environment
 
 ---
 
-### 9008. obss/sahi
+### 9007. obss/sahi
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +189,7 @@ Framework agnostic sliced/tiled inference + interactive ui + error analysis plot
 
 ---
 
-### 9009. TheoKanning/openai-java
+### 9008. TheoKanning/openai-java
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +215,7 @@ Java 中的 OpenAI Api 客户端
 
 ---
 
-### 9010. Louiszhai/tool
+### 9009. Louiszhai/tool
 
 | 属性 | 信息 |
 |---|---|
@@ -265,7 +239,7 @@ Java 中的 OpenAI Api 客户端
 
 ---
 
-### 9011. dotnetcore/Util
+### 9010. dotnetcore/Util
 
 | 属性 | 信息 |
 |---|---|
@@ -289,7 +263,7 @@ Util是一个.Net平台下的应用框架，旨在提升中小团队的开发能
 
 ---
 
-### 9012. crocodilestick/Calibre-Web-Automated
+### 9011. crocodilestick/Calibre-Web-Automated
 
 | 属性 | 信息 |
 |---|---|
@@ -315,7 +289,7 @@ Calibre-Web 但自动化且具有大量新功能！完全自动化并简化您�
 
 ---
 
-### 9013. dotnet/winforms
+### 9012. dotnet/winforms
 
 | 属性 | 信息 |
 |---|---|
@@ -341,7 +315,7 @@ Windows Forms 是一个用于构建 Windows 桌面应用程序的 .NET UI 框架
 
 ---
 
-### 9014. lingochamp/okdownload
+### 9013. lingochamp/okdownload
 
 | 属性 | 信息 |
 |---|---|
@@ -367,7 +341,7 @@ A Reliable, Flexible, Fast and Powerful download engine.
 
 ---
 
-### 9015. HKUDS/AI-Researcher
+### 9014. HKUDS/AI-Researcher
 
 | 属性 | 信息 |
 |---|---|
@@ -393,7 +367,7 @@ A Reliable, Flexible, Fast and Powerful download engine.
 
 ---
 
-### 9016. micrometer-metrics/micrometer
+### 9015. micrometer-metrics/micrometer
 
 | 属性 | 信息 |
 |---|---|
@@ -419,7 +393,7 @@ An application observability facade for the most popular observability tools. Th
 
 ---
 
-### 9017. draftdev/startup-marketing-checklist
+### 9016. draftdev/startup-marketing-checklist
 
 | 属性 | 信息 |
 |---|---|
@@ -445,7 +419,7 @@ A checklist of tactics for marketing your startup.
 
 ---
 
-### 9018. vikmeup/SCLAlertView-Swift
+### 9017. vikmeup/SCLAlertView-Swift
 
 | 属性 | 信息 |
 |---|---|
@@ -471,7 +445,7 @@ Beautiful animated Alert View. Written in Swift
 
 ---
 
-### 9019. baichuan-inc/Baichuan-7B
+### 9018. baichuan-inc/Baichuan-7B
 
 | 属性 | 信息 |
 |---|---|
@@ -497,7 +471,7 @@ A large-scale 7B pretraining language model developed by BaiChuan-Inc.
 
 ---
 
-### 9020. Hack-with-Github/Free-Security-eBooks
+### 9019. Hack-with-Github/Free-Security-eBooks
 
 | 属性 | 信息 |
 |---|---|
@@ -523,7 +497,7 @@ Free Security and Hacking eBooks
 
 ---
 
-### 9021. zplug/zplug
+### 9020. zplug/zplug
 
 | 属性 | 信息 |
 |---|---|
@@ -549,7 +523,7 @@ zsh 的下一代插件管理器 — 通过并行安装和延迟加载来管理�
 
 ---
 
-### 9022. panda3d/panda3d
+### 9021. panda3d/panda3d
 
 | 属性 | 信息 |
 |---|---|
@@ -575,7 +549,7 @@ Powerful, mature open-source cross-platform game engine for Python and C++, deve
 
 ---
 
-### 9023. wang-bin/QtAV
+### 9022. wang-bin/QtAV
 
 | 属性 | 信息 |
 |---|---|
@@ -601,7 +575,7 @@ A cross-platform multimedia framework based on Qt and FFmpeg. 基于Qt和FFmpeg�
 
 ---
 
-### 9024. timber/timber
+### 9023. timber/timber
 
 | 属性 | 信息 |
 |---|---|
@@ -627,7 +601,7 @@ Create WordPress themes with beautiful OOP code and the Twig Template Engine
 
 ---
 
-### 9025. nerfstudio-project/gsplat
+### 9024. nerfstudio-project/gsplat
 
 | 属性 | 信息 |
 |---|---|
@@ -653,7 +627,7 @@ CUDA 加速高斯泼溅光栅化
 
 ---
 
-### 9026. dtao/lazy.js
+### 9025. dtao/lazy.js
 
 | 属性 | 信息 |
 |---|---|
@@ -679,7 +653,7 @@ Like Underscore, but lazier
 
 ---
 
-### 9027. toolgood/ToolGood.Words
+### 9026. toolgood/ToolGood.Words
 
 | 属性 | 信息 |
 |---|---|
@@ -703,7 +677,7 @@ Like Underscore, but lazier
 
 ---
 
-### 9028. skyming/iOS-Performance-Optimization
+### 9027. skyming/iOS-Performance-Optimization
 
 | 属性 | 信息 |
 |---|---|
@@ -727,7 +701,7 @@ Like Underscore, but lazier
 
 ---
 
-### 9029. clong/DetectionLab
+### 9028. clong/DetectionLab
 
 | 属性 | 信息 |
 |---|---|
@@ -753,7 +727,7 @@ Automate the creation of a lab environment complete with security tooling and lo
 
 ---
 
-### 9030. adamchainz/django-cors-headers
+### 9029. adamchainz/django-cors-headers
 
 | 属性 | 信息 |
 |---|---|
@@ -779,7 +753,7 @@ Django app for handling the server headers required for Cross-Origin Resource Sh
 
 ---
 
-### 9031. davatron5000/Lettering.js
+### 9030. davatron5000/Lettering.js
 
 | 属性 | 信息 |
 |---|---|
@@ -805,7 +779,7 @@ A lightweight, easy to use Javascript <span> injector for radical Web Typography
 
 ---
 
-### 9032. chaiNNer-org/chaiNNer
+### 9031. chaiNNer-org/chaiNNer
 
 | 属性 | 信息 |
 |---|---|
@@ -831,7 +805,7 @@ A node-based image processing GUI aimed at making chaining image processing task
 
 ---
 
-### 9033. hsutter/cppfront
+### 9032. hsutter/cppfront
 
 | 属性 | 信息 |
 |---|---|
@@ -857,7 +831,7 @@ A personal experimental C++ Syntax 2 -> Syntax 1 compiler
 
 ---
 
-### 9034. mono/SkiaSharp
+### 9033. mono/SkiaSharp
 
 | 属性 | 信息 |
 |---|---|
@@ -883,7 +857,7 @@ SkiaSharp 是基于 Google 的 Skia 图形库的 .NET 平台跨平台 2D 图形 
 
 ---
 
-### 9035. laravel-mix/laravel-mix
+### 9034. laravel-mix/laravel-mix
 
 | 属性 | 信息 |
 |---|---|
@@ -909,7 +883,7 @@ webpack 的力量，为我们其他人提炼出来。
 
 ---
 
-### 9036. assaf/zombie
+### 9035. assaf/zombie
 
 | 属性 | 信息 |
 |---|---|
@@ -935,7 +909,7 @@ Insanely fast, full-stack, headless browser testing using node.js
 
 ---
 
-### 9037. galacean/engine
+### 9036. galacean/engine
 
 | 属性 | 信息 |
 |---|---|
@@ -961,7 +935,7 @@ A typescript interactive engine, support 2D, 3D, animation, physics, built on We
 
 ---
 
-### 9038. mcxiaoke/android-volley
+### 9037. mcxiaoke/android-volley
 
 | 属性 | 信息 |
 |---|---|
@@ -987,7 +961,7 @@ DEPRECATED
 
 ---
 
-### 9039. markdalgleish/stellar.js
+### 9038. markdalgleish/stellar.js
 
 | 属性 | 信息 |
 |---|---|
@@ -1013,7 +987,7 @@ Stellar.js - 视差滚动变得简单
 
 ---
 
-### 9040. traex/RippleEffect
+### 9039. traex/RippleEffect
 
 | 属性 | 信息 |
 |---|---|
@@ -1039,7 +1013,7 @@ Android API 9+ 的 Material Design 波纹效果实现
 
 ---
 
-### 9041. HaujetZhao/CapsWriter-Offline
+### 9040. HaujetZhao/CapsWriter-Offline
 
 | 属性 | 信息 |
 |---|---|
@@ -1063,7 +1037,7 @@ PC 端语音输入工具，离线识别，高准确率、低延迟，支持热�
 
 ---
 
-### 9042. rust-lang/rust-bindgen
+### 9041. rust-lang/rust-bindgen
 
 | 属性 | 信息 |
 |---|---|
@@ -1089,7 +1063,7 @@ Automatically generates Rust FFI bindings to C (and some C++) libraries.
 
 ---
 
-### 9043. lidangzzz/How-to-run
+### 9042. lidangzzz/How-to-run
 
 | 属性 | 信息 |
 |---|---|
@@ -1113,7 +1087,7 @@ Automatically generates Rust FFI bindings to C (and some C++) libraries.
 
 ---
 
-### 9044. kornelski/pngquant
+### 9043. kornelski/pngquant
 
 | 属性 | 信息 |
 |---|---|
@@ -1139,7 +1113,7 @@ Lossy PNG compressor — pngquant command based on libimagequant library
 
 ---
 
-### 9045. alda-lang/alda
+### 9044. alda-lang/alda
 
 | 属性 | 信息 |
 |---|---|
@@ -1165,7 +1139,7 @@ A music programming language for musicians. :notes:
 
 ---
 
-### 9046. gsantner/markor
+### 9045. gsantner/markor
 
 | 属性 | 信息 |
 |---|---|
@@ -1191,7 +1165,7 @@ Text editor - Notes & ToDo (for Android) - Markdown, todo.txt, plaintext, math, 
 
 ---
 
-### 9047. pagekit/pagekit
+### 9046. pagekit/pagekit
 
 | 属性 | 信息 |
 |---|---|
@@ -1217,7 +1191,7 @@ Pagekit CMS
 
 ---
 
-### 9048. amitshekhariitbhu/RxJava2-Android-Samples
+### 9047. amitshekhariitbhu/RxJava2-Android-Samples
 
 | 属性 | 信息 |
 |---|---|
@@ -1243,7 +1217,7 @@ RxJava 2 Android 示例 - 如何在 Android 中使用 RxJava 2
 
 ---
 
-### 9049. awslabs/gluonts
+### 9048. awslabs/gluonts
 
 | 属性 | 信息 |
 |---|---|
@@ -1269,7 +1243,7 @@ Python 中的概率时间序列建模
 
 ---
 
-### 9050. OpenBMB/ToolBench
+### 9049. OpenBMB/ToolBench
 
 | 属性 | 信息 |
 |---|---|
@@ -1295,7 +1269,7 @@ Python 中的概率时间序列建模
 
 ---
 
-### 9051. redecentralize/alternative-internet
+### 9050. redecentralize/alternative-internet
 
 | 属性 | 信息 |
 |---|---|
@@ -1321,7 +1295,7 @@ A collection of interesting new networks and tech aiming at decentralisation (in
 
 ---
 
-### 9052. RaspAP/raspap-webgui
+### 9051. RaspAP/raspap-webgui
 
 | 属性 | 信息 |
 |---|---|
@@ -1347,7 +1321,7 @@ The easiest, full-featured wireless router setup for Debian-based devices. Perio
 
 ---
 
-### 9053. kizitonwose/Calendar
+### 9052. kizitonwose/Calendar
 
 | 属性 | 信息 |
 |---|---|
@@ -1373,7 +1347,7 @@ A highly customizable calendar view and compose library for Android and Kotlin M
 
 ---
 
-### 9054. cuberite/cuberite
+### 9053. cuberite/cuberite
 
 | 属性 | 信息 |
 |---|---|
@@ -1399,7 +1373,7 @@ A lightweight, fast and extensible game server for Minecraft
 
 ---
 
-### 9055. bendc/animateplus
+### 9054. bendc/animateplus
 
 | 属性 | 信息 |
 |---|---|
@@ -1425,7 +1399,7 @@ A+ animation module for the modern web
 
 ---
 
-### 9056. Permify/permify
+### 9055. Permify/permify
 
 | 属性 | 信息 |
 |---|---|
@@ -1451,7 +1425,7 @@ An open-source authorization as a service inspired by Google Zanzibar, designed 
 
 ---
 
-### 9057. mdbloice/Augmentor
+### 9056. mdbloice/Augmentor
 
 | 属性 | 信息 |
 |---|---|
@@ -1477,7 +1451,7 @@ Image augmentation library in Python for machine learning.
 
 ---
 
-### 9058. natefinch/lumberjack
+### 9057. natefinch/lumberjack
 
 | 属性 | 信息 |
 |---|---|
@@ -1503,7 +1477,7 @@ lumberjack 是 Go 的日志滚动包
 
 ---
 
-### 9059. devtron-labs/devtron
+### 9058. devtron-labs/devtron
 
 | 属性 | 信息 |
 |---|---|
@@ -1529,7 +1503,7 @@ The only Kubernetes dashboard you need
 
 ---
 
-### 9060. dnoegel/php-xdg-base-dir
+### 9059. dnoegel/php-xdg-base-dir
 
 | 属性 | 信息 |
 |---|---|
@@ -1553,7 +1527,7 @@ The only Kubernetes dashboard you need
 
 ---
 
-### 9061. yournextstore/yournextstore
+### 9060. yournextstore/yournextstore
 
 | 属性 | 信息 |
 |---|---|
@@ -1579,7 +1553,7 @@ AI 原生开源 Next.js 商务。由条纹提供支持。使用类型安全的 C
 
 ---
 
-### 9062. drawrowfly/tiktok-scraper
+### 9061. drawrowfly/tiktok-scraper
 
 | 属性 | 信息 |
 |---|---|
@@ -1605,7 +1579,7 @@ TikTok 刮刀。下载视频帖子、收集用户/趋势/主题标签/音乐提�
 
 ---
 
-### 9063. xhongc/music-tag-web
+### 9062. xhongc/music-tag-web
 
 | 属性 | 信息 |
 |---|---|
@@ -1629,7 +1603,7 @@ TikTok 刮刀。下载视频帖子、收集用户/趋势/主题标签/音乐提�
 
 ---
 
-### 9064. go-flutter-desktop/go-flutter
+### 9063. go-flutter-desktop/go-flutter
 
 | 属性 | 信息 |
 |---|---|
@@ -1655,7 +1629,7 @@ Windows、MacOS 和 Linux 上的 Flutter - 基于 Flutter Embedding、Go 和 GLF
 
 ---
 
-### 9065. rainyear/python3-in-one-pic
+### 9064. rainyear/python3-in-one-pic
 
 | 属性 | 信息 |
 |---|---|
@@ -1681,7 +1655,7 @@ Learn python3 in one picture.
 
 ---
 
-### 9066. pmndrs/gltfjsx
+### 9065. pmndrs/gltfjsx
 
 | 属性 | 信息 |
 |---|---|
@@ -1707,7 +1681,7 @@ Learn python3 in one picture.
 
 ---
 
-### 9067. lewislulu/html-ppt-skill
+### 9066. lewislulu/html-ppt-skill
 
 | 属性 | 信息 |
 |---|---|
@@ -1733,7 +1707,7 @@ HTML PPT Studio — AgentSkill 具有 24 个主题、31 种布局、20 多个动
 
 ---
 
-### 9068. hongyangAndroid/baseAdapter
+### 9067. hongyangAndroid/baseAdapter
 
 | 属性 | 信息 |
 |---|---|
@@ -1759,7 +1733,7 @@ Android万能的Adapter for ListView,RecyclerView,GridView等，支持多种Item
 
 ---
 
-### 9069. jondot/hygen
+### 9068. jondot/hygen
 
 | 属性 | 信息 |
 |---|---|
@@ -1785,7 +1759,7 @@ The simple, fast, and scalable code generator that lives in your project.
 
 ---
 
-### 9070. mockk/mockk
+### 9069. mockk/mockk
 
 | 属性 | 信息 |
 |---|---|
@@ -1811,7 +1785,7 @@ Kotlin 的模拟库
 
 ---
 
-### 9071. google/tf-quant-finance
+### 9070. google/tf-quant-finance
 
 | 属性 | 信息 |
 |---|---|
@@ -1837,7 +1811,7 @@ High-performance TensorFlow library for quantitative finance.
 
 ---
 
-### 9072. butlerx/wetty
+### 9071. butlerx/wetty
 
 | 属性 | 信息 |
 |---|---|
@@ -1863,7 +1837,7 @@ Terminal in browser over http/https. (Ajaxterm/Anyterm alternative, but much bet
 
 ---
 
-### 9073. ConfettiFX/The-Forge
+### 9072. ConfettiFX/The-Forge
 
 | 属性 | 信息 |
 |---|---|
@@ -1889,7 +1863,7 @@ The Forge 跨平台框架 PC Windows、Steamdeck（原生）、光线追踪、ma
 
 ---
 
-### 9074. baidu/dperf
+### 9073. baidu/dperf
 
 | 属性 | 信息 |
 |---|---|
@@ -1915,7 +1889,7 @@ dperf：基于DPDK的高性能网络负载测试工具
 
 ---
 
-### 9075. wangyu-/UDPspeeder
+### 9074. wangyu-/UDPspeeder
 
 | 属性 | 信息 |
 |---|---|
@@ -1941,7 +1915,7 @@ A Tunnel which Improves your Network Quality on a High-latency Lossy Link by usi
 
 ---
 
-### 9076. snehasishroy/leetcode-companywise-interview-questions
+### 9075. snehasishroy/leetcode-companywise-interview-questions
 
 | 属性 | 信息 |
 |---|---|
@@ -1967,7 +1941,7 @@ Contains latest company wise questions of LeetCode as of May 2026.
 
 ---
 
-### 9077. hanmin0822/MisakaTranslator
+### 9076. hanmin0822/MisakaTranslator
 
 | 属性 | 信息 |
 |---|---|
@@ -1991,7 +1965,7 @@ Contains latest company wise questions of LeetCode as of May 2026.
 
 ---
 
-### 9078. zeldaret/oot
+### 9077. zeldaret/oot
 
 | 属性 | 信息 |
 |---|---|
@@ -2017,7 +1991,7 @@ Decompilation of The Legend of Zelda: Ocarina of Time
 
 ---
 
-### 9079. tastejs/awesome-app-ideas
+### 9078. tastejs/awesome-app-ideas
 
 | 属性 | 信息 |
 |---|---|
@@ -2043,7 +2017,7 @@ List of awesome app ideas
 
 ---
 
-### 9080. TimOliver/TOCropViewController
+### 9079. TimOliver/TOCropViewController
 
 | 属性 | 信息 |
 |---|---|
@@ -2069,7 +2043,7 @@ iOS 的视图控制器，允许用户裁剪 UIImage 对象的一部分
 
 ---
 
-### 9081. notwaldorf/tiny-care-terminal
+### 9080. notwaldorf/tiny-care-terminal
 
 | 属性 | 信息 |
 |---|---|
@@ -2095,7 +2069,7 @@ iOS 的视图控制器，允许用户裁剪 UIImage 对象的一部分
 
 ---
 
-### 9082. nirholas/fresh-start
+### 9081. nirholas/fresh-start
 
 | 属性 | 信息 |
 |---|---|
@@ -2121,7 +2095,7 @@ DMCA 之前的原始 nirholas/claude 代码并已删除。一旦一切清除，�
 
 ---
 
-### 9083. PySpur-Dev/pyspur
+### 9082. PySpur-Dev/pyspur
 
 | 属性 | 信息 |
 |---|---|
@@ -2147,7 +2121,7 @@ A visual playground for agentic workflows: Iterate over your agents 10x faster
 
 ---
 
-### 9084. cydrobolt/polr
+### 9083. cydrobolt/polr
 
 | 属性 | 信息 |
 |---|---|
@@ -2173,7 +2147,7 @@ A visual playground for agentic workflows: Iterate over your agents 10x faster
 
 ---
 
-### 9085. guanpengchn/awesome-books
+### 9084. guanpengchn/awesome-books
 
 | 属性 | 信息 |
 |---|---|
@@ -2197,7 +2171,7 @@ A visual playground for agentic workflows: Iterate over your agents 10x faster
 
 ---
 
-### 9086. facebookarchive/shimmer-android
+### 9085. facebookarchive/shimmer-android
 
 | 属性 | 信息 |
 |---|---|
@@ -2223,7 +2197,7 @@ An easy, flexible way to add a shimmering effect to any view in an Android app.
 
 ---
 
-### 9087. jamesstringer90/Easy-GPU-PV
+### 9086. jamesstringer90/Easy-GPU-PV
 
 | 属性 | 信息 |
 |---|---|
@@ -2249,7 +2223,7 @@ A Project dedicated to making GPU Partitioning on Windows easier!
 
 ---
 
-### 9088. saicaca/fuwari
+### 9087. saicaca/fuwari
 
 | 属性 | 信息 |
 |---|---|
@@ -2275,7 +2249,7 @@ A Project dedicated to making GPU Partitioning on Windows easier!
 
 ---
 
-### 9089. google/closure-library
+### 9088. google/closure-library
 
 | 属性 | 信息 |
 |---|---|
@@ -2301,7 +2275,7 @@ Google 的通用 JavaScript 库
 
 ---
 
-### 9090. Hackplayers/evil-winrm
+### 9089. Hackplayers/evil-winrm
 
 | 属性 | 信息 |
 |---|---|
@@ -2327,7 +2301,7 @@ The ultimate WinRM shell for hacking/pentesting
 
 ---
 
-### 9091. hacdias/webdav
+### 9090. hacdias/webdav
 
 | 属性 | 信息 |
 |---|---|
@@ -2353,7 +2327,7 @@ A simple and standalone WebDAV server.
 
 ---
 
-### 9092. crosspoint-reader/crosspoint-reader
+### 9091. crosspoint-reader/crosspoint-reader
 
 | 属性 | 信息 |
 |---|---|
@@ -2379,7 +2353,7 @@ Xteink X3 和 X4 电子纸显示屏阅读器的固件
 
 ---
 
-### 9093. LWJGL/lwjgl3
+### 9092. LWJGL/lwjgl3
 
 | 属性 | 信息 |
 |---|---|
@@ -2405,7 +2379,7 @@ LWJGL 是一个 Java 库，支持跨平台访问流行的本机 API，可用于�
 
 ---
 
-### 9094. css-doodle/css-doodle
+### 9093. css-doodle/css-doodle
 
 | 属性 | 信息 |
 |---|---|
@@ -2431,7 +2405,7 @@ A web component for visual art and creative coding
 
 ---
 
-### 9095. chatopera/Synonyms
+### 9094. chatopera/Synonyms
 
 | 属性 | 信息 |
 |---|---|
@@ -2455,7 +2429,7 @@ A web component for visual art and creative coding
 
 ---
 
-### 9096. nuxt/awesome
+### 9095. nuxt/awesome
 
 | 属性 | 信息 |
 |---|---|
@@ -2481,7 +2455,7 @@ A curated list of awesome things related to Nuxt.js
 
 ---
 
-### 9097. ashleve/lightning-hydra-template
+### 9096. ashleve/lightning-hydra-template
 
 | 属性 | 信息 |
 |---|---|
@@ -2507,7 +2481,7 @@ PyTorch 闪电 + Hydra。一个非常用户友好的 ML 实验模板。  ⚡🔥
 
 ---
 
-### 9098. itheima1/BlockChain
+### 9097. itheima1/BlockChain
 
 | 属性 | 信息 |
 |---|---|
@@ -2531,7 +2505,7 @@ PyTorch 闪电 + Hydra。一个非常用户友好的 ML 实验模板。  ⚡🔥
 
 ---
 
-### 9099. NotionX/react-notion-x
+### 9098. NotionX/react-notion-x
 
 | 属性 | 信息 |
 |---|---|
@@ -2557,7 +2531,7 @@ Fast and accurate React renderer for Notion. TS batteries included. ⚡️
 
 ---
 
-### 9100. system-ui/theme-ui
+### 9099. system-ui/theme-ui
 
 | 属性 | 信息 |
 |---|---|
@@ -2580,6 +2554,30 @@ Build consistent, themeable React apps based on constraint-based design principl
 
 
 **Topics**：color, design, design-system, design-tokens, emotion, layout, mdx, react, style, theme, typography, ui
+
+---
+
+### 9100. talebook/talebook
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/talebook/talebook](https://github.com/talebook/talebook) |
+| ⭐ Stars | 5481 |
+| 🍴 Forks | 601 |
+| 👀 Watchers | 5481 |
+| 📝 Open Issues | 121 |
+| 💻 主语言 | JavaScript |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2016-09-13 |
+| 🔄 最后更新 | 2026-06-05 |
+| 📜 License | BSD-2-Clause |
+
+**简介**：
+一个简单好用的个人书库
+
+
+
+**Topics**：-
 
 ---
 

@@ -1,41 +1,15 @@
 # ⭐ 热门 - 第 81 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 81/123 页）
 
 ## 项目列表
 
 
-### 8001. chassing/linux-sysadmin-interview-questions
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/chassing/linux-sysadmin-interview-questions](https://github.com/chassing/linux-sysadmin-interview-questions) |
-| ⭐ Stars | 5313 |
-| 🍴 Forks | 1204 |
-| 👀 Watchers | 5313 |
-| 📝 Open Issues | 7 |
-| 💻 主语言 | 未知 |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2014-02-11 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | Unlicense |
-
-**简介**：
-Collection of Linux Sysadmin/DevOps interview questions
-
-**中文简介**：
-Linux Sysadmin/DevOps 面试问题合集
-
-
-**Topics**：-
-
----
-
-### 8002. dbacinski/Design-Patterns-In-Kotlin
+### 8001. dbacinski/Design-Patterns-In-Kotlin
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ Design Patterns implemented in Kotlin
 
 ---
 
-### 8003. gaozhangmin/boxplayer
+### 8002. gaozhangmin/boxplayer
 
 | 属性 | 信息 |
 |---|---|
@@ -85,7 +59,7 @@ Design Patterns implemented in Kotlin
 
 ---
 
-### 8004. ReaVNaiL/New-Grad-2024
+### 8003. ReaVNaiL/New-Grad-2024
 
 | 属性 | 信息 |
 |---|---|
@@ -111,7 +85,7 @@ Design Patterns implemented in Kotlin
 
 ---
 
-### 8005. Axorax/awesome-free-apps
+### 8004. Axorax/awesome-free-apps
 
 | 属性 | 信息 |
 |---|---|
@@ -137,7 +111,7 @@ Curated list of the best free apps for PC and mobile
 
 ---
 
-### 8006. kdrag0n/safetynet-fix
+### 8005. kdrag0n/safetynet-fix
 
 | 属性 | 信息 |
 |---|---|
@@ -163,7 +137,7 @@ Magisk 的 Google SafetyNet 认证解决方法
 
 ---
 
-### 8007. emacs-mirror/emacs
+### 8006. emacs-mirror/emacs
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +163,7 @@ GNU Emacs 的镜像
 
 ---
 
-### 8008. chubin/awesome-console-services
+### 8007. chubin/awesome-console-services
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +189,7 @@ A curated list of awesome console services (reachable via HTTP, HTTPS and other 
 
 ---
 
-### 8009. saysky/ForestBlog
+### 8008. saysky/ForestBlog
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +215,7 @@ A curated list of awesome console services (reachable via HTTP, HTTPS and other 
 
 ---
 
-### 8010. vmware-archive/octant
+### 8009. vmware-archive/octant
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +241,7 @@ Highly extensible platform for developers to better understand the complexity of
 
 ---
 
-### 8011. tensorchord/Awesome-LLMOps
+### 8010. tensorchord/Awesome-LLMOps
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +267,7 @@ An awesome & curated list of best LLMOps tools for developers
 
 ---
 
-### 8012. orval-labs/orval
+### 8011. orval-labs/orval
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +293,7 @@ orval 能够根据任何有效的 OpenAPI v3 或 Swagger v2 规范（以 yaml �
 
 ---
 
-### 8013. hedge-dev/XenonRecomp
+### 8012. hedge-dev/XenonRecomp
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +319,7 @@ A tool for recompiling Xbox 360 games to native executables.
 
 ---
 
-### 8014. jpbruinsslot/slack-term
+### 8013. jpbruinsslot/slack-term
 
 | 属性 | 信息 |
 |---|---|
@@ -371,7 +345,7 @@ Slack client for your terminal
 
 ---
 
-### 8015. kuaifan/dootask
+### 8014. kuaifan/dootask
 
 | 属性 | 信息 |
 |---|---|
@@ -395,7 +369,7 @@ DooTask是一款开源在线项目任务管理工具，提供各类文档协作�
 
 ---
 
-### 8016. googollee/go-socket.io
+### 8015. googollee/go-socket.io
 
 | 属性 | 信息 |
 |---|---|
@@ -421,7 +395,7 @@ golang 的 socket.io 库，一个实时应用程序框架。
 
 ---
 
-### 8017. agentcodee/cursor-free-everyday
+### 8016. agentcodee/cursor-free-everyday
 
 | 属性 | 信息 |
 |---|---|
@@ -445,7 +419,7 @@ golang 的 socket.io 库，一个实时应用程序框架。
 
 ---
 
-### 8018. spring-projects/spring-authorization-server
+### 8017. spring-projects/spring-authorization-server
 
 | 属性 | 信息 |
 |---|---|
@@ -471,7 +445,7 @@ Spring授权服务器
 
 ---
 
-### 8019. jarun/googler
+### 8018. jarun/googler
 
 | 属性 | 信息 |
 |---|---|
@@ -497,7 +471,7 @@ Spring授权服务器
 
 ---
 
-### 8020. snare/voltron
+### 8019. snare/voltron
 
 | 属性 | 信息 |
 |---|---|
@@ -523,7 +497,7 @@ A hacky debugger UI for hackers
 
 ---
 
-### 8021. jagt/clumsy
+### 8020. jagt/clumsy
 
 | 属性 | 信息 |
 |---|---|
@@ -549,7 +523,7 @@ clumsy 会使 Windows 上的网络状况明显恶化，但是以受控和交互�
 
 ---
 
-### 8022. weaveworks/scope
+### 8021. weaveworks/scope
 
 | 属性 | 信息 |
 |---|---|
@@ -575,7 +549,7 @@ Docker 和 Kubernetes 的监控、可视化和管理
 
 ---
 
-### 8023. wb14123/seq2seq-couplet
+### 8022. wb14123/seq2seq-couplet
 
 | 属性 | 信息 |
 |---|---|
@@ -601,7 +575,7 @@ Play couplet with seq2seq model. 用深度学习对对联。
 
 ---
 
-### 8024. wnlen/clash-for-linux
+### 8023. wnlen/clash-for-linux
 
 | 属性 | 信息 |
 |---|---|
@@ -625,7 +599,7 @@ Play couplet with seq2seq model. 用深度学习对对联。
 
 ---
 
-### 8025. elastic/go-elasticsearch
+### 8024. elastic/go-elasticsearch
 
 | 属性 | 信息 |
 |---|---|
@@ -651,7 +625,7 @@ Elasticsearch 的官方 Go 客户端
 
 ---
 
-### 8026. ytmdesktop/ytmdesktop
+### 8025. ytmdesktop/ytmdesktop
 
 | 属性 | 信息 |
 |---|---|
@@ -677,7 +651,7 @@ YouTube 音乐桌面应用
 
 ---
 
-### 8027. facebookresearch/mmf
+### 8026. facebookresearch/mmf
 
 | 属性 | 信息 |
 |---|---|
@@ -703,7 +677,7 @@ Facebook AI Research (FAIR) 的视觉和语言多模态研究模块化框架
 
 ---
 
-### 8028. baconjs/bacon.js
+### 8027. baconjs/bacon.js
 
 | 属性 | 信息 |
 |---|---|
@@ -729,7 +703,7 @@ Functional reactive programming library for TypeScript and JavaScript
 
 ---
 
-### 8029. drupal/drupal
+### 8028. drupal/drupal
 
 | 属性 | 信息 |
 |---|---|
@@ -755,7 +729,7 @@ Drupal 核心的 git.drupal.org 存储库的逐字镜像。请参阅 https://git
 
 ---
 
-### 8030. k0sproject/k0s
+### 8029. k0sproject/k0s
 
 | 属性 | 信息 |
 |---|---|
@@ -781,7 +755,7 @@ k0s - 零摩擦 Kubernetes
 
 ---
 
-### 8031. davecgh/go-spew
+### 8030. davecgh/go-spew
 
 | 属性 | 信息 |
 |---|---|
@@ -807,7 +781,7 @@ Implements a deep pretty printer for Go data structures to aid in debugging
 
 ---
 
-### 8032. wechatsync/Wechatsync
+### 8031. wechatsync/Wechatsync
 
 | 属性 | 信息 |
 |---|---|
@@ -831,7 +805,7 @@ Implements a deep pretty printer for Go data structures to aid in debugging
 
 ---
 
-### 8033. webmin/webmin
+### 8032. webmin/webmin
 
 | 属性 | 信息 |
 |---|---|
@@ -857,7 +831,7 @@ Powerful and flexible web-based server management control panel
 
 ---
 
-### 8034. lrsjng/h5ai
+### 8033. lrsjng/h5ai
 
 | 属性 | 信息 |
 |---|---|
@@ -883,7 +857,7 @@ Apache httpd、lighttpd 和 nginx 的 HTTP Web 服务器索引。
 
 ---
 
-### 8035. dpgaspar/Flask-AppBuilder
+### 8034. dpgaspar/Flask-AppBuilder
 
 | 属性 | 信息 |
 |---|---|
@@ -909,7 +883,7 @@ Simple and rapid application development framework, built on top of Flask. inclu
 
 ---
 
-### 8036. AgriciDaniel/claude-ads
+### 8035. AgriciDaniel/claude-ads
 
 | 属性 | 信息 |
 |---|---|
@@ -935,7 +909,7 @@ Claude Code 的全面付费广告审核和优化技能。对 Google、Meta、You
 
 ---
 
-### 8037. madhums/node-express-mongoose-demo
+### 8036. madhums/node-express-mongoose-demo
 
 | 属性 | 信息 |
 |---|---|
@@ -961,7 +935,7 @@ A simple demo app using node and mongodb for beginners (with docker)
 
 ---
 
-### 8038. ddd-by-examples/library
+### 8037. ddd-by-examples/library
 
 | 属性 | 信息 |
 |---|---|
@@ -987,7 +961,7 @@ A comprehensive Domain-Driven Design example with problem space strategic analys
 
 ---
 
-### 8039. cjlin1/libsvm
+### 8038. cjlin1/libsvm
 
 | 属性 | 信息 |
 |---|---|
@@ -1013,7 +987,7 @@ LIBSVM——支持向量机库
 
 ---
 
-### 8040. ExpressLRS/ExpressLRS
+### 8039. ExpressLRS/ExpressLRS
 
 | 属性 | 信息 |
 |---|---|
@@ -1039,7 +1013,7 @@ High Performance Open Source Radio Control Link
 
 ---
 
-### 8041. erikbern/ann-benchmarks
+### 8040. erikbern/ann-benchmarks
 
 | 属性 | 信息 |
 |---|---|
@@ -1065,7 +1039,7 @@ Python 中近似最近邻库的基准
 
 ---
 
-### 8042. WhitestormJS/whs.js
+### 8041. WhitestormJS/whs.js
 
 | 属性 | 信息 |
 |---|---|
@@ -1091,7 +1065,7 @@ Python 中近似最近邻库的基准
 
 ---
 
-### 8043. BLAKE3-team/BLAKE3
+### 8042. BLAKE3-team/BLAKE3
 
 | 属性 | 信息 |
 |---|---|
@@ -1117,7 +1091,7 @@ BLAKE3 加密哈希函数的官方 Rust 和 C 实现
 
 ---
 
-### 8044. karma9874/AndroRAT
+### 8043. karma9874/AndroRAT
 
 | 属性 | 信息 |
 |---|---|
@@ -1143,7 +1117,7 @@ A Simple android remote administration tool using sockets. It uses java on the c
 
 ---
 
-### 8045. open-mmlab/mmaction2
+### 8044. open-mmlab/mmaction2
 
 | 属性 | 信息 |
 |---|---|
@@ -1169,7 +1143,7 @@ OpenMMLab 的下一代视频理解工具箱和基准
 
 ---
 
-### 8046. HeidiSQL/HeidiSQL
+### 8045. HeidiSQL/HeidiSQL
 
 | 属性 | 信息 |
 |---|---|
@@ -1195,7 +1169,7 @@ A lightweight client for managing MariaDB, MySQL, SQL Server, PostgreSQL, SQLite
 
 ---
 
-### 8047. ConnectAI-E/feishu-openai
+### 8046. ConnectAI-E/feishu-openai
 
 | 属性 | 信息 |
 |---|---|
@@ -1219,7 +1193,7 @@ A lightweight client for managing MariaDB, MySQL, SQL Server, PostgreSQL, SQLite
 
 ---
 
-### 8048. jakearchibald/svgomg
+### 8047. jakearchibald/svgomg
 
 | 属性 | 信息 |
 |---|---|
@@ -1245,7 +1219,7 @@ SVGO 的 Web 图形用户界面
 
 ---
 
-### 8049. google-labs-code/stitch-skills
+### 8048. google-labs-code/stitch-skills
 
 | 属性 | 信息 |
 |---|---|
@@ -1271,7 +1245,7 @@ A library of Agent Skills designed to work with the Stitch MCP server. Each skil
 
 ---
 
-### 8050. googleapis/google-cloud-go
+### 8049. googleapis/google-cloud-go
 
 | 属性 | 信息 |
 |---|---|
@@ -1297,7 +1271,7 @@ Go 的 Google Cloud 客户端库。
 
 ---
 
-### 8051. reactor/reactor-core
+### 8050. reactor/reactor-core
 
 | 属性 | 信息 |
 |---|---|
@@ -1323,7 +1297,7 @@ JVM 的非阻塞反应式基础
 
 ---
 
-### 8052. android/user-interface-samples
+### 8051. android/user-interface-samples
 
 | 属性 | 信息 |
 |---|---|
@@ -1349,7 +1323,7 @@ Multiple samples showing the best practices in the user interface on Android.
 
 ---
 
-### 8053. OpenRunner/clash-freenode
+### 8052. OpenRunner/clash-freenode
 
 | 属性 | 信息 |
 |---|---|
@@ -1373,7 +1347,7 @@ Multiple samples showing the best practices in the user interface on Android.
 
 ---
 
-### 8054. makepad/makepad
+### 8053. makepad/makepad
 
 | 属性 | 信息 |
 |---|---|
@@ -1399,7 +1373,7 @@ Makepad 是 Rust 的创意软件开发平台，可编译为 wasm/webGL、osx/met
 
 ---
 
-### 8055. sanity-io/sanity
+### 8054. sanity-io/sanity
 
 | 属性 | 信息 |
 |---|---|
@@ -1425,7 +1399,7 @@ Sanity Studio – 快速配置由结构化内容支持的内容工作区
 
 ---
 
-### 8056. projectdiscovery/naabu
+### 8055. projectdiscovery/naabu
 
 | 属性 | 信息 |
 |---|---|
@@ -1451,7 +1425,7 @@ A fast port scanner written in go with a focus on reliability and simplicity. De
 
 ---
 
-### 8057. ClosedXML/ClosedXML
+### 8056. ClosedXML/ClosedXML
 
 | 属性 | 信息 |
 |---|---|
@@ -1477,7 +1451,7 @@ ClosedXML 是一个用于读取、操作和写入 Excel 2007+（.xlsx、.xlsm）
 
 ---
 
-### 8058. robb0wen/synthwave-vscode
+### 8057. robb0wen/synthwave-vscode
 
 | 属性 | 信息 |
 |---|---|
@@ -1503,7 +1477,7 @@ Synthwave inspired colour theme for VS Code 🌅🕶
 
 ---
 
-### 8059. nathancahill/split
+### 8058. nathancahill/split
 
 | 属性 | 信息 |
 |---|---|
@@ -1529,7 +1503,7 @@ Unopinionated utilities for resizeable split views
 
 ---
 
-### 8060. electronicarts/CnC_Generals_Zero_Hour
+### 8059. electronicarts/CnC_Generals_Zero_Hour
 
 | 属性 | 信息 |
 |---|---|
@@ -1555,7 +1529,7 @@ Command and Conquer: Generals - Zero Hour
 
 ---
 
-### 8061. tinyproxy/tinyproxy
+### 8060. tinyproxy/tinyproxy
 
 | 属性 | 信息 |
 |---|---|
@@ -1581,7 +1555,7 @@ tinyproxy - 适用于 POSIX 操作系统的轻量级 HTTP/HTTPS 代理守护进�
 
 ---
 
-### 8062. canopyai/Orpheus-TTS
+### 8061. canopyai/Orpheus-TTS
 
 | 属性 | 信息 |
 |---|---|
@@ -1607,7 +1581,7 @@ Towards Human-Sounding Speech
 
 ---
 
-### 8063. meefik/linuxdeploy
+### 8062. meefik/linuxdeploy
 
 | 属性 | 信息 |
 |---|---|
@@ -1633,7 +1607,7 @@ Install and run GNU/Linux on Android
 
 ---
 
-### 8064. hashicorp/serf
+### 8063. hashicorp/serf
 
 | 属性 | 信息 |
 |---|---|
@@ -1659,7 +1633,7 @@ Service orchestration and management tool.
 
 ---
 
-### 8065. elk-zone/elk
+### 8064. elk-zone/elk
 
 | 属性 | 信息 |
 |---|---|
@@ -1685,7 +1659,7 @@ A nimble Mastodon web client
 
 ---
 
-### 8066. kentcdodds/cross-env
+### 8065. kentcdodds/cross-env
 
 | 属性 | 信息 |
 |---|---|
@@ -1711,7 +1685,7 @@ A nimble Mastodon web client
 
 ---
 
-### 8067. gz-yami/mall4j
+### 8066. gz-yami/mall4j
 
 | 属性 | 信息 |
 |---|---|
@@ -1735,7 +1709,7 @@ A nimble Mastodon web client
 
 ---
 
-### 8068. jezen/is-thirteen
+### 8067. jezen/is-thirteen
 
 | 属性 | 信息 |
 |---|---|
@@ -1761,7 +1735,7 @@ Check if a number is equal to 13.
 
 ---
 
-### 8069. javastacks/spring-boot-best-practice
+### 8068. javastacks/spring-boot-best-practice
 
 | 属性 | 信息 |
 |---|---|
@@ -1785,7 +1759,7 @@ Spring Boot 最佳实践，已适配 Spring Boot 4.x，包括自动配置、核�
 
 ---
 
-### 8070. htmlstreamofficial/preline
+### 8069. htmlstreamofficial/preline
 
 | 属性 | 信息 |
 |---|---|
@@ -1811,7 +1785,7 @@ Preline UI 是一组开源的预构建 UI 组件，基于实用程序优先的 T
 
 ---
 
-### 8071. CursorTouch/Windows-MCP
+### 8070. CursorTouch/Windows-MCP
 
 | 属性 | 信息 |
 |---|---|
@@ -1837,7 +1811,7 @@ MCP Server for Computer Use in Windows
 
 ---
 
-### 8072. openbao/openbao
+### 8071. openbao/openbao
 
 | 属性 | 信息 |
 |---|---|
@@ -1863,7 +1837,7 @@ OpenBao 是一款用于管理、存储和分发敏感数据（包括机密、证
 
 ---
 
-### 8073. marlonrichert/zsh-autocomplete
+### 8072. marlonrichert/zsh-autocomplete
 
 | 属性 | 信息 |
 |---|---|
@@ -1889,7 +1863,7 @@ OpenBao 是一款用于管理、存储和分发敏感数据（包括机密、证
 
 ---
 
-### 8074. sebastianbergmann/exporter
+### 8073. sebastianbergmann/exporter
 
 | 属性 | 信息 |
 |---|---|
@@ -1915,7 +1889,7 @@ Provides the functionality to export PHP variables for visualization
 
 ---
 
-### 8075. jrsoftware/issrc
+### 8074. jrsoftware/issrc
 
 | 属性 | 信息 |
 |---|---|
@@ -1941,7 +1915,7 @@ Inno Setup 是一个由 Jordan Russell 和 Martijn Laan 开发的用于 Windows 
 
 ---
 
-### 8076. MichaIng/DietPi
+### 8075. MichaIng/DietPi
 
 | 属性 | 信息 |
 |---|---|
@@ -1967,7 +1941,7 @@ Lightweight justice for your single-board computer!
 
 ---
 
-### 8077. JakeLin/SwiftLanguageWeather
+### 8076. JakeLin/SwiftLanguageWeather
 
 | 属性 | 信息 |
 |---|---|
@@ -1993,7 +1967,7 @@ Swift Language Weather 是一款使用 Swift 4 开发的 iOS 天气应用程序�
 
 ---
 
-### 8078. lanceliao/china-holiday-calender
+### 8077. lanceliao/china-holiday-calender
 
 | 属性 | 信息 |
 |---|---|
@@ -2017,7 +1991,7 @@ Swift Language Weather 是一款使用 Swift 4 开发的 iOS 天气应用程序�
 
 ---
 
-### 8079. medialize/URI.js
+### 8078. medialize/URI.js
 
 | 属性 | 信息 |
 |---|---|
@@ -2043,7 +2017,7 @@ Javascript URL 突变库
 
 ---
 
-### 8080. sadmann7/tablecn
+### 8079. sadmann7/tablecn
 
 | 属性 | 信息 |
 |---|---|
@@ -2069,7 +2043,7 @@ Shadcn 表具有服务器端排序、过滤和分页功能。
 
 ---
 
-### 8081. goadesign/goa
+### 8080. goadesign/goa
 
 | 属性 | 信息 |
 |---|---|
@@ -2095,7 +2069,7 @@ Design-first Go framework that generates API code, documentation, and clients. D
 
 ---
 
-### 8082. preservim/tagbar
+### 8081. preservim/tagbar
 
 | 属性 | 信息 |
 |---|---|
@@ -2121,7 +2095,7 @@ Vim 插件，在窗口中显示标签，按范围排序
 
 ---
 
-### 8083. expressjs/cors
+### 8082. expressjs/cors
 
 | 属性 | 信息 |
 |---|---|
@@ -2147,7 +2121,7 @@ Node.js CORS 中间件
 
 ---
 
-### 8084. ben1234560/k8s_PaaS
+### 8083. ben1234560/k8s_PaaS
 
 | 属性 | 信息 |
 |---|---|
@@ -2171,7 +2145,7 @@ Node.js CORS 中间件
 
 ---
 
-### 8085. wordshub/free-font
+### 8084. wordshub/free-font
 
 | 属性 | 信息 |
 |---|---|
@@ -2195,7 +2169,7 @@ Node.js CORS 中间件
 
 ---
 
-### 8086. SimoneAvogadro/android-reverse-engineering-skill
+### 8085. SimoneAvogadro/android-reverse-engineering-skill
 
 | 属性 | 信息 |
 |---|---|
@@ -2221,7 +2195,7 @@ Claude Code技能支持Android应用程序的逆向工程
 
 ---
 
-### 8087. davidhalter/jedi
+### 8086. davidhalter/jedi
 
 | 属性 | 信息 |
 |---|---|
@@ -2247,7 +2221,7 @@ Awesome autocompletion, static analysis and refactoring library for python
 
 ---
 
-### 8088. luanfujun/deep-painterly-harmonization
+### 8087. luanfujun/deep-painterly-harmonization
 
 | 属性 | 信息 |
 |---|---|
@@ -2273,7 +2247,7 @@ Code and data for paper "Deep Painterly Harmonization": https://arxiv.org/abs/18
 
 ---
 
-### 8089. sindresorhus/awesome-chatgpt
+### 8088. sindresorhus/awesome-chatgpt
 
 | 属性 | 信息 |
 |---|---|
@@ -2299,7 +2273,7 @@ Code and data for paper "Deep Painterly Harmonization": https://arxiv.org/abs/18
 
 ---
 
-### 8090. dwisiswant0/apkleaks
+### 8089. dwisiswant0/apkleaks
 
 | 属性 | 信息 |
 |---|---|
@@ -2325,7 +2299,7 @@ Scanning APK file for URIs, endpoints & secrets.
 
 ---
 
-### 8091. eKoopmans/html2pdf.js
+### 8090. eKoopmans/html2pdf.js
 
 | 属性 | 信息 |
 |---|---|
@@ -2351,7 +2325,7 @@ Client-side HTML-to-PDF rendering using pure JS.
 
 ---
 
-### 8092. pawelmalak/flame
+### 8091. pawelmalak/flame
 
 | 属性 | 信息 |
 |---|---|
@@ -2377,7 +2351,7 @@ Flame 是您服务器的自托管起始页。使用内置编辑器轻松管理�
 
 ---
 
-### 8093. brookhong/Surfingkeys
+### 8092. brookhong/Surfingkeys
 
 | 属性 | 信息 |
 |---|---|
@@ -2403,7 +2377,7 @@ Map your keys for web surfing, expand your browser with javascript and keyboard.
 
 ---
 
-### 8094. tridactyl/tridactyl
+### 8093. tridactyl/tridactyl
 
 | 属性 | 信息 |
 |---|---|
@@ -2429,7 +2403,7 @@ A Vim-like interface for Firefox, inspired by Vimperator/Pentadactyl.
 
 ---
 
-### 8095. blueimp/JavaScript-MD5
+### 8094. blueimp/JavaScript-MD5
 
 | 属性 | 信息 |
 |---|---|
@@ -2455,7 +2429,7 @@ JavaScript MD5 实现。与服务器端环境（如 Node.js）、模块加载器
 
 ---
 
-### 8096. spinframework/spin
+### 8095. spinframework/spin
 
 | 属性 | 信息 |
 |---|---|
@@ -2481,7 +2455,7 @@ Spin 是一款开源开发人员工具，用于构建和运行由 WebAssembly �
 
 ---
 
-### 8097. superradcompany/microsandbox
+### 8096. superradcompany/microsandbox
 
 | 属性 | 信息 |
 |---|---|
@@ -2507,7 +2481,7 @@ Spin 是一款开源开发人员工具，用于构建和运行由 WebAssembly �
 
 ---
 
-### 8098. realm/realm-js
+### 8097. realm/realm-js
 
 | 属性 | 信息 |
 |---|---|
@@ -2533,7 +2507,7 @@ Realm 是一个移动数据库：SQLite 和键值存储的替代方案
 
 ---
 
-### 8099. chenshenhai/koa2-note
+### 8098. chenshenhai/koa2-note
 
 | 属性 | 信息 |
 |---|---|
@@ -2557,7 +2531,7 @@ Realm 是一个移动数据库：SQLite 和键值存储的替代方案
 
 ---
 
-### 8100. manifoldco/promptui
+### 8099. manifoldco/promptui
 
 | 属性 | 信息 |
 |---|---|
@@ -2580,6 +2554,32 @@ Interactive prompt for command-line applications
 
 
 **Topics**：cli, command-line, golang, input, interface
+
+---
+
+### 8100. lauragift21/awesome-learning-resources
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/lauragift21/awesome-learning-resources](https://github.com/lauragift21/awesome-learning-resources) |
+| ⭐ Stars | 5737 |
+| 🍴 Forks | 836 |
+| 👀 Watchers | 5737 |
+| 📝 Open Issues | 22 |
+| 💻 主语言 | 未知 |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2018-01-19 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | MIT |
+
+**简介**：
+🔥 Awesome list of resources on Web Development.
+
+**中文简介**：
+🔥 有关 Web 开发的精彩资源列表。
+
+
+**Topics**：ai, awesome-list, css, developer-stories, javascript, machine-learning, open-source, podcast, pwa, serverless, vue
 
 ---
 

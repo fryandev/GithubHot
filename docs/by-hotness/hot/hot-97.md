@@ -1,41 +1,15 @@
 # ⭐ 热门 - 第 97 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 97/123 页）
 
 ## 项目列表
 
 
-### 9601. TheLartians/ModernCppStarter
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/TheLartians/ModernCppStarter](https://github.com/TheLartians/ModernCppStarter) |
-| ⭐ Stars | 5363 |
-| 🍴 Forks | 490 |
-| 👀 Watchers | 5363 |
-| 📝 Open Issues | 25 |
-| 💻 主语言 | CMake |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2020-04-11 |
-| 🔄 最后更新 | 2026-06-05 |
-| 📜 License | Unlicense |
-
-**简介**：
-🚀 Kick-start your C++! A template for modern C++ projects using CMake, CI, code coverage, clang-format, reproducible dependency management and much more.
-
-**中文简介**：
-🚀 启动您的 C++！使用 CMake、CI、代码覆盖率、clang 格式、可重现的依赖管理等的现代 C++ 项目的模板。
-
-
-**Topics**：bootstrap, c, ccache, ci, clang-format, cmake, cmakelists, codecov, continuous-integration, coverage, cpp, dependency-manager, free, github-workflows, modern-cmake, modern-cmake-template, open-source, sanitizers, starter, template
-
----
-
-### 9602. cedar2025/Xboard
+### 9601. cedar2025/Xboard
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ High-performance panel based on V2board secondary development supporting new pro
 
 ---
 
-### 9603. pamoroso/free-python-books
+### 9602. pamoroso/free-python-books
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ Python 书籍免费在线阅读或下载
 
 ---
 
-### 9604. NVIDIA/thrust
+### 9603. NVIDIA/thrust
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ Python 书籍免费在线阅读或下载
 
 ---
 
-### 9605. osaurus-ai/osaurus
+### 9604. osaurus-ai/osaurus
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ Own your AI. The native macOS harness for AI agents -- any model, persistent mem
 
 ---
 
-### 9606. AutumnWhj/ChatGPT-wechat-bot
+### 9605. AutumnWhj/ChatGPT-wechat-bot
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ ChatGPT 微信 https://github.com/AutumnWhj/ChatGPT-wechat-bot
 
 ---
 
-### 9607. jackmoore/autosize
+### 9606. jackmoore/autosize
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ Autosize 是一个小型独立脚本，用于自动调整文本区域高度以�
 
 ---
 
-### 9608. jasonmayes/Real-Time-Person-Removal
+### 9607. jasonmayes/Real-Time-Person-Removal
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +191,7 @@ Removing people from complex backgrounds in real time using TensorFlow.js in the
 
 ---
 
-### 9609. MongoEngine/mongoengine
+### 9608. MongoEngine/mongoengine
 
 | 属性 | 信息 |
 |---|---|
@@ -243,7 +217,7 @@ A Python Object-Document-Mapper for working with MongoDB
 
 ---
 
-### 9610. shower/shower
+### 9609. shower/shower
 
 | 属性 | 信息 |
 |---|---|
@@ -269,7 +243,7 @@ Shower HTML 呈现引擎
 
 ---
 
-### 9611. IoT-Technology/IoT-Technical-Guide
+### 9610. IoT-Technology/IoT-Technical-Guide
 
 | 属性 | 信息 |
 |---|---|
@@ -295,7 +269,7 @@ Shower HTML 呈现引擎
 
 ---
 
-### 9612. chieffancypants/angular-loading-bar
+### 9611. chieffancypants/angular-loading-bar
 
 | 属性 | 信息 |
 |---|---|
@@ -321,7 +295,7 @@ A fully automatic loading / progress bar for your angular apps.
 
 ---
 
-### 9613. Plachtaa/VITS-fast-fine-tuning
+### 9612. Plachtaa/VITS-fast-fine-tuning
 
 | 属性 | 信息 |
 |---|---|
@@ -347,7 +321,7 @@ This repo is a pipeline of VITS finetuning for fast speaker adaptation TTS, and 
 
 ---
 
-### 9614. surveyjs/survey-library
+### 9613. surveyjs/survey-library
 
 | 属性 | 信息 |
 |---|---|
@@ -373,7 +347,7 @@ SurveyJS 是一个开源 JavaScript 表单构建器库，允许开发人员创�
 
 ---
 
-### 9615. LukeSmithxyz/voidrice
+### 9614. LukeSmithxyz/voidrice
 
 | 属性 | 信息 |
 |---|---|
@@ -399,7 +373,7 @@ My dotfiles (deployed by LARBS)
 
 ---
 
-### 9616. emcrisostomo/fswatch
+### 9615. emcrisostomo/fswatch
 
 | 属性 | 信息 |
 |---|---|
@@ -425,7 +399,7 @@ A cross-platform file change monitor with multiple backends: Apple macOS File Sy
 
 ---
 
-### 9617. klauspost/compress
+### 9616. klauspost/compress
 
 | 属性 | 信息 |
 |---|---|
@@ -451,7 +425,7 @@ Optimized Go Compression Packages
 
 ---
 
-### 9618. dthree/vorpal
+### 9617. dthree/vorpal
 
 | 属性 | 信息 |
 |---|---|
@@ -477,7 +451,7 @@ Node 的交互式 CLI 框架
 
 ---
 
-### 9619. superduper-io/superduper
+### 9618. superduper-io/superduper
 
 | 属性 | 信息 |
 |---|---|
@@ -503,7 +477,7 @@ Superduper：用于构建自定义人工智能应用程序和代理的端到端�
 
 ---
 
-### 9620. 995icu/996ICU
+### 9619. 995icu/996ICU
 
 | 属性 | 信息 |
 |---|---|
@@ -527,7 +501,7 @@ Superduper：用于构建自定义人工智能应用程序和代理的端到端�
 
 ---
 
-### 9621. yajra/laravel-datatables
+### 9620. yajra/laravel-datatables
 
 | 属性 | 信息 |
 |---|---|
@@ -553,7 +527,7 @@ Laravel 的 jQuery 数据表 API
 
 ---
 
-### 9622. BinRoot/TensorFlow-Book
+### 9621. BinRoot/TensorFlow-Book
 
 | 属性 | 信息 |
 |---|---|
@@ -579,7 +553,7 @@ Accompanying source code for Machine Learning with TensorFlow. Refer to the book
 
 ---
 
-### 9623. android/skills
+### 9622. android/skills
 
 | 属性 | 信息 |
 |---|---|
@@ -603,7 +577,7 @@ Accompanying source code for Machine Learning with TensorFlow. Refer to the book
 
 ---
 
-### 9624. remkop/picocli
+### 9623. remkop/picocli
 
 | 属性 | 信息 |
 |---|---|
@@ -629,7 +603,7 @@ Picocli 是一个现代框架，用于轻松构建功能强大、用户友好、
 
 ---
 
-### 9625. alexjustesen/speedtest-tracker
+### 9624. alexjustesen/speedtest-tracker
 
 | 属性 | 信息 |
 |---|---|
@@ -655,7 +629,7 @@ Speedtest Tracker 是一款自托管应用程序，可监控互联网连接的�
 
 ---
 
-### 9626. orhanobut/dialogplus
+### 9625. orhanobut/dialogplus
 
 | 属性 | 信息 |
 |---|---|
@@ -681,7 +655,7 @@ Android 的高级对话框解决方案
 
 ---
 
-### 9627. MultiMC/Launcher
+### 9626. MultiMC/Launcher
 
 | 属性 | 信息 |
 |---|---|
@@ -707,7 +681,7 @@ Minecraft 的自定义启动器，可让您轻松管理 Minecraft 的多个安�
 
 ---
 
-### 9628. caddyserver/certmagic
+### 9627. caddyserver/certmagic
 
 | 属性 | 信息 |
 |---|---|
@@ -733,7 +707,7 @@ Automatic HTTPS for any Go program: fully-managed TLS certificate issuance and r
 
 ---
 
-### 9629. suragnair/alpha-zero-general
+### 9628. suragnair/alpha-zero-general
 
 | 属性 | 信息 |
 |---|---|
@@ -759,7 +733,7 @@ A clean implementation based on AlphaZero for any game in any framework + tutori
 
 ---
 
-### 9630. u14app/deep-research
+### 9629. u14app/deep-research
 
 | 属性 | 信息 |
 |---|---|
@@ -785,7 +759,7 @@ Use any LLMs (Large Language Models) for Deep Research. Support SSE API and MCP 
 
 ---
 
-### 9631. mjswensen/themer
+### 9630. mjswensen/themer
 
 | 属性 | 信息 |
 |---|---|
@@ -811,7 +785,7 @@ Use any LLMs (Large Language Models) for Deep Research. Support SSE API and MCP 
 
 ---
 
-### 9632. Michael-A-Kuykendall/shimmy
+### 9631. Michael-A-Kuykendall/shimmy
 
 | 属性 | 信息 |
 |---|---|
@@ -837,7 +811,7 @@ Use any LLMs (Large Language Models) for Deep Research. Support SSE API and MCP 
 
 ---
 
-### 9633. vibora-io/vibora
+### 9632. vibora-io/vibora
 
 | 属性 | 信息 |
 |---|---|
@@ -863,7 +837,7 @@ Fast, asynchronous and elegant Python web framework.
 
 ---
 
-### 9634. sezanzeb/input-remapper
+### 9633. sezanzeb/input-remapper
 
 | 属性 | 信息 |
 |---|---|
@@ -889,7 +863,7 @@ Fast, asynchronous and elegant Python web framework.
 
 ---
 
-### 9635. 007revad/Synology_HDD_db
+### 9634. 007revad/Synology_HDD_db
 
 | 属性 | 信息 |
 |---|---|
@@ -915,7 +889,7 @@ Add your HDD, SSD and NVMe drives to your Synology's compatible drive database a
 
 ---
 
-### 9636. limbopro/Paolujichang
+### 9635. limbopro/Paolujichang
 
 | 属性 | 信息 |
 |---|---|
@@ -939,7 +913,7 @@ Add your HDD, SSD and NVMe drives to your Synology's compatible drive database a
 
 ---
 
-### 9637. nunomaduro/phpinsights
+### 9636. nunomaduro/phpinsights
 
 | 属性 | 信息 |
 |---|---|
@@ -965,7 +939,7 @@ Add your HDD, SSD and NVMe drives to your Synology's compatible drive database a
 
 ---
 
-### 9638. GameServerManagers/LinuxGSM
+### 9637. GameServerManagers/LinuxGSM
 
 | 属性 | 信息 |
 |---|---|
@@ -991,7 +965,7 @@ The command-line tool for quick, simple deployment and management of Linux dedic
 
 ---
 
-### 9639. YosysHQ/yosys
+### 9638. YosysHQ/yosys
 
 | 属性 | 信息 |
 |---|---|
@@ -1017,7 +991,7 @@ Yosys 开放合成套件
 
 ---
 
-### 9640. qiyeboy/IPProxyPool
+### 9639. qiyeboy/IPProxyPool
 
 | 属性 | 信息 |
 |---|---|
@@ -1041,7 +1015,7 @@ IPProxyPool代理池项目，提供代理ip
 
 ---
 
-### 9641. AnswerDotAI/nbdev
+### 9640. AnswerDotAI/nbdev
 
 | 属性 | 信息 |
 |---|---|
@@ -1067,7 +1041,7 @@ Create delightful software with Jupyter Notebooks
 
 ---
 
-### 9642. Authenticator-Extension/Authenticator
+### 9641. Authenticator-Extension/Authenticator
 
 | 属性 | 信息 |
 |---|---|
@@ -1093,7 +1067,7 @@ Authenticator generates 2-Step Verification codes in your browser.
 
 ---
 
-### 9643. rails/thor
+### 9642. rails/thor
 
 | 属性 | 信息 |
 |---|---|
@@ -1119,7 +1093,7 @@ Thor 是一个用于构建强大的命令行界面的工具包。
 
 ---
 
-### 9644. spro/practical-pytorch
+### 9643. spro/practical-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -1145,7 +1119,7 @@ Go to https://github.com/pytorch/tutorials - this repo is deprecated and no long
 
 ---
 
-### 9645. Ramotion/folding-cell-android
+### 9644. Ramotion/folding-cell-android
 
 | 属性 | 信息 |
 |---|---|
@@ -1171,7 +1145,7 @@ Go to https://github.com/pytorch/tutorials - this repo is deprecated and no long
 
 ---
 
-### 9646. hobby-kube/guide
+### 9645. hobby-kube/guide
 
 | 属性 | 信息 |
 |---|---|
@@ -1197,7 +1171,7 @@ Go to https://github.com/pytorch/tutorials - this repo is deprecated and no long
 
 ---
 
-### 9647. dsgiitr/d2l-pytorch
+### 9646. dsgiitr/d2l-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -1223,7 +1197,7 @@ This project reproduces the book Dive Into Deep Learning (https://d2l.ai/), adap
 
 ---
 
-### 9648. filamentgroup/tablesaw
+### 9647. filamentgroup/tablesaw
 
 | 属性 | 信息 |
 |---|---|
@@ -1249,7 +1223,7 @@ A group of plugins for responsive tables.
 
 ---
 
-### 9649. levey/AwesomeMenu
+### 9648. levey/AwesomeMenu
 
 | 属性 | 信息 |
 |---|---|
@@ -1275,7 +1249,7 @@ Path 2.0 menu using CoreAnimation :)
 
 ---
 
-### 9650. LaurentMazare/tch-rs
+### 9649. LaurentMazare/tch-rs
 
 | 属性 | 信息 |
 |---|---|
@@ -1301,7 +1275,7 @@ PyTorch 的 C++ api 的 Rust 绑定。
 
 ---
 
-### 9651. RodZill4/material-maker
+### 9650. RodZill4/material-maker
 
 | 属性 | 信息 |
 |---|---|
@@ -1327,7 +1301,7 @@ A procedural textures authoring and 3D model painting tool based on the Godot ga
 
 ---
 
-### 9652. leokhoa/laragon
+### 9651. leokhoa/laragon
 
 | 属性 | 信息 |
 |---|---|
@@ -1353,7 +1327,7 @@ Laragon 是一个可移植、隔离、快速且强大的通用开发环境，适
 
 ---
 
-### 9653. yinghuocho/firefly-proxy
+### 9652. yinghuocho/firefly-proxy
 
 | 属性 | 信息 |
 |---|---|
@@ -1379,7 +1353,7 @@ A proxy software to help circumventing the Great Firewall.
 
 ---
 
-### 9654. davatron5000/FitVids.js
+### 9653. davatron5000/FitVids.js
 
 | 属性 | 信息 |
 |---|---|
@@ -1405,7 +1379,7 @@ A lightweight, easy-to-use jQuery plugin for fluid width video embeds.
 
 ---
 
-### 9655. phodal/understand-prompt
+### 9654. phodal/understand-prompt
 
 | 属性 | 信息 |
 |---|---|
@@ -1429,7 +1403,7 @@ A lightweight, easy-to-use jQuery plugin for fluid width video embeds.
 
 ---
 
-### 9656. nextai-translator/bob-plugin-openai-translator
+### 9655. nextai-translator/bob-plugin-openai-translator
 
 | 属性 | 信息 |
 |---|---|
@@ -1453,7 +1427,7 @@ A lightweight, easy-to-use jQuery plugin for fluid width video embeds.
 
 ---
 
-### 9657. MrGlockenspiel/activate-linux
+### 9656. MrGlockenspiel/activate-linux
 
 | 属性 | 信息 |
 |---|---|
@@ -1479,7 +1453,7 @@ The "Activate Windows" watermark ported to Linux
 
 ---
 
-### 9658. ceres-solver/ceres-solver
+### 9657. ceres-solver/ceres-solver
 
 | 属性 | 信息 |
 |---|---|
@@ -1505,7 +1479,7 @@ A large scale non-linear optimization library
 
 ---
 
-### 9659. coder/sshcode
+### 9658. coder/sshcode
 
 | 属性 | 信息 |
 |---|---|
@@ -1531,7 +1505,7 @@ Run VS Code on any server over SSH.
 
 ---
 
-### 9660. rememberber/WePush
+### 9659. rememberber/WePush
 
 | 属性 | 信息 |
 |---|---|
@@ -1555,7 +1529,7 @@ Run VS Code on any server over SSH.
 
 ---
 
-### 9661. pedrommcarrasco/Brooklyn
+### 9660. pedrommcarrasco/Brooklyn
 
 | 属性 | 信息 |
 |---|---|
@@ -1581,7 +1555,7 @@ Run VS Code on any server over SSH.
 
 ---
 
-### 9662. lihongxun945/jquery-weui
+### 9661. lihongxun945/jquery-weui
 
 | 属性 | 信息 |
 |---|---|
@@ -1605,7 +1579,7 @@ Run VS Code on any server over SSH.
 
 ---
 
-### 9663. elastic/elasticsearch-py
+### 9662. elastic/elasticsearch-py
 
 | 属性 | 信息 |
 |---|---|
@@ -1631,7 +1605,7 @@ Elasticsearch 的官方 Python 客户端
 
 ---
 
-### 9664. c-bata/go-prompt
+### 9663. c-bata/go-prompt
 
 | 属性 | 信息 |
 |---|---|
@@ -1657,7 +1631,7 @@ Building powerful interactive prompts in Go, inspired by python-prompt-toolkit.
 
 ---
 
-### 9665. offu/WeRoBot
+### 9664. offu/WeRoBot
 
 | 属性 | 信息 |
 |---|---|
@@ -1681,7 +1655,7 @@ WeRoBot 是一个微信公众号开发框架
 
 ---
 
-### 9666. duke-git/lancet
+### 9665. duke-git/lancet
 
 | 属性 | 信息 |
 |---|---|
@@ -1707,7 +1681,7 @@ A comprehensive, efficient, and reusable util function library of Go.
 
 ---
 
-### 9667. janikvonrotz/awesome-powershell
+### 9666. janikvonrotz/awesome-powershell
 
 | 属性 | 信息 |
 |---|---|
@@ -1733,7 +1707,7 @@ This repository has been moved to https://codeberg.org/janikvonrotz/awesome-powe
 
 ---
 
-### 9668. moshang-ax/lottery
+### 9667. moshang-ax/lottery
 
 | 属性 | 信息 |
 |---|---|
@@ -1757,7 +1731,7 @@ This repository has been moved to https://codeberg.org/janikvonrotz/awesome-powe
 
 ---
 
-### 9669. hslr-s/sun-panel
+### 9668. hslr-s/sun-panel
 
 | 属性 | 信息 |
 |---|---|
@@ -1783,7 +1757,7 @@ A server, NAS navigation panel, Homepage, browser homepage. | 一个服务器、
 
 ---
 
-### 9670. Tencent/tmagic-editor
+### 9669. Tencent/tmagic-editor
 
 | 属性 | 信息 |
 |---|---|
@@ -1807,7 +1781,7 @@ A server, NAS navigation panel, Homepage, browser homepage. | 一个服务器、
 
 ---
 
-### 9671. tsiege/Tech-Interview-Cheat-Sheet
+### 9670. tsiege/Tech-Interview-Cheat-Sheet
 
 | 属性 | 信息 |
 |---|---|
@@ -1833,7 +1807,7 @@ Studying for a tech interview sucks. Here's an open source cheat sheet to help
 
 ---
 
-### 9672. srizzon/git-city
+### 9671. srizzon/git-city
 
 | 属性 | 信息 |
 |---|---|
@@ -1859,7 +1833,7 @@ Your GitHub profile as a 3D pixel art building in an interactive city
 
 ---
 
-### 9673. tw93/Waza
+### 9672. tw93/Waza
 
 | 属性 | 信息 |
 |---|---|
@@ -1885,7 +1859,7 @@ Your GitHub profile as a 3D pixel art building in an interactive city
 
 ---
 
-### 9674. dundee/gdu
+### 9673. dundee/gdu
 
 | 属性 | 信息 |
 |---|---|
@@ -1911,7 +1885,7 @@ Fast disk usage analyzer with console interface written in Go
 
 ---
 
-### 9675. danger/danger-js
+### 9674. danger/danger-js
 
 | 属性 | 信息 |
 |---|---|
@@ -1937,7 +1911,7 @@ Fast disk usage analyzer with console interface written in Go
 
 ---
 
-### 9676. vinkla/hashids
+### 9675. vinkla/hashids
 
 | 属性 | 信息 |
 |---|---|
@@ -1963,7 +1937,7 @@ A small PHP library to generate YouTube-like ids from numbers. Use it when you d
 
 ---
 
-### 9677. este/este
+### 9676. este/este
 
 | 属性 | 信息 |
 |---|---|
@@ -1989,7 +1963,7 @@ This repo is suspended.
 
 ---
 
-### 9678. folke/noice.nvim
+### 9677. folke/noice.nvim
 
 | 属性 | 信息 |
 |---|---|
@@ -2015,7 +1989,7 @@ This repo is suspended.
 
 ---
 
-### 9679. tophubs/TopList
+### 9678. tophubs/TopList
 
 | 属性 | 信息 |
 |---|---|
@@ -2039,7 +2013,7 @@ This repo is suspended.
 
 ---
 
-### 9680. kaorun343/vue-property-decorator
+### 9679. kaorun343/vue-property-decorator
 
 | 属性 | 信息 |
 |---|---|
@@ -2065,7 +2039,7 @@ Vue.js 和属性装饰器
 
 ---
 
-### 9681. developit/unfetch
+### 9680. developit/unfetch
 
 | 属性 | 信息 |
 |---|---|
@@ -2091,7 +2065,7 @@ Vue.js 和属性装饰器
 
 ---
 
-### 9682. square/android-times-square
+### 9681. square/android-times-square
 
 | 属性 | 信息 |
 |---|---|
@@ -2117,7 +2091,7 @@ Standalone Android widget for picking a single date from a calendar view.
 
 ---
 
-### 9683. zfdang/Android-Touch-Helper
+### 9682. zfdang/Android-Touch-Helper
 
 | 属性 | 信息 |
 |---|---|
@@ -2143,7 +2117,7 @@ AdSkip — 用于自动跳过应用程序启动广告的 Android 助手
 
 ---
 
-### 9684. lobsters/lobsters
+### 9683. lobsters/lobsters
 
 | 属性 | 信息 |
 |---|---|
@@ -2169,7 +2143,7 @@ Computing-focused community centered around link aggregation and discussion
 
 ---
 
-### 9685. qjfoidnh/BaiduPCS-Go
+### 9684. qjfoidnh/BaiduPCS-Go
 
 | 属性 | 信息 |
 |---|---|
@@ -2193,7 +2167,7 @@ iikira/BaiduPCS-Go原版基础上集成了分享链接/秒传链接转存功能
 
 ---
 
-### 9686. regl-project/regl
+### 9685. regl-project/regl
 
 | 属性 | 信息 |
 |---|---|
@@ -2219,7 +2193,7 @@ iikira/BaiduPCS-Go原版基础上集成了分享链接/秒传链接转存功能
 
 ---
 
-### 9687. fritzing/fritzing-app
+### 9686. fritzing/fritzing-app
 
 | 属性 | 信息 |
 |---|---|
@@ -2245,7 +2219,7 @@ Fritzing desktop application
 
 ---
 
-### 9688. gnif/LookingGlass
+### 9687. gnif/LookingGlass
 
 | 属性 | 信息 |
 |---|---|
@@ -2271,7 +2245,7 @@ An extremely low latency KVMFR (KVM FrameRelay) implementation for guests with V
 
 ---
 
-### 9689. linkerd/linkerd
+### 9688. linkerd/linkerd
 
 | 属性 | 信息 |
 |---|---|
@@ -2297,7 +2271,7 @@ Linkerd 1.x 的旧存储库。请参阅 Linkerd 2.x 的 linkerd2 存储库。
 
 ---
 
-### 9690. lingfengQAQ/webnovel-writer
+### 9689. lingfengQAQ/webnovel-writer
 
 | 属性 | 信息 |
 |---|---|
@@ -2321,7 +2295,7 @@ Linkerd 1.x 的旧存储库。请参阅 Linkerd 2.x 的 linkerd2 存储库。
 
 ---
 
-### 9691. addyosmani/essential-js-design-patterns
+### 9690. addyosmani/essential-js-design-patterns
 
 | 属性 | 信息 |
 |---|---|
@@ -2347,7 +2321,7 @@ Repo for my 'Learning JavaScript Design Patterns' book
 
 ---
 
-### 9692. santinic/how2
+### 9691. santinic/how2
 
 | 属性 | 信息 |
 |---|---|
@@ -2373,7 +2347,7 @@ AI for the Command Line
 
 ---
 
-### 9693. achael/eht-imaging
+### 9692. achael/eht-imaging
 
 | 属性 | 信息 |
 |---|---|
@@ -2399,7 +2373,7 @@ Imaging, analysis, and simulation software for radio interferometry
 
 ---
 
-### 9694. Orillusion/orillusion
+### 9693. Orillusion/orillusion
 
 | 属性 | 信息 |
 |---|---|
@@ -2425,7 +2399,7 @@ Orillusion是一款完全基于WebGPU标准开发的纯Web3D渲染引擎。
 
 ---
 
-### 9695. mjl-/mox
+### 9694. mjl-/mox
 
 | 属性 | 信息 |
 |---|---|
@@ -2451,7 +2425,7 @@ modern full-featured open source secure mail server for low-maintenance self-hos
 
 ---
 
-### 9696. insin/nwb
+### 9695. insin/nwb
 
 | 属性 | 信息 |
 |---|---|
@@ -2477,7 +2451,7 @@ A toolkit for React, Preact, Inferno & vanilla JS apps, React libraries and othe
 
 ---
 
-### 9697. google/tcmalloc
+### 9696. google/tcmalloc
 
 | 属性 | 信息 |
 |---|---|
@@ -2501,7 +2475,7 @@ A toolkit for React, Preact, Inferno & vanilla JS apps, React libraries and othe
 
 ---
 
-### 9698. benjamine/jsondiffpatch
+### 9697. benjamine/jsondiffpatch
 
 | 属性 | 信息 |
 |---|---|
@@ -2527,7 +2501,7 @@ Diff & patch JavaScript objects
 
 ---
 
-### 9699. ParthJadhav/app-store-screenshots
+### 9698. ParthJadhav/app-store-screenshots
 
 | 属性 | 信息 |
 |---|---|
@@ -2553,7 +2527,7 @@ end to end app store screenshot creation using AI
 
 ---
 
-### 9700. huggingface/deep-rl-class
+### 9699. huggingface/deep-rl-class
 
 | 属性 | 信息 |
 |---|---|
@@ -2576,6 +2550,32 @@ This repo contains the Hugging Face Deep Reinforcement Learning Course.
 
 
 **Topics**：deep-learning, deep-reinforcement-learning, reinforcement-learning, reinforcement-learning-excercises
+
+---
+
+### 9700. frostming/legit
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/frostming/legit](https://github.com/frostming/legit) |
+| ⭐ Stars | 5692 |
+| 🍴 Forks | 213 |
+| 👀 Watchers | 5692 |
+| 📝 Open Issues | 7 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2011-06-25 |
+| 🔄 最后更新 | 2026-06-05 |
+| 📜 License | BSD-3-Clause |
+
+**简介**：
+Git for Humans, Inspired by GitHub for Mac™.
+
+**中文简介**：
+Git for Humans，灵感来自 GitHub for Mac™。
+
+
+**Topics**：cli, git, kennethreitz, tool
 
 ---
 

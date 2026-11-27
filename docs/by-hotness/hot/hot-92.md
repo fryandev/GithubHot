@@ -1,39 +1,15 @@
 # ⭐ 热门 - 第 92 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 92/123 页）
 
 ## 项目列表
 
 
-### 9101. talebook/talebook
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/talebook/talebook](https://github.com/talebook/talebook) |
-| ⭐ Stars | 5481 |
-| 🍴 Forks | 601 |
-| 👀 Watchers | 5481 |
-| 📝 Open Issues | 121 |
-| 💻 主语言 | JavaScript |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2016-09-13 |
-| 🔄 最后更新 | 2026-06-05 |
-| 📜 License | BSD-2-Clause |
-
-**简介**：
-一个简单好用的个人书库
-
-
-
-**Topics**：-
-
----
-
-### 9102. sebastianbergmann/resource-operations
+### 9101. sebastianbergmann/resource-operations
 
 | 属性 | 信息 |
 |---|---|
@@ -59,7 +35,7 @@ Provides a list of PHP built-in functions that operate on resources
 
 ---
 
-### 9103. zhengnianli/EmbedSummary
+### 9102. zhengnianli/EmbedSummary
 
 | 属性 | 信息 |
 |---|---|
@@ -83,7 +59,7 @@ Provides a list of PHP built-in functions that operate on resources
 
 ---
 
-### 9104. jedisct1/dsvpn
+### 9103. jedisct1/dsvpn
 
 | 属性 | 信息 |
 |---|---|
@@ -109,7 +85,7 @@ A Dead Simple VPN.
 
 ---
 
-### 9105. liuzhuang13/DenseNet
+### 9104. liuzhuang13/DenseNet
 
 | 属性 | 信息 |
 |---|---|
@@ -135,7 +111,7 @@ Densely Connected Convolutional Networks, In CVPR 2017 (Best Paper Award).
 
 ---
 
-### 9106. basscss/basscss
+### 9105. basscss/basscss
 
 | 属性 | 信息 |
 |---|---|
@@ -161,7 +137,7 @@ Low-level CSS Toolkit – the original Functional/Utility/Atomic CSS library
 
 ---
 
-### 9107. khanhnamle1994/cracking-the-data-science-interview
+### 9106. khanhnamle1994/cracking-the-data-science-interview
 
 | 属性 | 信息 |
 |---|---|
@@ -187,7 +163,7 @@ A Collection of Cheatsheets, Books, Questions, and Portfolio For DS/ML Interview
 
 ---
 
-### 9108. kahing/goofys
+### 9107. kahing/goofys
 
 | 属性 | 信息 |
 |---|---|
@@ -213,7 +189,7 @@ a high-performance, POSIX-ish Amazon S3 file system written in Go
 
 ---
 
-### 9109. amazon-science/chronos-forecasting
+### 9108. amazon-science/chronos-forecasting
 
 | 属性 | 信息 |
 |---|---|
@@ -239,7 +215,7 @@ Chronos：用于时间序列预测的预训练模型
 
 ---
 
-### 9110. sty945/bank_interview
+### 9109. sty945/bank_interview
 
 | 属性 | 信息 |
 |---|---|
@@ -265,7 +241,7 @@ Chronos：用于时间序列预测的预训练模型
 
 ---
 
-### 9111. AngleSharp/AngleSharp
+### 9110. AngleSharp/AngleSharp
 
 | 属性 | 信息 |
 |---|---|
@@ -291,7 +267,7 @@ Chronos：用于时间序列预测的预训练模型
 
 ---
 
-### 9112. l-hammer/You-need-to-know-css
+### 9111. l-hammer/You-need-to-know-css
 
 | 属性 | 信息 |
 |---|---|
@@ -317,7 +293,7 @@ Chronos：用于时间序列预测的预训练模型
 
 ---
 
-### 9113. sebastianbergmann/object-reflector
+### 9112. sebastianbergmann/object-reflector
 
 | 属性 | 信息 |
 |---|---|
@@ -343,7 +319,7 @@ Allows reflection of object attributes, including inherited and non-public ones
 
 ---
 
-### 9114. Shougo/deoplete.nvim
+### 9113. Shougo/deoplete.nvim
 
 | 属性 | 信息 |
 |---|---|
@@ -369,7 +345,7 @@ Allows reflection of object attributes, including inherited and non-public ones
 
 ---
 
-### 9115. apache/dubbo-go
+### 9114. apache/dubbo-go
 
 | 属性 | 信息 |
 |---|---|
@@ -395,7 +371,7 @@ Apache Dubbo 的 Go 实现。
 
 ---
 
-### 9116. ByteDance-Seed/Depth-Anything-3
+### 9115. ByteDance-Seed/Depth-Anything-3
 
 | 属性 | 信息 |
 |---|---|
@@ -421,7 +397,7 @@ Depth Anything 3
 
 ---
 
-### 9117. lewish/asciiflow
+### 9116. lewish/asciiflow
 
 | 属性 | 信息 |
 |---|---|
@@ -447,7 +423,7 @@ ASCII流
 
 ---
 
-### 9118. tjanczuk/edge
+### 9117. tjanczuk/edge
 
 | 属性 | 信息 |
 |---|---|
@@ -473,7 +449,7 @@ Run .NET and Node.js code in-process on Windows, MacOS, and Linux
 
 ---
 
-### 9119. QasimWani/LeetHub
+### 9118. QasimWani/LeetHub
 
 | 属性 | 信息 |
 |---|---|
@@ -499,7 +475,7 @@ Automatically sync your leetcode solutions to your github account - top 5 trendi
 
 ---
 
-### 9120. chaselambda/makefiletutorial
+### 9119. chaselambda/makefiletutorial
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +501,7 @@ Learn make by example
 
 ---
 
-### 9121. vicoyeh/pointers-for-software-engineers
+### 9120. vicoyeh/pointers-for-software-engineers
 
 | 属性 | 信息 |
 |---|---|
@@ -551,7 +527,7 @@ A curated list of topics to start learning software engineering
 
 ---
 
-### 9122. The-Powder-Toy/The-Powder-Toy
+### 9121. The-Powder-Toy/The-Powder-Toy
 
 | 属性 | 信息 |
 |---|---|
@@ -577,7 +553,7 @@ The Powder Toy 用 C++ 编写并使用 SDL，是经典“落沙”物理沙箱�
 
 ---
 
-### 9123. qunten/iOS-Core-Animation-Advanced-Techniques
+### 9122. qunten/iOS-Core-Animation-Advanced-Techniques
 
 | 属性 | 信息 |
 |---|---|
@@ -601,7 +577,7 @@ The Powder Toy 用 C++ 编写并使用 SDL，是经典“落沙”物理沙箱�
 
 ---
 
-### 9124. sferik/twitter-ruby
+### 9123. sferik/twitter-ruby
 
 | 属性 | 信息 |
 |---|---|
@@ -627,7 +603,7 @@ Twitter API 的 Ruby 接口。
 
 ---
 
-### 9125. openvinotoolkit/open_model_zoo
+### 9124. openvinotoolkit/open_model_zoo
 
 | 属性 | 信息 |
 |---|---|
@@ -653,7 +629,7 @@ Pre-trained Deep Learning models and demos (high quality and extremely fast)
 
 ---
 
-### 9126. yfeng95/PRNet
+### 9125. yfeng95/PRNet
 
 | 属性 | 信息 |
 |---|---|
@@ -679,7 +655,7 @@ Joint 3D Face Reconstruction and Dense Alignment with Position Map Regression Ne
 
 ---
 
-### 9127. alibaba/freeline
+### 9126. alibaba/freeline
 
 | 属性 | 信息 |
 |---|---|
@@ -705,7 +681,7 @@ Android 超快速构建工具，Instant Run 的替代品
 
 ---
 
-### 9128. priyankavergadia/GCPSketchnote
+### 9127. priyankavergadia/GCPSketchnote
 
 | 属性 | 信息 |
 |---|---|
@@ -731,7 +707,7 @@ If you are looking to become a Google Cloud Engineer , then you are at the right
 
 ---
 
-### 9129. SWE-bench/SWE-bench
+### 9128. SWE-bench/SWE-bench
 
 | 属性 | 信息 |
 |---|---|
@@ -757,7 +733,7 @@ SWE-bench：语言模型可以解决现实世界的 Github 问题吗？
 
 ---
 
-### 9130. Keldos-Li/typora-latex-theme
+### 9129. Keldos-Li/typora-latex-theme
 
 | 属性 | 信息 |
 |---|---|
@@ -783,7 +759,7 @@ SWE-bench：语言模型可以解决现实世界的 Github 问题吗？
 
 ---
 
-### 9131. glacambre/firenvim
+### 9130. glacambre/firenvim
 
 | 属性 | 信息 |
 |---|---|
@@ -809,7 +785,7 @@ Embed Neovim in Chrome, Firefox & others.
 
 ---
 
-### 9132. idealo/imagededup
+### 9131. idealo/imagededup
 
 | 属性 | 信息 |
 |---|---|
@@ -835,7 +811,7 @@ Embed Neovim in Chrome, Firefox & others.
 
 ---
 
-### 9133. infosecn1nja/AD-Attack-Defense
+### 9132. infosecn1nja/AD-Attack-Defense
 
 | 属性 | 信息 |
 |---|---|
@@ -861,7 +837,7 @@ Attack and defend active directory using modern post exploitation adversary trad
 
 ---
 
-### 9134. pmndrs/leva
+### 9133. pmndrs/leva
 
 | 属性 | 信息 |
 |---|---|
@@ -887,7 +863,7 @@ Attack and defend active directory using modern post exploitation adversary trad
 
 ---
 
-### 9135. zenml-io/zenml
+### 9134. zenml-io/zenml
 
 | 属性 | 信息 |
 |---|---|
@@ -913,7 +889,7 @@ ZenML 🙏：从管道到代理的一个 AI 平台。 https://zenml.io。
 
 ---
 
-### 9136. frangoteam/FUXA
+### 9135. frangoteam/FUXA
 
 | 属性 | 信息 |
 |---|---|
@@ -939,7 +915,7 @@ Web-based Process Visualization (SCADA/HMI/Dashboard) software
 
 ---
 
-### 9137. vikejs/vike
+### 9136. vikejs/vike
 
 | 属性 | 信息 |
 |---|---|
@@ -965,7 +941,7 @@ Web-based Process Visualization (SCADA/HMI/Dashboard) software
 
 ---
 
-### 9138. mikaelbr/node-notifier
+### 9137. mikaelbr/node-notifier
 
 | 属性 | 信息 |
 |---|---|
@@ -991,7 +967,7 @@ A Node.js module for sending notifications on native Mac, Windows and Linux (or 
 
 ---
 
-### 9139. sqlpad/sqlpad
+### 9138. sqlpad/sqlpad
 
 | 属性 | 信息 |
 |---|---|
@@ -1017,7 +993,7 @@ Web-based SQL editor
 
 ---
 
-### 9140. HKUDS/ClawTeam
+### 9139. HKUDS/ClawTeam
 
 | 属性 | 信息 |
 |---|---|
@@ -1043,7 +1019,7 @@ Web-based SQL editor
 
 ---
 
-### 9141. Redot-Engine/redot-engine
+### 9140. Redot-Engine/redot-engine
 
 | 属性 | 信息 |
 |---|---|
@@ -1069,7 +1045,7 @@ Redot Engine – 多平台 2D 和 3D 游戏引擎
 
 ---
 
-### 9142. RhinoSecurityLabs/pacu
+### 9141. RhinoSecurityLabs/pacu
 
 | 属性 | 信息 |
 |---|---|
@@ -1095,7 +1071,7 @@ AWS 开发框架，旨在测试 Amazon Web Services 环境的安全性。
 
 ---
 
-### 9143. simplewebrtc/SimpleWebRTC
+### 9142. simplewebrtc/SimpleWebRTC
 
 | 属性 | 信息 |
 |---|---|
@@ -1121,7 +1097,7 @@ Simplest WebRTC ever
 
 ---
 
-### 9144. razerdp/BasePopup
+### 9143. razerdp/BasePopup
 
 | 属性 | 信息 |
 |---|---|
@@ -1147,7 +1123,7 @@ Android下打造通用便捷的PopupWindow弹窗库
 
 ---
 
-### 9145. ponzu-cms/ponzu
+### 9144. ponzu-cms/ponzu
 
 | 属性 | 信息 |
 |---|---|
@@ -1173,7 +1149,7 @@ Headless CMS with automatic JSON API. Featuring auto-HTTPS from Let's Encrypt, H
 
 ---
 
-### 9146. qor/qor
+### 9145. qor/qor
 
 | 属性 | 信息 |
 |---|---|
@@ -1199,7 +1175,7 @@ QOR 是一组用 Go 编写的库，抽象了业务应用程序、CMS 和电子�
 
 ---
 
-### 9147. mozilla/mozjpeg
+### 9146. mozilla/mozjpeg
 
 | 属性 | 信息 |
 |---|---|
@@ -1225,7 +1201,7 @@ Improved JPEG encoder.
 
 ---
 
-### 9148. huggingface/alignment-handbook
+### 9147. huggingface/alignment-handbook
 
 | 属性 | 信息 |
 |---|---|
@@ -1251,7 +1227,7 @@ Robust recipes to align language models with human and AI preferences
 
 ---
 
-### 9149. jishenghua/jshERP
+### 9148. jishenghua/jshERP
 
 | 属性 | 信息 |
 |---|---|
@@ -1275,7 +1251,7 @@ Robust recipes to align language models with human and AI preferences
 
 ---
 
-### 9150. Netflix/ribbon
+### 9149. Netflix/ribbon
 
 | 属性 | 信息 |
 |---|---|
@@ -1301,7 +1277,7 @@ Ribbon 是一个进程间通信（远程过程调用）库，具有内置的软�
 
 ---
 
-### 9151. dorssel/usbipd-win
+### 9150. dorssel/usbipd-win
 
 | 属性 | 信息 |
 |---|---|
@@ -1327,7 +1303,7 @@ Windows software for sharing locally connected USB devices to other machines, in
 
 ---
 
-### 9152. terraform-linters/tflint
+### 9151. terraform-linters/tflint
 
 | 属性 | 信息 |
 |---|---|
@@ -1353,7 +1329,7 @@ A Pluggable Terraform Linter
 
 ---
 
-### 9153. ln-dev7/square-ui
+### 9152. ln-dev7/square-ui
 
 | 属性 | 信息 |
 |---|---|
@@ -1379,7 +1355,7 @@ Collection of beautifully crafted open-source layouts UI built with shadcn/ui.
 
 ---
 
-### 9154. oomol-lab/pdf-craft
+### 9153. oomol-lab/pdf-craft
 
 | 属性 | 信息 |
 |---|---|
@@ -1405,7 +1381,7 @@ PDF craft可以将PDF文件转换为各种其他格式。该项目将重点处�
 
 ---
 
-### 9155. potpie-ai/potpie
+### 9154. potpie-ai/potpie
 
 | 属性 | 信息 |
 |---|---|
@@ -1431,7 +1407,7 @@ Spec-driven development for large codebases
 
 ---
 
-### 9156. azukaar/Cosmos-Server
+### 9155. azukaar/Cosmos-Server
 
 | 属性 | 信息 |
 |---|---|
@@ -1457,7 +1433,7 @@ Spec-driven development for large codebases
 
 ---
 
-### 9157. istanbuljs/nyc
+### 9156. istanbuljs/nyc
 
 | 属性 | 信息 |
 |---|---|
@@ -1483,7 +1459,7 @@ the Istanbul command line interface
 
 ---
 
-### 9158. elastic/elasticsearch-js
+### 9157. elastic/elasticsearch-js
 
 | 属性 | 信息 |
 |---|---|
@@ -1509,7 +1485,7 @@ Node.js 的官方 Elasticsearch 客户端库
 
 ---
 
-### 9159. spaceandtimefdn/sxt-proof-of-sql
+### 9158. spaceandtimefdn/sxt-proof-of-sql
 
 | 属性 | 信息 |
 |---|---|
@@ -1535,7 +1511,7 @@ Space and Time | Proof of SQL
 
 ---
 
-### 9160. whx123/JavaHome
+### 9159. whx123/JavaHome
 
 | 属性 | 信息 |
 |---|---|
@@ -1559,7 +1535,7 @@ Space and Time | Proof of SQL
 
 ---
 
-### 9161. tortoise/tortoise-orm
+### 9160. tortoise/tortoise-orm
 
 | 属性 | 信息 |
 |---|---|
@@ -1585,7 +1561,7 @@ Familiar asyncio ORM for python, built with relations in mind
 
 ---
 
-### 9162. NEKOparapa/AiNiee
+### 9161. NEKOparapa/AiNiee
 
 | 属性 | 信息 |
 |---|---|
@@ -1609,7 +1585,7 @@ Familiar asyncio ORM for python, built with relations in mind
 
 ---
 
-### 9163. relatedcode/Messenger
+### 9162. relatedcode/Messenger
 
 | 属性 | 信息 |
 |---|---|
@@ -1635,7 +1611,7 @@ Messenger
 
 ---
 
-### 9164. bbycroft/llm-viz
+### 9163. bbycroft/llm-viz
 
 | 属性 | 信息 |
 |---|---|
@@ -1661,7 +1637,7 @@ GPT 式 LLM 的 3D 可视化
 
 ---
 
-### 9165. qtile/qtile
+### 9164. qtile/qtile
 
 | 属性 | 信息 |
 |---|---|
@@ -1687,7 +1663,7 @@ GPT 式 LLM 的 3D 可视化
 
 ---
 
-### 9166. Dman95/SASM
+### 9165. Dman95/SASM
 
 | 属性 | 信息 |
 |---|---|
@@ -1713,7 +1689,7 @@ SASM - 适用于 NASM、MASM、GAS 和 FASM 汇编语言的简单跨平台 IDE
 
 ---
 
-### 9167. beancount/beancount
+### 9166. beancount/beancount
 
 | 属性 | 信息 |
 |---|---|
@@ -1739,7 +1715,7 @@ Beancount：文本文件的复式记账会计。
 
 ---
 
-### 9168. TurboWay/bigdata_analyse
+### 9167. TurboWay/bigdata_analyse
 
 | 属性 | 信息 |
 |---|---|
@@ -1763,7 +1739,7 @@ Beancount：文本文件的复式记账会计。
 
 ---
 
-### 9169. serge-chat/serge
+### 9168. serge-chat/serge
 
 | 属性 | 信息 |
 |---|---|
@@ -1789,7 +1765,7 @@ A web interface for chatting with Alpaca through llama.cpp. Fully dockerized, wi
 
 ---
 
-### 9170. lonePatient/awesome-pretrained-chinese-nlp-models
+### 9169. lonePatient/awesome-pretrained-chinese-nlp-models
 
 | 属性 | 信息 |
 |---|---|
@@ -1813,7 +1789,7 @@ Awesome Pretrained Chinese NLP Models，高质量中文预训练模型&大模型
 
 ---
 
-### 9171. KeepSafe/TapTargetView
+### 9170. KeepSafe/TapTargetView
 
 | 属性 | 信息 |
 |---|---|
@@ -1839,7 +1815,7 @@ An implementation of tap targets from the Material Design guidelines for feature
 
 ---
 
-### 9172. gaussic/text-classification-cnn-rnn
+### 9171. gaussic/text-classification-cnn-rnn
 
 | 属性 | 信息 |
 |---|---|
@@ -1863,7 +1839,7 @@ CNN-RNN中文文本分类，基于TensorFlow
 
 ---
 
-### 9173. Tampermonkey/tampermonkey
+### 9172. Tampermonkey/tampermonkey
 
 | 属性 | 信息 |
 |---|---|
@@ -1889,7 +1865,7 @@ Tampermonkey 是最受欢迎的用户脚本管理器，拥有超过 1000 万用�
 
 ---
 
-### 9174. grafana/tempo
+### 9173. grafana/tempo
 
 | 属性 | 信息 |
 |---|---|
@@ -1915,7 +1891,7 @@ Grafana Tempo 是一个高容量、最小依赖的分布式跟踪后端。
 
 ---
 
-### 9175. daeuniverse/dae
+### 9174. daeuniverse/dae
 
 | 属性 | 信息 |
 |---|---|
@@ -1941,7 +1917,7 @@ eBPF-based Linux high-performance transparent proxy solution.
 
 ---
 
-### 9176. docker/build-push-action
+### 9175. docker/build-push-action
 
 | 属性 | 信息 |
 |---|---|
@@ -1967,7 +1943,7 @@ GitHub Action to build and push Docker images with Buildx
 
 ---
 
-### 9177. APSL/react-native-keyboard-aware-scroll-view
+### 9176. APSL/react-native-keyboard-aware-scroll-view
 
 | 属性 | 信息 |
 |---|---|
@@ -1993,7 +1969,7 @@ A ScrollView component that handles keyboard appearance and automatically scroll
 
 ---
 
-### 9178. sergeche/emmet-sublime
+### 9177. sergeche/emmet-sublime
 
 | 属性 | 信息 |
 |---|---|
@@ -2019,7 +1995,7 @@ Sublime Text 的 Emmet
 
 ---
 
-### 9179. terrakok/kmp-awesome
+### 9178. terrakok/kmp-awesome
 
 | 属性 | 信息 |
 |---|---|
@@ -2045,7 +2021,7 @@ An awesome list that curates the best Kotlin Multiplatform libraries, tools and 
 
 ---
 
-### 9180. chriswalz/bit
+### 9179. chriswalz/bit
 
 | 属性 | 信息 |
 |---|---|
@@ -2071,7 +2047,7 @@ Bit 是一个现代的 Git CLI
 
 ---
 
-### 9181. nghttp2/nghttp2
+### 9180. nghttp2/nghttp2
 
 | 属性 | 信息 |
 |---|---|
@@ -2097,7 +2073,7 @@ nghttp2 - HTTP/2 C 库和工具
 
 ---
 
-### 9182. tonsky/AnyBar
+### 9181. tonsky/AnyBar
 
 | 属性 | 信息 |
 |---|---|
@@ -2123,7 +2099,7 @@ OS X 菜单栏状态指示器
 
 ---
 
-### 9183. MoeKoeMusic/MoeKoeMusic
+### 9182. MoeKoeMusic/MoeKoeMusic
 
 | 属性 | 信息 |
 |---|---|
@@ -2149,7 +2125,7 @@ OS X 菜单栏状态指示器
 
 ---
 
-### 9184. yanx27/Pointnet_Pointnet2_pytorch
+### 9183. yanx27/Pointnet_Pointnet2_pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -2175,7 +2151,7 @@ PointNet 和 PointNet++ 由 pytorch（纯 python）在 ModelNet、ShapeNet 和 S
 
 ---
 
-### 9185. Gen-Verse/OpenClaw-RL
+### 9184. Gen-Verse/OpenClaw-RL
 
 | 属性 | 信息 |
 |---|---|
@@ -2201,7 +2177,7 @@ OpenClaw-RL：只需通过对话即可训练任何智能体
 
 ---
 
-### 9186. mapbox/mapbox-gl-native
+### 9185. mapbox/mapbox-gl-native
 
 | 属性 | 信息 |
 |---|---|
@@ -2227,7 +2203,7 @@ Interactive, thoroughly customizable maps in native Android, iOS, macOS, Node.js
 
 ---
 
-### 9187. Ardour/ardour
+### 9186. Ardour/ardour
 
 | 属性 | 信息 |
 |---|---|
@@ -2253,7 +2229,7 @@ Mirror of Ardour Source Code
 
 ---
 
-### 9188. iyaja/llama-fs
+### 9187. iyaja/llama-fs
 
 | 属性 | 信息 |
 |---|---|
@@ -2279,7 +2255,7 @@ A self-organizing file system with llama 3
 
 ---
 
-### 9189. prettier/eslint-config-prettier
+### 9188. prettier/eslint-config-prettier
 
 | 属性 | 信息 |
 |---|---|
@@ -2305,7 +2281,7 @@ Turns off all rules that are unnecessary or might conflict with Prettier.
 
 ---
 
-### 9190. clvv/fasd
+### 9189. clvv/fasd
 
 | 属性 | 信息 |
 |---|---|
@@ -2331,7 +2307,7 @@ Command-line productivity booster, offers quick access to files and directories,
 
 ---
 
-### 9191. anomalyco/models.dev
+### 9190. anomalyco/models.dev
 
 | 属性 | 信息 |
 |---|---|
@@ -2357,7 +2333,7 @@ An open-source database of AI models.
 
 ---
 
-### 9192. executeautomation/mcp-playwright
+### 9191. executeautomation/mcp-playwright
 
 | 属性 | 信息 |
 |---|---|
@@ -2383,7 +2359,7 @@ Playwright Model Context Protocol Server - 在 Claude Desktop、Cline、Cursor I
 
 ---
 
-### 9193. tangtangcoding/C-C-
+### 9192. tangtangcoding/C-C-
 
 | 属性 | 信息 |
 |---|---|
@@ -2407,7 +2383,7 @@ Playwright Model Context Protocol Server - 在 Claude Desktop、Cline、Cursor I
 
 ---
 
-### 9194. buger/jsonparser
+### 9193. buger/jsonparser
 
 | 属性 | 信息 |
 |---|---|
@@ -2433,7 +2409,7 @@ One of the fastest alternative JSON parser for Go that does not require schema
 
 ---
 
-### 9195. fog/fog
+### 9194. fog/fog
 
 | 属性 | 信息 |
 |---|---|
@@ -2459,7 +2435,7 @@ Ruby 云服务库。
 
 ---
 
-### 9196. fastruby/fast-ruby
+### 9195. fastruby/fast-ruby
 
 | 属性 | 信息 |
 |---|---|
@@ -2485,7 +2461,7 @@ Ruby 云服务库。
 
 ---
 
-### 9197. jankotek/mapdb
+### 9196. jankotek/mapdb
 
 | 属性 | 信息 |
 |---|---|
@@ -2511,7 +2487,7 @@ MapDB 提供由磁盘存储或堆外内存支持的并发映射、集合和队�
 
 ---
 
-### 9198. DPDK/dpdk
+### 9197. DPDK/dpdk
 
 | 属性 | 信息 |
 |---|---|
@@ -2537,7 +2513,7 @@ Data Plane Development Kit
 
 ---
 
-### 9199. getsentry/XcodeBuildMCP
+### 9198. getsentry/XcodeBuildMCP
 
 | 属性 | 信息 |
 |---|---|
@@ -2563,7 +2539,7 @@ A Model Context Protocol (MCP) server and CLI that provides tools for agent use 
 
 ---
 
-### 9200. aistra0528/Hail
+### 9199. aistra0528/Hail
 
 | 属性 | 信息 |
 |---|---|
@@ -2586,6 +2562,32 @@ Disable / Hide / Suspend / Uninstall Android apps without root.
 
 
 **Topics**：android, android-application, debloat, non-root, privacy, root, shizuku
+
+---
+
+### 9200. diffplug/spotless
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/diffplug/spotless](https://github.com/diffplug/spotless) |
+| ⭐ Stars | 5503 |
+| 🍴 Forks | 533 |
+| 👀 Watchers | 5503 |
+| 📝 Open Issues | 262 |
+| 💻 主语言 | Java |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2015-04-27 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+Keep your code spotless
+
+**中文简介**：
+保持你的代码一尘不染
+
+
+**Topics**：css, formatter, gradle, groovy, java, javascript, kotlin, maven, plugin-gradle, prettier, sass, scala, sql, typescript
 
 ---
 

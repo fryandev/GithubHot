@@ -1,9 +1,9 @@
 # 💻 Rust 热门项目 - 第 6 页
 
 > 使用 Rust 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **544** 个项目
+共收录 **548** 个项目
 （第 6/6 页）
 
 ## 项目列表
@@ -1134,6 +1134,102 @@ Plug-in media player
 
 
 **Topics**：android, drama, free, movie-web-app, reels, windows
+
+---
+
+### 545. erkamyaman/rust-anything
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) |
+| ⭐ Stars | 10270 |
+| 🍴 Forks | 832 |
+| 👀 Watchers | 10270 |
+| 📝 Open Issues | 19 |
+| 💻 主语言 | Rust |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-11-16 |
+| 🔄 最后更新 | 2026-11-27 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.
+
+
+
+**Topics**：agent-skills, claude-code, cli, code-migration, codex, ffi, golang, java, javascript, mcp, migration, napi, performance, porting, pyo3, python, rewrite, ruby, rust, typescript
+
+---
+
+### 546. Marvisak/VIctory
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/Marvisak/VIctory](https://github.com/Marvisak/VIctory) |
+| ⭐ Stars | 13419 |
+| 🍴 Forks | 2263 |
+| 👀 Watchers | 13419 |
+| 📝 Open Issues | 2141 |
+| 💻 主语言 | Rust |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-11-23 |
+| 🔄 最后更新 | 2026-11-27 |
+| 📜 License | GPL-3.0 |
+
+**简介**：
+An attempt at running GTA VI on PC
+
+
+
+**Topics**：-
+
+---
+
+### 547. magnitudedev/magnitude
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) |
+| ⭐ Stars | 8962 |
+| 🍴 Forks | 653 |
+| 👀 Watchers | 8962 |
+| 📝 Open Issues | 57 |
+| 💻 主语言 | Rust |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-06-12 |
+| 🔄 最后更新 | 2026-11-27 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+
+
+
+**Topics**：-
+
+---
+
+### 548. xcl-dev/xcl
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/xcl-dev/xcl](https://github.com/xcl-dev/xcl) |
+| ⭐ Stars | 8624 |
+| 🍴 Forks | 1204 |
+| 👀 Watchers | 8624 |
+| 📝 Open Issues | 1897 |
+| 💻 主语言 | Rust |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-11-20 |
+| 🔄 最后更新 | 2026-11-27 |
+| 📜 License | GPL-2.0 |
+
+**简介**：
+Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL
+
+
+
+**Topics**：d3d12, gdk, rdna2, xbox
 
 ---
 

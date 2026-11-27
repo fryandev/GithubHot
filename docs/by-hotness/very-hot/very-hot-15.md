@@ -1,41 +1,15 @@
 # ⭐⭐ 非常热门 - 第 15 页
 
 > ⭐⭐ 非常热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2006** 个项目
+共收录 **2005** 个项目
 （第 15/21 页）
 
 ## 项目列表
 
 
-### 1401. permissionlesstech/bitchat
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) |
-| ⭐ Stars | 26005 |
-| 🍴 Forks | 2486 |
-| 👀 Watchers | 26005 |
-| 📝 Open Issues | 285 |
-| 💻 主语言 | Swift |
-| 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2025-07-04 |
-| 🔄 最后更新 | 2026-06-05 |
-| 📜 License | Unlicense |
-
-**简介**：
-bluetooth mesh chat, IRC vibes
-
-**中文简介**：
-蓝牙网状聊天、IRC 氛围
-
-
-**Topics**：-
-
----
-
-### 1402. Tencent/ncnn
+### 1401. Tencent/ncnn
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ ncnn是一个针对移动平台优化的高性能神经网络推理框架
 
 ---
 
-### 1403. jordanbaird/Ice
+### 1402. jordanbaird/Ice
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ Powerful menu bar manager for macOS
 
 ---
 
-### 1404. RikkaApps/Shizuku
+### 1403. RikkaApps/Shizuku
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ Using system APIs directly with adb/root privileges from normal apps through a J
 
 ---
 
-### 1405. iview/iview
+### 1404. iview/iview
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ A high quality UI Toolkit built on Vue.js 2.0
 
 ---
 
-### 1406. tree-sitter/tree-sitter
+### 1405. tree-sitter/tree-sitter
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ An incremental parsing system for programming tools
 
 ---
 
-### 1407. vercel/chatbot
+### 1406. vercel/chatbot
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ A full-featured, hackable Next.js AI chatbot built by Vercel
 
 ---
 
-### 1408. huggingface/open-r1
+### 1407. huggingface/open-r1
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +191,7 @@ DeepSeek-R1全开放复刻
 
 ---
 
-### 1409. wg-easy/wg-easy
+### 1408. wg-easy/wg-easy
 
 | 属性 | 信息 |
 |---|---|
@@ -243,7 +217,7 @@ The easiest way to run WireGuard VPN + Web-based Admin UI.
 
 ---
 
-### 1410. dwmkerr/hacker-laws
+### 1409. dwmkerr/hacker-laws
 
 | 属性 | 信息 |
 |---|---|
@@ -269,7 +243,7 @@ The easiest way to run WireGuard VPN + Web-based Admin UI.
 
 ---
 
-### 1411. TheAlgorithms/Rust
+### 1410. TheAlgorithms/Rust
 
 | 属性 | 信息 |
 |---|---|
@@ -295,7 +269,7 @@ The easiest way to run WireGuard VPN + Web-based Admin UI.
 
 ---
 
-### 1412. deepset-ai/haystack
+### 1411. deepset-ai/haystack
 
 | 属性 | 信息 |
 |---|---|
@@ -321,7 +295,7 @@ Open-source AI orchestration framework for building context-engineered, producti
 
 ---
 
-### 1413. jbhuang0604/awesome-computer-vision
+### 1412. jbhuang0604/awesome-computer-vision
 
 | 属性 | 信息 |
 |---|---|
@@ -347,7 +321,7 @@ A curated list of awesome computer vision resources
 
 ---
 
-### 1414. kriasoft/react-starter-kit
+### 1413. kriasoft/react-starter-kit
 
 | 属性 | 信息 |
 |---|---|
@@ -373,7 +347,7 @@ Modern React starter kit with Bun, TypeScript, Tailwind CSS, tRPC, Stripe, and C
 
 ---
 
-### 1415. pyg-team/pytorch_geometric
+### 1414. pyg-team/pytorch_geometric
 
 | 属性 | 信息 |
 |---|---|
@@ -399,7 +373,7 @@ PyTorch 的图神经网络库
 
 ---
 
-### 1416. ente-io/ente
+### 1415. ente-io/ente
 
 | 属性 | 信息 |
 |---|---|
@@ -425,7 +399,7 @@ PyTorch 的图神经网络库
 
 ---
 
-### 1417. grpc/grpc-go
+### 1416. grpc/grpc-go
 
 | 属性 | 信息 |
 |---|---|
@@ -451,7 +425,7 @@ gRPC的Go语言实现。基于 HTTP/2 的 RPC
 
 ---
 
-### 1418. kavishdevar/librepods
+### 1417. kavishdevar/librepods
 
 | 属性 | 信息 |
 |---|---|
@@ -477,7 +451,7 @@ AirPods 从苹果的生态系统中解放出来。
 
 ---
 
-### 1419. mitesh77/Best-Flutter-UI-Templates
+### 1418. mitesh77/Best-Flutter-UI-Templates
 
 | 属性 | 信息 |
 |---|---|
@@ -503,7 +477,7 @@ completely free for everyone. Its build-in Flutter Dart.
 
 ---
 
-### 1420. tayllan/awesome-algorithms
+### 1419. tayllan/awesome-algorithms
 
 | 属性 | 信息 |
 |---|---|
@@ -529,7 +503,7 @@ A curated list of awesome places to learn and/or practice algorithms.
 
 ---
 
-### 1421. Vonng/ddia
+### 1420. Vonng/ddia
 
 | 属性 | 信息 |
 |---|---|
@@ -555,7 +529,7 @@ A curated list of awesome places to learn and/or practice algorithms.
 
 ---
 
-### 1422. zhaoolee/ChromeAppHeroes
+### 1421. zhaoolee/ChromeAppHeroes
 
 | 属性 | 信息 |
 |---|---|
@@ -581,7 +555,7 @@ A curated list of awesome places to learn and/or practice algorithms.
 
 ---
 
-### 1423. ml-explore/mlx
+### 1422. ml-explore/mlx
 
 | 属性 | 信息 |
 |---|---|
@@ -607,7 +581,7 @@ MLX：面向 Apple 芯片的数组框架
 
 ---
 
-### 1424. johnpapa/angular-styleguide
+### 1423. johnpapa/angular-styleguide
 
 | 属性 | 信息 |
 |---|---|
@@ -633,7 +607,7 @@ Angular 风格指南：Angular 开发团队通过良好实践提供一致性的�
 
 ---
 
-### 1425. HKUDS/DeepTutor
+### 1424. HKUDS/DeepTutor
 
 | 属性 | 信息 |
 |---|---|
@@ -659,7 +633,7 @@ DeepTutor：代理原生、开源的个性化辅导。 https://deeptutor.info/�
 
 ---
 
-### 1426. cloudflare/pingora
+### 1425. cloudflare/pingora
 
 | 属性 | 信息 |
 |---|---|
@@ -685,7 +659,7 @@ A library for building fast, reliable and evolvable network services.
 
 ---
 
-### 1427. ggreer/the_silver_searcher
+### 1426. ggreer/the_silver_searcher
 
 | 属性 | 信息 |
 |---|---|
@@ -711,7 +685,7 @@ A code-searching tool similar to ack, but faster.
 
 ---
 
-### 1428. plausible/analytics
+### 1427. plausible/analytics
 
 | 属性 | 信息 |
 |---|---|
@@ -737,7 +711,7 @@ Open source, privacy-first web analytics. Lightweight, cookie-free Google Analyt
 
 ---
 
-### 1429. remy/nodemon
+### 1428. remy/nodemon
 
 | 属性 | 信息 |
 |---|---|
@@ -763,7 +737,7 @@ Monitor for any changes in your node.js application and automatically restart th
 
 ---
 
-### 1430. vuejs/vuepress
+### 1429. vuejs/vuepress
 
 | 属性 | 信息 |
 |---|---|
@@ -789,7 +763,7 @@ Monitor for any changes in your node.js application and automatically restart th
 
 ---
 
-### 1431. Redocly/redoc
+### 1430. Redocly/redoc
 
 | 属性 | 信息 |
 |---|---|
@@ -815,7 +789,7 @@ Monitor for any changes in your node.js application and automatically restart th
 
 ---
 
-### 1432. LazyVim/LazyVim
+### 1431. LazyVim/LazyVim
 
 | 属性 | 信息 |
 |---|---|
@@ -841,7 +815,7 @@ Neovim config for the lazy
 
 ---
 
-### 1433. sharkdp/hyperfine
+### 1432. sharkdp/hyperfine
 
 | 属性 | 信息 |
 |---|---|
@@ -867,7 +841,7 @@ A command-line benchmarking tool
 
 ---
 
-### 1434. HarisIqbal88/PlotNeuralNet
+### 1433. HarisIqbal88/PlotNeuralNet
 
 | 属性 | 信息 |
 |---|---|
@@ -893,7 +867,7 @@ Latex code for making neural networks diagrams
 
 ---
 
-### 1435. zergtant/pytorch-handbook
+### 1434. zergtant/pytorch-handbook
 
 | 属性 | 信息 |
 |---|---|
@@ -917,7 +891,7 @@ pytorch handbook是一本开源的书籍，目标是帮助那些希望和使用P
 
 ---
 
-### 1436. anomalyco/sst
+### 1435. anomalyco/sst
 
 | 属性 | 信息 |
 |---|---|
@@ -943,7 +917,7 @@ Build full-stack apps on your own infrastructure.
 
 ---
 
-### 1437. microsoft/cascadia-code
+### 1436. microsoft/cascadia-code
 
 | 属性 | 信息 |
 |---|---|
@@ -969,7 +943,7 @@ This is a fun, new monospaced font that includes programming ligatures and is de
 
 ---
 
-### 1438. fengdu78/deeplearning_ai_books
+### 1437. fengdu78/deeplearning_ai_books
 
 | 属性 | 信息 |
 |---|---|
@@ -993,7 +967,7 @@ deeplearning.ai（吴恩达老师的深度学习课程笔记及资源）
 
 ---
 
-### 1439. karpathy/minGPT
+### 1438. karpathy/minGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -1019,7 +993,7 @@ OpenAI GPT（生成式预训练变压器）训练的最小 PyTorch 重新实现
 
 ---
 
-### 1440. mdbootstrap/mdb-ui-kit
+### 1439. mdbootstrap/mdb-ui-kit
 
 | 属性 | 信息 |
 |---|---|
@@ -1045,7 +1019,7 @@ Bootstrap 5 和 Material Design UI 套件
 
 ---
 
-### 1441. kataras/iris
+### 1440. kataras/iris
 
 | 属性 | 信息 |
 |---|---|
@@ -1071,7 +1045,7 @@ The fastest HTTP/2 Go Web Framework. New, modern and easy to learn. Fast develop
 
 ---
 
-### 1442. PostgREST/postgrest
+### 1441. PostgREST/postgrest
 
 | 属性 | 信息 |
 |---|---|
@@ -1097,7 +1071,7 @@ REST API for any Postgres database
 
 ---
 
-### 1443. openfaas/faas
+### 1442. openfaas/faas
 
 | 属性 | 信息 |
 |---|---|
@@ -1123,7 +1097,7 @@ OpenFaaS —— 让无服务器函数变得简单
 
 ---
 
-### 1444. rstacruz/nprogress
+### 1443. rstacruz/nprogress
 
 | 属性 | 信息 |
 |---|---|
@@ -1149,7 +1123,7 @@ For slim progress bars like on YouTube, Medium, etc
 
 ---
 
-### 1445. googleworkspace/cli
+### 1444. googleworkspace/cli
 
 | 属性 | 信息 |
 |---|---|
@@ -1175,7 +1149,7 @@ Google Workspace CLI —— 一个用于 Drive、Gmail、Calendar、Sheets、Doc
 
 ---
 
-### 1446. doocs/source-code-hunter
+### 1445. doocs/source-code-hunter
 
 | 属性 | 信息 |
 |---|---|
@@ -1199,7 +1173,7 @@ Google Workspace CLI —— 一个用于 Drive、Gmail、Calendar、Sheets、Doc
 
 ---
 
-### 1447. sirupsen/logrus
+### 1446. sirupsen/logrus
 
 | 属性 | 信息 |
 |---|---|
@@ -1225,7 +1199,7 @@ Go 的结构化、可插入日志记录。
 
 ---
 
-### 1448. supermemoryai/supermemory
+### 1447. supermemoryai/supermemory
 
 | 属性 | 信息 |
 |---|---|
@@ -1251,7 +1225,7 @@ Memory engine and app that is extremely fast, scalable. The Memory API for the A
 
 ---
 
-### 1449. processing/p5.js
+### 1448. processing/p5.js
 
 | 属性 | 信息 |
 |---|---|
@@ -1277,7 +1251,7 @@ p5.j​​s 是一个客户端 JS 平台，使艺术家、设计师、学生和�
 
 ---
 
-### 1450. hcengineering/platform
+### 1449. hcengineering/platform
 
 | 属性 | 信息 |
 |---|---|
@@ -1303,7 +1277,7 @@ Huly —— 一站式项目管理平台（Linear、Jira、Slack、Notion、Motio
 
 ---
 
-### 1451. alibaba/flutter-go
+### 1450. alibaba/flutter-go
 
 | 属性 | 信息 |
 |---|---|
@@ -1327,7 +1301,7 @@ flutter 开发者帮助 APP，包含 flutter 常用 140+ 组件的demo 演示与
 
 ---
 
-### 1452. harvard-edge/cs249r_book
+### 1451. harvard-edge/cs249r_book
 
 | 属性 | 信息 |
 |---|---|
@@ -1353,7 +1327,7 @@ Machine Learning Systems
 
 ---
 
-### 1453. postgres/postgres
+### 1452. postgres/postgres
 
 | 属性 | 信息 |
 |---|---|
@@ -1379,7 +1353,7 @@ Mirror of the official PostgreSQL GIT repository. Note that this is just a *mirr
 
 ---
 
-### 1454. wsargent/docker-cheat-sheet
+### 1453. wsargent/docker-cheat-sheet
 
 | 属性 | 信息 |
 |---|---|
@@ -1405,7 +1379,7 @@ Docker 备忘单
 
 ---
 
-### 1455. RooCodeInc/Roo-Code
+### 1454. RooCodeInc/Roo-Code
 
 | 属性 | 信息 |
 |---|---|
@@ -1431,7 +1405,7 @@ Roo Code 在代码编辑器中为您提供了整个 AI 代理开发团队。
 
 ---
 
-### 1456. mementum/backtrader
+### 1455. mementum/backtrader
 
 | 属性 | 信息 |
 |---|---|
@@ -1457,7 +1431,7 @@ Python Backtesting library for trading strategies
 
 ---
 
-### 1457. maboloshi/github-chinese
+### 1456. maboloshi/github-chinese
 
 | 属性 | 信息 |
 |---|---|
@@ -1483,7 +1457,7 @@ GitHub 汉化插件，GitHub 中文化界面。
 
 ---
 
-### 1458. Johnshall/Shadowrocket-ADBlock-Rules-Forever
+### 1457. Johnshall/Shadowrocket-ADBlock-Rules-Forever
 
 | 属性 | 信息 |
 |---|---|
@@ -1507,7 +1481,7 @@ GitHub 汉化插件，GitHub 中文化界面。
 
 ---
 
-### 1459. LSPosed/LSPosed
+### 1458. LSPosed/LSPosed
 
 | 属性 | 信息 |
 |---|---|
@@ -1533,7 +1507,7 @@ LS 框架
 
 ---
 
-### 1460. wwebjs/whatsapp-web.js
+### 1459. wwebjs/whatsapp-web.js
 
 | 属性 | 信息 |
 |---|---|
@@ -1559,7 +1533,7 @@ A WhatsApp client library for NodeJS that connects through the WhatsApp Web brow
 
 ---
 
-### 1461. rollup/rollup
+### 1460. rollup/rollup
 
 | 属性 | 信息 |
 |---|---|
@@ -1585,7 +1559,7 @@ Next-generation ES module bundler
 
 ---
 
-### 1462. dapr/dapr
+### 1461. dapr/dapr
 
 | 属性 | 信息 |
 |---|---|
@@ -1611,7 +1585,7 @@ Dapr 是一个便携式运行时，用于跨云和边缘构建分布式应用程
 
 ---
 
-### 1463. haotian-liu/LLaVA
+### 1462. haotian-liu/LLaVA
 
 | 属性 | 信息 |
 |---|---|
@@ -1637,7 +1611,7 @@ Dapr 是一个便携式运行时，用于跨云和边缘构建分布式应用程
 
 ---
 
-### 1464. electronicarts/CnC_Remastered_Collection
+### 1463. electronicarts/CnC_Remastered_Collection
 
 | 属性 | 信息 |
 |---|---|
@@ -1663,7 +1637,7 @@ Command & Conquer: Remastered Collection
 
 ---
 
-### 1465. dotnet/core
+### 1464. dotnet/core
 
 | 属性 | 信息 |
 |---|---|
@@ -1689,7 +1663,7 @@ Command & Conquer: Remastered Collection
 
 ---
 
-### 1466. onlook-dev/onlook
+### 1465. onlook-dev/onlook
 
 | 属性 | 信息 |
 |---|---|
@@ -1715,7 +1689,7 @@ The Cursor for Designers • An Open-Source AI-First Design tool • Visually bu
 
 ---
 
-### 1467. wezterm/wezterm
+### 1466. wezterm/wezterm
 
 | 属性 | 信息 |
 |---|---|
@@ -1741,7 +1715,7 @@ A GPU-accelerated cross-platform terminal emulator and multiplexer written by @w
 
 ---
 
-### 1468. langchain-ai/deepagents
+### 1467. langchain-ai/deepagents
 
 | 属性 | 信息 |
 |---|---|
@@ -1767,7 +1741,7 @@ The batteries-included agent harness.
 
 ---
 
-### 1469. airbytehq/airbyte
+### 1468. airbytehq/airbyte
 
 | 属性 | 信息 |
 |---|---|
@@ -1793,7 +1767,7 @@ ELT 管道和 AI 代理的开源数据移动 - 从 API、数据库和文件到�
 
 ---
 
-### 1470. kovidgoyal/calibre
+### 1469. kovidgoyal/calibre
 
 | 属性 | 信息 |
 |---|---|
@@ -1819,7 +1793,7 @@ calibre 电子书管理器的官方源代码存储库
 
 ---
 
-### 1471. TheAlgorithms/C
+### 1470. TheAlgorithms/C
 
 | 属性 | 信息 |
 |---|---|
@@ -1845,7 +1819,7 @@ Collection of various algorithms in mathematics, machine learning, computer scie
 
 ---
 
-### 1472. ranaroussi/yfinance
+### 1471. ranaroussi/yfinance
 
 | 属性 | 信息 |
 |---|---|
@@ -1871,7 +1845,7 @@ Download market data from Yahoo! Finance's API
 
 ---
 
-### 1473. ethereumbook/ethereumbook
+### 1472. ethereumbook/ethereumbook
 
 | 属性 | 信息 |
 |---|---|
@@ -1897,7 +1871,7 @@ Mastering Ethereum: 2nd Edition, by Andreas M. Antonopoulos, Gavin Wood, Carlo P
 
 ---
 
-### 1474. openai/symphony
+### 1473. openai/symphony
 
 | 属性 | 信息 |
 |---|---|
@@ -1923,7 +1897,7 @@ Symphony 将项目工作转变为孤立的、自主的实施运行，允许团�
 
 ---
 
-### 1475. JunkFood02/Seal
+### 1474. JunkFood02/Seal
 
 | 属性 | 信息 |
 |---|---|
@@ -1949,7 +1923,7 @@ Symphony 将项目工作转变为孤立的、自主的实施运行，允许团�
 
 ---
 
-### 1476. radareorg/radare2
+### 1475. radareorg/radare2
 
 | 属性 | 信息 |
 |---|---|
@@ -1975,7 +1949,7 @@ UNIX-like reverse engineering framework and command-line toolset
 
 ---
 
-### 1477. ungoogled-software/ungoogled-chromium
+### 1476. ungoogled-software/ungoogled-chromium
 
 | 属性 | 信息 |
 |---|---|
@@ -2001,7 +1975,7 @@ Google Chromium, sans integration with Google
 
 ---
 
-### 1478. node-red/node-red
+### 1477. node-red/node-red
 
 | 属性 | 信息 |
 |---|---|
@@ -2027,7 +2001,7 @@ Low-code programming for event-driven applications
 
 ---
 
-### 1479. microsoft/winget-cli
+### 1478. microsoft/winget-cli
 
 | 属性 | 信息 |
 |---|---|
@@ -2053,7 +2027,7 @@ WinGet 是 Windows 包管理器。该项目包括 CLI（命令行界面）、Pow
 
 ---
 
-### 1480. tobi/qmd
+### 1479. tobi/qmd
 
 | 属性 | 信息 |
 |---|---|
@@ -2079,7 +2053,7 @@ mini cli search engine for your docs, knowledge bases, meeting notes, whatever. 
 
 ---
 
-### 1481. goldfire/howler.js
+### 1480. goldfire/howler.js
 
 | 属性 | 信息 |
 |---|---|
@@ -2105,7 +2079,7 @@ Javascript audio library for the modern web.
 
 ---
 
-### 1482. stretchr/testify
+### 1481. stretchr/testify
 
 | 属性 | 信息 |
 |---|---|
@@ -2131,7 +2105,7 @@ A toolkit with common assertions and mocks that plays nicely with the standard l
 
 ---
 
-### 1483. dipakkr/A-to-Z-Resources-for-Students
+### 1482. dipakkr/A-to-Z-Resources-for-Students
 
 | 属性 | 信息 |
 |---|---|
@@ -2157,7 +2131,7 @@ A toolkit with common assertions and mocks that plays nicely with the standard l
 
 ---
 
-### 1484. greensock/GSAP
+### 1483. greensock/GSAP
 
 | 属性 | 信息 |
 |---|---|
@@ -2183,7 +2157,7 @@ GSAP（GreenSock 动画平台），现代 Web 的 JavaScript 动画库
 
 ---
 
-### 1485. forem/forem
+### 1484. forem/forem
 
 | 属性 | 信息 |
 |---|---|
@@ -2209,7 +2183,7 @@ For empowering community 🌱
 
 ---
 
-### 1486. yudaocode/SpringBoot-Labs
+### 1485. yudaocode/SpringBoot-Labs
 
 | 属性 | 信息 |
 |---|---|
@@ -2233,7 +2207,7 @@ For empowering community 🌱
 
 ---
 
-### 1487. QwenLM/qwen-code
+### 1486. QwenLM/qwen-code
 
 | 属性 | 信息 |
 |---|---|
@@ -2259,7 +2233,7 @@ An open-source AI coding agent that lives in your terminal.
 
 ---
 
-### 1488. Cinnamon/kotaemon
+### 1487. Cinnamon/kotaemon
 
 | 属性 | 信息 |
 |---|---|
@@ -2285,7 +2259,7 @@ An open-source RAG-based tool for chatting with your documents.
 
 ---
 
-### 1489. ourongxing/newsnow
+### 1488. ourongxing/newsnow
 
 | 属性 | 信息 |
 |---|---|
@@ -2311,7 +2285,7 @@ Elegant reading of real-time and hottest news
 
 ---
 
-### 1490. PrefectHQ/fastmcp
+### 1489. PrefectHQ/fastmcp
 
 | 属性 | 信息 |
 |---|---|
@@ -2337,7 +2311,7 @@ Elegant reading of real-time and hottest news
 
 ---
 
-### 1491. kdeldycke/awesome-falsehood
+### 1490. kdeldycke/awesome-falsehood
 
 | 属性 | 信息 |
 |---|---|
@@ -2363,7 +2337,7 @@ Elegant reading of real-time and hottest news
 
 ---
 
-### 1492. DesignPatternsPHP/DesignPatternsPHP
+### 1491. DesignPatternsPHP/DesignPatternsPHP
 
 | 属性 | 信息 |
 |---|---|
@@ -2389,7 +2363,7 @@ PHP 8.x 中几种设计模式的示例代码
 
 ---
 
-### 1493. OpenBMB/MiniCPM-V
+### 1492. OpenBMB/MiniCPM-V
 
 | 属性 | 信息 |
 |---|---|
@@ -2415,7 +2389,7 @@ A Pocket-Sized MLLM for Ultra-Efficient Image and Video Understanding on Your Ph
 
 ---
 
-### 1494. mack-a/v2ray-agent
+### 1493. mack-a/v2ray-agent
 
 | 属性 | 信息 |
 |---|---|
@@ -2441,7 +2415,7 @@ Xray、Tuic、hysteria2、sing-box 八合一键脚本
 
 ---
 
-### 1495. liguodongiot/llm-action
+### 1494. liguodongiot/llm-action
 
 | 属性 | 信息 |
 |---|---|
@@ -2465,7 +2439,7 @@ Xray、Tuic、hysteria2、sing-box 八合一键脚本
 
 ---
 
-### 1496. kahun/awesome-sysadmin
+### 1495. kahun/awesome-sysadmin
 
 | 属性 | 信息 |
 |---|---|
@@ -2491,7 +2465,7 @@ A curated list of amazingly awesome open source sysadmin resources inspired by A
 
 ---
 
-### 1497. emberjs/ember.js
+### 1496. emberjs/ember.js
 
 | 属性 | 信息 |
 |---|---|
@@ -2517,7 +2491,7 @@ Ember.js - 用于创建雄心勃勃的 Web 应用程序的 JavaScript 框架
 
 ---
 
-### 1498. black-forest-labs/flux
+### 1497. black-forest-labs/flux
 
 | 属性 | 信息 |
 |---|---|
@@ -2543,7 +2517,7 @@ FLUX.1 模型的官方推理存储库
 
 ---
 
-### 1499. vapor/vapor
+### 1498. vapor/vapor
 
 | 属性 | 信息 |
 |---|---|
@@ -2569,7 +2543,7 @@ FLUX.1 模型的官方推理存储库
 
 ---
 
-### 1500. monicahq/monica
+### 1499. monicahq/monica
 
 | 属性 | 信息 |
 |---|---|
@@ -2592,6 +2566,32 @@ Personal CRM. Remember everything about your friends, family and business relati
 
 
 **Topics**：crm, family, friends, hacktoberfest, laravel, php, prm, social
+
+---
+
+### 1500. JetBrains/intellij-community
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/JetBrains/intellij-community](https://github.com/JetBrains/intellij-community) |
+| ⭐ Stars | 20190 |
+| 🍴 Forks | 5927 |
+| 👀 Watchers | 20190 |
+| 📝 Open Issues | 176 |
+| 💻 主语言 | Java |
+| 🔥 热度等级 | very-hot |
+| 📅 创建时间 | 2011-09-30 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+IntelliJ IDEA & IntelliJ Platform
+
+**中文简介**：
+IntelliJ IDEA 和 IntelliJ 平台
+
+
+**Topics**：code-editor, ide, intellij, intellij-community, intellij-platform
 
 ---
 

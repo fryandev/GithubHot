@@ -1,67 +1,15 @@
 # 💻 Python 热门项目 - 第 20 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2507** 个项目
+共收录 **2508** 个项目
 （第 20/26 页）
 
 ## 项目列表
 
 
-### 1901. timesler/facenet-pytorch
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/timesler/facenet-pytorch](https://github.com/timesler/facenet-pytorch) |
-| ⭐ Stars | 5150 |
-| 🍴 Forks | 1001 |
-| 👀 Watchers | 5150 |
-| 📝 Open Issues | 85 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2019-05-25 |
-| 🔄 最后更新 | 2026-06-04 |
-| 📜 License | MIT |
-
-**简介**：
-Pretrained Pytorch face detection (MTCNN) and facial recognition (InceptionResnet) models
-
-**中文简介**：
-预训练的 Pytorch 人脸检测 (MTCNN) 和人脸识别 (InceptionResnet) 模型
-
-
-**Topics**：face-detection, face-identification, face-recognition, face-tracking, facial-recognition, inception-resnet, mtcnn, pretrained-models, pytorch, resnet
-
----
-
-### 1902. pyrogram/pyrogram
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/pyrogram/pyrogram](https://github.com/pyrogram/pyrogram) |
-| ⭐ Stars | 4614 |
-| 🍴 Forks | 1393 |
-| 👀 Watchers | 4614 |
-| 📝 Open Issues | 281 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2017-12-12 |
-| 🔄 最后更新 | 2026-06-05 |
-| 📜 License | LGPL-3.0 |
-
-**简介**：
-Elegant, modern and asynchronous Telegram MTProto API framework in Python for users and bots
-
-**中文简介**：
-优雅、现代、异步的 Python Telegram MTProto API 框架，适用于用户和机器人
-
-
-**Topics**：async, client, framework, library, mtproto, pyrogram, python, telegram
-
----
-
-### 1903. infinition/Bjorn
+### 1901. infinition/Bjorn
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +35,7 @@ Bjorn 是一款功能强大的网络扫描和攻击性安全工具，适用于�
 
 ---
 
-### 1904. Turing-Project/WriteGPT
+### 1902. Turing-Project/WriteGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -111,7 +59,7 @@ Bjorn 是一款功能强大的网络扫描和攻击性安全工具，适用于�
 
 ---
 
-### 1905. google/gemma_pytorch
+### 1903. google/gemma_pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -137,7 +85,7 @@ Google Gemma 模型的官方 PyTorch 实现
 
 ---
 
-### 1906. om-ai-lab/VLM-R1
+### 1904. om-ai-lab/VLM-R1
 
 | 属性 | 信息 |
 |---|---|
@@ -163,7 +111,7 @@ Solve Visual Understanding with Reinforced VLMs
 
 ---
 
-### 1907. python-websockets/websockets
+### 1905. python-websockets/websockets
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +137,7 @@ Library for building WebSocket servers and clients in Python
 
 ---
 
-### 1908. beeware/toga
+### 1906. beeware/toga
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +163,7 @@ Python 本机、操作系统本机 GUI 工具包。
 
 ---
 
-### 1909. rafaelpadilla/Object-Detection-Metrics
+### 1907. rafaelpadilla/Object-Detection-Metrics
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +189,7 @@ Most popular metrics used to evaluate object detection algorithms.
 
 ---
 
-### 1910. Layout-Parser/layout-parser
+### 1908. Layout-Parser/layout-parser
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +215,7 @@ A Unified Toolkit for Deep Learning Based Document Image Analysis
 
 ---
 
-### 1911. KaiyangZhou/deep-person-reid
+### 1909. KaiyangZhou/deep-person-reid
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +241,7 @@ Torchreid：PyTorch 中的深度学习人员重新识别。
 
 ---
 
-### 1912. airbnb/knowledge-repo
+### 1910. airbnb/knowledge-repo
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +267,7 @@ A next-generation curated knowledge sharing platform for data scientists and oth
 
 ---
 
-### 1913. vllm-project/vllm-omni
+### 1911. vllm-project/vllm-omni
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +293,7 @@ A framework for efficient model inference with omni-modality models
 
 ---
 
-### 1914. tebelorg/RPA-Python
+### 1912. tebelorg/RPA-Python
 
 | 属性 | 信息 |
 |---|---|
@@ -371,7 +319,7 @@ Python package for doing RPA
 
 ---
 
-### 1915. JustAnotherArchivist/snscrape
+### 1913. JustAnotherArchivist/snscrape
 
 | 属性 | 信息 |
 |---|---|
@@ -397,7 +345,7 @@ Python 中的社交网络服务抓取工具
 
 ---
 
-### 1916. gitpython-developers/GitPython
+### 1914. gitpython-developers/GitPython
 
 | 属性 | 信息 |
 |---|---|
@@ -423,7 +371,7 @@ GitPython 是一个用于与 Git 存储库交互的 Python 库。
 
 ---
 
-### 1917. google-deepmind/graph_nets
+### 1915. google-deepmind/graph_nets
 
 | 属性 | 信息 |
 |---|---|
@@ -449,7 +397,7 @@ Build Graph Nets in Tensorflow
 
 ---
 
-### 1918. OpenGVLab/LLaMA-Adapter
+### 1916. OpenGVLab/LLaMA-Adapter
 
 | 属性 | 信息 |
 |---|---|
@@ -475,7 +423,7 @@ Build Graph Nets in Tensorflow
 
 ---
 
-### 1919. vyperlang/vyper
+### 1917. vyperlang/vyper
 
 | 属性 | 信息 |
 |---|---|
@@ -501,7 +449,7 @@ EVM 的 Pythonic 智能合约语言
 
 ---
 
-### 1920. cjhutto/vaderSentiment
+### 1918. cjhutto/vaderSentiment
 
 | 属性 | 信息 |
 |---|---|
@@ -527,7 +475,7 @@ VADER 情绪分析。 VADER（效价感知词典和情绪推理器）是一种�
 
 ---
 
-### 1921. lexiforest/curl_cffi
+### 1919. lexiforest/curl_cffi
 
 | 属性 | 信息 |
 |---|---|
@@ -553,7 +501,7 @@ Python binding for curl-impersonate fork via cffi. A http client that can impers
 
 ---
 
-### 1922. KellerJordan/modded-nanogpt
+### 1920. KellerJordan/modded-nanogpt
 
 | 属性 | 信息 |
 |---|---|
@@ -579,7 +527,7 @@ NanoGPT (124M) in 90 seconds
 
 ---
 
-### 1923. AgentOps-AI/agentops
+### 1921. AgentOps-AI/agentops
 
 | 属性 | 信息 |
 |---|---|
@@ -605,7 +553,7 @@ Python SDK for AI agent monitoring, LLM cost tracking, benchmarking, and more. I
 
 ---
 
-### 1924. qd-today/qd
+### 1922. qd-today/qd
 
 | 属性 | 信息 |
 |---|---|
@@ -631,7 +579,7 @@ QD [v20240210]——基于HAR Editor和Tornado Server的HTTP请求定时任务�
 
 ---
 
-### 1925. pyinfra-dev/pyinfra
+### 1923. pyinfra-dev/pyinfra
 
 | 属性 | 信息 |
 |---|---|
@@ -657,7 +605,7 @@ QD [v20240210]——基于HAR Editor和Tornado Server的HTTP请求定时任务�
 
 ---
 
-### 1926. google/clusterfuzz
+### 1924. google/clusterfuzz
 
 | 属性 | 信息 |
 |---|---|
@@ -683,7 +631,7 @@ Scalable fuzzing infrastructure.
 
 ---
 
-### 1927. python-attrs/attrs
+### 1925. python-attrs/attrs
 
 | 属性 | 信息 |
 |---|---|
@@ -709,7 +657,7 @@ Python Classes Without Boilerplate
 
 ---
 
-### 1928. meta-pytorch/captum
+### 1926. meta-pytorch/captum
 
 | 属性 | 信息 |
 |---|---|
@@ -735,7 +683,7 @@ PyTorch 的模型可解释性和理解
 
 ---
 
-### 1929. JingyunLiang/SwinIR
+### 1927. JingyunLiang/SwinIR
 
 | 属性 | 信息 |
 |---|---|
@@ -761,7 +709,7 @@ SwinIR：使用 Swin Transformer 进行图像恢复（官方存储库）
 
 ---
 
-### 1930. weiaicunzai/pytorch-cifar100
+### 1928. weiaicunzai/pytorch-cifar100
 
 | 属性 | 信息 |
 |---|---|
@@ -787,7 +735,7 @@ cifar100上的练习(ResNet, DenseNet, VGG, GoogleNet, InceptionV3, InceptionV4,
 
 ---
 
-### 1931. xerrors/Yuxi
+### 1929. xerrors/Yuxi
 
 | 属性 | 信息 |
 |---|---|
@@ -813,7 +761,7 @@ cifar100上的练习(ResNet, DenseNet, VGG, GoogleNet, InceptionV3, InceptionV4,
 
 ---
 
-### 1932. isl-org/MiDaS
+### 1930. isl-org/MiDaS
 
 | 属性 | 信息 |
 |---|---|
@@ -839,7 +787,7 @@ Code for robust monocular depth estimation described in "Ranftl et. al., Towards
 
 ---
 
-### 1933. TachibanaYoshino/AnimeGANv2
+### 1931. TachibanaYoshino/AnimeGANv2
 
 | 属性 | 信息 |
 |---|---|
@@ -865,7 +813,7 @@ Code for robust monocular depth estimation described in "Ranftl et. al., Towards
 
 ---
 
-### 1934. rasbt/mlxtend
+### 1932. rasbt/mlxtend
 
 | 属性 | 信息 |
 |---|---|
@@ -891,7 +839,7 @@ A library of extension and helper modules for Python's data analysis and machine
 
 ---
 
-### 1935. SpiderClub/weibospider
+### 1933. SpiderClub/weibospider
 
 | 属性 | 信息 |
 |---|---|
@@ -917,7 +865,7 @@ A library of extension and helper modules for Python's data analysis and machine
 
 ---
 
-### 1936. martinblech/xmltodict
+### 1934. martinblech/xmltodict
 
 | 属性 | 信息 |
 |---|---|
@@ -943,7 +891,7 @@ Python 模块使使用 XML 感觉像使用 JSON
 
 ---
 
-### 1937. huggingface/parler-tts
+### 1935. huggingface/parler-tts
 
 | 属性 | 信息 |
 |---|---|
@@ -969,7 +917,7 @@ Inference and training library for high-quality TTS models.
 
 ---
 
-### 1938. rllm-org/rllm
+### 1936. rllm-org/rllm
 
 | 属性 | 信息 |
 |---|---|
@@ -995,7 +943,7 @@ LLM的强化学习民主化
 
 ---
 
-### 1939. apple/coremltools
+### 1937. apple/coremltools
 
 | 属性 | 信息 |
 |---|---|
@@ -1021,7 +969,7 @@ Core ML 工具包含用于 Core ML 模型转换、编辑和验证的支持工具
 
 ---
 
-### 1940. yihong0618/running_page
+### 1938. yihong0618/running_page
 
 | 属性 | 信息 |
 |---|---|
@@ -1047,7 +995,7 @@ Make your own running home page
 
 ---
 
-### 1941. tconbeer/harlequin
+### 1939. tconbeer/harlequin
 
 | 属性 | 信息 |
 |---|---|
@@ -1073,7 +1021,7 @@ The SQL IDE for Your Terminal.
 
 ---
 
-### 1942. MadcowD/ell
+### 1940. MadcowD/ell
 
 | 属性 | 信息 |
 |---|---|
@@ -1099,7 +1047,7 @@ A language model programming library.
 
 ---
 
-### 1943. bleachbit/bleachbit
+### 1941. bleachbit/bleachbit
 
 | 属性 | 信息 |
 |---|---|
@@ -1125,7 +1073,7 @@ BleachBit system cleaner for Windows and Linux
 
 ---
 
-### 1944. karpathy/build-nanogpt
+### 1942. karpathy/build-nanogpt
 
 | 属性 | 信息 |
 |---|---|
@@ -1151,7 +1099,7 @@ Video+code lecture on building nanoGPT from scratch
 
 ---
 
-### 1945. OUCMachineLearning/OUCML
+### 1943. OUCMachineLearning/OUCML
 
 | 属性 | 信息 |
 |---|---|
@@ -1175,7 +1123,7 @@ Video+code lecture on building nanoGPT from scratch
 
 ---
 
-### 1946. qubvel/segmentation_models
+### 1944. qubvel/segmentation_models
 
 | 属性 | 信息 |
 |---|---|
@@ -1201,7 +1149,7 @@ Segmentation models with pretrained backbones. Keras and TensorFlow Keras.
 
 ---
 
-### 1947. obss/sahi
+### 1945. obss/sahi
 
 | 属性 | 信息 |
 |---|---|
@@ -1227,7 +1175,7 @@ Framework agnostic sliced/tiled inference + interactive ui + error analysis plot
 
 ---
 
-### 1948. HKUDS/AI-Researcher
+### 1946. HKUDS/AI-Researcher
 
 | 属性 | 信息 |
 |---|---|
@@ -1253,7 +1201,7 @@ Framework agnostic sliced/tiled inference + interactive ui + error analysis plot
 
 ---
 
-### 1949. baichuan-inc/Baichuan-7B
+### 1947. baichuan-inc/Baichuan-7B
 
 | 属性 | 信息 |
 |---|---|
@@ -1279,7 +1227,7 @@ A large-scale 7B pretraining language model developed by BaiChuan-Inc.
 
 ---
 
-### 1950. nerfstudio-project/gsplat
+### 1948. nerfstudio-project/gsplat
 
 | 属性 | 信息 |
 |---|---|
@@ -1305,7 +1253,7 @@ CUDA 加速高斯泼溅光栅化
 
 ---
 
-### 1951. adamchainz/django-cors-headers
+### 1949. adamchainz/django-cors-headers
 
 | 属性 | 信息 |
 |---|---|
@@ -1331,7 +1279,7 @@ Django app for handling the server headers required for Cross-Origin Resource Sh
 
 ---
 
-### 1952. chaiNNer-org/chaiNNer
+### 1950. chaiNNer-org/chaiNNer
 
 | 属性 | 信息 |
 |---|---|
@@ -1357,7 +1305,7 @@ A node-based image processing GUI aimed at making chaining image processing task
 
 ---
 
-### 1953. HaujetZhao/CapsWriter-Offline
+### 1951. HaujetZhao/CapsWriter-Offline
 
 | 属性 | 信息 |
 |---|---|
@@ -1381,7 +1329,7 @@ PC 端语音输入工具，离线识别，高准确率、低延迟，支持热�
 
 ---
 
-### 1954. awslabs/gluonts
+### 1952. awslabs/gluonts
 
 | 属性 | 信息 |
 |---|---|
@@ -1407,7 +1355,7 @@ Python 中的概率时间序列建模
 
 ---
 
-### 1955. OpenBMB/ToolBench
+### 1953. OpenBMB/ToolBench
 
 | 属性 | 信息 |
 |---|---|
@@ -1433,7 +1381,7 @@ Python 中的概率时间序列建模
 
 ---
 
-### 1956. mdbloice/Augmentor
+### 1954. mdbloice/Augmentor
 
 | 属性 | 信息 |
 |---|---|
@@ -1459,7 +1407,7 @@ Image augmentation library in Python for machine learning.
 
 ---
 
-### 1957. xhongc/music-tag-web
+### 1955. xhongc/music-tag-web
 
 | 属性 | 信息 |
 |---|---|
@@ -1483,7 +1431,7 @@ Image augmentation library in Python for machine learning.
 
 ---
 
-### 1958. google/tf-quant-finance
+### 1956. google/tf-quant-finance
 
 | 属性 | 信息 |
 |---|---|
@@ -1509,7 +1457,7 @@ High-performance TensorFlow library for quantitative finance.
 
 ---
 
-### 1959. chatopera/Synonyms
+### 1957. chatopera/Synonyms
 
 | 属性 | 信息 |
 |---|---|
@@ -1533,7 +1481,7 @@ High-performance TensorFlow library for quantitative finance.
 
 ---
 
-### 1960. ashleve/lightning-hydra-template
+### 1958. ashleve/lightning-hydra-template
 
 | 属性 | 信息 |
 |---|---|
@@ -1559,7 +1507,7 @@ PyTorch 闪电 + Hydra。一个非常用户友好的 ML 实验模板。  ⚡🔥
 
 ---
 
-### 1961. amazon-science/chronos-forecasting
+### 1959. amazon-science/chronos-forecasting
 
 | 属性 | 信息 |
 |---|---|
@@ -1585,7 +1533,7 @@ Chronos：用于时间序列预测的预训练模型
 
 ---
 
-### 1962. Shougo/deoplete.nvim
+### 1960. Shougo/deoplete.nvim
 
 | 属性 | 信息 |
 |---|---|
@@ -1611,7 +1559,7 @@ Chronos：用于时间序列预测的预训练模型
 
 ---
 
-### 1963. ByteDance-Seed/Depth-Anything-3
+### 1961. ByteDance-Seed/Depth-Anything-3
 
 | 属性 | 信息 |
 |---|---|
@@ -1637,7 +1585,7 @@ Depth Anything 3
 
 ---
 
-### 1964. openvinotoolkit/open_model_zoo
+### 1962. openvinotoolkit/open_model_zoo
 
 | 属性 | 信息 |
 |---|---|
@@ -1663,7 +1611,7 @@ Pre-trained Deep Learning models and demos (high quality and extremely fast)
 
 ---
 
-### 1965. yfeng95/PRNet
+### 1963. yfeng95/PRNet
 
 | 属性 | 信息 |
 |---|---|
@@ -1689,7 +1637,7 @@ Joint 3D Face Reconstruction and Dense Alignment with Position Map Regression Ne
 
 ---
 
-### 1966. SWE-bench/SWE-bench
+### 1964. SWE-bench/SWE-bench
 
 | 属性 | 信息 |
 |---|---|
@@ -1715,7 +1663,7 @@ SWE-bench：语言模型可以解决现实世界的 Github 问题吗？
 
 ---
 
-### 1967. idealo/imagededup
+### 1965. idealo/imagededup
 
 | 属性 | 信息 |
 |---|---|
@@ -1741,7 +1689,7 @@ SWE-bench：语言模型可以解决现实世界的 Github 问题吗？
 
 ---
 
-### 1968. zenml-io/zenml
+### 1966. zenml-io/zenml
 
 | 属性 | 信息 |
 |---|---|
@@ -1767,7 +1715,7 @@ ZenML 🙏：从管道到代理的一个 AI 平台。 https://zenml.io。
 
 ---
 
-### 1969. HKUDS/ClawTeam
+### 1967. HKUDS/ClawTeam
 
 | 属性 | 信息 |
 |---|---|
@@ -1793,7 +1741,7 @@ ZenML 🙏：从管道到代理的一个 AI 平台。 https://zenml.io。
 
 ---
 
-### 1970. RhinoSecurityLabs/pacu
+### 1968. RhinoSecurityLabs/pacu
 
 | 属性 | 信息 |
 |---|---|
@@ -1819,7 +1767,7 @@ AWS 开发框架，旨在测试 Amazon Web Services 环境的安全性。
 
 ---
 
-### 1971. huggingface/alignment-handbook
+### 1969. huggingface/alignment-handbook
 
 | 属性 | 信息 |
 |---|---|
@@ -1845,7 +1793,7 @@ Robust recipes to align language models with human and AI preferences
 
 ---
 
-### 1972. oomol-lab/pdf-craft
+### 1970. oomol-lab/pdf-craft
 
 | 属性 | 信息 |
 |---|---|
@@ -1871,7 +1819,7 @@ PDF craft可以将PDF文件转换为各种其他格式。该项目将重点处�
 
 ---
 
-### 1973. potpie-ai/potpie
+### 1971. potpie-ai/potpie
 
 | 属性 | 信息 |
 |---|---|
@@ -1897,7 +1845,7 @@ Spec-driven development for large codebases
 
 ---
 
-### 1974. tortoise/tortoise-orm
+### 1972. tortoise/tortoise-orm
 
 | 属性 | 信息 |
 |---|---|
@@ -1923,7 +1871,7 @@ Familiar asyncio ORM for python, built with relations in mind
 
 ---
 
-### 1975. NEKOparapa/AiNiee
+### 1973. NEKOparapa/AiNiee
 
 | 属性 | 信息 |
 |---|---|
@@ -1947,7 +1895,7 @@ Familiar asyncio ORM for python, built with relations in mind
 
 ---
 
-### 1976. qtile/qtile
+### 1974. qtile/qtile
 
 | 属性 | 信息 |
 |---|---|
@@ -1973,7 +1921,7 @@ Familiar asyncio ORM for python, built with relations in mind
 
 ---
 
-### 1977. Dman95/SASM
+### 1975. Dman95/SASM
 
 | 属性 | 信息 |
 |---|---|
@@ -1999,7 +1947,7 @@ SASM - 适用于 NASM、MASM、GAS 和 FASM 汇编语言的简单跨平台 IDE
 
 ---
 
-### 1978. beancount/beancount
+### 1976. beancount/beancount
 
 | 属性 | 信息 |
 |---|---|
@@ -2025,7 +1973,7 @@ Beancount：文本文件的复式记账会计。
 
 ---
 
-### 1979. TurboWay/bigdata_analyse
+### 1977. TurboWay/bigdata_analyse
 
 | 属性 | 信息 |
 |---|---|
@@ -2049,7 +1997,7 @@ Beancount：文本文件的复式记账会计。
 
 ---
 
-### 1980. lonePatient/awesome-pretrained-chinese-nlp-models
+### 1978. lonePatient/awesome-pretrained-chinese-nlp-models
 
 | 属性 | 信息 |
 |---|---|
@@ -2073,7 +2021,7 @@ Awesome Pretrained Chinese NLP Models，高质量中文预训练模型&大模型
 
 ---
 
-### 1981. gaussic/text-classification-cnn-rnn
+### 1979. gaussic/text-classification-cnn-rnn
 
 | 属性 | 信息 |
 |---|---|
@@ -2097,7 +2045,7 @@ CNN-RNN中文文本分类，基于TensorFlow
 
 ---
 
-### 1982. yanx27/Pointnet_Pointnet2_pytorch
+### 1980. yanx27/Pointnet_Pointnet2_pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -2123,7 +2071,7 @@ PointNet 和 PointNet++ 由 pytorch（纯 python）在 ModelNet、ShapeNet 和 S
 
 ---
 
-### 1983. Gen-Verse/OpenClaw-RL
+### 1981. Gen-Verse/OpenClaw-RL
 
 | 属性 | 信息 |
 |---|---|
@@ -2149,7 +2097,7 @@ OpenClaw-RL：只需通过对话即可训练任何智能体
 
 ---
 
-### 1984. aiortc/aiortc
+### 1982. aiortc/aiortc
 
 | 属性 | 信息 |
 |---|---|
@@ -2175,7 +2123,7 @@ WebRTC and ORTC implementation for Python using asyncio
 
 ---
 
-### 1985. trailofbits/skills
+### 1983. trailofbits/skills
 
 | 属性 | 信息 |
 |---|---|
@@ -2201,7 +2149,7 @@ Trail of Bits Claude 用于安全研究、漏洞检测和审计工作流程的�
 
 ---
 
-### 1986. tencentmusic/cube-studio
+### 1984. tencentmusic/cube-studio
 
 | 属性 | 信息 |
 |---|---|
@@ -2225,7 +2173,7 @@ cube studio开源云原生一站式机器学习/深度学习/大模型AI平台�
 
 ---
 
-### 1987. disposable-email-domains/disposable-email-domains
+### 1985. disposable-email-domains/disposable-email-domains
 
 | 属性 | 信息 |
 |---|---|
@@ -2251,7 +2199,7 @@ a list of disposable email domains
 
 ---
 
-### 1988. awesome-vpn/awesome-vpn
+### 1986. awesome-vpn/awesome-vpn
 
 | 属性 | 信息 |
 |---|---|
@@ -2277,7 +2225,7 @@ Free proxy node aggregator. Daily updated vmess/vless/trojan/ss. 免费 代理�
 
 ---
 
-### 1989. Kyubyong/transformer
+### 1987. Kyubyong/transformer
 
 | 属性 | 信息 |
 |---|---|
@@ -2303,7 +2251,7 @@ Transformer 的 TensorFlow 实现：您所需要的就是注意力
 
 ---
 
-### 1990. Shawn-Shan/fawkes
+### 1988. Shawn-Shan/fawkes
 
 | 属性 | 信息 |
 |---|---|
@@ -2329,7 +2277,7 @@ Fawkes，针对面部识别系统的隐私保护工具。更多信息请访问 h
 
 ---
 
-### 1991. sripathikrishnan/redis-rdb-tools
+### 1989. sripathikrishnan/redis-rdb-tools
 
 | 属性 | 信息 |
 |---|---|
@@ -2355,7 +2303,7 @@ Parse Redis dump.rdb files, Analyze Memory, and Export Data to JSON
 
 ---
 
-### 1992. Fanghua-Yu/SUPIR
+### 1990. Fanghua-Yu/SUPIR
 
 | 属性 | 信息 |
 |---|---|
@@ -2381,7 +2329,7 @@ SUPIR 旨在开发用于野外逼真图像恢复的实用算法。我们新的�
 
 ---
 
-### 1993. hzwer/ECCV2022-RIFE
+### 1991. hzwer/ECCV2022-RIFE
 
 | 属性 | 信息 |
 |---|---|
@@ -2407,7 +2355,7 @@ ECCV2022 - 用于视频帧插值的实时中间流估计
 
 ---
 
-### 1994. microsoft/promptbase
+### 1992. microsoft/promptbase
 
 | 属性 | 信息 |
 |---|---|
@@ -2433,7 +2381,7 @@ All things prompt engineering
 
 ---
 
-### 1995. xxh/xxh
+### 1993. xxh/xxh
 
 | 属性 | 信息 |
 |---|---|
@@ -2459,7 +2407,7 @@ All things prompt engineering
 
 ---
 
-### 1996. PyCQA/pycodestyle
+### 1994. PyCQA/pycodestyle
 
 | 属性 | 信息 |
 |---|---|
@@ -2485,7 +2433,7 @@ Simple Python style checker in one Python file
 
 ---
 
-### 1997. ownthink/KnowledgeGraphData
+### 1995. ownthink/KnowledgeGraphData
 
 | 属性 | 信息 |
 |---|---|
@@ -2509,7 +2457,7 @@ Simple Python style checker in one Python file
 
 ---
 
-### 1998. dnhkng/GLaDOS
+### 1996. dnhkng/GLaDOS
 
 | 属性 | 信息 |
 |---|---|
@@ -2535,7 +2483,7 @@ This is the Personality Core for GLaDOS, the first steps towards a real-life imp
 
 ---
 
-### 1999. dlt-hub/dlt
+### 1997. dlt-hub/dlt
 
 | 属性 | 信息 |
 |---|---|
@@ -2561,7 +2509,7 @@ data load tool (dlt) is an open source Python library that makes data loading ea
 
 ---
 
-### 2000. mozillazg/python-pinyin
+### 1998. mozillazg/python-pinyin
 
 | 属性 | 信息 |
 |---|---|
@@ -2582,6 +2530,58 @@ data load tool (dlt) is an open source Python library that makes data loading ea
 
 
 **Topics**：chinese, hanzi, hanzi-pinyin, pinyin, pypinyin, python, python2, python3
+
+---
+
+### 1999. kelvins/awesome-mlops
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/kelvins/awesome-mlops](https://github.com/kelvins/awesome-mlops) |
+| ⭐ Stars | 5165 |
+| 🍴 Forks | 739 |
+| 👀 Watchers | 5165 |
+| 📝 Open Issues | 57 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2020-05-25 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | 未知 |
+
+**简介**：
+:sunglasses: A curated list of awesome MLOps tools
+
+**中文简介**：
+:sunglasses: 很棒的 MLOps 工具精选列表
+
+
+**Topics**：ai, awesome, data-science, machine-learning, machine-learning-engineering, ml, mle, mlops
+
+---
+
+### 2000. pytorch/executorch
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/pytorch/executorch](https://github.com/pytorch/executorch) |
+| ⭐ Stars | 4705 |
+| 🍴 Forks | 1019 |
+| 👀 Watchers | 4705 |
+| 📝 Open Issues | 1319 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2022-02-25 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+On-device AI across mobile, embedded and edge for PyTorch
+
+**中文简介**：
+适用于 PyTorch 的跨移动、嵌入式和边缘的设备端 AI
+
+
+**Topics**：deep-learning, embedded, gpu, machine-learning, mobile, neural-network, tensor
 
 ---
 

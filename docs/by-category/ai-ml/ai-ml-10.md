@@ -1,39 +1,15 @@
 # AI / 机器学习 - 第 10 页
 
 > AI / 机器学习 相关的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **1051** 个项目
+共收录 **1050** 个项目
 （第 10/11 页）
 
 ## 项目列表
 
 
-### 901. nextai-translator/bob-plugin-openai-translator
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/nextai-translator/bob-plugin-openai-translator](https://github.com/nextai-translator/bob-plugin-openai-translator) |
-| ⭐ Stars | 5649 |
-| 🍴 Forks | 258 |
-| 👀 Watchers | 5649 |
-| 📝 Open Issues | 7 |
-| 💻 主语言 | TypeScript |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2023-02-19 |
-| 🔄 最后更新 | 2026-06-04 |
-| 📜 License | NOASSERTION |
-
-**简介**：
-基于 LLM 的文本翻译、文本润色、语法纠错 Bob 插件，让我们一起迎接不需要巴别塔的新时代！Licensed under CC BY-NC-SA 4.0
-
-
-
-**Topics**：bobplugin, chatgpt, gpt, openai, translator
-
----
-
-### 902. the-open-agent/openagent
+### 901. the-open-agent/openagent
 
 | 属性 | 信息 |
 |---|---|
@@ -59,7 +35,7 @@
 
 ---
 
-### 903. tensorflow/probability
+### 902. tensorflow/probability
 
 | 属性 | 信息 |
 |---|---|
@@ -85,7 +61,7 @@ TensorFlow 中的概率推理和统计分析
 
 ---
 
-### 904. areal-project/AReaL
+### 903. areal-project/AReaL
 
 | 属性 | 信息 |
 |---|---|
@@ -111,7 +87,7 @@ The RL Bridge for LLM-based Agent Applications. Made Simple & Flexible.
 
 ---
 
-### 905. winfunc/deepreasoning
+### 904. winfunc/deepreasoning
 
 | 属性 | 信息 |
 |---|---|
@@ -137,7 +113,7 @@ A high-performance LLM inference API and Chat UI that integrates DeepSeek R1's C
 
 ---
 
-### 906. NVIDIAGameWorks/kaolin
+### 905. NVIDIAGameWorks/kaolin
 
 | 属性 | 信息 |
 |---|---|
@@ -163,7 +139,7 @@ A PyTorch Library for Accelerating 3D Deep Learning Research
 
 ---
 
-### 907. SeldonIO/seldon-core
+### 906. SeldonIO/seldon-core
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +165,7 @@ An MLOps framework to package, deploy, monitor and manage thousands of productio
 
 ---
 
-### 908. minimaxir/textgenrnn
+### 907. minimaxir/textgenrnn
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +191,7 @@ Easily train your own text-generating neural network of any size and complexity 
 
 ---
 
-### 909. volcengine/MineContext
+### 908. volcengine/MineContext
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +217,7 @@ MineContext 是您主动的情境感知 AI 合作伙伴（Context-Engineering+Ch
 
 ---
 
-### 910. SylphAI-Inc/LLM-engineer-handbook
+### 909. SylphAI-Inc/LLM-engineer-handbook
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +243,7 @@ A curated list of Large Language Model resources, covering model training, servi
 
 ---
 
-### 911. gpustack/gpustack
+### 910. gpustack/gpustack
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +269,7 @@ GPU 集群管理器，用于配置和编排 vLLM 和 SGLang 等推理引擎，�
 
 ---
 
-### 912. thinkingjimmy/Learning-Prompt
+### 911. thinkingjimmy/Learning-Prompt
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +295,7 @@ Free prompt engineering online course. ChatGPT and Midjourney tutorials are now 
 
 ---
 
-### 913. katanaml/sparrow
+### 912. katanaml/sparrow
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +321,7 @@ Structured data extraction, instruction calling and agentic workflows with ML, L
 
 ---
 
-### 914. blei-lab/edward
+### 913. blei-lab/edward
 
 | 属性 | 信息 |
 |---|---|
@@ -371,7 +347,7 @@ TensorFlow 中的一种概率编程语言。深度生成模型，变分推理。
 
 ---
 
-### 915. INTERMT/Awesome-PyTorch-Chinese
+### 914. INTERMT/Awesome-PyTorch-Chinese
 
 | 属性 | 信息 |
 |---|---|
@@ -395,7 +371,7 @@ TensorFlow 中的一种概率编程语言。深度生成模型，变分推理。
 
 ---
 
-### 916. deepjavalibrary/djl
+### 915. deepjavalibrary/djl
 
 | 属性 | 信息 |
 |---|---|
@@ -421,7 +397,7 @@ Java 中与引擎无关的深度学习框架
 
 ---
 
-### 917. Deci-AI/super-gradients
+### 916. Deci-AI/super-gradients
 
 | 属性 | 信息 |
 |---|---|
@@ -447,7 +423,7 @@ Easily train or fine-tune SOTA computer vision models with one open source train
 
 ---
 
-### 918. dusty-nv/jetson-containers
+### 917. dusty-nv/jetson-containers
 
 | 属性 | 信息 |
 |---|---|
@@ -473,7 +449,7 @@ Machine Learning Containers for NVIDIA Jetson and JetPack-L4T
 
 ---
 
-### 919. NVIDIA-AI-IOT/torch2trt
+### 918. NVIDIA-AI-IOT/torch2trt
 
 | 属性 | 信息 |
 |---|---|
@@ -499,7 +475,7 @@ An easy to use PyTorch to TensorRT converter
 
 ---
 
-### 920. neo4j-labs/llm-graph-builder
+### 919. neo4j-labs/llm-graph-builder
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +501,7 @@ Neo4j graph construction from unstructured data using LLMs
 
 ---
 
-### 921. microsoft/SkillOpt
+### 920. microsoft/SkillOpt
 
 | 属性 | 信息 |
 |---|---|
@@ -551,7 +527,7 @@ SkillOpt 是一个文本空间优化器，通过轨迹驱动的编辑、验证�
 
 ---
 
-### 922. sweetice/Deep-reinforcement-learning-with-pytorch
+### 921. sweetice/Deep-reinforcement-learning-with-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -577,7 +553,7 @@ PyTorch 实现 DQN、AC、ACER、A2C、A3C、PG、DDPG、TRPO、PPO、SAC、TD3 
 
 ---
 
-### 923. Arthur-Ficial/apfel
+### 922. Arthur-Ficial/apfel
 
 | 属性 | 信息 |
 |---|---|
@@ -603,7 +579,7 @@ The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interac
 
 ---
 
-### 924. roboflow/sports
+### 923. roboflow/sports
 
 | 属性 | 信息 |
 |---|---|
@@ -629,7 +605,7 @@ computer vision and sports
 
 ---
 
-### 925. humphd/have-fun-with-machine-learning
+### 924. humphd/have-fun-with-machine-learning
 
 | 属性 | 信息 |
 |---|---|
@@ -655,7 +631,7 @@ An absolute beginner's guide to Machine Learning and Image Classification with N
 
 ---
 
-### 926. Mai-with-u/MaiBot
+### 925. Mai-with-u/MaiBot
 
 | 属性 | 信息 |
 |---|---|
@@ -681,7 +657,7 @@ MaiSaka 是一位基于LLM的智能代理，它是一种数字生命形式，致
 
 ---
 
-### 927. MingchaoZhu/InterpretableMLBook
+### 926. MingchaoZhu/InterpretableMLBook
 
 | 属性 | 信息 |
 |---|---|
@@ -705,7 +681,7 @@ MaiSaka 是一位基于LLM的智能代理，它是一种数字生命形式，致
 
 ---
 
-### 928. AutoGPTQ/AutoGPTQ
+### 927. AutoGPTQ/AutoGPTQ
 
 | 属性 | 信息 |
 |---|---|
@@ -731,7 +707,7 @@ An easy-to-use LLMs quantization package with user-friendly apis, based on GPTQ 
 
 ---
 
-### 929. layumi/Person_reID_baseline_pytorch
+### 928. layumi/Person_reID_baseline_pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -757,7 +733,7 @@ An easy-to-use LLMs quantization package with user-friendly apis, based on GPTQ 
 
 ---
 
-### 930. transformerlab/transformerlab-app
+### 929. transformerlab/transformerlab-app
 
 | 属性 | 信息 |
 |---|---|
@@ -783,7 +759,7 @@ The open source research environment for AI researchers to seamlessly train, eva
 
 ---
 
-### 931. Lyken17/pytorch-OpCounter
+### 930. Lyken17/pytorch-OpCounter
 
 | 属性 | 信息 |
 |---|---|
@@ -809,7 +785,7 @@ Count the MACs / FLOPs of your PyTorch model.
 
 ---
 
-### 932. xlite-dev/Awesome-LLM-Inference
+### 931. xlite-dev/Awesome-LLM-Inference
 
 | 属性 | 信息 |
 |---|---|
@@ -835,7 +811,7 @@ Count the MACs / FLOPs of your PyTorch model.
 
 ---
 
-### 933. tensorspace-team/tensorspace
+### 932. tensorspace-team/tensorspace
 
 | 属性 | 信息 |
 |---|---|
@@ -861,7 +837,7 @@ Neural network 3D visualization framework, build interactive and intuitive model
 
 ---
 
-### 934. py-why/EconML
+### 933. py-why/EconML
 
 | 属性 | 信息 |
 |---|---|
@@ -887,7 +863,7 @@ ALICE（因果关系和经济学的自动学习和智能）是一个微软研究
 
 ---
 
-### 935. salesforce/CodeGen
+### 934. salesforce/CodeGen
 
 | 属性 | 信息 |
 |---|---|
@@ -913,7 +889,7 @@ CodeGen 是一系列用于程序综合的开源模型。在 TPU-v4 上进行训�
 
 ---
 
-### 936. PaddlePaddle/VisualDL
+### 935. PaddlePaddle/VisualDL
 
 | 属性 | 信息 |
 |---|---|
@@ -939,7 +915,7 @@ Deep Learning Visualization Toolkit（『飞桨』深度学习可视化工具 �
 
 ---
 
-### 937. benjamn/recast
+### 936. benjamn/recast
 
 | 属性 | 信息 |
 |---|---|
@@ -965,7 +941,7 @@ JavaScript 语法树转换器、非破坏性漂亮打印机和自动源映射生
 
 ---
 
-### 938. OpenBMB/AgentVerse
+### 937. OpenBMB/AgentVerse
 
 | 属性 | 信息 |
 |---|---|
@@ -991,7 +967,7 @@ JavaScript 语法树转换器、非破坏性漂亮打印机和自动源映射生
 
 ---
 
-### 939. leoxiaobin/deep-high-resolution-net.pytorch
+### 938. leoxiaobin/deep-high-resolution-net.pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -1017,7 +993,7 @@ The project is an official implementation of our CVPR2019 paper "Deep High-Resol
 
 ---
 
-### 940. mindspore-ai/mindspore
+### 939. mindspore-ai/mindspore
 
 | 属性 | 信息 |
 |---|---|
@@ -1043,7 +1019,7 @@ MindSpore 是一个新的开源深度学习训练/推理框架，可用于移动
 
 ---
 
-### 941. pytorch/ignite
+### 940. pytorch/ignite
 
 | 属性 | 信息 |
 |---|---|
@@ -1069,7 +1045,7 @@ High-level library to help with training and evaluating neural networks in PyTor
 
 ---
 
-### 942. cmhungsteve/Awesome-Transformer-Attention
+### 941. cmhungsteve/Awesome-Transformer-Attention
 
 | 属性 | 信息 |
 |---|---|
@@ -1095,7 +1071,7 @@ Vision Transformer/Attention最终综合论文列表，包括论文、代码和�
 
 ---
 
-### 943. Tencent/TNN
+### 942. Tencent/TNN
 
 | 属性 | 信息 |
 |---|---|
@@ -1121,7 +1097,7 @@ TNN：由腾讯优图实验室和光影实验室开发，面向移动端、桌�
 
 ---
 
-### 944. h2oai/h2o-llmstudio
+### 943. h2oai/h2o-llmstudio
 
 | 属性 | 信息 |
 |---|---|
@@ -1147,7 +1123,7 @@ H2O LLM Studio - 用于微调 LLM 的框架和无代码 GUI。文档：https://d
 
 ---
 
-### 945. grobidOrg/grobid
+### 944. grobidOrg/grobid
 
 | 属性 | 信息 |
 |---|---|
@@ -1173,7 +1149,7 @@ A machine learning software for extracting information from scholarly documents
 
 ---
 
-### 946. andrewekhalel/MLQuestions
+### 945. andrewekhalel/MLQuestions
 
 | 属性 | 信息 |
 |---|---|
@@ -1199,7 +1175,7 @@ Machine Learning and Computer Vision Engineer - Technical Interview Questions
 
 ---
 
-### 947. alibaba/x-deeplearning
+### 946. alibaba/x-deeplearning
 
 | 属性 | 信息 |
 |---|---|
@@ -1225,7 +1201,7 @@ An industrial deep learning framework for high-dimension sparse data
 
 ---
 
-### 948. 649453932/Bert-Chinese-Text-Classification-Pytorch
+### 947. 649453932/Bert-Chinese-Text-Classification-Pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -1249,7 +1225,7 @@ An industrial deep learning framework for high-dimension sparse data
 
 ---
 
-### 949. InsaneLife/ChineseNLPCorpus
+### 948. InsaneLife/ChineseNLPCorpus
 
 | 属性 | 信息 |
 |---|---|
@@ -1273,7 +1249,7 @@ An industrial deep learning framework for high-dimension sparse data
 
 ---
 
-### 950. qpdf/qpdf
+### 949. qpdf/qpdf
 
 | 属性 | 信息 |
 |---|---|
@@ -1299,7 +1275,7 @@ qpdf：保留内容的 PDF 文档转换器
 
 ---
 
-### 951. Spandan-Madan/DeepLearningProject
+### 950. Spandan-Madan/DeepLearningProject
 
 | 属性 | 信息 |
 |---|---|
@@ -1325,7 +1301,7 @@ An in-depth machine learning tutorial introducing readers to a whole machine lea
 
 ---
 
-### 952. dennybritz/deeplearning-papernotes
+### 951. dennybritz/deeplearning-papernotes
 
 | 属性 | 信息 |
 |---|---|
@@ -1351,7 +1327,7 @@ Summaries and notes on Deep Learning research papers
 
 ---
 
-### 953. andri27-ts/Reinforcement-Learning
+### 952. andri27-ts/Reinforcement-Learning
 
 | 属性 | 信息 |
 |---|---|
@@ -1377,7 +1353,7 @@ Learn Deep Reinforcement Learning in 60 days! Lectures & Code in Python. Reinfor
 
 ---
 
-### 954. Picovoice/porcupine
+### 953. Picovoice/porcupine
 
 | 属性 | 信息 |
 |---|---|
@@ -1403,7 +1379,7 @@ On-device wake word detection powered by deep learning
 
 ---
 
-### 955. trigaten/Learn_Prompting
+### 954. trigaten/Learn_Prompting
 
 | 属性 | 信息 |
 |---|---|
@@ -1429,7 +1405,7 @@ Learn Prompting 提供的提示工程、生成式 AI 和 LLM 指南 |加入我�
 
 ---
 
-### 956. microsoft/muzic
+### 955. microsoft/muzic
 
 | 属性 | 信息 |
 |---|---|
@@ -1455,7 +1431,7 @@ Muzic：人工智能音乐理解和生成
 
 ---
 
-### 957. rikkahub/rikkahub
+### 956. rikkahub/rikkahub
 
 | 属性 | 信息 |
 |---|---|
@@ -1481,7 +1457,7 @@ RikkaHub是一款支持多个LLM提供商的Android应用程序。
 
 ---
 
-### 958. tensorflow/lucid
+### 957. tensorflow/lucid
 
 | 属性 | 信息 |
 |---|---|
@@ -1507,7 +1483,7 @@ A collection of infrastructure and tools for research in neural network interpre
 
 ---
 
-### 959. ParisNeo/lollms-webui
+### 958. ParisNeo/lollms-webui
 
 | 属性 | 信息 |
 |---|---|
@@ -1533,7 +1509,7 @@ Lord of Large Language and Multi modal Systems Web User Interface
 
 ---
 
-### 960. pytorch/serve
+### 959. pytorch/serve
 
 | 属性 | 信息 |
 |---|---|
@@ -1559,7 +1535,7 @@ Serve, optimize and scale PyTorch models in production
 
 ---
 
-### 961. airbnb/aerosolve
+### 960. airbnb/aerosolve
 
 | 属性 | 信息 |
 |---|---|
@@ -1585,7 +1561,7 @@ A machine learning package built for humans.
 
 ---
 
-### 962. alirezadir/Production-Level-Deep-Learning
+### 961. alirezadir/Production-Level-Deep-Learning
 
 | 属性 | 信息 |
 |---|---|
@@ -1611,7 +1587,7 @@ A guideline for building practical production-level deep learning systems to be 
 
 ---
 
-### 963. dan1471/FREE-openai-api-keys
+### 962. dan1471/FREE-openai-api-keys
 
 | 属性 | 信息 |
 |---|---|
@@ -1637,7 +1613,7 @@ collection for free openai keys to use in your projects
 
 ---
 
-### 964. zotroneneis/machine_learning_basics
+### 963. zotroneneis/machine_learning_basics
 
 | 属性 | 信息 |
 |---|---|
@@ -1663,7 +1639,7 @@ Plain python implementations of basic machine learning algorithms
 
 ---
 
-### 965. going-doer/Paper2Code
+### 964. going-doer/Paper2Code
 
 | 属性 | 信息 |
 |---|---|
@@ -1689,7 +1665,7 @@ Paper2Code：从机器学习中的科学论文自动生成代码
 
 ---
 
-### 966. llm-attacks/llm-attacks
+### 965. llm-attacks/llm-attacks
 
 | 属性 | 信息 |
 |---|---|
@@ -1715,7 +1691,7 @@ Universal and Transferable Attacks on Aligned Language Models
 
 ---
 
-### 967. datawhalechina/tiny-universe
+### 966. datawhalechina/tiny-universe
 
 | 属性 | 信息 |
 |---|---|
@@ -1739,7 +1715,7 @@ Universal and Transferable Attacks on Aligned Language Models
 
 ---
 
-### 968. instillai/deep-learning-roadmap
+### 967. instillai/deep-learning-roadmap
 
 | 属性 | 信息 |
 |---|---|
@@ -1765,7 +1741,7 @@ Universal and Transferable Attacks on Aligned Language Models
 
 ---
 
-### 969. lm-sys/RouteLLM
+### 968. lm-sys/RouteLLM
 
 | 属性 | 信息 |
 |---|---|
@@ -1791,7 +1767,7 @@ A framework for serving and evaluating LLM routers - save LLM costs without comp
 
 ---
 
-### 970. TachibanaYoshino/AnimeGAN
+### 969. TachibanaYoshino/AnimeGAN
 
 | 属性 | 信息 |
 |---|---|
@@ -1817,7 +1793,7 @@ AnimeGAN 的 Tensorflow 实现，可实现快速照片动画！这是论文《An
 
 ---
 
-### 971. gd3kr/BlenderGPT
+### 970. gd3kr/BlenderGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -1843,7 +1819,7 @@ Use commands in English to control Blender with OpenAI's GPT-4
 
 ---
 
-### 972. mnfst/awesome-free-llm-apis
+### 971. mnfst/awesome-free-llm-apis
 
 | 属性 | 信息 |
 |---|---|
@@ -1869,7 +1845,7 @@ List of Permanent Free LLM API  (API Keys)
 
 ---
 
-### 973. kootenpv/whereami
+### 972. kootenpv/whereami
 
 | 属性 | 信息 |
 |---|---|
@@ -1895,7 +1871,7 @@ Uses WiFi signals :signal_strength: and machine learning to predict where you ar
 
 ---
 
-### 974. okfn-brasil/serenata-de-amor
+### 973. okfn-brasil/serenata-de-amor
 
 | 属性 | 信息 |
 |---|---|
@@ -1921,7 +1897,7 @@ Uses WiFi signals :signal_strength: and machine learning to predict where you ar
 
 ---
 
-### 975. Stability-AI/StableSwarmUI
+### 974. Stability-AI/StableSwarmUI
 
 | 属性 | 信息 |
 |---|---|
@@ -1947,7 +1923,7 @@ StableSwarmUI，模块化稳定扩散 Web 用户界面，重点是使 powertools
 
 ---
 
-### 976. PeterGriffinJin/Search-R1
+### 975. PeterGriffinJin/Search-R1
 
 | 属性 | 信息 |
 |---|---|
@@ -1973,7 +1949,7 @@ Search-R1：一种高效、可扩展的 RL 训练框架，用于基于 veRL 的�
 
 ---
 
-### 977. openxla/xla
+### 976. openxla/xla
 
 | 属性 | 信息 |
 |---|---|
@@ -1999,7 +1975,7 @@ A machine learning compiler for GPUs, CPUs, and ML accelerators
 
 ---
 
-### 978. openvenues/libpostal
+### 977. openvenues/libpostal
 
 | 属性 | 信息 |
 |---|---|
@@ -2025,7 +2001,7 @@ A C library for parsing/normalizing street addresses around the world. Powered b
 
 ---
 
-### 979. hepengwei/visualization-collection
+### 978. hepengwei/visualization-collection
 
 | 属性 | 信息 |
 |---|---|
@@ -2049,7 +2025,7 @@ A C library for parsing/normalizing street addresses around the world. Powered b
 
 ---
 
-### 980. openmlsys/openmlsys
+### 979. openmlsys/openmlsys
 
 | 属性 | 信息 |
 |---|---|
@@ -2075,7 +2051,7 @@ A C library for parsing/normalizing street addresses around the world. Powered b
 
 ---
 
-### 981. hyunwoongko/transformer
+### 980. hyunwoongko/transformer
 
 | 属性 | 信息 |
 |---|---|
@@ -2101,7 +2077,7 @@ Transformer：“Attention Is All You Need”的 PyTorch 实现
 
 ---
 
-### 982. mpociot/chatgpt-vscode
+### 981. mpociot/chatgpt-vscode
 
 | 属性 | 信息 |
 |---|---|
@@ -2127,7 +2103,7 @@ A VSCode extension that allows you to use ChatGPT
 
 ---
 
-### 983. zjunlp/DeepKE
+### 982. zjunlp/DeepKE
 
 | 属性 | 信息 |
 |---|---|
@@ -2153,7 +2129,7 @@ A VSCode extension that allows you to use ChatGPT
 
 ---
 
-### 984. ztxz16/fastllm
+### 983. ztxz16/fastllm
 
 | 属性 | 信息 |
 |---|---|
@@ -2177,7 +2153,7 @@ fastllm是后端无依赖的高性能大模型推理库。同时支持张量并�
 
 ---
 
-### 985. amazon-archives/amazon-dsstne
+### 984. amazon-archives/amazon-dsstne
 
 | 属性 | 信息 |
 |---|---|
@@ -2203,7 +2179,7 @@ Deep Scalable Sparse Tensor Network Engine (DSSTNE) is an Amazon developed libra
 
 ---
 
-### 986. ant-research/CoDeF
+### 985. ant-research/CoDeF
 
 | 属性 | 信息 |
 |---|---|
@@ -2229,7 +2205,7 @@ Deep Scalable Sparse Tensor Network Engine (DSSTNE) is an Amazon developed libra
 
 ---
 
-### 987. RICHQAQ/PasteMD
+### 986. RICHQAQ/PasteMD
 
 | 属性 | 信息 |
 |---|---|
@@ -2255,7 +2231,7 @@ Deep Scalable Sparse Tensor Network Engine (DSSTNE) is an Amazon developed libra
 
 ---
 
-### 988. afshinea/stanford-cme-295-transformers-large-language-models
+### 987. afshinea/stanford-cme-295-transformers-large-language-models
 
 | 属性 | 信息 |
 |---|---|
@@ -2281,7 +2257,7 @@ VIP cheatsheet for Stanford's CME 295 Transformers and Large Language Models
 
 ---
 
-### 989. decodingai-magazine/llm-twin-course
+### 988. decodingai-magazine/llm-twin-course
 
 | 属性 | 信息 |
 |---|---|
@@ -2307,7 +2283,7 @@ VIP cheatsheet for Stanford's CME 295 Transformers and Large Language Models
 
 ---
 
-### 990. bryandlee/animegan2-pytorch
+### 989. bryandlee/animegan2-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -2333,7 +2309,7 @@ AnimeGANv2 的 PyTorch 实现
 
 ---
 
-### 991. rasbt/reasoning-from-scratch
+### 990. rasbt/reasoning-from-scratch
 
 | 属性 | 信息 |
 |---|---|
@@ -2359,7 +2335,7 @@ Implement a reasoning LLM in PyTorch from scratch, step by step
 
 ---
 
-### 992. zuruoke/watermark-removal
+### 991. zuruoke/watermark-removal
 
 | 属性 | 信息 |
 |---|---|
@@ -2385,7 +2361,7 @@ a machine learning image inpainting task that instinctively removes watermarks f
 
 ---
 
-### 993. makcedward/nlpaug
+### 992. makcedward/nlpaug
 
 | 属性 | 信息 |
 |---|---|
@@ -2411,7 +2387,7 @@ NLP 的数据增强
 
 ---
 
-### 994. PINTO0309/PINTO_model_zoo
+### 993. PINTO0309/PINTO_model_zoo
 
 | 属性 | 信息 |
 |---|---|
@@ -2437,7 +2413,7 @@ A repository for storing models that have been inter-converted between various f
 
 ---
 
-### 995. ahkarami/Deep-Learning-in-Production
+### 994. ahkarami/Deep-Learning-in-Production
 
 | 属性 | 信息 |
 |---|---|
@@ -2463,7 +2439,7 @@ In this repository, I will share some useful notes and references about deployin
 
 ---
 
-### 996. nateraw/stable-diffusion-videos
+### 995. nateraw/stable-diffusion-videos
 
 | 属性 | 信息 |
 |---|---|
@@ -2489,7 +2465,7 @@ Create 🔥 videos with Stable Diffusion by exploring the latent space and morph
 
 ---
 
-### 997. CLUEbenchmark/CLUEDatasetSearch
+### 996. CLUEbenchmark/CLUEDatasetSearch
 
 | 属性 | 信息 |
 |---|---|
@@ -2513,7 +2489,7 @@ Create 🔥 videos with Stable Diffusion by exploring the latent space and morph
 
 ---
 
-### 998. NVlabs/tiny-cuda-nn
+### 997. NVlabs/tiny-cuda-nn
 
 | 属性 | 信息 |
 |---|---|
@@ -2539,7 +2515,7 @@ Lightning fast C++/CUDA neural network framework
 
 ---
 
-### 999. sgl-project/mini-sglang
+### 998. sgl-project/mini-sglang
 
 | 属性 | 信息 |
 |---|---|
@@ -2565,7 +2541,7 @@ SGLang 的紧凑实现，旨在揭开现代 LLM 服务系统的复杂性。
 
 ---
 
-### 1000. OpenDCAI/DataFlow
+### 999. OpenDCAI/DataFlow
 
 | 属性 | 信息 |
 |---|---|
@@ -2588,6 +2564,32 @@ Easy Data Preparation with latest LLMs-based Operators and Pipelines.
 
 
 **Topics**：data, data-agent, data-cleaning, data-pipelines, data-processing, data-science, data-synthesis, gradio-interface, llms, operators, quick-data-processing, sglang-bankend, vllm-backend
+
+---
+
+### 1000. facebookincubator/AITemplate
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/facebookincubator/AITemplate](https://github.com/facebookincubator/AITemplate) |
+| ⭐ Stars | 4720 |
+| 🍴 Forks | 387 |
+| 👀 Watchers | 4720 |
+| 📝 Open Issues | 162 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2022-07-15 |
+| 🔄 最后更新 | 2026-06-04 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+AITemplate is a Python framework which renders neural network into high performance CUDA/HIP C++ code. Specialized for FP16 TensorCore (NVIDIA GPU) and MatrixCore (AMD GPU) inference.
+
+**中文简介**：
+AITemplate 是一个 Python 框架，它将神经网络渲染为高性能 CUDA/HIP C++ 代码。专门用于 FP16 TensorCore (NVIDIA GPU) 和 MatrixCore (AMD GPU) 推理。
+
+
+**Topics**：-
 
 ---
 

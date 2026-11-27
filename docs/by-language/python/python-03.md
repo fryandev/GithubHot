@@ -1,9 +1,9 @@
 # 💻 Python 热门项目 - 第 3 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2507** 个项目
+共收录 **2508** 个项目
 （第 3/26 页）
 
 ## 项目列表
@@ -709,33 +709,7 @@ Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code 
 
 ---
 
-### 228. feder-cr/Jobs_Applier_AI_Agent_AIHawk
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk](https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk) |
-| ⭐ Stars | 29862 |
-| 🍴 Forks | 4570 |
-| 👀 Watchers | 29862 |
-| 📝 Open Issues | 26 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2024-08-04 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | AGPL-3.0 |
-
-**简介**：
-AIHawk aims to easy job hunt process by automating the job application process. Utilizing artificial intelligence, it enables users to apply for multiple jobs in a tailored way.
-
-**中文简介**：
-AIHawk 旨在通过自动化职位申请流程来简化求职流程。利用人工智能，它使用户能够以量身定制的方式申请多个职位。
-
-
-**Topics**：agent, application-resume, artificial-intelligence, automate, automation, bot, chatgpt, chrome, gpt, human-resources, job, jobs, jobsearch, jobseeker, opeai, python, resume, scraper, scraping, selenium
-
----
-
-### 229. anthropics/financial-services
+### 228. anthropics/financial-services
 
 | 属性 | 信息 |
 |---|---|
@@ -759,7 +733,7 @@ AIHawk 旨在通过自动化职位申请流程来简化求职流程。利用人�
 
 ---
 
-### 230. hsliuping/TradingAgents-CN
+### 229. hsliuping/TradingAgents-CN
 
 | 属性 | 信息 |
 |---|---|
@@ -783,7 +757,7 @@ AIHawk 旨在通过自动化职位申请流程来简化求职流程。利用人�
 
 ---
 
-### 231. rohitg00/ai-engineering-from-scratch
+### 230. rohitg00/ai-engineering-from-scratch
 
 | 属性 | 信息 |
 |---|---|
@@ -809,7 +783,7 @@ Learn it. Build it. Ship it for others.
 
 ---
 
-### 232. d2l-ai/d2l-en
+### 231. d2l-ai/d2l-en
 
 | 属性 | 信息 |
 |---|---|
@@ -835,7 +809,7 @@ Interactive deep learning book with multi-framework code, math, and discussions.
 
 ---
 
-### 233. searxng/searxng
+### 232. searxng/searxng
 
 | 属性 | 信息 |
 |---|---|
@@ -861,7 +835,7 @@ SearXNG 是一个免费的互联网元搜索引擎，聚合来自各种搜索服
 
 ---
 
-### 234. tatsu-lab/stanford_alpaca
+### 233. tatsu-lab/stanford_alpaca
 
 | 属性 | 信息 |
 |---|---|
@@ -887,7 +861,7 @@ Code and documentation to train Stanford's Alpaca models, and generate the data.
 
 ---
 
-### 235. onyx-dot-app/onyx
+### 234. onyx-dot-app/onyx
 
 | 属性 | 信息 |
 |---|---|
@@ -913,7 +887,7 @@ Open Source AI Platform - AI Chat with advanced features that works with every L
 
 ---
 
-### 236. shiyu-coder/Kronos
+### 235. shiyu-coder/Kronos
 
 | 属性 | 信息 |
 |---|---|
@@ -939,7 +913,7 @@ Kronos：金融市场语言的基础模型
 
 ---
 
-### 237. celery/celery
+### 236. celery/celery
 
 | 属性 | 信息 |
 |---|---|
@@ -965,7 +939,7 @@ Distributed Task Queue (development branch)
 
 ---
 
-### 238. iam-veeramalla/Jenkins-Zero-To-Hero
+### 237. iam-veeramalla/Jenkins-Zero-To-Hero
 
 | 属性 | 信息 |
 |---|---|
@@ -991,7 +965,7 @@ Install Jenkins, configure Docker as slave, set up cicd, deploy applications to 
 
 ---
 
-### 239. FujiwaraChoki/MoneyPrinterV2
+### 238. FujiwaraChoki/MoneyPrinterV2
 
 | 属性 | 信息 |
 |---|---|
@@ -1017,7 +991,7 @@ Automate the process of making money online.
 
 ---
 
-### 240. kovidgoyal/kitty
+### 239. kovidgoyal/kitty
 
 | 属性 | 信息 |
 |---|---|
@@ -1043,7 +1017,7 @@ If you live in the terminal, kitty is made for you! Cross-platform, fast, featur
 
 ---
 
-### 241. nicolargo/glances
+### 240. nicolargo/glances
 
 | 属性 | 信息 |
 |---|---|
@@ -1069,7 +1043,7 @@ Glances 替你监控系统。GNU/Linux、BSD、Mac OS 和 Windows 操作系统�
 
 ---
 
-### 242. facefusion/facefusion
+### 241. facefusion/facefusion
 
 | 属性 | 信息 |
 |---|---|
@@ -1095,7 +1069,7 @@ Industry leading face manipulation platform
 
 ---
 
-### 243. svc-develop-team/so-vits-svc
+### 242. svc-develop-team/so-vits-svc
 
 | 属性 | 信息 |
 |---|---|
@@ -1121,7 +1095,7 @@ SoftVC VITS 歌声转换
 
 ---
 
-### 244. getredash/redash
+### 243. getredash/redash
 
 | 属性 | 信息 |
 |---|---|
@@ -1147,7 +1121,7 @@ Make Your Company Data Driven. Connect to any data source, easily visualize, das
 
 ---
 
-### 245. JaidedAI/EasyOCR
+### 244. JaidedAI/EasyOCR
 
 | 属性 | 信息 |
 |---|---|
@@ -1173,7 +1147,7 @@ Ready-to-use OCR with 80+ supported languages and all popular writing scripts in
 
 ---
 
-### 246. dgtlmoon/changedetection.io
+### 245. dgtlmoon/changedetection.io
 
 | 属性 | 信息 |
 |---|---|
@@ -1199,7 +1173,7 @@ Best and simplest tool for website change detection, web page monitoring, and we
 
 ---
 
-### 247. soxoj/maigret
+### 246. soxoj/maigret
 
 | 属性 | 信息 |
 |---|---|
@@ -1225,7 +1199,7 @@ Best and simplest tool for website change detection, web page monitoring, and we
 
 ---
 
-### 248. mlflow/mlflow
+### 247. mlflow/mlflow
 
 | 属性 | 信息 |
 |---|---|
@@ -1251,7 +1225,7 @@ The open source AI engineering platform for agents, LLMs, and ML models. MLflow 
 
 ---
 
-### 249. fishaudio/fish-speech
+### 248. fishaudio/fish-speech
 
 | 属性 | 信息 |
 |---|---|
@@ -1277,7 +1251,7 @@ SOTA 开源 TTS
 
 ---
 
-### 250. matplotlib/matplotlib
+### 249. matplotlib/matplotlib
 
 | 属性 | 信息 |
 |---|---|
@@ -1303,7 +1277,7 @@ matplotlib：使用 Python 绘图
 
 ---
 
-### 251. meta-llama/llama3
+### 250. meta-llama/llama3
 
 | 属性 | 信息 |
 |---|---|
@@ -1329,7 +1303,7 @@ Meta Llama 3 官方 GitHub 网站
 
 ---
 
-### 252. littlecodersh/ItChat
+### 251. littlecodersh/ItChat
 
 | 属性 | 信息 |
 |---|---|
@@ -1355,7 +1329,7 @@ A complete and graceful API for Wechat. 微信个人号接口、微信机器人�
 
 ---
 
-### 253. junyanz/pytorch-CycleGAN-and-pix2pix
+### 252. junyanz/pytorch-CycleGAN-and-pix2pix
 
 | 属性 | 信息 |
 |---|---|
@@ -1381,7 +1355,7 @@ PyTorch 中的图像到图像转换
 
 ---
 
-### 254. HumanSignal/labelImg
+### 253. HumanSignal/labelImg
 
 | 属性 | 信息 |
 |---|---|
@@ -1407,7 +1381,7 @@ LabelImg 现在是 Label Studio 社区的一部分。 Tzutalin 创建的流行�
 
 ---
 
-### 255. acheong08/ChatGPT
+### 254. acheong08/ChatGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -1433,7 +1407,7 @@ Reverse engineered ChatGPT API
 
 ---
 
-### 256. anthropics/claude-plugins-official
+### 255. anthropics/claude-plugins-official
 
 | 属性 | 信息 |
 |---|---|
@@ -1459,7 +1433,7 @@ Official, Anthropic-managed directory of high quality Claude Code Plugins.
 
 ---
 
-### 257. StevenBlack/hosts
+### 256. StevenBlack/hosts
 
 | 属性 | 信息 |
 |---|---|
@@ -1485,7 +1459,7 @@ Official, Anthropic-managed directory of high quality Claude Code Plugins.
 
 ---
 
-### 258. walter201230/Python
+### 257. walter201230/Python
 
 | 属性 | 信息 |
 |---|---|
@@ -1509,7 +1483,7 @@ Official, Anthropic-managed directory of high quality Claude Code Plugins.
 
 ---
 
-### 259. facebookresearch/Detectron
+### 258. facebookresearch/Detectron
 
 | 属性 | 信息 |
 |---|---|
@@ -1535,7 +1509,7 @@ FAIR 的目标检测研究平台，实现了 Mask R-CNN 和 RetinaNet 等主流�
 
 ---
 
-### 260. trailofbits/algo
+### 259. trailofbits/algo
 
 | 属性 | 信息 |
 |---|---|
@@ -1561,7 +1535,7 @@ Set up a personal VPN in the cloud
 
 ---
 
-### 261. Guovin/iptv-api
+### 260. Guovin/iptv-api
 
 | 属性 | 信息 |
 |---|---|
@@ -1585,7 +1559,7 @@ Set up a personal VPN in the cloud
 
 ---
 
-### 262. tqdm/tqdm
+### 261. tqdm/tqdm
 
 | 属性 | 信息 |
 |---|---|
@@ -1611,7 +1585,7 @@ Set up a personal VPN in the cloud
 
 ---
 
-### 263. hpcaitech/Open-Sora
+### 262. hpcaitech/Open-Sora
 
 | 属性 | 信息 |
 |---|---|
@@ -1637,7 +1611,7 @@ Open-Sora：全民高效视频制作
 
 ---
 
-### 264. Genesis-Embodied-AI/genesis-world
+### 263. Genesis-Embodied-AI/genesis-world
 
 | 属性 | 信息 |
 |---|---|
@@ -1663,7 +1637,7 @@ Simulation platform for general-purpose robotics & embodied AI learning.
 
 ---
 
-### 265. openai/gpt-2
+### 264. openai/gpt-2
 
 | 属性 | 信息 |
 |---|---|
@@ -1689,7 +1663,7 @@ Code for the paper "Language Models are Unsupervised Multitask Learners"
 
 ---
 
-### 266. iperov/DeepFaceLive
+### 265. iperov/DeepFaceLive
 
 | 属性 | 信息 |
 |---|---|
@@ -1715,7 +1689,7 @@ Real-time face swap for PC streaming or video calls
 
 ---
 
-### 267. openai/openai-agents-python
+### 266. openai/openai-agents-python
 
 | 属性 | 信息 |
 |---|---|
@@ -1741,7 +1715,7 @@ A lightweight, powerful framework for multi-agent workflows
 
 ---
 
-### 268. wangzheng0822/algo
+### 267. wangzheng0822/algo
 
 | 属性 | 信息 |
 |---|---|
@@ -1765,7 +1739,7 @@ A lightweight, powerful framework for multi-agent workflows
 
 ---
 
-### 269. assafelovic/gpt-researcher
+### 268. assafelovic/gpt-researcher
 
 | 属性 | 信息 |
 |---|---|
@@ -1791,7 +1765,7 @@ An autonomous agent that conducts deep research on any data using any LLM provid
 
 ---
 
-### 270. 521xueweihan/GitHub520
+### 269. 521xueweihan/GitHub520
 
 | 属性 | 信息 |
 |---|---|
@@ -1815,7 +1789,7 @@ An autonomous agent that conducts deep research on any data using any LLM provid
 
 ---
 
-### 271. deezer/spleeter
+### 270. deezer/spleeter
 
 | 属性 | 信息 |
 |---|---|
@@ -1841,7 +1815,7 @@ Deezer 源分离库包括预训练模型。
 
 ---
 
-### 272. squidfunk/mkdocs-material
+### 271. squidfunk/mkdocs-material
 
 | 属性 | 信息 |
 |---|---|
@@ -1867,7 +1841,7 @@ Documentation that simply works
 
 ---
 
-### 273. locustio/locust
+### 272. locustio/locust
 
 | 属性 | 信息 |
 |---|---|
@@ -1893,7 +1867,7 @@ Write scalable load tests in plain Python 🚗💨
 
 ---
 
-### 274. mvanhorn/last30days-skill
+### 273. mvanhorn/last30days-skill
 
 | 属性 | 信息 |
 |---|---|
@@ -1919,7 +1893,7 @@ AI agent skill可研究 Reddit、X、YouTube、HN、Polymarket 和网络上的�
 
 ---
 
-### 275. stanford-oval/storm
+### 274. stanford-oval/storm
 
 | 属性 | 信息 |
 |---|---|
@@ -1945,7 +1919,7 @@ An LLM-powered knowledge curation system that researches a topic and generates a
 
 ---
 
-### 276. keon/algorithms
+### 275. keon/algorithms
 
 | 属性 | 信息 |
 |---|---|
@@ -1971,7 +1945,7 @@ Python 中数据结构和算法的最小示例
 
 ---
 
-### 277. davila7/claude-code-templates
+### 276. davila7/claude-code-templates
 
 | 属性 | 信息 |
 |---|---|
@@ -1997,7 +1971,7 @@ CLI tool for configuring and monitoring Claude Code
 
 ---
 
-### 278. pydantic/pydantic
+### 277. pydantic/pydantic
 
 | 属性 | 信息 |
 |---|---|
@@ -2023,7 +1997,7 @@ Data validation using Python type hints
 
 ---
 
-### 279. Stability-AI/generative-models
+### 278. Stability-AI/generative-models
 
 | 属性 | 信息 |
 |---|---|
@@ -2049,7 +2023,7 @@ Stability AI 生成模型
 
 ---
 
-### 280. huggingface/smolagents
+### 279. huggingface/smolagents
 
 | 属性 | 信息 |
 |---|---|
@@ -2075,7 +2049,7 @@ Stability AI 生成模型
 
 ---
 
-### 281. OpenBMB/VoxCPM
+### 280. OpenBMB/VoxCPM
 
 | 属性 | 信息 |
 |---|---|
@@ -2101,7 +2075,7 @@ VoxCPM2：无分词器的多语言语音生成、创意语音设计与逼真克�
 
 ---
 
-### 282. Imbad0202/academic-research-skills
+### 281. Imbad0202/academic-research-skills
 
 | 属性 | 信息 |
 |---|---|
@@ -2127,7 +2101,7 @@ Claude Code的学术研究技巧：研究→写作→审阅→修改→定稿
 
 ---
 
-### 283. huggingface/lerobot
+### 282. huggingface/lerobot
 
 | 属性 | 信息 |
 |---|---|
@@ -2153,7 +2127,7 @@ Claude Code的学术研究技巧：研究→写作→审阅→修改→定稿
 
 ---
 
-### 284. iam-veeramalla/aws-devops-zero-to-hero
+### 283. iam-veeramalla/aws-devops-zero-to-hero
 
 | 属性 | 信息 |
 |---|---|
@@ -2179,7 +2153,7 @@ AWS 从零到英雄存储库，供开发运维工程师在 30 天内学​​习
 
 ---
 
-### 285. saleor/saleor
+### 284. saleor/saleor
 
 | 属性 | 信息 |
 |---|---|
@@ -2205,7 +2179,7 @@ Saleor Core：高性能、可组合、无头商务 API。
 
 ---
 
-### 286. reflex-dev/reflex
+### 285. reflex-dev/reflex
 
 | 属性 | 信息 |
 |---|---|
@@ -2231,7 +2205,7 @@ Saleor Core：高性能、可组合、无头商务 API。
 
 ---
 
-### 287. zai-org/Open-AutoGLM
+### 286. zai-org/Open-AutoGLM
 
 | 属性 | 信息 |
 |---|---|
@@ -2257,7 +2231,7 @@ An Open Phone Agent Model & Framework. Unlocking the AI Phone for Everyone
 
 ---
 
-### 288. getzep/graphiti
+### 287. getzep/graphiti
 
 | 属性 | 信息 |
 |---|---|
@@ -2283,7 +2257,7 @@ Build Real-Time Knowledge Graphs for AI Agents
 
 ---
 
-### 289. jhao104/proxy_pool
+### 288. jhao104/proxy_pool
 
 | 属性 | 信息 |
 |---|---|
@@ -2309,7 +2283,7 @@ Python ProxyPool for web spider
 
 ---
 
-### 290. Fosowl/agenticSeek
+### 289. Fosowl/agenticSeek
 
 | 属性 | 信息 |
 |---|---|
@@ -2335,7 +2309,7 @@ Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent 
 
 ---
 
-### 291. agentscope-ai/agentscope
+### 290. agentscope-ai/agentscope
 
 | 属性 | 信息 |
 |---|---|
@@ -2361,7 +2335,7 @@ Build and run agents you can see, understand and trust.
 
 ---
 
-### 292. emmabostian/developer-portfolios
+### 291. emmabostian/developer-portfolios
 
 | 属性 | 信息 |
 |---|---|
@@ -2387,7 +2361,7 @@ A list of developer portfolios for your inspiration
 
 ---
 
-### 293. google/python-fire
+### 292. google/python-fire
 
 | 属性 | 信息 |
 |---|---|
@@ -2413,7 +2387,7 @@ Python Fire 是一个用于从任何 Python 对象自动生成命令行界面 (C
 
 ---
 
-### 294. ScrapeGraphAI/Scrapegraph-ai
+### 293. ScrapeGraphAI/Scrapegraph-ai
 
 | 属性 | 信息 |
 |---|---|
@@ -2439,7 +2413,7 @@ Python scraper based on AI
 
 ---
 
-### 295. lucidrains/vit-pytorch
+### 294. lucidrains/vit-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -2465,7 +2439,7 @@ Implementation of Vision Transformer, a simple way to achieve SOTA in vision cla
 
 ---
 
-### 296. QwenLM/Qwen3
+### 295. QwenLM/Qwen3
 
 | 属性 | 信息 |
 |---|---|
@@ -2491,7 +2465,7 @@ Qwen3是阿里云Qwen团队开发的大型语言模型系列。
 
 ---
 
-### 297. usestrix/strix
+### 296. usestrix/strix
 
 | 属性 | 信息 |
 |---|---|
@@ -2517,7 +2491,7 @@ Open-source AI hackers to find and fix your app’s vulnerabilities.
 
 ---
 
-### 298. ArchiveBox/ArchiveBox
+### 297. ArchiveBox/ArchiveBox
 
 | 属性 | 信息 |
 |---|---|
@@ -2543,7 +2517,7 @@ Open-source AI hackers to find and fix your app’s vulnerabilities.
 
 ---
 
-### 299. ycm-core/YouCompleteMe
+### 298. ycm-core/YouCompleteMe
 
 | 属性 | 信息 |
 |---|---|
@@ -2569,7 +2543,7 @@ Vim 的代码完成引擎
 
 ---
 
-### 300. tornadoweb/tornado
+### 299. tornadoweb/tornado
 
 | 属性 | 信息 |
 |---|---|
@@ -2592,6 +2566,32 @@ Tornado 是一个 Python Web 框架和异步网络库，最初由 FriendFeed 开
 
 
 **Topics**：asynchronous, python
+
+---
+
+### 300. Vision-CAIR/MiniGPT-4
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/Vision-CAIR/MiniGPT-4](https://github.com/Vision-CAIR/MiniGPT-4) |
+| ⭐ Stars | 25687 |
+| 🍴 Forks | 2892 |
+| 👀 Watchers | 25687 |
+| 📝 Open Issues | 376 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | very-hot |
+| 📅 创建时间 | 2023-04-15 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | BSD-3-Clause |
+
+**简介**：
+Open-sourced codes for MiniGPT-4 and MiniGPT-v2 (https://minigpt-4.github.io, https://minigpt-v2.github.io/)
+
+**中文简介**：
+MiniGPT-4 和 MiniGPT-v2 的开源代码（https://minigpt-4.github.io、https://minigpt-v2.github.io/）
+
+
+**Topics**：-
 
 ---
 

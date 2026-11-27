@@ -1,9 +1,9 @@
 # AI / 机器学习 - 第 2 页
 
 > AI / 机器学习 相关的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **1051** 个项目
+共收录 **1050** 个项目
 （第 2/11 页）
 
 ## 项目列表
@@ -165,33 +165,7 @@ Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code 
 
 ---
 
-### 107. feder-cr/Jobs_Applier_AI_Agent_AIHawk
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk](https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk) |
-| ⭐ Stars | 29862 |
-| 🍴 Forks | 4570 |
-| 👀 Watchers | 29862 |
-| 📝 Open Issues | 26 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2024-08-04 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | AGPL-3.0 |
-
-**简介**：
-AIHawk aims to easy job hunt process by automating the job application process. Utilizing artificial intelligence, it enables users to apply for multiple jobs in a tailored way.
-
-**中文简介**：
-AIHawk 旨在通过自动化职位申请流程来简化求职流程。利用人工智能，它使用户能够以量身定制的方式申请多个职位。
-
-
-**Topics**：agent, application-resume, artificial-intelligence, automate, automation, bot, chatgpt, chrome, gpt, human-resources, job, jobs, jobsearch, jobseeker, opeai, python, resume, scraper, scraping, selenium
-
----
-
-### 108. hsliuping/TradingAgents-CN
+### 107. hsliuping/TradingAgents-CN
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +189,7 @@ AIHawk 旨在通过自动化职位申请流程来简化求职流程。利用人�
 
 ---
 
-### 109. d2l-ai/d2l-en
+### 108. d2l-ai/d2l-en
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +215,7 @@ Interactive deep learning book with multi-framework code, math, and discussions.
 
 ---
 
-### 110. onyx-dot-app/onyx
+### 109. onyx-dot-app/onyx
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +241,7 @@ Open Source AI Platform - AI Chat with advanced features that works with every L
 
 ---
 
-### 111. karpathy/llm.c
+### 110. karpathy/llm.c
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +267,7 @@ LLM training in simple, raw C/CUDA
 
 ---
 
-### 112. eugeneyan/applied-ml
+### 111. eugeneyan/applied-ml
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +293,7 @@ LLM training in simple, raw C/CUDA
 
 ---
 
-### 113. datawhalechina/happy-llm
+### 112. datawhalechina/happy-llm
 
 | 属性 | 信息 |
 |---|---|
@@ -343,7 +317,7 @@ LLM training in simple, raw C/CUDA
 
 ---
 
-### 114. datawhalechina/self-llm
+### 113. datawhalechina/self-llm
 
 | 属性 | 信息 |
 |---|---|
@@ -367,7 +341,7 @@ LLM training in simple, raw C/CUDA
 
 ---
 
-### 115. aishwaryanr/awesome-generative-ai-guide
+### 114. aishwaryanr/awesome-generative-ai-guide
 
 | 属性 | 信息 |
 |---|---|
@@ -393,7 +367,7 @@ A one stop repository for generative AI research updates, interview resources, n
 
 ---
 
-### 116. AMAI-GmbH/AI-Expert-Roadmap
+### 115. AMAI-GmbH/AI-Expert-Roadmap
 
 | 属性 | 信息 |
 |---|---|
@@ -419,7 +393,7 @@ Roadmap to becoming an Artificial Intelligence Expert in 2022
 
 ---
 
-### 117. microsoft/semantic-kernel
+### 116. microsoft/semantic-kernel
 
 | 属性 | 信息 |
 |---|---|
@@ -445,7 +419,7 @@ Integrate cutting-edge LLM technology quickly and easily into your apps
 
 ---
 
-### 118. mlflow/mlflow
+### 117. mlflow/mlflow
 
 | 属性 | 信息 |
 |---|---|
@@ -471,7 +445,7 @@ The open source AI engineering platform for agents, LLMs, and ML models. MLflow 
 
 ---
 
-### 119. junyanz/pytorch-CycleGAN-and-pix2pix
+### 118. junyanz/pytorch-CycleGAN-and-pix2pix
 
 | 属性 | 信息 |
 |---|---|
@@ -497,7 +471,7 @@ PyTorch 中的图像到图像转换
 
 ---
 
-### 120. acheong08/ChatGPT
+### 119. acheong08/ChatGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -523,7 +497,7 @@ Reverse engineered ChatGPT API
 
 ---
 
-### 121. google-research/tuning_playbook
+### 120. google-research/tuning_playbook
 
 | 属性 | 信息 |
 |---|---|
@@ -549,7 +523,7 @@ A playbook for systematically maximizing the performance of deep learning models
 
 ---
 
-### 122. elder-plinius/CL4R1T4S
+### 121. elder-plinius/CL4R1T4S
 
 | 属性 | 信息 |
 |---|---|
@@ -575,7 +549,7 @@ CHATGPT、CLAUDE、GEMINI、GROK、PERPLEXITY、CURSOR、LOVABLE、REPLIT 等 AI
 
 ---
 
-### 123. langfuse/langfuse
+### 122. langfuse/langfuse
 
 | 属性 | 信息 |
 |---|---|
@@ -601,7 +575,7 @@ CHATGPT、CLAUDE、GEMINI、GROK、PERPLEXITY、CURSOR、LOVABLE、REPLIT 等 AI
 
 ---
 
-### 124. openai/openai-agents-python
+### 123. openai/openai-agents-python
 
 | 属性 | 信息 |
 |---|---|
@@ -627,7 +601,7 @@ A lightweight, powerful framework for multi-agent workflows
 
 ---
 
-### 125. assafelovic/gpt-researcher
+### 124. assafelovic/gpt-researcher
 
 | 属性 | 信息 |
 |---|---|
@@ -653,7 +627,7 @@ An autonomous agent that conducts deep research on any data using any LLM provid
 
 ---
 
-### 126. Wei-Shaw/sub2api
+### 125. Wei-Shaw/sub2api
 
 | 属性 | 信息 |
 |---|---|
@@ -677,7 +651,7 @@ Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Antigravit
 
 ---
 
-### 127. fchollet/deep-learning-with-python-notebooks
+### 126. fchollet/deep-learning-with-python-notebooks
 
 | 属性 | 信息 |
 |---|---|
@@ -703,7 +677,7 @@ Jupyter notebooks for the code samples of the book "Deep Learning with Python"
 
 ---
 
-### 128. terryum/awesome-deep-learning-papers
+### 127. terryum/awesome-deep-learning-papers
 
 | 属性 | 信息 |
 |---|---|
@@ -729,7 +703,7 @@ The most cited deep learning papers
 
 ---
 
-### 129. PaddlePaddle/Paddle
+### 128. PaddlePaddle/Paddle
 
 | 属性 | 信息 |
 |---|---|
@@ -755,7 +729,7 @@ PArallel分布式深度学习：来自工业实践的机器学习框架（『飞
 
 ---
 
-### 130. stanford-oval/storm
+### 129. stanford-oval/storm
 
 | 属性 | 信息 |
 |---|---|
@@ -781,7 +755,7 @@ An LLM-powered knowledge curation system that researches a topic and generates a
 
 ---
 
-### 131. invoke-ai/InvokeAI
+### 130. invoke-ai/InvokeAI
 
 | 属性 | 信息 |
 |---|---|
@@ -807,7 +781,7 @@ Invoke 是稳定扩散模型的领先创意引擎，使专业人士、艺术家�
 
 ---
 
-### 132. enescingoz/awesome-n8n-templates
+### 131. enescingoz/awesome-n8n-templates
 
 | 属性 | 信息 |
 |---|---|
@@ -833,7 +807,7 @@ Invoke 是稳定扩散模型的领先创意引擎，使专业人士、艺术家�
 
 ---
 
-### 133. shap/shap
+### 132. shap/shap
 
 | 属性 | 信息 |
 |---|---|
@@ -859,7 +833,7 @@ A game theoretic approach to explain the output of any machine learning model.
 
 ---
 
-### 134. Hannibal046/Awesome-LLM
+### 133. Hannibal046/Awesome-LLM
 
 | 属性 | 信息 |
 |---|---|
@@ -885,7 +859,7 @@ Awesome-LLM：大型语言模型精选列表
 
 ---
 
-### 135. dennybritz/reinforcement-learning
+### 134. dennybritz/reinforcement-learning
 
 | 属性 | 信息 |
 |---|---|
@@ -911,7 +885,7 @@ Implementation of Reinforcement Learning Algorithms. Python, OpenAI Gym, Tensorf
 
 ---
 
-### 136. trekhleb/homemade-machine-learning
+### 135. trekhleb/homemade-machine-learning
 
 | 属性 | 信息 |
 |---|---|
@@ -937,7 +911,7 @@ Implementation of Reinforcement Learning Algorithms. Python, OpenAI Gym, Tensorf
 
 ---
 
-### 137. lucidrains/vit-pytorch
+### 136. lucidrains/vit-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -963,7 +937,7 @@ Implementation of Vision Transformer, a simple way to achieve SOTA in vision cla
 
 ---
 
-### 138. apache/mxnet
+### 137. apache/mxnet
 
 | 属性 | 信息 |
 |---|---|
@@ -989,7 +963,7 @@ Lightweight, Portable, Flexible Distributed/Mobile Deep Learning with Dynamic, M
 
 ---
 
-### 139. AlexsJones/llmfit
+### 138. AlexsJones/llmfit
 
 | 属性 | 信息 |
 |---|---|
@@ -1015,7 +989,7 @@ Hundreds of models & providers. One command to find what runs on your hardware.
 
 ---
 
-### 140. Tencent/ncnn
+### 139. Tencent/ncnn
 
 | 属性 | 信息 |
 |---|---|
@@ -1041,7 +1015,7 @@ ncnn是一个针对移动平台优化的高性能神经网络推理框架
 
 ---
 
-### 141. deepset-ai/haystack
+### 140. deepset-ai/haystack
 
 | 属性 | 信息 |
 |---|---|
@@ -1067,7 +1041,7 @@ Open-source AI orchestration framework for building context-engineered, producti
 
 ---
 
-### 142. jbhuang0604/awesome-computer-vision
+### 141. jbhuang0604/awesome-computer-vision
 
 | 属性 | 信息 |
 |---|---|
@@ -1093,7 +1067,7 @@ A curated list of awesome computer vision resources
 
 ---
 
-### 143. pyg-team/pytorch_geometric
+### 142. pyg-team/pytorch_geometric
 
 | 属性 | 信息 |
 |---|---|
@@ -1119,7 +1093,7 @@ PyTorch 的图神经网络库
 
 ---
 
-### 144. HarisIqbal88/PlotNeuralNet
+### 143. HarisIqbal88/PlotNeuralNet
 
 | 属性 | 信息 |
 |---|---|
@@ -1145,7 +1119,7 @@ Latex code for making neural networks diagrams
 
 ---
 
-### 145. zergtant/pytorch-handbook
+### 144. zergtant/pytorch-handbook
 
 | 属性 | 信息 |
 |---|---|
@@ -1169,7 +1143,7 @@ pytorch handbook是一本开源的书籍，目标是帮助那些希望和使用P
 
 ---
 
-### 146. karpathy/minGPT
+### 145. karpathy/minGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -1195,7 +1169,7 @@ OpenAI GPT（生成式预训练变压器）训练的最小 PyTorch 重新实现
 
 ---
 
-### 147. harvard-edge/cs249r_book
+### 146. harvard-edge/cs249r_book
 
 | 属性 | 信息 |
 |---|---|
@@ -1221,7 +1195,7 @@ Machine Learning Systems
 
 ---
 
-### 148. TheAlgorithms/C
+### 147. TheAlgorithms/C
 
 | 属性 | 信息 |
 |---|---|
@@ -1247,7 +1221,7 @@ Collection of various algorithms in mathematics, machine learning, computer scie
 
 ---
 
-### 149. OpenBMB/MiniCPM-V
+### 148. OpenBMB/MiniCPM-V
 
 | 属性 | 信息 |
 |---|---|
@@ -1273,7 +1247,7 @@ A Pocket-Sized MLLM for Ultra-Efficient Image and Video Understanding on Your Ph
 
 ---
 
-### 150. liguodongiot/llm-action
+### 149. liguodongiot/llm-action
 
 | 属性 | 信息 |
 |---|---|
@@ -1297,7 +1271,7 @@ A Pocket-Sized MLLM for Ultra-Efficient Image and Video Understanding on Your Ph
 
 ---
 
-### 151. datawhalechina/llm-cookbook
+### 150. datawhalechina/llm-cookbook
 
 | 属性 | 信息 |
 |---|---|
@@ -1321,7 +1295,7 @@ A Pocket-Sized MLLM for Ultra-Efficient Image and Video Understanding on Your Ph
 
 ---
 
-### 152. microsoft/JARVIS
+### 151. microsoft/JARVIS
 
 | 属性 | 信息 |
 |---|---|
@@ -1347,7 +1321,7 @@ JARVIS，一个将LLM与机器学习社区联系起来的系统。论文：https
 
 ---
 
-### 153. yamadashy/repomix
+### 152. yamadashy/repomix
 
 | 属性 | 信息 |
 |---|---|
@@ -1373,7 +1347,7 @@ JARVIS，一个将LLM与机器学习社区联系起来的系统。论文：https
 
 ---
 
-### 154. lukasmasuch/best-of-ml-python
+### 153. lukasmasuch/best-of-ml-python
 
 | 属性 | 信息 |
 |---|---|
@@ -1399,7 +1373,7 @@ JARVIS，一个将LLM与机器学习社区联系起来的系统。论文：https
 
 ---
 
-### 155. sebastianruder/NLP-progress
+### 154. sebastianruder/NLP-progress
 
 | 属性 | 信息 |
 |---|---|
@@ -1425,7 +1399,7 @@ Repository to track the progress in Natural Language Processing (NLP), including
 
 ---
 
-### 156. RasaHQ/rasa
+### 155. RasaHQ/rasa
 
 | 属性 | 信息 |
 |---|---|
@@ -1451,7 +1425,7 @@ Repository to track the progress in Natural Language Processing (NLP), including
 
 ---
 
-### 157. Anjok07/ultimatevocalremovergui
+### 156. Anjok07/ultimatevocalremovergui
 
 | 属性 | 信息 |
 |---|---|
@@ -1477,7 +1451,7 @@ Repository to track the progress in Natural Language Processing (NLP), including
 
 ---
 
-### 158. pytorch/vision
+### 157. pytorch/vision
 
 | 属性 | 信息 |
 |---|---|
@@ -1503,7 +1477,7 @@ Datasets, Transforms and Models specific to Computer Vision
 
 ---
 
-### 159. karpathy/nn-zero-to-hero
+### 158. karpathy/nn-zero-to-hero
 
 | 属性 | 信息 |
 |---|---|
@@ -1529,7 +1503,7 @@ Neural Networks: Zero to Hero
 
 ---
 
-### 160. nextai-translator/nextai-translator
+### 159. nextai-translator/nextai-translator
 
 | 属性 | 信息 |
 |---|---|
@@ -1555,7 +1529,7 @@ Neural Networks: Zero to Hero
 
 ---
 
-### 161. NirDiamant/GenAI_Agents
+### 160. NirDiamant/GenAI_Agents
 
 | 属性 | 信息 |
 |---|---|
@@ -1581,7 +1555,7 @@ Neural Networks: Zero to Hero
 
 ---
 
-### 162. davideuler/architecture.of.internet-product
+### 161. davideuler/architecture.of.internet-product
 
 | 属性 | 信息 |
 |---|---|
@@ -1605,7 +1579,7 @@ Neural Networks: Zero to Hero
 
 ---
 
-### 163. mnielsen/neural-networks-and-deep-learning
+### 162. mnielsen/neural-networks-and-deep-learning
 
 | 属性 | 信息 |
 |---|---|
@@ -1631,7 +1605,7 @@ Code samples for my book "Neural Networks and Deep Learning"
 
 ---
 
-### 164. facebookresearch/audiocraft
+### 163. facebookresearch/audiocraft
 
 | 属性 | 信息 |
 |---|---|
@@ -1657,7 +1631,7 @@ Audiocraft 是一个通过深度学习进行音频处理和生成的库。它具
 
 ---
 
-### 165. vanna-ai/vanna
+### 164. vanna-ai/vanna
 
 | 属性 | 信息 |
 |---|---|
@@ -1683,7 +1657,7 @@ Audiocraft 是一个通过深度学习进行音频处理和生成的库。它具
 
 ---
 
-### 166. sinaptik-ai/pandas-ai
+### 165. sinaptik-ai/pandas-ai
 
 | 属性 | 信息 |
 |---|---|
@@ -1709,7 +1683,7 @@ Chat with your database or your datalake (SQL, CSV, parquet). PandasAI makes dat
 
 ---
 
-### 167. ShusenTang/Dive-into-DL-PyTorch
+### 166. ShusenTang/Dive-into-DL-PyTorch
 
 | 属性 | 信息 |
 |---|---|
@@ -1733,7 +1707,7 @@ Chat with your database or your datalake (SQL, CSV, parquet). PandasAI makes dat
 
 ---
 
-### 168. mozilla-ai/llamafile
+### 167. mozilla-ai/llamafile
 
 | 属性 | 信息 |
 |---|---|
@@ -1759,7 +1733,7 @@ Distribute and run LLMs with a single file.
 
 ---
 
-### 169. Sanster/IOPaint
+### 168. Sanster/IOPaint
 
 | 属性 | 信息 |
 |---|---|
@@ -1785,7 +1759,7 @@ Image inpainting tool powered by SOTA AI Model. Remove any unwanted object, defe
 
 ---
 
-### 170. onnx/onnx
+### 169. onnx/onnx
 
 | 属性 | 信息 |
 |---|---|
@@ -1811,7 +1785,7 @@ Open standard for machine learning interoperability
 
 ---
 
-### 171. cheahjs/free-llm-api-resources
+### 170. cheahjs/free-llm-api-resources
 
 | 属性 | 信息 |
 |---|---|
@@ -1837,7 +1811,7 @@ A list of free LLM inference resources accessible via API.
 
 ---
 
-### 172. stefan-jansen/machine-learning-for-trading
+### 171. stefan-jansen/machine-learning-for-trading
 
 | 属性 | 信息 |
 |---|---|
@@ -1863,7 +1837,7 @@ Code for Machine Learning for Algorithmic Trading, 2nd edition.
 
 ---
 
-### 173. openai/chatgpt-retrieval-plugin
+### 172. openai/chatgpt-retrieval-plugin
 
 | 属性 | 信息 |
 |---|---|
@@ -1889,7 +1863,7 @@ ChatGPT 检索插件可让您通过以自然语言提问来轻松查找个人或
 
 ---
 
-### 174. toon-format/toon
+### 173. toon-format/toon
 
 | 属性 | 信息 |
 |---|---|
@@ -1915,7 +1889,7 @@ ChatGPT 检索插件可让您通过以自然语言提问来轻松查找个人或
 
 ---
 
-### 175. apify/crawlee
+### 174. apify/crawlee
 
 | 属性 | 信息 |
 |---|---|
@@ -1941,7 +1915,7 @@ Crawlee——一个用于 Node.js 的网络抓取和浏览器自动化库，用�
 
 ---
 
-### 176. mlc-ai/mlc-llm
+### 175. mlc-ai/mlc-llm
 
 | 属性 | 信息 |
 |---|---|
@@ -1967,7 +1941,7 @@ Universal LLM Deployment Engine with ML Compilation
 
 ---
 
-### 177. AiHubCN/Awesome-Chinese-LLM
+### 176. AiHubCN/Awesome-Chinese-LLM
 
 | 属性 | 信息 |
 |---|---|
@@ -1991,7 +1965,7 @@ Universal LLM Deployment Engine with ML Compilation
 
 ---
 
-### 178. Unity-Technologies/ml-agents
+### 177. Unity-Technologies/ml-agents
 
 | 属性 | 信息 |
 |---|---|
@@ -2017,7 +1991,7 @@ Unity 机器学习代理工具包 (ML-Agents) 是一个开源项目，它使游�
 
 ---
 
-### 179. YunaiV/yudao-cloud
+### 178. YunaiV/yudao-cloud
 
 | 属性 | 信息 |
 |---|---|
@@ -2041,7 +2015,7 @@ ruoyi-vue-pro 全新 Cloud 版本，优化重构所有功能。基于 Spring Clo
 
 ---
 
-### 180. humanlayer/12-factor-agents
+### 179. humanlayer/12-factor-agents
 
 | 属性 | 信息 |
 |---|---|
@@ -2067,7 +2041,7 @@ What are the principles we can use to build LLM-powered software that is actuall
 
 ---
 
-### 181. karpathy/llm-council
+### 180. karpathy/llm-council
 
 | 属性 | 信息 |
 |---|---|
@@ -2093,7 +2067,7 @@ LLM 委员会共同努力回答您最棘手的问题
 
 ---
 
-### 182. afshinea/stanford-cs-229-machine-learning
+### 181. afshinea/stanford-cs-229-machine-learning
 
 | 属性 | 信息 |
 |---|---|
@@ -2119,7 +2093,7 @@ VIP cheatsheets for Stanford's CS 229 Machine Learning
 
 ---
 
-### 183. AccumulateMore/CV
+### 182. AccumulateMore/CV
 
 | 属性 | 信息 |
 |---|---|
@@ -2143,7 +2117,7 @@ VIP cheatsheets for Stanford's CS 229 Machine Learning
 
 ---
 
-### 184. openai/swarm
+### 183. openai/swarm
 
 | 属性 | 信息 |
 |---|---|
@@ -2169,7 +2143,7 @@ Educational framework exploring ergonomic, lightweight multi-agent orchestration
 
 ---
 
-### 185. mrdbourke/pytorch-deep-learning
+### 184. mrdbourke/pytorch-deep-learning
 
 | 属性 | 信息 |
 |---|---|
@@ -2195,7 +2169,7 @@ Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.
 
 ---
 
-### 186. promptfoo/promptfoo
+### 185. promptfoo/promptfoo
 
 | 属性 | 信息 |
 |---|---|
@@ -2221,7 +2195,7 @@ Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanni
 
 ---
 
-### 187. adams549659584/go-proxy-bingai
+### 186. adams549659584/go-proxy-bingai
 
 | 属性 | 信息 |
 |---|---|
@@ -2245,7 +2219,7 @@ Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanni
 
 ---
 
-### 188. EthicalML/awesome-production-machine-learning
+### 187. EthicalML/awesome-production-machine-learning
 
 | 属性 | 信息 |
 |---|---|
@@ -2271,7 +2245,7 @@ A curated list of awesome open source libraries to deploy, monitor, version and 
 
 ---
 
-### 189. NLP-LOVE/ML-NLP
+### 188. NLP-LOVE/ML-NLP
 
 | 属性 | 信息 |
 |---|---|
@@ -2295,7 +2269,7 @@ A curated list of awesome open source libraries to deploy, monitor, version and 
 
 ---
 
-### 190. lightgbm-org/LightGBM
+### 189. lightgbm-org/LightGBM
 
 | 属性 | 信息 |
 |---|---|
@@ -2321,7 +2295,7 @@ A fast, distributed, high performance gradient boosting (GBT, GBDT, GBRT, GBM or
 
 ---
 
-### 191. openai/baselines
+### 190. openai/baselines
 
 | 属性 | 信息 |
 |---|---|
@@ -2347,7 +2321,7 @@ OpenAI Baselines：强化学习算法的高质量实现
 
 ---
 
-### 192. ujjwalkarn/Machine-Learning-Tutorials
+### 191. ujjwalkarn/Machine-Learning-Tutorials
 
 | 属性 | 信息 |
 |---|---|
@@ -2373,7 +2347,7 @@ machine learning and deep learning tutorials, articles and other resources
 
 ---
 
-### 193. justadudewhohacks/face-api.js
+### 192. justadudewhohacks/face-api.js
 
 | 属性 | 信息 |
 |---|---|
@@ -2399,7 +2373,7 @@ JavaScript API for face detection and face recognition in the browser and nodejs
 
 ---
 
-### 194. apache/brpc
+### 193. apache/brpc
 
 | 属性 | 信息 |
 |---|---|
@@ -2425,7 +2399,7 @@ brpc是一个使用C++语言的工业级RPC框架，常用于搜索、存储、�
 
 ---
 
-### 195. rasbt/deeplearning-models
+### 194. rasbt/deeplearning-models
 
 | 属性 | 信息 |
 |---|---|
@@ -2451,7 +2425,7 @@ A collection of various deep learning architectures, models, and tips
 
 ---
 
-### 196. sczhou/CodeFormer
+### 195. sczhou/CodeFormer
 
 | 属性 | 信息 |
 |---|---|
@@ -2477,7 +2451,7 @@ A collection of various deep learning architectures, models, and tips
 
 ---
 
-### 197. LiLittleCat/awesome-free-chatgpt
+### 196. LiLittleCat/awesome-free-chatgpt
 
 | 属性 | 信息 |
 |---|---|
@@ -2503,7 +2477,7 @@ A collection of various deep learning architectures, models, and tips
 
 ---
 
-### 198. openai/gpt-oss
+### 197. openai/gpt-oss
 
 | 属性 | 信息 |
 |---|---|
@@ -2529,7 +2503,7 @@ gpt-oss-120b 和 gpt-oss-20b 是 OpenAI 的两个开放权重语言模型
 
 ---
 
-### 199. eriklindernoren/PyTorch-GAN
+### 198. eriklindernoren/PyTorch-GAN
 
 | 属性 | 信息 |
 |---|---|
@@ -2555,7 +2529,7 @@ PyTorch implementations of Generative Adversarial Networks.
 
 ---
 
-### 200. Dujltqzv/Some-Many-Books
+### 199. Dujltqzv/Some-Many-Books
 
 | 属性 | 信息 |
 |---|---|
@@ -2576,6 +2550,30 @@ PyTorch implementations of Generative Adversarial Networks.
 
 
 **Topics**：-
+
+---
+
+### 200. Mikoto10032/DeepLearning
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/Mikoto10032/DeepLearning](https://github.com/Mikoto10032/DeepLearning) |
+| ⭐ Stars | 17522 |
+| 🍴 Forks | 3877 |
+| 👀 Watchers | 17522 |
+| 📝 Open Issues | 15 |
+| 💻 主语言 | Jupyter Notebook |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2018-04-09 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+深度学习入门教程, 优秀文章, Deep Learning Tutorial
+
+
+
+**Topics**：cnn, deep-learning, deeplearning, gan, gcn, kaggle, machine-learning, machinelearning, mxnet, pytorch, rnn, tensorflow
 
 ---
 

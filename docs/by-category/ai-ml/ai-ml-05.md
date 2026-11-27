@@ -1,41 +1,15 @@
 # AI / 机器学习 - 第 5 页
 
 > AI / 机器学习 相关的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **1051** 个项目
+共收录 **1050** 个项目
 （第 5/11 页）
 
 ## 项目列表
 
 
-### 401. browseros-ai/BrowserOS
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/browseros-ai/BrowserOS](https://github.com/browseros-ai/BrowserOS) |
-| ⭐ Stars | 11256 |
-| 🍴 Forks | 1147 |
-| 👀 Watchers | 11256 |
-| 📝 Open Issues | 127 |
-| 💻 主语言 | TypeScript |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2025-05-18 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | AGPL-3.0 |
-
-**简介**：
-🌐 The open-source Agentic browser; alternative to ChatGPT Atlas, Perplexity Comet, Dia.
-
-**中文简介**：
-🌐 开源 Agentic 浏览器； ChatGPT Atlas、Perplexity Comet、Dia 的替代品。
-
-
-**Topics**：agent, browser, browseros, chromium, hacktoberfest, linux, llm, lmstudio, macos, ollama, windows
-
----
-
-### 402. NVIDIA/FastPhotoStyle
+### 401. NVIDIA/FastPhotoStyle
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ Style transfer, deep learning, feature transform
 
 ---
 
-### 403. tflearn/tflearn
+### 402. tflearn/tflearn
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ Deep learning library featuring a higher-level API for TensorFlow.
 
 ---
 
-### 404. lucidrains/DALLE2-pytorch
+### 403. lucidrains/DALLE2-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ Implementation of DALL-E 2, OpenAI's updated text-to-image synthesis neural netw
 
 ---
 
-### 405. anse-app/chatgpt-demo
+### 404. anse-app/chatgpt-demo
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ ChatGPT 的最小 Web UI。
 
 ---
 
-### 406. xlite-dev/LeetCUDA
+### 405. xlite-dev/LeetCUDA
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ ChatGPT 的最小 Web UI。
 
 ---
 
-### 407. apple/turicreate
+### 406. apple/turicreate
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ Turi Create 简化了自定义机器学习模型的开发。
 
 ---
 
-### 408. cleanlab/cleanlab
+### 407. cleanlab/cleanlab
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +191,7 @@ Cleanlab 的开源库是标准的以数据为中心的 AI 包，用于使用混�
 
 ---
 
-### 409. facebookresearch/maskrcnn-benchmark
+### 408. facebookresearch/maskrcnn-benchmark
 
 | 属性 | 信息 |
 |---|---|
@@ -243,7 +217,7 @@ PyTorch 中实例分割和对象检测算法的快速、模块化参考实现。
 
 ---
 
-### 410. lmoroney/dlaicourse
+### 409. lmoroney/dlaicourse
 
 | 属性 | 信息 |
 |---|---|
@@ -269,7 +243,7 @@ Notebooks for learning deep learning
 
 ---
 
-### 411. microsoft/promptflow
+### 410. microsoft/promptflow
 
 | 属性 | 信息 |
 |---|---|
@@ -295,7 +269,7 @@ Build high-quality LLM apps - from prototyping, testing to production deployment
 
 ---
 
-### 412. udacity/deep-learning-v2-pytorch
+### 411. udacity/deep-learning-v2-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -321,7 +295,7 @@ Projects and exercises for the latest Deep Learning ND program https://www.udaci
 
 ---
 
-### 413. KalyanKS-NLP/llm-engineer-toolkit
+### 412. KalyanKS-NLP/llm-engineer-toolkit
 
 | 属性 | 信息 |
 |---|---|
@@ -347,7 +321,7 @@ A curated list of  120+ LLM libraries category wise.
 
 ---
 
-### 414. tensorzero/tensorzero
+### 413. tensorzero/tensorzero
 
 | 属性 | 信息 |
 |---|---|
@@ -373,7 +347,7 @@ TensorZero 是一个开源 LLMOps 平台，统一了 LLM 网关、可观测性�
 
 ---
 
-### 415. timzhang642/3D-Machine-Learning
+### 414. timzhang642/3D-Machine-Learning
 
 | 属性 | 信息 |
 |---|---|
@@ -399,7 +373,7 @@ A resource repository for 3D machine learning
 
 ---
 
-### 416. MorvanZhou/PyTorch-Tutorial
+### 415. MorvanZhou/PyTorch-Tutorial
 
 | 属性 | 信息 |
 |---|---|
@@ -425,7 +399,7 @@ Build your neural network easy and fast, 莫烦Python中文教学
 
 ---
 
-### 417. LouisShark/chatgpt_system_prompt
+### 416. LouisShark/chatgpt_system_prompt
 
 | 属性 | 信息 |
 |---|---|
@@ -451,7 +425,7 @@ GPT系统提示以及各种提示注入/泄露知识的集合。
 
 ---
 
-### 418. chiphuyen/machine-learning-systems-design
+### 417. chiphuyen/machine-learning-systems-design
 
 | 属性 | 信息 |
 |---|---|
@@ -477,7 +451,7 @@ A booklet on machine learning systems design with exercises. NOT the repo for th
 
 ---
 
-### 419. thu-ml/tianshou
+### 418. thu-ml/tianshou
 
 | 属性 | 信息 |
 |---|---|
@@ -503,7 +477,7 @@ An elegant PyTorch deep reinforcement learning library.
 
 ---
 
-### 420. udlbook/udlbook
+### 419. udlbook/udlbook
 
 | 属性 | 信息 |
 |---|---|
@@ -529,7 +503,7 @@ Understanding Deep Learning - Simon J.D. Prince
 
 ---
 
-### 421. jadore801120/attention-is-all-you-need-pytorch
+### 420. jadore801120/attention-is-all-you-need-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -555,7 +529,7 @@ A PyTorch implementation of the Transformer model in "Attention is All You Need"
 
 ---
 
-### 422. wangrongding/wechat-bot
+### 421. wangrongding/wechat-bot
 
 | 属性 | 信息 |
 |---|---|
@@ -579,7 +553,7 @@ A PyTorch implementation of the Transformer model in "Attention is All You Need"
 
 ---
 
-### 423. Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies
+### 422. Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies
 
 | 属性 | 信息 |
 |---|---|
@@ -605,7 +579,7 @@ This repository contains a curated collection of 300+ case studies from over 80 
 
 ---
 
-### 424. greyhatguy007/Machine-Learning-Specialization-Coursera
+### 423. greyhatguy007/Machine-Learning-Specialization-Coursera
 
 | 属性 | 信息 |
 |---|---|
@@ -631,7 +605,7 @@ This repository contains a curated collection of 300+ case studies from over 80 
 
 ---
 
-### 425. satellite-image-deep-learning/techniques
+### 424. satellite-image-deep-learning/techniques
 
 | 属性 | 信息 |
 |---|---|
@@ -657,7 +631,7 @@ Techniques for deep learning with satellite & aerial imagery
 
 ---
 
-### 426. nashsu/llm_wiki
+### 425. nashsu/llm_wiki
 
 | 属性 | 信息 |
 |---|---|
@@ -683,7 +657,7 @@ LLM Wiki 是一个跨平台桌面应用程序，可自动将您的文档转变�
 
 ---
 
-### 427. lucidrains/denoising-diffusion-pytorch
+### 426. lucidrains/denoising-diffusion-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -709,7 +683,7 @@ Implementation of Denoising Diffusion Probabilistic Model in Pytorch
 
 ---
 
-### 428. databrickslabs/dolly
+### 427. databrickslabs/dolly
 
 | 属性 | 信息 |
 |---|---|
@@ -735,7 +709,7 @@ Databricks 的 Dolly，一种在 Databricks 机器学习平台上训练的大型
 
 ---
 
-### 429. The-Pocket/PocketFlow
+### 428. The-Pocket/PocketFlow
 
 | 属性 | 信息 |
 |---|---|
@@ -761,7 +735,7 @@ Pocket Flow：100行LLM框架。让特工打造特工！
 
 ---
 
-### 430. aladdinpersson/Machine-Learning-Collection
+### 429. aladdinpersson/Machine-Learning-Collection
 
 | 属性 | 信息 |
 |---|---|
@@ -787,7 +761,7 @@ A resource for learning about Machine learning & Deep Learning
 
 ---
 
-### 431. EpistasisLab/tpot
+### 430. EpistasisLab/tpot
 
 | 属性 | 信息 |
 |---|---|
@@ -813,7 +787,7 @@ A Python Automated Machine Learning tool that optimizes machine learning pipelin
 
 ---
 
-### 432. jina-ai/reader
+### 431. jina-ai/reader
 
 | 属性 | 信息 |
 |---|---|
@@ -839,7 +813,7 @@ Convert any URL to an LLM-friendly input with a simple prefix https://r.jina.ai/
 
 ---
 
-### 433. artidoro/qlora
+### 432. artidoro/qlora
 
 | 属性 | 信息 |
 |---|---|
@@ -865,7 +839,7 @@ QLoRA：量化 LLM 的高效微调
 
 ---
 
-### 434. 0x4m4/hexstrike-ai
+### 433. 0x4m4/hexstrike-ai
 
 | 属性 | 信息 |
 |---|---|
@@ -891,7 +865,7 @@ HexStrike AI MCP Agents 是一款先进的 MCP 服务器，可让 AI 代理（Cl
 
 ---
 
-### 435. roboticcam/machine-learning-notes
+### 434. roboticcam/machine-learning-notes
 
 | 属性 | 信息 |
 |---|---|
@@ -917,7 +891,7 @@ My continuously updated Machine Learning, Probabilistic Models and Deep Learning
 
 ---
 
-### 436. ztjhz/BetterChatGPT
+### 435. ztjhz/BetterChatGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -943,7 +917,7 @@ OpenAI ChatGPT 的令人惊叹的 UI（网站 + Windows + MacOS + Linux）
 
 ---
 
-### 437. dotnet/machinelearning
+### 436. dotnet/machinelearning
 
 | 属性 | 信息 |
 |---|---|
@@ -969,7 +943,7 @@ ML.NET 是 .NET 的开源跨平台机器学习框架。
 
 ---
 
-### 438. brightmart/nlp_chinese_corpus
+### 437. brightmart/nlp_chinese_corpus
 
 | 属性 | 信息 |
 |---|---|
@@ -995,7 +969,7 @@ ML.NET 是 .NET 的开源跨平台机器学习框架。
 
 ---
 
-### 439. CoplayDev/unity-mcp
+### 438. CoplayDev/unity-mcp
 
 | 属性 | 信息 |
 |---|---|
@@ -1021,7 +995,7 @@ Unity MCP 充当 AI 助手和 Unity 编辑器之间的桥梁。为您提供 LLM 
 
 ---
 
-### 440. karpathy/minbpe
+### 439. karpathy/minbpe
 
 | 属性 | 信息 |
 |---|---|
@@ -1047,7 +1021,7 @@ LLM 标记化中常用的字节对编码 (BPE) 算法的最小、干净的代码
 
 ---
 
-### 441. mozilla/TTS
+### 440. mozilla/TTS
 
 | 属性 | 信息 |
 |---|---|
@@ -1073,7 +1047,7 @@ LLM 标记化中常用的字节对编码 (BPE) 算法的最小、干净的代码
 
 ---
 
-### 442. ChatGPTBox-dev/chatGPTBox
+### 441. ChatGPTBox-dev/chatGPTBox
 
 | 属性 | 信息 |
 |---|---|
@@ -1099,7 +1073,7 @@ Integrating ChatGPT into your browser deeply, everything you need is here
 
 ---
 
-### 443. getumbrel/llama-gpt
+### 442. getumbrel/llama-gpt
 
 | 属性 | 信息 |
 |---|---|
@@ -1125,7 +1099,7 @@ A self-hosted, offline, ChatGPT-like chatbot. Powered by Llama 2. 100% private, 
 
 ---
 
-### 444. Baiyuetribe/paper2gui
+### 443. Baiyuetribe/paper2gui
 
 | 属性 | 信息 |
 |---|---|
@@ -1151,7 +1125,7 @@ Convert AI papers to GUI，Make it easy and convenient for everyone to use artif
 
 ---
 
-### 445. facebookresearch/pytorch3d
+### 444. facebookresearch/pytorch3d
 
 | 属性 | 信息 |
 |---|---|
@@ -1177,7 +1151,7 @@ PyTorch3D 是 FAIR 的可重用组件库，用于使用 3D 数据进行深度学
 
 ---
 
-### 446. OlafenwaMoses/ImageAI
+### 445. OlafenwaMoses/ImageAI
 
 | 属性 | 信息 |
 |---|---|
@@ -1203,7 +1177,7 @@ A python library built to empower developers to build applications and systems  
 
 ---
 
-### 447. mcp-use/mcp-use
+### 446. mcp-use/mcp-use
 
 | 属性 | 信息 |
 |---|---|
@@ -1229,7 +1203,7 @@ The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Serve
 
 ---
 
-### 448. facebookresearch/dinov3
+### 447. facebookresearch/dinov3
 
 | 属性 | 信息 |
 |---|---|
@@ -1255,7 +1229,7 @@ DINOv3 的参考 PyTorch 实现和模型
 
 ---
 
-### 449. Open-LLM-VTuber/Open-LLM-VTuber
+### 448. Open-LLM-VTuber/Open-LLM-VTuber
 
 | 属性 | 信息 |
 |---|---|
@@ -1281,7 +1255,7 @@ Talk to any LLM with hands-free voice interaction, voice interruption, and Live2
 
 ---
 
-### 450. Const-me/Whisper
+### 449. Const-me/Whisper
 
 | 属性 | 信息 |
 |---|---|
@@ -1307,7 +1281,7 @@ OpenAI 的 Whisper 自动语音识别 (ASR) 模型的高性能 GPGPU 推理
 
 ---
 
-### 451. yzhao062/anomaly-detection-resources
+### 450. yzhao062/anomaly-detection-resources
 
 | 属性 | 信息 |
 |---|---|
@@ -1333,7 +1307,7 @@ Anomaly detection related books, papers, videos, and toolboxes. Last update late
 
 ---
 
-### 452. google-deepmind/sonnet
+### 451. google-deepmind/sonnet
 
 | 属性 | 信息 |
 |---|---|
@@ -1359,7 +1333,7 @@ TensorFlow-based neural network library
 
 ---
 
-### 453. qqwweee/keras-yolo3
+### 452. qqwweee/keras-yolo3
 
 | 属性 | 信息 |
 |---|---|
@@ -1385,7 +1359,7 @@ YOLOv3（Tensorflow 后端）的 Keras 实现
 
 ---
 
-### 454. facebookresearch/xformers
+### 453. facebookresearch/xformers
 
 | 属性 | 信息 |
 |---|---|
@@ -1411,7 +1385,7 @@ Hackable and optimized Transformers building blocks, supporting a composable con
 
 ---
 
-### 455. Cadene/pretrained-models.pytorch
+### 454. Cadene/pretrained-models.pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -1437,7 +1411,7 @@ pytorch 的预训练 ConvNet：NASNet、ResNeXt、ResNet、InceptionV4、Incepti
 
 ---
 
-### 456. huggingface/accelerate
+### 455. huggingface/accelerate
 
 | 属性 | 信息 |
 |---|---|
@@ -1463,7 +1437,7 @@ pytorch 的预训练 ConvNet：NASNet、ResNeXt、ResNet、InceptionV4、Incepti
 
 ---
 
-### 457. krillinai/KrillinAI
+### 456. krillinai/KrillinAI
 
 | 属性 | 信息 |
 |---|---|
@@ -1489,7 +1463,7 @@ AI video translation & dubbing tool for humans and AI Agents, powered by LLMs. F
 
 ---
 
-### 458. microsoft/computervision-recipes
+### 457. microsoft/computervision-recipes
 
 | 属性 | 信息 |
 |---|---|
@@ -1515,7 +1489,7 @@ Best Practices, code samples, and documentation for Computer Vision.
 
 ---
 
-### 459. linyqh/NarratoAI
+### 458. linyqh/NarratoAI
 
 | 属性 | 信息 |
 |---|---|
@@ -1541,7 +1515,7 @@ Best Practices, code samples, and documentation for Computer Vision.
 
 ---
 
-### 460. jivoi/awesome-ml-for-cybersecurity
+### 459. jivoi/awesome-ml-for-cybersecurity
 
 | 属性 | 信息 |
 |---|---|
@@ -1567,7 +1541,7 @@ Best Practices, code samples, and documentation for Computer Vision.
 
 ---
 
-### 461. eduardolundgren/tracking.js
+### 460. eduardolundgren/tracking.js
 
 | 属性 | 信息 |
 |---|---|
@@ -1593,7 +1567,7 @@ A modern approach for Computer Vision on the web
 
 ---
 
-### 462. roboflow/notebooks
+### 461. roboflow/notebooks
 
 | 属性 | 信息 |
 |---|---|
@@ -1619,7 +1593,7 @@ A collection of tutorials on state-of-the-art computer vision models and techniq
 
 ---
 
-### 463. princewen/tensorflow_practice
+### 462. princewen/tensorflow_practice
 
 | 属性 | 信息 |
 |---|---|
@@ -1643,7 +1617,7 @@ tensorflow实战练习，包括强化学习、推荐系统、nlp等
 
 ---
 
-### 464. brightmart/text_classification
+### 463. brightmart/text_classification
 
 | 属性 | 信息 |
 |---|---|
@@ -1669,7 +1643,7 @@ all kinds of text classification models and more with deep learning
 
 ---
 
-### 465. VowpalWabbit/vowpal_wabbit
+### 464. VowpalWabbit/vowpal_wabbit
 
 | 属性 | 信息 |
 |---|---|
@@ -1695,7 +1669,7 @@ Vowpal Wabbit 是一个机器学习系统，它通过在线、散列、allreduce
 
 ---
 
-### 466. Mooler0410/LLMsPracticalGuide
+### 465. Mooler0410/LLMsPracticalGuide
 
 | 属性 | 信息 |
 |---|---|
@@ -1721,7 +1695,7 @@ LLM实用指南资源精选列表（LLM树、示例、论文）
 
 ---
 
-### 467. Alluxio/alluxio
+### 466. Alluxio/alluxio
 
 | 属性 | 信息 |
 |---|---|
@@ -1747,7 +1721,7 @@ Alluxio，用于云中分析和机器学习的数据编排
 
 ---
 
-### 468. keras-team/autokeras
+### 467. keras-team/autokeras
 
 | 属性 | 信息 |
 |---|---|
@@ -1773,7 +1747,7 @@ AutoML library for deep learning
 
 ---
 
-### 469. HKUDS/AutoAgent
+### 468. HKUDS/AutoAgent
 
 | 属性 | 信息 |
 |---|---|
@@ -1799,7 +1773,7 @@ AutoML library for deep learning
 
 ---
 
-### 470. NVIDIA/apex
+### 469. NVIDIA/apex
 
 | 属性 | 信息 |
 |---|---|
@@ -1825,7 +1799,7 @@ PyTorch 扩展：在 Pytorch 中轻松实现混合精度和分布式训练的工
 
 ---
 
-### 471. alexjc/neural-doodle
+### 470. alexjc/neural-doodle
 
 | 属性 | 信息 |
 |---|---|
@@ -1851,7 +1825,7 @@ Turn your two-bit doodles into fine artworks with deep neural networks, generate
 
 ---
 
-### 472. sigoden/aichat
+### 471. sigoden/aichat
 
 | 属性 | 信息 |
 |---|---|
@@ -1877,7 +1851,7 @@ All-in-one LLM CLI tool featuring Shell Assistant, Chat-REPL, RAG, AI Tools & Ag
 
 ---
 
-### 473. chaitin/PandaWiki
+### 472. chaitin/PandaWiki
 
 | 属性 | 信息 |
 |---|---|
@@ -1901,7 +1875,7 @@ PandaWiki 是一款 AI 大模型驱动的开源知识库搭建系统，帮助你
 
 ---
 
-### 474. sjwhitworth/golearn
+### 473. sjwhitworth/golearn
 
 | 属性 | 信息 |
 |---|---|
@@ -1927,7 +1901,7 @@ Go 机器学习
 
 ---
 
-### 475. bigscience-workshop/petals
+### 474. bigscience-workshop/petals
 
 | 属性 | 信息 |
 |---|---|
@@ -1953,7 +1927,7 @@ Go 机器学习
 
 ---
 
-### 476. PeterL1n/RobustVideoMatting
+### 475. PeterL1n/RobustVideoMatting
 
 | 属性 | 信息 |
 |---|---|
@@ -1979,7 +1953,7 @@ PyTorch、TensorFlow、TensorFlow.js、ONNX、CoreML 中的强大视频抠图！
 
 ---
 
-### 477. jwyang/faster-rcnn.pytorch
+### 476. jwyang/faster-rcnn.pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -2005,7 +1979,7 @@ A faster pytorch implementation of faster r-cnn
 
 ---
 
-### 478. facebookarchive/caffe2
+### 477. facebookarchive/caffe2
 
 | 属性 | 信息 |
 |---|---|
@@ -2031,7 +2005,7 @@ Caffe2 是一个轻量级、模块化、可扩展的深度学习框架。
 
 ---
 
-### 479. susanli2016/Machine-Learning-with-Python
+### 478. susanli2016/Machine-Learning-with-Python
 
 | 属性 | 信息 |
 |---|---|
@@ -2057,7 +2031,7 @@ Python code for common Machine Learning Algorithms
 
 ---
 
-### 480. clips/pattern
+### 479. clips/pattern
 
 | 属性 | 信息 |
 |---|---|
@@ -2083,7 +2057,7 @@ Python 的 Web 挖掘模块，带有抓取、自然语言处理、机器学习�
 
 ---
 
-### 481. rasbt/python-machine-learning-book-2nd-edition
+### 480. rasbt/python-machine-learning-book-2nd-edition
 
 | 属性 | 信息 |
 |---|---|
@@ -2109,7 +2083,7 @@ The "Python Machine Learning (2nd edition)" book code repository and info resour
 
 ---
 
-### 482. OpenRLHF/OpenRLHF
+### 481. OpenRLHF/OpenRLHF
 
 | 属性 | 信息 |
 |---|---|
@@ -2135,7 +2109,7 @@ An Easy-to-use, Scalable and High-performance Agentic RL Framework based on Ray 
 
 ---
 
-### 483. gorse-io/gorse
+### 482. gorse-io/gorse
 
 | 属性 | 信息 |
 |---|---|
@@ -2161,7 +2135,7 @@ AI powered open source recommender system engine supports classical/LLM rankers 
 
 ---
 
-### 484. eriklindernoren/PyTorch-YOLOv3
+### 483. eriklindernoren/PyTorch-YOLOv3
 
 | 属性 | 信息 |
 |---|---|
@@ -2187,7 +2161,7 @@ YOLOv3 的最小 PyTorch 实现
 
 ---
 
-### 485. tmc/langchaingo
+### 484. tmc/langchaingo
 
 | 属性 | 信息 |
 |---|---|
@@ -2213,7 +2187,7 @@ LangChain for Go，用 Go 编写基于 LLM 的程序的最简单方法
 
 ---
 
-### 486. NirantK/awesome-project-ideas
+### 485. NirantK/awesome-project-ideas
 
 | 属性 | 信息 |
 |---|---|
@@ -2239,7 +2213,7 @@ Curated list of Machine Learning, NLP, Vision, Recommender Systems Project Ideas
 
 ---
 
-### 487. intel/ipex-llm
+### 486. intel/ipex-llm
 
 | 属性 | 信息 |
 |---|---|
@@ -2265,7 +2239,7 @@ Accelerate local LLM inference and finetuning (LLaMA, Mistral, ChatGLM, Qwen, De
 
 ---
 
-### 488. MemTensor/MemOS
+### 487. MemTensor/MemOS
 
 | 属性 | 信息 |
 |---|---|
@@ -2291,7 +2265,7 @@ Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-ret
 
 ---
 
-### 489. PaddlePaddle/models
+### 488. PaddlePaddle/models
 
 | 属性 | 信息 |
 |---|---|
@@ -2317,7 +2291,7 @@ Officially maintained, supported by PaddlePaddle, including CV, NLP, Speech, Rec
 
 ---
 
-### 490. coaidev/coai
+### 489. coaidev/coai
 
 | 属性 | 信息 |
 |---|---|
@@ -2343,7 +2317,7 @@ Officially maintained, supported by PaddlePaddle, including CV, NLP, Speech, Rec
 
 ---
 
-### 491. Oneflow-Inc/oneflow
+### 490. Oneflow-Inc/oneflow
 
 | 属性 | 信息 |
 |---|---|
@@ -2369,7 +2343,7 @@ OneFlow 是一个深度学习框架，旨在用户友好、可扩展且高效。
 
 ---
 
-### 492. catboost/catboost
+### 491. catboost/catboost
 
 | 属性 | 信息 |
 |---|---|
@@ -2395,7 +2369,7 @@ A fast, scalable, high performance Gradient Boosting on Decision Trees library, 
 
 ---
 
-### 493. poloclub/cnn-explainer
+### 492. poloclub/cnn-explainer
 
 | 属性 | 信息 |
 |---|---|
@@ -2421,7 +2395,7 @@ Learning Convolutional Neural Networks with Interactive Visualization.
 
 ---
 
-### 494. mrdbourke/zero-to-mastery-ml
+### 493. mrdbourke/zero-to-mastery-ml
 
 | 属性 | 信息 |
 |---|---|
@@ -2447,7 +2421,7 @@ All course materials for the Zero to Mastery Machine Learning and Data Science c
 
 ---
 
-### 495. llSourcell/Learn_Machine_Learning_in_3_Months
+### 494. llSourcell/Learn_Machine_Learning_in_3_Months
 
 | 属性 | 信息 |
 |---|---|
@@ -2473,7 +2447,7 @@ This is the code for "Learn Machine Learning in 3 Months" by Siraj Raval on Yout
 
 ---
 
-### 496. carpedm20/DCGAN-tensorflow
+### 495. carpedm20/DCGAN-tensorflow
 
 | 属性 | 信息 |
 |---|---|
@@ -2499,7 +2473,7 @@ A tensorflow implementation of "Deep Convolutional Generative Adversarial Networ
 
 ---
 
-### 497. RedditSota/state-of-the-art-result-for-machine-learning-problems
+### 496. RedditSota/state-of-the-art-result-for-machine-learning-problems
 
 | 属性 | 信息 |
 |---|---|
@@ -2525,7 +2499,7 @@ This repository provides state of the art (SoTA) results for all machine learnin
 
 ---
 
-### 498. fchollet/deep-learning-models
+### 497. fchollet/deep-learning-models
 
 | 属性 | 信息 |
 |---|---|
@@ -2551,7 +2525,7 @@ Keras code and weights files for popular deep learning models.
 
 ---
 
-### 499. nlpxucan/WizardLM
+### 498. nlpxucan/WizardLM
 
 | 属性 | 信息 |
 |---|---|
@@ -2577,7 +2551,7 @@ LLM 建立在 Evol Insturct 之上：WizardLM、WizardCoder、WizardMath
 
 ---
 
-### 500. czy36mengfei/tensorflow2_tutorials_chinese
+### 499. czy36mengfei/tensorflow2_tutorials_chinese
 
 | 属性 | 信息 |
 |---|---|
@@ -2600,6 +2574,32 @@ tensorflow2中文教程，持续更新(当前版本:tensorflow2.0)，标签：te
 
 
 **Topics**：-
+
+---
+
+### 500. jamez-bondos/awesome-gpt4o-images
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/jamez-bondos/awesome-gpt4o-images](https://github.com/jamez-bondos/awesome-gpt4o-images) |
+| ⭐ Stars | 8066 |
+| 🍴 Forks | 1801 |
+| 👀 Watchers | 8066 |
+| 📝 Open Issues | 7 |
+| 💻 主语言 | JavaScript |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2025-04-13 |
+| 🔄 最后更新 | 2026-06-05 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+Awesome curated collection of images and prompts generated by GPT-4o and gpt-image-1. Explore AI generated visuals created with ChatGPT and Sora, showcasing OpenAI’s advanced image generation capabilities.
+
+**中文简介**：
+由 GPT-4o 和 gpt-image-1 生成的很棒的精选图像和提示集合。探索使用 ChatGPT 和 Sora 创建的 AI 生成的视觉效果，展示 OpenAI 的高级图像生成功能。
+
+
+**Topics**：ai-art, ai-image-examples, anime-ai-art, awesome-list, cartoon-style, curated-collection, generative-art, ghibli-style, gpt-4o, gpt-image-1, image-generation, openai, prompt-engineering, prompts, text-to-image
 
 ---
 

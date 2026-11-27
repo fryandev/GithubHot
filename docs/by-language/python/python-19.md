@@ -1,67 +1,15 @@
 # 💻 Python 热门项目 - 第 19 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2507** 个项目
+共收录 **2508** 个项目
 （第 19/26 页）
 
 ## 项目列表
 
 
-### 1801. fastapi-users/fastapi-users
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/fastapi-users/fastapi-users](https://github.com/fastapi-users/fastapi-users) |
-| ⭐ Stars | 6159 |
-| 🍴 Forks | 505 |
-| 👀 Watchers | 6159 |
-| 📝 Open Issues | 6 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2019-10-05 |
-| 🔄 最后更新 | 2026-06-05 |
-| 📜 License | MIT |
-
-**简介**：
-Ready-to-use and customizable users management for FastAPI
-
-**中文简介**：
-FastAPI 的即用型和可定制用户管理
-
-
-**Topics**：async, asyncio, fastapi, fastapi-users, python, starlette, users
-
----
-
-### 1802. NullArray/AutoSploit
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/NullArray/AutoSploit](https://github.com/NullArray/AutoSploit) |
-| ⭐ Stars | 5239 |
-| 🍴 Forks | 1187 |
-| 👀 Watchers | 5239 |
-| 📝 Open Issues | 132 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2018-01-30 |
-| 🔄 最后更新 | 2026-06-05 |
-| 📜 License | GPL-3.0 |
-
-**简介**：
-Automated Mass Exploiter
-
-**中文简介**：
-自动大规模利用者
-
-
-**Topics**：automation, exploit, exploitation, metasploit, offsec, python, security, security-tools
-
----
-
-### 1803. OpenShot/openshot-qt
+### 1801. OpenShot/openshot-qt
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +35,7 @@ OpenShot Video Editor 是一款屡获殊荣的免费开源视频编辑器，适�
 
 ---
 
-### 1804. elceef/dnstwist
+### 1802. elceef/dnstwist
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +61,7 @@ Domain name permutation engine for detecting homograph phishing attacks, typo sq
 
 ---
 
-### 1805. ikaijua/Awesome-AITools
+### 1803. ikaijua/Awesome-AITools
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +87,7 @@ Collection of AI-related utilities. Welcome to submit pull requests /收藏AI相
 
 ---
 
-### 1806. EdOverflow/can-i-take-over-xyz
+### 1804. EdOverflow/can-i-take-over-xyz
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +113,7 @@ Collection of AI-related utilities. Welcome to submit pull requests /收藏AI相
 
 ---
 
-### 1807. princeton-nlp/tree-of-thought-llm
+### 1805. princeton-nlp/tree-of-thought-llm
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +139,7 @@ Collection of AI-related utilities. Welcome to submit pull requests /收藏AI相
 
 ---
 
-### 1808. navdeep-G/samplemod
+### 1806. navdeep-G/samplemod
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +163,7 @@ Collection of AI-related utilities. Welcome to submit pull requests /收藏AI相
 
 ---
 
-### 1809. piku/piku
+### 1807. piku/piku
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +189,7 @@ The tiniest PaaS you've ever seen. Piku allows you to do git push deployments to
 
 ---
 
-### 1810. euske/pdfminer
+### 1808. euske/pdfminer
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +215,7 @@ Python PDF 解析器（未积极维护）。查看 pdfminer.6。
 
 ---
 
-### 1811. pengxiao-song/LaWGPT
+### 1809. pengxiao-song/LaWGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +241,7 @@ Python PDF 解析器（未积极维护）。查看 pdfminer.6。
 
 ---
 
-### 1812. MorvanZhou/Tensorflow-Tutorial
+### 1810. MorvanZhou/Tensorflow-Tutorial
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +267,7 @@ Tensorflow教程从基础到难，莫烦Python中文AI教学
 
 ---
 
-### 1813. microsoft/LLMLingua
+### 1811. microsoft/LLMLingua
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +293,7 @@ Tensorflow教程从基础到难，莫烦Python中文AI教学
 
 ---
 
-### 1814. Lightning-AI/lit-llama
+### 1812. Lightning-AI/lit-llama
 
 | 属性 | 信息 |
 |---|---|
@@ -371,7 +319,7 @@ Implementation of the LLaMA language model based on nanoGPT. Supports flash atte
 
 ---
 
-### 1815. googlemaps/google-maps-services-python
+### 1813. googlemaps/google-maps-services-python
 
 | 属性 | 信息 |
 |---|---|
@@ -397,7 +345,7 @@ Python client library for Google Maps API Web Services
 
 ---
 
-### 1816. 0x5e/wechat-deleted-friends
+### 1814. 0x5e/wechat-deleted-friends
 
 | 属性 | 信息 |
 |---|---|
@@ -421,7 +369,7 @@ Python client library for Google Maps API Web Services
 
 ---
 
-### 1817. meta-pytorch/torchtune
+### 1815. meta-pytorch/torchtune
 
 | 属性 | 信息 |
 |---|---|
@@ -447,7 +395,7 @@ PyTorch 原生后训练库
 
 ---
 
-### 1818. zhinianboke/xianyu-auto-reply
+### 1816. zhinianboke/xianyu-auto-reply
 
 | 属性 | 信息 |
 |---|---|
@@ -471,7 +419,7 @@ PyTorch 原生后训练库
 
 ---
 
-### 1819. ohld/igbot
+### 1817. ohld/igbot
 
 | 属性 | 信息 |
 |---|---|
@@ -497,7 +445,7 @@ PyTorch 原生后训练库
 
 ---
 
-### 1820. r0x0r/pywebview
+### 1818. r0x0r/pywebview
 
 | 属性 | 信息 |
 |---|---|
@@ -523,7 +471,7 @@ Build GUI for your Python program with JavaScript, HTML, and CSS
 
 ---
 
-### 1821. apurvsinghgautam/robin
+### 1819. apurvsinghgautam/robin
 
 | 属性 | 信息 |
 |---|---|
@@ -549,7 +497,7 @@ AI-Powered Dark Web OSINT Tool
 
 ---
 
-### 1822. argosopentech/argos-translate
+### 1820. argosopentech/argos-translate
 
 | 属性 | 信息 |
 |---|---|
@@ -575,7 +523,7 @@ Open-source offline translation library written in Python
 
 ---
 
-### 1823. spotipy-dev/spotipy
+### 1821. spotipy-dev/spotipy
 
 | 属性 | 信息 |
 |---|---|
@@ -601,7 +549,7 @@ A light weight Python library for the Spotify Web API
 
 ---
 
-### 1824. PokeAPI/pokeapi
+### 1822. PokeAPI/pokeapi
 
 | 属性 | 信息 |
 |---|---|
@@ -627,7 +575,7 @@ The Pokémon API
 
 ---
 
-### 1825. MakiNaruto/Automatic_ticket_purchase
+### 1823. MakiNaruto/Automatic_ticket_purchase
 
 | 属性 | 信息 |
 |---|---|
@@ -651,7 +599,7 @@ The Pokémon API
 
 ---
 
-### 1826. SpiderClub/haipproxy
+### 1824. SpiderClub/haipproxy
 
 | 属性 | 信息 |
 |---|---|
@@ -677,7 +625,7 @@ The Pokémon API
 
 ---
 
-### 1827. aidlearning/AidLearning-FrameWork
+### 1825. aidlearning/AidLearning-FrameWork
 
 | 属性 | 信息 |
 |---|---|
@@ -703,7 +651,7 @@ The Pokémon API
 
 ---
 
-### 1828. EwingYangs/awesome-open-gpt
+### 1826. EwingYangs/awesome-open-gpt
 
 | 属性 | 信息 |
 |---|---|
@@ -729,7 +677,7 @@ GPT相关开源项目合集，GPT开源相关项目合集🚀、精选🔥🔥
 
 ---
 
-### 1829. tensorflow/datasets
+### 1827. tensorflow/datasets
 
 | 属性 | 信息 |
 |---|---|
@@ -755,7 +703,7 @@ TFDS 是可与 TensorFlow、Jax 等一起使用的数据集集合。
 
 ---
 
-### 1830. SamuelSchmidgall/AgentLaboratory
+### 1828. SamuelSchmidgall/AgentLaboratory
 
 | 属性 | 信息 |
 |---|---|
@@ -781,7 +729,7 @@ Agent Laboratory is an end-to-end autonomous research workflow meant to assist y
 
 ---
 
-### 1831. reorx/httpstat
+### 1829. reorx/httpstat
 
 | 属性 | 信息 |
 |---|---|
@@ -807,7 +755,7 @@ curl statistics made simple
 
 ---
 
-### 1832. PacktPublishing/LLM-Engineers-Handbook
+### 1830. PacktPublishing/LLM-Engineers-Handbook
 
 | 属性 | 信息 |
 |---|---|
@@ -833,7 +781,7 @@ LLM 实用指南：从基础知识到使用 LLMOps 最佳实践将高级 LLM 和
 
 ---
 
-### 1833. bytedance/MegaTTS3
+### 1831. bytedance/MegaTTS3
 
 | 属性 | 信息 |
 |---|---|
@@ -857,7 +805,7 @@ LLM 实用指南：从基础知识到使用 LLMOps 最佳实践将高级 LLM 和
 
 ---
 
-### 1834. miguelgrinberg/Flask-SocketIO
+### 1832. miguelgrinberg/Flask-SocketIO
 
 | 属性 | 信息 |
 |---|---|
@@ -883,7 +831,7 @@ Flask 应用程序的 Socket.IO 集成。
 
 ---
 
-### 1835. KingOfBugbounty/KingOfBugBountyTips
+### 1833. KingOfBugbounty/KingOfBugBountyTips
 
 | 属性 | 信息 |
 |---|---|
@@ -909,7 +857,7 @@ Our main goal is to share tips from some well-known bughunters. Using recon meth
 
 ---
 
-### 1836. wenet-e2e/wenet
+### 1834. wenet-e2e/wenet
 
 | 属性 | 信息 |
 |---|---|
@@ -935,7 +883,7 @@ Production First and Production Ready End-to-End Speech Recognition Toolkit
 
 ---
 
-### 1837. PrefectHQ/marvin
+### 1835. PrefectHQ/marvin
 
 | 属性 | 信息 |
 |---|---|
@@ -961,7 +909,7 @@ an ambient intelligence library
 
 ---
 
-### 1838. OWASP/Nettacker
+### 1836. OWASP/Nettacker
 
 | 属性 | 信息 |
 |---|---|
@@ -987,7 +935,7 @@ Automated Penetration Testing Framework - Open-Source Vulnerability Scanner - Vu
 
 ---
 
-### 1839. ByteDance-Seed/Bagel
+### 1837. ByteDance-Seed/Bagel
 
 | 属性 | 信息 |
 |---|---|
@@ -1013,7 +961,7 @@ Open-source unified multimodal model
 
 ---
 
-### 1840. Thysrael/Horizon
+### 1838. Thysrael/Horizon
 
 | 属性 | 信息 |
 |---|---|
@@ -1039,7 +987,7 @@ Open-source unified multimodal model
 
 ---
 
-### 1841. modelscope/FunClip
+### 1839. modelscope/FunClip
 
 | 属性 | 信息 |
 |---|---|
@@ -1065,7 +1013,7 @@ Open-source, accurate and easy-to-use video speech recognition & clipping tool. 
 
 ---
 
-### 1842. aimhubio/aim
+### 1840. aimhubio/aim
 
 | 属性 | 信息 |
 |---|---|
@@ -1091,7 +1039,7 @@ Aim 💫 — 一个易于使用且功能强大的开源实验跟踪器。
 
 ---
 
-### 1843. andrewyng/translation-agent
+### 1841. andrewyng/translation-agent
 
 | 属性 | 信息 |
 |---|---|
@@ -1115,7 +1063,7 @@ Aim 💫 — 一个易于使用且功能强大的开源实验跟踪器。
 
 ---
 
-### 1844. cchen156/Learning-to-See-in-the-Dark
+### 1842. cchen156/Learning-to-See-in-the-Dark
 
 | 属性 | 信息 |
 |---|---|
@@ -1141,7 +1089,7 @@ Learning to See in the Dark. CVPR 2018
 
 ---
 
-### 1845. jpadilla/pyjwt
+### 1843. jpadilla/pyjwt
 
 | 属性 | 信息 |
 |---|---|
@@ -1167,7 +1115,7 @@ Python 中的 JSON Web Token 实现
 
 ---
 
-### 1846. online-ml/river
+### 1844. online-ml/river
 
 | 属性 | 信息 |
 |---|---|
@@ -1193,7 +1141,7 @@ Python 中的 JSON Web Token 实现
 
 ---
 
-### 1847. Doubiiu/ToonCrafter
+### 1845. Doubiiu/ToonCrafter
 
 | 属性 | 信息 |
 |---|---|
@@ -1219,7 +1167,7 @@ Python 中的 JSON Web Token 实现
 
 ---
 
-### 1848. PeterDing/iScript
+### 1846. PeterDing/iScript
 
 | 属性 | 信息 |
 |---|---|
@@ -1245,7 +1193,7 @@ Python 中的 JSON Web Token 实现
 
 ---
 
-### 1849. HIT-SCIR/ltp
+### 1847. HIT-SCIR/ltp
 
 | 属性 | 信息 |
 |---|---|
@@ -1271,7 +1219,7 @@ Language Technology Platform
 
 ---
 
-### 1850. HisMax/RedInk
+### 1848. HisMax/RedInk
 
 | 属性 | 信息 |
 |---|---|
@@ -1297,7 +1245,7 @@ Red Ink - 基于🍌Nano Banana Pro🍌的一站式小红书图文生成器，�
 
 ---
 
-### 1851. bojone/bert4keras
+### 1849. bojone/bert4keras
 
 | 属性 | 信息 |
 |---|---|
@@ -1323,7 +1271,7 @@ keras 人类变形金刚的实现
 
 ---
 
-### 1852. andresriancho/w3af
+### 1850. andresriancho/w3af
 
 | 属性 | 信息 |
 |---|---|
@@ -1349,7 +1297,7 @@ w3af：Web应用程序攻击和审计框架，开源Web漏洞扫描器。
 
 ---
 
-### 1853. voila-dashboards/voila
+### 1851. voila-dashboards/voila
 
 | 属性 | 信息 |
 |---|---|
@@ -1375,7 +1323,7 @@ Voilà 将 Jupyter 笔记本变成独立的 Web 应用程序
 
 ---
 
-### 1854. huangsam/ultimate-python
+### 1852. huangsam/ultimate-python
 
 | 属性 | 信息 |
 |---|---|
@@ -1401,7 +1349,7 @@ Ultimate Python study guide 🐍 🐍 🐍
 
 ---
 
-### 1855. opencv/opencv-python
+### 1853. opencv/opencv-python
 
 | 属性 | 信息 |
 |---|---|
@@ -1427,7 +1375,7 @@ Automated CI toolchain to produce precompiled opencv-python, opencv-python-headl
 
 ---
 
-### 1856. BrainBlend-AI/atomic-agents
+### 1854. BrainBlend-AI/atomic-agents
 
 | 属性 | 信息 |
 |---|---|
@@ -1453,7 +1401,7 @@ Building AI agents, atomically
 
 ---
 
-### 1857. lwthiker/curl-impersonate
+### 1855. lwthiker/curl-impersonate
 
 | 属性 | 信息 |
 |---|---|
@@ -1479,7 +1427,7 @@ curl-impersonate：curl 的特殊版本，可以模拟 Chrome 和 Firefox
 
 ---
 
-### 1858. cubiq/ComfyUI_IPAdapter_plus
+### 1856. cubiq/ComfyUI_IPAdapter_plus
 
 | 属性 | 信息 |
 |---|---|
@@ -1503,7 +1451,7 @@ curl-impersonate：curl 的特殊版本，可以模拟 Chrome 和 Firefox
 
 ---
 
-### 1859. sshwsfc/xadmin
+### 1857. sshwsfc/xadmin
 
 | 属性 | 信息 |
 |---|---|
@@ -1529,7 +1477,7 @@ Django admin 的直接替换带来了很多好处，可以通过插件支持完�
 
 ---
 
-### 1860. OneDragon-Anything/ZenlessZoneZero-OneDragon
+### 1858. OneDragon-Anything/ZenlessZoneZero-OneDragon
 
 | 属性 | 信息 |
 |---|---|
@@ -1553,7 +1501,7 @@ Django admin 的直接替换带来了很多好处，可以通过插件支持完�
 
 ---
 
-### 1861. Hillobar/Rope
+### 1859. Hillobar/Rope
 
 | 属性 | 信息 |
 |---|---|
@@ -1579,7 +1527,7 @@ GUI-focused roop
 
 ---
 
-### 1862. quantumlib/Cirq
+### 1860. quantumlib/Cirq
 
 | 属性 | 信息 |
 |---|---|
@@ -1605,7 +1553,7 @@ Python framework for creating, editing, and running Noisy Intermediate-Scale Qua
 
 ---
 
-### 1863. google-deepmind/gemma
+### 1861. google-deepmind/gemma
 
 | 属性 | 信息 |
 |---|---|
@@ -1631,7 +1579,7 @@ Gemma 开放权 LLM 库，来自 Google DeepMind
 
 ---
 
-### 1864. su-kaka/gcli2api
+### 1862. su-kaka/gcli2api
 
 | 属性 | 信息 |
 |---|---|
@@ -1657,7 +1605,7 @@ Gemma 开放权 LLM 库，来自 Google DeepMind
 
 ---
 
-### 1865. bilibili/ailab
+### 1863. bilibili/ailab
 
 | 属性 | 信息 |
 |---|---|
@@ -1681,7 +1629,7 @@ Gemma 开放权 LLM 库，来自 Google DeepMind
 
 ---
 
-### 1866. nuno-faria/tiler
+### 1864. nuno-faria/tiler
 
 | 属性 | 信息 |
 |---|---|
@@ -1707,7 +1655,7 @@ Gemma 开放权 LLM 库，来自 Google DeepMind
 
 ---
 
-### 1867. LyleMi/Learn-Web-Hacking
+### 1865. LyleMi/Learn-Web-Hacking
 
 | 属性 | 信息 |
 |---|---|
@@ -1733,7 +1681,7 @@ Web Hacking学习笔记 / Web安全学习笔记
 
 ---
 
-### 1868. cloudevents/spec
+### 1866. cloudevents/spec
 
 | 属性 | 信息 |
 |---|---|
@@ -1759,7 +1707,7 @@ CloudEvents Specification
 
 ---
 
-### 1869. rsalmei/alive-progress
+### 1867. rsalmei/alive-progress
 
 | 属性 | 信息 |
 |---|---|
@@ -1785,7 +1733,7 @@ A new kind of Progress Bar, with real-time throughput, ETA, and very cool animat
 
 ---
 
-### 1870. pytorch/torchtitan
+### 1868. pytorch/torchtitan
 
 | 属性 | 信息 |
 |---|---|
@@ -1811,7 +1759,7 @@ A PyTorch native platform for training generative AI models
 
 ---
 
-### 1871. macanv/BERT-BiLSTM-CRF-NER
+### 1869. macanv/BERT-BiLSTM-CRF-NER
 
 | 属性 | 信息 |
 |---|---|
@@ -1837,7 +1785,7 @@ NER任务的Tensorflow解决方案使用BiLSTM-CRF模型与Google BERT微调和�
 
 ---
 
-### 1872. victoresque/pytorch-template
+### 1870. victoresque/pytorch-template
 
 | 属性 | 信息 |
 |---|---|
@@ -1863,7 +1811,7 @@ PyTorch 深度学习项目变得简单。
 
 ---
 
-### 1873. yadm-dev/yadm
+### 1871. yadm-dev/yadm
 
 | 属性 | 信息 |
 |---|---|
@@ -1889,7 +1837,7 @@ Yet Another Dotfiles Manager
 
 ---
 
-### 1874. aiwaves-cn/agents
+### 1872. aiwaves-cn/agents
 
 | 属性 | 信息 |
 |---|---|
@@ -1915,7 +1863,7 @@ An Open-source Framework for Data-centric, Self-evolving Autonomous Language Age
 
 ---
 
-### 1875. lucidrains/x-transformers
+### 1873. lucidrains/x-transformers
 
 | 属性 | 信息 |
 |---|---|
@@ -1941,7 +1889,7 @@ A concise but complete full-attention transformer with a set of promising experi
 
 ---
 
-### 1876. yunjey/stargan
+### 1874. yunjey/stargan
 
 | 属性 | 信息 |
 |---|---|
@@ -1967,7 +1915,7 @@ StarGAN - 官方 PyTorch 实施 (CVPR 2018)
 
 ---
 
-### 1877. adbar/trafilatura
+### 1875. adbar/trafilatura
 
 | 属性 | 信息 |
 |---|---|
@@ -1993,7 +1941,7 @@ Python & Command-line tool to gather text and metadata on the Web: Crawling, scr
 
 ---
 
-### 1878. holoviz/panel
+### 1876. holoviz/panel
 
 | 属性 | 信息 |
 |---|---|
@@ -2019,7 +1967,7 @@ Panel: The powerful data exploration & web app framework for Python
 
 ---
 
-### 1879. CSAILVision/semantic-segmentation-pytorch
+### 1877. CSAILVision/semantic-segmentation-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -2045,7 +1993,7 @@ Pytorch 在 MIT ADE20K 数据集上实现语义分割/场景解析
 
 ---
 
-### 1880. lark-parser/lark
+### 1878. lark-parser/lark
 
 | 属性 | 信息 |
 |---|---|
@@ -2071,7 +2019,7 @@ Lark 是一个 Python 解析工具包，专注于人体工程学、性能和模�
 
 ---
 
-### 1881. ml-explore/mlx-lm
+### 1879. ml-explore/mlx-lm
 
 | 属性 | 信息 |
 |---|---|
@@ -2097,7 +2045,7 @@ Run LLMs with MLX
 
 ---
 
-### 1882. neuralchen/SimSwap
+### 1880. neuralchen/SimSwap
 
 | 属性 | 信息 |
 |---|---|
@@ -2123,7 +2071,7 @@ An arbitrary face-swapping framework on images and videos with one single traine
 
 ---
 
-### 1883. Pennyw0rth/NetExec
+### 1881. Pennyw0rth/NetExec
 
 | 属性 | 信息 |
 |---|---|
@@ -2149,7 +2097,7 @@ The Network Execution Tool
 
 ---
 
-### 1884. geopandas/geopandas
+### 1882. geopandas/geopandas
 
 | 属性 | 信息 |
 |---|---|
@@ -2175,7 +2123,7 @@ Python tools for geographic data
 
 ---
 
-### 1885. Tianxiaomo/pytorch-YOLOv4
+### 1883. Tianxiaomo/pytorch-YOLOv4
 
 | 属性 | 信息 |
 |---|---|
@@ -2201,7 +2149,7 @@ YOLOv4 的 PyTorch、ONNX 和 TensorRT 实现
 
 ---
 
-### 1886. p-e-w/maybe
+### 1884. p-e-w/maybe
 
 | 属性 | 信息 |
 |---|---|
@@ -2227,7 +2175,7 @@ YOLOv4 的 PyTorch、ONNX 和 TensorRT 实现
 
 ---
 
-### 1887. markqvist/Reticulum
+### 1885. markqvist/Reticulum
 
 | 属性 | 信息 |
 |---|---|
@@ -2253,7 +2201,7 @@ The cryptography-based networking stack for building unstoppable networks with L
 
 ---
 
-### 1888. hudson-and-thames/mlfinlab
+### 1886. hudson-and-thames/mlfinlab
 
 | 属性 | 信息 |
 |---|---|
@@ -2279,7 +2227,7 @@ MlFinLab 通过提供可重复、可解释且易于使用的工具，帮助想�
 
 ---
 
-### 1889. r0oth3x49/udemy-dl
+### 1887. r0oth3x49/udemy-dl
 
 | 属性 | 信息 |
 |---|---|
@@ -2305,7 +2253,7 @@ A cross-platform python based utility to download courses from udemy for persona
 
 ---
 
-### 1890. karpathy/ng-video-lecture
+### 1888. karpathy/ng-video-lecture
 
 | 属性 | 信息 |
 |---|---|
@@ -2329,7 +2277,7 @@ A cross-platform python based utility to download courses from udemy for persona
 
 ---
 
-### 1891. gbeced/pyalgotrade
+### 1889. gbeced/pyalgotrade
 
 | 属性 | 信息 |
 |---|---|
@@ -2355,7 +2303,7 @@ Python算法交易库
 
 ---
 
-### 1892. vi3k6i5/flashtext
+### 1890. vi3k6i5/flashtext
 
 | 属性 | 信息 |
 |---|---|
@@ -2381,7 +2329,7 @@ Extract Keywords from sentence or Replace keywords in sentences.
 
 ---
 
-### 1893. business-science/ai-data-science-team
+### 1891. business-science/ai-data-science-team
 
 | 属性 | 信息 |
 |---|---|
@@ -2407,7 +2355,7 @@ An AI-powered data science team of agents to help you perform common data scienc
 
 ---
 
-### 1894. coleifer/huey
+### 1892. coleifer/huey
 
 | 属性 | 信息 |
 |---|---|
@@ -2433,7 +2381,7 @@ python 的一个小任务队列
 
 ---
 
-### 1895. pypa/virtualenv
+### 1893. pypa/virtualenv
 
 | 属性 | 信息 |
 |---|---|
@@ -2459,7 +2407,7 @@ Virtual Python Environment builder
 
 ---
 
-### 1896. Klavis-AI/klavis
+### 1894. Klavis-AI/klavis
 
 | 属性 | 信息 |
 |---|---|
@@ -2485,7 +2433,7 @@ Klavis AI：MCP 集成平台，让 AI 代理能够在任何规模下可靠地使
 
 ---
 
-### 1897. shibing624/MedicalGPT
+### 1895. shibing624/MedicalGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -2511,7 +2459,7 @@ MedicalGPT：使用 ChatGPT 训练管道训练您自己的医疗 GPT 模型。 �
 
 ---
 
-### 1898. qq547276542/Agriculture_KnowledgeGraph
+### 1896. qq547276542/Agriculture_KnowledgeGraph
 
 | 属性 | 信息 |
 |---|---|
@@ -2535,7 +2483,7 @@ MedicalGPT：使用 ChatGPT 训练管道训练您自己的医疗 GPT 模型。 �
 
 ---
 
-### 1899. lucidrains/DALLE-pytorch
+### 1897. lucidrains/DALLE-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -2561,7 +2509,7 @@ Implementation / replication of DALL-E, OpenAI's Text to Image Transformer, in P
 
 ---
 
-### 1900. YILING0013/AI_NovelGenerator
+### 1898. YILING0013/AI_NovelGenerator
 
 | 属性 | 信息 |
 |---|---|
@@ -2582,6 +2530,58 @@ Implementation / replication of DALL-E, OpenAI's Text to Image Transformer, in P
 
 
 **Topics**：-
+
+---
+
+### 1899. timesler/facenet-pytorch
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/timesler/facenet-pytorch](https://github.com/timesler/facenet-pytorch) |
+| ⭐ Stars | 5150 |
+| 🍴 Forks | 1001 |
+| 👀 Watchers | 5150 |
+| 📝 Open Issues | 85 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2019-05-25 |
+| 🔄 最后更新 | 2026-06-04 |
+| 📜 License | MIT |
+
+**简介**：
+Pretrained Pytorch face detection (MTCNN) and facial recognition (InceptionResnet) models
+
+**中文简介**：
+预训练的 Pytorch 人脸检测 (MTCNN) 和人脸识别 (InceptionResnet) 模型
+
+
+**Topics**：face-detection, face-identification, face-recognition, face-tracking, facial-recognition, inception-resnet, mtcnn, pretrained-models, pytorch, resnet
+
+---
+
+### 1900. pyrogram/pyrogram
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/pyrogram/pyrogram](https://github.com/pyrogram/pyrogram) |
+| ⭐ Stars | 4614 |
+| 🍴 Forks | 1393 |
+| 👀 Watchers | 4614 |
+| 📝 Open Issues | 281 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2017-12-12 |
+| 🔄 最后更新 | 2026-06-05 |
+| 📜 License | LGPL-3.0 |
+
+**简介**：
+Elegant, modern and asynchronous Telegram MTProto API framework in Python for users and bots
+
+**中文简介**：
+优雅、现代、异步的 Python Telegram MTProto API 框架，适用于用户和机器人
+
+
+**Topics**：async, client, framework, library, mtproto, pyrogram, python, telegram
 
 ---
 

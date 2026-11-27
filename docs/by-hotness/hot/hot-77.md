@@ -1,41 +1,15 @@
 # ⭐ 热门 - 第 77 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 77/123 页）
 
 ## 项目列表
 
 
-### 7601. eksctl-io/eksctl
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/eksctl-io/eksctl](https://github.com/eksctl-io/eksctl) |
-| ⭐ Stars | 5201 |
-| 🍴 Forks | 1496 |
-| 👀 Watchers | 5201 |
-| 📝 Open Issues | 120 |
-| 💻 主语言 | Go |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2018-05-23 |
-| 🔄 最后更新 | 2026-06-03 |
-| 📜 License | NOASSERTION |
-
-**简介**：
-The official CLI for Amazon EKS
-
-**中文简介**：
-Amazon EKS 的官方 CLI
-
-
-**Topics**：amazon-web-services, aws-cloudformation, aws-ec2, aws-eks, eks, kubernetes, kubernetes-cluster, kubernetes-deployment, kubernetes-setup
-
----
-
-### 7602. lharries/whatsapp-mcp
+### 7601. lharries/whatsapp-mcp
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ WhatsApp MCP 服务器
 
 ---
 
-### 7603. 4gray/iptvnator
+### 7602. 4gray/iptvnator
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ WhatsApp MCP 服务器
 
 ---
 
-### 7604. redis/lettuce
+### 7603. redis/lettuce
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ Advanced Java Redis client for thread-safe sync, async, and reactive usage. Supp
 
 ---
 
-### 7605. noodlewerk/NWPusher
+### 7604. noodlewerk/NWPusher
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ OS X and iOS application and framework to play with the Apple Push Notification 
 
 ---
 
-### 7606. michidk/Unity-Script-Collection
+### 7605. michidk/Unity-Script-Collection
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ A maintained collection of useful & free unity scripts / library's / plugins and
 
 ---
 
-### 7607. wgwang/awesome-LLMs-In-China
+### 7606. wgwang/awesome-LLMs-In-China
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +163,7 @@ A maintained collection of useful & free unity scripts / library's / plugins and
 
 ---
 
-### 7608. gonglei007/GameDevMind
+### 7607. gonglei007/GameDevMind
 
 | 属性 | 信息 |
 |---|---|
@@ -213,7 +187,7 @@ A maintained collection of useful & free unity scripts / library's / plugins and
 
 ---
 
-### 7609. anjoy8/Blog.Core
+### 7608. anjoy8/Blog.Core
 
 | 属性 | 信息 |
 |---|---|
@@ -237,7 +211,7 @@ A maintained collection of useful & free unity scripts / library's / plugins and
 
 ---
 
-### 7610. dataease/SQLBot
+### 7609. dataease/SQLBot
 
 | 属性 | 信息 |
 |---|---|
@@ -261,7 +235,7 @@ A maintained collection of useful & free unity scripts / library's / plugins and
 
 ---
 
-### 7611. Yalantis/Side-Menu.Android
+### 7610. Yalantis/Side-Menu.Android
 
 | 属性 | 信息 |
 |---|---|
@@ -287,7 +261,7 @@ Side menu with some categories to choose.
 
 ---
 
-### 7612. rails-api/active_model_serializers
+### 7611. rails-api/active_model_serializers
 
 | 属性 | 信息 |
 |---|---|
@@ -313,7 +287,7 @@ ActiveModel::Serializer 实现和 Rails 挂钩
 
 ---
 
-### 7613. phith0n/Mind-Map
+### 7612. phith0n/Mind-Map
 
 | 属性 | 信息 |
 |---|---|
@@ -337,7 +311,7 @@ ActiveModel::Serializer 实现和 Rails 挂钩
 
 ---
 
-### 7614. josStorer/RWKV-Runner
+### 7613. josStorer/RWKV-Runner
 
 | 属性 | 信息 |
 |---|---|
@@ -363,7 +337,7 @@ A RWKV management and startup tool, full automation, only 8MB. And provides an i
 
 ---
 
-### 7615. RPISEC/MBE
+### 7614. RPISEC/MBE
 
 | 属性 | 信息 |
 |---|---|
@@ -389,7 +363,7 @@ RPISEC 现代二进制利用课程材料
 
 ---
 
-### 7616. THUDM/slime
+### 7615. THUDM/slime
 
 | 属性 | 信息 |
 |---|---|
@@ -415,7 +389,7 @@ slime 是一个用于 RL Scaling 的 LLM 后训练框架。
 
 ---
 
-### 7617. charliedream1/ai_quant_trade
+### 7616. charliedream1/ai_quant_trade
 
 | 属性 | 信息 |
 |---|---|
@@ -439,7 +413,7 @@ slime 是一个用于 RL Scaling 的 LLM 后训练框架。
 
 ---
 
-### 7618. melonjs/melonJS
+### 7617. melonjs/melonJS
 
 | 属性 | 信息 |
 |---|---|
@@ -465,7 +439,7 @@ a modern & lightweight HTML5 game engine
 
 ---
 
-### 7619. tencent-ailab/IP-Adapter
+### 7618. tencent-ailab/IP-Adapter
 
 | 属性 | 信息 |
 |---|---|
@@ -491,7 +465,7 @@ The image prompt adapter is designed to enable a pretrained text-to-image diffus
 
 ---
 
-### 7620. RockstarLang/rockstar
+### 7619. RockstarLang/rockstar
 
 | 属性 | 信息 |
 |---|---|
@@ -517,7 +491,7 @@ Rockstar 编程语言之家
 
 ---
 
-### 7621. cri-o/cri-o
+### 7620. cri-o/cri-o
 
 | 属性 | 信息 |
 |---|---|
@@ -543,7 +517,7 @@ Open Container Initiative-based implementation of Kubernetes Container Runtime I
 
 ---
 
-### 7622. doggy8088/Learn-Git-in-30-days
+### 7621. doggy8088/Learn-Git-in-30-days
 
 | 属性 | 信息 |
 |---|---|
@@ -567,7 +541,7 @@ Open Container Initiative-based implementation of Kubernetes Container Runtime I
 
 ---
 
-### 7623. jnunemaker/httparty
+### 7622. jnunemaker/httparty
 
 | 属性 | 信息 |
 |---|---|
@@ -593,7 +567,7 @@ Open Container Initiative-based implementation of Kubernetes Container Runtime I
 
 ---
 
-### 7624. apachecn/sklearn-doc-zh
+### 7623. apachecn/sklearn-doc-zh
 
 | 属性 | 信息 |
 |---|---|
@@ -619,7 +593,7 @@ Open Container Initiative-based implementation of Kubernetes Container Runtime I
 
 ---
 
-### 7625. JimmyLv/BibiGPT-v1
+### 7624. JimmyLv/BibiGPT-v1
 
 | 属性 | 信息 |
 |---|---|
@@ -645,7 +619,7 @@ BibiGPT v1·音视频、聊天一键AI摘要学习内容：哔哩哔哩 | YouTub
 
 ---
 
-### 7626. moleculerjs/moleculer
+### 7625. moleculerjs/moleculer
 
 | 属性 | 信息 |
 |---|---|
@@ -671,7 +645,7 @@ BibiGPT v1·音视频、聊天一键AI摘要学习内容：哔哩哔哩 | YouTub
 
 ---
 
-### 7627. FongMi/Release
+### 7626. FongMi/Release
 
 | 属性 | 信息 |
 |---|---|
@@ -695,7 +669,7 @@ BibiGPT v1·音视频、聊天一键AI摘要学习内容：哔哩哔哩 | YouTub
 
 ---
 
-### 7628. dhamaniasad/HeadlessBrowsers
+### 7627. dhamaniasad/HeadlessBrowsers
 
 | 属性 | 信息 |
 |---|---|
@@ -721,7 +695,7 @@ A list of (almost) all headless web browsers in existence
 
 ---
 
-### 7629. NeoVertex1/SuperPrompt
+### 7628. NeoVertex1/SuperPrompt
 
 | 属性 | 信息 |
 |---|---|
@@ -747,7 +721,7 @@ SuperPrompt 是一种设计提示的尝试，可以帮助我们理解人工智�
 
 ---
 
-### 7630. programthink/opensource
+### 7629. programthink/opensource
 
 | 属性 | 信息 |
 |---|---|
@@ -771,7 +745,7 @@ SuperPrompt 是一种设计提示的尝试，可以帮助我们理解人工智�
 
 ---
 
-### 7631. Countly/countly-server
+### 7630. Countly/countly-server
 
 | 属性 | 信息 |
 |---|---|
@@ -797,7 +771,7 @@ Countly 是一个隐私优先、人工智能驱动的分析和参与平台，用
 
 ---
 
-### 7632. libp2p/rust-libp2p
+### 7631. libp2p/rust-libp2p
 
 | 属性 | 信息 |
 |---|---|
@@ -823,7 +797,7 @@ libp2p 网络堆栈的 Rust 实现。
 
 ---
 
-### 7633. k3d-io/k3d
+### 7632. k3d-io/k3d
 
 | 属性 | 信息 |
 |---|---|
@@ -849,7 +823,7 @@ Little helper to run CNCF's k3s in Docker
 
 ---
 
-### 7634. arrow-kt/arrow
+### 7633. arrow-kt/arrow
 
 | 属性 | 信息 |
 |---|---|
@@ -875,7 +849,7 @@ The perfect companion for your Kotlin journey - Inspired by functional, data-ori
 
 ---
 
-### 7635. yanzhenjie/SwipeRecyclerView
+### 7634. yanzhenjie/SwipeRecyclerView
 
 | 属性 | 信息 |
 |---|---|
@@ -901,7 +875,7 @@ The perfect companion for your Kotlin journey - Inspired by functional, data-ori
 
 ---
 
-### 7636. bcakmakoglu/vue-flow
+### 7635. bcakmakoglu/vue-flow
 
 | 属性 | 信息 |
 |---|---|
@@ -927,7 +901,7 @@ Vue 3 的高度可定制流程图组件。具有无缝缩放和平移 🔎、迷
 
 ---
 
-### 7637. i18next/next-i18next
+### 7636. i18next/next-i18next
 
 | 属性 | 信息 |
 |---|---|
@@ -953,7 +927,7 @@ The easiest way to translate your NextJs apps.
 
 ---
 
-### 7638. OWASP/Top10
+### 7637. OWASP/Top10
 
 | 属性 | 信息 |
 |---|---|
@@ -979,7 +953,7 @@ Official OWASP Top 10 Document Repository
 
 ---
 
-### 7639. mafintosh/peerflix
+### 7638. mafintosh/peerflix
 
 | 属性 | 信息 |
 |---|---|
@@ -1005,7 +979,7 @@ Node.js 的流媒体 torrent 客户端
 
 ---
 
-### 7640. yasserg/crawler4j
+### 7639. yasserg/crawler4j
 
 | 属性 | 信息 |
 |---|---|
@@ -1031,7 +1005,7 @@ Java 开源网络爬虫
 
 ---
 
-### 7641. dehydrated-io/dehydrated
+### 7640. dehydrated-io/dehydrated
 
 | 属性 | 信息 |
 |---|---|
@@ -1057,7 +1031,7 @@ ACME 客户端作为简单的 shell 脚本实现 – 只需加水
 
 ---
 
-### 7642. chancejs/chancejs
+### 7641. chancejs/chancejs
 
 | 属性 | 信息 |
 |---|---|
@@ -1083,7 +1057,7 @@ Chance - JavaScript 的随机生成器助手
 
 ---
 
-### 7643. wasabeef/awesome-android-libraries
+### 7642. wasabeef/awesome-android-libraries
 
 | 属性 | 信息 |
 |---|---|
@@ -1109,7 +1083,7 @@ This is an alphabetical list of libraries for Android development, the majority 
 
 ---
 
-### 7644. bwmarrin/discordgo
+### 7643. bwmarrin/discordgo
 
 | 属性 | 信息 |
 |---|---|
@@ -1135,7 +1109,7 @@ This is an alphabetical list of libraries for Android development, the majority 
 
 ---
 
-### 7645. HcySunYang/vue-design
+### 7644. HcySunYang/vue-design
 
 | 属性 | 信息 |
 |---|---|
@@ -1159,7 +1133,7 @@ This is an alphabetical list of libraries for Android development, the majority 
 
 ---
 
-### 7646. skim-rs/skim
+### 7645. skim-rs/skim
 
 | 属性 | 信息 |
 |---|---|
@@ -1185,7 +1159,7 @@ Rust 中的模糊查找器！
 
 ---
 
-### 7647. facebook/pyrefly
+### 7646. facebook/pyrefly
 
 | 属性 | 信息 |
 |---|---|
@@ -1211,7 +1185,7 @@ Python 的快速类型检查器和语言服务器
 
 ---
 
-### 7648. SevaSk/ecoute
+### 7647. SevaSk/ecoute
 
 | 属性 | 信息 |
 |---|---|
@@ -1237,7 +1211,7 @@ Ecoute 是一种实时转录工具，可在文本框中提供用户麦克风输�
 
 ---
 
-### 7649. ImagineAILab/ai-by-hand-excel
+### 7648. ImagineAILab/ai-by-hand-excel
 
 | 属性 | 信息 |
 |---|---|
@@ -1261,7 +1235,7 @@ Ecoute 是一种实时转录工具，可在文本框中提供用户麦克风输�
 
 ---
 
-### 7650. flashinfer-ai/flashinfer
+### 7649. flashinfer-ai/flashinfer
 
 | 属性 | 信息 |
 |---|---|
@@ -1287,7 +1261,7 @@ FlashInfer：LLM 服务的内核库
 
 ---
 
-### 7651. openstyles/stylus
+### 7650. openstyles/stylus
 
 | 属性 | 信息 |
 |---|---|
@@ -1313,7 +1287,7 @@ Stylus - 用户风格管理器
 
 ---
 
-### 7652. genkit-ai/genkit
+### 7651. genkit-ai/genkit
 
 | 属性 | 信息 |
 |---|---|
@@ -1339,7 +1313,7 @@ Open-source framework for building AI-powered apps in JavaScript, Go, and Python
 
 ---
 
-### 7653. Alfred1984/interesting-python
+### 7652. Alfred1984/interesting-python
 
 | 属性 | 信息 |
 |---|---|
@@ -1365,7 +1339,7 @@ Open-source framework for building AI-powered apps in JavaScript, Go, and Python
 
 ---
 
-### 7654. zhongyang219/MusicPlayer2
+### 7653. zhongyang219/MusicPlayer2
 
 | 属性 | 信息 |
 |---|---|
@@ -1389,7 +1363,7 @@ MusicPlayer2是一款功能强大的本地音乐播放软件，旨在为用户�
 
 ---
 
-### 7655. lebinh/ngxtop
+### 7654. lebinh/ngxtop
 
 | 属性 | 信息 |
 |---|---|
@@ -1415,7 +1389,7 @@ nginx 服务器的实时指标
 
 ---
 
-### 7656. aisingapore/TagUI
+### 7655. aisingapore/TagUI
 
 | 属性 | 信息 |
 |---|---|
@@ -1441,7 +1415,7 @@ AI Singapore 的免费 RPA 工具
 
 ---
 
-### 7657. cloudquery/cloudquery
+### 7656. cloudquery/cloudquery
 
 | 属性 | 信息 |
 |---|---|
@@ -1467,7 +1441,7 @@ Data pipelines for cloud config and security data. Build cloud asset inventory, 
 
 ---
 
-### 7658. solidusio/solidus
+### 7657. solidusio/solidus
 
 | 属性 | 信息 |
 |---|---|
@@ -1493,7 +1467,7 @@ Data pipelines for cloud config and security data. Build cloud asset inventory, 
 
 ---
 
-### 7659. docker-archive/classicswarm
+### 7658. docker-archive/classicswarm
 
 | 属性 | 信息 |
 |---|---|
@@ -1519,7 +1493,7 @@ Swarm Classic：容器集群系统。不要与 https://github.com/docker/swarmki
 
 ---
 
-### 7660. SteamDeckHomebrew/decky-loader
+### 7659. SteamDeckHomebrew/decky-loader
 
 | 属性 | 信息 |
 |---|---|
@@ -1545,7 +1519,7 @@ Steam Deck 的插件加载器。
 
 ---
 
-### 7661. Jasonchenlijian/FastBle
+### 7660. Jasonchenlijian/FastBle
 
 | 属性 | 信息 |
 |---|---|
@@ -1571,7 +1545,7 @@ Android 低功耗蓝牙 (BLE) 快速开发框架。它使用简单的方法来�
 
 ---
 
-### 7662. Moriafly/SaltPlayerSource
+### 7661. Moriafly/SaltPlayerSource
 
 | 属性 | 信息 |
 |---|---|
@@ -1597,7 +1571,7 @@ Salt Player（一款深受数十万用户信赖和选择的本地音乐播放器
 
 ---
 
-### 7663. GoogleChrome/rendertron
+### 7662. GoogleChrome/rendertron
 
 | 属性 | 信息 |
 |---|---|
@@ -1623,7 +1597,7 @@ Headless Chrome 渲染解决方案
 
 ---
 
-### 7664. 11cafe/jaaz
+### 7663. 11cafe/jaaz
 
 | 属性 | 信息 |
 |---|---|
@@ -1649,7 +1623,7 @@ The world's first open-source multimodal creative assistant  This is a substitut
 
 ---
 
-### 7665. BetaSu/just-react
+### 7664. BetaSu/just-react
 
 | 属性 | 信息 |
 |---|---|
@@ -1673,7 +1647,7 @@ The world's first open-source multimodal creative assistant  This is a substitut
 
 ---
 
-### 7666. crazycodeboy/react-native-splash-screen
+### 7665. crazycodeboy/react-native-splash-screen
 
 | 属性 | 信息 |
 |---|---|
@@ -1699,7 +1673,7 @@ React-native 的启动屏幕，在应用程序加载时隐藏，适用于 iOS �
 
 ---
 
-### 7667. katanemo/plano
+### 7666. katanemo/plano
 
 | 属性 | 信息 |
 |---|---|
@@ -1725,7 +1699,7 @@ Plano 是适用于代理应用程序的 AI 原生代理和数据平面，具有�
 
 ---
 
-### 7668. nlweb-ai/NLWeb
+### 7667. nlweb-ai/NLWeb
 
 | 属性 | 信息 |
 |---|---|
@@ -1751,7 +1725,7 @@ NLWeb 的主要参考实现，用 Python 实现。
 
 ---
 
-### 7669. jef/streetmerchant
+### 7668. jef/streetmerchant
 
 | 属性 | 信息 |
 |---|---|
@@ -1777,7 +1751,7 @@ NLWeb 的主要参考实现，用 Python 实现。
 
 ---
 
-### 7670. ganeshrvel/openmtp
+### 7669. ganeshrvel/openmtp
 
 | 属性 | 信息 |
 |---|---|
@@ -1803,7 +1777,7 @@ OpenMTP - 适用于 macOS 的高级 Android 文件传输应用程序
 
 ---
 
-### 7671. pixie-io/pixie
+### 7670. pixie-io/pixie
 
 | 属性 | 信息 |
 |---|---|
@@ -1829,7 +1803,7 @@ Instant Kubernetes-Native Application Observability
 
 ---
 
-### 7672. michenriksen/aquatone
+### 7671. michenriksen/aquatone
 
 | 属性 | 信息 |
 |---|---|
@@ -1855,7 +1829,7 @@ A Tool for Domain Flyovers
 
 ---
 
-### 7673. massCodeIO/massCode
+### 7672. massCodeIO/massCode
 
 | 属性 | 信息 |
 |---|---|
@@ -1881,7 +1855,7 @@ A free, open-source developer workspace. Snippets, notes, HTTP requests, calcula
 
 ---
 
-### 7674. share/sharedb
+### 7673. share/sharedb
 
 | 属性 | 信息 |
 |---|---|
@@ -1907,7 +1881,7 @@ Realtime database backend based on Operational Transformation (OT)
 
 ---
 
-### 7675. Uahh/ToastFish
+### 7674. Uahh/ToastFish
 
 | 属性 | 信息 |
 |---|---|
@@ -1931,7 +1905,7 @@ Realtime database backend based on Operational Transformation (OT)
 
 ---
 
-### 7676. XayahSuSuSu/Android-DataBackup
+### 7675. XayahSuSuSu/Android-DataBackup
 
 | 属性 | 信息 |
 |---|---|
@@ -1957,7 +1931,7 @@ DataBackup for Android 7.0+
 
 ---
 
-### 7677. SukiSU-Ultra/SukiSU-Ultra
+### 7676. SukiSU-Ultra/SukiSU-Ultra
 
 | 属性 | 信息 |
 |---|---|
@@ -1983,7 +1957,7 @@ Kernel-based Android Root Solution & KPM
 
 ---
 
-### 7678. madrobby/keymaster
+### 7677. madrobby/keymaster
 
 | 属性 | 信息 |
 |---|---|
@@ -2009,7 +1983,7 @@ A simple micro-library for defining and  dispatching keyboard shortcuts. It has 
 
 ---
 
-### 7679. nannou-org/nannou
+### 7678. nannou-org/nannou
 
 | 属性 | 信息 |
 |---|---|
@@ -2035,7 +2009,7 @@ Rust 的创意编码框架。
 
 ---
 
-### 7680. nodeca/pako
+### 7679. nodeca/pako
 
 | 属性 | 信息 |
 |---|---|
@@ -2061,7 +2035,7 @@ high speed zlib port to javascript, works in browser & node.js
 
 ---
 
-### 7681. bmatzelle/gow
+### 7680. bmatzelle/gow
 
 | 属性 | 信息 |
 |---|---|
@@ -2087,7 +2061,7 @@ Unix command line utilities installer for Windows.
 
 ---
 
-### 7682. Universal-Debloater-Alliance/universal-android-debloater-next-generation
+### 7681. Universal-Debloater-Alliance/universal-android-debloater-next-generation
 
 | 属性 | 信息 |
 |---|---|
@@ -2113,7 +2087,7 @@ Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devic
 
 ---
 
-### 7683. sebastianbergmann/comparator
+### 7682. sebastianbergmann/comparator
 
 | 属性 | 信息 |
 |---|---|
@@ -2139,7 +2113,7 @@ Provides the functionality to compare PHP values for equality.
 
 ---
 
-### 7684. liyupi/mianshiya
+### 7683. liyupi/mianshiya
 
 | 属性 | 信息 |
 |---|---|
@@ -2163,7 +2137,7 @@ Provides the functionality to compare PHP values for equality.
 
 ---
 
-### 7685. Flagsmith/flagsmith
+### 7684. Flagsmith/flagsmith
 
 | 属性 | 信息 |
 |---|---|
@@ -2189,7 +2163,7 @@ Flagsmith 是一个开源功能标记和远程配置服务。自托管或使用�
 
 ---
 
-### 7686. cloudfavorites/favorites-web
+### 7685. cloudfavorites/favorites-web
 
 | 属性 | 信息 |
 |---|---|
@@ -2213,7 +2187,7 @@ Flagsmith 是一个开源功能标记和远程配置服务。自托管或使用�
 
 ---
 
-### 7687. jenv/jenv
+### 7686. jenv/jenv
 
 | 属性 | 信息 |
 |---|---|
@@ -2239,7 +2213,7 @@ Manage your Java environment
 
 ---
 
-### 7688. ageerle/ruoyi-ai
+### 7687. ageerle/ruoyi-ai
 
 | 属性 | 信息 |
 |---|---|
@@ -2263,7 +2237,7 @@ Manage your Java environment
 
 ---
 
-### 7689. s-macke/VoxelSpace
+### 7688. s-macke/VoxelSpace
 
 | 属性 | 信息 |
 |---|---|
@@ -2289,7 +2263,7 @@ Terrain rendering algorithm in less than 20 lines of code
 
 ---
 
-### 7690. veltman/flubber
+### 7689. veltman/flubber
 
 | 属性 | 信息 |
 |---|---|
@@ -2315,7 +2289,7 @@ Tools for smoother shape animations.
 
 ---
 
-### 7691. linkedin/Liger-Kernel
+### 7690. linkedin/Liger-Kernel
 
 | 属性 | 信息 |
 |---|---|
@@ -2341,7 +2315,7 @@ Efficient Triton Kernels for LLM Training
 
 ---
 
-### 7692. hongyangAndroid/FlowLayout
+### 7691. hongyangAndroid/FlowLayout
 
 | 属性 | 信息 |
 |---|---|
@@ -2365,7 +2339,7 @@ Efficient Triton Kernels for LLM Training
 
 ---
 
-### 7693. AgriciDaniel/claude-obsidian
+### 7692. AgriciDaniel/claude-obsidian
 
 | 属性 | 信息 |
 |---|---|
@@ -2391,7 +2365,7 @@ Obsidian + Claude Code 的自组织 AI 第二大脑。放下任何源代码，Cl
 
 ---
 
-### 7694. ibab/tensorflow-wavenet
+### 7693. ibab/tensorflow-wavenet
 
 | 属性 | 信息 |
 |---|---|
@@ -2417,7 +2391,7 @@ DeepMind WaveNet 论文的 TensorFlow 实现
 
 ---
 
-### 7695. dontriskit/awesome-ai-system-prompts
+### 7694. dontriskit/awesome-ai-system-prompts
 
 | 属性 | 信息 |
 |---|---|
@@ -2443,7 +2417,7 @@ DeepMind WaveNet 论文的 TensorFlow 实现
 
 ---
 
-### 7696. fecshop/yii2_fecshop
+### 7695. fecshop/yii2_fecshop
 
 | 属性 | 信息 |
 |---|---|
@@ -2469,7 +2443,7 @@ yii2 ( PHP ) fecmall（fecshop） 电商店铺核心代码 多语言多货币多
 
 ---
 
-### 7697. tranek/GASDocumentation
+### 7696. tranek/GASDocumentation
 
 | 属性 | 信息 |
 |---|---|
@@ -2495,7 +2469,7 @@ My understanding of Unreal Engine 5's GameplayAbilitySystem plugin with a simple
 
 ---
 
-### 7698. wikimedia/mediawiki
+### 7697. wikimedia/mediawiki
 
 | 属性 | 信息 |
 |---|---|
@@ -2521,7 +2495,7 @@ My understanding of Unreal Engine 5's GameplayAbilitySystem plugin with a simple
 
 ---
 
-### 7699. bitgapp/eqMac
+### 7698. bitgapp/eqMac
 
 | 属性 | 信息 |
 |---|---|
@@ -2547,7 +2521,7 @@ macOS 系统范围的音频均衡器和音量混合器🎧
 
 ---
 
-### 7700. facebookresearch/Kats
+### 7699. facebookresearch/Kats
 
 | 属性 | 信息 |
 |---|---|
@@ -2570,6 +2544,32 @@ Kats，一个分析时间序列数据的工具包，一个轻量级、易于使�
 
 
 **Topics**：-
+
+---
+
+### 7700. SagerNet/SagerNet
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/SagerNet/SagerNet](https://github.com/SagerNet/SagerNet) |
+| ⭐ Stars | 5749 |
+| 🍴 Forks | 1034 |
+| 👀 Watchers | 5749 |
+| 📝 Open Issues | 104 |
+| 💻 主语言 | Kotlin |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2021-04-19 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+The universal proxy toolchain for Android
+
+**中文简介**：
+适用于 Android 的通用代理工具链
+
+
+**Topics**：android, anti-censorship
 
 ---
 

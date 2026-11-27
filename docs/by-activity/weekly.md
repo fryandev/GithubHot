@@ -1,255 +1,15 @@
 # 📅 最近30天活跃
 
 > 📅 最近30天活跃 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **28** 个项目
+共收录 **18** 个项目
 
 
 ## 项目列表
 
 
-### 1. Gathin23/cleanyourtv
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) |
-| ⭐ Stars | 36584 |
-| 🍴 Forks | 4370 |
-| 👀 Watchers | 36584 |
-| 📝 Open Issues | 177 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-10-17 |
-| 🔄 最后更新 | 2026-10-26 |
-| 📜 License | NOASSERTION |
-
-**简介**：
-Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
-
-
-
-**Topics**：adb, adblock, android-tv, android-tv-launcher, apple-tv, bloatware-removal, claude-code, debloat, fire-tv, google-tv, launcher, privacy, smart-tv, sony-bravia, tcl, vibe-coding, xiaomi
-
----
-
-### 2. deepseek-ai/DeepInfer
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) |
-| ⭐ Stars | 22660 |
-| 🍴 Forks | 2626 |
-| 👀 Watchers | 22660 |
-| 📝 Open Issues | 210 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-10-16 |
-| 🔄 最后更新 | 2026-10-26 |
-| 📜 License | Apache-2.0 |
-
-**简介**：
-DeepInfer: High-performance, large-scale inference framework for DeepSeek models
-
-
-
-**Topics**：-
-
----
-
-### 3. ly05010419/MacNativeGames
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/ly05010419/MacNativeGames](https://github.com/ly05010419/MacNativeGames) |
-| ⭐ Stars | 5581 |
-| 🍴 Forks | 808 |
-| 👀 Watchers | 5581 |
-| 📝 Open Issues | 172 |
-| 💻 主语言 | C |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-10-17 |
-| 🔄 最后更新 | 2026-10-26 |
-| 📜 License | MIT |
-
-**简介**：
-Play your own Tears of the Kingdom and Breath of the Wild natively on Apple silicon Mac, iPhone and iPad. Not an emulator: the game's ARM64 code runs directly, NVN rebuilt on Metal. Bring your own game.
-
-
-
-**Topics**：apple-silicon, arm64, breath-of-the-wild, game-port, ios, ipados, macos, metal, native-port, tears-of-the-kingdom, ultrawide, zelda
-
----
-
-### 4. pengchujin/aerial-tv
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv) |
-| ⭐ Stars | 5507 |
-| 🍴 Forks | 457 |
-| 👀 Watchers | 5507 |
-| 📝 Open Issues | 267 |
-| 💻 主语言 | Kotlin |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-10-20 |
-| 🔄 最后更新 | 2026-10-26 |
-| 📜 License | MIT |
-
-**简介**：
-给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.
-
-
-
-**Topics**：-
-
----
-
-### 5. simbasjungles/free-my-tv
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/simbasjungles/free-my-tv](https://github.com/simbasjungles/free-my-tv) |
-| ⭐ Stars | 4676 |
-| 🍴 Forks | 771 |
-| 👀 Watchers | 4676 |
-| 📝 Open Issues | 76 |
-| 💻 主语言 | Java |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-10-19 |
-| 🔄 最后更新 | 2026-10-26 |
-| 📜 License | MIT |
-
-**简介**：
-A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.
-
-
-
-**Topics**：android-tv, claude-code, google-tv, home-screen, launcher, no-ads, open-source, samsung-tizen, tizen, tmdb, webos
-
----
-
-### 6. HeyPuter/everything
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/HeyPuter/everything](https://github.com/HeyPuter/everything) |
-| ⭐ Stars | 3903 |
-| 🍴 Forks | 486 |
-| 👀 Watchers | 3903 |
-| 📝 Open Issues | 18 |
-| 💻 主语言 | JavaScript |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-10-13 |
-| 🔄 最后更新 | 2026-10-26 |
-| 📜 License | MIT |
-
-**简介**：
-We're rebuilding and open-sourcing the world’s software from scratch.
-
-
-
-**Topics**：adobe, cad, microsoft, office, photoshop, saas, spreadsheet
-
----
-
-### 7. rlaope/oh-my-hermes
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) |
-| ⭐ Stars | 4235 |
-| 🍴 Forks | 320 |
-| 👀 Watchers | 4235 |
-| 📝 Open Issues | 13 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-06-03 |
-| 🔄 最后更新 | 2026-10-26 |
-| 📜 License | MIT |
-
-**简介**：
-The coding intelligence and skills for Hermes Agent ⚚ just install once. then type 'dag-ulw' to be graph engineering master.
-
-
-
-**Topics**：agent, ai, ai-agent, ai-tools, claude-code, codex, hermes-agent, hermes-skill, skills
-
----
-
-### 8. xiaoyang111222/cn-math-taxonomy
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) |
-| ⭐ Stars | 3883 |
-| 🍴 Forks | 953 |
-| 👀 Watchers | 3883 |
-| 📝 Open Issues | 12 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-10-18 |
-| 🔄 最后更新 | 2026-10-26 |
-| 📜 License | NOASSERTION |
-
-**简介**：
-数学（小学到高中）、英语（三年级到高中）、初中物理的知识图谱：1644 个知识点、2403 条先修边、6723 道题，对齐课标，附自适应前置诊断。
-
-
-
-**Topics**：chinese, curriculum, diagnostic, edtech, education, elementary-school, english, high-school, junior-high-school, k12, knowledge-graph, math, mathematics, middle-school, open-data, primary-school
-
----
-
-### 9. JustAResearcher/gpu-unlock-ada
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/JustAResearcher/gpu-unlock-ada](https://github.com/JustAResearcher/gpu-unlock-ada) |
-| ⭐ Stars | 4090 |
-| 🍴 Forks | 533 |
-| 👀 Watchers | 4090 |
-| 📝 Open Issues | 30 |
-| 💻 主语言 | C |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-10-23 |
-| 🔄 最后更新 | 2026-10-27 |
-| 📜 License | GPL-2.0 |
-
-**简介**：
-GPU tensor unlock source for RTX 4090 and experimental RTX 4070 Ti SUPER; firmware generated locally
-
-
-
-**Topics**：-
-
----
-
-### 10. JoasASantos/REA-Prompts
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/JoasASantos/REA-Prompts](https://github.com/JoasASantos/REA-Prompts) |
-| ⭐ Stars | 2901 |
-| 🍴 Forks | 520 |
-| 👀 Watchers | 2901 |
-| 📝 Open Issues | 0 |
-| 💻 主语言 | Batchfile |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-10-19 |
-| 🔄 最后更新 | 2026-10-27 |
-| 📜 License | MIT |
-
-**简介**：
-REAP - Prompts for you to use REA (Reverse Engineer Anything), get the most out of it, and clone or break down any program
-
-
-
-**Topics**：prompt-engineering, rea, reverse-enginnering
-
----
-
-### 11. CopilotKit/OpenBot
+### 1. CopilotKit/OpenBot
 
 | 属性 | 信息 |
 |---|---|
@@ -273,7 +33,7 @@ Open-source AI coworkers that each get a computer of their own: a browser, files
 
 ---
 
-### 12. rddmwmddr/android-ad-cleaner
+### 2. rddmwmddr/android-ad-cleaner
 
 | 属性 | 信息 |
 |---|---|
@@ -297,7 +57,7 @@ Open-source AI coworkers that each get a computer of their own: a browser, files
 
 ---
 
-### 13. QingYunA/answer-me-with-html
+### 3. QingYunA/answer-me-with-html
 
 | 属性 | 信息 |
 |---|---|
@@ -321,7 +81,7 @@ Answer me with HTML — an agent skill that answers hard questions with a one-pa
 
 ---
 
-### 14. anhao/ai-pose-gallery-zh
+### 4. anhao/ai-pose-gallery-zh
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +105,7 @@ Answer me with HTML — an agent skill that answers hard questions with a one-pa
 
 ---
 
-### 15. interplains/Zero-Breach-Toolkit
+### 5. interplains/Zero-Breach-Toolkit
 
 | 属性 | 信息 |
 |---|---|
@@ -369,7 +129,7 @@ Free, open-source, offline checks for traces of known mercenary spyware. Works o
 
 ---
 
-### 16. storytold/craft-anything
+### 6. storytold/craft-anything
 
 | 属性 | 信息 |
 |---|---|
@@ -393,7 +153,7 @@ Craft Anything: understand how any software works, and craft your own.
 
 ---
 
-### 17. deepseek-ai/dsh-superagent-prototype
+### 7. deepseek-ai/dsh-superagent-prototype
 
 | 属性 | 信息 |
 |---|---|
@@ -417,7 +177,7 @@ Towards a More Autonomous Agent System
 
 ---
 
-### 18. ccch1mneyyy/dsh-Go
+### 8. ccch1mneyyy/dsh-Go
 
 | 属性 | 信息 |
 |---|---|
@@ -441,7 +201,7 @@ dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你�
 
 ---
 
-### 19. heydamir/unslop
+### 9. heydamir/unslop
 
 | 属性 | 信息 |
 |---|---|
@@ -465,7 +225,7 @@ A Claude skill that turns vibecoded, AI-looking UI into a designed interface
 
 ---
 
-### 20. zortos293/Lichii
+### 10. zortos293/Lichii
 
 | 属性 | 信息 |
 |---|---|
@@ -489,7 +249,7 @@ VERY experimental Nintendo Switch 2 emulator
 
 ---
 
-### 21. Minireel/HGhub
+### 11. Minireel/HGhub
 
 | 属性 | 信息 |
 |---|---|
@@ -513,7 +273,7 @@ Plug-in media player
 
 ---
 
-### 22. wangzan101/Mika
+### 12. wangzan101/Mika
 
 | 属性 | 信息 |
 |---|---|
@@ -537,7 +297,7 @@ An on-device AI agent for Android that operates apps and the web to get things d
 
 ---
 
-### 23. huamidev/GestaltX
+### 13. huamidev/GestaltX
 
 | 属性 | 信息 |
 |---|---|
@@ -561,7 +321,7 @@ An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device prese
 
 ---
 
-### 24. patch-gg/pixelfx
+### 14. patch-gg/pixelfx
 
 | 属性 | 信息 |
 |---|---|
@@ -585,7 +345,7 @@ An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device prese
 
 ---
 
-### 25. valentderah/totk-pc-recomp
+### 15. valentderah/totk-pc-recomp
 
 | 属性 | 信息 |
 |---|---|
@@ -609,7 +369,7 @@ Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Wind
 
 ---
 
-### 26. KKKKhazix/agent-autoloop
+### 16. KKKKhazix/agent-autoloop
 
 | 属性 | 信息 |
 |---|---|
@@ -633,7 +393,7 @@ Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Wind
 
 ---
 
-### 27. tangerineturtle1/NX2navi
+### 17. tangerineturtle1/NX2navi
 
 | 属性 | 信息 |
 |---|---|
@@ -657,7 +417,7 @@ Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Wind
 
 ---
 
-### 28. JenkinWoo/sheeridVerify
+### 18. JenkinWoo/sheeridVerify
 
 | 属性 | 信息 |
 |---|---|

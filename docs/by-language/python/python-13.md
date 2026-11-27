@@ -1,41 +1,15 @@
 # 💻 Python 热门项目 - 第 13 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2507** 个项目
+共收录 **2508** 个项目
 （第 13/26 页）
 
 ## 项目列表
 
 
-### 1201. google-deepmind/alphafold3
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/google-deepmind/alphafold3](https://github.com/google-deepmind/alphafold3) |
-| ⭐ Stars | 8141 |
-| 🍴 Forks | 1246 |
-| 👀 Watchers | 8141 |
-| 📝 Open Issues | 21 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2024-11-11 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | NOASSERTION |
-
-**简介**：
-AlphaFold 3 inference pipeline.
-
-**中文简介**：
-AlphaFold 3 推理管道。
-
-
-**Topics**：-
-
----
-
-### 1202. detailyang/awesome-cheatsheet
+### 1201. detailyang/awesome-cheatsheet
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ AlphaFold 3 推理管道。
 
 ---
 
-### 1203. iGhibli/iOS-DeviceSupport
+### 1202. iGhibli/iOS-DeviceSupport
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ This repository holds the device support files for the iOS, and I will update it
 
 ---
 
-### 1204. PyQt5/PyQt
+### 1203. PyQt5/PyQt
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ PyQt示例（PyQt各种测试和例子） PyQt4 PyQt5
 
 ---
 
-### 1205. shaxiu/XianyuAutoAgent
+### 1204. shaxiu/XianyuAutoAgent
 
 | 属性 | 信息 |
 |---|---|
@@ -137,7 +111,7 @@ PyQt示例（PyQt各种测试和例子） PyQt4 PyQt5
 
 ---
 
-### 1206. crazyguitar/pysheeet
+### 1205. crazyguitar/pysheeet
 
 | 属性 | 信息 |
 |---|---|
@@ -163,7 +137,7 @@ Python 备忘单
 
 ---
 
-### 1207. PyMySQL/PyMySQL
+### 1206. PyMySQL/PyMySQL
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +163,7 @@ MySQL client library for Python
 
 ---
 
-### 1208. scikit-image/scikit-image
+### 1207. scikit-image/scikit-image
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +189,7 @@ Python 中的图像处理
 
 ---
 
-### 1209. OpenBMB/XAgent
+### 1208. OpenBMB/XAgent
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +215,7 @@ An Autonomous LLM Agent for Complex Task Solving
 
 ---
 
-### 1210. MervinPraison/PraisonAI
+### 1209. MervinPraison/PraisonAI
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +241,7 @@ PraisonAI 🦞 — 雇用 24/7 的人工智能劳动力。停止编写样板文�
 
 ---
 
-### 1211. OpenSPG/KAG
+### 1210. OpenSPG/KAG
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +267,7 @@ KAG是一个基于OpenSPG引擎和LLM的逻辑形式引导推理和检索框架�
 
 ---
 
-### 1212. Rockyzsu/stock
+### 1211. Rockyzsu/stock
 
 | 属性 | 信息 |
 |---|---|
@@ -317,7 +291,7 @@ KAG是一个基于OpenSPG引擎和LLM的逻辑形式引导推理和检索框架�
 
 ---
 
-### 1213. jaywalnut310/vits
+### 1212. jaywalnut310/vits
 
 | 属性 | 信息 |
 |---|---|
@@ -343,7 +317,7 @@ VITS：具有对抗性学习的条件变分自动编码器，用于端到端文�
 
 ---
 
-### 1214. zai-org/CodeGeeX
+### 1213. zai-org/CodeGeeX
 
 | 属性 | 信息 |
 |---|---|
@@ -369,7 +343,7 @@ CodeGeeX：开放的多语言代码生成模型（KDD 2023）
 
 ---
 
-### 1215. PaddlePaddle/PaddleGAN
+### 1214. PaddlePaddle/PaddleGAN
 
 | 属性 | 信息 |
 |---|---|
@@ -395,7 +369,7 @@ PaddlePaddle GAN 库，包括很多有趣的应用程序，如一阶运动传输
 
 ---
 
-### 1216. droidrun/mobilerun
+### 1215. droidrun/mobilerun
 
 | 属性 | 信息 |
 |---|---|
@@ -421,7 +395,7 @@ Automate your mobile devices with natural language commands - an LLM agnostic mo
 
 ---
 
-### 1217. vastsa/FileCodeBox
+### 1216. vastsa/FileCodeBox
 
 | 属性 | 信息 |
 |---|---|
@@ -447,7 +421,7 @@ Automate your mobile devices with natural language commands - an LLM agnostic mo
 
 ---
 
-### 1218. django-oscar/django-oscar
+### 1217. django-oscar/django-oscar
 
 | 属性 | 信息 |
 |---|---|
@@ -473,7 +447,7 @@ Django 领域驱动的电子商务
 
 ---
 
-### 1219. google/diff-match-patch
+### 1218. google/diff-match-patch
 
 | 属性 | 信息 |
 |---|---|
@@ -499,7 +473,7 @@ Diff Match Patch 是一个处理纯文本的多种语言的高性能库。
 
 ---
 
-### 1220. apenwarr/sshuttle
+### 1219. apenwarr/sshuttle
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +499,7 @@ Wrong project!  You should head over to http://github.com/sshuttle/sshuttle
 
 ---
 
-### 1221. taobao/nginx-book
+### 1220. taobao/nginx-book
 
 | 属性 | 信息 |
 |---|---|
@@ -549,7 +523,7 @@ Nginx开发从入门到精通
 
 ---
 
-### 1222. facebookresearch/DiT
+### 1221. facebookresearch/DiT
 
 | 属性 | 信息 |
 |---|---|
@@ -575,7 +549,7 @@ Official PyTorch Implementation of "Scalable Diffusion Models with Transformers"
 
 ---
 
-### 1223. open-mmlab/mmpose
+### 1222. open-mmlab/mmpose
 
 | 属性 | 信息 |
 |---|---|
@@ -601,7 +575,7 @@ OpenMMLab 姿势估计工具箱和基准。
 
 ---
 
-### 1224. PaddlePaddle/ERNIE
+### 1223. PaddlePaddle/ERNIE
 
 | 属性 | 信息 |
 |---|---|
@@ -627,7 +601,7 @@ ERNIE 4.5 和 ERNIEKit 的官方存储库——其基于 PaddlePaddle 的工业�
 
 ---
 
-### 1225. r0ysue/r0capture
+### 1224. r0ysue/r0capture
 
 | 属性 | 信息 |
 |---|---|
@@ -651,7 +625,7 @@ ERNIE 4.5 和 ERNIEKit 的官方存储库——其基于 PaddlePaddle 的工业�
 
 ---
 
-### 1226. openai/parameter-golf
+### 1225. openai/parameter-golf
 
 | 属性 | 信息 |
 |---|---|
@@ -677,7 +651,7 @@ Train the smallest LM you can that fits in 16MB. Best model wins!
 
 ---
 
-### 1227. axi0mX/ipwndfu
+### 1226. axi0mX/ipwndfu
 
 | 属性 | 信息 |
 |---|---|
@@ -703,7 +677,7 @@ open-source jailbreaking tool for many iOS devices
 
 ---
 
-### 1228. mps-youtube/yewtube
+### 1227. mps-youtube/yewtube
 
 | 属性 | 信息 |
 |---|---|
@@ -729,7 +703,7 @@ yewtube 是从 mps-youtube 分叉出来的，是一个基于终端的 YouTube �
 
 ---
 
-### 1229. zubair-trabzada/geo-seo-claude
+### 1228. zubair-trabzada/geo-seo-claude
 
 | 属性 | 信息 |
 |---|---|
@@ -755,7 +729,7 @@ Claude Code 的 GEO-first SEO 技能。适用于任何网站的全面人工智�
 
 ---
 
-### 1230. HKUDS/ClawWork
+### 1229. HKUDS/ClawWork
 
 | 属性 | 信息 |
 |---|---|
@@ -781,7 +755,7 @@ Claude Code 的 GEO-first SEO 技能。适用于任何网站的全面人工智�
 
 ---
 
-### 1231. Linzaer/Ultra-Light-Fast-Generic-Face-Detector-1MB
+### 1230. Linzaer/Ultra-Light-Fast-Generic-Face-Detector-1MB
 
 | 属性 | 信息 |
 |---|---|
@@ -807,7 +781,7 @@ Claude Code 的 GEO-first SEO 技能。适用于任何网站的全面人工智�
 
 ---
 
-### 1232. MingchaoZhu/DeepLearning
+### 1231. MingchaoZhu/DeepLearning
 
 | 属性 | 信息 |
 |---|---|
@@ -831,7 +805,7 @@ Python for《Deep Learning》，该书为《深度学习》(花书) 数学推导
 
 ---
 
-### 1233. OptimalScale/LMFlow
+### 1232. OptimalScale/LMFlow
 
 | 属性 | 信息 |
 |---|---|
@@ -857,7 +831,7 @@ An Extensible Toolkit for Finetuning and Inference of Large Foundation Models. L
 
 ---
 
-### 1234. httpie/http-prompt
+### 1233. httpie/http-prompt
 
 | 属性 | 信息 |
 |---|---|
@@ -883,7 +857,7 @@ An interactive command-line HTTP and API testing client built on top of HTTPie f
 
 ---
 
-### 1235. saulpw/visidata
+### 1234. saulpw/visidata
 
 | 属性 | 信息 |
 |---|---|
@@ -909,7 +883,7 @@ A terminal spreadsheet multitool for discovering and arranging data
 
 ---
 
-### 1236. lipku/LiveTalking
+### 1235. lipku/LiveTalking
 
 | 属性 | 信息 |
 |---|---|
@@ -935,7 +909,7 @@ Real time interactive streaming digital human
 
 ---
 
-### 1237. jiji262/douyin-downloader
+### 1236. jiji262/douyin-downloader
 
 | 属性 | 信息 |
 |---|---|
@@ -961,7 +935,7 @@ A practical Douyin downloader for both single-item and profile batch downloads, 
 
 ---
 
-### 1238. dylanaraps/pywal
+### 1237. dylanaraps/pywal
 
 | 属性 | 信息 |
 |---|---|
@@ -987,7 +961,7 @@ A practical Douyin downloader for both single-item and profile batch downloads, 
 
 ---
 
-### 1239. funstory-ai/BabelDOC
+### 1238. funstory-ai/BabelDOC
 
 | 属性 | 信息 |
 |---|---|
@@ -1013,7 +987,7 @@ Yet Another Document Translator
 
 ---
 
-### 1240. EleutherAI/gpt-neo
+### 1239. EleutherAI/gpt-neo
 
 | 属性 | 信息 |
 |---|---|
@@ -1039,7 +1013,7 @@ An implementation of model parallel GPT-2 and GPT-3-style models using the mesh-
 
 ---
 
-### 1241. yenchenlin/DeepLearningFlappyBird
+### 1240. yenchenlin/DeepLearningFlappyBird
 
 | 属性 | 信息 |
 |---|---|
@@ -1065,7 +1039,7 @@ Flappy Bird hack using Deep Reinforcement Learning (Deep Q-learning).
 
 ---
 
-### 1242. LuckyOne7777/LLM-Trading-Lab
+### 1241. LuckyOne7777/LLM-Trading-Lab
 
 | 属性 | 信息 |
 |---|---|
@@ -1091,7 +1065,7 @@ This repo powers my experiment where ChatGPT manages a real-money micro-cap stoc
 
 ---
 
-### 1243. rommapp/romm
+### 1242. rommapp/romm
 
 | 属性 | 信息 |
 |---|---|
@@ -1117,7 +1091,7 @@ A beautiful, powerful, self-hosted rom manager and player.
 
 ---
 
-### 1244. HypothesisWorks/hypothesis
+### 1243. HypothesisWorks/hypothesis
 
 | 属性 | 信息 |
 |---|---|
@@ -1143,7 +1117,7 @@ Python 基于属性的测试库
 
 ---
 
-### 1245. pwr-Solaar/Solaar
+### 1244. pwr-Solaar/Solaar
 
 | 属性 | 信息 |
 |---|---|
@@ -1169,7 +1143,7 @@ Linux device manager for Logitech devices
 
 ---
 
-### 1246. py-why/dowhy
+### 1245. py-why/dowhy
 
 | 属性 | 信息 |
 |---|---|
@@ -1195,7 +1169,7 @@ DoWhy 是一个用于因果推理的 Python 库，支持因果假设的显式建
 
 ---
 
-### 1247. docker/docker-py
+### 1246. docker/docker-py
 
 | 属性 | 信息 |
 |---|---|
@@ -1221,7 +1195,7 @@ A Python library for the Docker Engine API
 
 ---
 
-### 1248. skywind3000/ECDICT
+### 1247. skywind3000/ECDICT
 
 | 属性 | 信息 |
 |---|---|
@@ -1247,7 +1221,7 @@ Free English to Chinese Dictionary Database
 
 ---
 
-### 1249. tensorlayer/TensorLayer
+### 1248. tensorlayer/TensorLayer
 
 | 属性 | 信息 |
 |---|---|
@@ -1273,7 +1247,7 @@ Deep Learning and Reinforcement Learning Library for Scientists and Engineers
 
 ---
 
-### 1250. theskumar/python-dotenv
+### 1249. theskumar/python-dotenv
 
 | 属性 | 信息 |
 |---|---|
@@ -1299,7 +1273,7 @@ Reads key-value pairs from a .env file and can set them as environment variables
 
 ---
 
-### 1251. microsoft/TRELLIS.2
+### 1250. microsoft/TRELLIS.2
 
 | 属性 | 信息 |
 |---|---|
@@ -1325,7 +1299,7 @@ Native and Compact Structured Latents for 3D Generation
 
 ---
 
-### 1252. hacs/integration
+### 1251. hacs/integration
 
 | 属性 | 信息 |
 |---|---|
@@ -1351,7 +1325,7 @@ HACS 为您提供了强大的 UI 来处理您所有自定义需求的下载。
 
 ---
 
-### 1253. FunAudioLLM/SenseVoice
+### 1252. FunAudioLLM/SenseVoice
 
 | 属性 | 信息 |
 |---|---|
@@ -1377,7 +1351,7 @@ Multilingual speech understanding: ASR + emotion recognition + audio event detec
 
 ---
 
-### 1254. lastmile-ai/mcp-agent
+### 1253. lastmile-ai/mcp-agent
 
 | 属性 | 信息 |
 |---|---|
@@ -1403,7 +1377,7 @@ Build effective agents using Model Context Protocol and simple workflow patterns
 
 ---
 
-### 1255. lucidrains/imagen-pytorch
+### 1254. lucidrains/imagen-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -1429,7 +1403,7 @@ Implementation of Imagen, Google's Text-to-Image Neural Network, in Pytorch
 
 ---
 
-### 1256. netease-youdao/EmotiVoice
+### 1255. netease-youdao/EmotiVoice
 
 | 属性 | 信息 |
 |---|---|
@@ -1455,7 +1429,7 @@ EmotiVoice 😊：多语音和提示控制的 TTS 引擎
 
 ---
 
-### 1257. mouredev/retos-programacion-2023
+### 1256. mouredev/retos-programacion-2023
 
 | 属性 | 信息 |
 |---|---|
@@ -1481,7 +1455,7 @@ Ejercicios de código semanales en 2023 de la comunidad MoureDev para practicar 
 
 ---
 
-### 1258. meta-llama/llama-models
+### 1257. meta-llama/llama-models
 
 | 属性 | 信息 |
 |---|---|
@@ -1507,7 +1481,7 @@ Utilities intended for use with Llama models.
 
 ---
 
-### 1259. jackvale/rectg
+### 1258. jackvale/rectg
 
 | 属性 | 信息 |
 |---|---|
@@ -1531,7 +1505,7 @@ Telegram 中文频道、群组与机器人精选索引，结合自动化抓取�
 
 ---
 
-### 1260. mopidy/mopidy
+### 1259. mopidy/mopidy
 
 | 属性 | 信息 |
 |---|---|
@@ -1557,7 +1531,7 @@ Mopidy 是一个用 Python 编写的可扩展音乐服务器
 
 ---
 
-### 1261. guchangan1/All-Defense-Tool
+### 1260. guchangan1/All-Defense-Tool
 
 | 属性 | 信息 |
 |---|---|
@@ -1581,7 +1555,7 @@ Mopidy 是一个用 Python 编写的可扩展音乐服务器
 
 ---
 
-### 1262. boto/boto
+### 1261. boto/boto
 
 | 属性 | 信息 |
 |---|---|
@@ -1607,7 +1581,7 @@ For the latest version of boto, see https://github.com/boto/boto3 -- Python inte
 
 ---
 
-### 1263. timschneeb/awesome-shizuku
+### 1262. timschneeb/awesome-shizuku
 
 | 属性 | 信息 |
 |---|---|
@@ -1633,7 +1607,7 @@ Curated list of awesome Android apps making use of Shizuku
 
 ---
 
-### 1264. brokermr810/QuantDinger
+### 1263. brokermr810/QuantDinger
 
 | 属性 | 信息 |
 |---|---|
@@ -1659,7 +1633,7 @@ AI quantitative trading platform for crypto, stocks, and forex with backtesting,
 
 ---
 
-### 1265. itcharge/AlgoNote
+### 1264. itcharge/AlgoNote
 
 | 属性 | 信息 |
 |---|---|
@@ -1683,7 +1657,7 @@ AI quantitative trading platform for crypto, stocks, and forex with backtesting,
 
 ---
 
-### 1266. pydantic/FastUI
+### 1265. pydantic/FastUI
 
 | 属性 | 信息 |
 |---|---|
@@ -1709,7 +1683,7 @@ Build better UIs faster.
 
 ---
 
-### 1267. baowenbo/DAIN
+### 1266. baowenbo/DAIN
 
 | 属性 | 信息 |
 |---|---|
@@ -1735,7 +1709,7 @@ Depth-Aware Video Frame Interpolation (CVPR 2019)
 
 ---
 
-### 1268. google/trax
+### 1267. google/trax
 
 | 属性 | 信息 |
 |---|---|
@@ -1761,7 +1735,7 @@ Trax — 代码清晰、速度快的深度学习
 
 ---
 
-### 1269. bitsandbytes-foundation/bitsandbytes
+### 1268. bitsandbytes-foundation/bitsandbytes
 
 | 属性 | 信息 |
 |---|---|
@@ -1787,7 +1761,7 @@ Accessible large language models via k-bit quantization for PyTorch.
 
 ---
 
-### 1270. NVIDIA/garak
+### 1269. NVIDIA/garak
 
 | 属性 | 信息 |
 |---|---|
@@ -1813,7 +1787,7 @@ LLM漏洞扫描器
 
 ---
 
-### 1271. CASIA-LMC-Lab/FastSAM
+### 1270. CASIA-LMC-Lab/FastSAM
 
 | 属性 | 信息 |
 |---|---|
@@ -1839,7 +1813,7 @@ Fast Segment Anything
 
 ---
 
-### 1272. PantsuDango/Dango-Translator
+### 1271. PantsuDango/Dango-Translator
 
 | 属性 | 信息 |
 |---|---|
@@ -1863,7 +1837,7 @@ Fast Segment Anything
 
 ---
 
-### 1273. lmcinnes/umap
+### 1272. lmcinnes/umap
 
 | 属性 | 信息 |
 |---|---|
@@ -1889,7 +1863,7 @@ Uniform Manifold Approximation and Projection
 
 ---
 
-### 1274. apple/ml-ferret
+### 1273. apple/ml-ferret
 
 | 属性 | 信息 |
 |---|---|
@@ -1913,7 +1887,7 @@ Uniform Manifold Approximation and Projection
 
 ---
 
-### 1275. Azure/azure-cli
+### 1274. Azure/azure-cli
 
 | 属性 | 信息 |
 |---|---|
@@ -1939,7 +1913,7 @@ Azure 命令行界面
 
 ---
 
-### 1276. LearningCircuit/local-deep-research
+### 1275. LearningCircuit/local-deep-research
 
 | 属性 | 信息 |
 |---|---|
@@ -1965,7 +1939,7 @@ SimpleQA 上约为 95%（例如 3090 上的 Qwen3.6-27B）。支持所有本地�
 
 ---
 
-### 1277. DepthAnything/Depth-Anything-V2
+### 1276. DepthAnything/Depth-Anything-V2
 
 | 属性 | 信息 |
 |---|---|
@@ -1991,7 +1965,7 @@ SimpleQA 上约为 95%（例如 3090 上的 Qwen3.6-27B）。支持所有本地�
 
 ---
 
-### 1278. 1adrianb/face-alignment
+### 1277. 1adrianb/face-alignment
 
 | 属性 | 信息 |
 |---|---|
@@ -2017,7 +1991,7 @@ SimpleQA 上约为 95%（例如 3090 上的 Qwen3.6-27B）。支持所有本地�
 
 ---
 
-### 1279. hhyo/Archery
+### 1278. hhyo/Archery
 
 | 属性 | 信息 |
 |---|---|
@@ -2041,7 +2015,7 @@ SQL 审核查询平台
 
 ---
 
-### 1280. vaexio/vaex
+### 1279. vaexio/vaex
 
 | 属性 | 信息 |
 |---|---|
@@ -2067,7 +2041,7 @@ Out-of-Core hybrid Apache Arrow/NumPy DataFrame for Python, ML, visualization an
 
 ---
 
-### 1281. graphql-python/graphene
+### 1280. graphql-python/graphene
 
 | 属性 | 信息 |
 |---|---|
@@ -2093,7 +2067,7 @@ Python 的 GraphQL 框架
 
 ---
 
-### 1282. dennybritz/cnn-text-classification-tf
+### 1281. dennybritz/cnn-text-classification-tf
 
 | 属性 | 信息 |
 |---|---|
@@ -2119,7 +2093,7 @@ Tensorflow 中用于文本分类的卷积神经网络
 
 ---
 
-### 1283. hust-open-atom-club/linux-insides-zh
+### 1282. hust-open-atom-club/linux-insides-zh
 
 | 属性 | 信息 |
 |---|---|
@@ -2143,7 +2117,7 @@ Linux 内核揭秘
 
 ---
 
-### 1284. nccgroup/ScoutSuite
+### 1283. nccgroup/ScoutSuite
 
 | 属性 | 信息 |
 |---|---|
@@ -2169,7 +2143,7 @@ Multi-Cloud Security Auditing Tool
 
 ---
 
-### 1285. apple/ml-sharp
+### 1284. apple/ml-sharp
 
 | 属性 | 信息 |
 |---|---|
@@ -2195,7 +2169,7 @@ Sharp Monocular View Synthesis in Less Than a Second
 
 ---
 
-### 1286. kuangliu/pytorch-cifar
+### 1285. kuangliu/pytorch-cifar
 
 | 属性 | 信息 |
 |---|---|
@@ -2221,7 +2195,7 @@ Sharp Monocular View Synthesis in Less Than a Second
 
 ---
 
-### 1287. hugsy/gef
+### 1286. hugsy/gef
 
 | 属性 | 信息 |
 |---|---|
@@ -2247,7 +2221,7 @@ GEF（GDB 增强功能）- GDB 的现代体验，为 Linux 上的漏洞开发人
 
 ---
 
-### 1288. archlinux/archinstall
+### 1287. archlinux/archinstall
 
 | 属性 | 信息 |
 |---|---|
@@ -2273,7 +2247,7 @@ Arch Linux 安装程序 - 引导、模板等。
 
 ---
 
-### 1289. jingyaogong/minimind-v
+### 1288. jingyaogong/minimind-v
 
 | 属性 | 信息 |
 |---|---|
@@ -2299,7 +2273,7 @@ Arch Linux 安装程序 - 引导、模板等。
 
 ---
 
-### 1290. pdm-project/pdm
+### 1289. pdm-project/pdm
 
 | 属性 | 信息 |
 |---|---|
@@ -2325,7 +2299,7 @@ A modern Python package and dependency manager supporting the latest PEP standar
 
 ---
 
-### 1291. jessevig/bertviz
+### 1290. jessevig/bertviz
 
 | 属性 | 信息 |
 |---|---|
@@ -2351,7 +2325,7 @@ BertViz：可视化 Transformer 模型中的注意力
 
 ---
 
-### 1292. mvdctop/Movie_Data_Capture
+### 1291. mvdctop/Movie_Data_Capture
 
 | 属性 | 信息 |
 |---|---|
@@ -2377,7 +2351,7 @@ Local Movies Organizer
 
 ---
 
-### 1293. AntixK/PyTorch-VAE
+### 1292. AntixK/PyTorch-VAE
 
 | 属性 | 信息 |
 |---|---|
@@ -2403,7 +2377,7 @@ PyTorch 中的变分自编码器 (VAE) 集合。
 
 ---
 
-### 1294. pallets/werkzeug
+### 1293. pallets/werkzeug
 
 | 属性 | 信息 |
 |---|---|
@@ -2429,7 +2403,7 @@ The comprehensive WSGI web application library.
 
 ---
 
-### 1295. firerpa/lamda
+### 1294. firerpa/lamda
 
 | 属性 | 信息 |
 |---|---|
@@ -2455,7 +2429,7 @@ The comprehensive WSGI web application library.
 
 ---
 
-### 1296. acantril/learn-cantrill-io-labs
+### 1295. acantril/learn-cantrill-io-labs
 
 | 属性 | 信息 |
 |---|---|
@@ -2481,7 +2455,7 @@ learn.cantrill.io 课程的标准和高级演示
 
 ---
 
-### 1297. mesonbuild/meson
+### 1296. mesonbuild/meson
 
 | 属性 | 信息 |
 |---|---|
@@ -2507,7 +2481,7 @@ The Meson Build System
 
 ---
 
-### 1298. Python3WebSpider/ProxyPool
+### 1297. Python3WebSpider/ProxyPool
 
 | 属性 | 信息 |
 |---|---|
@@ -2533,7 +2507,7 @@ An Efficient ProxyPool with Getter, Tester and Server
 
 ---
 
-### 1299. Kaggle/kaggle-cli
+### 1298. Kaggle/kaggle-cli
 
 | 属性 | 信息 |
 |---|---|
@@ -2559,7 +2533,7 @@ Official Kaggle CLI
 
 ---
 
-### 1300. chengaopan/AutoMergePublicNodes
+### 1299. chengaopan/AutoMergePublicNodes
 
 | 属性 | 信息 |
 |---|---|
@@ -2577,6 +2551,32 @@ Official Kaggle CLI
 **简介**：
 自动抓取合并互联网上的公开节点。 🚀 免费节点,🚀免费节点订阅,🚀v2ray免费节点,ssr免费节点订阅,clash免费节点订阅,免费梯子,免费翻墙,免费科学上网,免费ss/v2ray/trojan/clash节点,谷歌商店,翻墙梯子
 
+
+
+**Topics**：-
+
+---
+
+### 1300. yandex/gixy
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/yandex/gixy](https://github.com/yandex/gixy) |
+| ⭐ Stars | 8566 |
+| 🍴 Forks | 451 |
+| 👀 Watchers | 8566 |
+| 📝 Open Issues | 58 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2017-03-15 |
+| 🔄 最后更新 | 2026-06-05 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+Nginx configuration static analyzer
+
+**中文简介**：
+Nginx 配置静态分析器
 
 
 **Topics**：-

@@ -1,41 +1,15 @@
 # 💻 Python 热门项目 - 第 4 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2507** 个项目
+共收录 **2508** 个项目
 （第 4/26 页）
 
 ## 项目列表
 
 
-### 301. Vision-CAIR/MiniGPT-4
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/Vision-CAIR/MiniGPT-4](https://github.com/Vision-CAIR/MiniGPT-4) |
-| ⭐ Stars | 25687 |
-| 🍴 Forks | 2892 |
-| 👀 Watchers | 25687 |
-| 📝 Open Issues | 376 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2023-04-15 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | BSD-3-Clause |
-
-**简介**：
-Open-sourced codes for MiniGPT-4 and MiniGPT-v2 (https://minigpt-4.github.io, https://minigpt-v2.github.io/)
-
-**中文简介**：
-MiniGPT-4 和 MiniGPT-v2 的开源代码（https://minigpt-4.github.io、https://minigpt-v2.github.io/）
-
-
-**Topics**：-
-
----
-
-### 302. resemble-ai/chatterbox
+### 301. resemble-ai/chatterbox
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ SoTA 开源 TTS
 
 ---
 
-### 303. huggingface/open-r1
+### 302. huggingface/open-r1
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ DeepSeek-R1全开放复刻
 
 ---
 
-### 304. pyg-team/pytorch_geometric
+### 303. pyg-team/pytorch_geometric
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ PyTorch 的图神经网络库
 
 ---
 
-### 305. Vonng/ddia
+### 304. Vonng/ddia
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ PyTorch 的图神经网络库
 
 ---
 
-### 306. HKUDS/DeepTutor
+### 305. HKUDS/DeepTutor
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ DeepTutor：代理原生、开源的个性化辅导。 https://deeptutor.info/�
 
 ---
 
-### 307. microsoft/cascadia-code
+### 306. microsoft/cascadia-code
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ This is a fun, new monospaced font that includes programming ligatures and is de
 
 ---
 
-### 308. karpathy/minGPT
+### 307. karpathy/minGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +191,7 @@ OpenAI GPT（生成式预训练变压器）训练的最小 PyTorch 重新实现
 
 ---
 
-### 309. harvard-edge/cs249r_book
+### 308. harvard-edge/cs249r_book
 
 | 属性 | 信息 |
 |---|---|
@@ -243,7 +217,7 @@ Machine Learning Systems
 
 ---
 
-### 310. mementum/backtrader
+### 309. mementum/backtrader
 
 | 属性 | 信息 |
 |---|---|
@@ -269,7 +243,7 @@ Python Backtesting library for trading strategies
 
 ---
 
-### 311. haotian-liu/LLaVA
+### 310. haotian-liu/LLaVA
 
 | 属性 | 信息 |
 |---|---|
@@ -295,7 +269,7 @@ Python Backtesting library for trading strategies
 
 ---
 
-### 312. langchain-ai/deepagents
+### 311. langchain-ai/deepagents
 
 | 属性 | 信息 |
 |---|---|
@@ -321,7 +295,7 @@ The batteries-included agent harness.
 
 ---
 
-### 313. airbytehq/airbyte
+### 312. airbytehq/airbyte
 
 | 属性 | 信息 |
 |---|---|
@@ -347,7 +321,7 @@ ELT 管道和 AI 代理的开源数据移动 - 从 API、数据库和文件到�
 
 ---
 
-### 314. kovidgoyal/calibre
+### 313. kovidgoyal/calibre
 
 | 属性 | 信息 |
 |---|---|
@@ -373,7 +347,7 @@ calibre 电子书管理器的官方源代码存储库
 
 ---
 
-### 315. ranaroussi/yfinance
+### 314. ranaroussi/yfinance
 
 | 属性 | 信息 |
 |---|---|
@@ -399,7 +373,7 @@ Download market data from Yahoo! Finance's API
 
 ---
 
-### 316. ungoogled-software/ungoogled-chromium
+### 315. ungoogled-software/ungoogled-chromium
 
 | 属性 | 信息 |
 |---|---|
@@ -425,7 +399,7 @@ Google Chromium, sans integration with Google
 
 ---
 
-### 317. Cinnamon/kotaemon
+### 316. Cinnamon/kotaemon
 
 | 属性 | 信息 |
 |---|---|
@@ -451,7 +425,7 @@ An open-source RAG-based tool for chatting with your documents.
 
 ---
 
-### 318. PrefectHQ/fastmcp
+### 317. PrefectHQ/fastmcp
 
 | 属性 | 信息 |
 |---|---|
@@ -477,7 +451,7 @@ An open-source RAG-based tool for chatting with your documents.
 
 ---
 
-### 319. OpenBMB/MiniCPM-V
+### 318. OpenBMB/MiniCPM-V
 
 | 属性 | 信息 |
 |---|---|
@@ -503,7 +477,7 @@ A Pocket-Sized MLLM for Ultra-Efficient Image and Video Understanding on Your Ph
 
 ---
 
-### 320. black-forest-labs/flux
+### 319. black-forest-labs/flux
 
 | 属性 | 信息 |
 |---|---|
@@ -529,7 +503,7 @@ FLUX.1 模型的官方推理存储库
 
 ---
 
-### 321. modelcontextprotocol/python-sdk
+### 320. modelcontextprotocol/python-sdk
 
 | 属性 | 信息 |
 |---|---|
@@ -555,7 +529,7 @@ The official Python SDK for Model Context Protocol servers and clients
 
 ---
 
-### 322. spotDL/spotify-downloader
+### 321. spotDL/spotify-downloader
 
 | 属性 | 信息 |
 |---|---|
@@ -581,7 +555,7 @@ Download your Spotify playlists and songs along with album art and metadata (fro
 
 ---
 
-### 323. cookiecutter/cookiecutter
+### 322. cookiecutter/cookiecutter
 
 | 属性 | 信息 |
 |---|---|
@@ -607,7 +581,7 @@ A cross-platform command-line utility that creates projects from cookiecutters (
 
 ---
 
-### 324. Dao-AILab/flash-attention
+### 323. Dao-AILab/flash-attention
 
 | 属性 | 信息 |
 |---|---|
@@ -633,7 +607,7 @@ Fast and memory-efficient exact attention
 
 ---
 
-### 325. microsoft/JARVIS
+### 324. microsoft/JARVIS
 
 | 属性 | 信息 |
 |---|---|
@@ -659,7 +633,7 @@ JARVIS，一个将LLM与机器学习社区联系起来的系统。论文：https
 
 ---
 
-### 326. subframe7536/maple-font
+### 325. subframe7536/maple-font
 
 | 属性 | 信息 |
 |---|---|
@@ -685,7 +659,7 @@ Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Fon
 
 ---
 
-### 327. volcengine/OpenViking
+### 326. volcengine/OpenViking
 
 | 属性 | 信息 |
 |---|---|
@@ -711,7 +685,7 @@ OpenViking是一个专门为AI Agent（例如openclaw）设计的开源上下文
 
 ---
 
-### 328. sebastianruder/NLP-progress
+### 327. sebastianruder/NLP-progress
 
 | 属性 | 信息 |
 |---|---|
@@ -737,7 +711,7 @@ Repository to track the progress in Natural Language Processing (NLP), including
 
 ---
 
-### 329. RasaHQ/rasa
+### 328. RasaHQ/rasa
 
 | 属性 | 信息 |
 |---|---|
@@ -763,7 +737,7 @@ Repository to track the progress in Natural Language Processing (NLP), including
 
 ---
 
-### 330. hugohe3/ppt-master
+### 329. hugohe3/ppt-master
 
 | 属性 | 信息 |
 |---|---|
@@ -789,7 +763,7 @@ AI 从任何文档生成真实的、可编辑的 PowerPoint — 原生形状和�
 
 ---
 
-### 331. Jack-Cherish/python-spider
+### 330. Jack-Cherish/python-spider
 
 | 属性 | 信息 |
 |---|---|
@@ -813,7 +787,7 @@ AI 从任何文档生成真实的、可编辑的 PowerPoint — 原生形状和�
 
 ---
 
-### 332. pypa/pipenv
+### 331. pypa/pipenv
 
 | 属性 | 信息 |
 |---|---|
@@ -839,7 +813,7 @@ AI 从任何文档生成真实的、可编辑的 PowerPoint — 原生形状和�
 
 ---
 
-### 333. Anjok07/ultimatevocalremovergui
+### 332. Anjok07/ultimatevocalremovergui
 
 | 属性 | 信息 |
 |---|---|
@@ -865,7 +839,7 @@ AI 从任何文档生成真实的、可编辑的 PowerPoint — 原生形状和�
 
 ---
 
-### 334. alchaincyf/nuwa-skill
+### 333. alchaincyf/nuwa-skill
 
 | 属性 | 信息 |
 |---|---|
@@ -889,7 +863,7 @@ AI 从任何文档生成真实的、可编辑的 PowerPoint — 原生形状和�
 
 ---
 
-### 335. pytorch/vision
+### 334. pytorch/vision
 
 | 属性 | 信息 |
 |---|---|
@@ -915,7 +889,7 @@ Datasets, Transforms and Models specific to Computer Vision
 
 ---
 
-### 336. deepseek-ai/DeepSeek-Coder
+### 335. deepseek-ai/DeepSeek-Coder
 
 | 属性 | 信息 |
 |---|---|
@@ -941,7 +915,7 @@ DeepSeek Coder：让代码自己编写
 
 ---
 
-### 337. plotly/dash
+### 336. plotly/dash
 
 | 属性 | 信息 |
 |---|---|
@@ -967,7 +941,7 @@ Data Apps & Dashboards for Python. No JavaScript Required.
 
 ---
 
-### 338. verl-project/verl
+### 337. verl-project/verl
 
 | 属性 | 信息 |
 |---|---|
@@ -993,7 +967,7 @@ verl/HybridFlow：灵活高效的 RL 训练后框架
 
 ---
 
-### 339. oraios/serena
+### 338. oraios/serena
 
 | 属性 | 信息 |
 |---|---|
@@ -1019,7 +993,7 @@ A powerful MCP toolkit for coding, providing semantic retrieval and editing capa
 
 ---
 
-### 340. p-e-w/heretic
+### 339. p-e-w/heretic
 
 | 属性 | 信息 |
 |---|---|
@@ -1045,7 +1019,7 @@ Fully automatic censorship removal for language models
 
 ---
 
-### 341. mnielsen/neural-networks-and-deep-learning
+### 340. mnielsen/neural-networks-and-deep-learning
 
 | 属性 | 信息 |
 |---|---|
@@ -1071,7 +1045,7 @@ Code samples for my book "Neural Networks and Deep Learning"
 
 ---
 
-### 342. serengil/deepface
+### 341. serengil/deepface
 
 | 属性 | 信息 |
 |---|---|
@@ -1097,7 +1071,7 @@ Python 的轻量级人脸识别和面部属性分析（年龄、性别、情绪�
 
 ---
 
-### 343. wistbean/learn_python3_spider
+### 342. wistbean/learn_python3_spider
 
 | 属性 | 信息 |
 |---|---|
@@ -1121,7 +1095,7 @@ python爬虫教程系列、从0到1学习python爬虫，包括浏览器抓包，
 
 ---
 
-### 344. Python-World/python-mini-projects
+### 343. Python-World/python-mini-projects
 
 | 属性 | 信息 |
 |---|---|
@@ -1147,7 +1121,7 @@ A collection of simple python mini projects to enhance your python skills
 
 ---
 
-### 345. CloakHQ/CloakBrowser
+### 344. CloakHQ/CloakBrowser
 
 | 属性 | 信息 |
 |---|---|
@@ -1173,7 +1147,7 @@ Stealth Chromium 通过了所有机器人检测测试。使用源级指纹补丁
 
 ---
 
-### 346. timqian/chinese-independent-blogs
+### 345. timqian/chinese-independent-blogs
 
 | 属性 | 信息 |
 |---|---|
@@ -1197,7 +1171,7 @@ Stealth Chromium 通过了所有机器人检测测试。使用源级指纹补丁
 
 ---
 
-### 347. vanna-ai/vanna
+### 346. vanna-ai/vanna
 
 | 属性 | 信息 |
 |---|---|
@@ -1223,7 +1197,7 @@ Stealth Chromium 通过了所有机器人检测测试。使用源级指纹补丁
 
 ---
 
-### 348. sinaptik-ai/pandas-ai
+### 347. sinaptik-ai/pandas-ai
 
 | 属性 | 信息 |
 |---|---|
@@ -1249,7 +1223,7 @@ Chat with your database or your datalake (SQL, CSV, parquet). PandasAI makes dat
 
 ---
 
-### 349. graphdeco-inria/gaussian-splatting
+### 348. graphdeco-inria/gaussian-splatting
 
 | 属性 | 信息 |
 |---|---|
@@ -1275,7 +1249,7 @@ Original reference implementation of "3D Gaussian Splatting for Real-Time Radian
 
 ---
 
-### 350. quantopian/zipline
+### 349. quantopian/zipline
 
 | 属性 | 信息 |
 |---|---|
@@ -1301,7 +1275,7 @@ Zipline，Python 算法交易库
 
 ---
 
-### 351. Sanster/IOPaint
+### 350. Sanster/IOPaint
 
 | 属性 | 信息 |
 |---|---|
@@ -1327,7 +1301,7 @@ Image inpainting tool powered by SOTA AI Model. Remove any unwanted object, defe
 
 ---
 
-### 352. letta-ai/letta
+### 351. letta-ai/letta
 
 | 属性 | 信息 |
 |---|---|
@@ -1353,7 +1327,7 @@ Letta 是构建有状态代理的平台：具有高级记忆的人工智能，�
 
 ---
 
-### 353. wagtail/wagtail
+### 352. wagtail/wagtail
 
 | 属性 | 信息 |
 |---|---|
@@ -1379,7 +1353,7 @@ A Django content management system focused on flexibility and user experience
 
 ---
 
-### 354. facebook/prophet
+### 353. facebook/prophet
 
 | 属性 | 信息 |
 |---|---|
@@ -1405,7 +1379,7 @@ Tool for producing high quality forecasts for time series data that has multiple
 
 ---
 
-### 355. danielgatis/rembg
+### 354. danielgatis/rembg
 
 | 属性 | 信息 |
 |---|---|
@@ -1431,7 +1405,7 @@ Rembg是一款去除图片背景的工具
 
 ---
 
-### 356. onnx/onnx
+### 355. onnx/onnx
 
 | 属性 | 信息 |
 |---|---|
@@ -1457,7 +1431,7 @@ Open standard for machine learning interoperability
 
 ---
 
-### 357. recommenders-team/recommenders
+### 356. recommenders-team/recommenders
 
 | 属性 | 信息 |
 |---|---|
@@ -1483,7 +1457,7 @@ Best Practices on Recommendation Systems
 
 ---
 
-### 358. deepseek-ai/DeepSeek-OCR
+### 357. deepseek-ai/DeepSeek-OCR
 
 | 属性 | 信息 |
 |---|---|
@@ -1509,7 +1483,7 @@ Contexts Optical Compression
 
 ---
 
-### 359. cheahjs/free-llm-api-resources
+### 358. cheahjs/free-llm-api-resources
 
 | 属性 | 信息 |
 |---|---|
@@ -1535,7 +1509,7 @@ A list of free LLM inference resources accessible via API.
 
 ---
 
-### 360. yoheinakajima/babyagi
+### 359. yoheinakajima/babyagi
 
 | 属性 | 信息 |
 |---|---|
@@ -1559,7 +1533,7 @@ A list of free LLM inference resources accessible via API.
 
 ---
 
-### 361. openai/chatgpt-retrieval-plugin
+### 360. openai/chatgpt-retrieval-plugin
 
 | 属性 | 信息 |
 |---|---|
@@ -1585,7 +1559,7 @@ ChatGPT 检索插件可让您通过以自然语言提问来轻松查找个人或
 
 ---
 
-### 362. SYSTRAN/faster-whisper
+### 361. SYSTRAN/faster-whisper
 
 | 属性 | 信息 |
 |---|---|
@@ -1611,7 +1585,7 @@ Faster Whisper transcription with CTranslate2
 
 ---
 
-### 363. huggingface/datasets
+### 362. huggingface/datasets
 
 | 属性 | 信息 |
 |---|---|
@@ -1637,7 +1611,7 @@ Faster Whisper transcription with CTranslate2
 
 ---
 
-### 364. SuperClaude-Org/SuperClaude_Framework
+### 363. SuperClaude-Org/SuperClaude_Framework
 
 | 属性 | 信息 |
 |---|---|
@@ -1663,7 +1637,7 @@ A configuration framework that enhances Claude Code with specialized commands, c
 
 ---
 
-### 365. microsoft/unilm
+### 364. microsoft/unilm
 
 | 属性 | 信息 |
 |---|---|
@@ -1689,7 +1663,7 @@ Large-scale Self-supervised Pre-training Across Tasks, Languages, and Modalities
 
 ---
 
-### 366. PrefectHQ/prefect
+### 365. PrefectHQ/prefect
 
 | 属性 | 信息 |
 |---|---|
@@ -1715,7 +1689,7 @@ Prefect 是一个工作流程编排框架，用于在 Python 中构建弹性数�
 
 ---
 
-### 367. mkdocs/mkdocs
+### 366. mkdocs/mkdocs
 
 | 属性 | 信息 |
 |---|---|
@@ -1741,7 +1715,7 @@ Project documentation with Markdown.
 
 ---
 
-### 368. AIDC-AI/Pixelle-Video
+### 367. AIDC-AI/Pixelle-Video
 
 | 属性 | 信息 |
 |---|---|
@@ -1767,7 +1741,7 @@ Project documentation with Markdown.
 
 ---
 
-### 369. mlc-ai/mlc-llm
+### 368. mlc-ai/mlc-llm
 
 | 属性 | 信息 |
 |---|---|
@@ -1793,7 +1767,7 @@ Universal LLM Deployment Engine with ML Compilation
 
 ---
 
-### 370. PromtEngineer/localGPT
+### 369. PromtEngineer/localGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -1819,7 +1793,7 @@ Chat with your documents on your local device using GPT models. No data leaves y
 
 ---
 
-### 371. OthmanAdi/planning-with-files
+### 370. OthmanAdi/planning-with-files
 
 | 属性 | 信息 |
 |---|---|
@@ -1845,7 +1819,7 @@ Claude Code 技能实现了 Manus 风格的持久降价计划——20 亿美元�
 
 ---
 
-### 372. m-bain/whisperX
+### 371. m-bain/whisperX
 
 | 属性 | 信息 |
 |---|---|
@@ -1871,7 +1845,7 @@ WhisperX：带有字级时间戳（和二值化）的自动语音识别
 
 ---
 
-### 373. ahujasid/blender-mcp
+### 372. ahujasid/blender-mcp
 
 | 属性 | 信息 |
 |---|---|
@@ -1895,7 +1869,7 @@ WhisperX：带有字级时间戳（和二值化）的自动语音识别
 
 ---
 
-### 374. karpathy/llm-council
+### 373. karpathy/llm-council
 
 | 属性 | 信息 |
 |---|---|
@@ -1921,7 +1895,7 @@ LLM 委员会共同努力回答您最棘手的问题
 
 ---
 
-### 375. hummingbot/hummingbot
+### 374. hummingbot/hummingbot
 
 | 属性 | 信息 |
 |---|---|
@@ -1947,7 +1921,7 @@ Open source software that helps you create and deploy high-frequency crypto trad
 
 ---
 
-### 376. Delgan/loguru
+### 375. Delgan/loguru
 
 | 属性 | 信息 |
 |---|---|
@@ -1973,7 +1947,7 @@ Python 日志记录变得（愚蠢地）简单
 
 ---
 
-### 377. 1Panel-dev/MaxKB
+### 376. 1Panel-dev/MaxKB
 
 | 属性 | 信息 |
 |---|---|
@@ -1999,7 +1973,7 @@ Python 日志记录变得（愚蠢地）简单
 
 ---
 
-### 378. python/mypy
+### 377. python/mypy
 
 | 属性 | 信息 |
 |---|---|
@@ -2025,7 +1999,7 @@ Python 的可选静态类型
 
 ---
 
-### 379. netbox-community/netbox
+### 378. netbox-community/netbox
 
 | 属性 | 信息 |
 |---|---|
@@ -2051,7 +2025,7 @@ The premier source of truth powering network automation. Open source under Apach
 
 ---
 
-### 380. magenta/magenta
+### 379. magenta/magenta
 
 | 属性 | 信息 |
 |---|---|
@@ -2077,7 +2051,7 @@ Magenta：利用机器智能生成音乐和艺术
 
 ---
 
-### 381. jina-ai/serve
+### 380. jina-ai/serve
 
 | 属性 | 信息 |
 |---|---|
@@ -2103,7 +2077,7 @@ Magenta：利用机器智能生成音乐和艺术
 
 ---
 
-### 382. FunAudioLLM/CosyVoice
+### 381. FunAudioLLM/CosyVoice
 
 | 属性 | 信息 |
 |---|---|
@@ -2129,7 +2103,7 @@ Multi-lingual large voice generation model, providing inference, training and de
 
 ---
 
-### 383. google/adk-python
+### 382. google/adk-python
 
 | 属性 | 信息 |
 |---|---|
@@ -2155,7 +2129,7 @@ An open-source, code-first Python toolkit for building, evaluating, and deployin
 
 ---
 
-### 384. openai/swarm
+### 383. openai/swarm
 
 | 属性 | 信息 |
 |---|---|
@@ -2181,7 +2155,7 @@ Educational framework exploring ergonomic, lightweight multi-agent orchestration
 
 ---
 
-### 385. 2025Emma/vibe-coding-cn
+### 384. 2025Emma/vibe-coding-cn
 
 | 属性 | 信息 |
 |---|---|
@@ -2205,7 +2179,7 @@ Educational framework exploring ergonomic, lightweight multi-agent orchestration
 
 ---
 
-### 386. Skyvern-AI/skyvern
+### 385. Skyvern-AI/skyvern
 
 | 属性 | 信息 |
 |---|---|
@@ -2231,7 +2205,7 @@ Automate browser based workflows with AI
 
 ---
 
-### 387. Panniantong/Agent-Reach
+### 386. Panniantong/Agent-Reach
 
 | 属性 | 信息 |
 |---|---|
@@ -2257,7 +2231,7 @@ Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddi
 
 ---
 
-### 388. index-tts/index-tts
+### 387. index-tts/index-tts
 
 | 属性 | 信息 |
 |---|---|
@@ -2283,7 +2257,7 @@ An Industrial-Level Controllable and Efficient Zero-Shot Text-To-Speech System
 
 ---
 
-### 389. akfamily/akshare
+### 388. akfamily/akshare
 
 | 属性 | 信息 |
 |---|---|
@@ -2309,7 +2283,7 @@ AKShare 是一个优雅而简单的 Python 金融数据接口库，为人类而�
 
 ---
 
-### 390. Zeyi-Lin/HivisionIDPhotos
+### 389. Zeyi-Lin/HivisionIDPhotos
 
 | 属性 | 信息 |
 |---|---|
@@ -2335,7 +2309,7 @@ AKShare 是一个优雅而简单的 Python 金融数据接口库，为人类而�
 
 ---
 
-### 391. huggingface/peft
+### 390. huggingface/peft
 
 | 属性 | 信息 |
 |---|---|
@@ -2361,7 +2335,7 @@ AKShare 是一个优雅而简单的 Python 金融数据接口库，为人类而�
 
 ---
 
-### 392. HKUDS/RAG-Anything
+### 391. HKUDS/RAG-Anything
 
 | 属性 | 信息 |
 |---|---|
@@ -2387,7 +2361,7 @@ AKShare 是一个优雅而简单的 Python 金融数据接口库，为人类而�
 
 ---
 
-### 393. goauthentik/authentik
+### 392. goauthentik/authentik
 
 | 属性 | 信息 |
 |---|---|
@@ -2413,7 +2387,7 @@ The authentication glue you need.
 
 ---
 
-### 394. nginx-proxy/nginx-proxy
+### 393. nginx-proxy/nginx-proxy
 
 | 属性 | 信息 |
 |---|---|
@@ -2439,7 +2413,7 @@ Docker 的自动化 Nginx 反向代理
 
 ---
 
-### 395. QwenLM/Qwen
+### 394. QwenLM/Qwen
 
 | 属性 | 信息 |
 |---|---|
@@ -2465,7 +2439,7 @@ The official repo of Qwen (通义千问) chat & pretrained large language model 
 
 ---
 
-### 396. magic-wormhole/magic-wormhole
+### 395. magic-wormhole/magic-wormhole
 
 | 属性 | 信息 |
 |---|---|
@@ -2491,7 +2465,7 @@ get things from one computer to another, safely
 
 ---
 
-### 397. w-okada/voice-changer
+### 396. w-okada/voice-changer
 
 | 属性 | 信息 |
 |---|---|
@@ -2517,7 +2491,7 @@ riaルタイムボイシチェンジャー 实时变声器
 
 ---
 
-### 398. bbfamily/abu
+### 397. bbfamily/abu
 
 | 属性 | 信息 |
 |---|---|
@@ -2541,7 +2515,7 @@ riaルタイムボイシチェンジャー 实时变声器
 
 ---
 
-### 399. openai/skills
+### 398. openai/skills
 
 | 属性 | 信息 |
 |---|---|
@@ -2567,7 +2541,7 @@ Skills Catalog for Codex
 
 ---
 
-### 400. openai/baselines
+### 399. openai/baselines
 
 | 属性 | 信息 |
 |---|---|
@@ -2587,6 +2561,32 @@ OpenAI Baselines: high-quality implementations of reinforcement learning algorit
 
 **中文简介**：
 OpenAI Baselines：强化学习算法的高质量实现
+
+
+**Topics**：-
+
+---
+
+### 400. chriskiehl/Gooey
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/chriskiehl/Gooey](https://github.com/chriskiehl/Gooey) |
+| ⭐ Stars | 21893 |
+| 🍴 Forks | 1042 |
+| 👀 Watchers | 21893 |
+| 📝 Open Issues | 180 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | very-hot |
+| 📅 创建时间 | 2014-01-01 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | MIT |
+
+**简介**：
+Turn (almost) any Python command line program into a full GUI application with one line
+
+**中文简介**：
+只需一行即可将（几乎）任何 Python 命令行程序转换为完整的 GUI 应用程序
 
 
 **Topics**：-

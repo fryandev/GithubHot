@@ -1,67 +1,15 @@
 # 💻 Python 热门项目 - 第 21 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2507** 个项目
+共收录 **2508** 个项目
 （第 21/26 页）
 
 ## 项目列表
 
 
-### 2001. kelvins/awesome-mlops
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/kelvins/awesome-mlops](https://github.com/kelvins/awesome-mlops) |
-| ⭐ Stars | 5165 |
-| 🍴 Forks | 739 |
-| 👀 Watchers | 5165 |
-| 📝 Open Issues | 57 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2020-05-25 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | 未知 |
-
-**简介**：
-:sunglasses: A curated list of awesome MLOps tools
-
-**中文简介**：
-:sunglasses: 很棒的 MLOps 工具精选列表
-
-
-**Topics**：ai, awesome, data-science, machine-learning, machine-learning-engineering, ml, mle, mlops
-
----
-
-### 2002. pytorch/executorch
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/pytorch/executorch](https://github.com/pytorch/executorch) |
-| ⭐ Stars | 4705 |
-| 🍴 Forks | 1019 |
-| 👀 Watchers | 4705 |
-| 📝 Open Issues | 1319 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2022-02-25 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | NOASSERTION |
-
-**简介**：
-On-device AI across mobile, embedded and edge for PyTorch
-
-**中文简介**：
-适用于 PyTorch 的跨移动、嵌入式和边缘的设备端 AI
-
-
-**Topics**：deep-learning, embedded, gpu, machine-learning, mobile, neural-network, tensor
-
----
-
-### 2003. OpenBMB/UltraRAG
+### 2001. OpenBMB/UltraRAG
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +35,7 @@ A Low-Code MCP Framework for Building Complex and Innovative RAG Pipelines
 
 ---
 
-### 2004. david-gpu/srez
+### 2002. david-gpu/srez
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +61,7 @@ Image super-resolution through deep learning
 
 ---
 
-### 2005. NVlabs/stylegan2-ada-pytorch
+### 2003. NVlabs/stylegan2-ada-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +87,7 @@ StyleGAN2-ADA - 官方 PyTorch 实现
 
 ---
 
-### 2006. yisol/IDM-VTON
+### 2004. yisol/IDM-VTON
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +113,7 @@ StyleGAN2-ADA - 官方 PyTorch 实现
 
 ---
 
-### 2007. google/grr
+### 2005. google/grr
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +139,7 @@ GRR 快速响应：事件响应的远程实时取证
 
 ---
 
-### 2008. microsoft/fara
+### 2006. microsoft/fara
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +165,7 @@ Fara-7B：一种用于计算机使用的高效代理模型
 
 ---
 
-### 2009. django-crispy-forms/django-crispy-forms
+### 2007. django-crispy-forms/django-crispy-forms
 
 | 属性 | 信息 |
 |---|---|
@@ -243,7 +191,7 @@ The best way to have DRY Django forms. The app provides a tag and filter that le
 
 ---
 
-### 2010. sktime/pytorch-forecasting
+### 2008. sktime/pytorch-forecasting
 
 | 属性 | 信息 |
 |---|---|
@@ -269,7 +217,7 @@ Time series forecasting with PyTorch
 
 ---
 
-### 2011. jcjohnson/pytorch-examples
+### 2009. jcjohnson/pytorch-examples
 
 | 属性 | 信息 |
 |---|---|
@@ -295,7 +243,7 @@ Simple examples to introduce PyTorch
 
 ---
 
-### 2012. lyuwenyu/RT-DETR
+### 2010. lyuwenyu/RT-DETR
 
 | 属性 | 信息 |
 |---|---|
@@ -321,7 +269,7 @@ Simple examples to introduce PyTorch
 
 ---
 
-### 2013. s3tools/s3cmd
+### 2011. s3tools/s3cmd
 
 | 属性 | 信息 |
 |---|---|
@@ -347,7 +295,7 @@ Official s3cmd repo -- Command line tool for managing S3 compatible storage serv
 
 ---
 
-### 2014. libratbag/piper
+### 2012. libratbag/piper
 
 | 属性 | 信息 |
 |---|---|
@@ -373,7 +321,7 @@ GTK application to configure gaming devices
 
 ---
 
-### 2015. apple/ml-depth-pro
+### 2013. apple/ml-depth-pro
 
 | 属性 | 信息 |
 |---|---|
@@ -399,7 +347,7 @@ Depth Pro：不到一秒即可获得清晰的单目公制深度。
 
 ---
 
-### 2016. mosaicml/composer
+### 2014. mosaicml/composer
 
 | 属性 | 信息 |
 |---|---|
@@ -425,7 +373,7 @@ Supercharge Your Model Training
 
 ---
 
-### 2017. qodo-ai/qodo-cover
+### 2015. qodo-ai/qodo-cover
 
 | 属性 | 信息 |
 |---|---|
@@ -451,7 +399,7 @@ Qodo-Cover：一款人工智能驱动的工具，用于自动测试生成和代�
 
 ---
 
-### 2018. therealXiaomanChu/ex-skill
+### 2016. therealXiaomanChu/ex-skill
 
 | 属性 | 信息 |
 |---|---|
@@ -475,7 +423,7 @@ Qodo-Cover：一款人工智能驱动的工具，用于自动测试生成和代�
 
 ---
 
-### 2019. sentient-agi/ROMA
+### 2017. sentient-agi/ROMA
 
 | 属性 | 信息 |
 |---|---|
@@ -501,7 +449,7 @@ Recursive-Open-Meta-Agent v0.1 (Beta). A meta-agent framework to build high-perf
 
 ---
 
-### 2020. lorenzodifuccia/safaribooks
+### 2018. lorenzodifuccia/safaribooks
 
 | 属性 | 信息 |
 |---|---|
@@ -527,7 +475,7 @@ Download and generate EPUB of your favorite books from O'Reilly Learning (aka Sa
 
 ---
 
-### 2021. rapidsai/cuml
+### 2019. rapidsai/cuml
 
 | 属性 | 信息 |
 |---|---|
@@ -553,7 +501,7 @@ cuML - RAPIDS 机器学习库
 
 ---
 
-### 2022. pythonguis/pythonguis-examples
+### 2020. pythonguis/pythonguis-examples
 
 | 属性 | 信息 |
 |---|---|
@@ -579,7 +527,7 @@ Build desktop apps built with Python. Examples for PyQt6, PySide6, Flet, DearPyG
 
 ---
 
-### 2023. encode/apistar
+### 2021. encode/apistar
 
 | 属性 | 信息 |
 |---|---|
@@ -605,7 +553,7 @@ Web API 工具包。 🛠
 
 ---
 
-### 2024. landing-ai/vision-agent
+### 2022. landing-ai/vision-agent
 
 | 属性 | 信息 |
 |---|---|
@@ -631,7 +579,7 @@ This tool has been deprecated. Use Agentic Document Extraction instead.
 
 ---
 
-### 2025. happycola233/tchMaterial-parser
+### 2023. happycola233/tchMaterial-parser
 
 | 属性 | 信息 |
 |---|---|
@@ -655,7 +603,7 @@ This tool has been deprecated. Use Agentic Document Extraction instead.
 
 ---
 
-### 2026. STVIR/pysot
+### 2024. STVIR/pysot
 
 | 属性 | 信息 |
 |---|---|
@@ -681,7 +629,7 @@ SenseTime Research platform for single object tracking, implementing algorithms 
 
 ---
 
-### 2027. gitpitch/gitpitch
+### 2025. gitpitch/gitpitch
 
 | 属性 | 信息 |
 |---|---|
@@ -707,7 +655,7 @@ Markdown Presentations for Tech Conferences, Training, Developer Advocates, and 
 
 ---
 
-### 2028. amundsen-io/amundsen
+### 2026. amundsen-io/amundsen
 
 | 属性 | 信息 |
 |---|---|
@@ -733,7 +681,7 @@ Amundsen 是一款元数据驱动的应用程序，用于提高数据分析师�
 
 ---
 
-### 2029. imoneoi/openchat
+### 2027. imoneoi/openchat
 
 | 属性 | 信息 |
 |---|---|
@@ -759,7 +707,7 @@ OpenChat：利用不完美的数据推进开源语言模型
 
 ---
 
-### 2030. lyst/lightfm
+### 2028. lyst/lightfm
 
 | 属性 | 信息 |
 |---|---|
@@ -785,7 +733,7 @@ LightFM（一种混合推荐算法）的 Python 实现。
 
 ---
 
-### 2031. authlib/authlib
+### 2029. authlib/authlib
 
 | 属性 | 信息 |
 |---|---|
@@ -811,7 +759,7 @@ The ultimate Python library in building OAuth, OpenID Connect clients and server
 
 ---
 
-### 2032. remsky/Kokoro-FastAPI
+### 2030. remsky/Kokoro-FastAPI
 
 | 属性 | 信息 |
 |---|---|
@@ -837,7 +785,7 @@ Dockerized FastAPI wrapper for Kokoro-82M text-to-speech model w/multiplatform C
 
 ---
 
-### 2033. ashnkumar/sketch-code
+### 2031. ashnkumar/sketch-code
 
 | 属性 | 信息 |
 |---|---|
@@ -863,7 +811,7 @@ Keras 模型从手绘网站模型生成 HTML 代码。为绘制的源图像实�
 
 ---
 
-### 2034. Giskard-AI/giskard-oss
+### 2032. Giskard-AI/giskard-oss
 
 | 属性 | 信息 |
 |---|---|
@@ -889,7 +837,7 @@ Keras 模型从手绘网站模型生成 HTML 代码。为绘制的源图像实�
 
 ---
 
-### 2035. dmunozv04/iSponsorBlockTV
+### 2033. dmunozv04/iSponsorBlockTV
 
 | 属性 | 信息 |
 |---|---|
@@ -915,7 +863,7 @@ SponsorBlock client for all YouTube TV clients.
 
 ---
 
-### 2036. ThoughtfulDev/EagleEye
+### 2034. ThoughtfulDev/EagleEye
 
 | 属性 | 信息 |
 |---|---|
@@ -941,7 +889,7 @@ Stalk your Friends. Find their Instagram, FB and Twitter Profiles using Image Re
 
 ---
 
-### 2037. MongoEngine/mongoengine
+### 2035. MongoEngine/mongoengine
 
 | 属性 | 信息 |
 |---|---|
@@ -967,7 +915,7 @@ A Python Object-Document-Mapper for working with MongoDB
 
 ---
 
-### 2038. Plachtaa/VITS-fast-fine-tuning
+### 2036. Plachtaa/VITS-fast-fine-tuning
 
 | 属性 | 信息 |
 |---|---|
@@ -993,7 +941,7 @@ This repo is a pipeline of VITS finetuning for fast speaker adaptation TTS, and 
 
 ---
 
-### 2039. superduper-io/superduper
+### 2037. superduper-io/superduper
 
 | 属性 | 信息 |
 |---|---|
@@ -1019,7 +967,7 @@ Superduper：用于构建自定义人工智能应用程序和代理的端到端�
 
 ---
 
-### 2040. vibora-io/vibora
+### 2038. vibora-io/vibora
 
 | 属性 | 信息 |
 |---|---|
@@ -1045,7 +993,7 @@ Fast, asynchronous and elegant Python web framework.
 
 ---
 
-### 2041. sezanzeb/input-remapper
+### 2039. sezanzeb/input-remapper
 
 | 属性 | 信息 |
 |---|---|
@@ -1071,7 +1019,7 @@ Fast, asynchronous and elegant Python web framework.
 
 ---
 
-### 2042. qiyeboy/IPProxyPool
+### 2040. qiyeboy/IPProxyPool
 
 | 属性 | 信息 |
 |---|---|
@@ -1095,7 +1043,7 @@ IPProxyPool代理池项目，提供代理ip
 
 ---
 
-### 2043. elastic/elasticsearch-py
+### 2041. elastic/elasticsearch-py
 
 | 属性 | 信息 |
 |---|---|
@@ -1121,7 +1069,7 @@ Elasticsearch 的官方 Python 客户端
 
 ---
 
-### 2044. offu/WeRoBot
+### 2042. offu/WeRoBot
 
 | 属性 | 信息 |
 |---|---|
@@ -1145,7 +1093,7 @@ WeRoBot 是一个微信公众号开发框架
 
 ---
 
-### 2045. tw93/Waza
+### 2043. tw93/Waza
 
 | 属性 | 信息 |
 |---|---|
@@ -1171,7 +1119,7 @@ WeRoBot 是一个微信公众号开发框架
 
 ---
 
-### 2046. lingfengQAQ/webnovel-writer
+### 2044. lingfengQAQ/webnovel-writer
 
 | 属性 | 信息 |
 |---|---|
@@ -1195,7 +1143,7 @@ WeRoBot 是一个微信公众号开发框架
 
 ---
 
-### 2047. achael/eht-imaging
+### 2045. achael/eht-imaging
 
 | 属性 | 信息 |
 |---|---|
@@ -1221,7 +1169,7 @@ Imaging, analysis, and simulation software for radio interferometry
 
 ---
 
-### 2048. frostming/legit
+### 2046. frostming/legit
 
 | 属性 | 信息 |
 |---|---|
@@ -1247,7 +1195,7 @@ Git for Humans，灵感来自 GitHub for Mac™。
 
 ---
 
-### 2049. xxlong0/Wonder3D
+### 2047. xxlong0/Wonder3D
 
 | 属性 | 信息 |
 |---|---|
@@ -1273,7 +1221,7 @@ Single Image to 3D using Cross-Domain Diffusion for 3D Generation
 
 ---
 
-### 2050. wzhe06/Ad-papers
+### 2048. wzhe06/Ad-papers
 
 | 属性 | 信息 |
 |---|---|
@@ -1299,7 +1247,7 @@ Papers on Computational Advertising
 
 ---
 
-### 2051. PyImageSearch/imutils
+### 2049. PyImageSearch/imutils
 
 | 属性 | 信息 |
 |---|---|
@@ -1325,7 +1273,7 @@ A series of convenience functions to make basic image processing operations such
 
 ---
 
-### 2052. CadQuery/cadquery
+### 2050. CadQuery/cadquery
 
 | 属性 | 信息 |
 |---|---|
@@ -1351,7 +1299,7 @@ A python parametric CAD scripting framework based on OCCT
 
 ---
 
-### 2053. pdfarranger/pdfarranger
+### 2051. pdfarranger/pdfarranger
 
 | 属性 | 信息 |
 |---|---|
@@ -1377,7 +1325,7 @@ Small python-gtk application, which helps the user to merge or split PDF documen
 
 ---
 
-### 2054. areal-project/AReaL
+### 2052. areal-project/AReaL
 
 | 属性 | 信息 |
 |---|---|
@@ -1403,7 +1351,7 @@ The RL Bridge for LLM-based Agent Applications. Made Simple & Flexible.
 
 ---
 
-### 2055. Vector-Wangel/XLeRobot
+### 2053. Vector-Wangel/XLeRobot
 
 | 属性 | 信息 |
 |---|---|
@@ -1429,7 +1377,7 @@ XLeRobot：实用双臂移动家用机器人，售价 660 美元
 
 ---
 
-### 2056. sublimehq/package_control
+### 2054. sublimehq/package_control
 
 | 属性 | 信息 |
 |---|---|
@@ -1455,7 +1403,7 @@ Sublime Text 包管理器
 
 ---
 
-### 2057. NVIDIAGameWorks/kaolin
+### 2055. NVIDIAGameWorks/kaolin
 
 | 属性 | 信息 |
 |---|---|
@@ -1481,7 +1429,7 @@ A PyTorch Library for Accelerating 3D Deep Learning Research
 
 ---
 
-### 2058. pyqtgraph/pyqtgraph
+### 2056. pyqtgraph/pyqtgraph
 
 | 属性 | 信息 |
 |---|---|
@@ -1507,7 +1455,7 @@ Fast data visualization and GUI tools for scientific / engineering applications
 
 ---
 
-### 2059. i-tu/Hasklig
+### 2057. i-tu/Hasklig
 
 | 属性 | 信息 |
 |---|---|
@@ -1533,7 +1481,7 @@ Hasklig - 具有等宽连字的代码字体
 
 ---
 
-### 2060. hylang/hy
+### 2058. hylang/hy
 
 | 属性 | 信息 |
 |---|---|
@@ -1559,7 +1507,7 @@ A dialect of Lisp that's embedded in Python
 
 ---
 
-### 2061. fla-org/flash-linear-attention
+### 2059. fla-org/flash-linear-attention
 
 | 属性 | 信息 |
 |---|---|
@@ -1585,7 +1533,7 @@ A dialect of Lisp that's embedded in Python
 
 ---
 
-### 2062. blackboxo/CleanMyWechat
+### 2060. blackboxo/CleanMyWechat
 
 | 属性 | 信息 |
 |---|---|
@@ -1609,7 +1557,7 @@ A dialect of Lisp that's embedded in Python
 
 ---
 
-### 2063. minimaxir/textgenrnn
+### 2061. minimaxir/textgenrnn
 
 | 属性 | 信息 |
 |---|---|
@@ -1635,7 +1583,7 @@ Easily train your own text-generating neural network of any size and complexity 
 
 ---
 
-### 2064. biobootloader/wolverine
+### 2062. biobootloader/wolverine
 
 | 属性 | 信息 |
 |---|---|
@@ -1659,7 +1607,7 @@ Easily train your own text-generating neural network of any size and complexity 
 
 ---
 
-### 2065. volcengine/MineContext
+### 2063. volcengine/MineContext
 
 | 属性 | 信息 |
 |---|---|
@@ -1685,7 +1633,7 @@ MineContext 是您主动的情境感知 AI 合作伙伴（Context-Engineering+Ch
 
 ---
 
-### 2066. isso-comments/isso
+### 2064. isso-comments/isso
 
 | 属性 | 信息 |
 |---|---|
@@ -1711,7 +1659,7 @@ Disqus 替代方案
 
 ---
 
-### 2067. agenda-tech-brasil/agenda-tech-brasil
+### 2065. agenda-tech-brasil/agenda-tech-brasil
 
 | 属性 | 信息 |
 |---|---|
@@ -1737,7 +1685,7 @@ Lista de eventos tech que acontecem no Brasil
 
 ---
 
-### 2068. zedr/clean-code-python
+### 2066. zedr/clean-code-python
 
 | 属性 | 信息 |
 |---|---|
@@ -1763,7 +1711,7 @@ Lista de eventos tech que acontecem no Brasil
 
 ---
 
-### 2069. jonaswinkler/paperless-ng
+### 2067. jonaswinkler/paperless-ng
 
 | 属性 | 信息 |
 |---|---|
@@ -1789,7 +1737,7 @@ A supercharged version of paperless: scan, index and archive all your physical d
 
 ---
 
-### 2070. aaPanel/BaoTa
+### 2068. aaPanel/BaoTa
 
 | 属性 | 信息 |
 |---|---|
@@ -1813,7 +1761,7 @@ A supercharged version of paperless: scan, index and archive all your physical d
 
 ---
 
-### 2071. nate-parrott/Flashlight
+### 2069. nate-parrott/Flashlight
 
 | 属性 | 信息 |
 |---|---|
@@ -1839,7 +1787,7 @@ The missing Spotlight plugin system
 
 ---
 
-### 2072. lincolnloop/python-qrcode
+### 2070. lincolnloop/python-qrcode
 
 | 属性 | 信息 |
 |---|---|
@@ -1865,7 +1813,7 @@ Python 二维码图像生成器
 
 ---
 
-### 2073. abewley/sort
+### 2071. abewley/sort
 
 | 属性 | 信息 |
 |---|---|
@@ -1891,7 +1839,7 @@ Simple, online, and realtime tracking of multiple objects in a video sequence.
 
 ---
 
-### 2074. lux-org/lux
+### 2072. lux-org/lux
 
 | 属性 | 信息 |
 |---|---|
@@ -1917,7 +1865,7 @@ Automatically visualize your pandas dataframe via a single print! 📊 💡
 
 ---
 
-### 2075. MoonInTheRiver/DiffSinger
+### 2073. MoonInTheRiver/DiffSinger
 
 | 属性 | 信息 |
 |---|---|
@@ -1943,7 +1891,7 @@ DiffSinger：通过浅扩散机制进行歌声合成（SVS 和 TTS）； AAAI 20
 
 ---
 
-### 2076. hojonathanho/diffusion
+### 2074. hojonathanho/diffusion
 
 | 属性 | 信息 |
 |---|---|
@@ -1969,7 +1917,7 @@ Denoising Diffusion Probabilistic Models
 
 ---
 
-### 2077. CCOSTAN/Home-AssistantConfig
+### 2075. CCOSTAN/Home-AssistantConfig
 
 | 属性 | 信息 |
 |---|---|
@@ -1995,7 +1943,7 @@ Denoising Diffusion Probabilistic Models
 
 ---
 
-### 2078. aquasecurity/kube-hunter
+### 2076. aquasecurity/kube-hunter
 
 | 属性 | 信息 |
 |---|---|
@@ -2021,7 +1969,7 @@ Hunt for security weaknesses in Kubernetes clusters
 
 ---
 
-### 2079. mongodb/mongo-python-driver
+### 2077. mongodb/mongo-python-driver
 
 | 属性 | 信息 |
 |---|---|
@@ -2047,7 +1995,7 @@ PyMongo - 官方 MongoDB Python 驱动程序
 
 ---
 
-### 2080. SWE-agent/mini-swe-agent
+### 2078. SWE-agent/mini-swe-agent
 
 | 属性 | 信息 |
 |---|---|
@@ -2073,7 +2021,7 @@ The 100 line AI agent that solves GitHub issues or helps you in your command lin
 
 ---
 
-### 2081. gpustack/gpustack
+### 2079. gpustack/gpustack
 
 | 属性 | 信息 |
 |---|---|
@@ -2099,7 +2047,7 @@ GPU 集群管理器，用于配置和编排 vLLM 和 SGLang 等推理引擎，�
 
 ---
 
-### 2082. baserow/baserow
+### 2080. baserow/baserow
 
 | 属性 | 信息 |
 |---|---|
@@ -2125,7 +2073,7 @@ Build databases, automations, apps & agents with AI — no code.  Open source pl
 
 ---
 
-### 2083. thunlp/OpenNRE
+### 2081. thunlp/OpenNRE
 
 | 属性 | 信息 |
 |---|---|
@@ -2151,7 +2099,7 @@ Build databases, automations, apps & agents with AI — no code.  Open source pl
 
 ---
 
-### 2084. Tribler/tribler
+### 2082. Tribler/tribler
 
 | 属性 | 信息 |
 |---|---|
@@ -2177,7 +2125,7 @@ Privacy enhanced BitTorrent client with P2P content discovery
 
 ---
 
-### 2085. RomelTorres/alpha_vantage
+### 2083. RomelTorres/alpha_vantage
 
 | 属性 | 信息 |
 |---|---|
@@ -2203,7 +2151,7 @@ A python wrapper for Alpha Vantage API for financial data.
 
 ---
 
-### 2086. dsdanielpark/Bard-API
+### 2084. dsdanielpark/Bard-API
 
 | 属性 | 信息 |
 |---|---|
@@ -2229,7 +2177,7 @@ The unofficial python package that returns response of Google Bard through cooki
 
 ---
 
-### 2087. jasperproject/jasper-client
+### 2085. jasperproject/jasper-client
 
 | 属性 | 信息 |
 |---|---|
@@ -2255,7 +2203,7 @@ Jasper语音计算平台的客户端代码
 
 ---
 
-### 2088. VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy
+### 2086. VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy
 
 | 属性 | 信息 |
 |---|---|
@@ -2281,7 +2229,7 @@ Top free VPN (ClashX & V2Ray proxy) with subscription links. [免费VPN、免费
 
 ---
 
-### 2089. TaskingAI/TaskingAI
+### 2087. TaskingAI/TaskingAI
 
 | 属性 | 信息 |
 |---|---|
@@ -2307,7 +2255,7 @@ The open source platform for AI-native application development.
 
 ---
 
-### 2090. Baekalfen/PyBoy
+### 2088. Baekalfen/PyBoy
 
 | 属性 | 信息 |
 |---|---|
@@ -2333,7 +2281,7 @@ Game Boy emulator written in Python
 
 ---
 
-### 2091. freedomofpress/dangerzone
+### 2089. freedomofpress/dangerzone
 
 | 属性 | 信息 |
 |---|---|
@@ -2359,7 +2307,7 @@ Take potentially dangerous PDFs, office documents, or images and convert them to
 
 ---
 
-### 2092. idealo/image-super-resolution
+### 2090. idealo/image-super-resolution
 
 | 属性 | 信息 |
 |---|---|
@@ -2385,7 +2333,7 @@ Take potentially dangerous PDFs, office documents, or images and convert them to
 
 ---
 
-### 2093. katanaml/sparrow
+### 2091. katanaml/sparrow
 
 | 属性 | 信息 |
 |---|---|
@@ -2411,7 +2359,7 @@ Structured data extraction, instruction calling and agentic workflows with ML, L
 
 ---
 
-### 2094. pritunl/pritunl
+### 2092. pritunl/pritunl
 
 | 属性 | 信息 |
 |---|---|
@@ -2437,7 +2385,7 @@ Enterprise VPN server
 
 ---
 
-### 2095. INTERMT/Awesome-PyTorch-Chinese
+### 2093. INTERMT/Awesome-PyTorch-Chinese
 
 | 属性 | 信息 |
 |---|---|
@@ -2461,7 +2409,7 @@ Enterprise VPN server
 
 ---
 
-### 2096. Zejun-Yang/AniPortrait
+### 2094. Zejun-Yang/AniPortrait
 
 | 属性 | 信息 |
 |---|---|
@@ -2487,7 +2435,7 @@ AniPortrait：音频驱动的真实肖像动画合成
 
 ---
 
-### 2097. VRSEN/agency-swarm
+### 2095. VRSEN/agency-swarm
 
 | 属性 | 信息 |
 |---|---|
@@ -2513,7 +2461,7 @@ Reliable Multi-Agent Orchestration Framework
 
 ---
 
-### 2098. microsoft/azurelinux
+### 2096. microsoft/azurelinux
 
 | 属性 | 信息 |
 |---|---|
@@ -2539,7 +2487,7 @@ General purpose Linux OS for Azure
 
 ---
 
-### 2099. fonttools/fonttools
+### 2097. fonttools/fonttools
 
 | 属性 | 信息 |
 |---|---|
@@ -2565,7 +2513,7 @@ A library to manipulate font files from Python.
 
 ---
 
-### 2100. lennylxx/ipv6-hosts
+### 2098. lennylxx/ipv6-hosts
 
 | 属性 | 信息 |
 |---|---|
@@ -2588,6 +2536,58 @@ https://code.google.com/archive/p/ipv6-hosts/ 的分支，专注于自动化
 
 
 **Topics**：ggc, google, hosts, ipv6, reverse-engineering
+
+---
+
+### 2099. permitio/opal
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/permitio/opal](https://github.com/permitio/opal) |
+| ⭐ Stars | 5458 |
+| 🍴 Forks | 284 |
+| 👀 Watchers | 5458 |
+| 📝 Open Issues | 100 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2021-02-14 |
+| 🔄 最后更新 | 2026-06-05 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+Policy and data administration, distribution, and real-time updates on top of Policy Agents (OPA, Cedar, ...)
+
+**中文简介**：
+基于策略代理（OPA、Cedar 等）的策略和数据管理、分发和实时更新
+
+
+**Topics**：authorization, cedar, hacktoberfest, microservices, opa, opal, open-policy-agent, openfga, policy, policy-as-code, pubsub, realtime, websocket
+
+---
+
+### 2100. wkentaro/gdown
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/wkentaro/gdown](https://github.com/wkentaro/gdown) |
+| ⭐ Stars | 5285 |
+| 🍴 Forks | 417 |
+| 👀 Watchers | 5285 |
+| 📝 Open Issues | 0 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2015-10-17 |
+| 🔄 最后更新 | 2026-06-05 |
+| 📜 License | MIT |
+
+**简介**：
+Google Drive public file downloader when curl/wget fails.
+
+**中文简介**：
+当curl/wget 失败时，Google Drive 公共文件下载器。
+
+
+**Topics**：curl, download, downloader, google-drive, python, wget
 
 ---
 

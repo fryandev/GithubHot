@@ -1,41 +1,15 @@
 # ⭐ 热门 - 第 93 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 93/123 页）
 
 ## 项目列表
 
 
-### 9201. diffplug/spotless
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/diffplug/spotless](https://github.com/diffplug/spotless) |
-| ⭐ Stars | 5503 |
-| 🍴 Forks | 533 |
-| 👀 Watchers | 5503 |
-| 📝 Open Issues | 262 |
-| 💻 主语言 | Java |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2015-04-27 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | Apache-2.0 |
-
-**简介**：
-Keep your code spotless
-
-**中文简介**：
-保持你的代码一尘不染
-
-
-**Topics**：css, formatter, gradle, groovy, java, javascript, kotlin, maven, plugin-gradle, prettier, sass, scala, sql, typescript
-
----
-
-### 9202. asynkron/protoactor-go
+### 9201. asynkron/protoactor-go
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ Proto Actor - 适用于 Go、C# 和 Java/Kotlin 的超快速分布式 Actor
 
 ---
 
-### 9203. Yara-Rules/rules
+### 9202. Yara-Rules/rules
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ yara 规则存储库
 
 ---
 
-### 9204. pdf2htmlEX/pdf2htmlEX
+### 9203. pdf2htmlEX/pdf2htmlEX
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ Convert PDF to HTML without losing text or format.
 
 ---
 
-### 9205. PHP-FFMpeg/PHP-FFMpeg
+### 9204. PHP-FFMpeg/PHP-FFMpeg
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ An object oriented PHP driver for FFMpeg binary
 
 ---
 
-### 9206. aiortc/aiortc
+### 9205. aiortc/aiortc
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ WebRTC and ORTC implementation for Python using asyncio
 
 ---
 
-### 9207. square/otto
+### 9206. square/otto
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ An enhanced Guava-based event bus with emphasis on Android support.
 
 ---
 
-### 9208. imakewebthings/deck.js
+### 9207. imakewebthings/deck.js
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +191,7 @@ Modern HTML Presentations
 
 ---
 
-### 9209. LingDong-/shan-shui-inf
+### 9208. LingDong-/shan-shui-inf
 
 | 属性 | 信息 |
 |---|---|
@@ -243,7 +217,7 @@ Procedurally generated Chinese landscape painting.
 
 ---
 
-### 9210. trailofbits/skills
+### 9209. trailofbits/skills
 
 | 属性 | 信息 |
 |---|---|
@@ -269,7 +243,7 @@ Trail of Bits Claude 用于安全研究、漏洞检测和审计工作流程的�
 
 ---
 
-### 9211. samvermette/SVPullToRefresh
+### 9210. samvermette/SVPullToRefresh
 
 | 属性 | 信息 |
 |---|---|
@@ -295,7 +269,7 @@ Give pull-to-refresh & infinite scrolling to any UIScrollView with 1 line of cod
 
 ---
 
-### 9212. decosoftware/deco-ide
+### 9211. decosoftware/deco-ide
 
 | 属性 | 信息 |
 |---|---|
@@ -321,7 +295,7 @@ React Native IDE
 
 ---
 
-### 9213. tencentmusic/cube-studio
+### 9212. tencentmusic/cube-studio
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +319,7 @@ cube studio开源云原生一站式机器学习/深度学习/大模型AI平台�
 
 ---
 
-### 9214. doctrine/collections
+### 9213. doctrine/collections
 
 | 属性 | 信息 |
 |---|---|
@@ -371,7 +345,7 @@ Collections Abstraction Library
 
 ---
 
-### 9215. disposable-email-domains/disposable-email-domains
+### 9214. disposable-email-domains/disposable-email-domains
 
 | 属性 | 信息 |
 |---|---|
@@ -397,7 +371,7 @@ a list of disposable email domains
 
 ---
 
-### 9216. Cveinnt/LiveTerm
+### 9215. Cveinnt/LiveTerm
 
 | 属性 | 信息 |
 |---|---|
@@ -423,7 +397,7 @@ a list of disposable email domains
 
 ---
 
-### 9217. roc-lang/roc
+### 9216. roc-lang/roc
 
 | 属性 | 信息 |
 |---|---|
@@ -449,7 +423,7 @@ A fast, friendly, functional language.
 
 ---
 
-### 9218. nanotee/nvim-lua-guide
+### 9217. nanotee/nvim-lua-guide
 
 | 属性 | 信息 |
 |---|---|
@@ -475,7 +449,7 @@ Neovim 中 Lua 使用指南
 
 ---
 
-### 9219. awesome-vpn/awesome-vpn
+### 9218. awesome-vpn/awesome-vpn
 
 | 属性 | 信息 |
 |---|---|
@@ -501,7 +475,7 @@ Free proxy node aggregator. Daily updated vmess/vless/trojan/ss. 免费 代理�
 
 ---
 
-### 9220. romanvht/ByeByeDPI
+### 9219. romanvht/ByeByeDPI
 
 | 属性 | 信息 |
 |---|---|
@@ -527,7 +501,7 @@ Free proxy node aggregator. Daily updated vmess/vless/trojan/ss. 免费 代理�
 
 ---
 
-### 9221. GhostPack/Rubeus
+### 9220. GhostPack/Rubeus
 
 | 属性 | 信息 |
 |---|---|
@@ -553,7 +527,7 @@ Trying to tame the three-headed dog.
 
 ---
 
-### 9222. mouredev/mouredev
+### 9221. mouredev/mouredev
 
 | 属性 | 信息 |
 |---|---|
@@ -579,7 +553,7 @@ Hola 👋 Soy Brais Moure 💻 自由全栈开发者 📲 iOS 和 Android 工程
 
 ---
 
-### 9223. flatiron/director
+### 9222. flatiron/director
 
 | 属性 | 信息 |
 |---|---|
@@ -605,7 +579,7 @@ a tiny and isomorphic URL router for JavaScript
 
 ---
 
-### 9224. hello-java-maker/JavaInterview
+### 9223. hello-java-maker/JavaInterview
 
 | 属性 | 信息 |
 |---|---|
@@ -629,7 +603,7 @@ a tiny and isomorphic URL router for JavaScript
 
 ---
 
-### 9225. torproject/tor
+### 9224. torproject/tor
 
 | 属性 | 信息 |
 |---|---|
@@ -655,7 +629,7 @@ unofficial git repo -- report bugs/issues/pull requests on https://gitlab.torpro
 
 ---
 
-### 9226. PBH-BTN/PeerBanHelper
+### 9225. PBH-BTN/PeerBanHelper
 
 | 属性 | 信息 |
 |---|---|
@@ -681,7 +655,7 @@ Automatically block unwanted, leeches and abnormal BT peers with support for cus
 
 ---
 
-### 9227. xuexiangjys/XUI
+### 9226. xuexiangjys/XUI
 
 | 属性 | 信息 |
 |---|---|
@@ -707,7 +681,7 @@ Automatically block unwanted, leeches and abnormal BT peers with support for cus
 
 ---
 
-### 9228. MahmoudAshraf97/whisper-diarization
+### 9227. MahmoudAshraf97/whisper-diarization
 
 | 属性 | 信息 |
 |---|---|
@@ -733,7 +707,7 @@ Automatic Speech Recognition with Speaker Diarization based on OpenAI Whisper
 
 ---
 
-### 9229. Kyubyong/transformer
+### 9228. Kyubyong/transformer
 
 | 属性 | 信息 |
 |---|---|
@@ -759,7 +733,7 @@ Transformer 的 TensorFlow 实现：您所需要的就是注意力
 
 ---
 
-### 9230. ashishpatel26/Tools-to-Design-or-Visualize-Architecture-of-Neural-Network
+### 9229. ashishpatel26/Tools-to-Design-or-Visualize-Architecture-of-Neural-Network
 
 | 属性 | 信息 |
 |---|---|
@@ -785,7 +759,7 @@ Tools to Design or Visualize Architecture of Neural Network
 
 ---
 
-### 9231. etsy/AndroidStaggeredGrid
+### 9230. etsy/AndroidStaggeredGrid
 
 | 属性 | 信息 |
 |---|---|
@@ -811,7 +785,7 @@ Android 交错网格视图，支持多列和不同大小的行。
 
 ---
 
-### 9232. Airblader/i3
+### 9231. Airblader/i3
 
 | 属性 | 信息 |
 |---|---|
@@ -837,7 +811,7 @@ i3 窗口管理器的一个分支，具有间隙和一些其他功能。 :警告
 
 ---
 
-### 9233. TG-Twilight/AWAvenue-Ads-Rule
+### 9232. TG-Twilight/AWAvenue-Ads-Rule
 
 | 属性 | 信息 |
 |---|---|
@@ -861,7 +835,7 @@ i3 窗口管理器的一个分支，具有间隙和一些其他功能。 :警告
 
 ---
 
-### 9234. Eventual-Inc/Daft
+### 9233. Eventual-Inc/Daft
 
 | 属性 | 信息 |
 |---|---|
@@ -887,7 +861,7 @@ High-performance data engine for AI and multimodal workloads. Process images, au
 
 ---
 
-### 9235. timescale/pgai
+### 9234. timescale/pgai
 
 | 属性 | 信息 |
 |---|---|
@@ -913,7 +887,7 @@ A suite of tools to develop RAG, semantic search, and other AI applications more
 
 ---
 
-### 9236. wux-weapp/wux-weapp
+### 9235. wux-weapp/wux-weapp
 
 | 属性 | 信息 |
 |---|---|
@@ -937,7 +911,7 @@ A suite of tools to develop RAG, semantic search, and other AI applications more
 
 ---
 
-### 9237. ankitpokhrel/jira-cli
+### 9236. ankitpokhrel/jira-cli
 
 | 属性 | 信息 |
 |---|---|
@@ -963,7 +937,7 @@ A suite of tools to develop RAG, semantic search, and other AI applications more
 
 ---
 
-### 9238. Ramotion/expanding-collection
+### 9237. Ramotion/expanding-collection
 
 | 属性 | 信息 |
 |---|---|
@@ -989,7 +963,7 @@ A suite of tools to develop RAG, semantic search, and other AI applications more
 
 ---
 
-### 9239. tape-testing/tape
+### 9238. tape-testing/tape
 
 | 属性 | 信息 |
 |---|---|
@@ -1015,7 +989,7 @@ tap-producing test harness for node and browsers
 
 ---
 
-### 9240. google-ai-edge/LiteRT-LM
+### 9239. google-ai-edge/LiteRT-LM
 
 | 属性 | 信息 |
 |---|---|
@@ -1041,7 +1015,7 @@ LiteRT-LM 是 Google 的生产就绪、高性能、开源推理框架，用于�
 
 ---
 
-### 9241. facebookresearch/moco
+### 9240. facebookresearch/moco
 
 | 属性 | 信息 |
 |---|---|
@@ -1067,7 +1041,7 @@ MoCo 的 PyTorch 实现：https://arxiv.org/abs/1911.05722
 
 ---
 
-### 9242. kbrsh/moon
+### 9241. kbrsh/moon
 
 | 属性 | 信息 |
 |---|---|
@@ -1093,7 +1067,7 @@ MoCo 的 PyTorch 实现：https://arxiv.org/abs/1911.05722
 
 ---
 
-### 9243. jackmoore/colorbox
+### 9242. jackmoore/colorbox
 
 | 属性 | 信息 |
 |---|---|
@@ -1119,7 +1093,7 @@ A light-weight, customizable lightbox plugin for jQuery
 
 ---
 
-### 9244. Nyr/wireguard-install
+### 9243. Nyr/wireguard-install
 
 | 属性 | 信息 |
 |---|---|
@@ -1145,7 +1119,7 @@ WireGuard road warrior installer for Ubuntu, Debian, AlmaLinux, Rocky Linux, Cen
 
 ---
 
-### 9245. koush/scrypted
+### 9244. koush/scrypted
 
 | 属性 | 信息 |
 |---|---|
@@ -1171,7 +1145,7 @@ Scrypted 是一个高性能视频集成和自动化平台
 
 ---
 
-### 9246. flamegraph-rs/flamegraph
+### 9245. flamegraph-rs/flamegraph
 
 | 属性 | 信息 |
 |---|---|
@@ -1197,7 +1171,7 @@ Rust 项目和其他一切的简单火焰图，无需 Perl 或管道 <3
 
 ---
 
-### 9247. frontend-collective/react-sortable-tree
+### 9246. frontend-collective/react-sortable-tree
 
 | 属性 | 信息 |
 |---|---|
@@ -1223,7 +1197,7 @@ Drag-and-drop sortable component for nested data and hierarchies
 
 ---
 
-### 9248. alexpasmantier/television
+### 9247. alexpasmantier/television
 
 | 属性 | 信息 |
 |---|---|
@@ -1249,7 +1223,7 @@ A very fast, portable and hackable fuzzy finder.
 
 ---
 
-### 9249. orestbida/cookieconsent
+### 9248. orestbida/cookieconsent
 
 | 属性 | 信息 |
 |---|---|
@@ -1275,7 +1249,7 @@ A very fast, portable and hackable fuzzy finder.
 
 ---
 
-### 9250. fontsource/fontsource
+### 9249. fontsource/fontsource
 
 | 属性 | 信息 |
 |---|---|
@@ -1301,7 +1275,7 @@ Self-host Open Source fonts in neatly bundled NPM packages.
 
 ---
 
-### 9251. lucaong/minisearch
+### 9250. lucaong/minisearch
 
 | 属性 | 信息 |
 |---|---|
@@ -1327,7 +1301,7 @@ Tiny and powerful JavaScript full-text search engine for browser and Node
 
 ---
 
-### 9252. Shawn-Shan/fawkes
+### 9251. Shawn-Shan/fawkes
 
 | 属性 | 信息 |
 |---|---|
@@ -1353,7 +1327,7 @@ Fawkes，针对面部识别系统的隐私保护工具。更多信息请访问 h
 
 ---
 
-### 9253. grafana/mimir
+### 9252. grafana/mimir
 
 | 属性 | 信息 |
 |---|---|
@@ -1379,7 +1353,7 @@ Grafana Mimir 为 Prometheus 提供水平可扩展、高可用、多租户的长
 
 ---
 
-### 9254. unlayer/react-email-editor
+### 9253. unlayer/react-email-editor
 
 | 属性 | 信息 |
 |---|---|
@@ -1405,7 +1379,7 @@ React.js 的拖放电子邮件编辑器组件
 
 ---
 
-### 9255. dunwu/db-tutorial
+### 9254. dunwu/db-tutorial
 
 | 属性 | 信息 |
 |---|---|
@@ -1429,7 +1403,7 @@ React.js 的拖放电子邮件编辑器组件
 
 ---
 
-### 9256. Naituw/IPAPatch
+### 9255. Naituw/IPAPatch
 
 | 属性 | 信息 |
 |---|---|
@@ -1455,7 +1429,7 @@ Patch iOS Apps, The Easy Way, Without Jailbreak.
 
 ---
 
-### 9257. microsoft/tsyringe
+### 9256. microsoft/tsyringe
 
 | 属性 | 信息 |
 |---|---|
@@ -1481,7 +1455,7 @@ JavaScript/TypeScript 的轻量级依赖注入容器
 
 ---
 
-### 9258. sripathikrishnan/redis-rdb-tools
+### 9257. sripathikrishnan/redis-rdb-tools
 
 | 属性 | 信息 |
 |---|---|
@@ -1507,7 +1481,7 @@ Parse Redis dump.rdb files, Analyze Memory, and Export Data to JSON
 
 ---
 
-### 9259. prettier/prettier-vscode
+### 9258. prettier/prettier-vscode
 
 | 属性 | 信息 |
 |---|---|
@@ -1533,7 +1507,7 @@ Prettier 的 Visual Studio Code 扩展
 
 ---
 
-### 9260. datawhalechina/competition-baseline
+### 9259. datawhalechina/competition-baseline
 
 | 属性 | 信息 |
 |---|---|
@@ -1557,7 +1531,7 @@ Prettier 的 Visual Studio Code 扩展
 
 ---
 
-### 9261. vuejs/vue-loader
+### 9260. vuejs/vue-loader
 
 | 属性 | 信息 |
 |---|---|
@@ -1583,7 +1557,7 @@ Prettier 的 Visual Studio Code 扩展
 
 ---
 
-### 9262. w3c/csswg-drafts
+### 9261. w3c/csswg-drafts
 
 | 属性 | 信息 |
 |---|---|
@@ -1609,7 +1583,7 @@ CSS 工作组编辑草稿
 
 ---
 
-### 9263. tasks/tasks
+### 9262. tasks/tasks
 
 | 属性 | 信息 |
 |---|---|
@@ -1635,7 +1609,7 @@ Bringing Astrid Tasks back from the dead
 
 ---
 
-### 9264. cjdelisle/cjdns
+### 9263. cjdelisle/cjdns
 
 | 属性 | 信息 |
 |---|---|
@@ -1661,7 +1635,7 @@ An encrypted IPv6 network using public-key cryptography for address allocation a
 
 ---
 
-### 9265. npm/node-semver
+### 9264. npm/node-semver
 
 | 属性 | 信息 |
 |---|---|
@@ -1687,7 +1661,7 @@ Node 的 semver 解析器（npm 使用的）
 
 ---
 
-### 9266. isaacs/rimraf
+### 9265. isaacs/rimraf
 
 | 属性 | 信息 |
 |---|---|
@@ -1713,7 +1687,7 @@ A `rm -rf` util for nodejs
 
 ---
 
-### 9267. Fanghua-Yu/SUPIR
+### 9266. Fanghua-Yu/SUPIR
 
 | 属性 | 信息 |
 |---|---|
@@ -1739,7 +1713,7 @@ SUPIR 旨在开发用于野外逼真图像恢复的实用算法。我们新的�
 
 ---
 
-### 9268. hzwer/ECCV2022-RIFE
+### 9267. hzwer/ECCV2022-RIFE
 
 | 属性 | 信息 |
 |---|---|
@@ -1765,7 +1739,7 @@ ECCV2022 - 用于视频帧插值的实时中间流估计
 
 ---
 
-### 9269. kando-menu/kando
+### 9268. kando-menu/kando
 
 | 属性 | 信息 |
 |---|---|
@@ -1791,7 +1765,7 @@ ECCV2022 - 用于视频帧插值的实时中间流估计
 
 ---
 
-### 9270. rack/rack-attack
+### 9269. rack/rack-attack
 
 | 属性 | 信息 |
 |---|---|
@@ -1817,7 +1791,7 @@ Rack middleware for blocking & throttling
 
 ---
 
-### 9271. omriharel/deej
+### 9270. omriharel/deej
 
 | 属性 | 信息 |
 |---|---|
@@ -1843,7 +1817,7 @@ Set app volumes with real sliders! deej is an Arduino & Go project to let you bu
 
 ---
 
-### 9272. Pixelkit/PixelKit-Bootstrap-UI-Kits
+### 9271. Pixelkit/PixelKit-Bootstrap-UI-Kits
 
 | 属性 | 信息 |
 |---|---|
@@ -1869,7 +1843,7 @@ Free UI Kits built on Bootstrap for any developer that wants to build a cool loo
 
 ---
 
-### 9273. greatsuspender/thegreatsuspender
+### 9272. greatsuspender/thegreatsuspender
 
 | 属性 | 信息 |
 |---|---|
@@ -1895,7 +1869,7 @@ A chrome extension for suspending all tabs to free up memory
 
 ---
 
-### 9274. GoogleChromeLabs/ProjectVisBug
+### 9273. GoogleChromeLabs/ProjectVisBug
 
 | 属性 | 信息 |
 |---|---|
@@ -1921,7 +1895,7 @@ FireBug for designers › Edit any webpage, in any state https://a.nerdy.dev/gim
 
 ---
 
-### 9275. louisfb01/start-machine-learning
+### 9274. louisfb01/start-machine-learning
 
 | 属性 | 信息 |
 |---|---|
@@ -1947,7 +1921,7 @@ A complete guide to start and improve in machine learning (ML), artificial intel
 
 ---
 
-### 9276. carp-lang/Carp
+### 9275. carp-lang/Carp
 
 | 属性 | 信息 |
 |---|---|
@@ -1973,7 +1947,7 @@ A statically typed lisp, without a GC, for real-time applications.
 
 ---
 
-### 9277. peers/peerjs-server
+### 9276. peers/peerjs-server
 
 | 属性 | 信息 |
 |---|---|
@@ -1999,7 +1973,7 @@ PeerJS 服务器
 
 ---
 
-### 9278. microsoft/promptbase
+### 9277. microsoft/promptbase
 
 | 属性 | 信息 |
 |---|---|
@@ -2025,7 +1999,7 @@ All things prompt engineering
 
 ---
 
-### 9279. NomaDamas/k-skill
+### 9278. NomaDamas/k-skill
 
 | 属性 | 信息 |
 |---|---|
@@ -2051,7 +2025,7 @@ All things prompt engineering
 
 ---
 
-### 9280. felixge/node-style-guide
+### 9279. felixge/node-style-guide
 
 | 属性 | 信息 |
 |---|---|
@@ -2077,7 +2051,7 @@ Node.js / JavaScript 代码样式指南。叉子并根据您的口味进行调�
 
 ---
 
-### 9281. mixn/carbon-now-cli
+### 9280. mixn/carbon-now-cli
 
 | 属性 | 信息 |
 |---|---|
@@ -2103,7 +2077,7 @@ Node.js / JavaScript 代码样式指南。叉子并根据您的口味进行调�
 
 ---
 
-### 9282. muzei/muzei
+### 9281. muzei/muzei
 
 | 属性 | 信息 |
 |---|---|
@@ -2129,7 +2103,7 @@ Android 版 Muzei 动态壁纸
 
 ---
 
-### 9283. onmyway133/awesome-ios-animation
+### 9282. onmyway133/awesome-ios-animation
 
 | 属性 | 信息 |
 |---|---|
@@ -2155,7 +2129,7 @@ Android 版 Muzei 动态壁纸
 
 ---
 
-### 9284. you-dont-need/You-Dont-Need-GUI
+### 9283. you-dont-need/You-Dont-Need-GUI
 
 | 属性 | 信息 |
 |---|---|
@@ -2181,7 +2155,7 @@ Stop relying on GUI; CLI **ROCKS**
 
 ---
 
-### 9285. JakubOnderka/PHP-Console-Highlighter
+### 9284. JakubOnderka/PHP-Console-Highlighter
 
 | 属性 | 信息 |
 |---|---|
@@ -2207,7 +2181,7 @@ Highlight PHP code in terminal
 
 ---
 
-### 9286. doctrine/common
+### 9285. doctrine/common
 
 | 属性 | 信息 |
 |---|---|
@@ -2233,7 +2207,7 @@ Doctrine Common
 
 ---
 
-### 9287. tonsky/datascript
+### 9286. tonsky/datascript
 
 | 属性 | 信息 |
 |---|---|
@@ -2259,7 +2233,7 @@ Immutable database and Datalog query engine for Clojure, ClojureScript and JS
 
 ---
 
-### 9288. gabrielemariotti/cardslib
+### 9287. gabrielemariotti/cardslib
 
 | 属性 | 信息 |
 |---|---|
@@ -2285,7 +2259,7 @@ Android Library to build a UI Card
 
 ---
 
-### 9289. nashory/gans-awesome-applications
+### 9288. nashory/gans-awesome-applications
 
 | 属性 | 信息 |
 |---|---|
@@ -2311,7 +2285,7 @@ Curated list of awesome GAN applications and demo
 
 ---
 
-### 9290. rcourtman/Pulse
+### 9289. rcourtman/Pulse
 
 | 属性 | 信息 |
 |---|---|
@@ -2337,7 +2311,7 @@ Real-time monitoring for Proxmox, Docker, and Kubernetes with AI-powered insight
 
 ---
 
-### 9291. balderdashy/waterline
+### 9290. balderdashy/waterline
 
 | 属性 | 信息 |
 |---|---|
@@ -2363,7 +2337,7 @@ An adapter-based ORM for Node.js  with support for mysql, mongo, postgres, mssql
 
 ---
 
-### 9292. causefx/Organizr
+### 9291. causefx/Organizr
 
 | 属性 | 信息 |
 |---|---|
@@ -2389,7 +2363,7 @@ HTPC/Homelab 服务组织者 - 用 PHP 编写
 
 ---
 
-### 9293. google/highway
+### 9292. google/highway
 
 | 属性 | 信息 |
 |---|---|
@@ -2415,7 +2389,7 @@ Performance-portable, length-agnostic SIMD with runtime dispatch
 
 ---
 
-### 9294. mediacms-io/mediacms
+### 9293. mediacms-io/mediacms
 
 | 属性 | 信息 |
 |---|---|
@@ -2441,7 +2415,7 @@ MediaCMS 是一个现代的、功能齐全的开源视频和媒体 CMS，用 Pyt
 
 ---
 
-### 9295. smol-ai/GodMode
+### 9294. smol-ai/GodMode
 
 | 属性 | 信息 |
 |---|---|
@@ -2467,7 +2441,7 @@ AI 聊天浏览器：快速、完整的网络应用程序访问 ChatGPT / Claude
 
 ---
 
-### 9296. JannisX11/blockbench
+### 9295. JannisX11/blockbench
 
 | 属性 | 信息 |
 |---|---|
@@ -2493,7 +2467,7 @@ Blockbench - 低多边形 3D 模型编辑器
 
 ---
 
-### 9297. petervanderdoes/gitflow-avh
+### 9296. petervanderdoes/gitflow-avh
 
 | 属性 | 信息 |
 |---|---|
@@ -2519,7 +2493,7 @@ AVH 版本的 git 扩展为 Vincent Driessen 的分支模型提供高级存储�
 
 ---
 
-### 9298. yujiosaka/headless-chrome-crawler
+### 9297. yujiosaka/headless-chrome-crawler
 
 | 属性 | 信息 |
 |---|---|
@@ -2545,7 +2519,7 @@ Distributed crawler powered by Headless Chrome
 
 ---
 
-### 9299. bambulab/BambuStudio
+### 9298. bambulab/BambuStudio
 
 | 属性 | 信息 |
 |---|---|
@@ -2571,7 +2545,7 @@ PC Software for BambuLab and other 3D printers
 
 ---
 
-### 9300. mapsme/omim
+### 9299. mapsme/omim
 
 | 属性 | 信息 |
 |---|---|
@@ -2594,6 +2568,32 @@ PC Software for BambuLab and other 3D printers
 
 
 **Topics**：-
+
+---
+
+### 9300. PyO3/maturin
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/PyO3/maturin](https://github.com/PyO3/maturin) |
+| ⭐ Stars | 5634 |
+| 🍴 Forks | 410 |
+| 👀 Watchers | 5634 |
+| 📝 Open Issues | 46 |
+| 💻 主语言 | Rust |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2018-07-21 |
+| 🔄 最后更新 | 2026-06-05 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+Build and publish crates with pyo3, cffi and uniffi bindings as well as rust binaries as python packages
+
+**中文简介**：
+使用 pyo3、cffi 和 uniffi 绑定以及 rust 二进制文件构建和发布 crates 作为 python 包
+
+
+**Topics**：cffi, cpython, cross-compile, hacktoberfest, manylinux, packaging, pyo3, pypi, pypy, python, uniffi, wheels
 
 ---
 

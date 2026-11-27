@@ -1,9 +1,9 @@
 # 💻 Python 热门项目 - 第 26 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2507** 个项目
+共收录 **2508** 个项目
 （第 26/26 页）
 
 ## 项目列表
@@ -174,6 +174,30 @@ Free, open-source, offline checks for traces of known mercenary spyware. Works o
 
 
 **Topics**：-
+
+---
+
+### 2508. superdesigndev/treg
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/superdesigndev/treg](https://github.com/superdesigndev/treg) |
+| ⭐ Stars | 9609 |
+| 🍴 Forks | 979 |
+| 👀 Watchers | 9609 |
+| 📝 Open Issues | 412 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-07-15 |
+| 🔄 最后更新 | 2026-11-27 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn
+
+
+
+**Topics**：agents, api-keys, cli, credentials, developer-tools, dsh-plugin, mcp, proxy, python, registry, secrets
 
 ---
 

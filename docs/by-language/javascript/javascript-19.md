@@ -1,9 +1,9 @@
 # 💻 JavaScript 热门项目 - 第 19 页
 
 > 使用 JavaScript 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **1823** 个项目
+共收录 **1824** 个项目
 （第 19/19 页）
 
 ## 项目列表
@@ -578,6 +578,30 @@ A Claude skill that turns vibecoded, AI-looking UI into a designed interface
 
 **简介**：
 暂无描述
+
+
+
+**Topics**：-
+
+---
+
+### 1824. 4lwayz/portwatch-vi
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) |
+| ⭐ Stars | 5929 |
+| 🍴 Forks | 171 |
+| 👀 Watchers | 5929 |
+| 📝 Open Issues | 207 |
+| 💻 主语言 | JavaScript |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-11-21 |
+| 🔄 最后更新 | 2026-11-27 |
+| 📜 License | 未知 |
+
+**简介**：
+Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
 
 
 

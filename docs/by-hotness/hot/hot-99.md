@@ -1,41 +1,15 @@
 # ⭐ 热门 - 第 99 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 99/123 页）
 
 ## 项目列表
 
 
-### 9801. Attendize/Attendize
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/Attendize/Attendize](https://github.com/Attendize/Attendize) |
-| ⭐ Stars | 4257 |
-| 🍴 Forks | 1234 |
-| 👀 Watchers | 4257 |
-| 📝 Open Issues | 295 |
-| 💻 主语言 | PHP |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2016-03-03 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | NOASSERTION |
-
-**简介**：
-Attendize is an open-source ticket selling and event management platform built on Laravel.
-
-**中文简介**：
-attendize 是一个基于 Laravel 构建的开源门票销售和活动管理平台。
-
-
-**Topics**：attendance, attendize, door-management, event-management, event-registration, events, laravel, sell-tickets, ticketing, tickets
-
----
-
-### 9802. dimforge/rapier
+### 9801. dimforge/rapier
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ attendize 是一个基于 Laravel 构建的开源门票销售和活动管理平�
 
 ---
 
-### 9803. react-native-linear-gradient/react-native-linear-gradient
+### 9802. react-native-linear-gradient/react-native-linear-gradient
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ React-native 的 <LinearGradient /> 组件
 
 ---
 
-### 9804. dromara/dynamic-tp
+### 9803. dromara/dynamic-tp
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ React-native 的 <LinearGradient /> 组件
 
 ---
 
-### 9805. HarbourMasters/Shipwright
+### 9804. HarbourMasters/Shipwright
 
 | 属性 | 信息 |
 |---|---|
@@ -137,7 +111,7 @@ React-native 的 <LinearGradient /> 组件
 
 ---
 
-### 9806. blackboxo/CleanMyWechat
+### 9805. blackboxo/CleanMyWechat
 
 | 属性 | 信息 |
 |---|---|
@@ -161,7 +135,7 @@ React-native 的 <LinearGradient /> 组件
 
 ---
 
-### 9807. philackm/ScrollableGraphView
+### 9806. philackm/ScrollableGraphView
 
 | 属性 | 信息 |
 |---|---|
@@ -187,7 +161,7 @@ An adaptive scrollable graph view for iOS to visualise simple discrete datasets.
 
 ---
 
-### 9808. hustcc/timeago.js
+### 9807. hustcc/timeago.js
 
 | 属性 | 信息 |
 |---|---|
@@ -213,7 +187,7 @@ An adaptive scrollable graph view for iOS to visualise simple discrete datasets.
 
 ---
 
-### 9809. gfxfundamentals/webgl-fundamentals
+### 9808. gfxfundamentals/webgl-fundamentals
 
 | 属性 | 信息 |
 |---|---|
@@ -239,7 +213,7 @@ WebGL lessons that start with the basics
 
 ---
 
-### 9810. spolu/breach_core
+### 9809. spolu/breach_core
 
 | 属性 | 信息 |
 |---|---|
@@ -265,7 +239,7 @@ A Browser written in JS. Free. Modular. Hackable.
 
 ---
 
-### 9811. bestiejs/benchmark.js
+### 9810. bestiejs/benchmark.js
 
 | 属性 | 信息 |
 |---|---|
@@ -291,7 +265,7 @@ A benchmarking library. As used on jsPerf.com.
 
 ---
 
-### 9812. minimaxir/textgenrnn
+### 9811. minimaxir/textgenrnn
 
 | 属性 | 信息 |
 |---|---|
@@ -317,7 +291,7 @@ Easily train your own text-generating neural network of any size and complexity 
 
 ---
 
-### 9813. NatronGitHub/Natron
+### 9812. NatronGitHub/Natron
 
 | 属性 | 信息 |
 |---|---|
@@ -343,7 +317,7 @@ Open-source video compositing software. Node-graph based. Similar in functionali
 
 ---
 
-### 9814. yuche/vue-strap
+### 9813. yuche/vue-strap
 
 | 属性 | 信息 |
 |---|---|
@@ -369,7 +343,7 @@ Bootstrap components built with Vue.js
 
 ---
 
-### 9815. biobootloader/wolverine
+### 9814. biobootloader/wolverine
 
 | 属性 | 信息 |
 |---|---|
@@ -393,7 +367,7 @@ Bootstrap components built with Vue.js
 
 ---
 
-### 9816. nicolaskruchten/pivottable
+### 9815. nicolaskruchten/pivottable
 
 | 属性 | 信息 |
 |---|---|
@@ -419,7 +393,7 @@ Open-source Javascript Pivot Table (aka Pivot Grid, Pivot Chart, Cross-Tab) impl
 
 ---
 
-### 9817. apache/incubator-weex-ui
+### 9816. apache/incubator-weex-ui
 
 | 属性 | 信息 |
 |---|---|
@@ -445,7 +419,7 @@ Open-source Javascript Pivot Table (aka Pivot Grid, Pivot Chart, Cross-Tab) impl
 
 ---
 
-### 9818. estree/estree
+### 9817. estree/estree
 
 | 属性 | 信息 |
 |---|---|
@@ -471,7 +445,7 @@ ESTree 规范
 
 ---
 
-### 9819. volcengine/MineContext
+### 9818. volcengine/MineContext
 
 | 属性 | 信息 |
 |---|---|
@@ -497,7 +471,7 @@ MineContext 是您主动的情境感知 AI 合作伙伴（Context-Engineering+Ch
 
 ---
 
-### 9820. isso-comments/isso
+### 9819. isso-comments/isso
 
 | 属性 | 信息 |
 |---|---|
@@ -523,7 +497,7 @@ Disqus 替代方案
 
 ---
 
-### 9821. SpaceTimee/Sheas-Cealer
+### 9820. SpaceTimee/Sheas-Cealer
 
 | 属性 | 信息 |
 |---|---|
@@ -547,7 +521,7 @@ Just Ceal It (可用于无代理合法抵御网络监听和开展网络研究)
 
 ---
 
-### 9822. P-H-C/phc-winner-argon2
+### 9821. P-H-C/phc-winner-argon2
 
 | 属性 | 信息 |
 |---|---|
@@ -573,7 +547,7 @@ The password hash Argon2, winner of PHC
 
 ---
 
-### 9823. spatie/browsershot
+### 9822. spatie/browsershot
 
 | 属性 | 信息 |
 |---|---|
@@ -599,7 +573,7 @@ Convert HTML to an image, PDF or string
 
 ---
 
-### 9824. AliyunContainerService/pouch
+### 9823. AliyunContainerService/pouch
 
 | 属性 | 信息 |
 |---|---|
@@ -625,7 +599,7 @@ An Efficient Enterprise-class Container Engine
 
 ---
 
-### 9825. agenda-tech-brasil/agenda-tech-brasil
+### 9824. agenda-tech-brasil/agenda-tech-brasil
 
 | 属性 | 信息 |
 |---|---|
@@ -651,7 +625,7 @@ Lista de eventos tech que acontecem no Brasil
 
 ---
 
-### 9826. kyleduo/SwitchButton
+### 9825. kyleduo/SwitchButton
 
 | 属性 | 信息 |
 |---|---|
@@ -677,7 +651,7 @@ A cute widget of Switch Button for  you to create beautiful and friendly UI.
 
 ---
 
-### 9827. autumnai/leaf
+### 9826. autumnai/leaf
 
 | 属性 | 信息 |
 |---|---|
@@ -703,7 +677,7 @@ Open Machine Intelligence Framework for Hackers. (GPU/CPU)
 
 ---
 
-### 9828. peaceiris/actions-gh-pages
+### 9827. peaceiris/actions-gh-pages
 
 | 属性 | 信息 |
 |---|---|
@@ -729,7 +703,7 @@ GitHub Pages 的 GitHub Actions 🚀 轻松部署静态文件并发布您的网�
 
 ---
 
-### 9829. WeareSoft/tech-interview
+### 9828. WeareSoft/tech-interview
 
 | 属性 | 信息 |
 |---|---|
@@ -755,7 +729,7 @@ GitHub Pages 的 GitHub Actions 🚀 轻松部署静态文件并发布您的网�
 
 ---
 
-### 9830. tombonez/noTunes
+### 9829. tombonez/noTunes
 
 | 属性 | 信息 |
 |---|---|
@@ -781,7 +755,7 @@ A simple macOS application that will prevent iTunes or Apple Music from launchin
 
 ---
 
-### 9831. hashicorp/consul-template
+### 9830. hashicorp/consul-template
 
 | 属性 | 信息 |
 |---|---|
@@ -807,7 +781,7 @@ Template rendering, notifier, and supervisor for @HashiCorp Consul and Vault dat
 
 ---
 
-### 9832. zedr/clean-code-python
+### 9831. zedr/clean-code-python
 
 | 属性 | 信息 |
 |---|---|
@@ -833,7 +807,7 @@ Template rendering, notifier, and supervisor for @HashiCorp Consul and Vault dat
 
 ---
 
-### 9833. tc39/proposal-pattern-matching
+### 9832. tc39/proposal-pattern-matching
 
 | 属性 | 信息 |
 |---|---|
@@ -859,7 +833,7 @@ ECMAScript 的模式匹配语法
 
 ---
 
-### 9834. dreamhead/moco
+### 9833. dreamhead/moco
 
 | 属性 | 信息 |
 |---|---|
@@ -885,7 +859,7 @@ Easy Setup Stub Server
 
 ---
 
-### 9835. jonaswinkler/paperless-ng
+### 9834. jonaswinkler/paperless-ng
 
 | 属性 | 信息 |
 |---|---|
@@ -911,7 +885,7 @@ A supercharged version of paperless: scan, index and archive all your physical d
 
 ---
 
-### 9836. gliderlabs/registrator
+### 9835. gliderlabs/registrator
 
 | 属性 | 信息 |
 |---|---|
@@ -937,7 +911,7 @@ Service registry bridge for Docker with pluggable adapters
 
 ---
 
-### 9837. cppla/ServerStatus
+### 9836. cppla/ServerStatus
 
 | 属性 | 信息 |
 |---|---|
@@ -961,7 +935,7 @@ Service registry bridge for Docker with pluggable adapters
 
 ---
 
-### 9838. gommzystudio/device-activity-tracker
+### 9837. gommzystudio/device-activity-tracker
 
 | 属性 | 信息 |
 |---|---|
@@ -987,7 +961,7 @@ A phone number can reveal whether a device is active, in standby or offline (and
 
 ---
 
-### 9839. aws/containers-roadmap
+### 9838. aws/containers-roadmap
 
 | 属性 | 信息 |
 |---|---|
@@ -1013,7 +987,7 @@ This is the public roadmap for AWS container services (ECS, ECR, Fargate, and EK
 
 ---
 
-### 9840. DualCoder/vgpu_unlock
+### 9839. DualCoder/vgpu_unlock
 
 | 属性 | 信息 |
 |---|---|
@@ -1039,7 +1013,7 @@ Unlock vGPU functionality for consumer grade GPUs.
 
 ---
 
-### 9841. aaPanel/BaoTa
+### 9840. aaPanel/BaoTa
 
 | 属性 | 信息 |
 |---|---|
@@ -1063,7 +1037,7 @@ Unlock vGPU functionality for consumer grade GPUs.
 
 ---
 
-### 9842. nate-parrott/Flashlight
+### 9841. nate-parrott/Flashlight
 
 | 属性 | 信息 |
 |---|---|
@@ -1089,7 +1063,7 @@ The missing Spotlight plugin system
 
 ---
 
-### 9843. the1812/Malware-Patch
+### 9842. the1812/Malware-Patch
 
 | 属性 | 信息 |
 |---|---|
@@ -1115,7 +1089,7 @@ The missing Spotlight plugin system
 
 ---
 
-### 9844. lincolnloop/python-qrcode
+### 9843. lincolnloop/python-qrcode
 
 | 属性 | 信息 |
 |---|---|
@@ -1141,7 +1115,7 @@ Python 二维码图像生成器
 
 ---
 
-### 9845. abewley/sort
+### 9844. abewley/sort
 
 | 属性 | 信息 |
 |---|---|
@@ -1167,7 +1141,7 @@ Simple, online, and realtime tracking of multiple objects in a video sequence.
 
 ---
 
-### 9846. SylphAI-Inc/LLM-engineer-handbook
+### 9845. SylphAI-Inc/LLM-engineer-handbook
 
 | 属性 | 信息 |
 |---|---|
@@ -1193,7 +1167,7 @@ A curated list of Large Language Model resources, covering model training, servi
 
 ---
 
-### 9847. Ullaakut/cameradar
+### 9846. Ullaakut/cameradar
 
 | 属性 | 信息 |
 |---|---|
@@ -1219,7 +1193,7 @@ Cameradar 侵入 RTSP 视频监控摄像头
 
 ---
 
-### 9848. lux-org/lux
+### 9847. lux-org/lux
 
 | 属性 | 信息 |
 |---|---|
@@ -1245,7 +1219,7 @@ Automatically visualize your pandas dataframe via a single print! 📊 💡
 
 ---
 
-### 9849. loro-dev/loro
+### 9848. loro-dev/loro
 
 | 属性 | 信息 |
 |---|---|
@@ -1271,7 +1245,7 @@ Make your JSON data collaborative and version-controlled with CRDTs
 
 ---
 
-### 9850. laylavish/uBlockOrigin-HUGE-AI-Blocklist
+### 9849. laylavish/uBlockOrigin-HUGE-AI-Blocklist
 
 | 属性 | 信息 |
 |---|---|
@@ -1297,7 +1271,7 @@ A huge blocklist of manually curated sites that contain AI generated imagery for
 
 ---
 
-### 9851. fent/node-ytdl-core
+### 9850. fent/node-ytdl-core
 
 | 属性 | 信息 |
 |---|---|
@@ -1323,7 +1297,7 @@ JavaScript 中的 YouTube 视频下载器。
 
 ---
 
-### 9852. ThePhD/sol2
+### 9851. ThePhD/sol2
 
 | 属性 | 信息 |
 |---|---|
@@ -1349,7 +1323,7 @@ Sol3 (sol2 v3.0) - 一个具有高级功能和一流性能的 C++ <-> Lua API �
 
 ---
 
-### 9853. MoonInTheRiver/DiffSinger
+### 9852. MoonInTheRiver/DiffSinger
 
 | 属性 | 信息 |
 |---|---|
@@ -1375,7 +1349,7 @@ DiffSinger：通过浅扩散机制进行歌声合成（SVS 和 TTS）； AAAI 20
 
 ---
 
-### 9854. dokuwiki/dokuwiki
+### 9853. dokuwiki/dokuwiki
 
 | 属性 | 信息 |
 |---|---|
@@ -1401,7 +1375,7 @@ DokuWiki 开源 Wiki 引擎
 
 ---
 
-### 9855. mustache-dev/Mario-Kart-3.js
+### 9854. mustache-dev/Mario-Kart-3.js
 
 | 属性 | 信息 |
 |---|---|
@@ -1425,7 +1399,7 @@ DokuWiki 开源 Wiki 引擎
 
 ---
 
-### 9856. nvim-neo-tree/neo-tree.nvim
+### 9855. nvim-neo-tree/neo-tree.nvim
 
 | 属性 | 信息 |
 |---|---|
@@ -1451,7 +1425,7 @@ Neovim 插件用于管理文件系统和其他树状结构。
 
 ---
 
-### 9857. wdullaer/MaterialDateTimePicker
+### 9856. wdullaer/MaterialDateTimePicker
 
 | 属性 | 信息 |
 |---|---|
@@ -1477,7 +1451,7 @@ Pick a date or time on Android in style
 
 ---
 
-### 9858. npubird/KnowledgeGraphCourse
+### 9857. npubird/KnowledgeGraphCourse
 
 | 属性 | 信息 |
 |---|---|
@@ -1501,7 +1475,7 @@ Pick a date or time on Android in style
 
 ---
 
-### 9859. hojonathanho/diffusion
+### 9858. hojonathanho/diffusion
 
 | 属性 | 信息 |
 |---|---|
@@ -1527,7 +1501,7 @@ Denoising Diffusion Probabilistic Models
 
 ---
 
-### 9860. boyu-ai/Hands-on-RL
+### 9859. boyu-ai/Hands-on-RL
 
 | 属性 | 信息 |
 |---|---|
@@ -1551,7 +1525,7 @@ https://hrl.boyuai.com/
 
 ---
 
-### 9861. tomchentw/react-google-maps
+### 9860. tomchentw/react-google-maps
 
 | 属性 | 信息 |
 |---|---|
@@ -1577,7 +1551,7 @@ React.js Google 地图集成组件
 
 ---
 
-### 9862. amosgyamfi/open-swiftui-animations
+### 9861. amosgyamfi/open-swiftui-animations
 
 | 属性 | 信息 |
 |---|---|
@@ -1603,7 +1577,7 @@ You don't need an animation library to add a simple effect to your SwiftUI app. 
 
 ---
 
-### 9863. inngest/inngest
+### 9862. inngest/inngest
 
 | 属性 | 信息 |
 |---|---|
@@ -1629,7 +1603,7 @@ The leading workflow orchestration platform.  Run stateful step functions and AI
 
 ---
 
-### 9864. LaiFengiOS/LFLiveKit
+### 9863. LaiFengiOS/LFLiveKit
 
 | 属性 | 信息 |
 |---|---|
@@ -1655,7 +1629,7 @@ LaiFeng IOS Live Kit,H264 and AAC Hard coding，support GPUImage Beauty， rtmp 
 
 ---
 
-### 9865. sindrets/diffview.nvim
+### 9864. sindrets/diffview.nvim
 
 | 属性 | 信息 |
 |---|---|
@@ -1681,7 +1655,7 @@ Single tabpage interface for easily cycling through diffs for all modified files
 
 ---
 
-### 9866. DingMouRen/LayoutManagerGroup
+### 9865. DingMouRen/LayoutManagerGroup
 
 | 属性 | 信息 |
 |---|---|
@@ -1707,7 +1681,7 @@ Single tabpage interface for easily cycling through diffs for all modified files
 
 ---
 
-### 9867. quinn-rs/quinn
+### 9866. quinn-rs/quinn
 
 | 属性 | 信息 |
 |---|---|
@@ -1733,7 +1707,7 @@ Rust 中异步友好的 QUIC 实现
 
 ---
 
-### 9868. CCOSTAN/Home-AssistantConfig
+### 9867. CCOSTAN/Home-AssistantConfig
 
 | 属性 | 信息 |
 |---|---|
@@ -1759,7 +1733,7 @@ Rust 中异步友好的 QUIC 实现
 
 ---
 
-### 9869. aquasecurity/kube-hunter
+### 9868. aquasecurity/kube-hunter
 
 | 属性 | 信息 |
 |---|---|
@@ -1785,7 +1759,7 @@ Hunt for security weaknesses in Kubernetes clusters
 
 ---
 
-### 9870. mongodb/mongo-python-driver
+### 9869. mongodb/mongo-python-driver
 
 | 属性 | 信息 |
 |---|---|
@@ -1811,7 +1785,7 @@ PyMongo - 官方 MongoDB Python 驱动程序
 
 ---
 
-### 9871. JsonChao/Awesome-Android-Interview
+### 9870. JsonChao/Awesome-Android-Interview
 
 | 属性 | 信息 |
 |---|---|
@@ -1837,7 +1811,7 @@ PyMongo - 官方 MongoDB Python 驱动程序
 
 ---
 
-### 9872. SWE-agent/mini-swe-agent
+### 9871. SWE-agent/mini-swe-agent
 
 | 属性 | 信息 |
 |---|---|
@@ -1863,7 +1837,7 @@ The 100 line AI agent that solves GitHub issues or helps you in your command lin
 
 ---
 
-### 9873. qiye45/wechatVideoDownload
+### 9872. qiye45/wechatVideoDownload
 
 | 属性 | 信息 |
 |---|---|
@@ -1887,7 +1861,7 @@ The 100 line AI agent that solves GitHub issues or helps you in your command lin
 
 ---
 
-### 9874. Tencent/wujie
+### 9873. Tencent/wujie
 
 | 属性 | 信息 |
 |---|---|
@@ -1911,7 +1885,7 @@ The 100 line AI agent that solves GitHub issues or helps you in your command lin
 
 ---
 
-### 9875. gpustack/gpustack
+### 9874. gpustack/gpustack
 
 | 属性 | 信息 |
 |---|---|
@@ -1937,7 +1911,7 @@ GPU 集群管理器，用于配置和编排 vLLM 和 SGLang 等推理引擎，�
 
 ---
 
-### 9876. Ahmed-Ali/JSONExport
+### 9875. Ahmed-Ali/JSONExport
 
 | 属性 | 信息 |
 |---|---|
@@ -1963,7 +1937,7 @@ JSONExport 是一款适用于 Mac OS X 的桌面应用程序，它使您能够�
 
 ---
 
-### 9877. nikic/FastRoute
+### 9876. nikic/FastRoute
 
 | 属性 | 信息 |
 |---|---|
@@ -1989,7 +1963,7 @@ PHP 的快速请求路由器
 
 ---
 
-### 9878. partykit/partykit
+### 9877. partykit/partykit
 
 | 属性 | 信息 |
 |---|---|
@@ -2015,7 +1989,7 @@ PartyKit 简化了多人应用程序的开发
 
 ---
 
-### 9879. baserow/baserow
+### 9878. baserow/baserow
 
 | 属性 | 信息 |
 |---|---|
@@ -2041,7 +2015,7 @@ Build databases, automations, apps & agents with AI — no code.  Open source pl
 
 ---
 
-### 9880. nicklockwood/FXBlurView
+### 9879. nicklockwood/FXBlurView
 
 | 属性 | 信息 |
 |---|---|
@@ -2067,7 +2041,7 @@ Build databases, automations, apps & agents with AI — no code.  Open source pl
 
 ---
 
-### 9881. cactus-compute/cactus
+### 9880. cactus-compute/cactus
 
 | 属性 | 信息 |
 |---|---|
@@ -2093,7 +2067,7 @@ Low-latency AI engine for mobile devices & wearables
 
 ---
 
-### 9882. brianway/java-learning
+### 9881. brianway/java-learning
 
 | 属性 | 信息 |
 |---|---|
@@ -2117,7 +2091,7 @@ Low-latency AI engine for mobile devices & wearables
 
 ---
 
-### 9883. nsf/gocode
+### 9882. nsf/gocode
 
 | 属性 | 信息 |
 |---|---|
@@ -2143,7 +2117,7 @@ Go 编程语言的自动完成守护进程
 
 ---
 
-### 9884. LantaoYu/MARL-Papers
+### 9883. LantaoYu/MARL-Papers
 
 | 属性 | 信息 |
 |---|---|
@@ -2169,7 +2143,7 @@ Paper list of multi-agent reinforcement learning (MARL)
 
 ---
 
-### 9885. shfshanyue/Daily-Question
+### 9884. shfshanyue/Daily-Question
 
 | 属性 | 信息 |
 |---|---|
@@ -2193,7 +2167,7 @@ Paper list of multi-agent reinforcement learning (MARL)
 
 ---
 
-### 9886. sadanandpai/frontend-learning-kit
+### 9885. sadanandpai/frontend-learning-kit
 
 | 属性 | 信息 |
 |---|---|
@@ -2219,7 +2193,7 @@ Frontend tech guide and curated collection of frontend materials
 
 ---
 
-### 9887. burhanrashid52/PhotoEditor
+### 9886. burhanrashid52/PhotoEditor
 
 | 属性 | 信息 |
 |---|---|
@@ -2245,7 +2219,7 @@ A Photo Editor library with simple, easy support for image editing using paints,
 
 ---
 
-### 9888. AliSoftware/OHHTTPStubs
+### 9887. AliSoftware/OHHTTPStubs
 
 | 属性 | 信息 |
 |---|---|
@@ -2271,7 +2245,7 @@ Stub your network requests easily! Test your apps with fake network data and cus
 
 ---
 
-### 9889. Splode/pomotroid
+### 9888. Splode/pomotroid
 
 | 属性 | 信息 |
 |---|---|
@@ -2297,7 +2271,7 @@ Stub your network requests easily! Test your apps with fake network data and cus
 
 ---
 
-### 9890. HeliBorg/HeliBoard
+### 9889. HeliBorg/HeliBoard
 
 | 属性 | 信息 |
 |---|---|
@@ -2323,7 +2297,7 @@ Customizable and privacy-conscious open-source keyboard
 
 ---
 
-### 9891. hakimel/css
+### 9890. hakimel/css
 
 | 属性 | 信息 |
 |---|---|
@@ -2349,7 +2323,7 @@ Assorted CSS and UI experiments.
 
 ---
 
-### 9892. thunlp/OpenNRE
+### 9891. thunlp/OpenNRE
 
 | 属性 | 信息 |
 |---|---|
@@ -2375,7 +2349,7 @@ Assorted CSS and UI experiments.
 
 ---
 
-### 9893. ory/keto
+### 9892. ory/keto
 
 | 属性 | 信息 |
 |---|---|
@@ -2401,7 +2375,7 @@ The most scalable and customizable permission server on the market. Fix your slo
 
 ---
 
-### 9894. Homebrew/homebrew-bundle
+### 9893. Homebrew/homebrew-bundle
 
 | 属性 | 信息 |
 |---|---|
@@ -2427,7 +2401,7 @@ The most scalable and customizable permission server on the market. Fix your slo
 
 ---
 
-### 9895. cirosantilli/x86-bare-metal-examples
+### 9894. cirosantilli/x86-bare-metal-examples
 
 | 属性 | 信息 |
 |---|---|
@@ -2451,7 +2425,7 @@ Dozens of minimal operating systems to learn x86 system programming. Tested on U
 
 ---
 
-### 9896. libjpeg-turbo/libjpeg-turbo
+### 9895. libjpeg-turbo/libjpeg-turbo
 
 | 属性 | 信息 |
 |---|---|
@@ -2477,7 +2451,7 @@ Main libjpeg-turbo repository
 
 ---
 
-### 9897. steveruizok/perfect-freehand
+### 9896. steveruizok/perfect-freehand
 
 | 属性 | 信息 |
 |---|---|
@@ -2503,7 +2477,7 @@ Draw perfect pressure-sensitive freehand lines.
 
 ---
 
-### 9898. ayn2op/discordo
+### 9897. ayn2op/discordo
 
 | 属性 | 信息 |
 |---|---|
@@ -2529,7 +2503,7 @@ A lightweight, secure, and feature-rich Discord terminal (TUI) client.
 
 ---
 
-### 9899. wandergis/coordtransform
+### 9898. wandergis/coordtransform
 
 | 属性 | 信息 |
 |---|---|
@@ -2553,7 +2527,7 @@ A lightweight, secure, and feature-rich Discord terminal (TUI) client.
 
 ---
 
-### 9900. MicheleBertoli/css-in-js
+### 9899. MicheleBertoli/css-in-js
 
 | 属性 | 信息 |
 |---|---|
@@ -2576,6 +2550,32 @@ React：JS 中的 CSS 技术比较
 
 
 **Topics**：css-in-js, cssinjs
+
+---
+
+### 9900. Tribler/tribler
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/Tribler/tribler](https://github.com/Tribler/tribler) |
+| ⭐ Stars | 5233 |
+| 🍴 Forks | 468 |
+| 👀 Watchers | 5233 |
+| 📝 Open Issues | 91 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2013-02-25 |
+| 🔄 最后更新 | 2026-06-02 |
+| 📜 License | GPL-3.0 |
+
+**简介**：
+Privacy enhanced BitTorrent client with P2P content discovery
+
+**中文简介**：
+具有 P2P 内容发现功能的隐私增强型 BitTorrent 客户端
+
+
+**Topics**：bittorrent, decentralized, p2p, privacy, python, search, streaming, tor, torrent-client
 
 ---
 

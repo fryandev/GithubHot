@@ -1,41 +1,15 @@
 # ⭐ 热门 - 第 87 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 87/123 页）
 
 ## 项目列表
 
 
-### 8601. sebastianbergmann/object-enumerator
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/sebastianbergmann/object-enumerator](https://github.com/sebastianbergmann/object-enumerator) |
-| ⭐ Stars | 6537 |
-| 🍴 Forks | 9 |
-| 👀 Watchers | 6537 |
-| 📝 Open Issues | 1 |
-| 💻 主语言 | PHP |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2016-01-28 |
-| 🔄 最后更新 | 2026-06-05 |
-| 📜 License | BSD-3-Clause |
-
-**简介**：
-Traverses array structures and object graphs to enumerate all referenced objects
-
-**中文简介**：
-遍历数组结构和对象图以枚举所有引用的对象
-
-
-**Topics**：-
-
----
-
-### 8602. ml-explore/mlx-lm
+### 8601. ml-explore/mlx-lm
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ Run LLMs with MLX
 
 ---
 
-### 8603. neuralchen/SimSwap
+### 8602. neuralchen/SimSwap
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ An arbitrary face-swapping framework on images and videos with one single traine
 
 ---
 
-### 8604. dotnet/MQTTnet
+### 8603. dotnet/MQTTnet
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ MQTTnet 是一个用于基于 MQTT 通信的高性能 .NET 库。它提供了 MQ
 
 ---
 
-### 8605. denverdino/k8s-for-docker-desktop
+### 8604. denverdino/k8s-for-docker-desktop
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ MQTTnet 是一个用于基于 MQTT 通信的高性能 .NET 库。它提供了 MQ
 
 ---
 
-### 8606. jquery-ui-bootstrap/jquery-ui-bootstrap
+### 8605. jquery-ui-bootstrap/jquery-ui-bootstrap
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ A jQuery UI theme based on Twitter Bootstrap
 
 ---
 
-### 8607. Pennyw0rth/NetExec
+### 8606. Pennyw0rth/NetExec
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ The Network Execution Tool
 
 ---
 
-### 8608. mattpocock/sandcastle
+### 8607. mattpocock/sandcastle
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +191,7 @@ Orchestrate sandboxed coding agents in TypeScript with sandcastle.run()
 
 ---
 
-### 8609. ViewDeck/ViewDeck
+### 8608. ViewDeck/ViewDeck
 
 | 属性 | 信息 |
 |---|---|
@@ -243,7 +217,7 @@ An implementation of the sliding menu found in various iOS apps.
 
 ---
 
-### 8610. hadyang/interview
+### 8609. hadyang/interview
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +241,7 @@ Java 笔试、面试 知识整理
 
 ---
 
-### 8611. vcmi/vcmi
+### 8610. vcmi/vcmi
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +267,7 @@ Open-source engine for Heroes of Might and Magic III
 
 ---
 
-### 8612. memovai/mimiclaw
+### 8611. memovai/mimiclaw
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +293,7 @@ MimiClaw：在 5 美元的芯片上运行 OpenClaw。无操作系统（Linux）�
 
 ---
 
-### 8613. CanCanCommunity/cancancan
+### 8612. CanCanCommunity/cancancan
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +319,7 @@ Ruby on Rails 的授权 Gem。
 
 ---
 
-### 8614. jacobeisenstein/gt-nlp-class
+### 8613. jacobeisenstein/gt-nlp-class
 
 | 属性 | 信息 |
 |---|---|
@@ -371,7 +345,7 @@ Course materials for Georgia Tech CS 4650 and 7650, "Natural Language"
 
 ---
 
-### 8615. Ayushparikh-code/Web-dev-mini-projects
+### 8614. Ayushparikh-code/Web-dev-mini-projects
 
 | 属性 | 信息 |
 |---|---|
@@ -397,7 +371,7 @@ The repository contains the list of awesome✨ & cool web development beginner-f
 
 ---
 
-### 8616. ardatan/graphql-tools
+### 8615. ardatan/graphql-tools
 
 | 属性 | 信息 |
 |---|---|
@@ -423,7 +397,7 @@ The repository contains the list of awesome✨ & cool web development beginner-f
 
 ---
 
-### 8617. geopandas/geopandas
+### 8616. geopandas/geopandas
 
 | 属性 | 信息 |
 |---|---|
@@ -449,7 +423,7 @@ Python tools for geographic data
 
 ---
 
-### 8618. techchipnet/CamPhish
+### 8617. techchipnet/CamPhish
 
 | 属性 | 信息 |
 |---|---|
@@ -475,7 +449,7 @@ Grab cam shots & GPS location from target's phone front camera or PC webcam just
 
 ---
 
-### 8619. adamgiebl/neumorphism
+### 8618. adamgiebl/neumorphism
 
 | 属性 | 信息 |
 |---|---|
@@ -501,7 +475,7 @@ Grab cam shots & GPS location from target's phone front camera or PC webcam just
 
 ---
 
-### 8620. LeiWang1999/FPGA
+### 8619. LeiWang1999/FPGA
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +499,7 @@ Grab cam shots & GPS location from target's phone front camera or PC webcam just
 
 ---
 
-### 8621. react-native-modal/react-native-modal
+### 8620. react-native-modal/react-native-modal
 
 | 属性 | 信息 |
 |---|---|
@@ -551,7 +525,7 @@ An enhanced, animated, customizable Modal for React Native.
 
 ---
 
-### 8622. achannarasappa/ticker
+### 8621. achannarasappa/ticker
 
 | 属性 | 信息 |
 |---|---|
@@ -577,7 +551,7 @@ Track stocks, crypto, and derivatives prices and positions in real time from you
 
 ---
 
-### 8623. facebook/metro
+### 8622. facebook/metro
 
 | 属性 | 信息 |
 |---|---|
@@ -603,7 +577,7 @@ Track stocks, crypto, and derivatives prices and positions in real time from you
 
 ---
 
-### 8624. LSPosed/LSPosed.github.io
+### 8623. LSPosed/LSPosed.github.io
 
 | 属性 | 信息 |
 |---|---|
@@ -627,7 +601,7 @@ Track stocks, crypto, and derivatives prices and positions in real time from you
 
 ---
 
-### 8625. zio/zio
+### 8624. zio/zio
 
 | 属性 | 信息 |
 |---|---|
@@ -653,7 +627,7 @@ ZIO——一个类型安全、可组合的库，用于 Scala 中的异步和并�
 
 ---
 
-### 8626. Tianxiaomo/pytorch-YOLOv4
+### 8625. Tianxiaomo/pytorch-YOLOv4
 
 | 属性 | 信息 |
 |---|---|
@@ -679,7 +653,7 @@ YOLOv4 的 PyTorch、ONNX 和 TensorRT 实现
 
 ---
 
-### 8627. outsourc-e/hermes-workspace
+### 8626. outsourc-e/hermes-workspace
 
 | 属性 | 信息 |
 |---|---|
@@ -705,7 +679,7 @@ Hermes Agent 的本机 Web 工作区 — 聊天、终端、内存、技能、检
 
 ---
 
-### 8628. cubefs/cubefs
+### 8627. cubefs/cubefs
 
 | 属性 | 信息 |
 |---|---|
@@ -731,7 +705,7 @@ cloud-native distributed storage
 
 ---
 
-### 8629. facebook/componentkit
+### 8628. facebook/componentkit
 
 | 属性 | 信息 |
 |---|---|
@@ -757,7 +731,7 @@ A React-inspired view framework for iOS.
 
 ---
 
-### 8630. xugaoyi/vuepress-theme-vdoing
+### 8629. xugaoyi/vuepress-theme-vdoing
 
 | 属性 | 信息 |
 |---|---|
@@ -781,7 +755,7 @@ A React-inspired view framework for iOS.
 
 ---
 
-### 8631. microsoft/QuantumKatas
+### 8630. microsoft/QuantumKatas
 
 | 属性 | 信息 |
 |---|---|
@@ -807,7 +781,7 @@ Tutorials and programming exercises for learning Q# and quantum computing
 
 ---
 
-### 8632. permissionlesstech/bitchat-android
+### 8631. permissionlesstech/bitchat-android
 
 | 属性 | 信息 |
 |---|---|
@@ -833,7 +807,7 @@ bluetooth mesh chat, IRC vibes
 
 ---
 
-### 8633. easegress-io/easegress
+### 8632. easegress-io/easegress
 
 | 属性 | 信息 |
 |---|---|
@@ -859,7 +833,7 @@ A Cloud Native traffic orchestration system
 
 ---
 
-### 8634. scenee/FloatingPanel
+### 8633. scenee/FloatingPanel
 
 | 属性 | 信息 |
 |---|---|
@@ -885,7 +859,7 @@ A clean and easy-to-use floating panel UI component for iOS
 
 ---
 
-### 8635. hneemann/Digital
+### 8634. hneemann/Digital
 
 | 属性 | 信息 |
 |---|---|
@@ -911,7 +885,7 @@ A digital logic designer and circuit simulator.
 
 ---
 
-### 8636. piotrkulpinski/openalternative
+### 8635. piotrkulpinski/openalternative
 
 | 属性 | 信息 |
 |---|---|
@@ -937,7 +911,7 @@ Curated list of open source alternatives to proprietary software.
 
 ---
 
-### 8637. ElderDrivers/EdXposed
+### 8636. ElderDrivers/EdXposed
 
 | 属性 | 信息 |
 |---|---|
@@ -963,7 +937,7 @@ Elder driver Xposed Framework.
 
 ---
 
-### 8638. koenbok/Framer
+### 8637. koenbok/Framer
 
 | 属性 | 信息 |
 |---|---|
@@ -989,7 +963,7 @@ Framer - 设计一切
 
 ---
 
-### 8639. linuxhsj/openclaw-zero-token
+### 8638. linuxhsj/openclaw-zero-token
 
 | 属性 | 信息 |
 |---|---|
@@ -1015,7 +989,7 @@ OpenClaw：使用所有主要 AI 模型，无需 API 令牌！Claude/ChatGPT/Gem
 
 ---
 
-### 8640. oceanbase/miniob
+### 8639. oceanbase/miniob
 
 | 属性 | 信息 |
 |---|---|
@@ -1041,7 +1015,7 @@ MiniOB 是一个紧凑的数据库，可帮助开发人员了解数据库的基�
 
 ---
 
-### 8641. loiane/javascript-datastructures-algorithms
+### 8640. loiane/javascript-datastructures-algorithms
 
 | 属性 | 信息 |
 |---|---|
@@ -1067,7 +1041,7 @@ MiniOB 是一个紧凑的数据库，可帮助开发人员了解数据库的基�
 
 ---
 
-### 8642. matrix-org/dendrite
+### 8641. matrix-org/dendrite
 
 | 属性 | 信息 |
 |---|---|
@@ -1093,7 +1067,7 @@ Dendrite 是用 Go 编写的第二代 Matrix 家庭服务器！
 
 ---
 
-### 8643. gluonfield/enchanted
+### 8642. gluonfield/enchanted
 
 | 属性 | 信息 |
 |---|---|
@@ -1119,7 +1093,7 @@ Enchanted 是一款 iOS 和 macOS 应用程序，用于使用 Ollama 与私有�
 
 ---
 
-### 8644. czlonkowski/n8n-skills
+### 8643. czlonkowski/n8n-skills
 
 | 属性 | 信息 |
 |---|---|
@@ -1145,7 +1119,7 @@ Claude Code 的 n8n 技能组可构建完美的 n8n 工作流程
 
 ---
 
-### 8645. graffle-js/graffle
+### 8644. graffle-js/graffle
 
 | 属性 | 信息 |
 |---|---|
@@ -1171,7 +1145,7 @@ Simple GraphQL Client for JavaScript. Minimal. Extensible. Type Safe. Runs every
 
 ---
 
-### 8646. loopbackio/loopback-next
+### 8645. loopbackio/loopback-next
 
 | 属性 | 信息 |
 |---|---|
@@ -1197,7 +1171,7 @@ LoopBack 可以轻松构建需要复杂集成的现代 API 应用程序。
 
 ---
 
-### 8647. p-e-w/maybe
+### 8646. p-e-w/maybe
 
 | 属性 | 信息 |
 |---|---|
@@ -1223,7 +1197,7 @@ LoopBack 可以轻松构建需要复杂集成的现代 API 应用程序。
 
 ---
 
-### 8648. slack-go/slack
+### 8647. slack-go/slack
 
 | 属性 | 信息 |
 |---|---|
@@ -1249,7 +1223,7 @@ Go 中的 Slack API
 
 ---
 
-### 8649. firebase/firebase-js-sdk
+### 8648. firebase/firebase-js-sdk
 
 | 属性 | 信息 |
 |---|---|
@@ -1275,7 +1249,7 @@ Firebase JavaScript SDK
 
 ---
 
-### 8650. AweiLoveAndroid/Flutter-learning
+### 8649. AweiLoveAndroid/Flutter-learning
 
 | 属性 | 信息 |
 |---|---|
@@ -1301,7 +1275,7 @@ Firebase JavaScript SDK
 
 ---
 
-### 8651. markqvist/Reticulum
+### 8650. markqvist/Reticulum
 
 | 属性 | 信息 |
 |---|---|
@@ -1327,7 +1301,7 @@ The cryptography-based networking stack for building unstoppable networks with L
 
 ---
 
-### 8652. jplayer/jPlayer
+### 8651. jplayer/jPlayer
 
 | 属性 | 信息 |
 |---|---|
@@ -1353,7 +1327,7 @@ jPlayer：用于 jQuery 的 HTML5 音频和视频
 
 ---
 
-### 8653. git-ftp/git-ftp
+### 8652. git-ftp/git-ftp
 
 | 属性 | 信息 |
 |---|---|
@@ -1379,7 +1353,7 @@ Uses Git to upload only changed files to FTP servers.
 
 ---
 
-### 8654. backnotprop/plannotator
+### 8653. backnotprop/plannotator
 
 | 属性 | 信息 |
 |---|---|
@@ -1405,7 +1379,7 @@ Annotate and review coding agent plans and code diffs visually, share with your 
 
 ---
 
-### 8655. dagrejs/dagre
+### 8654. dagrejs/dagre
 
 | 属性 | 信息 |
 |---|---|
@@ -1431,7 +1405,7 @@ JavaScript 的定向图形布局
 
 ---
 
-### 8656. NVIDIA/nccl
+### 8655. NVIDIA/nccl
 
 | 属性 | 信息 |
 |---|---|
@@ -1457,7 +1431,7 @@ Optimized primitives for collective multi-GPU communication
 
 ---
 
-### 8657. DocsHome/microservices
+### 8656. DocsHome/microservices
 
 | 属性 | 信息 |
 |---|---|
@@ -1483,7 +1457,7 @@ Microservices from Design to Deployment 中文版 《微服务：从设计到部
 
 ---
 
-### 8658. pythonnet/pythonnet
+### 8657. pythonnet/pythonnet
 
 | 属性 | 信息 |
 |---|---|
@@ -1509,7 +1483,7 @@ Python for .NET 是一个包，它为 Python 程序员提供了与 .NET 公共�
 
 ---
 
-### 8659. android/topeka
+### 8658. android/topeka
 
 | 属性 | 信息 |
 |---|---|
@@ -1535,7 +1509,7 @@ A fun to play quiz that showcases material design on Android
 
 ---
 
-### 8660. z-huang/InnerTune
+### 8659. z-huang/InnerTune
 
 | 属性 | 信息 |
 |---|---|
@@ -1561,7 +1535,7 @@ A Material 3 YouTube Music client for Android
 
 ---
 
-### 8661. marmelroy/PhoneNumberKit
+### 8660. marmelroy/PhoneNumberKit
 
 | 属性 | 信息 |
 |---|---|
@@ -1587,7 +1561,7 @@ A Swift framework for parsing, formatting and validating international phone num
 
 ---
 
-### 8662. gorgonia/gorgonia
+### 8661. gorgonia/gorgonia
 
 | 属性 | 信息 |
 |---|---|
@@ -1613,7 +1587,7 @@ Gorgonia 是一个有助于促进 Go 机器学习的库。
 
 ---
 
-### 8663. walidshaari/Kubernetes-Certified-Administrator
+### 8662. walidshaari/Kubernetes-Certified-Administrator
 
 | 属性 | 信息 |
 |---|---|
@@ -1639,7 +1613,7 @@ Online resources that will help you prepare for taking the CNCF CKA  2020 "Kuber
 
 ---
 
-### 8664. serratus/quaggaJS
+### 8663. serratus/quaggaJS
 
 | 属性 | 信息 |
 |---|---|
@@ -1665,7 +1639,7 @@ An advanced barcode-scanner written in JavaScript
 
 ---
 
-### 8665. satya164/react-native-tab-view
+### 8664. satya164/react-native-tab-view
 
 | 属性 | 信息 |
 |---|---|
@@ -1691,7 +1665,7 @@ React Native 的跨平台选项卡视图组件
 
 ---
 
-### 8666. knownsec/KCon
+### 8665. knownsec/KCon
 
 | 属性 | 信息 |
 |---|---|
@@ -1717,7 +1691,7 @@ KCon 是由知道创宇团队提供支持的著名黑客大会。
 
 ---
 
-### 8667. linkedin/css-blocks
+### 8666. linkedin/css-blocks
 
 | 属性 | 信息 |
 |---|---|
@@ -1743,7 +1717,7 @@ High performance, maintainable stylesheets.
 
 ---
 
-### 8668. JerryZLiu/Dayflow
+### 8667. JerryZLiu/Dayflow
 
 | 属性 | 信息 |
 |---|---|
@@ -1769,7 +1743,7 @@ The automatic work journal. Privately turns your screen into a timeline of what 
 
 ---
 
-### 8669. jeremyevans/sequel
+### 8668. jeremyevans/sequel
 
 | 属性 | 信息 |
 |---|---|
@@ -1795,7 +1769,7 @@ Sequel: The Database Toolkit for Ruby
 
 ---
 
-### 8670. hudson-and-thames/mlfinlab
+### 8669. hudson-and-thames/mlfinlab
 
 | 属性 | 信息 |
 |---|---|
@@ -1821,7 +1795,7 @@ MlFinLab 通过提供可重复、可解释且易于使用的工具，帮助想�
 
 ---
 
-### 8671. haraka/Haraka
+### 8670. haraka/Haraka
 
 | 属性 | 信息 |
 |---|---|
@@ -1847,7 +1821,7 @@ A fast, highly extensible, and event driven SMTP server
 
 ---
 
-### 8672. obsidianmd/obsidian-sample-plugin
+### 8671. obsidianmd/obsidian-sample-plugin
 
 | 属性 | 信息 |
 |---|---|
@@ -1873,7 +1847,7 @@ Template for Obsidian community plugins with build configuration and development
 
 ---
 
-### 8673. r0oth3x49/udemy-dl
+### 8672. r0oth3x49/udemy-dl
 
 | 属性 | 信息 |
 |---|---|
@@ -1899,7 +1873,7 @@ A cross-platform python based utility to download courses from udemy for persona
 
 ---
 
-### 8674. Kaustubh-Natuskar/moreThanFAANGM
+### 8673. Kaustubh-Natuskar/moreThanFAANGM
 
 | 属性 | 信息 |
 |---|---|
@@ -1925,7 +1899,7 @@ This repository contains opportunities for you to apply to more than 400 product
 
 ---
 
-### 8675. tmate-io/tmate
+### 8674. tmate-io/tmate
 
 | 属性 | 信息 |
 |---|---|
@@ -1951,7 +1925,7 @@ Instant Terminal Sharing
 
 ---
 
-### 8676. karpathy/ng-video-lecture
+### 8675. karpathy/ng-video-lecture
 
 | 属性 | 信息 |
 |---|---|
@@ -1975,7 +1949,7 @@ Instant Terminal Sharing
 
 ---
 
-### 8677. gbeced/pyalgotrade
+### 8676. gbeced/pyalgotrade
 
 | 属性 | 信息 |
 |---|---|
@@ -2001,7 +1975,7 @@ Python算法交易库
 
 ---
 
-### 8678. vi3k6i5/flashtext
+### 8677. vi3k6i5/flashtext
 
 | 属性 | 信息 |
 |---|---|
@@ -2027,7 +2001,7 @@ Extract Keywords from sentence or Replace keywords in sentences.
 
 ---
 
-### 8679. filhodanuvem/gitql
+### 8678. filhodanuvem/gitql
 
 | 属性 | 信息 |
 |---|---|
@@ -2053,7 +2027,7 @@ Extract Keywords from sentence or Replace keywords in sentences.
 
 ---
 
-### 8680. expressjs/body-parser
+### 8679. expressjs/body-parser
 
 | 属性 | 信息 |
 |---|---|
@@ -2079,7 +2053,7 @@ Node.js 主体解析中间件
 
 ---
 
-### 8681. duckduckgo/Android
+### 8680. duckduckgo/Android
 
 | 属性 | 信息 |
 |---|---|
@@ -2105,7 +2079,7 @@ DuckDuckGo Android 应用程序
 
 ---
 
-### 8682. Sylinko/Everywhere
+### 8681. Sylinko/Everywhere
 
 | 属性 | 信息 |
 |---|---|
@@ -2131,7 +2105,7 @@ Context-aware AI assistant for your desktop. Ready to respond intelligently, sea
 
 ---
 
-### 8683. wequick/Small
+### 8682. wequick/Small
 
 | 属性 | 信息 |
 |---|---|
@@ -2157,7 +2131,7 @@ A small framework to split app into small parts
 
 ---
 
-### 8684. coze-dev/coze-loop
+### 8683. coze-dev/coze-loop
 
 | 属性 | 信息 |
 |---|---|
@@ -2183,7 +2157,7 @@ Next-generation AI Agent Optimization Platform: Cozeloop addresses challenges in
 
 ---
 
-### 8685. Consensys/quorum
+### 8684. Consensys/quorum
 
 | 属性 | 信息 |
 |---|---|
@@ -2209,7 +2183,7 @@ A permissioned implementation of Ethereum supporting data privacy
 
 ---
 
-### 8686. 5ec1cff/TrickyStore
+### 8685. 5ec1cff/TrickyStore
 
 | 属性 | 信息 |
 |---|---|
@@ -2233,7 +2207,7 @@ A permissioned implementation of Ethereum supporting data privacy
 
 ---
 
-### 8687. lesspass/lesspass
+### 8686. lesspass/lesspass
 
 | 属性 | 信息 |
 |---|---|
@@ -2259,7 +2233,7 @@ A permissioned implementation of Ethereum supporting data privacy
 
 ---
 
-### 8688. business-science/ai-data-science-team
+### 8687. business-science/ai-data-science-team
 
 | 属性 | 信息 |
 |---|---|
@@ -2285,7 +2259,7 @@ An AI-powered data science team of agents to help you perform common data scienc
 
 ---
 
-### 8689. lingodotdev/lingo.dev
+### 8688. lingodotdev/lingo.dev
 
 | 属性 | 信息 |
 |---|---|
@@ -2311,7 +2285,7 @@ Open-source localization engineering tools. Connects to Lingo.dev localization e
 
 ---
 
-### 8690. sadmann7/skateshop
+### 8689. sadmann7/skateshop
 
 | 属性 | 信息 |
 |---|---|
@@ -2337,7 +2311,7 @@ An open source e-commerce skateshop build with everything new in Next.js.
 
 ---
 
-### 8691. leandromoreira/linux-network-performance-parameters
+### 8690. leandromoreira/linux-network-performance-parameters
 
 | 属性 | 信息 |
 |---|---|
@@ -2363,7 +2337,7 @@ Learn where some of the network sysctl variables fit into the Linux/Kernel netwo
 
 ---
 
-### 8692. jlord/git-it-electron
+### 8691. jlord/git-it-electron
 
 | 属性 | 信息 |
 |---|---|
@@ -2389,7 +2363,7 @@ Learn where some of the network sysctl variables fit into the Linux/Kernel netwo
 
 ---
 
-### 8693. VeriorPies/ParrelSync
+### 8692. VeriorPies/ParrelSync
 
 | 属性 | 信息 |
 |---|---|
@@ -2415,7 +2389,7 @@ Learn where some of the network sysctl variables fit into the Linux/Kernel netwo
 
 ---
 
-### 8694. martin-ger/esp_wifi_repeater
+### 8693. martin-ger/esp_wifi_repeater
 
 | 属性 | 信息 |
 |---|---|
@@ -2441,7 +2415,7 @@ A full functional WiFi NAT Router (and now also a WiFi Repeater)
 
 ---
 
-### 8695. bililive-go/bililive-go
+### 8694. bililive-go/bililive-go
 
 | 属性 | 信息 |
 |---|---|
@@ -2465,7 +2439,7 @@ A full functional WiFi NAT Router (and now also a WiFi Repeater)
 
 ---
 
-### 8696. maximhq/bifrost
+### 8695. maximhq/bifrost
 
 | 属性 | 信息 |
 |---|---|
@@ -2491,7 +2465,7 @@ Fastest enterprise AI gateway (50x faster than LiteLLM) with adaptive load balan
 
 ---
 
-### 8697. LongSoft/UEFITool
+### 8696. LongSoft/UEFITool
 
 | 属性 | 信息 |
 |---|---|
@@ -2517,7 +2491,7 @@ UEFI 固件图像查看器和编辑器
 
 ---
 
-### 8698. reconurge/flowsint
+### 8697. reconurge/flowsint
 
 | 属性 | 信息 |
 |---|---|
@@ -2543,7 +2517,7 @@ A modern platform for visual, flexible, and extensible graph-based investigation
 
 ---
 
-### 8699. akkadotnet/akka.net
+### 8698. akkadotnet/akka.net
 
 | 属性 | 信息 |
 |---|---|
@@ -2569,7 +2543,7 @@ Canonical actor model implementation for .NET with local + distributed actors in
 
 ---
 
-### 8700. twostraws/ControlRoom
+### 8699. twostraws/ControlRoom
 
 | 属性 | 信息 |
 |---|---|
@@ -2592,6 +2566,32 @@ A macOS app to control the Xcode Simulator.
 
 
 **Topics**：macos, simctl, simulator, swift, swiftui, xcode
+
+---
+
+### 8700. massalabs/massa
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/massalabs/massa](https://github.com/massalabs/massa) |
+| ⭐ Stars | 5528 |
+| 🍴 Forks | 721 |
+| 👀 Watchers | 5528 |
+| 📝 Open Issues | 159 |
+| 💻 主语言 | Rust |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2021-11-08 |
+| 🔄 最后更新 | 2026-06-04 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+The Decentralized and Scaled Blockchain
+
+**中文简介**：
+去中心化和可扩展的区块链
+
+
+**Topics**：-
 
 ---
 

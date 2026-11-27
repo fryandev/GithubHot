@@ -1,41 +1,15 @@
 # ⭐ 热门 - 第 98 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 98/123 页）
 
 ## 项目列表
 
 
-### 9701. frostming/legit
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/frostming/legit](https://github.com/frostming/legit) |
-| ⭐ Stars | 5692 |
-| 🍴 Forks | 213 |
-| 👀 Watchers | 5692 |
-| 📝 Open Issues | 7 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2011-06-25 |
-| 🔄 最后更新 | 2026-06-05 |
-| 📜 License | BSD-3-Clause |
-
-**简介**：
-Git for Humans, Inspired by GitHub for Mac™.
-
-**中文简介**：
-Git for Humans，灵感来自 GitHub for Mac™。
-
-
-**Topics**：cli, git, kennethreitz, tool
-
----
-
-### 9702. schteppe/cannon.js
+### 9701. schteppe/cannon.js
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ A lightweight 3D physics engine written in JavaScript.
 
 ---
 
-### 9703. xxlong0/Wonder3D
+### 9702. xxlong0/Wonder3D
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ Single Image to 3D using Cross-Domain Diffusion for 3D Generation
 
 ---
 
-### 9704. kelseyhightower/envconfig
+### 9703. kelseyhightower/envconfig
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ Golang library for managing configuration data from environment variables
 
 ---
 
-### 9705. wzhe06/Ad-papers
+### 9704. wzhe06/Ad-papers
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ Papers on Computational Advertising
 
 ---
 
-### 9706. koishijs/koishi
+### 9705. koishijs/koishi
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ Cross-platform chatbot framework made with love
 
 ---
 
-### 9707. silverbulletmd/silverbullet
+### 9706. silverbulletmd/silverbullet
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ An open source personal productivity platform built on Markdown, turbo charged w
 
 ---
 
-### 9708. drapergem/draper
+### 9707. drapergem/draper
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +191,7 @@ Rails 应用程序的装饰器/视图模型
 
 ---
 
-### 9709. kevana/ui-for-docker
+### 9708. kevana/ui-for-docker
 
 | 属性 | 信息 |
 |---|---|
@@ -243,7 +217,7 @@ Docker 的 Web 界面，以前称为 DockerUI。该仓库未维护
 
 ---
 
-### 9710. swimlane/ngx-charts
+### 9709. swimlane/ngx-charts
 
 | 属性 | 信息 |
 |---|---|
@@ -269,7 +243,7 @@ Docker 的 Web 界面，以前称为 DockerUI。该仓库未维护
 
 ---
 
-### 9711. SnailTyan/deep-learning-papers-translation
+### 9710. SnailTyan/deep-learning-papers-translation
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +267,7 @@ Docker 的 Web 界面，以前称为 DockerUI。该仓库未维护
 
 ---
 
-### 9712. google/bloaty
+### 9711. google/bloaty
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +293,7 @@ Bloaty：二进制文件的大小分析器
 
 ---
 
-### 9713. bheisler/criterion.rs
+### 9712. bheisler/criterion.rs
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +319,7 @@ Rust 的统计驱动基准测试库
 
 ---
 
-### 9714. anhkgg/SuperWeChatPC
+### 9713. anhkgg/SuperWeChatPC
 
 | 属性 | 信息 |
 |---|---|
@@ -369,7 +343,7 @@ Rust 的统计驱动基准测试库
 
 ---
 
-### 9715. ebertti/awesome-telegram
+### 9714. ebertti/awesome-telegram
 
 | 属性 | 信息 |
 |---|---|
@@ -395,7 +369,7 @@ Collection great groups, channels, bots and libraries for Telegram
 
 ---
 
-### 9716. facebookincubator/katran
+### 9715. facebookincubator/katran
 
 | 属性 | 信息 |
 |---|---|
@@ -421,7 +395,7 @@ A high performance layer 4 load balancer
 
 ---
 
-### 9717. PyImageSearch/imutils
+### 9716. PyImageSearch/imutils
 
 | 属性 | 信息 |
 |---|---|
@@ -447,7 +421,7 @@ A series of convenience functions to make basic image processing operations such
 
 ---
 
-### 9718. OGRECave/ogre
+### 9717. OGRECave/ogre
 
 | 属性 | 信息 |
 |---|---|
@@ -473,7 +447,7 @@ high-performance rendering backend (C++, Python, C#, Java)
 
 ---
 
-### 9719. the-open-agent/openagent
+### 9718. the-open-agent/openagent
 
 | 属性 | 信息 |
 |---|---|
@@ -499,7 +473,7 @@ high-performance rendering backend (C++, Python, C#, Java)
 
 ---
 
-### 9720. fiorix/freegeoip
+### 9719. fiorix/freegeoip
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +499,7 @@ IP地理定位网络服务器
 
 ---
 
-### 9721. trapexit/mergerfs
+### 9720. trapexit/mergerfs
 
 | 属性 | 信息 |
 |---|---|
@@ -551,7 +525,7 @@ a featureful union filesystem
 
 ---
 
-### 9722. chewiebug/GCViewer
+### 9721. chewiebug/GCViewer
 
 | 属性 | 信息 |
 |---|---|
@@ -577,7 +551,7 @@ Tagtraum Industries GCViewer 的分支。 Tagtraum于2008年停止开发，我�
 
 ---
 
-### 9723. langgptai/awesome-claude-prompts
+### 9722. langgptai/awesome-claude-prompts
 
 | 属性 | 信息 |
 |---|---|
@@ -603,7 +577,7 @@ This repo includes Claude prompt curation to use Claude better.
 
 ---
 
-### 9724. php-amqplib/php-amqplib
+### 9723. php-amqplib/php-amqplib
 
 | 属性 | 信息 |
 |---|---|
@@ -629,7 +603,7 @@ The most widely used PHP client for RabbitMQ
 
 ---
 
-### 9725. rrousselGit/provider
+### 9724. rrousselGit/provider
 
 | 属性 | 信息 |
 |---|---|
@@ -655,7 +629,7 @@ InheritedWidgets, but simple
 
 ---
 
-### 9726. oracle/opengrok
+### 9725. oracle/opengrok
 
 | 属性 | 信息 |
 |---|---|
@@ -681,7 +655,7 @@ OpenGrok 是一个快速且可用的源代码搜索和交叉引用引擎，用 J
 
 ---
 
-### 9727. getarcaneapp/arcane
+### 9726. getarcaneapp/arcane
 
 | 属性 | 信息 |
 |---|---|
@@ -707,7 +681,7 @@ Modern Docker Management, Designed for Everyone
 
 ---
 
-### 9728. feiyangqingyun/qtkaifajingyan
+### 9727. feiyangqingyun/qtkaifajingyan
 
 | 属性 | 信息 |
 |---|---|
@@ -731,7 +705,7 @@ Modern Docker Management, Designed for Everyone
 
 ---
 
-### 9729. ngoduykhanh/wireguard-ui
+### 9728. ngoduykhanh/wireguard-ui
 
 | 属性 | 信息 |
 |---|---|
@@ -757,7 +731,7 @@ Wireguard 网络界面
 
 ---
 
-### 9730. vercel/ms
+### 9729. vercel/ms
 
 | 属性 | 信息 |
 |---|---|
@@ -783,7 +757,7 @@ Tiny millisecond conversion utility
 
 ---
 
-### 9731. tensorflow/probability
+### 9730. tensorflow/probability
 
 | 属性 | 信息 |
 |---|---|
@@ -809,7 +783,7 @@ TensorFlow 中的概率推理和统计分析
 
 ---
 
-### 9732. CadQuery/cadquery
+### 9731. CadQuery/cadquery
 
 | 属性 | 信息 |
 |---|---|
@@ -835,7 +809,7 @@ A python parametric CAD scripting framework based on OCCT
 
 ---
 
-### 9733. beyondcode/laravel-websockets
+### 9732. beyondcode/laravel-websockets
 
 | 属性 | 信息 |
 |---|---|
@@ -861,7 +835,7 @@ Laravel 的 Websocket。做得对。
 
 ---
 
-### 9734. pdfarranger/pdfarranger
+### 9733. pdfarranger/pdfarranger
 
 | 属性 | 信息 |
 |---|---|
@@ -887,7 +861,7 @@ Small python-gtk application, which helps the user to merge or split PDF documen
 
 ---
 
-### 9735. Jounce/Surge
+### 9734. Jounce/Surge
 
 | 属性 | 信息 |
 |---|---|
@@ -913,7 +887,7 @@ A Swift library that uses the Accelerate framework to provide high-performance f
 
 ---
 
-### 9736. hzpt-inet-club/english-note
+### 9735. hzpt-inet-club/english-note
 
 | 属性 | 信息 |
 |---|---|
@@ -937,7 +911,7 @@ A Swift library that uses the Accelerate framework to provide high-performance f
 
 ---
 
-### 9737. FunnyWolf/Viper
+### 9736. FunnyWolf/Viper
 
 | 属性 | 信息 |
 |---|---|
@@ -963,7 +937,7 @@ Adversary simulation and Red teaming platform with AI
 
 ---
 
-### 9738. sallar/github-contributions-chart
+### 9737. sallar/github-contributions-chart
 
 | 属性 | 信息 |
 |---|---|
@@ -989,7 +963,7 @@ Adversary simulation and Red teaming platform with AI
 
 ---
 
-### 9739. onmyway133/awesome-ios-architecture
+### 9738. onmyway133/awesome-ios-architecture
 
 | 属性 | 信息 |
 |---|---|
@@ -1015,7 +989,7 @@ Adversary simulation and Red teaming platform with AI
 
 ---
 
-### 9740. haishanh/yacd
+### 9739. haishanh/yacd
 
 | 属性 | 信息 |
 |---|---|
@@ -1041,7 +1015,7 @@ Yet Another Clash Dashboard
 
 ---
 
-### 9741. ErikCH/DevYouTubeList
+### 9740. ErikCH/DevYouTubeList
 
 | 属性 | 信息 |
 |---|---|
@@ -1067,7 +1041,7 @@ YouTube 开发频道列表
 
 ---
 
-### 9742. happydog-intj/Awesome-RxJava
+### 9741. happydog-intj/Awesome-RxJava
 
 | 属性 | 信息 |
 |---|---|
@@ -1093,7 +1067,7 @@ RxJava 资源
 
 ---
 
-### 9743. resumejob/free-project-course
+### 9742. resumejob/free-project-course
 
 | 属性 | 信息 |
 |---|---|
@@ -1117,7 +1091,7 @@ Free course for Resume, 整理和搜集网络免费的项目实战课程，包�
 
 ---
 
-### 9744. Haneke/HanekeSwift
+### 9743. Haneke/HanekeSwift
 
 | 属性 | 信息 |
 |---|---|
@@ -1143,7 +1117,7 @@ A lightweight generic cache for iOS written in Swift with extra love for images.
 
 ---
 
-### 9745. niieani/bash-oo-framework
+### 9744. niieani/bash-oo-framework
 
 | 属性 | 信息 |
 |---|---|
@@ -1169,7 +1143,7 @@ Bash Infinity 是 Bash 的现代标准库/框架/样板文件
 
 ---
 
-### 9746. TraderAlice/OpenAlice
+### 9745. TraderAlice/OpenAlice
 
 | 属性 | 信息 |
 |---|---|
@@ -1195,7 +1169,7 @@ Your one-person Wall Street. An AI trading agent covering equities, crypto, comm
 
 ---
 
-### 9747. iflytek/astron-rpa
+### 9746. iflytek/astron-rpa
 
 | 属性 | 信息 |
 |---|---|
@@ -1221,7 +1195,7 @@ Agent-ready RPA suite with out-of-the-box automation tools. Built for individual
 
 ---
 
-### 9748. Jeiwan/blockchain_go
+### 9747. Jeiwan/blockchain_go
 
 | 属性 | 信息 |
 |---|---|
@@ -1247,7 +1221,7 @@ Golang 中的简化区块链实现
 
 ---
 
-### 9749. areal-project/AReaL
+### 9748. areal-project/AReaL
 
 | 属性 | 信息 |
 |---|---|
@@ -1273,7 +1247,7 @@ The RL Bridge for LLM-based Agent Applications. Made Simple & Flexible.
 
 ---
 
-### 9750. andmarti1424/sc-im
+### 9749. andmarti1424/sc-im
 
 | 属性 | 信息 |
 |---|---|
@@ -1299,7 +1273,7 @@ sc-im - 临时电子表格计算器 -- 用于终端的 ncurses 电子表格程�
 
 ---
 
-### 9751. rcmaehl/MSEdgeRedirect
+### 9750. rcmaehl/MSEdgeRedirect
 
 | 属性 | 信息 |
 |---|---|
@@ -1325,7 +1299,7 @@ A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Brows
 
 ---
 
-### 9752. CanvasPod/Canvas
+### 9751. CanvasPod/Canvas
 
 | 属性 | 信息 |
 |---|---|
@@ -1351,7 +1325,7 @@ Animate in Xcode without code
 
 ---
 
-### 9753. tenable/terrascan
+### 9752. tenable/terrascan
 
 | 属性 | 信息 |
 |---|---|
@@ -1377,7 +1351,7 @@ Detect compliance and security violations across Infrastructure as Code to mitig
 
 ---
 
-### 9754. Splidejs/splide
+### 9753. Splidejs/splide
 
 | 属性 | 信息 |
 |---|---|
@@ -1403,7 +1377,7 @@ Splide 是一个用 TypeScript 编写的轻量级、灵活且易于访问的滑�
 
 ---
 
-### 9755. mgechev/revive
+### 9754. mgechev/revive
 
 | 属性 | 信息 |
 |---|---|
@@ -1429,7 +1403,7 @@ Splide 是一个用 TypeScript 编写的轻量级、灵活且易于访问的滑�
 
 ---
 
-### 9756. altair-graphql/altair
+### 9755. altair-graphql/altair
 
 | 属性 | 信息 |
 |---|---|
@@ -1455,7 +1429,7 @@ Splide 是一个用 TypeScript 编写的轻量级、灵活且易于访问的滑�
 
 ---
 
-### 9757. claritylab/lucida
+### 9756. claritylab/lucida
 
 | 属性 | 信息 |
 |---|---|
@@ -1481,7 +1455,7 @@ Speech and Vision Based Intelligent Personal Assistant
 
 ---
 
-### 9758. winfunc/deepreasoning
+### 9757. winfunc/deepreasoning
 
 | 属性 | 信息 |
 |---|---|
@@ -1507,7 +1481,7 @@ A high-performance LLM inference API and Chat UI that integrates DeepSeek R1's C
 
 ---
 
-### 9759. openiddict/openiddict-core
+### 9758. openiddict/openiddict-core
 
 | 属性 | 信息 |
 |---|---|
@@ -1533,7 +1507,7 @@ Flexible and versatile OAuth 2.0/OpenID Connect stack for .NET
 
 ---
 
-### 9760. deepanshu1422/List-Of-Open-Source-Internships-Programs
+### 9759. deepanshu1422/List-Of-Open-Source-Internships-Programs
 
 | 属性 | 信息 |
 |---|---|
@@ -1559,7 +1533,7 @@ A curated list of all the open-source internships/Programs
 
 ---
 
-### 9761. NirmalScaria/le-git-graph
+### 9760. NirmalScaria/le-git-graph
 
 | 属性 | 信息 |
 |---|---|
@@ -1585,7 +1559,7 @@ Browser extension to add git graph to GitHub website.
 
 ---
 
-### 9762. Conway-Research/automaton
+### 9761. Conway-Research/automaton
 
 | 属性 | 信息 |
 |---|---|
@@ -1611,7 +1585,7 @@ The first AI that can earn its own existence, replicate, and evolve — without 
 
 ---
 
-### 9763. jdamcd/android-crop
+### 9762. jdamcd/android-crop
 
 | 属性 | 信息 |
 |---|---|
@@ -1637,7 +1611,7 @@ Android library project for cropping images
 
 ---
 
-### 9764. ineo6/hosts
+### 9763. ineo6/hosts
 
 | 属性 | 信息 |
 |---|---|
@@ -1661,7 +1635,7 @@ GitHub最新hosts。解决GitHub图片无法显示，加速GitHub网页浏览。
 
 ---
 
-### 9765. Vector-Wangel/XLeRobot
+### 9764. Vector-Wangel/XLeRobot
 
 | 属性 | 信息 |
 |---|---|
@@ -1687,7 +1661,7 @@ XLeRobot：实用双臂移动家用机器人，售价 660 美元
 
 ---
 
-### 9766. coocood/freecache
+### 9765. coocood/freecache
 
 | 属性 | 信息 |
 |---|---|
@@ -1713,7 +1687,7 @@ GC 开销为零的 Go 缓存库。
 
 ---
 
-### 9767. datawhalechina/vibe-vibe
+### 9766. datawhalechina/vibe-vibe
 
 | 属性 | 信息 |
 |---|---|
@@ -1739,7 +1713,7 @@ AI for All: The First Systematic Vibe Coding Tutorial | From Zero to Full-Stack,
 
 ---
 
-### 9768. mcxiaoke/packer-ng-plugin
+### 9767. mcxiaoke/packer-ng-plugin
 
 | 属性 | 信息 |
 |---|---|
@@ -1763,7 +1737,7 @@ AI for All: The First Systematic Vibe Coding Tutorial | From Zero to Full-Stack,
 
 ---
 
-### 9769. MattPD/cpplinks
+### 9768. MattPD/cpplinks
 
 | 属性 | 信息 |
 |---|---|
@@ -1789,7 +1763,7 @@ C++ 资源的分类列表。
 
 ---
 
-### 9770. sublimehq/package_control
+### 9769. sublimehq/package_control
 
 | 属性 | 信息 |
 |---|---|
@@ -1815,7 +1789,7 @@ Sublime Text 包管理器
 
 ---
 
-### 9771. dudykr/stc
+### 9770. dudykr/stc
 
 | 属性 | 信息 |
 |---|---|
@@ -1841,7 +1815,7 @@ Speedy TypeScript type checker
 
 ---
 
-### 9772. fluvio-community/fluvio
+### 9771. fluvio-community/fluvio
 
 | 属性 | 信息 |
 |---|---|
@@ -1867,7 +1841,7 @@ Speedy TypeScript type checker
 
 ---
 
-### 9773. NVIDIAGameWorks/kaolin
+### 9772. NVIDIAGameWorks/kaolin
 
 | 属性 | 信息 |
 |---|---|
@@ -1893,7 +1867,7 @@ A PyTorch Library for Accelerating 3D Deep Learning Research
 
 ---
 
-### 9774. huluoyang/freecodecamp.cn
+### 9773. huluoyang/freecodecamp.cn
 
 | 属性 | 信息 |
 |---|---|
@@ -1917,7 +1891,7 @@ A PyTorch Library for Accelerating 3D Deep Learning Research
 
 ---
 
-### 9775. RikkaApps/Riru
+### 9774. RikkaApps/Riru
 
 | 属性 | 信息 |
 |---|---|
@@ -1943,7 +1917,7 @@ Inject into zygote process
 
 ---
 
-### 9776. kdchang/reactjs101
+### 9775. kdchang/reactjs101
 
 | 属性 | 信息 |
 |---|---|
@@ -1969,7 +1943,7 @@ Inject into zygote process
 
 ---
 
-### 9777. yinggaozhen/awesome-go-cn
+### 9776. yinggaozhen/awesome-go-cn
 
 | 属性 | 信息 |
 |---|---|
@@ -1993,7 +1967,7 @@ Inject into zygote process
 
 ---
 
-### 9778. gpuweb/gpuweb
+### 9777. gpuweb/gpuweb
 
 | 属性 | 信息 |
 |---|---|
@@ -2019,7 +1993,7 @@ Where the GPU for the Web work happens!
 
 ---
 
-### 9779. meltylabs/melty
+### 9778. meltylabs/melty
 
 | 属性 | 信息 |
 |---|---|
@@ -2045,7 +2019,7 @@ Chat first code editor. To download the packaged app:
 
 ---
 
-### 9780. mentebinaria/retoolkit
+### 9779. mentebinaria/retoolkit
 
 | 属性 | 信息 |
 |---|---|
@@ -2071,7 +2045,7 @@ Reverse Engineer's Toolkit
 
 ---
 
-### 9781. airbnb/ts-migrate
+### 9780. airbnb/ts-migrate
 
 | 属性 | 信息 |
 |---|---|
@@ -2097,7 +2071,7 @@ A tool to help migrate JavaScript code quickly and conveniently to TypeScript
 
 ---
 
-### 9782. pyqtgraph/pyqtgraph
+### 9781. pyqtgraph/pyqtgraph
 
 | 属性 | 信息 |
 |---|---|
@@ -2123,7 +2097,7 @@ Fast data visualization and GUI tools for scientific / engineering applications
 
 ---
 
-### 9783. praydog/REFramework
+### 9782. praydog/REFramework
 
 | 属性 | 信息 |
 |---|---|
@@ -2149,7 +2123,7 @@ Mod loader, scripting platform, and VR support for all RE Engine games
 
 ---
 
-### 9784. xoofx/markdig
+### 9783. xoofx/markdig
 
 | 属性 | 信息 |
 |---|---|
@@ -2175,7 +2149,7 @@ A fast, powerful, CommonMark compliant, extensible Markdown processor for .NET
 
 ---
 
-### 9785. SeldonIO/seldon-core
+### 9784. SeldonIO/seldon-core
 
 | 属性 | 信息 |
 |---|---|
@@ -2201,7 +2175,7 @@ An MLOps framework to package, deploy, monitor and manage thousands of productio
 
 ---
 
-### 9786. una/CSSgram
+### 9785. una/CSSgram
 
 | 属性 | 信息 |
 |---|---|
@@ -2227,7 +2201,7 @@ Instagram 滤镜的 CSS 库
 
 ---
 
-### 9787. undergroundwires/privacy.sexy
+### 9786. undergroundwires/privacy.sexy
 
 | 属性 | 信息 |
 |---|---|
@@ -2253,7 +2227,7 @@ Open-source tool to enforce privacy & security best-practices on Windows, macOS 
 
 ---
 
-### 9788. i-tu/Hasklig
+### 9787. i-tu/Hasklig
 
 | 属性 | 信息 |
 |---|---|
@@ -2279,7 +2253,7 @@ Hasklig - 具有等宽连字的代码字体
 
 ---
 
-### 9789. hylang/hy
+### 9788. hylang/hy
 
 | 属性 | 信息 |
 |---|---|
@@ -2305,7 +2279,7 @@ A dialect of Lisp that's embedded in Python
 
 ---
 
-### 9790. dotnet/tye
+### 9789. dotnet/tye
 
 | 属性 | 信息 |
 |---|---|
@@ -2331,7 +2305,7 @@ Tye 是一款使微服务和分布式应用程序的开发、测试和部署变�
 
 ---
 
-### 9791. Lidarr/Lidarr
+### 9790. Lidarr/Lidarr
 
 | 属性 | 信息 |
 |---|---|
@@ -2357,7 +2331,7 @@ Looks and smells like Sonarr but made for music.
 
 ---
 
-### 9792. ayuer/shanghai_house_knowledge
+### 9791. ayuer/shanghai_house_knowledge
 
 | 属性 | 信息 |
 |---|---|
@@ -2381,7 +2355,7 @@ Looks and smells like Sonarr but made for music.
 
 ---
 
-### 9793. fla-org/flash-linear-attention
+### 9792. fla-org/flash-linear-attention
 
 | 属性 | 信息 |
 |---|---|
@@ -2407,7 +2381,7 @@ Looks and smells like Sonarr but made for music.
 
 ---
 
-### 9794. mifi/editly
+### 9793. mifi/editly
 
 | 属性 | 信息 |
 |---|---|
@@ -2433,7 +2407,7 @@ Slick, declarative command line video editing & API
 
 ---
 
-### 9795. XVimProject/XVim
+### 9794. XVimProject/XVim
 
 | 属性 | 信息 |
 |---|---|
@@ -2459,7 +2433,7 @@ Xcode plugin for Vim keybindings
 
 ---
 
-### 9796. CloverHackyColor/CloverBootloader
+### 9795. CloverHackyColor/CloverBootloader
 
 | 属性 | 信息 |
 |---|---|
@@ -2485,7 +2459,7 @@ UEFI 和传统模式下适用于 macOS、Windows 和 Linux 的引导加载程序
 
 ---
 
-### 9797. chef/bento
+### 9796. chef/bento
 
 | 属性 | 信息 |
 |---|---|
@@ -2511,7 +2485,7 @@ Packer templates for building minimal Vagrant baseboxes for multiple platforms
 
 ---
 
-### 9798. greenshot/greenshot
+### 9797. greenshot/greenshot
 
 | 属性 | 信息 |
 |---|---|
@@ -2537,7 +2511,7 @@ Greenshot for Windows - for more information look here:
 
 ---
 
-### 9799. sourcegit-scm/sourcegit
+### 9798. sourcegit-scm/sourcegit
 
 | 属性 | 信息 |
 |---|---|
@@ -2563,7 +2537,7 @@ Windows/macOS/Linux GUI client for GIT users
 
 ---
 
-### 9800. alibaba/dexposed
+### 9799. alibaba/dexposed
 
 | 属性 | 信息 |
 |---|---|
@@ -2586,6 +2560,32 @@ dexked 为单个 Android 应用程序启用“上帝”模式。
 
 
 **Topics**：-
+
+---
+
+### 9800. Attendize/Attendize
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/Attendize/Attendize](https://github.com/Attendize/Attendize) |
+| ⭐ Stars | 4257 |
+| 🍴 Forks | 1234 |
+| 👀 Watchers | 4257 |
+| 📝 Open Issues | 295 |
+| 💻 主语言 | PHP |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2016-03-03 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+Attendize is an open-source ticket selling and event management platform built on Laravel.
+
+**中文简介**：
+attendize 是一个基于 Laravel 构建的开源门票销售和活动管理平台。
+
+
+**Topics**：attendance, attendize, door-management, event-management, event-registration, events, laravel, sell-tickets, ticketing, tickets
 
 ---
 

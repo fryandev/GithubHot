@@ -1,41 +1,15 @@
 # 💻 Python 热门项目 - 第 7 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2507** 个项目
+共收录 **2508** 个项目
 （第 7/26 页）
 
 ## 项目列表
 
 
-### 601. mindverse/Second-Me
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/mindverse/Second-Me](https://github.com/mindverse/Second-Me) |
-| ⭐ Stars | 15571 |
-| 🍴 Forks | 1216 |
-| 👀 Watchers | 15571 |
-| 📝 Open Issues | 145 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2025-03-16 |
-| 🔄 最后更新 | 2026-06-05 |
-| 📜 License | Apache-2.0 |
-
-**简介**：
-Train your AI self, amplify you, bridge the world
-
-**中文简介**：
-训练你的人工智能自我，增强你的能力，架起世界的桥梁
-
-
-**Topics**：-
-
----
-
-### 602. flairNLP/flair
+### 601. flairNLP/flair
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ A very simple framework for state-of-the-art Natural Language Processing (NLP)
 
 ---
 
-### 603. Anionex/banana-slides
+### 602. Anionex/banana-slides
 
 | 属性 | 信息 |
 |---|---|
@@ -85,7 +59,7 @@ A very simple framework for state-of-the-art Natural Language Processing (NLP)
 
 ---
 
-### 604. chopratejas/headroom
+### 603. chopratejas/headroom
 
 | 属性 | 信息 |
 |---|---|
@@ -111,7 +85,7 @@ Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 60
 
 ---
 
-### 605. NVIDIA/TensorRT-LLM
+### 604. NVIDIA/TensorRT-LLM
 
 | 属性 | 信息 |
 |---|---|
@@ -137,7 +111,7 @@ TensorRT LLM 为用户提供了易于使用的 Python API 来定义大型语言�
 
 ---
 
-### 606. redis/redis-py
+### 605. redis/redis-py
 
 | 属性 | 信息 |
 |---|---|
@@ -163,7 +137,7 @@ Redis Python 客户端
 
 ---
 
-### 607. zauberzeug/nicegui
+### 606. zauberzeug/nicegui
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +163,7 @@ Create web-based user interfaces with Python. The nice way.
 
 ---
 
-### 608. Jack-Cherish/Machine-Learning
+### 607. Jack-Cherish/Machine-Learning
 
 | 属性 | 信息 |
 |---|---|
@@ -213,7 +187,7 @@ Create web-based user interfaces with Python. The nice way.
 
 ---
 
-### 609. vectorize-io/hindsight
+### 608. vectorize-io/hindsight
 
 | 属性 | 信息 |
 |---|---|
@@ -239,7 +213,7 @@ Hindsight: Agent Memory That  Learns
 
 ---
 
-### 610. flet-dev/flet
+### 609. flet-dev/flet
 
 | 属性 | 信息 |
 |---|---|
@@ -265,7 +239,7 @@ Build realtime web, mobile and desktop apps in Python only. No frontend experien
 
 ---
 
-### 611. coleam00/context-engineering-intro
+### 610. coleam00/context-engineering-intro
 
 | 属性 | 信息 |
 |---|---|
@@ -291,7 +265,7 @@ Context engineering is the new vibe coding - it's the way to actually make AI co
 
 ---
 
-### 612. PaddlePaddle/PaddleNLP
+### 611. PaddlePaddle/PaddleNLP
 
 | 属性 | 信息 |
 |---|---|
@@ -317,7 +291,7 @@ Easy-to-use and powerful LLM and SLM library with awesome model zoo.
 
 ---
 
-### 613. frappe/frappe
+### 612. frappe/frappe
 
 | 属性 | 信息 |
 |---|---|
@@ -343,7 +317,7 @@ Low code web framework for real world applications, in Python and Javascript
 
 ---
 
-### 614. Kanaries/pygwalker
+### 613. Kanaries/pygwalker
 
 | 属性 | 信息 |
 |---|---|
@@ -369,7 +343,7 @@ PyGWalker：将数据框转变为交互式 UI 以进行可视化分析
 
 ---
 
-### 615. Datalux/Osintgram
+### 614. Datalux/Osintgram
 
 | 属性 | 信息 |
 |---|---|
@@ -395,7 +369,7 @@ Osintgram 是 Instagram 上的 OSINT 工具。它提供了一个交互式 shell�
 
 ---
 
-### 616. python-pillow/Pillow
+### 615. python-pillow/Pillow
 
 | 属性 | 信息 |
 |---|---|
@@ -421,7 +395,7 @@ Python 图像库（fork）
 
 ---
 
-### 617. microsoft/nni
+### 616. microsoft/nni
 
 | 属性 | 信息 |
 |---|---|
@@ -447,7 +421,7 @@ An open source AutoML toolkit for automate machine learning lifecycle, including
 
 ---
 
-### 618. prowler-cloud/prowler
+### 617. prowler-cloud/prowler
 
 | 属性 | 信息 |
 |---|---|
@@ -473,7 +447,7 @@ Prowler 是世界上使用最广泛的开源云安全平台，可在任何云环
 
 ---
 
-### 619. mukul975/Anthropic-Cybersecurity-Skills
+### 618. mukul975/Anthropic-Cybersecurity-Skills
 
 | 属性 | 信息 |
 |---|---|
@@ -499,7 +473,7 @@ AI 代理的 754 项结构化网络安全技能 · 映射到 5 个框架：MITRE
 
 ---
 
-### 620. encode/httpx
+### 619. encode/httpx
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +499,7 @@ Python 的下一代 HTTP 客户端。 🦋
 
 ---
 
-### 621. zalandoresearch/fashion-mnist
+### 620. zalandoresearch/fashion-mnist
 
 | 属性 | 信息 |
 |---|---|
@@ -551,7 +525,7 @@ A MNIST-like fashion product database. Benchmark :point_down:
 
 ---
 
-### 622. Rudrabha/Wav2Lip
+### 621. Rudrabha/Wav2Lip
 
 | 属性 | 信息 |
 |---|---|
@@ -577,7 +551,7 @@ This repository contains the codes of "A Lip Sync Expert Is All You Need for Spe
 
 ---
 
-### 623. GeeeekExplorer/nano-vllm
+### 622. GeeeekExplorer/nano-vllm
 
 | 属性 | 信息 |
 |---|---|
@@ -603,7 +577,7 @@ Nano vLLM
 
 ---
 
-### 624. datahub-project/datahub
+### 623. datahub-project/datahub
 
 | 属性 | 信息 |
 |---|---|
@@ -629,7 +603,7 @@ The Context Platform for your Data and AI Stack
 
 ---
 
-### 625. ytisf/theZoo
+### 624. ytisf/theZoo
 
 | 属性 | 信息 |
 |---|---|
@@ -655,7 +629,7 @@ A repository of LIVE malwares for your own joy and pleasure. theZoo is a project
 
 ---
 
-### 626. mwaskom/seaborn
+### 625. mwaskom/seaborn
 
 | 属性 | 信息 |
 |---|---|
@@ -681,7 +655,7 @@ Python中的统计数据可视化
 
 ---
 
-### 627. GreyDGL/PentestGPT
+### 626. GreyDGL/PentestGPT
 
 | 属性 | 信息 |
 |---|---|
@@ -707,7 +681,7 @@ Automated Penetration Testing Agentic Framework Powered by Large Language Models
 
 ---
 
-### 628. edent/SuperTinyIcons
+### 627. edent/SuperTinyIcons
 
 | 属性 | 信息 |
 |---|---|
@@ -733,7 +707,7 @@ Under 1KB each! Super Tiny Icons are miniscule SVG versions of your favourite we
 
 ---
 
-### 629. SesameAILabs/csm
+### 628. SesameAILabs/csm
 
 | 属性 | 信息 |
 |---|---|
@@ -759,7 +733,7 @@ A Conversational Speech Generation Model
 
 ---
 
-### 630. sivel/speedtest-cli
+### 629. sivel/speedtest-cli
 
 | 属性 | 信息 |
 |---|---|
@@ -785,7 +759,7 @@ Command line interface for testing internet bandwidth using speedtest.net
 
 ---
 
-### 631. OWASP/mastg
+### 630. OWASP/mastg
 
 | 属性 | 信息 |
 |---|---|
@@ -811,7 +785,7 @@ OWASP 移动应用程序安全测试指南 (MASTG) 是移动应用程序安全�
 
 ---
 
-### 632. pre-commit/pre-commit
+### 631. pre-commit/pre-commit
 
 | 属性 | 信息 |
 |---|---|
@@ -837,7 +811,7 @@ A framework for managing and maintaining multi-language pre-commit hooks.
 
 ---
 
-### 633. donnemartin/awesome-aws
+### 632. donnemartin/awesome-aws
 
 | 属性 | 信息 |
 |---|---|
@@ -863,7 +837,7 @@ A curated list of awesome Amazon Web Services (AWS) libraries, open source repos
 
 ---
 
-### 634. WEIFENG2333/VideoCaptioner
+### 633. WEIFENG2333/VideoCaptioner
 
 | 属性 | 信息 |
 |---|---|
@@ -889,7 +863,7 @@ A curated list of awesome Amazon Web Services (AWS) libraries, open source repos
 
 ---
 
-### 635. HKUDS/OpenHarness
+### 634. HKUDS/OpenHarness
 
 | 属性 | 信息 |
 |---|---|
@@ -915,7 +889,7 @@ A curated list of awesome Amazon Web Services (AWS) libraries, open source repos
 
 ---
 
-### 636. lra/mackup
+### 635. lra/mackup
 
 | 属性 | 信息 |
 |---|---|
@@ -941,7 +915,7 @@ Backup and keep your application settings in sync.
 
 ---
 
-### 637. pytube/pytube
+### 636. pytube/pytube
 
 | 属性 | 信息 |
 |---|---|
@@ -967,7 +941,7 @@ Lightweight, dependency-free Python library and CLI for downloading YouTube vide
 
 ---
 
-### 638. mouredev/roadmap-retos-programacion
+### 637. mouredev/roadmap-retos-programacion
 
 | 属性 | 信息 |
 |---|---|
@@ -993,7 +967,7 @@ Ruta de estudio basada en ejercicios de código de la comunidad MoureDev para ap
 
 ---
 
-### 639. LibreTranslate/LibreTranslate
+### 638. LibreTranslate/LibreTranslate
 
 | 属性 | 信息 |
 |---|---|
@@ -1019,7 +993,7 @@ Free and Open Source Machine Translation API. Self-hosted, offline capable and e
 
 ---
 
-### 640. LlamaChinese/Llama-Chinese
+### 639. LlamaChinese/Llama-Chinese
 
 | 属性 | 信息 |
 |---|---|
@@ -1043,7 +1017,7 @@ Llama中文社区，实时汇总最新Llama学习资料，构建最好的中文L
 
 ---
 
-### 641. myhhub/stock
+### 640. myhhub/stock
 
 | 属性 | 信息 |
 |---|---|
@@ -1067,7 +1041,7 @@ stock股票.获取股票数据,计算股票指标,筹码分布,识别股票形�
 
 ---
 
-### 642. dask/dask
+### 641. dask/dask
 
 | 属性 | 信息 |
 |---|---|
@@ -1093,7 +1067,7 @@ Parallel computing with task scheduling
 
 ---
 
-### 643. modelscope/ms-swift
+### 642. modelscope/ms-swift
 
 | 属性 | 信息 |
 |---|---|
@@ -1119,7 +1093,7 @@ Use PEFT or Full-parameter to CPT/SFT/DPO/GRPO 600+ LLMs (Qwen3.6, DeepSeek-V4, 
 
 ---
 
-### 644. borisdayma/dalle-mini
+### 643. borisdayma/dalle-mini
 
 | 属性 | 信息 |
 |---|---|
@@ -1145,7 +1119,7 @@ DALL·E Mini - 根据文本提示生成图像
 
 ---
 
-### 645. injetlee/Python
+### 644. injetlee/Python
 
 | 属性 | 信息 |
 |---|---|
@@ -1169,7 +1143,7 @@ Python脚本。模拟登录知乎， 爬虫，操作excel，微信公众号，�
 
 ---
 
-### 646. threat9/routersploit
+### 645. threat9/routersploit
 
 | 属性 | 信息 |
 |---|---|
@@ -1195,7 +1169,7 @@ Exploitation Framework for Embedded Devices
 
 ---
 
-### 647. coderamp-labs/gitingest
+### 646. coderamp-labs/gitingest
 
 | 属性 | 信息 |
 |---|---|
@@ -1221,7 +1195,7 @@ Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract o
 
 ---
 
-### 648. microsoft/playwright-python
+### 647. microsoft/playwright-python
 
 | 属性 | 信息 |
 |---|---|
@@ -1247,7 +1221,7 @@ Playwright 测试和自动化库的 Python 版本。
 
 ---
 
-### 649. PySimpleGUI/PySimpleGUI
+### 648. PySimpleGUI/PySimpleGUI
 
 | 属性 | 信息 |
 |---|---|
@@ -1273,7 +1247,7 @@ Python GUIs for Humans! Create any GUI simple or complicated in a way that's int
 
 ---
 
-### 650. elebumm/RedditVideoMakerBot
+### 649. elebumm/RedditVideoMakerBot
 
 | 属性 | 信息 |
 |---|---|
@@ -1299,7 +1273,7 @@ Create Reddit Videos with just✨ one command ✨
 
 ---
 
-### 651. DLR-RM/stable-baselines3
+### 650. DLR-RM/stable-baselines3
 
 | 属性 | 信息 |
 |---|---|
@@ -1325,7 +1299,7 @@ PyTorch 版本的稳定基线，强化学习算法的可靠实现。
 
 ---
 
-### 652. MODSetter/SurfSense
+### 651. MODSetter/SurfSense
 
 | 属性 | 信息 |
 |---|---|
@@ -1351,7 +1325,7 @@ NotebookLM 的开源、注重隐私的替代方案，适合没有数据限制的
 
 ---
 
-### 653. vibrantlabsai/ragas
+### 652. vibrantlabsai/ragas
 
 | 属性 | 信息 |
 |---|---|
@@ -1377,7 +1351,7 @@ Supercharge Your LLM Application Evaluations 🚀
 
 ---
 
-### 654. dabeaz-course/python-mastery
+### 653. dabeaz-course/python-mastery
 
 | 属性 | 信息 |
 |---|---|
@@ -1403,7 +1377,7 @@ Advanced Python Mastery (course by @dabeaz)
 
 ---
 
-### 655. browser-use/browser-harness
+### 654. browser-use/browser-harness
 
 | 属性 | 信息 |
 |---|---|
@@ -1429,7 +1403,7 @@ Browser Harness | Self-healing harness that enables LLMs to complete any task.
 
 ---
 
-### 656. KKKKhazix/khazix-skills
+### 655. KKKKhazix/khazix-skills
 
 | 属性 | 信息 |
 |---|---|
@@ -1453,7 +1427,7 @@ Browser Harness | Self-healing harness that enables LLMs to complete any task.
 
 ---
 
-### 657. avgupta456/github-trends
+### 656. avgupta456/github-trends
 
 | 属性 | 信息 |
 |---|---|
@@ -1479,7 +1453,7 @@ Browser Harness | Self-healing harness that enables LLMs to complete any task.
 
 ---
 
-### 658. postmanlabs/httpbin
+### 657. postmanlabs/httpbin
 
 | 属性 | 信息 |
 |---|---|
@@ -1505,7 +1479,7 @@ HTTP请求和响应服务，用Python + Flask编写。
 
 ---
 
-### 659. statsmodels/statsmodels
+### 658. statsmodels/statsmodels
 
 | 属性 | 信息 |
 |---|---|
@@ -1531,7 +1505,7 @@ Statsmodels：Python 中的统计建模和计量经济学
 
 ---
 
-### 660. powerline/powerline
+### 659. powerline/powerline
 
 | 属性 | 信息 |
 |---|---|
@@ -1557,7 +1531,7 @@ Powerline 是 vim 的状态行插件，并为其他几个应用程序提供状�
 
 ---
 
-### 661. optuna/optuna
+### 660. optuna/optuna
 
 | 属性 | 信息 |
 |---|---|
@@ -1583,7 +1557,7 @@ A hyperparameter optimization framework
 
 ---
 
-### 662. MorvanZhou/Reinforcement-learning-with-tensorflow
+### 661. MorvanZhou/Reinforcement-learning-with-tensorflow
 
 | 属性 | 信息 |
 |---|---|
@@ -1609,7 +1583,7 @@ Simple Reinforcement learning tutorials, 莫烦Python 中文AI教学
 
 ---
 
-### 663. chiphuyen/stanford-tensorflow-tutorials
+### 662. chiphuyen/stanford-tensorflow-tutorials
 
 | 属性 | 信息 |
 |---|---|
@@ -1635,7 +1609,7 @@ This repository contains code examples for the Stanford's course: TensorFlow for
 
 ---
 
-### 664. pyodide/pyodide
+### 663. pyodide/pyodide
 
 | 属性 | 信息 |
 |---|---|
@@ -1661,7 +1635,7 @@ Pyodide 是基于 WebAssembly 的浏览器和 Node.js 的 Python 发行版
 
 ---
 
-### 665. Gallopsled/pwntools
+### 664. Gallopsled/pwntools
 
 | 属性 | 信息 |
 |---|---|
@@ -1687,7 +1661,7 @@ CTF框架和漏洞利用开发库
 
 ---
 
-### 666. HunxByts/GhostTrack
+### 665. HunxByts/GhostTrack
 
 | 属性 | 信息 |
 |---|---|
@@ -1713,7 +1687,7 @@ Useful tool to track location or mobile number
 
 ---
 
-### 667. Data-Centric-AI-Community/fg-data-profiling
+### 666. Data-Centric-AI-Community/fg-data-profiling
 
 | 属性 | 信息 |
 |---|---|
@@ -1739,7 +1713,7 @@ Pandas 和 Spark DataFrames 的 1 行代码数据质量分析和探索性数据�
 
 ---
 
-### 668. Nuitka/Nuitka
+### 667. Nuitka/Nuitka
 
 | 属性 | 信息 |
 |---|---|
@@ -1765,7 +1739,7 @@ Nuitka 是一个用 Python 编写的 Python 编译器。  它与Python 2.6、2.7
 
 ---
 
-### 669. PaddlePaddle/PaddleFormers
+### 668. PaddlePaddle/PaddleFormers
 
 | 属性 | 信息 |
 |---|---|
@@ -1791,7 +1765,7 @@ PaddleFormers是一个基于PaddlePaddle的易于使用的预训练大型语言�
 
 ---
 
-### 670. SFTtech/openage
+### 669. SFTtech/openage
 
 | 属性 | 信息 |
 |---|---|
@@ -1817,7 +1791,7 @@ Clone of the Age of Empires II engine 🚀
 
 ---
 
-### 671. joelgrus/data-science-from-scratch
+### 670. joelgrus/data-science-from-scratch
 
 | 属性 | 信息 |
 |---|---|
@@ -1843,7 +1817,7 @@ code for Data Science From Scratch book
 
 ---
 
-### 672. xszyou/Fay
+### 671. xszyou/Fay
 
 | 属性 | 信息 |
 |---|---|
@@ -1867,7 +1841,7 @@ fay是一个帮助数字人（2.5d、3d、移动、pc、网页）或大语言模
 
 ---
 
-### 673. BlinkDL/RWKV-LM
+### 672. BlinkDL/RWKV-LM
 
 | 属性 | 信息 |
 |---|---|
@@ -1893,7 +1867,7 @@ RWKV（发音为 RwaKuv）是一种具有出色 LLM 性能的 RNN，也可以像
 
 ---
 
-### 674. yusufkaraaslan/Skill_Seekers
+### 673. yusufkaraaslan/Skill_Seekers
 
 | 属性 | 信息 |
 |---|---|
@@ -1919,7 +1893,7 @@ Convert documentation websites, GitHub repositories, and PDFs into Claude AI ski
 
 ---
 
-### 675. nesquena/hermes-webui
+### 674. nesquena/hermes-webui
 
 | 属性 | 信息 |
 |---|---|
@@ -1945,7 +1919,7 @@ Hermes WebUI：从网络或手机使用 Hermes Agent 的最佳方式！
 
 ---
 
-### 676. qazbnm456/awesome-web-security
+### 675. qazbnm456/awesome-web-security
 
 | 属性 | 信息 |
 |---|---|
@@ -1971,7 +1945,7 @@ Hermes WebUI：从网络或手机使用 Hermes Agent 的最佳方式！
 
 ---
 
-### 677. netease-youdao/QAnything
+### 676. netease-youdao/QAnything
 
 | 属性 | 信息 |
 |---|---|
@@ -1997,7 +1971,7 @@ Question and Answer based on Anything.
 
 ---
 
-### 678. Tencent-Hunyuan/Hunyuan3D-2
+### 677. Tencent-Hunyuan/Hunyuan3D-2
 
 | 属性 | 信息 |
 |---|---|
@@ -2023,7 +1997,7 @@ High-Resolution 3D Assets Generation with Large Scale Hunyuan3D Diffusion Models
 
 ---
 
-### 679. zai-org/ChatGLM3
+### 678. zai-org/ChatGLM3
 
 | 属性 | 信息 |
 |---|---|
@@ -2049,7 +2023,7 @@ ChatGLM3系列：开源双语对话语言模型 | 开放式双语对话大型语
 
 ---
 
-### 680. searx/searx
+### 679. searx/searx
 
 | 属性 | 信息 |
 |---|---|
@@ -2075,7 +2049,7 @@ Privacy-respecting metasearch engine
 
 ---
 
-### 681. getpelican/pelican
+### 680. getpelican/pelican
 
 | 属性 | 信息 |
 |---|---|
@@ -2101,7 +2075,7 @@ Static site generator that supports Markdown and reST syntax. Powered by Python.
 
 ---
 
-### 682. andrewyng/aisuite
+### 681. andrewyng/aisuite
 
 | 属性 | 信息 |
 |---|---|
@@ -2127,7 +2101,7 @@ Simple, unified interface to multiple Generative AI providers
 
 ---
 
-### 683. pyinstaller/pyinstaller
+### 682. pyinstaller/pyinstaller
 
 | 属性 | 信息 |
 |---|---|
@@ -2153,7 +2127,7 @@ Freeze (package) Python programs into stand-alone executables
 
 ---
 
-### 684. meolu/walle-web
+### 683. meolu/walle-web
 
 | 属性 | 信息 |
 |---|---|
@@ -2177,7 +2151,7 @@ walle - 瓦力 Devops开源项目代码部署平台
 
 ---
 
-### 685. FlareSolverr/FlareSolverr
+### 684. FlareSolverr/FlareSolverr
 
 | 属性 | 信息 |
 |---|---|
@@ -2203,7 +2177,7 @@ Proxy server to bypass Cloudflare protection
 
 ---
 
-### 686. bloomberg/memray
+### 685. bloomberg/memray
 
 | 属性 | 信息 |
 |---|---|
@@ -2229,7 +2203,7 @@ Memray 是 Python 的内存分析器
 
 ---
 
-### 687. FujiwaraChoki/MoneyPrinter
+### 686. FujiwaraChoki/MoneyPrinter
 
 | 属性 | 信息 |
 |---|---|
@@ -2255,7 +2229,7 @@ Automate Creation of YouTube Shorts using MoviePy.
 
 ---
 
-### 688. mlfoundations/open_clip
+### 687. mlfoundations/open_clip
 
 | 属性 | 信息 |
 |---|---|
@@ -2281,7 +2255,7 @@ CLIP 的开源实现。
 
 ---
 
-### 689. jina-ai/clip-as-service
+### 688. jina-ai/clip-as-service
 
 | 属性 | 信息 |
 |---|---|
@@ -2307,7 +2281,7 @@ CLIP 的开源实现。
 
 ---
 
-### 690. fauxpilot/fauxpilot
+### 689. fauxpilot/fauxpilot
 
 | 属性 | 信息 |
 |---|---|
@@ -2333,7 +2307,7 @@ FauxPilot - GitHub Copilot 服务器的开源替代品
 
 ---
 
-### 691. microsoft/RD-Agent
+### 690. microsoft/RD-Agent
 
 | 属性 | 信息 |
 |---|---|
@@ -2359,7 +2333,7 @@ Research and development (R&D) is crucial for the enhancement of industrial prod
 
 ---
 
-### 692. pipecat-ai/pipecat
+### 691. pipecat-ai/pipecat
 
 | 属性 | 信息 |
 |---|---|
@@ -2385,7 +2359,7 @@ Open Source framework for voice and multimodal conversational AI
 
 ---
 
-### 693. Dod-o/Statistical-Learning-Method_Code
+### 692. Dod-o/Statistical-Learning-Method_Code
 
 | 属性 | 信息 |
 |---|---|
@@ -2409,7 +2383,7 @@ Open Source framework for voice and multimodal conversational AI
 
 ---
 
-### 694. Lightning-AI/litgpt
+### 693. Lightning-AI/litgpt
 
 | 属性 | 信息 |
 |---|---|
@@ -2435,7 +2409,7 @@ Open Source framework for voice and multimodal conversational AI
 
 ---
 
-### 695. Embedding/Chinese-Word-Vectors
+### 694. Embedding/Chinese-Word-Vectors
 
 | 属性 | 信息 |
 |---|---|
@@ -2461,7 +2435,7 @@ Open Source framework for voice and multimodal conversational AI
 
 ---
 
-### 696. secdev/scapy
+### 695. secdev/scapy
 
 | 属性 | 信息 |
 |---|---|
@@ -2487,7 +2461,7 @@ Scapy：基于 Python 的交互式数据包操作程序和库。
 
 ---
 
-### 697. facebookresearch/vggt
+### 696. facebookresearch/vggt
 
 | 属性 | 信息 |
 |---|---|
@@ -2513,7 +2487,7 @@ Scapy：基于 Python 的交互式数据包操作程序和库。
 
 ---
 
-### 698. Jiayi-Pan/TinyZero
+### 697. Jiayi-Pan/TinyZero
 
 | 属性 | 信息 |
 |---|---|
@@ -2539,7 +2513,7 @@ DeepSeek R1-Zero 的最小复制
 
 ---
 
-### 699. aiming-lab/AutoResearchClaw
+### 698. aiming-lab/AutoResearchClaw
 
 | 属性 | 信息 |
 |---|---|
@@ -2565,7 +2539,7 @@ Fully autonomous & self-evolving research from idea to paper. Chat an Idea. Get 
 
 ---
 
-### 700. PaddlePaddle/PaddleSpeech
+### 699. PaddlePaddle/PaddleSpeech
 
 | 属性 | 信息 |
 |---|---|
@@ -2588,6 +2562,30 @@ Easy-to-use Speech Toolkit including Self-Supervised Learning model, SOTA/Stream
 
 
 **Topics**：asr, code-switch, conformer, kws, punctuation-restoration, self-supervised-learning, sound-classification, speech-alignment, speech-recognition, speech-synthesis, speech-translation, streaming-asr, streaming-tts, transformer, tts, vocoder, voice-cloning, voice-recognition, wav2vec2, whisper
+
+---
+
+### 700. dreammis/social-auto-upload
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/dreammis/social-auto-upload](https://github.com/dreammis/social-auto-upload) |
+| ⭐ Stars | 12328 |
+| 🍴 Forks | 2162 |
+| 👀 Watchers | 12328 |
+| 📝 Open Issues | 53 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2023-12-04 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | 未知 |
+
+**简介**：
+自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili
+
+
+
+**Topics**：bilibili, douyin, tiktok, xiaohongshu, youtube
 
 ---
 

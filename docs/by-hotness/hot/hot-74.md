@@ -1,41 +1,15 @@
 # ⭐ 热门 - 第 74 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 74/123 页）
 
 ## 项目列表
 
 
-### 7301. paperswithcode/ai-deadlines
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/paperswithcode/ai-deadlines](https://github.com/paperswithcode/ai-deadlines) |
-| ⭐ Stars | 5991 |
-| 🍴 Forks | 1058 |
-| 👀 Watchers | 5991 |
-| 📝 Open Issues | 70 |
-| 💻 主语言 | JavaScript |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2016-11-18 |
-| 🔄 最后更新 | 2026-06-05 |
-| 📜 License | MIT |
-
-**简介**：
-:alarm_clock: AI conference deadline countdowns 
-
-**中文简介**：
-:alarm_clock: AI会议截止日期倒计时
-
-
-**Topics**：artificial-intelligence, computer-vision, deep-learning, deep-neural-networks, machine-learning, natural-language-processing, robotics
-
----
-
-### 7302. fabiospampinato/cash
+### 7301. fabiospampinato/cash
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ An absurdly small jQuery alternative for modern browsers.
 
 ---
 
-### 7303. actuallymentor/battery
+### 7302. actuallymentor/battery
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ CLI/GUI for managing the battery charging status for Apple silicon (M1, M2, M3) 
 
 ---
 
-### 7304. amacneil/dbmate
+### 7303. amacneil/dbmate
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ CLI/GUI for managing the battery charging status for Apple silicon (M1, M2, M3) 
 
 ---
 
-### 7305. autoscrape-labs/pydoll
+### 7304. autoscrape-labs/pydoll
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ Pydoll 是一个无需 WebDriver 即可实现基于 chromium 的浏览器自动�
 
 ---
 
-### 7306. ZipArchive/ZipArchive
+### 7305. ZipArchive/ZipArchive
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ ZipArchive 是一个简单的实用程序类，用于在 iOS、macOS 和 tvOS �
 
 ---
 
-### 7307. vuejs/language-tools
+### 7306. vuejs/language-tools
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ ZipArchive 是一个简单的实用程序类，用于在 iOS、macOS 和 tvOS �
 
 ---
 
-### 7308. markbates/goth
+### 7307. markbates/goth
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +191,7 @@ Goth 包提供了一种简单、干净且惯用的方式来为 Go Web 应用程�
 
 ---
 
-### 7309. ksundong/backend-interview-question
+### 7308. ksundong/backend-interview-question
 
 | 属性 | 信息 |
 |---|---|
@@ -243,7 +217,7 @@ Goth 包提供了一种简单、干净且惯用的方式来为 Go Web 应用程�
 
 ---
 
-### 7310. dominikh/go-tools
+### 7309. dominikh/go-tools
 
 | 属性 | 信息 |
 |---|---|
@@ -269,7 +243,7 @@ Staticcheck - 高级 Go linter
 
 ---
 
-### 7311. agrinman/tunnelto
+### 7310. agrinman/tunnelto
 
 | 属性 | 信息 |
 |---|---|
@@ -295,7 +269,7 @@ Expose your local web server to the internet with a public URL.
 
 ---
 
-### 7312. ant-design/ant-design-landing
+### 7311. ant-design/ant-design-landing
 
 | 属性 | 信息 |
 |---|---|
@@ -321,7 +295,7 @@ Expose your local web server to the internet with a public URL.
 
 ---
 
-### 7313. Dimillian/MovieSwiftUI
+### 7312. Dimillian/MovieSwiftUI
 
 | 属性 | 信息 |
 |---|---|
@@ -347,7 +321,7 @@ SwiftUI 和使用 MovieDB API 组合应用程序。使用自定义 Flux (Redux) 
 
 ---
 
-### 7314. OutlineFoundation/outline-server
+### 7313. OutlineFoundation/outline-server
 
 | 属性 | 信息 |
 |---|---|
@@ -373,7 +347,7 @@ Outline Server，由 Jigsaw 开发。 Outline Server 是一个代理服务器，
 
 ---
 
-### 7315. chmln/sd
+### 7314. chmln/sd
 
 | 属性 | 信息 |
 |---|---|
@@ -399,7 +373,7 @@ Intuitive find & replace CLI (sed alternative)
 
 ---
 
-### 7316. hijkzzz/Awesome-LLM-Strawberry
+### 7315. hijkzzz/Awesome-LLM-Strawberry
 
 | 属性 | 信息 |
 |---|---|
@@ -425,7 +399,7 @@ LLM 论文、博客和项目的集合，重点关注 OpenAI o1 🍓 和推理技
 
 ---
 
-### 7317. postmanlabs/postman-app-support
+### 7316. postmanlabs/postman-app-support
 
 | 属性 | 信息 |
 |---|---|
@@ -451,7 +425,7 @@ Postman 是一个用于构建和使用 API 的 API 平台。 Postman 简化了 A
 
 ---
 
-### 7318. Kunzisoft/KeePassDX
+### 7317. Kunzisoft/KeePassDX
 
 | 属性 | 信息 |
 |---|---|
@@ -477,7 +451,7 @@ Lightweight vault and password manager for Android, KeePassDX allows editing enc
 
 ---
 
-### 7319. joeyespo/grip
+### 7318. joeyespo/grip
 
 | 属性 | 信息 |
 |---|---|
@@ -503,7 +477,7 @@ Preview GitHub README.md files locally before committing them.
 
 ---
 
-### 7320. luckjiawei/frpc-desktop
+### 7319. luckjiawei/frpc-desktop
 
 | 属性 | 信息 |
 |---|---|
@@ -529,7 +503,7 @@ FRP跨平台桌面客户端，可视化配置，轻松实现内网穿透！
 
 ---
 
-### 7321. tiagozip/cap
+### 7320. tiagozip/cap
 
 | 属性 | 信息 |
 |---|---|
@@ -555,7 +529,7 @@ Free, open-source and self-hosted CAPTCHA alternative to reCAPTCHA. Privacy-firs
 
 ---
 
-### 7322. Arduino-IRremote/Arduino-IRremote
+### 7321. Arduino-IRremote/Arduino-IRremote
 
 | 属性 | 信息 |
 |---|---|
@@ -581,7 +555,7 @@ Arduino 红外遥控库：使用多种协议发送和接收红外信号
 
 ---
 
-### 7323. guess-js/guess
+### 7322. guess-js/guess
 
 | 属性 | 信息 |
 |---|---|
@@ -607,7 +581,7 @@ Arduino 红外遥控库：使用多种协议发送和接收红外信号
 
 ---
 
-### 7324. mnfst/manifest
+### 7323. mnfst/manifest
 
 | 属性 | 信息 |
 |---|---|
@@ -633,7 +607,7 @@ Smart Model Routing for Agents. Cut Costs up to 70% 🦚
 
 ---
 
-### 7325. arvidn/libtorrent
+### 7324. arvidn/libtorrent
 
 | 属性 | 信息 |
 |---|---|
@@ -659,7 +633,7 @@ an efficient feature complete C++ bittorrent implementation
 
 ---
 
-### 7326. google/j2objc
+### 7325. google/j2objc
 
 | 属性 | 信息 |
 |---|---|
@@ -685,7 +659,7 @@ Java 到 iOS Objective-C 的转换工具和运行时。
 
 ---
 
-### 7327. JefferyHcool/BiliNote
+### 7326. JefferyHcool/BiliNote
 
 | 属性 | 信息 |
 |---|---|
@@ -709,7 +683,7 @@ AI 视频笔记生成工具 让 AI 为你的视频做笔记
 
 ---
 
-### 7328. facebookresearch/ConvNeXt
+### 7327. facebookresearch/ConvNeXt
 
 | 属性 | 信息 |
 |---|---|
@@ -735,7 +709,7 @@ ConvNeXt 模型的代码发布
 
 ---
 
-### 7329. SwipeCellKit/SwipeCellKit
+### 7328. SwipeCellKit/SwipeCellKit
 
 | 属性 | 信息 |
 |---|---|
@@ -761,7 +735,7 @@ Swipeable UITableViewCell/UICollectionViewCell based on the stock Mail.app, impl
 
 ---
 
-### 7330. lintsinghua/DeepAudit
+### 7329. lintsinghua/DeepAudit
 
 | 属性 | 信息 |
 |---|---|
@@ -785,7 +759,7 @@ DeepAudit：人人拥有的 AI 黑客战队，让漏洞挖掘触手可及。国�
 
 ---
 
-### 7331. craft-ai-agents/craft-agents-oss
+### 7330. craft-ai-agents/craft-agents-oss
 
 | 属性 | 信息 |
 |---|---|
@@ -809,7 +783,7 @@ DeepAudit：人人拥有的 AI 黑客战队，让漏洞挖掘触手可及。国�
 
 ---
 
-### 7332. google/google-java-format
+### 7331. google/google-java-format
 
 | 属性 | 信息 |
 |---|---|
@@ -835,7 +809,7 @@ Reformats Java source code to comply with Google Java Style.
 
 ---
 
-### 7333. feiskyer/kubernetes-handbook
+### 7332. feiskyer/kubernetes-handbook
 
 | 属性 | 信息 |
 |---|---|
@@ -861,7 +835,7 @@ Kubernetes 手册（Kubernetes 指南） https://kubernetes.feisky.xyz
 
 ---
 
-### 7334. vmware-archive/clarity
+### 7333. vmware-archive/clarity
 
 | 属性 | 信息 |
 |---|---|
@@ -887,7 +861,7 @@ Clarity 是一个使用 Web 组件构建的可扩展、可访问、可定制的�
 
 ---
 
-### 7335. ffffffff0x/1earn
+### 7334. ffffffff0x/1earn
 
 | 属性 | 信息 |
 |---|---|
@@ -911,7 +885,7 @@ ffffffff0x 团队维护的安全知识框架,内容包括不仅限于 web安全�
 
 ---
 
-### 7336. mishushakov/llm-scraper
+### 7335. mishushakov/llm-scraper
 
 | 属性 | 信息 |
 |---|---|
@@ -937,7 +911,7 @@ Turn any webpage into structured data using LLMs
 
 ---
 
-### 7337. vas3k/TaxHacker
+### 7336. vas3k/TaxHacker
 
 | 属性 | 信息 |
 |---|---|
@@ -963,7 +937,7 @@ Self-hosted AI accounting app. LLM analyzer for receipts, invoices, transactions
 
 ---
 
-### 7338. Live-Charts/Live-Charts
+### 7337. Live-Charts/Live-Charts
 
 | 属性 | 信息 |
 |---|---|
@@ -989,7 +963,7 @@ Simple, flexible, interactive & powerful charts, maps and gauges for .Net
 
 ---
 
-### 7339. reek/anti-adblock-killer
+### 7338. reek/anti-adblock-killer
 
 | 属性 | 信息 |
 |---|---|
@@ -1015,7 +989,7 @@ Anti-Adblock Killer helps you keep your Ad-Blocker active, when you visit a webs
 
 ---
 
-### 7340. ikarus23/MifareClassicTool
+### 7339. ikarus23/MifareClassicTool
 
 | 属性 | 信息 |
 |---|---|
@@ -1041,7 +1015,7 @@ An Android NFC app for reading, writing, analyzing, etc. MIFARE Classic RFID tag
 
 ---
 
-### 7341. amitshekhariitbhu/from-java-to-kotlin
+### 7340. amitshekhariitbhu/from-java-to-kotlin
 
 | 属性 | 信息 |
 |---|---|
@@ -1067,7 +1041,7 @@ From Java To Kotlin - Your Cheat Sheet For Java To Kotlin
 
 ---
 
-### 7342. git-quick-stats/git-quick-stats
+### 7341. git-quick-stats/git-quick-stats
 
 | 属性 | 信息 |
 |---|---|
@@ -1093,7 +1067,7 @@ From Java To Kotlin - Your Cheat Sheet For Java To Kotlin
 
 ---
 
-### 7343. signalwire/freeswitch
+### 7342. signalwire/freeswitch
 
 | 属性 | 信息 |
 |---|---|
@@ -1119,7 +1093,7 @@ FreeSWITCH 是一个软件定义的电信堆栈，可实现从专有电信交换
 
 ---
 
-### 7344. pdone/lx-music-source
+### 7343. pdone/lx-music-source
 
 | 属性 | 信息 |
 |---|---|
@@ -1143,7 +1117,7 @@ FreeSWITCH 是一个软件定义的电信堆栈，可实现从专有电信交换
 
 ---
 
-### 7345. CryptoSignal/Crypto-Signal
+### 7344. CryptoSignal/Crypto-Signal
 
 | 属性 | 信息 |
 |---|---|
@@ -1169,7 +1143,7 @@ Github.com/CryptoSignal - 交易和技术分析机器人 - 4,100 多个星星，
 
 ---
 
-### 7346. EmenstaNougat/ESP32-BlueJammer
+### 7345. EmenstaNougat/ESP32-BlueJammer
 
 | 属性 | 信息 |
 |---|---|
@@ -1195,7 +1169,7 @@ ESP32-BlueJammer（蓝牙干扰器、BLE 干扰器、WiFi 干扰器、RC 干扰�
 
 ---
 
-### 7347. facebook/sapling
+### 7346. facebook/sapling
 
 | 属性 | 信息 |
 |---|---|
@@ -1221,7 +1195,7 @@ A Scalable, User-Friendly Source Control System.
 
 ---
 
-### 7348. robbiehanson/CocoaHTTPServer
+### 7347. robbiehanson/CocoaHTTPServer
 
 | 属性 | 信息 |
 |---|---|
@@ -1247,7 +1221,7 @@ A small, lightweight, embeddable HTTP server for Mac OS X or iOS applications
 
 ---
 
-### 7349. lindell/JsBarcode
+### 7348. lindell/JsBarcode
 
 | 属性 | 信息 |
 |---|---|
@@ -1273,7 +1247,7 @@ Barcode generation library written in JavaScript that works in both the browser 
 
 ---
 
-### 7350. rack/rack
+### 7349. rack/rack
 
 | 属性 | 信息 |
 |---|---|
@@ -1299,7 +1273,7 @@ A modular Ruby web server interface.
 
 ---
 
-### 7351. lzhoang2801/OpCore-Simplify
+### 7350. lzhoang2801/OpCore-Simplify
 
 | 属性 | 信息 |
 |---|---|
@@ -1325,7 +1299,7 @@ A tool designed to simplify the creation of OpenCore EFI
 
 ---
 
-### 7352. google/seq2seq
+### 7351. google/seq2seq
 
 | 属性 | 信息 |
 |---|---|
@@ -1351,7 +1325,7 @@ Tensorflow 的通用编码器-解码器框架
 
 ---
 
-### 7353. AnswerDotAI/fasthtml
+### 7352. AnswerDotAI/fasthtml
 
 | 属性 | 信息 |
 |---|---|
@@ -1377,7 +1351,7 @@ The fastest way to create an HTML app
 
 ---
 
-### 7354. GNOME/gimp
+### 7353. GNOME/gimp
 
 | 属性 | 信息 |
 |---|---|
@@ -1403,7 +1377,7 @@ https://gitlab.gnome.org/GNOME/gimp 的只读镜像
 
 ---
 
-### 7355. python-openxml/python-docx
+### 7354. python-openxml/python-docx
 
 | 属性 | 信息 |
 |---|---|
@@ -1429,7 +1403,7 @@ Create and modify Word documents with Python
 
 ---
 
-### 7356. AutoPiano/AutoPiano
+### 7355. AutoPiano/AutoPiano
 
 | 属性 | 信息 |
 |---|---|
@@ -1455,7 +1429,7 @@ Create and modify Word documents with Python
 
 ---
 
-### 7357. popcorn-time/popcorn-app
+### 7356. popcorn-time/popcorn-app
 
 | 属性 | 信息 |
 |---|---|
@@ -1481,7 +1455,7 @@ An experiment using the peerflix module of nodejs and connecting a bunch of APIs
 
 ---
 
-### 7358. microsoft/aspire
+### 7357. microsoft/aspire
 
 | 属性 | 信息 |
 |---|---|
@@ -1507,7 +1481,7 @@ Aspire 是用于代码优先、可扩展、可观察的开发和部署的工具�
 
 ---
 
-### 7359. facebookresearch/pytext
+### 7358. facebookresearch/pytext
 
 | 属性 | 信息 |
 |---|---|
@@ -1533,7 +1507,7 @@ A natural language modeling framework based on PyTorch
 
 ---
 
-### 7360. Netflix/dispatch
+### 7359. Netflix/dispatch
 
 | 属性 | 信息 |
 |---|---|
@@ -1559,7 +1533,7 @@ All of the ad-hoc things you're doing to manage incidents today, done for you, a
 
 ---
 
-### 7361. stalniy/casl
+### 7360. stalniy/casl
 
 | 属性 | 信息 |
 |---|---|
@@ -1585,7 +1559,7 @@ CASL 是一个同构授权 JavaScript 库，它限制允许给定用户访问的
 
 ---
 
-### 7362. Kavex/GameDev-Resources
+### 7361. Kavex/GameDev-Resources
 
 | 属性 | 信息 |
 |---|---|
@@ -1611,7 +1585,7 @@ CASL 是一个同构授权 JavaScript 库，它限制允许给定用户访问的
 
 ---
 
-### 7363. millsp/ts-toolbelt
+### 7362. millsp/ts-toolbelt
 
 | 属性 | 信息 |
 |---|---|
@@ -1637,7 +1611,7 @@ CASL 是一个同构授权 JavaScript 库，它限制允许给定用户访问的
 
 ---
 
-### 7364. BlockRunAI/ClawRouter
+### 7363. BlockRunAI/ClawRouter
 
 | 属性 | 信息 |
 |---|---|
@@ -1663,7 +1637,7 @@ OpenClaw 的代理本机 LLM 路由器。 41+ 型号，<1ms 路由，通过 x402
 
 ---
 
-### 7365. madmaze/pytesseract
+### 7364. madmaze/pytesseract
 
 | 属性 | 信息 |
 |---|---|
@@ -1689,7 +1663,7 @@ Google Tesseract 的 Python 包装器
 
 ---
 
-### 7366. rancher/os
+### 7365. rancher/os
 
 | 属性 | 信息 |
 |---|---|
@@ -1715,7 +1689,7 @@ Tiny Linux distro that runs the entire OS as Docker containers
 
 ---
 
-### 7367. keras-rl/keras-rl
+### 7366. keras-rl/keras-rl
 
 | 属性 | 信息 |
 |---|---|
@@ -1741,7 +1715,7 @@ Keras 的深度强化学习。
 
 ---
 
-### 7368. aceberg/WatchYourLAN
+### 7367. aceberg/WatchYourLAN
 
 | 属性 | 信息 |
 |---|---|
@@ -1767,7 +1741,7 @@ Lightweight network IP scanner written in Go. With notifications, history, expor
 
 ---
 
-### 7369. stagewise-io/stagewise
+### 7368. stagewise-io/stagewise
 
 | 属性 | 信息 |
 |---|---|
@@ -1793,7 +1767,7 @@ The Open Source Agentic IDE. Create and orchestrate coding agents, show app prev
 
 ---
 
-### 7370. Tautulli/Tautulli
+### 7369. Tautulli/Tautulli
 
 | 属性 | 信息 |
 |---|---|
@@ -1819,7 +1793,7 @@ A Python based monitoring and tracking tool for Plex Media Server.
 
 ---
 
-### 7371. MirrorNetworking/Mirror
+### 7370. MirrorNetworking/Mirror
 
 | 属性 | 信息 |
 |---|---|
@@ -1845,7 +1819,7 @@ A Python based monitoring and tracking tool for Plex Media Server.
 
 ---
 
-### 7372. zai-org/CogVLM
+### 7371. zai-org/CogVLM
 
 | 属性 | 信息 |
 |---|---|
@@ -1871,7 +1845,7 @@ a state-of-the-art-level open visual language model | 多模态预训练模型
 
 ---
 
-### 7373. llvm-mirror/llvm
+### 7372. llvm-mirror/llvm
 
 | 属性 | 信息 |
 |---|---|
@@ -1897,7 +1871,7 @@ Project moved to: https://github.com/llvm/llvm-project
 
 ---
 
-### 7374. serialport/node-serialport
+### 7373. serialport/node-serialport
 
 | 属性 | 信息 |
 |---|---|
@@ -1923,7 +1897,7 @@ Access serial ports with JavaScript. Linux, OSX and Windows. Welcome your roboti
 
 ---
 
-### 7375. opendigg/awesome-github-android-ui
+### 7374. opendigg/awesome-github-android-ui
 
 | 属性 | 信息 |
 |---|---|
@@ -1949,7 +1923,7 @@ Access serial ports with JavaScript. Linux, OSX and Windows. Welcome your roboti
 
 ---
 
-### 7376. simeji/jid
+### 7375. simeji/jid
 
 | 属性 | 信息 |
 |---|---|
@@ -1975,7 +1949,7 @@ json增量挖掘机
 
 ---
 
-### 7377. liuxinyu95/AlgoXY
+### 7376. liuxinyu95/AlgoXY
 
 | 属性 | 信息 |
 |---|---|
@@ -2001,7 +1975,7 @@ Book of Elementary Functional Algorithms and Data structures
 
 ---
 
-### 7378. youssefHosni/Data-Science-Interview-Questions-Answers
+### 7377. youssefHosni/Data-Science-Interview-Questions-Answers
 
 | 属性 | 信息 |
 |---|---|
@@ -2027,7 +2001,7 @@ Curated list of data science interview questions and answers
 
 ---
 
-### 7379. filamentgroup/loadCSS
+### 7378. filamentgroup/loadCSS
 
 | 属性 | 信息 |
 |---|---|
@@ -2053,7 +2027,7 @@ Load CSS asynchronously
 
 ---
 
-### 7380. mongo-express/mongo-express
+### 7379. mongo-express/mongo-express
 
 | 属性 | 信息 |
 |---|---|
@@ -2079,7 +2053,7 @@ Web-based MongoDB admin interface, written with Node.js and Express
 
 ---
 
-### 7381. JakeWharton/DiskLruCache
+### 7380. JakeWharton/DiskLruCache
 
 | 属性 | 信息 |
 |---|---|
@@ -2105,7 +2079,7 @@ Java implementation of a Disk-based LRU cache which specifically targets Android
 
 ---
 
-### 7382. GetBindu/Bindu
+### 7381. GetBindu/Bindu
 
 | 属性 | 信息 |
 |---|---|
@@ -2131,7 +2105,7 @@ Bindu：人工智能代理的身份、通信和支付层。
 
 ---
 
-### 7383. rmosolgo/graphql-ruby
+### 7382. rmosolgo/graphql-ruby
 
 | 属性 | 信息 |
 |---|---|
@@ -2157,7 +2131,7 @@ GraphQL 的 Ruby 实现
 
 ---
 
-### 7384. uber/kraken
+### 7383. uber/kraken
 
 | 属性 | 信息 |
 |---|---|
@@ -2183,7 +2157,7 @@ P2P Docker 注册表能够在几秒钟内分发 TB 级数据
 
 ---
 
-### 7385. ROCm/ROCm
+### 7384. ROCm/ROCm
 
 | 属性 | 信息 |
 |---|---|
@@ -2209,7 +2183,7 @@ AMD ROCm™ 软件 - GitHub 主页
 
 ---
 
-### 7386. microsoft/WinObjC
+### 7385. microsoft/WinObjC
 
 | 属性 | 信息 |
 |---|---|
@@ -2235,7 +2209,7 @@ Objective-C for Windows
 
 ---
 
-### 7387. QwenLM/Qwen-VL
+### 7386. QwenLM/Qwen-VL
 
 | 属性 | 信息 |
 |---|---|
@@ -2261,7 +2235,7 @@ The official repo of Qwen-VL (通义千问-VL) chat & pretrained large vision la
 
 ---
 
-### 7388. potree/potree
+### 7387. potree/potree
 
 | 属性 | 信息 |
 |---|---|
@@ -2287,7 +2261,7 @@ WebGL point cloud viewer for large datasets
 
 ---
 
-### 7389. goodrain/rainbond
+### 7388. goodrain/rainbond
 
 | 属性 | 信息 |
 |---|---|
@@ -2313,7 +2287,7 @@ A container platform that needs no Kubernetes learning, Build, deploy, assemble,
 
 ---
 
-### 7390. schemaorg/schemaorg
+### 7389. schemaorg/schemaorg
 
 | 属性 | 信息 |
 |---|---|
@@ -2339,7 +2313,7 @@ Schema.org - 模式和支持软件
 
 ---
 
-### 7391. dm77/barcodescanner
+### 7390. dm77/barcodescanner
 
 | 属性 | 信息 |
 |---|---|
@@ -2365,7 +2339,7 @@ Barcode Scanner Libraries for Android
 
 ---
 
-### 7392. charmbracelet/soft-serve
+### 7391. charmbracelet/soft-serve
 
 | 属性 | 信息 |
 |---|---|
@@ -2391,7 +2365,7 @@ The mighty, self-hostable Git server for the command line🍦
 
 ---
 
-### 7393. felixonmars/dnsmasq-china-list
+### 7392. felixonmars/dnsmasq-china-list
 
 | 属性 | 信息 |
 |---|---|
@@ -2417,7 +2391,7 @@ Chinese-specific configuration to improve your favorite DNS server. Best partner
 
 ---
 
-### 7394. thesysdev/openui
+### 7393. thesysdev/openui
 
 | 属性 | 信息 |
 |---|---|
@@ -2443,7 +2417,7 @@ The Open Standard for Generative UI
 
 ---
 
-### 7395. obsidiandynamics/kafdrop
+### 7394. obsidiandynamics/kafdrop
 
 | 属性 | 信息 |
 |---|---|
@@ -2469,7 +2443,7 @@ Kafka Web UI
 
 ---
 
-### 7396. DavidAnson/markdownlint
+### 7395. DavidAnson/markdownlint
 
 | 属性 | 信息 |
 |---|---|
@@ -2495,7 +2469,7 @@ A Node.js style checker and lint tool for Markdown/CommonMark files.
 
 ---
 
-### 7397. samdutton/simpl
+### 7396. samdutton/simpl
 
 | 属性 | 信息 |
 |---|---|
@@ -2521,7 +2495,7 @@ HTML、CSS 和 Javascript 的最简单示例：
 
 ---
 
-### 7398. revfactory/harness
+### 7397. revfactory/harness
 
 | 属性 | 信息 |
 |---|---|
@@ -2547,7 +2521,7 @@ A meta-skill that designs domain-specific agent teams, defines specialized agent
 
 ---
 
-### 7399. NVIDIA-NeMo/Guardrails
+### 7398. NVIDIA-NeMo/Guardrails
 
 | 属性 | 信息 |
 |---|---|
@@ -2573,7 +2547,7 @@ NeMo Guardrails 是一个开源工具包，可轻松向基于 LLM 的对话系�
 
 ---
 
-### 7400. souzatharsis/podcastfy
+### 7399. souzatharsis/podcastfy
 
 | 属性 | 信息 |
 |---|---|
@@ -2596,6 +2570,32 @@ NotebookLM 播客功能的开源 Python 替代方案：使用 GenAI 将多模式
 
 
 **Topics**：elevenlabs, gemini, genai, notebooklm, openai, podcast
+
+---
+
+### 7400. tailwindlabs/prettier-plugin-tailwindcss
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/tailwindlabs/prettier-plugin-tailwindcss](https://github.com/tailwindlabs/prettier-plugin-tailwindcss) |
+| ⭐ Stars | 7086 |
+| 🍴 Forks | 179 |
+| 👀 Watchers | 7086 |
+| 📝 Open Issues | 9 |
+| 💻 主语言 | TypeScript |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2021-08-26 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | MIT |
+
+**简介**：
+A Prettier plugin for Tailwind CSS that automatically sorts classes based on our recommended class order.
+
+**中文简介**：
+Tailwind CSS 的 Prettier 插件，可根据我们推荐的类顺序自动对类进行排序。
+
+
+**Topics**：-
 
 ---
 

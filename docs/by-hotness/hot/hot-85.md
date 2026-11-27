@@ -1,41 +1,15 @@
 # ⭐ 热门 - 第 85 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 85/123 页）
 
 ## 项目列表
 
 
-### 8401. online-ml/river
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/online-ml/river](https://github.com/online-ml/river) |
-| ⭐ Stars | 5829 |
-| 🍴 Forks | 631 |
-| 👀 Watchers | 5829 |
-| 📝 Open Issues | 76 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2019-01-24 |
-| 🔄 最后更新 | 2026-06-05 |
-| 📜 License | BSD-3-Clause |
-
-**简介**：
-🌊 Online machine learning in Python
-
-**中文简介**：
-🌊 Python 在线机器学习
-
-
-**Topics**：concept-drift, data-science, incremental-learning, machine-learning, online-learning, online-machine-learning, online-statistics, python, real-time-processing, stream-processing, streaming, streaming-data
-
----
-
-### 8402. trazyn/weweChat
+### 8401. trazyn/weweChat
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@
 
 ---
 
-### 8403. Doubiiu/ToonCrafter
+### 8402. Doubiiu/ToonCrafter
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@
 
 ---
 
-### 8404. Clans/FloatingActionButton
+### 8403. Clans/FloatingActionButton
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ Android Floating Action Button based on Material Design specification
 
 ---
 
-### 8405. OFA-Sys/Chinese-CLIP
+### 8404. OFA-Sys/Chinese-CLIP
 
 | 属性 | 信息 |
 |---|---|
@@ -139,7 +113,7 @@ Chinese version of CLIP which achieves Chinese cross-modal retrieval and represe
 
 ---
 
-### 8406. ledger/ledger
+### 8405. ledger/ledger
 
 | 属性 | 信息 |
 |---|---|
@@ -165,7 +139,7 @@ Double-entry accounting system with a command-line reporting interface
 
 ---
 
-### 8407. cockroachdb/pebble
+### 8406. cockroachdb/pebble
 
 | 属性 | 信息 |
 |---|---|
@@ -191,7 +165,7 @@ RocksDB/LevelDB 启发了 Go 中的键值数据库
 
 ---
 
-### 8408. davidmerfield/randomColor
+### 8407. davidmerfield/randomColor
 
 | 属性 | 信息 |
 |---|---|
@@ -217,7 +191,7 @@ A tiny script for generating attractive colors
 
 ---
 
-### 8409. exif-js/exif-js
+### 8408. exif-js/exif-js
 
 | 属性 | 信息 |
 |---|---|
@@ -243,7 +217,7 @@ JavaScript library for reading EXIF image metadata
 
 ---
 
-### 8410. rspec/rspec-rails
+### 8409. rspec/rspec-rails
 
 | 属性 | 信息 |
 |---|---|
@@ -269,7 +243,7 @@ Rails 的 RSpec 7+
 
 ---
 
-### 8411. 2hacc/TVBox
+### 8410. 2hacc/TVBox
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +267,7 @@ TVBox 网络接口，更新速度快，接口访问速度快且稳定！
 
 ---
 
-### 8412. PeterDing/iScript
+### 8411. PeterDing/iScript
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +293,7 @@ TVBox 网络接口，更新速度快，接口访问速度快且稳定！
 
 ---
 
-### 8413. HIT-SCIR/ltp
+### 8412. HIT-SCIR/ltp
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +319,7 @@ Language Technology Platform
 
 ---
 
-### 8414. rstudio/rstudio
+### 8413. rstudio/rstudio
 
 | 属性 | 信息 |
 |---|---|
@@ -371,7 +345,7 @@ RStudio 是 R 的集成开发环境 (IDE)
 
 ---
 
-### 8415. tecnickcom/TCPDF
+### 8414. tecnickcom/TCPDF
 
 | 属性 | 信息 |
 |---|---|
@@ -397,7 +371,7 @@ Deprecated: PHP PDF library, superseded by tc-lib-pdf (https://github.com/tecnic
 
 ---
 
-### 8416. automerge/automerge
+### 8415. automerge/automerge
 
 | 属性 | 信息 |
 |---|---|
@@ -423,7 +397,7 @@ A JSON-like data structure (a CRDT) that can be modified concurrently by differe
 
 ---
 
-### 8417. hashicorp/go-plugin
+### 8416. hashicorp/go-plugin
 
 | 属性 | 信息 |
 |---|---|
@@ -449,7 +423,7 @@ Golang plugin system over RPC.
 
 ---
 
-### 8418. chentao0707/SimplifyReader
+### 8417. chentao0707/SimplifyReader
 
 | 属性 | 信息 |
 |---|---|
@@ -473,7 +447,7 @@ Golang plugin system over RPC.
 
 ---
 
-### 8419. hashicorp/hcl
+### 8418. hashicorp/hcl
 
 | 属性 | 信息 |
 |---|---|
@@ -499,7 +473,7 @@ HCL 是 HashiCorp 配置语言。
 
 ---
 
-### 8420. Ne0nd0g/merlin
+### 8419. Ne0nd0g/merlin
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +499,7 @@ Merlin 是一个用 golang 编写的跨平台 HTTP/2 命令与控制服务器和
 
 ---
 
-### 8421. maildev/maildev
+### 8420. maildev/maildev
 
 | 属性 | 信息 |
 |---|---|
@@ -551,7 +525,7 @@ Merlin 是一个用 golang 编写的跨平台 HTTP/2 命令与控制服务器和
 
 ---
 
-### 8422. HisMax/RedInk
+### 8421. HisMax/RedInk
 
 | 属性 | 信息 |
 |---|---|
@@ -577,7 +551,7 @@ Red Ink - 基于🍌Nano Banana Pro🍌的一站式小红书图文生成器，�
 
 ---
 
-### 8423. cloud-hypervisor/cloud-hypervisor
+### 8422. cloud-hypervisor/cloud-hypervisor
 
 | 属性 | 信息 |
 |---|---|
@@ -603,7 +577,7 @@ A Virtual Machine Monitor for modern Cloud workloads. Features include CPU, memo
 
 ---
 
-### 8424. bojone/bert4keras
+### 8423. bojone/bert4keras
 
 | 属性 | 信息 |
 |---|---|
@@ -629,7 +603,7 @@ keras 人类变形金刚的实现
 
 ---
 
-### 8425. hjacobs/kubernetes-failure-stories
+### 8424. hjacobs/kubernetes-failure-stories
 
 | 属性 | 信息 |
 |---|---|
@@ -655,7 +629,7 @@ Compilation of public failure/horror stories related to Kubernetes
 
 ---
 
-### 8426. andresriancho/w3af
+### 8425. andresriancho/w3af
 
 | 属性 | 信息 |
 |---|---|
@@ -681,7 +655,7 @@ w3af：Web应用程序攻击和审计框架，开源Web漏洞扫描器。
 
 ---
 
-### 8427. rustformers/llm
+### 8426. rustformers/llm
 
 | 属性 | 信息 |
 |---|---|
@@ -707,7 +681,7 @@ w3af：Web应用程序攻击和审计框架，开源Web漏洞扫描器。
 
 ---
 
-### 8428. redux-offline/redux-offline
+### 8427. redux-offline/redux-offline
 
 | 属性 | 信息 |
 |---|---|
@@ -733,7 +707,7 @@ Build Offline-First Apps for Web and React Native
 
 ---
 
-### 8429. voila-dashboards/voila
+### 8428. voila-dashboards/voila
 
 | 属性 | 信息 |
 |---|---|
@@ -759,7 +733,7 @@ Voilà 将 Jupyter 笔记本变成独立的 Web 应用程序
 
 ---
 
-### 8430. guardian/frontend
+### 8429. guardian/frontend
 
 | 属性 | 信息 |
 |---|---|
@@ -785,7 +759,7 @@ The Guardian DotCom.
 
 ---
 
-### 8431. Moosphan/Android-Daily-Interview
+### 8430. Moosphan/Android-Daily-Interview
 
 | 属性 | 信息 |
 |---|---|
@@ -809,7 +783,7 @@ The Guardian DotCom.
 
 ---
 
-### 8432. kvcache-ai/Mooncake
+### 8431. kvcache-ai/Mooncake
 
 | 属性 | 信息 |
 |---|---|
@@ -835,7 +809,7 @@ Mooncake是Moonshot AI提供的领先LLM服务Kimi的服务平台。
 
 ---
 
-### 8433. cue-lang/cue
+### 8432. cue-lang/cue
 
 | 属性 | 信息 |
 |---|---|
@@ -861,7 +835,7 @@ CUE语言的故乡！验证和定义基于文本的动态配置
 
 ---
 
-### 8434. bobbyiliev/introduction-to-bash-scripting
+### 8433. bobbyiliev/introduction-to-bash-scripting
 
 | 属性 | 信息 |
 |---|---|
@@ -887,7 +861,7 @@ Free Introduction to Bash Scripting eBook
 
 ---
 
-### 8435. CJackHwang/ds2api
+### 8434. CJackHwang/ds2api
 
 | 属性 | 信息 |
 |---|---|
@@ -913,7 +887,7 @@ DeepSeek兼容中间件接口：Go语言的一个技术探索项目，专注于�
 
 ---
 
-### 8436. metowolf/vCards
+### 8435. metowolf/vCards
 
 | 属性 | 信息 |
 |---|---|
@@ -937,7 +911,7 @@ DeepSeek兼容中间件接口：Go语言的一个技术探索项目，专注于�
 
 ---
 
-### 8437. UndeadSec/SocialFish
+### 8436. UndeadSec/SocialFish
 
 | 属性 | 信息 |
 |---|---|
@@ -963,7 +937,7 @@ Phishing Tool & Information Collector
 
 ---
 
-### 8438. rainmeter/rainmeter
+### 8437. rainmeter/rainmeter
 
 | 属性 | 信息 |
 |---|---|
@@ -989,7 +963,7 @@ Windows 桌面定制工具
 
 ---
 
-### 8439. libigl/libigl
+### 8438. libigl/libigl
 
 | 属性 | 信息 |
 |---|---|
@@ -1015,7 +989,7 @@ Simple MPL-2.0-licensed C++ geometry processing library.
 
 ---
 
-### 8440. Wei-Xia/most-frequent-technology-english-words
+### 8439. Wei-Xia/most-frequent-technology-english-words
 
 | 属性 | 信息 |
 |---|---|
@@ -1039,7 +1013,7 @@ Simple MPL-2.0-licensed C++ geometry processing library.
 
 ---
 
-### 8441. toji/gl-matrix
+### 8440. toji/gl-matrix
 
 | 属性 | 信息 |
 |---|---|
@@ -1065,7 +1039,7 @@ Javascript Matrix and Vector library for High Performance WebGL apps
 
 ---
 
-### 8442. huangsam/ultimate-python
+### 8441. huangsam/ultimate-python
 
 | 属性 | 信息 |
 |---|---|
@@ -1091,7 +1065,7 @@ Ultimate Python study guide 🐍 🐍 🐍
 
 ---
 
-### 8443. simplcommerce/SimplCommerce
+### 8442. simplcommerce/SimplCommerce
 
 | 属性 | 信息 |
 |---|---|
@@ -1117,7 +1091,7 @@ A simple, cross platform, modulith ecommerce system built on .NET
 
 ---
 
-### 8444. opencv/opencv-python
+### 8443. opencv/opencv-python
 
 | 属性 | 信息 |
 |---|---|
@@ -1143,7 +1117,7 @@ Automated CI toolchain to produce precompiled opencv-python, opencv-python-headl
 
 ---
 
-### 8445. soffes/SAMKeychain
+### 8444. soffes/SAMKeychain
 
 | 属性 | 信息 |
 |---|---|
@@ -1169,7 +1143,7 @@ Simple Objective-C wrapper for the keychain that works on Mac and iOS
 
 ---
 
-### 8446. pshenok/server-survival
+### 8445. pshenok/server-survival
 
 | 属性 | 信息 |
 |---|---|
@@ -1195,7 +1169,7 @@ Tower defense game that teaches cloud architecture. Build infrastructure, surviv
 
 ---
 
-### 8447. erguotou520/bye
+### 8446. erguotou520/bye
 
 | 属性 | 信息 |
 |---|---|
@@ -1221,7 +1195,7 @@ bye to yesterday and do yourself
 
 ---
 
-### 8448. BrainBlend-AI/atomic-agents
+### 8447. BrainBlend-AI/atomic-agents
 
 | 属性 | 信息 |
 |---|---|
@@ -1247,7 +1221,7 @@ Building AI agents, atomically
 
 ---
 
-### 8449. hound-search/hound
+### 8448. hound-search/hound
 
 | 属性 | 信息 |
 |---|---|
@@ -1273,7 +1247,7 @@ Lightning fast code searching made easy
 
 ---
 
-### 8450. mybatis/spring-boot-starter
+### 8449. mybatis/spring-boot-starter
 
 | 属性 | 信息 |
 |---|---|
@@ -1299,7 +1273,7 @@ MyBatis 与 Spring Boot 集成
 
 ---
 
-### 8451. lwthiker/curl-impersonate
+### 8450. lwthiker/curl-impersonate
 
 | 属性 | 信息 |
 |---|---|
@@ -1325,7 +1299,7 @@ curl-impersonate：curl 的特殊版本，可以模拟 Chrome 和 Firefox
 
 ---
 
-### 8452. azkaban/azkaban
+### 8451. azkaban/azkaban
 
 | 属性 | 信息 |
 |---|---|
@@ -1351,7 +1325,7 @@ Azkaban 工作流程管理器。
 
 ---
 
-### 8453. winfsp/sshfs-win
+### 8452. winfsp/sshfs-win
 
 | 属性 | 信息 |
 |---|---|
@@ -1377,7 +1351,7 @@ SSHFS For Windows
 
 ---
 
-### 8454. xbox1994/Java-Interview
+### 8453. xbox1994/Java-Interview
 
 | 属性 | 信息 |
 |---|---|
@@ -1401,7 +1375,7 @@ SSHFS For Windows
 
 ---
 
-### 8455. sz3/libcimbar
+### 8454. sz3/libcimbar
 
 | 属性 | 信息 |
 |---|---|
@@ -1427,7 +1401,7 @@ Optimized implementation for color-icon-matrix barcodes
 
 ---
 
-### 8456. ecomfe/fontmin
+### 8455. ecomfe/fontmin
 
 | 属性 | 信息 |
 |---|---|
@@ -1453,7 +1427,7 @@ Minify font seamlessly
 
 ---
 
-### 8457. org-roam/org-roam
+### 8456. org-roam/org-roam
 
 | 属性 | 信息 |
 |---|---|
@@ -1479,7 +1453,7 @@ Rudimentary Roam replica with Org-mode
 
 ---
 
-### 8458. google/uuid
+### 8457. google/uuid
 
 | 属性 | 信息 |
 |---|---|
@@ -1505,7 +1479,7 @@ Go package for UUIDs based on RFC 4122 and DCE 1.1: Authentication and Security 
 
 ---
 
-### 8459. cubiq/ComfyUI_IPAdapter_plus
+### 8458. cubiq/ComfyUI_IPAdapter_plus
 
 | 属性 | 信息 |
 |---|---|
@@ -1529,7 +1503,7 @@ Go package for UUIDs based on RFC 4122 and DCE 1.1: Authentication and Security 
 
 ---
 
-### 8460. steipete/summarize
+### 8459. steipete/summarize
 
 | 属性 | 信息 |
 |---|---|
@@ -1555,7 +1529,7 @@ Point at any URL/YouTube/Podcast or file. Get the gist. CLI and Chrome Extension
 
 ---
 
-### 8461. sshwsfc/xadmin
+### 8460. sshwsfc/xadmin
 
 | 属性 | 信息 |
 |---|---|
@@ -1581,7 +1555,7 @@ Django admin 的直接替换带来了很多好处，可以通过插件支持完�
 
 ---
 
-### 8462. iron/iron
+### 8461. iron/iron
 
 | 属性 | 信息 |
 |---|---|
@@ -1607,7 +1581,7 @@ Rust 的可扩展并发 Web 框架
 
 ---
 
-### 8463. go101/go101
+### 8462. go101/go101
 
 | 属性 | 信息 |
 |---|---|
@@ -1633,7 +1607,7 @@ An up-to-date (unofficial) knowledge base for Go programming self learning
 
 ---
 
-### 8464. zalando/postgres-operator
+### 8463. zalando/postgres-operator
 
 | 属性 | 信息 |
 |---|---|
@@ -1659,7 +1633,7 @@ Postgres Operator 创建并管理在 Kubernetes 中运行的 PostgreSQL 集群
 
 ---
 
-### 8465. Postcatlab/postcat
+### 8464. Postcatlab/postcat
 
 | 属性 | 信息 |
 |---|---|
@@ -1683,7 +1657,7 @@ Postcat 是一个可扩展的 API 工具平台。集合基础的 API 管理和�
 
 ---
 
-### 8466. trekhleb/state-of-the-art-shitcode
+### 8465. trekhleb/state-of-the-art-shitcode
 
 | 属性 | 信息 |
 |---|---|
@@ -1709,7 +1683,7 @@ Postcat 是一个可扩展的 API 工具平台。集合基础的 API 管理和�
 
 ---
 
-### 8467. Bodmer/TFT_eSPI
+### 8466. Bodmer/TFT_eSPI
 
 | 属性 | 信息 |
 |---|---|
@@ -1735,7 +1709,7 @@ Arduino 和 PlatformIO IDE 兼容 TFT 库，针对 Raspberry Pi Pico (RP2040)、
 
 ---
 
-### 8468. square/PonyDebugger
+### 8467. square/PonyDebugger
 
 | 属性 | 信息 |
 |---|---|
@@ -1761,7 +1735,7 @@ Remote network and data debugging for your native iOS app using Chrome Developer
 
 ---
 
-### 8469. SocketCluster/socketcluster
+### 8468. SocketCluster/socketcluster
 
 | 属性 | 信息 |
 |---|---|
@@ -1787,7 +1761,7 @@ Highly scalable realtime pub/sub and RPC framework
 
 ---
 
-### 8470. sebastianbergmann/global-state
+### 8469. sebastianbergmann/global-state
 
 | 属性 | 信息 |
 |---|---|
@@ -1813,7 +1787,7 @@ Snapshotting of global state, factored out of PHPUnit into a stand-alone compone
 
 ---
 
-### 8471. hansonwang99/Spring-Boot-In-Action
+### 8470. hansonwang99/Spring-Boot-In-Action
 
 | 属性 | 信息 |
 |---|---|
@@ -1837,7 +1811,7 @@ Spring Boot 系列实战合集
 
 ---
 
-### 8472. OneDragon-Anything/ZenlessZoneZero-OneDragon
+### 8471. OneDragon-Anything/ZenlessZoneZero-OneDragon
 
 | 属性 | 信息 |
 |---|---|
@@ -1861,7 +1835,7 @@ Spring Boot 系列实战合集
 
 ---
 
-### 8473. Xtremilicious/projectlearn-project-based-learning
+### 8472. Xtremilicious/projectlearn-project-based-learning
 
 | 属性 | 信息 |
 |---|---|
@@ -1887,7 +1861,7 @@ A curated list of project tutorials for project-based learning.
 
 ---
 
-### 8474. wazero/wazero
+### 8473. wazero/wazero
 
 | 属性 | 信息 |
 |---|---|
@@ -1913,7 +1887,7 @@ wazero：Go 开发人员的零依赖 WebAssembly 运行时
 
 ---
 
-### 8475. elastic/elasticsearch-php
+### 8474. elastic/elasticsearch-php
 
 | 属性 | 信息 |
 |---|---|
@@ -1939,7 +1913,7 @@ Elasticsearch 的官方 PHP 客户端。
 
 ---
 
-### 8476. joeldev/JLRoutes
+### 8475. joeldev/JLRoutes
 
 | 属性 | 信息 |
 |---|---|
@@ -1965,7 +1939,7 @@ URL routing library for iOS with a simple block-based API
 
 ---
 
-### 8477. lohanidamodar/flutter_ui_challenges
+### 8476. lohanidamodar/flutter_ui_challenges
 
 | 属性 | 信息 |
 |---|---|
@@ -1991,7 +1965,7 @@ Updated for Flutter 3.x ** 100+ Professional UI implementations with Code in Flu
 
 ---
 
-### 8478. 201206030/novel-plus
+### 8477. 201206030/novel-plus
 
 | 属性 | 信息 |
 |---|---|
@@ -2015,7 +1989,7 @@ novel-plus 是一个多端（PC、WAP）阅读 、功能完善的小说 CMS 系�
 
 ---
 
-### 8479. sebastianbergmann/version
+### 8478. sebastianbergmann/version
 
 | 属性 | 信息 |
 |---|---|
@@ -2041,7 +2015,7 @@ Library that helps with managing the version number of Git-hosted PHP projects
 
 ---
 
-### 8480. pacocoursey/next-themes
+### 8479. pacocoursey/next-themes
 
 | 属性 | 信息 |
 |---|---|
@@ -2067,7 +2041,7 @@ Perfect Next.js dark mode in 2 lines of code. Support System preference and any 
 
 ---
 
-### 8481. rvm/rvm
+### 8480. rvm/rvm
 
 | 属性 | 信息 |
 |---|---|
@@ -2093,7 +2067,7 @@ Ruby 环境管理器 (RVM)
 
 ---
 
-### 8482. pimalaya/himalaya
+### 8481. pimalaya/himalaya
 
 | 属性 | 信息 |
 |---|---|
@@ -2119,7 +2093,7 @@ CLI to manage emails
 
 ---
 
-### 8483. airbnb/mavericks
+### 8482. airbnb/mavericks
 
 | 属性 | 信息 |
 |---|---|
@@ -2145,7 +2119,7 @@ Mavericks: Android on Autopilot
 
 ---
 
-### 8484. lite-xl/lite-xl
+### 8483. lite-xl/lite-xl
 
 | 属性 | 信息 |
 |---|---|
@@ -2171,7 +2145,7 @@ A lightweight text editor written in Lua
 
 ---
 
-### 8485. Aikoyori/ProgrammingVTuberLogos
+### 8484. Aikoyori/ProgrammingVTuberLogos
 
 | 属性 | 信息 |
 |---|---|
@@ -2197,7 +2171,7 @@ High-quality PNGs for logos I made for fun
 
 ---
 
-### 8486. bukosabino/ta
+### 8485. bukosabino/ta
 
 | 属性 | 信息 |
 |---|---|
@@ -2223,7 +2197,7 @@ Technical Analysis Library using Pandas and Numpy
 
 ---
 
-### 8487. Hillobar/Rope
+### 8486. Hillobar/Rope
 
 | 属性 | 信息 |
 |---|---|
@@ -2249,7 +2223,7 @@ GUI-focused roop
 
 ---
 
-### 8488. 0xZ0F/Z0FCourse_ReverseEngineering
+### 8487. 0xZ0F/Z0FCourse_ReverseEngineering
 
 | 属性 | 信息 |
 |---|---|
@@ -2275,7 +2249,7 @@ Reverse engineering focusing on x64 Windows.
 
 ---
 
-### 8489. Sayi/poi-tl
+### 8488. Sayi/poi-tl
 
 | 属性 | 信息 |
 |---|---|
@@ -2301,7 +2275,7 @@ Generate awesome word(docx) with template
 
 ---
 
-### 8490. rocq-prover/rocq
+### 8489. rocq-prover/rocq
 
 | 属性 | 信息 |
 |---|---|
@@ -2327,7 +2301,7 @@ Rocq Prover 是一款交互式定理证明器或证明助手。它提供了一�
 
 ---
 
-### 8491. zhaoxin94/awesome-domain-adaptation
+### 8490. zhaoxin94/awesome-domain-adaptation
 
 | 属性 | 信息 |
 |---|---|
@@ -2353,7 +2327,7 @@ A collection of AWESOME things about domain adaptation
 
 ---
 
-### 8492. aterrien/jQuery-Knob
+### 8491. aterrien/jQuery-Knob
 
 | 属性 | 信息 |
 |---|---|
@@ -2379,7 +2353,7 @@ Nice, downward compatible, touchable, jQuery dial
 
 ---
 
-### 8493. vegasbrianc/prometheus
+### 8492. vegasbrianc/prometheus
 
 | 属性 | 信息 |
 |---|---|
@@ -2405,7 +2379,7 @@ A docker-compose stack for Prometheus monitoring
 
 ---
 
-### 8494. quantumlib/Cirq
+### 8493. quantumlib/Cirq
 
 | 属性 | 信息 |
 |---|---|
@@ -2431,7 +2405,7 @@ Python framework for creating, editing, and running Noisy Intermediate-Scale Qua
 
 ---
 
-### 8495. toeverything/blocksuite
+### 8494. toeverything/blocksuite
 
 | 属性 | 信息 |
 |---|---|
@@ -2457,7 +2431,7 @@ Python framework for creating, editing, and running Noisy Intermediate-Scale Qua
 
 ---
 
-### 8496. litmuschaos/litmus
+### 8495. litmuschaos/litmus
 
 | 属性 | 信息 |
 |---|---|
@@ -2483,7 +2457,7 @@ Litmus 帮助 SRE 和开发人员以云原生方式实践混沌工程。混沌�
 
 ---
 
-### 8497. earthtojake/text-to-cad
+### 8496. earthtojake/text-to-cad
 
 | 属性 | 信息 |
 |---|---|
@@ -2509,7 +2483,7 @@ CAD、机器人和硬件设计的agent skill集合
 
 ---
 
-### 8498. google-deepmind/gemma
+### 8497. google-deepmind/gemma
 
 | 属性 | 信息 |
 |---|---|
@@ -2535,7 +2509,7 @@ Gemma 开放权 LLM 库，来自 Google DeepMind
 
 ---
 
-### 8499. tealdeer-rs/tealdeer
+### 8498. tealdeer-rs/tealdeer
 
 | 属性 | 信息 |
 |---|---|
@@ -2561,7 +2535,7 @@ Rust 中 tldr 的快速实现。
 
 ---
 
-### 8500. rileytestut/Delta
+### 8499. rileytestut/Delta
 
 | 属性 | 信息 |
 |---|---|
@@ -2584,6 +2558,32 @@ Delta 是一款适用于非越狱 iOS 设备的一体化经典视频游戏模拟
 
 
 **Topics**：-
+
+---
+
+### 8500. gameplay3d/gameplay
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/gameplay3d/gameplay](https://github.com/gameplay3d/gameplay) |
+| ⭐ Stars | 4856 |
+| 🍴 Forks | 1317 |
+| 👀 Watchers | 4856 |
+| 📝 Open Issues | 10 |
+| 💻 主语言 | C++ |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2011-10-13 |
+| 🔄 最后更新 | 2026-06-04 |
+| 📜 License | 未知 |
+
+**简介**：
+Open-source, cross-platform, C++ game engine for creating 2D/3D games.
+
+**中文简介**：
+用于创建 2D/3D 游戏的开源、跨平台 C++ 游戏引擎。
+
+
+**Topics**：c-plus-plus, cross-platform, engine, open-source, vulkan
 
 ---
 

@@ -1,41 +1,15 @@
 # ⭐⭐ 非常热门 - 第 16 页
 
 > ⭐⭐ 非常热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2006** 个项目
+共收录 **2005** 个项目
 （第 16/21 页）
 
 ## 项目列表
 
 
-### 1501. JetBrains/intellij-community
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/JetBrains/intellij-community](https://github.com/JetBrains/intellij-community) |
-| ⭐ Stars | 20190 |
-| 🍴 Forks | 5927 |
-| 👀 Watchers | 20190 |
-| 📝 Open Issues | 176 |
-| 💻 主语言 | Java |
-| 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2011-09-30 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | Apache-2.0 |
-
-**简介**：
-IntelliJ IDEA & IntelliJ Platform
-
-**中文简介**：
-IntelliJ IDEA 和 IntelliJ 平台
-
-
-**Topics**：code-editor, ide, intellij, intellij-community, intellij-platform
-
----
-
-### 1502. datawhalechina/llm-cookbook
+### 1501. datawhalechina/llm-cookbook
 
 | 属性 | 信息 |
 |---|---|
@@ -59,7 +33,7 @@ IntelliJ IDEA 和 IntelliJ 平台
 
 ---
 
-### 1503. NawfalMotii79/PLFM_RADAR
+### 1502. NawfalMotii79/PLFM_RADAR
 
 | 属性 | 信息 |
 |---|---|
@@ -85,7 +59,7 @@ Open-source, low-cost 10.5 GHz PLFM phased array RADAR system
 
 ---
 
-### 1504. homebridge/homebridge
+### 1503. homebridge/homebridge
 
 | 属性 | 信息 |
 |---|---|
@@ -111,7 +85,7 @@ HomeKit 支持不耐烦的人。
 
 ---
 
-### 1505. tokio-rs/axum
+### 1504. tokio-rs/axum
 
 | 属性 | 信息 |
 |---|---|
@@ -137,7 +111,7 @@ HTTP routing and request-handling library for Rust that focuses on ergonomics an
 
 ---
 
-### 1506. onevcat/Kingfisher
+### 1505. onevcat/Kingfisher
 
 | 属性 | 信息 |
 |---|---|
@@ -163,7 +137,7 @@ A lightweight, pure-Swift library for downloading and caching images from the we
 
 ---
 
-### 1507. jhipster/generator-jhipster
+### 1506. jhipster/generator-jhipster
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +163,7 @@ JHipster 是一个用于快速生成、开发和部署现代 Web 应用程序和
 
 ---
 
-### 1508. BeyondDimension/SteamTools
+### 1507. BeyondDimension/SteamTools
 
 | 属性 | 信息 |
 |---|---|
@@ -213,7 +187,7 @@ JHipster 是一个用于快速生成、开发和部署现代 Web 应用程序和
 
 ---
 
-### 1509. modelcontextprotocol/python-sdk
+### 1508. modelcontextprotocol/python-sdk
 
 | 属性 | 信息 |
 |---|---|
@@ -239,7 +213,7 @@ The official Python SDK for Model Context Protocol servers and clients
 
 ---
 
-### 1510. zama-ai/fhevm
+### 1509. zama-ai/fhevm
 
 | 属性 | 信息 |
 |---|---|
@@ -265,7 +239,7 @@ FHEVM，用于将全同态加密（FHE）与区块链应用程序集成的全栈
 
 ---
 
-### 1511. spotDL/spotify-downloader
+### 1510. spotDL/spotify-downloader
 
 | 属性 | 信息 |
 |---|---|
@@ -291,7 +265,7 @@ Download your Spotify playlists and songs along with album art and metadata (fro
 
 ---
 
-### 1512. ai/nanoid
+### 1511. ai/nanoid
 
 | 属性 | 信息 |
 |---|---|
@@ -317,7 +291,7 @@ A tiny (118 bytes), secure, URL-friendly, unique string ID generator for JavaScr
 
 ---
 
-### 1513. rwf2/Rocket
+### 1512. rwf2/Rocket
 
 | 属性 | 信息 |
 |---|---|
@@ -343,7 +317,7 @@ Rust 的 Web 框架。
 
 ---
 
-### 1514. cookiecutter/cookiecutter
+### 1513. cookiecutter/cookiecutter
 
 | 属性 | 信息 |
 |---|---|
@@ -369,7 +343,7 @@ A cross-platform command-line utility that creates projects from cookiecutters (
 
 ---
 
-### 1515. heygen-com/hyperframes
+### 1514. heygen-com/hyperframes
 
 | 属性 | 信息 |
 |---|---|
@@ -395,7 +369,7 @@ Write HTML. Render video. Built for agents.
 
 ---
 
-### 1516. reduxjs/react-redux
+### 1515. reduxjs/react-redux
 
 | 属性 | 信息 |
 |---|---|
@@ -421,7 +395,7 @@ Redux 的官方 React 绑定
 
 ---
 
-### 1517. iovisor/bcc
+### 1516. iovisor/bcc
 
 | 属性 | 信息 |
 |---|---|
@@ -447,7 +421,7 @@ BCC - 基于 BPF 的 Linux IO 分析、网络、监控等工具
 
 ---
 
-### 1518. luong-komorebi/Awesome-Linux-Software
+### 1517. luong-komorebi/Awesome-Linux-Software
 
 | 属性 | 信息 |
 |---|---|
@@ -473,7 +447,7 @@ BCC - 基于 BPF 的 Linux IO 分析、网络、监控等工具
 
 ---
 
-### 1519. GoogleChromeLabs/squoosh
+### 1518. GoogleChromeLabs/squoosh
 
 | 属性 | 信息 |
 |---|---|
@@ -499,7 +473,7 @@ Make images smaller using best-in-class codecs, right in the browser.
 
 ---
 
-### 1520. NativeScript/NativeScript
+### 1519. NativeScript/NativeScript
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +499,7 @@ Make images smaller using best-in-class codecs, right in the browser.
 
 ---
 
-### 1521. SwiftGGTeam/the-swift-programming-language-in-chinese
+### 1520. SwiftGGTeam/the-swift-programming-language-in-chinese
 
 | 属性 | 信息 |
 |---|---|
@@ -549,7 +523,7 @@ Make images smaller using best-in-class codecs, right in the browser.
 
 ---
 
-### 1522. VoltAgent/awesome-agent-skills
+### 1521. VoltAgent/awesome-agent-skills
 
 | 属性 | 信息 |
 |---|---|
@@ -575,7 +549,7 @@ A curated collection of 1000+ agent skills from official dev teams and the commu
 
 ---
 
-### 1523. Dao-AILab/flash-attention
+### 1522. Dao-AILab/flash-attention
 
 | 属性 | 信息 |
 |---|---|
@@ -601,7 +575,7 @@ Fast and memory-efficient exact attention
 
 ---
 
-### 1524. apple/container
+### 1523. apple/container
 
 | 属性 | 信息 |
 |---|---|
@@ -627,7 +601,7 @@ A tool for creating and running Linux containers using lightweight virtual machi
 
 ---
 
-### 1525. parse-community/parse-server
+### 1524. parse-community/parse-server
 
 | 属性 | 信息 |
 |---|---|
@@ -653,7 +627,7 @@ Node.js / Express 的解析服务器
 
 ---
 
-### 1526. microsoft/JARVIS
+### 1525. microsoft/JARVIS
 
 | 属性 | 信息 |
 |---|---|
@@ -679,7 +653,7 @@ JARVIS，一个将LLM与机器学习社区联系起来的系统。论文：https
 
 ---
 
-### 1527. yamadashy/repomix
+### 1526. yamadashy/repomix
 
 | 属性 | 信息 |
 |---|---|
@@ -705,7 +679,7 @@ JARVIS，一个将LLM与机器学习社区联系起来的系统。论文：https
 
 ---
 
-### 1528. subframe7536/maple-font
+### 1527. subframe7536/maple-font
 
 | 属性 | 信息 |
 |---|---|
@@ -731,7 +705,7 @@ Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Fon
 
 ---
 
-### 1529. leiurayer/downkyi
+### 1528. leiurayer/downkyi
 
 | 属性 | 信息 |
 |---|---|
@@ -755,7 +729,7 @@ Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Fon
 
 ---
 
-### 1530. volcengine/OpenViking
+### 1529. volcengine/OpenViking
 
 | 属性 | 信息 |
 |---|---|
@@ -781,7 +755,7 @@ OpenViking是一个专门为AI Agent（例如openclaw）设计的开源上下文
 
 ---
 
-### 1531. lissy93/dashy
+### 1530. lissy93/dashy
 
 | 属性 | 信息 |
 |---|---|
@@ -807,7 +781,7 @@ OpenViking是一个专门为AI Agent（例如openclaw）设计的开源上下文
 
 ---
 
-### 1532. GraphiteEditor/Graphite
+### 1531. GraphiteEditor/Graphite
 
 | 属性 | 信息 |
 |---|---|
@@ -833,7 +807,7 @@ Community-built comprehensive 2D content creation appplication for graphic desig
 
 ---
 
-### 1533. hammerjs/hammer.js
+### 1532. hammerjs/hammer.js
 
 | 属性 | 信息 |
 |---|---|
@@ -859,7 +833,7 @@ A javascript library for multi-touch gestures :// You can touch this
 
 ---
 
-### 1534. lukasmasuch/best-of-ml-python
+### 1533. lukasmasuch/best-of-ml-python
 
 | 属性 | 信息 |
 |---|---|
@@ -885,7 +859,7 @@ A javascript library for multi-touch gestures :// You can touch this
 
 ---
 
-### 1535. gocolly/colly
+### 1534. gocolly/colly
 
 | 属性 | 信息 |
 |---|---|
@@ -911,7 +885,7 @@ Elegant Scraper and Crawler Framework for Golang
 
 ---
 
-### 1536. eligrey/FileSaver.js
+### 1535. eligrey/FileSaver.js
 
 | 属性 | 信息 |
 |---|---|
@@ -937,7 +911,7 @@ HTML5 saveAs() FileSaver 实现
 
 ---
 
-### 1537. mastra-ai/mastra
+### 1536. mastra-ai/mastra
 
 | 属性 | 信息 |
 |---|---|
@@ -963,7 +937,7 @@ Mastra 是 Gatsby 背后团队的一个框架，用于使用现代 TypeScript �
 
 ---
 
-### 1538. microsoft/OmniParser
+### 1537. microsoft/OmniParser
 
 | 属性 | 信息 |
 |---|---|
@@ -989,7 +963,7 @@ A simple screen parsing tool towards pure vision based GUI agent
 
 ---
 
-### 1539. zloirock/core-js
+### 1538. zloirock/core-js
 
 | 属性 | 信息 |
 |---|---|
@@ -1015,7 +989,7 @@ Standard Library
 
 ---
 
-### 1540. sebastianruder/NLP-progress
+### 1539. sebastianruder/NLP-progress
 
 | 属性 | 信息 |
 |---|---|
@@ -1041,7 +1015,7 @@ Repository to track the progress in Natural Language Processing (NLP), including
 
 ---
 
-### 1541. RasaHQ/rasa
+### 1540. RasaHQ/rasa
 
 | 属性 | 信息 |
 |---|---|
@@ -1067,7 +1041,7 @@ Repository to track the progress in Natural Language Processing (NLP), including
 
 ---
 
-### 1542. hugohe3/ppt-master
+### 1541. hugohe3/ppt-master
 
 | 属性 | 信息 |
 |---|---|
@@ -1093,7 +1067,7 @@ AI 从任何文档生成真实的、可编辑的 PowerPoint — 原生形状和�
 
 ---
 
-### 1543. go-delve/delve
+### 1542. go-delve/delve
 
 | 属性 | 信息 |
 |---|---|
@@ -1119,7 +1093,7 @@ Delve 是 Go 编程语言的调试器。
 
 ---
 
-### 1544. netbirdio/netbird
+### 1543. netbirdio/netbird
 
 | 属性 | 信息 |
 |---|---|
@@ -1145,7 +1119,7 @@ Connect your devices into a secure WireGuard®-based overlay network with SSO, M
 
 ---
 
-### 1545. bilibili/flv.js
+### 1544. bilibili/flv.js
 
 | 属性 | 信息 |
 |---|---|
@@ -1171,7 +1145,7 @@ HTML5 FLV 播放器
 
 ---
 
-### 1546. dubinc/dub
+### 1545. dubinc/dub
 
 | 属性 | 信息 |
 |---|---|
@@ -1197,7 +1171,7 @@ The modern link attribution platform. Loved by world-class marketing teams like 
 
 ---
 
-### 1547. jbee37142/Interview_Question_for_Beginner
+### 1546. jbee37142/Interview_Question_for_Beginner
 
 | 属性 | 信息 |
 |---|---|
@@ -1223,7 +1197,7 @@ The modern link attribution platform. Loved by world-class marketing teams like 
 
 ---
 
-### 1548. feathericons/feather
+### 1547. feathericons/feather
 
 | 属性 | 信息 |
 |---|---|
@@ -1249,7 +1223,7 @@ Simply beautiful open-source icons
 
 ---
 
-### 1549. norvig/pytudes
+### 1548. norvig/pytudes
 
 | 属性 | 信息 |
 |---|---|
@@ -1275,7 +1249,7 @@ Python 程序通常很短，具有相当大的难度，以完善特定技能。
 
 ---
 
-### 1550. valkey-io/valkey
+### 1549. valkey-io/valkey
 
 | 属性 | 信息 |
 |---|---|
@@ -1301,7 +1275,7 @@ A flexible distributed key-value database that is optimized for caching and othe
 
 ---
 
-### 1551. activepieces/activepieces
+### 1550. activepieces/activepieces
 
 | 属性 | 信息 |
 |---|---|
@@ -1327,7 +1301,7 @@ AI 代理和 MCP 及 AI 工作流程自动化 •（约 400 个用于 AI 代理�
 
 ---
 
-### 1552. quii/learn-go-with-tests
+### 1551. quii/learn-go-with-tests
 
 | 属性 | 信息 |
 |---|---|
@@ -1353,7 +1327,7 @@ Learn Go with test-driven development
 
 ---
 
-### 1553. pypa/pipenv
+### 1552. pypa/pipenv
 
 | 属性 | 信息 |
 |---|---|
@@ -1379,7 +1353,7 @@ Learn Go with test-driven development
 
 ---
 
-### 1554. brave/brave-browser
+### 1553. brave/brave-browser
 
 | 属性 | 信息 |
 |---|---|
@@ -1405,7 +1379,7 @@ Brave browser for Android, iOS, Linux, macOS, Windows.
 
 ---
 
-### 1555. karakeep-app/karakeep
+### 1554. karakeep-app/karakeep
 
 | 属性 | 信息 |
 |---|---|
@@ -1431,7 +1405,7 @@ A self-hostable bookmark-everything app (links, notes and images) with AI-based 
 
 ---
 
-### 1556. redis/RedisDesktopManager
+### 1555. redis/RedisDesktopManager
 
 | 属性 | 信息 |
 |---|---|
@@ -1455,7 +1429,7 @@ A self-hostable bookmark-everything app (links, notes and images) with AI-based 
 
 ---
 
-### 1557. SwiftyJSON/SwiftyJSON
+### 1556. SwiftyJSON/SwiftyJSON
 
 | 属性 | 信息 |
 |---|---|
@@ -1481,7 +1455,7 @@ The better way to deal with JSON data in Swift.
 
 ---
 
-### 1558. Anjok07/ultimatevocalremovergui
+### 1557. Anjok07/ultimatevocalremovergui
 
 | 属性 | 信息 |
 |---|---|
@@ -1507,7 +1481,7 @@ The better way to deal with JSON data in Swift.
 
 ---
 
-### 1559. localForage/localForage
+### 1558. localForage/localForage
 
 | 属性 | 信息 |
 |---|---|
@@ -1533,7 +1507,7 @@ The better way to deal with JSON data in Swift.
 
 ---
 
-### 1560. alchaincyf/nuwa-skill
+### 1559. alchaincyf/nuwa-skill
 
 | 属性 | 信息 |
 |---|---|
@@ -1557,7 +1531,7 @@ The better way to deal with JSON data in Swift.
 
 ---
 
-### 1561. maotoumao/MusicFree
+### 1560. maotoumao/MusicFree
 
 | 属性 | 信息 |
 |---|---|
@@ -1581,7 +1555,7 @@ The better way to deal with JSON data in Swift.
 
 ---
 
-### 1562. TeamStuQ/skill-map
+### 1561. TeamStuQ/skill-map
 
 | 属性 | 信息 |
 |---|---|
@@ -1605,7 +1579,7 @@ The better way to deal with JSON data in Swift.
 
 ---
 
-### 1563. charmbracelet/crush
+### 1562. charmbracelet/crush
 
 | 属性 | 信息 |
 |---|---|
@@ -1631,7 +1605,7 @@ Glamourous agentic coding for all 💘
 
 ---
 
-### 1564. MustangYM/WeChatExtension-ForMac
+### 1563. MustangYM/WeChatExtension-ForMac
 
 | 属性 | 信息 |
 |---|---|
@@ -1657,7 +1631,7 @@ Mac微信插件
 
 ---
 
-### 1565. a2aproject/A2A
+### 1564. a2aproject/A2A
 
 | 属性 | 信息 |
 |---|---|
@@ -1683,7 +1657,7 @@ Agent2Agent (A2A) 是一种开放协议，支持不透明代理应用程序之�
 
 ---
 
-### 1566. fmtlib/fmt
+### 1565. fmtlib/fmt
 
 | 属性 | 信息 |
 |---|---|
@@ -1709,7 +1683,7 @@ A modern formatting library
 
 ---
 
-### 1567. karpathy/nn-zero-to-hero
+### 1566. karpathy/nn-zero-to-hero
 
 | 属性 | 信息 |
 |---|---|
@@ -1735,7 +1709,7 @@ Neural Networks: Zero to Hero
 
 ---
 
-### 1568. react-bootstrap/react-bootstrap
+### 1567. react-bootstrap/react-bootstrap
 
 | 属性 | 信息 |
 |---|---|
@@ -1761,7 +1735,7 @@ Bootstrap components built with React
 
 ---
 
-### 1569. deepseek-ai/DeepSeek-Coder
+### 1568. deepseek-ai/DeepSeek-Coder
 
 | 属性 | 信息 |
 |---|---|
@@ -1787,7 +1761,7 @@ DeepSeek Coder：让代码自己编写
 
 ---
 
-### 1570. nextai-translator/nextai-translator
+### 1569. nextai-translator/nextai-translator
 
 | 属性 | 信息 |
 |---|---|
@@ -1813,7 +1787,7 @@ DeepSeek Coder：让代码自己编写
 
 ---
 
-### 1571. NirDiamant/GenAI_Agents
+### 1570. NirDiamant/GenAI_Agents
 
 | 属性 | 信息 |
 |---|---|
@@ -1839,7 +1813,7 @@ DeepSeek Coder：让代码自己编写
 
 ---
 
-### 1572. goldbergyoni/javascript-testing-best-practices
+### 1571. goldbergyoni/javascript-testing-best-practices
 
 | 属性 | 信息 |
 |---|---|
@@ -1865,7 +1839,7 @@ DeepSeek Coder：让代码自己编写
 
 ---
 
-### 1573. FelisCatus/SwitchyOmega
+### 1572. FelisCatus/SwitchyOmega
 
 | 属性 | 信息 |
 |---|---|
@@ -1891,7 +1865,7 @@ No longer maintained, see pinned issues
 
 ---
 
-### 1574. harvesthq/chosen
+### 1573. harvesthq/chosen
 
 | 属性 | 信息 |
 |---|---|
@@ -1917,7 +1891,7 @@ Deprecated - Chosen is a library for making long, unwieldy select boxes more fri
 
 ---
 
-### 1575. VundleVim/Vundle.vim
+### 1574. VundleVim/Vundle.vim
 
 | 属性 | 信息 |
 |---|---|
@@ -1943,7 +1917,7 @@ Vundle，Vim 的插件管理器
 
 ---
 
-### 1576. Nyr/openvpn-install
+### 1575. Nyr/openvpn-install
 
 | 属性 | 信息 |
 |---|---|
@@ -1969,7 +1943,7 @@ OpenVPN road warrior installer for Ubuntu, Debian, AlmaLinux, Rocky Linux, CentO
 
 ---
 
-### 1577. plotly/dash
+### 1576. plotly/dash
 
 | 属性 | 信息 |
 |---|---|
@@ -1995,7 +1969,7 @@ Data Apps & Dashboards for Python. No JavaScript Required.
 
 ---
 
-### 1578. verl-project/verl
+### 1577. verl-project/verl
 
 | 属性 | 信息 |
 |---|---|
@@ -2021,7 +1995,7 @@ verl/HybridFlow：灵活高效的 RL 训练后框架
 
 ---
 
-### 1579. sqlitebrowser/sqlitebrowser
+### 1578. sqlitebrowser/sqlitebrowser
 
 | 属性 | 信息 |
 |---|---|
@@ -2047,7 +2021,7 @@ DB Browser for SQLite (DB4S) 项目的官方主页。以前称为“SQLite 数�
 
 ---
 
-### 1580. pulumi/pulumi
+### 1579. pulumi/pulumi
 
 | 属性 | 信息 |
 |---|---|
@@ -2073,7 +2047,7 @@ Pulumi - 任何编程语言的基础设施即代码 🚀
 
 ---
 
-### 1581. android/nowinandroid
+### 1580. android/nowinandroid
 
 | 属性 | 信息 |
 |---|---|
@@ -2099,7 +2073,7 @@ A fully functional Android app built entirely with Kotlin and Jetpack Compose
 
 ---
 
-### 1582. nilbuild/driver.js
+### 1581. nilbuild/driver.js
 
 | 属性 | 信息 |
 |---|---|
@@ -2125,7 +2099,7 @@ A lightweight, dependency-free JavaScript library for guiding user focus across 
 
 ---
 
-### 1583. nautechsystems/nautilus_trader
+### 1582. nautechsystems/nautilus_trader
 
 | 属性 | 信息 |
 |---|---|
@@ -2151,7 +2125,7 @@ Production-grade Rust-native trading engine with deterministic event-driven arch
 
 ---
 
-### 1584. oraios/serena
+### 1583. oraios/serena
 
 | 属性 | 信息 |
 |---|---|
@@ -2177,7 +2151,7 @@ A powerful MCP toolkit for coding, providing semantic retrieval and editing capa
 
 ---
 
-### 1585. p-e-w/heretic
+### 1584. p-e-w/heretic
 
 | 属性 | 信息 |
 |---|---|
@@ -2203,7 +2177,7 @@ Fully automatic censorship removal for language models
 
 ---
 
-### 1586. typesense/typesense
+### 1585. typesense/typesense
 
 | 属性 | 信息 |
 |---|---|
@@ -2229,7 +2203,7 @@ Algolia + Pinecone 的开源替代方案以及 ElasticSearch 的更易于使用�
 
 ---
 
-### 1587. actix/actix-web
+### 1586. actix/actix-web
 
 | 属性 | 信息 |
 |---|---|
@@ -2255,7 +2229,7 @@ Actix Web 是一个强大、实用且速度极快的 Rust Web 框架。
 
 ---
 
-### 1588. eip-work/kuboard-press
+### 1587. eip-work/kuboard-press
 
 | 属性 | 信息 |
 |---|---|
@@ -2279,7 +2253,7 @@ Kuboard 是基于 Kubernetes 的微服务管理界面。同时提供 Kubernetes 
 
 ---
 
-### 1589. CarGuo/GSYVideoPlayer
+### 1588. CarGuo/GSYVideoPlayer
 
 | 属性 | 信息 |
 |---|---|
@@ -2305,7 +2279,7 @@ Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku
 
 ---
 
-### 1590. Predidit/Kazumi
+### 1589. Predidit/Kazumi
 
 | 属性 | 信息 |
 |---|---|
@@ -2329,7 +2303,7 @@ Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku
 
 ---
 
-### 1591. vulhub/vulhub
+### 1590. vulhub/vulhub
 
 | 属性 | 信息 |
 |---|---|
@@ -2355,7 +2329,7 @@ Pre-Built Vulnerable Environments Based on Docker-Compose
 
 ---
 
-### 1592. davideuler/architecture.of.internet-product
+### 1591. davideuler/architecture.of.internet-product
 
 | 属性 | 信息 |
 |---|---|
@@ -2379,7 +2353,7 @@ Pre-Built Vulnerable Environments Based on Docker-Compose
 
 ---
 
-### 1593. gentilkiwi/mimikatz
+### 1592. gentilkiwi/mimikatz
 
 | 属性 | 信息 |
 |---|---|
@@ -2405,7 +2379,7 @@ A little tool to play with Windows security
 
 ---
 
-### 1594. phoenixframework/phoenix
+### 1593. phoenixframework/phoenix
 
 | 属性 | 信息 |
 |---|---|
@@ -2431,7 +2405,7 @@ Peace of mind from prototype to production
 
 ---
 
-### 1595. ForrestKnight/open-source-cs
+### 1594. ForrestKnight/open-source-cs
 
 | 属性 | 信息 |
 |---|---|
@@ -2457,7 +2431,7 @@ Video discussing this curriculum:
 
 ---
 
-### 1596. alexpate/awesome-design-systems
+### 1595. alexpate/awesome-design-systems
 
 | 属性 | 信息 |
 |---|---|
@@ -2483,7 +2457,7 @@ Video discussing this curriculum:
 
 ---
 
-### 1597. ossu/data-science
+### 1596. ossu/data-science
 
 | 属性 | 信息 |
 |---|---|
@@ -2509,7 +2483,7 @@ Video discussing this curriculum:
 
 ---
 
-### 1598. SamyPesse/How-to-Make-a-Computer-Operating-System
+### 1597. SamyPesse/How-to-Make-a-Computer-Operating-System
 
 | 属性 | 信息 |
 |---|---|
@@ -2535,7 +2509,7 @@ How to Make a Computer Operating System in C++
 
 ---
 
-### 1599. serengil/deepface
+### 1598. serengil/deepface
 
 | 属性 | 信息 |
 |---|---|
@@ -2561,7 +2535,7 @@ Python 的轻量级人脸识别和面部属性分析（年龄、性别、情绪�
 
 ---
 
-### 1600. validatorjs/validator.js
+### 1599. validatorjs/validator.js
 
 | 属性 | 信息 |
 |---|---|
@@ -2584,6 +2558,32 @@ String validation
 
 
 **Topics**：hacktoberfest, input, javascript, node, sanitization, sanitize, validate, validation, validations, validator
+
+---
+
+### 1600. mochajs/mocha
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/mochajs/mocha](https://github.com/mochajs/mocha) |
+| ⭐ Stars | 22899 |
+| 🍴 Forks | 3075 |
+| 👀 Watchers | 22899 |
+| 📝 Open Issues | 257 |
+| 💻 主语言 | JavaScript |
+| 🔥 热度等级 | very-hot |
+| 📅 创建时间 | 2011-03-07 |
+| 🔄 最后更新 | 2026-06-05 |
+| 📜 License | MIT |
+
+**简介**：
+☕️ Classic, reliable, trusted test framework for Node.js and the browser
+
+**中文简介**：
+☕️ 用于 Node.js 和浏览器的经典、可靠、值得信赖的测试框架
+
+
+**Topics**：bdd, browser, javascript, mocha, mochajs, node, nodejs, tdd, test, test-framework, testing, testing-tools
 
 ---
 

@@ -1,9 +1,9 @@
 # 💻 C++ 热门项目 - 第 8 页
 
 > 使用 C++ 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **721** 个项目
+共收录 **722** 个项目
 （第 8/8 页）
 
 ## 项目列表
@@ -548,6 +548,30 @@ VERY experimental Nintendo Switch 2 emulator
 
 
 **Topics**：-
+
+---
+
+### 722. kunkundi/crossdesk
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) |
+| ⭐ Stars | 8553 |
+| 🍴 Forks | 921 |
+| 👀 Watchers | 8553 |
+| 📝 Open Issues | 122 |
+| 💻 主语言 | C++ |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2023-11-20 |
+| 🔄 最后更新 | 2026-11-27 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
+
+
+
+**Topics**：cli, cplusplus, dsh-plugin, libdatachannel, mcp, remote-control, remote-desktop, rtc, rtp, slint, video-streaming, web-client, webrtc, xmake
 
 ---
 

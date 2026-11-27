@@ -197,6 +197,20 @@ class Database:
         )
         existing = cursor.fetchone()
 
+        if not existing and project.get("github_id"):
+            # 仓库可能已改名或转移：github_id 不变但 full_name 已变化
+            cursor.execute(
+                "SELECT id, stars, stars_7d_ago, stars_30d_ago, fetch_count FROM projects WHERE github_id = ?",
+                (project["github_id"],),
+            )
+            existing = cursor.fetchone()
+            if existing:
+                # 同步为 GitHub 上的新名称，避免后续 INSERT 触发 github_id 唯一约束
+                cursor.execute(
+                    "UPDATE projects SET full_name = ?, owner = ?, name = ? WHERE id = ?",
+                    (project["full_name"], project["owner"], project["name"], existing["id"]),
+                )
+
         now = datetime.now().isoformat()
 
         if existing:

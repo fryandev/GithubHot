@@ -1,41 +1,15 @@
 # 💻 Python 热门项目 - 第 9 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2507** 个项目
+共收录 **2508** 个项目
 （第 9/26 页）
 
 ## 项目列表
 
 
-### 801. h2oai/h2ogpt
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/h2oai/h2ogpt](https://github.com/h2oai/h2ogpt) |
-| ⭐ Stars | 11987 |
-| 🍴 Forks | 1309 |
-| 👀 Watchers | 11987 |
-| 📝 Open Issues | 329 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2023-03-24 |
-| 🔄 最后更新 | 2026-06-03 |
-| 📜 License | Apache-2.0 |
-
-**简介**：
-Private chat with local GPT with document, images, video, etc. 100% private, Apache 2.0. Supports oLLaMa, Mixtral, llama.cpp, and more. Demo: https://gpt.h2o.ai/ https://gpt-docs.h2o.ai/
-
-**中文简介**：
-与本地 GPT 进行私密聊天，包含文档、图像、视频等。100% 私密，Apache 2.0。支持 oLLaMa、Mixtral、llama.cpp 等。演示：https://gpt.h2o.ai/ https://gpt-docs.h2o.ai/
-
-
-**Topics**：ai, chatgpt, embeddings, fedramp, generative, gpt, gpt4all, llama2, llm, mixtral, pdf, private, privategpt, vectorstore
-
----
-
-### 802. neuml/txtai
+### 801. neuml/txtai
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ Private chat with local GPT with document, images, video, etc. 100% private, Apa
 
 ---
 
-### 803. e2b-dev/E2B
+### 802. e2b-dev/E2B
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ Open-source, secure environment with real-world tools for enterprise-grade agent
 
 ---
 
-### 804. Jack-Cherish/PythonPark
+### 803. Jack-Cherish/PythonPark
 
 | 属性 | 信息 |
 |---|---|
@@ -111,7 +85,7 @@ Python 开源项目之「自学编程之路」，保姆级教程：AI实验室�
 
 ---
 
-### 805. JoeanAmier/XHS-Downloader
+### 804. JoeanAmier/XHS-Downloader
 
 | 属性 | 信息 |
 |---|---|
@@ -135,7 +109,7 @@ Python 开源项目之「自学编程之路」，保姆级教程：AI实验室�
 
 ---
 
-### 806. alexjc/neural-enhance
+### 805. alexjc/neural-enhance
 
 | 属性 | 信息 |
 |---|---|
@@ -161,7 +135,7 @@ Super Resolution for images using deep learning.
 
 ---
 
-### 807. open-mmlab/mmsegmentation
+### 806. open-mmlab/mmsegmentation
 
 | 属性 | 信息 |
 |---|---|
@@ -187,7 +161,7 @@ OpenMMLab 语义分割工具箱和基准。
 
 ---
 
-### 808. openai/shap-e
+### 807. openai/shap-e
 
 | 属性 | 信息 |
 |---|---|
@@ -213,7 +187,7 @@ Generate 3D objects conditioned on text or images
 
 ---
 
-### 809. AlessandroZ/LaZagne
+### 808. AlessandroZ/LaZagne
 
 | 属性 | 信息 |
 |---|---|
@@ -239,7 +213,7 @@ Credentials recovery project
 
 ---
 
-### 810. OpenMOSS/MOSS
+### 809. OpenMOSS/MOSS
 
 | 属性 | 信息 |
 |---|---|
@@ -265,7 +239,7 @@ An open-source tool-augmented conversational language model from Fudan Universit
 
 ---
 
-### 811. amueller/word_cloud
+### 810. amueller/word_cloud
 
 | 属性 | 信息 |
 |---|---|
@@ -291,7 +265,7 @@ Python 中的一个小型词云生成器
 
 ---
 
-### 812. simular-ai/Agent-S
+### 811. simular-ai/Agent-S
 
 | 属性 | 信息 |
 |---|---|
@@ -317,7 +291,7 @@ Agent S：一个开放的代理框架，像人一样使用计算机
 
 ---
 
-### 813. smol-ai/developer
+### 812. smol-ai/developer
 
 | 属性 | 信息 |
 |---|---|
@@ -343,7 +317,7 @@ the first library to let you embed a developer agent in your own app!
 
 ---
 
-### 814. dr5hn/countries-states-cities-database
+### 813. dr5hn/countries-states-cities-database
 
 | 属性 | 信息 |
 |---|---|
@@ -369,7 +343,7 @@ the first library to let you embed a developer agent in your own app!
 
 ---
 
-### 815. g1879/DrissionPage
+### 814. g1879/DrissionPage
 
 | 属性 | 信息 |
 |---|---|
@@ -395,7 +369,7 @@ Python based web automation tool. Powerful and elegant.
 
 ---
 
-### 816. PKU-YuanGroup/Open-Sora-Plan
+### 815. PKU-YuanGroup/Open-Sora-Plan
 
 | 属性 | 信息 |
 |---|---|
@@ -421,7 +395,7 @@ This project aim to reproduce Sora (Open AI T2V model), we wish the open source 
 
 ---
 
-### 817. microsoft/agent-framework
+### 816. microsoft/agent-framework
 
 | 属性 | 信息 |
 |---|---|
@@ -447,7 +421,7 @@ A framework for building, orchestrating and deploying AI agents and multi-agent 
 
 ---
 
-### 818. The-PR-Agent/pr-agent
+### 817. The-PR-Agent/pr-agent
 
 | 属性 | 信息 |
 |---|---|
@@ -473,7 +447,7 @@ A framework for building, orchestrating and deploying AI agents and multi-agent 
 
 ---
 
-### 819. Chia-Network/chia-blockchain
+### 818. Chia-Network/chia-blockchain
 
 | 属性 | 信息 |
 |---|---|
@@ -499,7 +473,7 @@ Chia区块链python实现（全节点、农夫、收割机、时间领主、钱�
 
 ---
 
-### 820. guoyww/AnimateDiff
+### 819. guoyww/AnimateDiff
 
 | 属性 | 信息 |
 |---|---|
@@ -525,7 +499,7 @@ AnimateDiff 的正式实现。
 
 ---
 
-### 821. dbader/schedule
+### 820. dbader/schedule
 
 | 属性 | 信息 |
 |---|---|
@@ -551,7 +525,7 @@ Python job scheduling for humans.
 
 ---
 
-### 822. pypa/pipx
+### 821. pypa/pipx
 
 | 属性 | 信息 |
 |---|---|
@@ -577,7 +551,7 @@ Install and Run Python Applications in Isolated Environments
 
 ---
 
-### 823. twitter/the-algorithm-ml
+### 822. twitter/the-algorithm-ml
 
 | 属性 | 信息 |
 |---|---|
@@ -603,7 +577,7 @@ Twitter推荐算法的源代码
 
 ---
 
-### 824. 3b1b/videos
+### 823. 3b1b/videos
 
 | 属性 | 信息 |
 |---|---|
@@ -629,7 +603,7 @@ Code for the manim-generated scenes used in 3blue1brown videos
 
 ---
 
-### 825. Miserlou/Zappa
+### 824. Miserlou/Zappa
 
 | 属性 | 信息 |
 |---|---|
@@ -655,7 +629,7 @@ Serverless Python
 
 ---
 
-### 826. bentoml/OpenLLM
+### 825. bentoml/OpenLLM
 
 | 属性 | 信息 |
 |---|---|
@@ -681,7 +655,7 @@ Run any open-source LLMs, such as DeepSeek and Llama, as OpenAI compatible API e
 
 ---
 
-### 827. RUCAIBox/LLMSurvey
+### 826. RUCAIBox/LLMSurvey
 
 | 属性 | 信息 |
 |---|---|
@@ -707,7 +681,7 @@ The official GitHub page for the survey paper "A Survey of Large Language Models
 
 ---
 
-### 828. TheR1D/shell_gpt
+### 827. TheR1D/shell_gpt
 
 | 属性 | 信息 |
 |---|---|
@@ -733,7 +707,7 @@ A command-line productivity tool powered by AI large language models like GPT-5,
 
 ---
 
-### 829. pcqpcq/open-source-android-apps
+### 828. pcqpcq/open-source-android-apps
 
 | 属性 | 信息 |
 |---|---|
@@ -759,7 +733,7 @@ Open-Source Android Apps
 
 ---
 
-### 830. drivendataorg/cookiecutter-data-science
+### 829. drivendataorg/cookiecutter-data-science
 
 | 属性 | 信息 |
 |---|---|
@@ -785,7 +759,7 @@ A logical, reasonably standardized, but flexible project structure for doing and
 
 ---
 
-### 831. facebookresearch/ParlAI
+### 830. facebookresearch/ParlAI
 
 | 属性 | 信息 |
 |---|---|
@@ -811,7 +785,7 @@ A framework for training and evaluating AI models on a variety of openly availab
 
 ---
 
-### 832. openai/DALL-E
+### 831. openai/DALL-E
 
 | 属性 | 信息 |
 |---|---|
@@ -837,7 +811,7 @@ PyTorch package for the discrete VAE used for DALL·E.
 
 ---
 
-### 833. sfyc23/EverydayWechat
+### 832. sfyc23/EverydayWechat
 
 | 属性 | 信息 |
 |---|---|
@@ -861,7 +835,7 @@ PyTorch package for the discrete VAE used for DALL·E.
 
 ---
 
-### 834. bytedance/trae-agent
+### 833. bytedance/trae-agent
 
 | 属性 | 信息 |
 |---|---|
@@ -887,7 +861,7 @@ Trae Agent 是一个基于 LLM 的代理，用于通用软件工程任务。
 
 ---
 
-### 835. ludwig-ai/ludwig
+### 834. ludwig-ai/ludwig
 
 | 属性 | 信息 |
 |---|---|
@@ -913,7 +887,7 @@ Low-code framework for building custom LLMs, neural networks, and other AI model
 
 ---
 
-### 836. Theano/Theano
+### 835. Theano/Theano
 
 | 属性 | 信息 |
 |---|---|
@@ -939,7 +913,7 @@ Theano 是一个 Python 库，可让您有效地定义、优化和评估涉及�
 
 ---
 
-### 837. eriklindernoren/Keras-GAN
+### 836. eriklindernoren/Keras-GAN
 
 | 属性 | 信息 |
 |---|---|
@@ -965,7 +939,7 @@ Keras implementations of Generative Adversarial Networks.
 
 ---
 
-### 838. readthedocs/readthedocs.org
+### 837. readthedocs/readthedocs.org
 
 | 属性 | 信息 |
 |---|---|
@@ -991,7 +965,7 @@ The source code that powers readthedocs.org
 
 ---
 
-### 839. rushter/MLAlgorithms
+### 838. rushter/MLAlgorithms
 
 | 属性 | 信息 |
 |---|---|
@@ -1017,7 +991,7 @@ Minimal and clean examples of machine learning algorithms implementations
 
 ---
 
-### 840. cyrus-and/gdb-dashboard
+### 839. cyrus-and/gdb-dashboard
 
 | 属性 | 信息 |
 |---|---|
@@ -1043,7 +1017,7 @@ Python 中 GDB 的模块化可视化界面
 
 ---
 
-### 841. StarTrail-org/LEANN
+### 840. StarTrail-org/LEANN
 
 | 属性 | 信息 |
 |---|---|
@@ -1069,7 +1043,7 @@ Python 中 GDB 的模块化可视化界面
 
 ---
 
-### 842. YaoFANGUK/video-subtitle-remover
+### 841. YaoFANGUK/video-subtitle-remover
 
 | 属性 | 信息 |
 |---|---|
@@ -1093,7 +1067,7 @@ Python 中 GDB 的模块化可视化界面
 
 ---
 
-### 843. simonw/llm
+### 842. simonw/llm
 
 | 属性 | 信息 |
 |---|---|
@@ -1119,7 +1093,7 @@ Access large language models from the command-line
 
 ---
 
-### 844. ValueCell-ai/valuecell
+### 843. ValueCell-ai/valuecell
 
 | 属性 | 信息 |
 |---|---|
@@ -1145,7 +1119,7 @@ ValueCell 是一个社区驱动的多代理金融应用平台。
 
 ---
 
-### 845. lyhue1991/eat_tensorflow2_in_30_days
+### 844. lyhue1991/eat_tensorflow2_in_30_days
 
 | 属性 | 信息 |
 |---|---|
@@ -1171,7 +1145,7 @@ Tensorflow2.0🍎🍊好吃，就吃吧！ 😋😋
 
 ---
 
-### 846. giampaolo/psutil
+### 845. giampaolo/psutil
 
 | 属性 | 信息 |
 |---|---|
@@ -1197,7 +1171,7 @@ Python 中用于进程和系统监控的跨平台库
 
 ---
 
-### 847. triton-inference-server/server
+### 846. triton-inference-server/server
 
 | 属性 | 信息 |
 |---|---|
@@ -1223,7 +1197,7 @@ Triton 推理服务器提供优化的云和边缘推理解决方案。
 
 ---
 
-### 848. tadata-org/fastapi_mcp
+### 847. tadata-org/fastapi_mcp
 
 | 属性 | 信息 |
 |---|---|
@@ -1249,7 +1223,7 @@ Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth!
 
 ---
 
-### 849. spesmilo/electrum
+### 848. spesmilo/electrum
 
 | 属性 | 信息 |
 |---|---|
@@ -1275,7 +1249,7 @@ Electrum Bitcoin Wallet
 
 ---
 
-### 850. google/adk-samples
+### 849. google/adk-samples
 
 | 属性 | 信息 |
 |---|---|
@@ -1301,7 +1275,7 @@ A collection of sample agents built with Agent Development Kit (ADK)
 
 ---
 
-### 851. instantX-research/InstantID
+### 850. instantX-research/InstantID
 
 | 属性 | 信息 |
 |---|---|
@@ -1327,7 +1301,7 @@ InstantID：在几秒钟内零次完成身份保存生成 🔥
 
 ---
 
-### 852. nodejs/node-gyp
+### 851. nodejs/node-gyp
 
 | 属性 | 信息 |
 |---|---|
@@ -1353,7 +1327,7 @@ Node.js 原生插件构建工具
 
 ---
 
-### 853. doccano/doccano
+### 852. doccano/doccano
 
 | 属性 | 信息 |
 |---|---|
@@ -1379,7 +1353,7 @@ Open source annotation tool for machine learning practitioners.
 
 ---
 
-### 854. streamlink/streamlink
+### 853. streamlink/streamlink
 
 | 属性 | 信息 |
 |---|---|
@@ -1405,7 +1379,7 @@ Streamlink 是一个 CLI 实用程序，它将来自各种服务的视频流传�
 
 ---
 
-### 855. qutebrowser/qutebrowser
+### 854. qutebrowser/qutebrowser
 
 | 属性 | 信息 |
 |---|---|
@@ -1431,7 +1405,7 @@ A keyboard-driven, vim-like browser based on Python and Qt.
 
 ---
 
-### 856. icloud-photos-downloader/icloud_photos_downloader
+### 855. icloud-photos-downloader/icloud_photos_downloader
 
 | 属性 | 信息 |
 |---|---|
@@ -1457,7 +1431,7 @@ A command-line tool to download photos from iCloud
 
 ---
 
-### 857. espnet/espnet
+### 856. espnet/espnet
 
 | 属性 | 信息 |
 |---|---|
@@ -1483,7 +1457,7 @@ End-to-End Speech Processing Toolkit
 
 ---
 
-### 858. wsvincent/awesome-django
+### 857. wsvincent/awesome-django
 
 | 属性 | 信息 |
 |---|---|
@@ -1509,7 +1483,7 @@ A curated list of awesome things related to Django
 
 ---
 
-### 859. benoitc/gunicorn
+### 858. benoitc/gunicorn
 
 | 属性 | 信息 |
 |---|---|
@@ -1535,7 +1509,7 @@ Gunicorn 'Green Unicorn' 是一个用于 UNIX、快速客户端和睡眠应用�
 
 ---
 
-### 860. FlagOpen/FlagEmbedding
+### 859. FlagOpen/FlagEmbedding
 
 | 属性 | 信息 |
 |---|---|
@@ -1561,7 +1535,7 @@ Retrieval and Retrieval-augmented LLMs
 
 ---
 
-### 861. jxxghp/MoviePilot
+### 860. jxxghp/MoviePilot
 
 | 属性 | 信息 |
 |---|---|
@@ -1585,7 +1559,7 @@ NAS媒体库自动化管理工具
 
 ---
 
-### 862. megadose/holehe
+### 861. megadose/holehe
 
 | 属性 | 信息 |
 |---|---|
@@ -1611,7 +1585,7 @@ holehe 允许您检查邮件是否在 Twitter、Instagram 等不同网站上使�
 
 ---
 
-### 863. wanshuiyin/Auto-claude-code-research-in-sleep
+### 862. wanshuiyin/Auto-claude-code-research-in-sleep
 
 | 属性 | 信息 |
 |---|---|
@@ -1637,7 +1611,7 @@ ARIS ⚔️ (Auto-Research-In-Sleep) — 用于自主 ML 研究的轻量级 Mark
 
 ---
 
-### 864. BeehiveInnovations/pal-mcp-server
+### 863. BeehiveInnovations/pal-mcp-server
 
 | 属性 | 信息 |
 |---|---|
@@ -1663,7 +1637,7 @@ Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Gro
 
 ---
 
-### 865. benbusby/whoogle-search
+### 864. benbusby/whoogle-search
 
 | 属性 | 信息 |
 |---|---|
@@ -1689,7 +1663,7 @@ A self-hosted, ad-free, privacy-respecting metasearch engine
 
 ---
 
-### 866. THU-MIG/yolov10
+### 865. THU-MIG/yolov10
 
 | 属性 | 信息 |
 |---|---|
@@ -1715,7 +1689,7 @@ YOLOv10：实时端到端目标检测 [NeurIPS 2024]
 
 ---
 
-### 867. x-hw/amazing-qr
+### 866. x-hw/amazing-qr
 
 | 属性 | 信息 |
 |---|---|
@@ -1741,7 +1715,7 @@ YOLOv10：实时端到端目标检测 [NeurIPS 2024]
 
 ---
 
-### 868. sktime/sktime
+### 867. sktime/sktime
 
 | 属性 | 信息 |
 |---|---|
@@ -1767,7 +1741,7 @@ A unified framework for machine learning with time series
 
 ---
 
-### 869. numba/numba
+### 868. numba/numba
 
 | 属性 | 信息 |
 |---|---|
@@ -1793,7 +1767,7 @@ NumPy aware dynamic Python compiler using LLVM
 
 ---
 
-### 870. dbcli/mycli
+### 869. dbcli/mycli
 
 | 属性 | 信息 |
 |---|---|
@@ -1819,7 +1793,7 @@ A Terminal Client for MySQL with AutoCompletion and Syntax Highlighting.
 
 ---
 
-### 871. aws/serverless-application-model
+### 870. aws/serverless-application-model
 
 | 属性 | 信息 |
 |---|---|
@@ -1845,7 +1819,7 @@ AWS 无服务器应用程序模型 (AWS SAM) 转换是一个 AWS CloudFormation 
 
 ---
 
-### 872. kornia/kornia
+### 871. kornia/kornia
 
 | 属性 | 信息 |
 |---|---|
@@ -1871,7 +1845,7 @@ AWS 无服务器应用程序模型 (AWS SAM) 转换是一个 AWS CloudFormation 
 
 ---
 
-### 873. EmbraceAGI/awesome-chatgpt-zh
+### 872. EmbraceAGI/awesome-chatgpt-zh
 
 | 属性 | 信息 |
 |---|---|
@@ -1895,7 +1869,7 @@ ChatGPT 中文指南🔥，ChatGPT 中文调教指南，指令指南，应用开
 
 ---
 
-### 874. vishnubob/wait-for-it
+### 873. vishnubob/wait-for-it
 
 | 属性 | 信息 |
 |---|---|
@@ -1921,7 +1895,7 @@ Pure bash script to test and wait on the availability of a TCP host and port
 
 ---
 
-### 875. NVIDIA/FastPhotoStyle
+### 874. NVIDIA/FastPhotoStyle
 
 | 属性 | 信息 |
 |---|---|
@@ -1947,7 +1921,7 @@ Style transfer, deep learning, feature transform
 
 ---
 
-### 876. tflearn/tflearn
+### 875. tflearn/tflearn
 
 | 属性 | 信息 |
 |---|---|
@@ -1973,7 +1947,7 @@ Deep learning library featuring a higher-level API for TensorFlow.
 
 ---
 
-### 877. lucidrains/DALLE2-pytorch
+### 876. lucidrains/DALLE2-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -1999,7 +1973,7 @@ Implementation of DALL-E 2, OpenAI's updated text-to-image synthesis neural netw
 
 ---
 
-### 878. Doriandarko/claude-engineer
+### 877. Doriandarko/claude-engineer
 
 | 属性 | 信息 |
 |---|---|
@@ -2025,7 +1999,7 @@ Claude Engineer 是一个交互式命令行界面 (CLI)，它利用 Anthropic �
 
 ---
 
-### 879. cleanlab/cleanlab
+### 878. cleanlab/cleanlab
 
 | 属性 | 信息 |
 |---|---|
@@ -2051,7 +2025,7 @@ Cleanlab 的开源库是标准的以数据为中心的 AI 包，用于使用混�
 
 ---
 
-### 880. facebookresearch/maskrcnn-benchmark
+### 879. facebookresearch/maskrcnn-benchmark
 
 | 属性 | 信息 |
 |---|---|
@@ -2077,7 +2051,7 @@ PyTorch 中实例分割和对象检测算法的快速、模块化参考实现。
 
 ---
 
-### 881. pymc-devs/pymc
+### 880. pymc-devs/pymc
 
 | 属性 | 信息 |
 |---|---|
@@ -2103,7 +2077,7 @@ Python 中的贝叶斯建模和概率编程
 
 ---
 
-### 882. datalab-to/chandra
+### 881. datalab-to/chandra
 
 | 属性 | 信息 |
 |---|---|
@@ -2129,7 +2103,7 @@ OCR 模型可处理复杂的表格、表格、具有完整布局的手写内容�
 
 ---
 
-### 883. ace-step/ACE-Step-1.5
+### 882. ace-step/ACE-Step-1.5
 
 | 属性 | 信息 |
 |---|---|
@@ -2155,7 +2129,7 @@ The most powerful local music generation model that outperforms almost all comme
 
 ---
 
-### 884. coursera-dl/coursera-dl
+### 883. coursera-dl/coursera-dl
 
 | 属性 | 信息 |
 |---|---|
@@ -2181,7 +2155,7 @@ Script for downloading Coursera.org videos and naming them.
 
 ---
 
-### 885. rq/rq
+### 884. rq/rq
 
 | 属性 | 信息 |
 |---|---|
@@ -2207,7 +2181,7 @@ Python 的简单作业队列
 
 ---
 
-### 886. microsoft/promptflow
+### 885. microsoft/promptflow
 
 | 属性 | 信息 |
 |---|---|
@@ -2233,7 +2207,7 @@ Build high-quality LLM apps - from prototyping, testing to production deployment
 
 ---
 
-### 887. rougier/scientific-visualization-book
+### 886. rougier/scientific-visualization-book
 
 | 属性 | 信息 |
 |---|---|
@@ -2259,7 +2233,7 @@ An open access book on scientific visualization using python and matplotlib
 
 ---
 
-### 888. paramiko/paramiko
+### 887. paramiko/paramiko
 
 | 属性 | 信息 |
 |---|---|
@@ -2285,7 +2259,7 @@ The leading native Python SSHv2 protocol library.
 
 ---
 
-### 889. opensandbox-group/OpenSandbox
+### 888. opensandbox-group/OpenSandbox
 
 | 属性 | 信息 |
 |---|---|
@@ -2311,7 +2285,7 @@ Secure, Fast, and Extensible Sandbox runtime for AI agents.
 
 ---
 
-### 890. huggingface/text-generation-inference
+### 889. huggingface/text-generation-inference
 
 | 属性 | 信息 |
 |---|---|
@@ -2337,7 +2311,7 @@ Large Language Model Text Generation Inference
 
 ---
 
-### 891. OpenMined/PySyft
+### 890. OpenMined/PySyft
 
 | 属性 | 信息 |
 |---|---|
@@ -2363,7 +2337,7 @@ Perform data science on data that remains in someone else's server
 
 ---
 
-### 892. rany2/edge-tts
+### 891. rany2/edge-tts
 
 | 属性 | 信息 |
 |---|---|
@@ -2389,7 +2363,7 @@ Use Microsoft Edge's online text-to-speech service from Python WITHOUT needing M
 
 ---
 
-### 893. ostris/ai-toolkit
+### 892. ostris/ai-toolkit
 
 | 属性 | 信息 |
 |---|---|
@@ -2415,7 +2389,7 @@ The ultimate training toolkit for finetuning diffusion models
 
 ---
 
-### 894. SparkAudio/Spark-TTS
+### 893. SparkAudio/Spark-TTS
 
 | 属性 | 信息 |
 |---|---|
@@ -2441,7 +2415,7 @@ Spark-TTS推理代码
 
 ---
 
-### 895. thu-ml/tianshou
+### 894. thu-ml/tianshou
 
 | 属性 | 信息 |
 |---|---|
@@ -2467,7 +2441,7 @@ An elegant PyTorch deep reinforcement learning library.
 
 ---
 
-### 896. jadore801120/attention-is-all-you-need-pytorch
+### 895. jadore801120/attention-is-all-you-need-pytorch
 
 | 属性 | 信息 |
 |---|---|
@@ -2493,7 +2467,7 @@ A PyTorch implementation of the Transformer model in "Attention is All You Need"
 
 ---
 
-### 897. facebookresearch/sam3
+### 896. facebookresearch/sam3
 
 | 属性 | 信息 |
 |---|---|
@@ -2519,7 +2493,7 @@ The repository provides code for running inference and finetuning with the Meta 
 
 ---
 
-### 898. Tongyi-MAI/Z-Image
+### 897. Tongyi-MAI/Z-Image
 
 | 属性 | 信息 |
 |---|---|
@@ -2543,7 +2517,7 @@ The repository provides code for running inference and finetuning with the Meta 
 
 ---
 
-### 899. abus-aikorea/voice-pro
+### 898. abus-aikorea/voice-pro
 
 | 属性 | 信息 |
 |---|---|
@@ -2569,7 +2543,7 @@ Gradio WebUI for creators and developers, featuring key TTS (Edge-TTS, kokoro) a
 
 ---
 
-### 900. boto/boto3
+### 899. boto/boto3
 
 | 属性 | 信息 |
 |---|---|
@@ -2592,6 +2566,32 @@ Boto3，适用于 Python 的 AWS 开发工具包
 
 
 **Topics**：aws, aws-sdk, cloud, cloud-management, python
+
+---
+
+### 900. aws/chalice
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/aws/chalice](https://github.com/aws/chalice) |
+| ⭐ Stars | 11056 |
+| 🍴 Forks | 1005 |
+| 👀 Watchers | 11056 |
+| 📝 Open Issues | 489 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2016-05-27 |
+| 🔄 最后更新 | 2026-06-03 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+Python Serverless Microframework for AWS
+
+**中文简介**：
+适用于 AWS 的 Python 无服务器微框架
+
+
+**Topics**：aws, aws-apigateway, aws-lambda, cloud, lambda, python, python27, python3, serverless, serverless-framework
 
 ---
 

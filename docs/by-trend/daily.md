@@ -1,7 +1,7 @@
 # 📈 日飙升榜
 
 > 📈 日飙升榜 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
 共收录 **10** 个项目
 
@@ -9,23 +9,23 @@
 ## 项目列表
 
 
-### 1. heydamir/unslop
+### 1. 4lwayz/portwatch-vi
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/heydamir/unslop](https://github.com/heydamir/unslop) |
-| ⭐ Stars | 17018 |
-| 🍴 Forks | 983 |
-| 👀 Watchers | 17018 |
-| 📝 Open Issues | 4 |
+| 链接 | [https://github.com/4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) |
+| ⭐ Stars | 5929 |
+| 🍴 Forks | 171 |
+| 👀 Watchers | 5929 |
+| 📝 Open Issues | 207 |
 | 💻 主语言 | JavaScript |
 | 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-10-29 |
-| 🔄 最后更新 | 2026-11-16 |
-| 📜 License | CC-BY-4.0 |
+| 📅 创建时间 | 2026-11-21 |
+| 🔄 最后更新 | 2026-11-27 |
+| 📜 License | 未知 |
 
 **简介**：
-A Claude skill that turns vibecoded, AI-looking UI into a designed interface
+Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
 
 
 
@@ -33,23 +33,23 @@ A Claude skill that turns vibecoded, AI-looking UI into a designed interface
 
 ---
 
-### 2. huamidev/GestaltX
+### 2. Marvisak/VIctory
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/huamidev/GestaltX](https://github.com/huamidev/GestaltX) |
-| ⭐ Stars | 7816 |
-| 🍴 Forks | 2676 |
-| 👀 Watchers | 7816 |
-| 📝 Open Issues | 88 |
-| 💻 主语言 | Swift |
+| 链接 | [https://github.com/Marvisak/VIctory](https://github.com/Marvisak/VIctory) |
+| ⭐ Stars | 13419 |
+| 🍴 Forks | 2263 |
+| 👀 Watchers | 13419 |
+| 📝 Open Issues | 2141 |
+| 💻 主语言 | Rust |
 | 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-11-09 |
-| 🔄 最后更新 | 2026-11-16 |
+| 📅 创建时间 | 2026-11-23 |
+| 🔄 最后更新 | 2026-11-27 |
 | 📜 License | GPL-3.0 |
 
 **简介**：
-An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.
+An attempt at running GTA VI on PC
 
 
 
@@ -57,169 +57,121 @@ An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device prese
 
 ---
 
-### 3. CopilotKit/OpenBot
+### 3. zhouxiaoka/autoclip
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) |
-| ⭐ Stars | 8975 |
-| 🍴 Forks | 1122 |
-| 👀 Watchers | 8975 |
-| 📝 Open Issues | 78 |
-| 💻 主语言 | TypeScript |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-08-17 |
-| 🔄 最后更新 | 2026-10-31 |
+| 链接 | [https://github.com/zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) |
+| ⭐ Stars | 5570 |
+| 🍴 Forks | 1114 |
+| 👀 Watchers | 5570 |
+| 📝 Open Issues | 50 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2025-07-08 |
+| 🔄 最后更新 | 2026-06-06 |
 | 📜 License | MIT |
 
 **简介**：
-Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.
-
-
-
-**Topics**：ag-ui, agent-governance, ai-agents, browser-automation, copilotkit, generative-ui, mcp
-
----
-
-### 4. shadcn/improve
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/shadcn/improve](https://github.com/shadcn/improve) |
-| ⭐ Stars | 3838 |
-| 🍴 Forks | 134 |
-| 👀 Watchers | 3838 |
-| 📝 Open Issues | 6 |
-| 💻 主语言 | 未知 |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-06-10 |
-| 🔄 最后更新 | 2026-06-14 |
-| 📜 License | MIT |
-
-**简介**：
-Use your most capable model to audit your codebase and write plans for cheaper models to execute.
+AutoClip : AI-powered video clipping and highlight generation · 一款智能高光提取与剪辑的二创工具
 
 **中文简介**：
-使用最有能力的模型来审核您的代码库并编写更便宜的模型执行计划。
+AutoClip : AI驱动的视频剪辑和精彩片段生成 · 一款智能高光提取与剪辑的二创工具
 
 
-**Topics**：-
-
----
-
-### 5. JenkinWoo/sheeridVerify
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/JenkinWoo/sheeridVerify](https://github.com/JenkinWoo/sheeridVerify) |
-| ⭐ Stars | 3315 |
-| 🍴 Forks | 1561 |
-| 👀 Watchers | 3315 |
-| 📝 Open Issues | 0 |
-| 💻 主语言 | JavaScript |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-11-06 |
-| 🔄 最后更新 | 2026-11-16 |
-| 📜 License | ISC |
-
-**简介**：
-暂无描述
-
-
-
-**Topics**：-
+**Topics**：ai, ai-agents, ai-tools, ai-video, ai-video-editor, auto, auto-highlight, highlight, llm, video, video-editing, video-processing, videos
 
 ---
 
-### 6. tailscale/tailcat
+### 4. kunkundi/crossdesk
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/tailscale/tailcat](https://github.com/tailscale/tailcat) |
-| ⭐ Stars | 6973 |
-| 🍴 Forks | 277 |
-| 👀 Watchers | 6973 |
-| 📝 Open Issues | 19 |
-| 💻 主语言 | Go |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2024-10-29 |
-| 🔄 最后更新 | 2026-09-13 |
-| 📜 License | BSD-3-Clause |
-
-**简介**：
-like netcat, but over Tailscale's data plane, without Tailscale's control plane
-
-
-
-**Topics**：-
-
----
-
-### 7. tangerineturtle1/NX2navi
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/tangerineturtle1/NX2navi](https://github.com/tangerineturtle1/NX2navi) |
-| ⭐ Stars | 4256 |
-| 🍴 Forks | 338 |
-| 👀 Watchers | 4256 |
-| 📝 Open Issues | 784 |
-| 💻 主语言 | C |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-11-07 |
-| 🔄 最后更新 | 2026-11-16 |
-| 📜 License | MIT |
-
-**简介**：
-暂无描述
-
-
-
-**Topics**：-
-
----
-
-### 8. KKKKhazix/agent-autoloop
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) |
-| ⭐ Stars | 5631 |
-| 🍴 Forks | 1043 |
-| 👀 Watchers | 5631 |
-| 📝 Open Issues | 6 |
-| 💻 主语言 | TypeScript |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-11-03 |
-| 🔄 最后更新 | 2026-11-16 |
-| 📜 License | MIT |
-
-**简介**：
-让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。
-
-
-
-**Topics**：ai-agents, automation, claude-code, cli, codex, event-driven, mcp, nodejs, self-hosted, typescript, workflow
-
----
-
-### 9. zortos293/Lichii
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/zortos293/Lichii](https://github.com/zortos293/Lichii) |
-| ⭐ Stars | 9447 |
-| 🍴 Forks | 1514 |
-| 👀 Watchers | 9447 |
-| 📝 Open Issues | 516 |
+| 链接 | [https://github.com/kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) |
+| ⭐ Stars | 8553 |
+| 🍴 Forks | 921 |
+| 👀 Watchers | 8553 |
+| 📝 Open Issues | 122 |
 | 💻 主语言 | C++ |
 | 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-10-31 |
-| 🔄 最后更新 | 2026-11-16 |
-| 📜 License | GPL-3.0 |
+| 📅 创建时间 | 2023-11-20 |
+| 🔄 最后更新 | 2026-11-27 |
+| 📜 License | NOASSERTION |
 
 **简介**：
-VERY experimental Nintendo Switch 2 emulator
+A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
+
+
+
+**Topics**：cli, cplusplus, dsh-plugin, libdatachannel, mcp, remote-control, remote-desktop, rtc, rtp, slint, video-streaming, web-client, webrtc, xmake
+
+---
+
+### 5. erkamyaman/rust-anything
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) |
+| ⭐ Stars | 10270 |
+| 🍴 Forks | 832 |
+| 👀 Watchers | 10270 |
+| 📝 Open Issues | 19 |
+| 💻 主语言 | Rust |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-11-16 |
+| 🔄 最后更新 | 2026-11-27 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.
+
+
+
+**Topics**：agent-skills, claude-code, cli, code-migration, codex, ffi, golang, java, javascript, mcp, migration, napi, performance, porting, pyo3, python, rewrite, ruby, rust, typescript
+
+---
+
+### 6. superdesigndev/treg
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/superdesigndev/treg](https://github.com/superdesigndev/treg) |
+| ⭐ Stars | 9609 |
+| 🍴 Forks | 979 |
+| 👀 Watchers | 9609 |
+| 📝 Open Issues | 412 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-07-15 |
+| 🔄 最后更新 | 2026-11-27 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn
+
+
+
+**Topics**：agents, api-keys, cli, credentials, developer-tools, dsh-plugin, mcp, proxy, python, registry, secrets
+
+---
+
+### 7. magnitudedev/magnitude
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) |
+| ⭐ Stars | 8962 |
+| 🍴 Forks | 653 |
+| 👀 Watchers | 8962 |
+| 📝 Open Issues | 57 |
+| 💻 主语言 | Rust |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-06-12 |
+| 🔄 最后更新 | 2026-11-27 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 
 
 
@@ -227,27 +179,77 @@ VERY experimental Nintendo Switch 2 emulator
 
 ---
 
-### 10. pengchujin/aerial-tv
+### 8. intel/intel-one-mono
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv) |
-| ⭐ Stars | 5507 |
-| 🍴 Forks | 457 |
-| 👀 Watchers | 5507 |
-| 📝 Open Issues | 267 |
-| 💻 主语言 | Kotlin |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-10-20 |
-| 🔄 最后更新 | 2026-10-26 |
-| 📜 License | MIT |
+| 链接 | [https://github.com/intel/intel-one-mono](https://github.com/intel/intel-one-mono) |
+| ⭐ Stars | 9899 |
+| 🍴 Forks | 323 |
+| 👀 Watchers | 9899 |
+| 📝 Open Issues | 22 |
+| 💻 主语言 | 未知 |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2023-04-11 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | OFL-1.1 |
 
 **简介**：
-给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.
+Intel One Mono font repository
+
+**中文简介**：
+Intel One Mono 字体库
+
+
+**Topics**：-
+
+---
+
+### 9. AFK-surf/xnulinux
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) |
+| ⭐ Stars | 4255 |
+| 🍴 Forks | 212 |
+| 👀 Watchers | 4255 |
+| 📝 Open Issues | 7 |
+| 💻 主语言 | C |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-11-20 |
+| 🔄 最后更新 | 2026-11-27 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)
 
 
 
 **Topics**：-
+
+---
+
+### 10. xcl-dev/xcl
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/xcl-dev/xcl](https://github.com/xcl-dev/xcl) |
+| ⭐ Stars | 8624 |
+| 🍴 Forks | 1204 |
+| 👀 Watchers | 8624 |
+| 📝 Open Issues | 1897 |
+| 💻 主语言 | Rust |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-11-20 |
+| 🔄 最后更新 | 2026-11-27 |
+| 📜 License | GPL-2.0 |
+
+**简介**：
+Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL
+
+
+
+**Topics**：d3d12, gdk, rdna2, xbox
 
 ---
 

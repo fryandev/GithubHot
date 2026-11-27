@@ -1,9 +1,9 @@
 # ⭐ 热门 - 第 70 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 70/123 页）
 
 ## 项目列表
@@ -2071,33 +2071,7 @@ Simple and Powerful ORM for Go, support mysql,postgres,tidb,sqlite3,mssql,oracle
 
 ---
 
-### 6981. debpalash/OmniVoice-Studio
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/debpalash/OmniVoice-Studio](https://github.com/debpalash/OmniVoice-Studio) |
-| ⭐ Stars | 6359 |
-| 🍴 Forks | 962 |
-| 👀 Watchers | 6359 |
-| 📝 Open Issues | 14 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2026-04-09 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | NOASSERTION |
-
-**简介**：
-The open-source ElevenLabs alternative for local voice cloning, design, create, dubbing and dictation Desktop App
-
-**中文简介**：
-用于本地语音克隆、设计、创建、配音和听写桌面应用程序的开源 ElevenLabs 替代方案
-
-
-**Topics**：asr, dubbing, dubbing-ai, elevenlabs, local-ai, omnivoice, omnivoice-studio, self-hosted, speech-recognition, speech-to-text, text-to-speech, transcription, tts, video-editing, voice-ai, voice-cloning, voice-generation
-
----
-
-### 6982. cachix/devenv
+### 6981. cachix/devenv
 
 | 属性 | 信息 |
 |---|---|
@@ -2123,7 +2097,7 @@ Fast, Declarative, Reproducible, and Composable Developer Environments using Nix
 
 ---
 
-### 6983. orangeduck/Cello
+### 6982. orangeduck/Cello
 
 | 属性 | 信息 |
 |---|---|
@@ -2149,7 +2123,7 @@ C 高级编程
 
 ---
 
-### 6984. tensorflow/tpu
+### 6983. tensorflow/tpu
 
 | 属性 | 信息 |
 |---|---|
@@ -2175,7 +2149,7 @@ Cloud TPU 的参考模型和工具。
 
 ---
 
-### 6985. Drakkar-Software/OctoBot
+### 6984. Drakkar-Software/OctoBot
 
 | 属性 | 信息 |
 |---|---|
@@ -2201,7 +2175,7 @@ Free open source crypto trading bot to automate AI, Grid, DCA and TradingView st
 
 ---
 
-### 6986. clovaai/donut
+### 6985. clovaai/donut
 
 | 属性 | 信息 |
 |---|---|
@@ -2227,7 +2201,7 @@ Official Implementation of OCR-free Document Understanding Transformer (Donut) a
 
 ---
 
-### 6987. WeblateOrg/weblate
+### 6986. WeblateOrg/weblate
 
 | 属性 | 信息 |
 |---|---|
@@ -2253,7 +2227,7 @@ Web based localization tool with tight version control integration.
 
 ---
 
-### 6988. xufei/blog
+### 6987. xufei/blog
 
 | 属性 | 信息 |
 |---|---|
@@ -2279,7 +2253,7 @@ my personal blog
 
 ---
 
-### 6989. spiritLHLS/ecs
+### 6988. spiritLHLS/ecs
 
 | 属性 | 信息 |
 |---|---|
@@ -2305,7 +2279,7 @@ VPS 融合怪服务器评测项目 更推荐使用无环境依赖的Go版本 VPS
 
 ---
 
-### 6990. koush/ion
+### 6989. koush/ion
 
 | 属性 | 信息 |
 |---|---|
@@ -2331,7 +2305,7 @@ Android 异步网络和图像加载
 
 ---
 
-### 6991. lysyi3m/macos-terminal-themes
+### 6990. lysyi3m/macos-terminal-themes
 
 | 属性 | 信息 |
 |---|---|
@@ -2357,7 +2331,7 @@ Color schemes for default macOS Terminal.app
 
 ---
 
-### 6992. OpenCoworkAI/open-codesign
+### 6991. OpenCoworkAI/open-codesign
 
 | 属性 | 信息 |
 |---|---|
@@ -2383,7 +2357,7 @@ Open-source Claude Design alternative. One-click import your Claude Code / Codex
 
 ---
 
-### 6993. gopasspw/gopass
+### 6992. gopasspw/gopass
 
 | 属性 | 信息 |
 |---|---|
@@ -2409,7 +2383,7 @@ The slightly more awesome standard unix password manager for teams
 
 ---
 
-### 6994. jd-opensource/nutui
+### 6993. jd-opensource/nutui
 
 | 属性 | 信息 |
 |---|---|
@@ -2435,7 +2409,7 @@ The slightly more awesome standard unix password manager for teams
 
 ---
 
-### 6995. hakluke/how-to-exit-vim
+### 6994. hakluke/how-to-exit-vim
 
 | 属性 | 信息 |
 |---|---|
@@ -2461,7 +2435,7 @@ Below are some simple methods for exiting vim.
 
 ---
 
-### 6996. liuchong/awesome-roadmaps
+### 6995. liuchong/awesome-roadmaps
 
 | 属性 | 信息 |
 |---|---|
@@ -2487,7 +2461,7 @@ A curated list of roadmaps.
 
 ---
 
-### 6997. Sigil-Ebook/Sigil
+### 6996. Sigil-Ebook/Sigil
 
 | 属性 | 信息 |
 |---|---|
@@ -2513,7 +2487,7 @@ Sigil 是一个多平台 EPUB 电子书编辑器
 
 ---
 
-### 6998. timvisee/ffsend
+### 6997. timvisee/ffsend
 
 | 属性 | 信息 |
 |---|---|
@@ -2539,7 +2513,7 @@ Sigil 是一个多平台 EPUB 电子书编辑器
 
 ---
 
-### 6999. RipplePiam/MobaXterm-Chinese-Simplified
+### 6998. RipplePiam/MobaXterm-Chinese-Simplified
 
 | 属性 | 信息 |
 |---|---|
@@ -2563,7 +2537,7 @@ MobaXterm 简体中文汉化版🌏🖥🖥🖥 【💌慢工精心制作，"提
 
 ---
 
-### 7000. rasbt/machine-learning-book
+### 6999. rasbt/machine-learning-book
 
 | 属性 | 信息 |
 |---|---|
@@ -2586,6 +2560,32 @@ Code Repository for Machine Learning with PyTorch and Scikit-Learn
 
 
 **Topics**：deep-learning, machine-learning, neural-networks, pytorch, scikit-learn
+
+---
+
+### 7000. lightbend/config
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/lightbend/config](https://github.com/lightbend/config) |
+| ⭐ Stars | 6306 |
+| 🍴 Forks | 978 |
+| 👀 Watchers | 6306 |
+| 📝 Open Issues | 241 |
+| 💻 主语言 | Java |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2011-12-06 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | 未知 |
+
+**简介**：
+configuration library for JVM languages using HOCON files
+
+**中文简介**：
+使用 HOCON 文件的 JVM 语言的配置库
+
+
+**Topics**：configuration-library, hocon, supported
 
 ---
 

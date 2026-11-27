@@ -1,9 +1,9 @@
 # 工具 - 第 22 页
 
 > 工具 相关的热门开源项目
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **2143** 个项目
+共收录 **2145** 个项目
 （第 22/22 页）
 
 ## 项目列表
@@ -1100,6 +1100,54 @@ An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device prese
 
 
 **Topics**：-
+
+---
+
+### 2144. kunkundi/crossdesk
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) |
+| ⭐ Stars | 8553 |
+| 🍴 Forks | 921 |
+| 👀 Watchers | 8553 |
+| 📝 Open Issues | 122 |
+| 💻 主语言 | C++ |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2023-11-20 |
+| 🔄 最后更新 | 2026-11-27 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
+
+
+
+**Topics**：cli, cplusplus, dsh-plugin, libdatachannel, mcp, remote-control, remote-desktop, rtc, rtp, slint, video-streaming, web-client, webrtc, xmake
+
+---
+
+### 2145. superdesigndev/treg
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/superdesigndev/treg](https://github.com/superdesigndev/treg) |
+| ⭐ Stars | 9609 |
+| 🍴 Forks | 979 |
+| 👀 Watchers | 9609 |
+| 📝 Open Issues | 412 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-07-15 |
+| 🔄 最后更新 | 2026-11-27 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn
+
+
+
+**Topics**：agents, api-keys, cli, credentials, developer-tools, dsh-plugin, mcp, proxy, python, registry, secrets
 
 ---
 

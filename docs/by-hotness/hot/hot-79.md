@@ -1,41 +1,15 @@
 # ⭐ 热门 - 第 79 页
 
 > ⭐ 热门 项目列表
-> 最后更新：2026-11-24 21:36
+> 最后更新：2026-11-27 11:04
 
-共收录 **12283** 个项目
+共收录 **12282** 个项目
 （第 79/123 页）
 
 ## 项目列表
 
 
-### 7801. xushengfeng/eSearch
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/xushengfeng/eSearch](https://github.com/xushengfeng/eSearch) |
-| ⭐ Stars | 6422 |
-| 🍴 Forks | 476 |
-| 👀 Watchers | 6422 |
-| 📝 Open Issues | 76 |
-| 💻 主语言 | TypeScript |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2021-10-06 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | GPL-3.0 |
-
-**简介**：
-截屏 离线OCR 搜索翻译 以图搜图 贴图 录屏 万向滚动截屏 屏幕翻译   Screenshot  Offline OCR   Search   Translate   Search for picture   Paste the picture on the screen   Screen recorder   Omnidirectional scrolling screenshot   Screen translator  支持Windows Linux macOS
-
-**中文简介**：
-截屏离线OCR搜索翻译以图图搜贴图录屏万向滚动截屏屏幕翻译屏幕截图离线OCR搜索翻译搜索图片将图片粘贴到屏幕上屏幕录像机全方位滚动截图屏幕翻译器支持Windows Linux macOS
-
-
-**Topics**：clipboard, color-picker, cross-platform, electron, image-editing, image-editor, linux, live-text, macos, ocr, paddleocr, recorder, screen-capture, screen-recorder, screenshot, search, search-photos, translate, translator, windows
-
----
-
-### 7802. al-one/hass-xiaomi-miot
+### 7801. al-one/hass-xiaomi-miot
 
 | 属性 | 信息 |
 |---|---|
@@ -61,7 +35,7 @@ Automatic integrate all Xiaomi devices to HomeAssistant via miot-spec, support W
 
 ---
 
-### 7803. alibaba/jetcache
+### 7802. alibaba/jetcache
 
 | 属性 | 信息 |
 |---|---|
@@ -87,7 +61,7 @@ JetCache 是一个 Java 缓存框架。
 
 ---
 
-### 7804. hiloteam/Hilo
+### 7803. hiloteam/Hilo
 
 | 属性 | 信息 |
 |---|---|
@@ -113,7 +87,7 @@ A Cross-end HTML5 Game development solution
 
 ---
 
-### 7805. rfyiamcool/share_ppt
+### 7804. rfyiamcool/share_ppt
 
 | 属性 | 信息 |
 |---|---|
@@ -137,7 +111,7 @@ A Cross-end HTML5 Game development solution
 
 ---
 
-### 7806. leejet/stable-diffusion.cpp
+### 7805. leejet/stable-diffusion.cpp
 
 | 属性 | 信息 |
 |---|---|
@@ -163,7 +137,7 @@ Diffusion model(SD,Flux,Wan,Qwen Image,Z-Image,...) inference in pure C/C++
 
 ---
 
-### 7807. siteline/swiftui-introspect
+### 7806. siteline/swiftui-introspect
 
 | 属性 | 信息 |
 |---|---|
@@ -189,7 +163,7 @@ Introspect underlying UIKit/AppKit components from SwiftUI
 
 ---
 
-### 7808. zhouxiaoka/autoclip
+### 7807. zhouxiaoka/autoclip
 
 | 属性 | 信息 |
 |---|---|
@@ -215,7 +189,7 @@ AutoClip : AI驱动的视频剪辑和精彩片段生成 · 一款智能高光提
 
 ---
 
-### 7809. fruitcake/laravel-cors
+### 7808. fruitcake/laravel-cors
 
 | 属性 | 信息 |
 |---|---|
@@ -241,7 +215,7 @@ Adds CORS (Cross-Origin Resource Sharing) headers support in your Laravel applic
 
 ---
 
-### 7810. 0xERR0R/blocky
+### 7809. 0xERR0R/blocky
 
 | 属性 | 信息 |
 |---|---|
@@ -267,7 +241,7 @@ Fast and lightweight DNS proxy as ad-blocker for local network with many feature
 
 ---
 
-### 7811. woocommerce/FlexSlider
+### 7810. woocommerce/FlexSlider
 
 | 属性 | 信息 |
 |---|---|
@@ -293,7 +267,7 @@ An awesome, fully responsive jQuery slider plugin
 
 ---
 
-### 7812. zhaochenyang20/Awesome-ML-SYS-Tutorial
+### 7811. zhaochenyang20/Awesome-ML-SYS-Tutorial
 
 | 属性 | 信息 |
 |---|---|
@@ -319,7 +293,7 @@ My learning notes for ML SYS.
 
 ---
 
-### 7813. xiph/rnnoise
+### 7812. xiph/rnnoise
 
 | 属性 | 信息 |
 |---|---|
@@ -345,7 +319,7 @@ Recurrent neural network for audio noise reduction
 
 ---
 
-### 7814. Respect/Validation
+### 7813. Respect/Validation
 
 | 属性 | 信息 |
 |---|---|
@@ -371,7 +345,7 @@ The most awesome validation engine ever created for PHP
 
 ---
 
-### 7815. spatie/laravel-backup
+### 7814. spatie/laravel-backup
 
 | 属性 | 信息 |
 |---|---|
@@ -397,7 +371,7 @@ A package to backup your Laravel app
 
 ---
 
-### 7816. koolshare/koolshare.github.io
+### 7815. koolshare/koolshare.github.io
 
 | 属性 | 信息 |
 |---|---|
@@ -423,7 +397,7 @@ A package to backup your Laravel app
 
 ---
 
-### 7817. doctrine/annotations
+### 7816. doctrine/annotations
 
 | 属性 | 信息 |
 |---|---|
@@ -449,7 +423,7 @@ Annotations Docblock Parser
 
 ---
 
-### 7818. valhalla/valhalla
+### 7817. valhalla/valhalla
 
 | 属性 | 信息 |
 |---|---|
@@ -475,7 +449,7 @@ OpenStreetMap 的开源路由引擎
 
 ---
 
-### 7819. swiftlang/swift-corelibs-foundation
+### 7818. swiftlang/swift-corelibs-foundation
 
 | 属性 | 信息 |
 |---|---|
@@ -501,7 +475,7 @@ The Foundation Project, providing core utilities, internationalization, and OS i
 
 ---
 
-### 7820. php-pm/php-pm
+### 7819. php-pm/php-pm
 
 | 属性 | 信息 |
 |---|---|
@@ -527,7 +501,7 @@ PPM 是现代 PHP 应用程序的流程管理器、增压器和负载平衡器�
 
 ---
 
-### 7821. deis/deis
+### 7820. deis/deis
 
 | 属性 | 信息 |
 |---|---|
@@ -553,7 +527,7 @@ Deis v1、CoreOS 和 Docker PaaS：您的 PaaS。你的规则。
 
 ---
 
-### 7822. ClemensElflein/OpenMower
+### 7821. ClemensElflein/OpenMower
 
 | 属性 | 信息 |
 |---|---|
@@ -579,7 +553,7 @@ Let's upgrade cheap off-the-shelf robotic mowers to modern, smart RTK GPS based 
 
 ---
 
-### 7823. bromite/bromite
+### 7822. bromite/bromite
 
 | 属性 | 信息 |
 |---|---|
@@ -605,7 +579,7 @@ Bromite 是一个 Chromium 分支，具有广告拦截和隐私增强功能；�
 
 ---
 
-### 7824. wuhan2020/wuhan2020
+### 7823. wuhan2020/wuhan2020
 
 | 属性 | 信息 |
 |---|---|
@@ -629,7 +603,7 @@ Bromite 是一个 Chromium 分支，具有广告拦截和隐私增强功能；�
 
 ---
 
-### 7825. karmada-io/karmada
+### 7824. karmada-io/karmada
 
 | 属性 | 信息 |
 |---|---|
@@ -655,7 +629,7 @@ Open, Multi-Cloud, Multi-Cluster Kubernetes Orchestration
 
 ---
 
-### 7826. LunarVim/Neovim-from-scratch
+### 7825. LunarVim/Neovim-from-scratch
 
 | 属性 | 信息 |
 |---|---|
@@ -681,7 +655,7 @@ Open, Multi-Cloud, Multi-Cluster Kubernetes Orchestration
 
 ---
 
-### 7827. openpgpjs/openpgpjs
+### 7826. openpgpjs/openpgpjs
 
 | 属性 | 信息 |
 |---|---|
@@ -707,7 +681,7 @@ JavaScript 的 OpenPGP 实现
 
 ---
 
-### 7828. mesop-dev/mesop
+### 7827. mesop-dev/mesop
 
 | 属性 | 信息 |
 |---|---|
@@ -733,7 +707,7 @@ Rapidly build AI apps in Python
 
 ---
 
-### 7829. chavyleung/scripts
+### 7828. chavyleung/scripts
 
 | 属性 | 信息 |
 |---|---|
@@ -757,7 +731,7 @@ BoxJs
 
 ---
 
-### 7830. vavr-io/vavr
+### 7829. vavr-io/vavr
 
 | 属性 | 信息 |
 |---|---|
@@ -783,7 +757,7 @@ vʌvr（以前称为 Javaslang）是一个非商业、非盈利的对象函数�
 
 ---
 
-### 7831. jpush/aurora-imui
+### 7830. jpush/aurora-imui
 
 | 属性 | 信息 |
 |---|---|
@@ -809,7 +783,7 @@ General IM UI components. Android/iOS/RectNative ready.  通用 IM 聊天 UI 组
 
 ---
 
-### 7832. tkipf/pygcn
+### 7831. tkipf/pygcn
 
 | 属性 | 信息 |
 |---|---|
@@ -835,7 +809,7 @@ PyTorch 中的图卷积网络
 
 ---
 
-### 7833. p1ngul1n0/blackbird
+### 7832. p1ngul1n0/blackbird
 
 | 属性 | 信息 |
 |---|---|
@@ -861,7 +835,7 @@ An OSINT tool to search for accounts by username and email in social networks.
 
 ---
 
-### 7834. zammad/zammad
+### 7833. zammad/zammad
 
 | 属性 | 信息 |
 |---|---|
@@ -887,7 +861,7 @@ Zammad 是一个基于网络的开源帮助台/客户支持系统。
 
 ---
 
-### 7835. timeseriesAI/tsai
+### 7834. timeseriesAI/tsai
 
 | 属性 | 信息 |
 |---|---|
@@ -913,7 +887,7 @@ Time series Timeseries Deep Learning Machine Learning Python Pytorch  fastai | S
 
 ---
 
-### 7836. chrissimpkins/codeface
+### 7835. chrissimpkins/codeface
 
 | 属性 | 信息 |
 |---|---|
@@ -939,7 +913,7 @@ Typefaces for source code beautification
 
 ---
 
-### 7837. dbolya/yolact
+### 7836. dbolya/yolact
 
 | 属性 | 信息 |
 |---|---|
@@ -965,7 +939,7 @@ A simple, fully convolutional model for real-time instance segmentation.
 
 ---
 
-### 7838. madhuakula/kubernetes-goat
+### 7837. madhuakula/kubernetes-goat
 
 | 属性 | 信息 |
 |---|---|
@@ -991,7 +965,7 @@ Kubernetes Goat 是一个“设计上易受攻击”的集群环境，可使用�
 
 ---
 
-### 7839. werman/noise-suppression-for-voice
+### 7838. werman/noise-suppression-for-voice
 
 | 属性 | 信息 |
 |---|---|
@@ -1017,7 +991,7 @@ Noise suppression plugin based on Xiph's RNNoise
 
 ---
 
-### 7840. iorate/ublacklist
+### 7839. iorate/ublacklist
 
 | 属性 | 信息 |
 |---|---|
@@ -1043,7 +1017,7 @@ Blocks specific sites from appearing in Google search results
 
 ---
 
-### 7841. MaterializeInc/materialize
+### 7840. MaterializeInc/materialize
 
 | 属性 | 信息 |
 |---|---|
@@ -1069,7 +1043,7 @@ The live data layer for apps and AI agents. Create up-to-the-second views into y
 
 ---
 
-### 7842. Heeexy/SpringBoot-Shiro-Vue
+### 7841. Heeexy/SpringBoot-Shiro-Vue
 
 | 属性 | 信息 |
 |---|---|
@@ -1093,7 +1067,7 @@ The live data layer for apps and AI agents. Create up-to-the-second views into y
 
 ---
 
-### 7843. ravynsoft/ravynos
+### 7842. ravynsoft/ravynos
 
 | 属性 | 信息 |
 |---|---|
@@ -1119,7 +1093,7 @@ An open-source OS project that aims to provide source and binary compatibility w
 
 ---
 
-### 7844. LiteOS/LiteOS
+### 7843. LiteOS/LiteOS
 
 | 属性 | 信息 |
 |---|---|
@@ -1145,7 +1119,7 @@ code and manual
 
 ---
 
-### 7845. matter-labs/awesome-zero-knowledge-proofs
+### 7844. matter-labs/awesome-zero-knowledge-proofs
 
 | 属性 | 信息 |
 |---|---|
@@ -1171,7 +1145,7 @@ A curated list of awesome things related to learning Zero-Knowledge Proofs (ZKP)
 
 ---
 
-### 7846. mattn/emmet-vim
+### 7845. mattn/emmet-vim
 
 | 属性 | 信息 |
 |---|---|
@@ -1197,7 +1171,7 @@ vim 的 emmet：http://emmet.io/
 
 ---
 
-### 7847. epezent/implot
+### 7846. epezent/implot
 
 | 属性 | 信息 |
 |---|---|
@@ -1223,7 +1197,7 @@ Immediate Mode Plotting
 
 ---
 
-### 7848. michaeltyson/TPKeyboardAvoiding
+### 7847. michaeltyson/TPKeyboardAvoiding
 
 | 属性 | 信息 |
 |---|---|
@@ -1249,7 +1223,7 @@ A drop-in universal solution for moving text fields out of the way of the keyboa
 
 ---
 
-### 7849. laravel/socialite
+### 7848. laravel/socialite
 
 | 属性 | 信息 |
 |---|---|
@@ -1275,7 +1249,7 @@ Laravel 对 OAuth 1 和 OAuth 2 库的包装。
 
 ---
 
-### 7850. xindoo/agentic-design-patterns
+### 7849. xindoo/agentic-design-patterns
 
 | 属性 | 信息 |
 |---|---|
@@ -1301,7 +1275,7 @@ Laravel 对 OAuth 1 和 OAuth 2 库的包装。
 
 ---
 
-### 7851. TGX-Android/Telegram-X
+### 7850. TGX-Android/Telegram-X
 
 | 属性 | 信息 |
 |---|---|
@@ -1327,7 +1301,7 @@ Telegram X 的主要存储库 — Android 的官方替代 Telegram 客户端。
 
 ---
 
-### 7852. joe-bell/cva
+### 7851. joe-bell/cva
 
 | 属性 | 信息 |
 |---|---|
@@ -1353,7 +1327,7 @@ Class Variance Authority
 
 ---
 
-### 7853. milanvarady/Applite
+### 7852. milanvarady/Applite
 
 | 属性 | 信息 |
 |---|---|
@@ -1379,7 +1353,7 @@ User-friendly GUI macOS application for Homebrew Casks
 
 ---
 
-### 7854. dinerojs/dinero.js
+### 7853. dinerojs/dinero.js
 
 | 属性 | 信息 |
 |---|---|
@@ -1405,7 +1379,7 @@ Create, calculate, and format money in JavaScript and TypeScript
 
 ---
 
-### 7855. RMerl/asuswrt-merlin.ng
+### 7854. RMerl/asuswrt-merlin.ng
 
 | 属性 | 信息 |
 |---|---|
@@ -1431,7 +1405,7 @@ Third party firmware for Asus routers (newer codebase)
 
 ---
 
-### 7856. bmrf/tron
+### 7855. bmrf/tron
 
 | 属性 | 信息 |
 |---|---|
@@ -1457,7 +1431,7 @@ Tron
 
 ---
 
-### 7857. blinkfox/hexo-theme-matery
+### 7856. blinkfox/hexo-theme-matery
 
 | 属性 | 信息 |
 |---|---|
@@ -1483,7 +1457,7 @@ A beautiful hexo blog theme with material design and responsive design.一个基
 
 ---
 
-### 7858. bytedance/LatentSync
+### 7857. bytedance/LatentSync
 
 | 属性 | 信息 |
 |---|---|
@@ -1509,7 +1483,7 @@ Taming Stable Diffusion for Lip Sync!
 
 ---
 
-### 7859. norman/friendly_id
+### 7858. norman/friendly_id
 
 | 属性 | 信息 |
 |---|---|
@@ -1535,7 +1509,7 @@ FriendlyId 是 ActiveRecord 的重击和永久链接插件的“瑞士陆军推�
 
 ---
 
-### 7860. vakata/jstree
+### 7859. vakata/jstree
 
 | 属性 | 信息 |
 |---|---|
@@ -1561,7 +1535,7 @@ jquery树插件
 
 ---
 
-### 7861. sigstore/cosign
+### 7860. sigstore/cosign
 
 | 属性 | 信息 |
 |---|---|
@@ -1587,7 +1561,7 @@ Code signing and transparency for containers and binaries
 
 ---
 
-### 7862. nat/openplayground
+### 7861. nat/openplayground
 
 | 属性 | 信息 |
 |---|---|
@@ -1613,7 +1587,7 @@ An LLM playground you can run on your laptop
 
 ---
 
-### 7863. PlotJuggler/PlotJuggler
+### 7862. PlotJuggler/PlotJuggler
 
 | 属性 | 信息 |
 |---|---|
@@ -1639,7 +1613,7 @@ The Time Series Visualization Tool that you deserve.
 
 ---
 
-### 7864. huggingface/notebooks
+### 7863. huggingface/notebooks
 
 | 属性 | 信息 |
 |---|---|
@@ -1665,7 +1639,7 @@ Notebooks using the Hugging Face libraries 🤗
 
 ---
 
-### 7865. HackSoftware/Django-Styleguide
+### 7864. HackSoftware/Django-Styleguide
 
 | 属性 | 信息 |
 |---|---|
@@ -1691,7 +1665,7 @@ HackSoft 项目中使用的 Django 样式指南
 
 ---
 
-### 7866. appleboy/ssh-action
+### 7865. appleboy/ssh-action
 
 | 属性 | 信息 |
 |---|---|
@@ -1717,7 +1691,7 @@ GitHub Actions for executing remote ssh commands.
 
 ---
 
-### 7867. alibaba/AliSQL
+### 7866. alibaba/AliSQL
 
 | 属性 | 信息 |
 |---|---|
@@ -1743,7 +1717,7 @@ AliSQL是源自阿里巴巴集团的MySQL分支。从底部的发行说明中获
 
 ---
 
-### 7868. AzeemIdrisi/PhoneSploit-Pro
+### 7867. AzeemIdrisi/PhoneSploit-Pro
 
 | 属性 | 信息 |
 |---|---|
@@ -1769,7 +1743,7 @@ An all-in-one hacking tool to remotely exploit Android devices using ADB and Met
 
 ---
 
-### 7869. sinclairzx81/typebox
+### 7868. sinclairzx81/typebox
 
 | 属性 | 信息 |
 |---|---|
@@ -1795,7 +1769,7 @@ JSON Schema Type Builder with Static Type Resolution for TypeScript
 
 ---
 
-### 7870. filipedeschamps/tabnews.com.br
+### 7869. filipedeschamps/tabnews.com.br
 
 | 属性 | 信息 |
 |---|---|
@@ -1821,7 +1795,7 @@ Conteúdos para quem trabalha com Programação e Tecnologia.
 
 ---
 
-### 7871. nteract/archived-desktop-app
+### 7870. nteract/archived-desktop-app
 
 | 属性 | 信息 |
 |---|---|
@@ -1847,7 +1821,7 @@ The old electron based nteract notebook
 
 ---
 
-### 7872. nexu-io/html-anything
+### 7871. nexu-io/html-anything
 
 | 属性 | 信息 |
 |---|---|
@@ -1873,7 +1847,7 @@ The old electron based nteract notebook
 
 ---
 
-### 7873. DataTalksClub/llm-zoomcamp
+### 7872. DataTalksClub/llm-zoomcamp
 
 | 属性 | 信息 |
 |---|---|
@@ -1899,7 +1873,7 @@ LLM Zoomcamp - 关于LLM现实生活应用的免费在线课程。 10 周内，�
 
 ---
 
-### 7874. USArmyResearchLab/Dshell
+### 7873. USArmyResearchLab/Dshell
 
 | 属性 | 信息 |
 |---|---|
@@ -1925,7 +1899,7 @@ Dshell 是一个网络取证分析框架。
 
 ---
 
-### 7875. wjakob/instant-meshes
+### 7874. wjakob/instant-meshes
 
 | 属性 | 信息 |
 |---|---|
@@ -1951,7 +1925,7 @@ Interactive field-aligned mesh generator
 
 ---
 
-### 7876. phishman3579/java-algorithms-implementation
+### 7875. phishman3579/java-algorithms-implementation
 
 | 属性 | 信息 |
 |---|---|
@@ -1977,7 +1951,7 @@ Algorithms and Data Structures implemented in Java
 
 ---
 
-### 7877. uber/causalml
+### 7876. uber/causalml
 
 | 属性 | 信息 |
 |---|---|
@@ -2003,7 +1977,7 @@ Uplift modeling and causal inference with machine learning algorithms
 
 ---
 
-### 7878. hzy46/Deep-Learning-21-Examples
+### 7877. hzy46/Deep-Learning-21-Examples
 
 | 属性 | 信息 |
 |---|---|
@@ -2027,7 +2001,7 @@ Uplift modeling and causal inference with machine learning algorithms
 
 ---
 
-### 7879. aiogram/aiogram
+### 7878. aiogram/aiogram
 
 | 属性 | 信息 |
 |---|---|
@@ -2053,7 +2027,7 @@ aiogram 是一个现代且完全异步的 Telegram Bot API 框架，使用 async
 
 ---
 
-### 7880. xmartlabs/XLForm
+### 7879. xmartlabs/XLForm
 
 | 属性 | 信息 |
 |---|---|
@@ -2079,7 +2053,7 @@ XLForm 是创建动态表视图表单的最灵活、最强大的 iOS 库。与 S
 
 ---
 
-### 7881. GreptimeTeam/greptimedb
+### 7880. GreptimeTeam/greptimedb
 
 | 属性 | 信息 |
 |---|---|
@@ -2105,7 +2079,7 @@ The open-source Observability 2.0 database. One engine for metrics, logs, and tr
 
 ---
 
-### 7882. remote-android/redroid-doc
+### 7881. remote-android/redroid-doc
 
 | 属性 | 信息 |
 |---|---|
@@ -2131,7 +2105,7 @@ redroid (Remote-Android) 是一个多架构、支持 GPU 的 Android 云解决�
 
 ---
 
-### 7883. first20hours/google-10000-english
+### 7882. first20hours/google-10000-english
 
 | 属性 | 信息 |
 |---|---|
@@ -2157,7 +2131,7 @@ This repo contains a list of the 10,000 most common English words in order of fr
 
 ---
 
-### 7884. qbittorrent/search-plugins
+### 7883. qbittorrent/search-plugins
 
 | 属性 | 信息 |
 |---|---|
@@ -2183,7 +2157,7 @@ qBittorrent 搜索功能的搜索插件
 
 ---
 
-### 7885. ddollar/foreman
+### 7884. ddollar/foreman
 
 | 属性 | 信息 |
 |---|---|
@@ -2209,7 +2183,7 @@ Manage Procfile-based applications
 
 ---
 
-### 7886. hrkfdn/ncspot
+### 7885. hrkfdn/ncspot
 
 | 属性 | 信息 |
 |---|---|
@@ -2235,7 +2209,7 @@ Cross-platform ncurses Spotify client written in Rust, inspired by ncmpc and the
 
 ---
 
-### 7887. devsecops/awesome-devsecops
+### 7886. devsecops/awesome-devsecops
 
 | 属性 | 信息 |
 |---|---|
@@ -2261,7 +2235,7 @@ An authoritative list of awesome devsecops tools with the help from community ex
 
 ---
 
-### 7888. LineageOS/android
+### 7887. LineageOS/android
 
 | 属性 | 信息 |
 |---|---|
@@ -2285,7 +2259,7 @@ An authoritative list of awesome devsecops tools with the help from community ex
 
 ---
 
-### 7889. ok-oldking/ok-wuthering-waves
+### 7888. ok-oldking/ok-wuthering-waves
 
 | 属性 | 信息 |
 |---|---|
@@ -2309,7 +2283,7 @@ An authoritative list of awesome devsecops tools with the help from community ex
 
 ---
 
-### 7890. mandiant/capa
+### 7889. mandiant/capa
 
 | 属性 | 信息 |
 |---|---|
@@ -2335,7 +2309,7 @@ FLARE 团队的开源工具，用于识别可执行文件中的功能。
 
 ---
 
-### 7891. k0shk0sh/FastHub
+### 7890. k0shk0sh/FastHub
 
 | 属性 | 信息 |
 |---|---|
@@ -2361,7 +2335,7 @@ FastHub 是 Android 版的终极 GitHub 客户端。
 
 ---
 
-### 7892. jinwyp/one_click_script
+### 7891. jinwyp/one_click_script
 
 | 属性 | 信息 |
 |---|---|
@@ -2387,7 +2361,7 @@ install latest or LTS linux kernel and enable BBR or BBR plus
 
 ---
 
-### 7893. datajuicer/data-juicer
+### 7892. datajuicer/data-juicer
 
 | 属性 | 信息 |
 |---|---|
@@ -2413,7 +2387,7 @@ Data processing for and with foundation models!  🍎 🍋 🌽 ➡️ ➡️�
 
 ---
 
-### 7894. grapeot/devin.cursorrules
+### 7893. grapeot/devin.cursorrules
 
 | 属性 | 信息 |
 |---|---|
@@ -2439,7 +2413,7 @@ Magic to turn Cursor/Windsurf as 90% of Devin
 
 ---
 
-### 7895. qilingframework/qiling
+### 7894. qilingframework/qiling
 
 | 属性 | 信息 |
 |---|---|
@@ -2465,7 +2439,7 @@ A True Instrumentable Binary Emulation Framework
 
 ---
 
-### 7896. commixproject/commix
+### 7895. commixproject/commix
 
 | 属性 | 信息 |
 |---|---|
@@ -2491,7 +2465,7 @@ Automated All-in-One OS Command Injection Exploitation Tool
 
 ---
 
-### 7897. syntaxhighlighter/syntaxhighlighter
+### 7896. syntaxhighlighter/syntaxhighlighter
 
 | 属性 | 信息 |
 |---|---|
@@ -2517,7 +2491,7 @@ SyntaxHighlighter 是一个用 JavaScript 开发的功能齐全的独立代码�
 
 ---
 
-### 7898. seetaface/SeetaFaceEngine
+### 7897. seetaface/SeetaFaceEngine
 
 | 属性 | 信息 |
 |---|---|
@@ -2541,7 +2515,7 @@ SyntaxHighlighter 是一个用 JavaScript 开发的功能齐全的独立代码�
 
 ---
 
-### 7899. sooperset/mcp-atlassian
+### 7898. sooperset/mcp-atlassian
 
 | 属性 | 信息 |
 |---|---|
@@ -2567,7 +2541,7 @@ MCP server for Atlassian tools (Confluence, Jira)
 
 ---
 
-### 7900. kakuilan/china_area_mysql
+### 7899. kakuilan/china_area_mysql
 
 | 属性 | 信息 |
 |---|---|
@@ -2588,6 +2562,30 @@ MCP server for Atlassian tools (Confluence, Jira)
 
 
 **Topics**：-
+
+---
+
+### 7900. zlt2000/microservices-platform
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/zlt2000/microservices-platform](https://github.com/zlt2000/microservices-platform) |
+| ⭐ Stars | 4740 |
+| 🍴 Forks | 1685 |
+| 👀 Watchers | 4740 |
+| 📝 Open Issues | 16 |
+| 💻 主语言 | Java |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2019-03-07 |
+| 🔄 最后更新 | 2026-06-05 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+基于SpringBoot2.x、SpringCloud和SpringCloudAlibaba并采用前后端分离的企业级微服务多租户系统架构。并引入组件化的思想实现高内聚低耦合，项目代码简洁注释丰富上手容易，适合学习和企业中使用。真正实现了基于RBAC、jwt和oauth2的无状态统一权限认证的解决方案，面向互联网设计同时适合B端和C端用户，支持CI/CD多环境部署，并提供应用管理方便第三方系统接入；同时还集合各种微服务治理功能和监控功能。模块包括:企业级的认证系统、开发平台、应用监控、慢sql监控、统一日志、单点登录、Redis分布式高速缓存、配置中心、分布式任务调度、接口文档、代码生成等等。
+
+
+
+**Topics**：elk, gpe, java, jwt, microservices, nacos, oauth2, platform, rbac, sentiel, spring-boot, spring-cloud, spring-cloud-alibaba, zuul
 
 ---
 
