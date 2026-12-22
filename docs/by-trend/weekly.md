@@ -1,131 +1,55 @@
 # 📊 周飙升榜
 
 > 📊 周飙升榜 项目列表
-> 最后更新：2026-11-27 11:04
+> 最后更新：2026-12-22 19:22
 
-共收录 **19** 个项目
+共收录 **18** 个项目
 
 
 ## 项目列表
 
 
-### 1. ccch1mneyyy/dsh-Go
+### 1. walidboulanouar/freefall
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) |
-| ⭐ Stars | 24398 |
-| 🍴 Forks | 1153 |
-| 👀 Watchers | 24398 |
-| 📝 Open Issues | 646 |
-| 💻 主语言 | Dart |
+| 链接 | [https://github.com/walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) |
+| ⭐ Stars | 39357 |
+| 🍴 Forks | 6605 |
+| 👀 Watchers | 39357 |
+| 📝 Open Issues | 2414 |
+| 💻 主语言 | Python |
 | 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-10-25 |
-| 🔄 最后更新 | 2026-11-16 |
-| 📜 License | AGPL-3.0 |
-
-**简介**：
-dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
-
-
-
-**Topics**：ai-agent, android, android-app, coding-agent, deepseek, deepseek-harness, dsh, dsh-plugin, dsh-tui, flutter, llm
-
----
-
-### 2. facebook/astryx
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/facebook/astryx](https://github.com/facebook/astryx) |
-| ⭐ Stars | 7866 |
-| 🍴 Forks | 664 |
-| 👀 Watchers | 7866 |
-| 📝 Open Issues | 202 |
-| 💻 主语言 | TypeScript |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-01-09 |
-| 🔄 最后更新 | 2026-07-11 |
+| 📅 创建时间 | 2026-12-15 |
+| 🔄 最后更新 | 2026-12-22 |
 | 📜 License | MIT |
 
 **简介**：
-An open source design system that's fully customizable and agent ready
-
-**中文简介**：
-完全可定制且可供代理使用的开源设计系统
+The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
 
-**Topics**：-
+
+**Topics**：ai-agent, claude, computer-use, desktop-agent, gemini, linux, llm, macos, mcp, open-source, openai, screen-agent, skydive-alternative, swift, swiftui, voice-assistant, voice-control, windows
 
 ---
 
-### 3. heydamir/unslop
+### 2. anthropics/rattle
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/heydamir/unslop](https://github.com/heydamir/unslop) |
-| ⭐ Stars | 17018 |
-| 🍴 Forks | 983 |
-| 👀 Watchers | 17018 |
-| 📝 Open Issues | 4 |
-| 💻 主语言 | JavaScript |
+| 链接 | [https://github.com/anthropics/rattle](https://github.com/anthropics/rattle) |
+| ⭐ Stars | 30764 |
+| 🍴 Forks | 2518 |
+| 👀 Watchers | 30764 |
+| 📝 Open Issues | 644 |
+| 💻 主语言 | Rust |
 | 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-10-29 |
-| 🔄 最后更新 | 2026-11-16 |
-| 📜 License | CC-BY-4.0 |
-
-**简介**：
-A Claude skill that turns vibecoded, AI-looking UI into a designed interface
-
-
-
-**Topics**：-
-
----
-
-### 4. dream-num/univer
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/dream-num/univer](https://github.com/dream-num/univer) |
-| ⭐ Stars | 13155 |
-| 🍴 Forks | 1181 |
-| 👀 Watchers | 13155 |
-| 📝 Open Issues | 168 |
-| 💻 主语言 | TypeScript |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2022-09-29 |
-| 🔄 最后更新 | 2026-06-06 |
+| 📅 创建时间 | 2026-12-17 |
+| 🔄 最后更新 | 2026-12-22 |
 | 📜 License | Apache-2.0 |
 
 **简介**：
-Univer is a full-stack framework for creating and editing spreadsheets / word processor / presentation on both web and server.
-
-**中文简介**：
-Univer 是一个全栈框架，用于在 Web 和服务器上创建和编辑电子表格/文字处理器/演示文稿。
-
-
-**Topics**：collaboration, data-table, doc, docx, excel, grid, live-share, ppt, pptx, presentation, sdk, sheet, slides, spreadsheet, table, word, wordprocessor, xlsx
-
----
-
-### 5. deepseek-ai/dsh-superagent-prototype
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) |
-| ⭐ Stars | 23437 |
-| 🍴 Forks | 2871 |
-| 👀 Watchers | 23437 |
-| 📝 Open Issues | 0 |
-| 💻 主语言 | TypeScript |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-10-31 |
-| 🔄 最后更新 | 2026-11-16 |
-| 📜 License | MIT |
-
-**简介**：
-Towards a More Autonomous Agent System
+暂无描述
 
 
 
@@ -133,129 +57,103 @@ Towards a More Autonomous Agent System
 
 ---
 
-### 6. huamidev/GestaltX
+### 3. tiann/iDroid
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/huamidev/GestaltX](https://github.com/huamidev/GestaltX) |
-| ⭐ Stars | 7816 |
-| 🍴 Forks | 2676 |
-| 👀 Watchers | 7816 |
-| 📝 Open Issues | 88 |
-| 💻 主语言 | Swift |
+| 链接 | [https://github.com/tiann/iDroid](https://github.com/tiann/iDroid) |
+| ⭐ Stars | 18500 |
+| 🍴 Forks | 2100 |
+| 👀 Watchers | 18500 |
+| 📝 Open Issues | 493 |
+| 💻 主语言 | C++ |
 | 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-11-09 |
-| 🔄 最后更新 | 2026-11-16 |
+| 📅 创建时间 | 2026-12-09 |
+| 🔄 最后更新 | 2026-12-22 |
 | 📜 License | GPL-3.0 |
 
 **简介**：
-An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.
+Open an app. You're in iOS.
 
 
 
-**Topics**：-
+**Topics**：android, ios, ios-on-android
 
 ---
 
-### 7. erkamyaman/rust-anything
+### 4. gary23w/f-ck_data_brokers
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) |
-| ⭐ Stars | 10270 |
-| 🍴 Forks | 832 |
-| 👀 Watchers | 10270 |
-| 📝 Open Issues | 19 |
+| 链接 | [https://github.com/gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) |
+| ⭐ Stars | 11278 |
+| 🍴 Forks | 820 |
+| 👀 Watchers | 11278 |
+| 📝 Open Issues | 8 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-11-26 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | MIT |
+
+**简介**：
+f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+
+
+
+**Topics**：ccpa, cli, data-brokers, data-deletion, gdpr, lgpd, mcp, mcp-server, model-context-protocol, opt-out, personal-data, pipeda, privacy, privacy-tools, python
+
+---
+
+### 5. magnitudedev/magnitude
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) |
+| ⭐ Stars | 8962 |
+| 🍴 Forks | 653 |
+| 👀 Watchers | 8962 |
+| 📝 Open Issues | 57 |
 | 💻 主语言 | Rust |
 | 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-11-16 |
+| 📅 创建时间 | 2026-06-12 |
 | 🔄 最后更新 | 2026-11-27 |
 | 📜 License | Apache-2.0 |
 
 **简介**：
-Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.
+Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
 
 
 
-**Topics**：agent-skills, claude-code, cli, code-migration, codex, ffi, golang, java, javascript, mcp, migration, napi, performance, porting, pyo3, python, rewrite, ruby, rust, typescript
+**Topics**：-
 
 ---
 
-### 8. zhouxiaoka/autoclip
+### 6. saadkamal/opensky
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) |
-| ⭐ Stars | 5570 |
-| 🍴 Forks | 1114 |
-| 👀 Watchers | 5570 |
-| 📝 Open Issues | 50 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2025-07-08 |
-| 🔄 最后更新 | 2026-06-06 |
+| 链接 | [https://github.com/saadkamal/opensky](https://github.com/saadkamal/opensky) |
+| ⭐ Stars | 7246 |
+| 🍴 Forks | 1044 |
+| 👀 Watchers | 7246 |
+| 📝 Open Issues | 22 |
+| 💻 主语言 | JavaScript |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-14 |
+| 🔄 最后更新 | 2026-12-22 |
 | 📜 License | MIT |
 
 **简介**：
-AutoClip : AI-powered video clipping and highlight generation · 一款智能高光提取与剪辑的二创工具
-
-**中文简介**：
-AutoClip : AI驱动的视频剪辑和精彩片段生成 · 一款智能高光提取与剪辑的二创工具
+The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
 
 
-**Topics**：ai, ai-agents, ai-tools, ai-video, ai-video-editor, auto, auto-highlight, highlight, llm, video, video-editing, video-processing, videos
+
+**Topics**：ai-agent, chatgpt, codex, computer-use, desktop-agent, desktop-automation, electron, gemini-live, hyprland, linux, macos, ollama, omarchy, openai-skydive, openrouter, skydive, skydive-alternative, voice-assistant, voice-control, windows
 
 ---
 
-### 9. Minireel/HGhub
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/Minireel/HGhub](https://github.com/Minireel/HGhub) |
-| ⭐ Stars | 9348 |
-| 🍴 Forks | 7695 |
-| 👀 Watchers | 9348 |
-| 📝 Open Issues | 7 |
-| 💻 主语言 | Rust |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-11-03 |
-| 🔄 最后更新 | 2026-11-16 |
-| 📜 License | NOASSERTION |
-
-**简介**：
-Plug-in media player
-
-
-
-**Topics**：android, drama, free, movie-web-app, reels, windows
-
----
-
-### 10. CopilotKit/OpenBot
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) |
-| ⭐ Stars | 8975 |
-| 🍴 Forks | 1122 |
-| 👀 Watchers | 8975 |
-| 📝 Open Issues | 78 |
-| 💻 主语言 | TypeScript |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-08-17 |
-| 🔄 最后更新 | 2026-10-31 |
-| 📜 License | MIT |
-
-**简介**：
-Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.
-
-
-
-**Topics**：ag-ui, agent-governance, ai-agents, browser-automation, copilotkit, generative-ui, mcp
-
----
-
-### 11. cursor/plugins
+### 7. cursor/plugins
 
 | 属性 | 信息 |
 |---|---|
@@ -281,94 +179,142 @@ Cursor 插件规范与官方插件
 
 ---
 
-### 12. DuarteSantos8/openGym
+### 8. ACE-Music/ACE-Music-V1-Flash
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) |
-| ⭐ Stars | 8724 |
-| 🍴 Forks | 1087 |
-| 👀 Watchers | 8724 |
-| 📝 Open Issues | 70 |
-| 💻 主语言 | JavaScript |
+| 链接 | [https://github.com/ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) |
+| ⭐ Stars | 7593 |
+| 🍴 Forks | 365 |
+| 👀 Watchers | 7593 |
+| 📝 Open Issues | 44 |
+| 💻 主语言 | Python |
 | 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-07-18 |
-| 🔄 最后更新 | 2026-10-10 |
-| 📜 License | AGPL-3.0 |
+| 📅 创建时间 | 2026-12-11 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | Apache-2.0 |
 
 **简介**：
-Self-hosted gym & body-weight tracker — plan routines, log workouts (supersets, warm-ups, cardio), see which muscles are trained, fatigued or detrained, import from FitNotes/Strong/Hevy, passkey login. Your data, your server.
+ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.
 
 
 
-**Topics**：bodyweight, docker, fitness, fitness-tracker, gym, health, mcp, nodejs, passkeys, progressive-web-applications, pwa, react, self-hosted, self-hosting, vite, webauthn, weightlifting, workout-tracker
+**Topics**：llama-cpp, local-ai, looped-transformer, mlx, music-generation, song-generation, text-to-audio, text-to-music, vllm
 
 ---
 
-### 13. google-labs-code/stitch-skills
+### 9. jonathanmuller/NoModem
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) |
-| ⭐ Stars | 5922 |
-| 🍴 Forks | 723 |
-| 👀 Watchers | 5922 |
-| 📝 Open Issues | 14 |
-| 💻 主语言 | TypeScript |
+| 链接 | [https://github.com/jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) |
+| ⭐ Stars | 10152 |
+| 🍴 Forks | 1294 |
+| 👀 Watchers | 10152 |
+| 📝 Open Issues | 12 |
+| 💻 主语言 | C |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-17 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | AGPL-3.0 |
+
+**简介**：
+LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
+
+
+
+**Topics**：-
+
+---
+
+### 10. 51bodila/all-uncensored-ai
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) |
+| ⭐ Stars | 8380 |
+| 🍴 Forks | 920 |
+| 👀 Watchers | 8380 |
+| 📝 Open Issues | 73 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-10 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | MIT |
+
+**简介**：
+Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
+
+
+
+**Topics**：abliterated, cli, gguf, llm, local-ai, local-llm, offline-ai, ollama, privacy, python, self-hosted, uncensored, uncensored-ai
+
+---
+
+### 11. heydamir/unslop
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/heydamir/unslop](https://github.com/heydamir/unslop) |
+| ⭐ Stars | 17018 |
+| 🍴 Forks | 983 |
+| 👀 Watchers | 17018 |
+| 📝 Open Issues | 4 |
+| 💻 主语言 | JavaScript |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-10-29 |
+| 🔄 最后更新 | 2026-11-16 |
+| 📜 License | CC-BY-4.0 |
+
+**简介**：
+A Claude skill that turns vibecoded, AI-looking UI into a designed interface
+
+
+
+**Topics**：-
+
+---
+
+### 12. langbot-app/LangBot
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/langbot-app/LangBot](https://github.com/langbot-app/LangBot) |
+| ⭐ Stars | 16228 |
+| 🍴 Forks | 1432 |
+| 👀 Watchers | 16228 |
+| 📝 Open Issues | 124 |
+| 💻 主语言 | Python |
 | 🔥 热度等级 | hot |
-| 📅 创建时间 | 2026-01-16 |
+| 📅 创建时间 | 2022-12-07 |
 | 🔄 最后更新 | 2026-06-06 |
 | 📜 License | Apache-2.0 |
 
 **简介**：
-A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台. 提供 Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Satori e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, MiniMax, Ollama, SiliconFlow, Moonshot, GLM, openclaw / hermes agent
 
 **中文简介**：
-旨在与 Stitch MCP 服务器配合使用的agent skill库。每个技能都遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。
+用于构建代理 IM 机器人的生产级平台 - 生产级多平台智能机器人开发平台。 提供 Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram /WeChat(企业微信、企微智能机器人、公众号) / 飞书 / 钉钉 / QQ / Satori e.g.与 ChatGPT(GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、MiniMax、Ollama、SiliconFlow、Moonshot、GLM、openclaw / hermes 代理集成
 
 
-**Topics**：-
-
----
-
-### 14. deepseek-ai/chat-demo
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/deepseek-ai/chat-demo](https://github.com/deepseek-ai/chat-demo) |
-| ⭐ Stars | 5490 |
-| 🍴 Forks | 1319 |
-| 👀 Watchers | 5490 |
-| 📝 Open Issues | 1 |
-| 💻 主语言 | TypeScript |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-11-12 |
-| 🔄 最后更新 | 2026-11-27 |
-| 📜 License | MIT |
-
-**简介**：
-Chat Demo
-
-
-
-**Topics**：-
+**Topics**：agent, coze, deepseek, dify, dingtalk, discord, feishu, kook, langbot, lark, line, llm, n8n, ollama, openai, plugins, qq, rag, telegram, wechat
 
 ---
 
-### 15. JenkinWoo/sheeridVerify
+### 13. openai/math
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/JenkinWoo/sheeridVerify](https://github.com/JenkinWoo/sheeridVerify) |
-| ⭐ Stars | 3315 |
-| 🍴 Forks | 1561 |
-| 👀 Watchers | 3315 |
+| 链接 | [https://github.com/openai/math](https://github.com/openai/math) |
+| ⭐ Stars | 13163 |
+| 🍴 Forks | 1432 |
+| 👀 Watchers | 13163 |
 | 📝 Open Issues | 0 |
-| 💻 主语言 | JavaScript |
+| 💻 主语言 | Lean |
 | 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-11-06 |
-| 🔄 最后更新 | 2026-11-16 |
-| 📜 License | ISC |
+| 📅 创建时间 | 2026-10-06 |
+| 🔄 最后更新 | 2026-10-10 |
+| 📜 License | Apache-2.0 |
 
 **简介**：
 暂无描述
@@ -379,99 +325,123 @@ Chat Demo
 
 ---
 
-### 16. wheresryan22/anatomy
+### 14. HKUDS/Game-Anything
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) |
-| ⭐ Stars | 12847 |
-| 🍴 Forks | 932 |
-| 👀 Watchers | 12847 |
-| 📝 Open Issues | 20 |
+| 链接 | [https://github.com/HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) |
+| ⭐ Stars | 8976 |
+| 🍴 Forks | 860 |
+| 👀 Watchers | 8976 |
+| 📝 Open Issues | 12 |
 | 💻 主语言 | JavaScript |
 | 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-10-08 |
-| 🔄 最后更新 | 2026-10-16 |
+| 📅 创建时间 | 2026-12-06 |
+| 🔄 最后更新 | 2026-12-22 |
 | 📜 License | MIT |
 
 **简介**：
-An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.
+Game-Anything: Play Games. Learn Anything
 
 
 
-**Topics**：agent-skill, open-source, svg, vizualization
-
----
-
-### 17. patch-gg/pixelfx
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) |
-| ⭐ Stars | 7671 |
-| 🍴 Forks | 1003 |
-| 👀 Watchers | 7671 |
-| 📝 Open Issues | 13 |
-| 💻 主语言 | JavaScript |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-10-30 |
-| 🔄 最后更新 | 2026-11-16 |
-| 📜 License | MIT |
-
-**简介**：
-244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.
-
-
-
-**Topics**：agent-skills, animation, canvas, claude-code-plugin, gamedev, pixel-art, sprite-sheet, vfx
+**Topics**：agentic-ai, ai-agents, browser-games, edtech, game-based-learning, game-development, game-generation, llm, reinforcement-learning, rl-environment
 
 ---
 
-### 18. kunkundi/crossdesk
+### 15. alesha-pro/llm.asm
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) |
-| ⭐ Stars | 8553 |
-| 🍴 Forks | 921 |
-| 👀 Watchers | 8553 |
-| 📝 Open Issues | 122 |
-| 💻 主语言 | C++ |
+| 链接 | [https://github.com/alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) |
+| ⭐ Stars | 9369 |
+| 🍴 Forks | 1395 |
+| 👀 Watchers | 9369 |
+| 📝 Open Issues | 63 |
+| 💻 主语言 | Assembly |
 | 🔥 热度等级 | - |
-| 📅 创建时间 | 2023-11-20 |
-| 🔄 最后更新 | 2026-11-27 |
+| 📅 创建时间 | 2026-11-25 |
+| 🔄 最后更新 | 2026-12-22 |
 | 📜 License | NOASSERTION |
 
 **简介**：
-A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。
+Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).
 
 
 
-**Topics**：cli, cplusplus, dsh-plugin, libdatachannel, mcp, remote-control, remote-desktop, rtc, rtp, slint, video-streaming, web-client, webrtc, xmake
+**Topics**：assembly, avx2, bare-metal, gpu, llm, machine-learning, nasm, nvidia, osdev, qwen, rtx3090, sass, transformer, x86-64
 
 ---
 
-### 19. KKKKhazix/agent-autoloop
+### 16. azakhary/humanoit
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) |
-| ⭐ Stars | 5631 |
-| 🍴 Forks | 1043 |
-| 👀 Watchers | 5631 |
-| 📝 Open Issues | 6 |
-| 💻 主语言 | TypeScript |
+| 链接 | [https://github.com/azakhary/humanoit](https://github.com/azakhary/humanoit) |
+| ⭐ Stars | 6538 |
+| 🍴 Forks | 942 |
+| 👀 Watchers | 6538 |
+| 📝 Open Issues | 14 |
+| 💻 主语言 | JavaScript |
 | 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-11-03 |
-| 🔄 最后更新 | 2026-11-16 |
+| 📅 创建时间 | 2026-12-15 |
+| 🔄 最后更新 | 2026-12-22 |
 | 📜 License | MIT |
 
 **简介**：
-让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。
+Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
 
 
 
-**Topics**：ai-agents, automation, claude-code, cli, codex, event-driven, mcp, nodejs, self-hosted, typescript, workflow
+**Topics**：-
+
+---
+
+### 17. lymvista/DeskDive
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/lymvista/DeskDive](https://github.com/lymvista/DeskDive) |
+| ⭐ Stars | 5111 |
+| 🍴 Forks | 569 |
+| 👀 Watchers | 5111 |
+| 📝 Open Issues | 52 |
+| 💻 主语言 | Rust |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-15 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+
+
+
+**Topics**：codex, computer-use, computer-use-agent, deepseek, desktop-agent, desktop-automation, gemini-live, gui-agent, linux, macos, mcp, ollama, openai-skydive, rust, skydive, skydive-alternative, voice-control, windows
+
+---
+
+### 18. erkamyaman/rust-anything
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) |
+| ⭐ Stars | 10270 |
+| 🍴 Forks | 832 |
+| 👀 Watchers | 10270 |
+| 📝 Open Issues | 19 |
+| 💻 主语言 | Rust |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-11-16 |
+| 🔄 最后更新 | 2026-11-27 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.
+
+
+
+**Topics**：agent-skills, claude-code, cli, code-migration, codex, ffi, golang, java, javascript, mcp, migration, napi, performance, porting, pyo3, python, rewrite, ruby, rust, typescript
 
 ---
 

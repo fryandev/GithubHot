@@ -1,9 +1,9 @@
 # 移动端 - 第 12 页
 
 > 移动端 相关的热门开源项目
-> 最后更新：2026-11-27 11:04
+> 最后更新：2026-12-22 19:22
 
-共收录 **1120** 个项目
+共收录 **1121** 个项目
 （第 12/12 页）
 
 ## 项目列表
@@ -508,6 +508,30 @@ Rewrite your app in Rust, piece by piece, checked against the original at every 
 
 
 **Topics**：agent-skills, claude-code, cli, code-migration, codex, ffi, golang, java, javascript, mcp, migration, napi, performance, porting, pyo3, python, rewrite, ruby, rust, typescript
+
+---
+
+### 1121. tiann/iDroid
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/tiann/iDroid](https://github.com/tiann/iDroid) |
+| ⭐ Stars | 18500 |
+| 🍴 Forks | 2100 |
+| 👀 Watchers | 18500 |
+| 📝 Open Issues | 493 |
+| 💻 主语言 | C++ |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-09 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | GPL-3.0 |
+
+**简介**：
+Open an app. You're in iOS.
+
+
+
+**Topics**：android, ios, ios-on-android
 
 ---
 

@@ -1,9 +1,9 @@
 # 工具 - 第 22 页
 
 > 工具 相关的热门开源项目
-> 最后更新：2026-11-27 11:04
+> 最后更新：2026-12-22 19:22
 
-共收录 **2145** 个项目
+共收录 **2148** 个项目
 （第 22/22 页）
 
 ## 项目列表
@@ -1148,6 +1148,78 @@ OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn
 
 
 **Topics**：agents, api-keys, cli, credentials, developer-tools, dsh-plugin, mcp, proxy, python, registry, secrets
+
+---
+
+### 2146. walidboulanouar/freefall
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) |
+| ⭐ Stars | 39357 |
+| 🍴 Forks | 6605 |
+| 👀 Watchers | 39357 |
+| 📝 Open Issues | 2414 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-15 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | MIT |
+
+**简介**：
+The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+
+
+
+**Topics**：ai-agent, claude, computer-use, desktop-agent, gemini, linux, llm, macos, mcp, open-source, openai, screen-agent, skydive-alternative, swift, swiftui, voice-assistant, voice-control, windows
+
+---
+
+### 2147. wrong-nebula/sculta
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) |
+| ⭐ Stars | 35663 |
+| 🍴 Forks | 2736 |
+| 👀 Watchers | 35663 |
+| 📝 Open Issues | 276 |
+| 💻 主语言 | Rust |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-02 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | GPL-3.0 |
+
+**简介**：
+A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+
+
+
+**Topics**：3d, 3mf, ai-agents, cad, gltf, mcp, rust, step
+
+---
+
+### 2148. azakhary/humanoit
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/azakhary/humanoit](https://github.com/azakhary/humanoit) |
+| ⭐ Stars | 6538 |
+| 🍴 Forks | 942 |
+| 👀 Watchers | 6538 |
+| 📝 Open Issues | 14 |
+| 💻 主语言 | JavaScript |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-15 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | MIT |
+
+**简介**：
+Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
+
+
+
+**Topics**：-
 
 ---
 

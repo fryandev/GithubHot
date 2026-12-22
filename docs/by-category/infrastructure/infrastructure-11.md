@@ -1,9 +1,9 @@
 # 基础设施 - 第 11 页
 
 > 基础设施 相关的热门开源项目
-> 最后更新：2026-11-27 11:04
+> 最后更新：2026-12-22 19:22
 
-共收录 **1091** 个项目
+共收录 **1092** 个项目
 （第 11/11 页）
 
 ## 项目列表
@@ -2358,6 +2358,30 @@ Self-hosted gym & body-weight tracker — plan routines, log workouts (supersets
 
 
 **Topics**：bodyweight, docker, fitness, fitness-tracker, gym, health, mcp, nodejs, passkeys, progressive-web-applications, pwa, react, self-hosted, self-hosting, vite, webauthn, weightlifting, workout-tracker
+
+---
+
+### 1092. wrong-nebula/sculta
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) |
+| ⭐ Stars | 35663 |
+| 🍴 Forks | 2736 |
+| 👀 Watchers | 35663 |
+| 📝 Open Issues | 276 |
+| 💻 主语言 | Rust |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-02 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | GPL-3.0 |
+
+**简介**：
+A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+
+
+
+**Topics**：3d, 3mf, ai-agents, cad, gltf, mcp, rust, step
 
 ---
 

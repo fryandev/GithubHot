@@ -1,39 +1,15 @@
 # 📉 月飙升榜
 
 > 📉 月飙升榜 项目列表
-> 最后更新：2026-11-27 11:04
+> 最后更新：2026-12-22 19:22
 
-共收录 **29** 个项目
+共收录 **30** 个项目
 
 
 ## 项目列表
 
 
-### 1. boykopovar/AnyPS5
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) |
-| ⭐ Stars | 38739 |
-| 🍴 Forks | 3448 |
-| 👀 Watchers | 38739 |
-| 📝 Open Issues | 853 |
-| 💻 主语言 | C++ |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-08-03 |
-| 🔄 最后更新 | 2026-10-16 |
-| 📜 License | GPL-2.0 |
-
-**简介**：
-Tool for automatic PS5 executables porting to Linux and Windows
-
-
-
-**Topics**：anyps5, dynamic-library, game-porting, ps5, ps5-tools, spir-v, vulkan
-
----
-
-### 2. Gathin23/cleanyourtv
+### 1. Gathin23/cleanyourtv
 
 | 属性 | 信息 |
 |---|---|
@@ -57,33 +33,31 @@ Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
 
 ---
 
-### 3. debpalash/VoiceStudio
+### 2. pingdotgg/t3code
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) |
-| ⭐ Stars | 118954 |
-| 🍴 Forks | 13278 |
-| 👀 Watchers | 118954 |
-| 📝 Open Issues | 16 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-04-09 |
-| 🔄 最后更新 | 2026-11-27 |
-| 📜 License | AGPL-3.0 |
+| 链接 | [https://github.com/pingdotgg/t3code](https://github.com/pingdotgg/t3code) |
+| ⭐ Stars | 12428 |
+| 🍴 Forks | 2471 |
+| 👀 Watchers | 12428 |
+| 📝 Open Issues | 948 |
+| 💻 主语言 | TypeScript |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2026-02-08 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | MIT |
 
 **简介**：
-VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
-
-**中文简介**：
-用于本地语音克隆、设计、创建、配音和听写桌面应用程序的开源 ElevenLabs 替代方案
+暂无描述
 
 
-**Topics**：ai, audiobook, cuda, dubbing, elevenlabs-alternative, huggingface, local-first, mlx, omnivoice-studio, speech-to-text, text-to-speech, transcription, translate, tts, voice-ai, voice-cloning, voice-generation, voicestudio, workflow
+
+**Topics**：-
 
 ---
 
-### 4. cloudflare/security-audit-skill
+### 3. cloudflare/security-audit-skill
 
 | 属性 | 信息 |
 |---|---|
@@ -107,57 +81,31 @@ A coding-agent skill for multi-phase security audits with independently verified
 
 ---
 
-### 5. storytold/artcraft
+### 4. boykopovar/AnyPS5
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/storytold/artcraft](https://github.com/storytold/artcraft) |
-| ⭐ Stars | 11823 |
-| 🍴 Forks | 1791 |
-| 👀 Watchers | 11823 |
-| 📝 Open Issues | 101 |
-| 💻 主语言 | Rust |
+| 链接 | [https://github.com/boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) |
+| ⭐ Stars | 38739 |
+| 🍴 Forks | 3448 |
+| 👀 Watchers | 38739 |
+| 📝 Open Issues | 853 |
+| 💻 主语言 | C++ |
 | 🔥 热度等级 | - |
-| 📅 创建时间 | 2022-03-31 |
-| 🔄 最后更新 | 2026-10-10 |
-| 📜 License | NOASSERTION |
+| 📅 创建时间 | 2026-08-03 |
+| 🔄 最后更新 | 2026-10-16 |
+| 📜 License | GPL-2.0 |
 
 **简介**：
-ArtCraft is an intentional crafting engine for artists, designers, and filmmakers
+Tool for automatic PS5 executables porting to Linux and Windows
 
 
 
-**Topics**：3d-graphics, ai, aivideo, filmmaking, imagegeneration
+**Topics**：anyps5, dynamic-library, game-porting, ps5, ps5-tools, spir-v, vulkan
 
 ---
 
-### 6. pbakaus/impeccable
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/pbakaus/impeccable](https://github.com/pbakaus/impeccable) |
-| ⭐ Stars | 35029 |
-| 🍴 Forks | 1900 |
-| 👀 Watchers | 35029 |
-| 📝 Open Issues | 29 |
-| 💻 主语言 | JavaScript |
-| 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2025-11-16 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | Apache-2.0 |
-
-**简介**：
-The design language that makes your AI harness better at design.
-
-**中文简介**：
-让你的 AI 在设计方面更出色的设计语言。
-
-
-**Topics**：-
-
----
-
-### 7. heygen-com/hyperframes
+### 5. heygen-com/hyperframes
 
 | 属性 | 信息 |
 |---|---|
@@ -183,7 +131,79 @@ Write HTML. Render video. Built for agents.
 
 ---
 
-### 8. cathrynlavery/diagram-design
+### 6. ccch1mneyyy/dsh-Go
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) |
+| ⭐ Stars | 24398 |
+| 🍴 Forks | 1153 |
+| 👀 Watchers | 24398 |
+| 📝 Open Issues | 646 |
+| 💻 主语言 | Dart |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-10-25 |
+| 🔄 最后更新 | 2026-11-16 |
+| 📜 License | AGPL-3.0 |
+
+**简介**：
+dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
+
+
+
+**Topics**：ai-agent, android, android-app, coding-agent, deepseek, deepseek-harness, dsh, dsh-plugin, dsh-tui, flutter, llm
+
+---
+
+### 7. storytold/artcraft
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/storytold/artcraft](https://github.com/storytold/artcraft) |
+| ⭐ Stars | 11823 |
+| 🍴 Forks | 1791 |
+| 👀 Watchers | 11823 |
+| 📝 Open Issues | 101 |
+| 💻 主语言 | Rust |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2022-03-31 |
+| 🔄 最后更新 | 2026-10-10 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+ArtCraft is an intentional crafting engine for artists, designers, and filmmakers
+
+
+
+**Topics**：3d-graphics, ai, aivideo, filmmaking, imagegeneration
+
+---
+
+### 8. wheresryan22/anatomy
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) |
+| ⭐ Stars | 12847 |
+| 🍴 Forks | 932 |
+| 👀 Watchers | 12847 |
+| 📝 Open Issues | 20 |
+| 💻 主语言 | JavaScript |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-10-08 |
+| 🔄 最后更新 | 2026-10-16 |
+| 📜 License | MIT |
+
+**简介**：
+An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.
+
+
+
+**Topics**：agent-skill, open-source, svg, vizualization
+
+---
+
+### 9. cathrynlavery/diagram-design
 
 | 属性 | 信息 |
 |---|---|
@@ -209,103 +229,79 @@ Claude Code 用的 27 种编辑级图表类型。独立的 HTML 与 SVG，没有
 
 ---
 
-### 9. tt-a1i/archify
+### 10. tashfeenahmed/freellmapi
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/tt-a1i/archify](https://github.com/tt-a1i/archify) |
-| ⭐ Stars | 14312 |
-| 🍴 Forks | 1038 |
-| 👀 Watchers | 14312 |
-| 📝 Open Issues | 23 |
-| 💻 主语言 | HTML |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-04-15 |
-| 🔄 最后更新 | 2026-08-19 |
+| 链接 | [https://github.com/tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) |
+| ⭐ Stars | 7965 |
+| 🍴 Forks | 1298 |
+| 👀 Watchers | 7965 |
+| 📝 Open Issues | 28 |
+| 💻 主语言 | TypeScript |
+| 🔥 热度等级 | hot |
+| 📅 创建时间 | 2026-04-21 |
+| 🔄 最后更新 | 2026-06-06 |
 | 📜 License | MIT |
 
 **简介**：
-Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle diagrams—self-contained HTML with motion and crisp export.
+OpenAI-compatible proxy that stacks the free tiers of 16 LLM providers (~1.7B tokens/month) behind one /v1 endpoint — plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.
 
 **中文简介**：
-用于绘制架构图、流程图、时序图、数据流图和生命周期图的 agent skill，输出带动态效果的独立 HTML，可清晰导出。
+OpenAI 兼容代理，将 16 个 LLM 提供商的免费层（约 1.7B 代币/月）堆叠在一个 /v1 端点后面 - 以及任何自定义 OpenAI 兼容端点。智能路由、自动故障转移、加密密钥。仅个人实验。
 
 
-**Topics**：agent-skills, architecture-as-code, architecture-diagram, claude-skill, code-visualization, codex, coding-agents, data-flow-diagram, deepseek-harness, developer-tools, diagram-as-code, diagrams, diagrams-as-code, dsh-plugin, mermaid-alternative, opencode, sequence-diagram, software-architecture, system-design, text-to-diagram
+**Topics**：-
 
 ---
 
-### 10. wheresryan22/anatomy
+### 11. deepseek-ai/dsh-superagent-prototype
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) |
-| ⭐ Stars | 12847 |
-| 🍴 Forks | 932 |
-| 👀 Watchers | 12847 |
-| 📝 Open Issues | 20 |
-| 💻 主语言 | JavaScript |
+| 链接 | [https://github.com/deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) |
+| ⭐ Stars | 23437 |
+| 🍴 Forks | 2871 |
+| 👀 Watchers | 23437 |
+| 📝 Open Issues | 0 |
+| 💻 主语言 | TypeScript |
 | 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-10-08 |
-| 🔄 最后更新 | 2026-10-16 |
+| 📅 创建时间 | 2026-10-31 |
+| 🔄 最后更新 | 2026-11-16 |
 | 📜 License | MIT |
 
 **简介**：
-An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.
+Towards a More Autonomous Agent System
 
 
 
-**Topics**：agent-skill, open-source, svg, vizualization
-
----
-
-### 11. bilawalsidhu/gods-eye-view
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) |
-| ⭐ Stars | 31039 |
-| 🍴 Forks | 6222 |
-| 👀 Watchers | 31039 |
-| 📝 Open Issues | 219 |
-| 💻 主语言 | JavaScript |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-06-22 |
-| 🔄 最后更新 | 2026-09-13 |
-| 📜 License | NOASSERTION |
-
-**简介**：
-A spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe.
-
-
-
-**Topics**：3d-globe, cesium, flight-tracking, geospatial, geospatial-intelligence, gis, osint, photogrammetry, satellite-tracking, spatial-intelligence, webgl, worldview
+**Topics**：-
 
 ---
 
-### 12. NationalSecurityAgency/ghidra
+### 12. HKUDS/DeepTutor
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) |
-| ⭐ Stars | 69291 |
-| 🍴 Forks | 7614 |
-| 👀 Watchers | 69291 |
-| 📝 Open Issues | 1911 |
-| 💻 主语言 | Java |
+| 链接 | [https://github.com/HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) |
+| ⭐ Stars | 24587 |
+| 🍴 Forks | 3329 |
+| 👀 Watchers | 24587 |
+| 📝 Open Issues | 51 |
+| 💻 主语言 | Python |
 | 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2019-03-01 |
+| 📅 创建时间 | 2025-12-28 |
 | 🔄 最后更新 | 2026-06-06 |
 | 📜 License | Apache-2.0 |
 
 **简介**：
-Ghidra is a software reverse engineering (SRE) framework
+DeepTutor: Agent-native, Open-sourced Personalized Tutoring. https://deeptutor.info/.
 
 **中文简介**：
-Ghidra 是一款软件逆向工程（SRE）框架
+DeepTutor：代理原生、开源的个性化辅导。 https://deeptutor.info/。
 
 
-**Topics**：disassembler, reverse-engineering, software-analysis
+**Topics**：ai-agents, ai-tutor, clawdbot, cli-tool, deepresearch, interactive-learning, large-language-models, multi-agent-systems, rag
 
 ---
 
@@ -335,33 +331,159 @@ AI 从任何文档生成真实的、可编辑的 PowerPoint — 原生形状和�
 
 ---
 
-### 14. tashfeenahmed/freellmapi
+### 14. Nutlope/hallmark
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) |
-| ⭐ Stars | 7965 |
-| 🍴 Forks | 1298 |
-| 👀 Watchers | 7965 |
-| 📝 Open Issues | 28 |
-| 💻 主语言 | TypeScript |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2026-04-21 |
-| 🔄 最后更新 | 2026-06-06 |
+| 链接 | [https://github.com/Nutlope/hallmark](https://github.com/Nutlope/hallmark) |
+| ⭐ Stars | 10969 |
+| 🍴 Forks | 543 |
+| 👀 Watchers | 10969 |
+| 📝 Open Issues | 20 |
+| 💻 主语言 | CSS |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-04-27 |
+| 🔄 最后更新 | 2026-07-17 |
 | 📜 License | MIT |
 
 **简介**：
-OpenAI-compatible proxy that stacks the free tiers of 16 LLM providers (~1.7B tokens/month) behind one /v1 endpoint — plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.
+Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 
 **中文简介**：
-OpenAI 兼容代理，将 16 个 LLM 提供商的免费层（约 1.7B 代币/月）堆叠在一个 /v1 端点后面 - 以及任何自定义 OpenAI 兼容端点。智能路由、自动故障转移、加密密钥。仅个人实验。
+Claude Code、Cursor、Codex 的防 AI 设计技巧。
 
 
 **Topics**：-
 
 ---
 
-### 15. storytold/wordcraft
+### 15. facebook/astryx
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/facebook/astryx](https://github.com/facebook/astryx) |
+| ⭐ Stars | 7866 |
+| 🍴 Forks | 664 |
+| 👀 Watchers | 7866 |
+| 📝 Open Issues | 202 |
+| 💻 主语言 | TypeScript |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-01-09 |
+| 🔄 最后更新 | 2026-07-11 |
+| 📜 License | MIT |
+
+**简介**：
+An open source design system that's fully customizable and agent ready
+
+**中文简介**：
+完全可定制且可供代理使用的开源设计系统
+
+
+**Topics**：-
+
+---
+
+### 16. heydamir/unslop
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/heydamir/unslop](https://github.com/heydamir/unslop) |
+| ⭐ Stars | 17018 |
+| 🍴 Forks | 983 |
+| 👀 Watchers | 17018 |
+| 📝 Open Issues | 4 |
+| 💻 主语言 | JavaScript |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-10-29 |
+| 🔄 最后更新 | 2026-11-16 |
+| 📜 License | CC-BY-4.0 |
+
+**简介**：
+A Claude skill that turns vibecoded, AI-looking UI into a designed interface
+
+
+
+**Topics**：-
+
+---
+
+### 17. blader/humanizer
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/blader/humanizer](https://github.com/blader/humanizer) |
+| ⭐ Stars | 22594 |
+| 🍴 Forks | 2172 |
+| 👀 Watchers | 22594 |
+| 📝 Open Issues | 53 |
+| 💻 主语言 | 未知 |
+| 🔥 热度等级 | very-hot |
+| 📅 创建时间 | 2026-01-18 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | MIT |
+
+**简介**：
+Claude Code skill that removes signs of AI-generated writing from text
+
+**中文简介**：
+Claude Code技能可从文本中消除人工智能生成的书写痕迹
+
+
+**Topics**：-
+
+---
+
+### 18. bilawalsidhu/gods-eye-view
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) |
+| ⭐ Stars | 31039 |
+| 🍴 Forks | 6222 |
+| 👀 Watchers | 31039 |
+| 📝 Open Issues | 219 |
+| 💻 主语言 | JavaScript |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-06-22 |
+| 🔄 最后更新 | 2026-09-13 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+A spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe.
+
+
+
+**Topics**：3d-globe, cesium, flight-tracking, geospatial, geospatial-intelligence, gis, osint, photogrammetry, satellite-tracking, spatial-intelligence, webgl, worldview
+
+---
+
+### 19. Alishahryar1/free-claude-code
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) |
+| ⭐ Stars | 32705 |
+| 🍴 Forks | 4966 |
+| 👀 Watchers | 32705 |
+| 📝 Open Issues | 244 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | very-hot |
+| 📅 创建时间 | 2026-01-28 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | MIT |
+
+**简介**：
+Use claude-code for free in the terminal, VSCode extension or discord like OpenClaw (voice supported)
+
+**中文简介**：
+在终端、VSCode 扩展或 Discord 中免费使用 claude-code，类似 OpenClaw（支持语音）。
+
+
+**Topics**：-
+
+---
+
+### 20. storytold/wordcraft
 
 | 属性 | 信息 |
 |---|---|
@@ -385,7 +507,7 @@ An open-source, clean-room reimplementation of Microsoft Word in pure Rust
 
 ---
 
-### 16. DuarteSantos8/openGym
+### 21. DuarteSantos8/openGym
 
 | 属性 | 信息 |
 |---|---|
@@ -406,134 +528,6 @@ Self-hosted gym & body-weight tracker — plan routines, log workouts (supersets
 
 
 **Topics**：bodyweight, docker, fitness, fitness-tracker, gym, health, mcp, nodejs, passkeys, progressive-web-applications, pwa, react, self-hosted, self-hosting, vite, webauthn, weightlifting, workout-tracker
-
----
-
-### 17. deepseek-ai/DeepInfer
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) |
-| ⭐ Stars | 22660 |
-| 🍴 Forks | 2626 |
-| 👀 Watchers | 22660 |
-| 📝 Open Issues | 210 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-10-16 |
-| 🔄 最后更新 | 2026-10-26 |
-| 📜 License | Apache-2.0 |
-
-**简介**：
-DeepInfer: High-performance, large-scale inference framework for DeepSeek models
-
-
-
-**Topics**：-
-
----
-
-### 18. diegosouzapw/OmniRoute
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute) |
-| ⭐ Stars | 5795 |
-| 🍴 Forks | 1001 |
-| 👀 Watchers | 5795 |
-| 📝 Open Issues | 35 |
-| 💻 主语言 | TypeScript |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2026-02-13 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | MIT |
-
-**简介**：
-Never stop coding. Free AI gateway: one endpoint, 160+ providers (50+ free), connect Claude Code, Codex, Cursor, Cline & Copilot to FREE Claude/GPT/Gemini. RTK+Caveman stacked compression saves 15-95% tokens, smart auto-fallback, MCP/A2A, multimodal APIs, Desktop/PWA.
-
-**中文简介**：
-永远不要停止编码。免费 AI 网关：一个端点，160 多个提供商（50 多个免费），将 Claude Code、Codex、Cursor、Cline 和 Copilot 连接到免费的 Claude/GPT/Gemini。 RTK+Caveman 堆叠压缩可节省 15-95% 的令牌、智能自动回退、MCP/A2A、多模式 API、桌面/PWA。
-
-
-**Topics**：a2a, ai-agents, ai-gateway, anthropic, claude, claude-code, cline, codex, copilot, cursor, deepseek, free-ai, gemini, gemini-cli, llm-gateway, mcp, openai, openai-proxy, qwen, token-saver
-
----
-
-### 19. calesthio/OpenMontage
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) |
-| ⭐ Stars | 4435 |
-| 🍴 Forks | 903 |
-| 👀 Watchers | 4435 |
-| 📝 Open Issues | 54 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2026-03-29 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | AGPL-3.0 |
-
-**简介**：
-World's first open-source, agentic video production system. 12 pipelines, 52 tools, 500+ agent skills. Turn your AI coding assistant into a full video production studio.
-
-**中文简介**：
-世界上第一个开源的、由 agent 驱动的视频制作系统。12 条流水线、52 个工具、500 多个 agent skill，把 AI 编码助手变成完整的视频制作工作室。
-
-
-**Topics**：agent, agentic-ai, ai, claude, copilot, cursor, elevenlabs, ffmpeg, flux, image-generation, open-source, openai, python, remotion, stable-diffusion, text-to-speech, text-to-video, video-generation, video-production
-
----
-
-### 20. HKUDS/DeepTutor
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) |
-| ⭐ Stars | 24587 |
-| 🍴 Forks | 3329 |
-| 👀 Watchers | 24587 |
-| 📝 Open Issues | 51 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2025-12-28 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | Apache-2.0 |
-
-**简介**：
-DeepTutor: Agent-native, Open-sourced Personalized Tutoring. https://deeptutor.info/.
-
-**中文简介**：
-DeepTutor：代理原生、开源的个性化辅导。 https://deeptutor.info/。
-
-
-**Topics**：ai-agents, ai-tutor, clawdbot, cli-tool, deepresearch, interactive-learning, large-language-models, multi-agent-systems, rag
-
----
-
-### 21. rohitg00/ai-engineering-from-scratch
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) |
-| ⭐ Stars | 29194 |
-| 🍴 Forks | 4767 |
-| 👀 Watchers | 29194 |
-| 📝 Open Issues | 57 |
-| 💻 主语言 | Python |
-| 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2026-03-18 |
-| 🔄 最后更新 | 2026-06-06 |
-| 📜 License | MIT |
-
-**简介**：
-Learn it. Build it. Ship it for others.
-
-**中文简介**：
-学习它，构建它，再交付给别人。
-
-
-**Topics**：agents, ai, ai-agents, ai-engineering, computer-vision, course, deep-learning, from-scratch, generative-ai, llm, machine-learning, mcp, nlp, python, reinforcement-learning, rust, swarm-intelligence, transformers, tutorial, typescript
 
 ---
 
@@ -563,177 +557,205 @@ Skills for Designers and Engineers.
 
 ---
 
-### 23. blader/humanizer
+### 23. Donchitos/Claude-Code-Game-Studios
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/blader/humanizer](https://github.com/blader/humanizer) |
-| ⭐ Stars | 22594 |
-| 🍴 Forks | 2172 |
-| 👀 Watchers | 22594 |
-| 📝 Open Issues | 53 |
-| 💻 主语言 | 未知 |
+| 链接 | [https://github.com/Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) |
+| ⭐ Stars | 20989 |
+| 🍴 Forks | 3061 |
+| 👀 Watchers | 20989 |
+| 📝 Open Issues | 34 |
+| 💻 主语言 | Shell |
 | 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2026-01-18 |
+| 📅 创建时间 | 2026-02-12 |
 | 🔄 最后更新 | 2026-06-06 |
 | 📜 License | MIT |
 
 **简介**：
-Claude Code skill that removes signs of AI-generated writing from text
+Turn Claude Code into a full game dev studio — 49 AI agents, 72 workflow skills, and a complete coordination system mirroring real studio hierarchy.
 
 **中文简介**：
-Claude Code技能可从文本中消除人工智能生成的书写痕迹
+将 Claude Code 转变为完整的游戏开发工作室 — 49 个 AI 代理、72 种工作流程技能以及反映真实工作室层次结构的完整协调系统。
+
+
+**Topics**：ai-agents, ai-assisted-development, anthropic, claude, claude-code, game-design, game-development, gamedev, godot, indie-game-dev, unity, unreal-engine
+
+---
+
+### 24. deepseek-ai/DeepInfer
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) |
+| ⭐ Stars | 22660 |
+| 🍴 Forks | 2626 |
+| 👀 Watchers | 22660 |
+| 📝 Open Issues | 210 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-10-16 |
+| 🔄 最后更新 | 2026-10-26 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+DeepInfer: High-performance, large-scale inference framework for DeepSeek models
+
 
 
 **Topics**：-
 
 ---
 
-### 24. hypit-ai/hypit
+### 25. HKUDS/CLI-Anything
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/hypit-ai/hypit](https://github.com/hypit-ai/hypit) |
-| ⭐ Stars | 20613 |
-| 🍴 Forks | 2261 |
-| 👀 Watchers | 20613 |
-| 📝 Open Issues | 11 |
-| 💻 主语言 | TypeScript |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-07-29 |
-| 🔄 最后更新 | 2026-10-10 |
-| 📜 License | NOASSERTION |
-
-**简介**：
-Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.
-
-
-
-**Topics**：agentic-ai, ai, ai-agents, ai-video, compiler, dsl, ffmpeg, generative-ai, llm, markup-language, monorepo, plugin-system, programming-language, text-to-video, typescript, video, video-automation, video-clone, video-editing, video-generation
-
----
-
-### 25. NVIDIA/OpenShell
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell) |
-| ⭐ Stars | 6859 |
-| 🍴 Forks | 814 |
-| 👀 Watchers | 6859 |
-| 📝 Open Issues | 233 |
-| 💻 主语言 | Rust |
-| 🔥 热度等级 | hot |
-| 📅 创建时间 | 2026-02-24 |
+| 链接 | [https://github.com/HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) |
+| ⭐ Stars | 42177 |
+| 🍴 Forks | 3986 |
+| 👀 Watchers | 42177 |
+| 📝 Open Issues | 64 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | very-hot |
+| 📅 创建时间 | 2026-03-08 |
 | 🔄 最后更新 | 2026-06-06 |
 | 📜 License | Apache-2.0 |
 
 **简介**：
-OpenShell is the safe, private runtime for autonomous AI agents.
+"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
 
 **中文简介**：
-OpenShell 是自主 AI 代理的安全、私有运行时。
+"CLI-Anything：让所有软件都具备智能体原生能力"——CLI-Hub：https://clianything.cc/
 
 
 **Topics**：-
 
 ---
 
-### 26. NandhaKishorM/laya
+### 26. rohitg00/ai-engineering-from-scratch
 
 | 属性 | 信息 |
 |---|---|
-| 链接 | [https://github.com/NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) |
-| ⭐ Stars | 32002 |
-| 🍴 Forks | 2848 |
-| 👀 Watchers | 32002 |
+| 链接 | [https://github.com/rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) |
+| ⭐ Stars | 29194 |
+| 🍴 Forks | 4767 |
+| 👀 Watchers | 29194 |
+| 📝 Open Issues | 57 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | very-hot |
+| 📅 创建时间 | 2026-03-18 |
+| 🔄 最后更新 | 2026-06-06 |
+| 📜 License | MIT |
+
+**简介**：
+Learn it. Build it. Ship it for others.
+
+**中文简介**：
+学习它，构建它，再交付给别人。
+
+
+**Topics**：agents, ai, ai-agents, ai-engineering, computer-vision, course, deep-learning, from-scratch, generative-ai, llm, machine-learning, mcp, nlp, python, reinforcement-learning, rust, swarm-intelligence, transformers, tutorial, typescript
+
+---
+
+### 27. JustVugg/colibri
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/JustVugg/colibri](https://github.com/JustVugg/colibri) |
+| ⭐ Stars | 40836 |
+| 🍴 Forks | 4483 |
+| 👀 Watchers | 40836 |
+| 📝 Open Issues | 88 |
+| 💻 主语言 | C |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-07-01 |
+| 🔄 最后更新 | 2026-10-10 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+Run frontier MoE models on hardware you already own — pure C, zero deps, experts streamed from disk. Tiny engine, immense model. 🐦
+
+
+
+**Topics**：-
+
+---
+
+### 28. mvanhorn/last30days-skill
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) |
+| ⭐ Stars | 28480 |
+| 🍴 Forks | 2411 |
+| 👀 Watchers | 28480 |
 | 📝 Open Issues | 99 |
 | 💻 主语言 | Python |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-09-18 |
-| 🔄 最后更新 | 2026-10-10 |
-| 📜 License | Apache-2.0 |
-
-**简介**：
-Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.
-
-
-
-**Topics**：calibration, classification, decision-model, huggingface, jev, modernbert, multilingual, nlp, python, pytorch, routing, typed-decisions, zero-shot
-
----
-
-### 27. vorssaint/vorssaint-utils
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) |
-| ⭐ Stars | 18657 |
-| 🍴 Forks | 670 |
-| 👀 Watchers | 18657 |
-| 📝 Open Issues | 469 |
-| 💻 主语言 | Swift |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-06-12 |
-| 🔄 最后更新 | 2026-09-13 |
-| 📜 License | GPL-3.0 |
-
-**简介**：
-Free and open-source macOS menu bar toolkit.
-
-
-
-**Topics**：alt-tab, app-uninstaller, appkit, finder, free, keep-awake, mac-os, menu-bar, menubar, open-source, swift, swift-ui, system-monitor, uninstaller, volume-mixer, window-switcher
-
----
-
-### 28. tester-army/e2e
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/tester-army/e2e](https://github.com/tester-army/e2e) |
-| ⭐ Stars | 8458 |
-| 🍴 Forks | 404 |
-| 👀 Watchers | 8458 |
-| 📝 Open Issues | 61 |
-| 💻 主语言 | TypeScript |
-| 🔥 热度等级 | - |
-| 📅 创建时间 | 2026-07-22 |
-| 🔄 最后更新 | 2026-10-10 |
-| 📜 License | Apache-2.0 |
-
-**简介**：
-Next generation e2e testing framework for web and mobile apps.
-
-
-
-**Topics**：e2e, e2e-testing, end-to-end-testing, mobile, mobile-testing, playwright, web
-
----
-
-### 29. Alishahryar1/free-claude-code
-
-| 属性 | 信息 |
-|---|---|
-| 链接 | [https://github.com/Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) |
-| ⭐ Stars | 32705 |
-| 🍴 Forks | 4966 |
-| 👀 Watchers | 32705 |
-| 📝 Open Issues | 244 |
-| 💻 主语言 | Python |
 | 🔥 热度等级 | very-hot |
-| 📅 创建时间 | 2026-01-28 |
+| 📅 创建时间 | 2026-01-23 |
 | 🔄 最后更新 | 2026-06-06 |
 | 📜 License | MIT |
 
 **简介**：
-Use claude-code for free in the terminal, VSCode extension or discord like OpenClaw (voice supported)
+AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
 
 **中文简介**：
-在终端、VSCode 扩展或 Discord 中免费使用 claude-code，类似 OpenClaw（支持语音）。
+AI agent skill可研究 Reddit、X、YouTube、HN、Polymarket 和网络上的任何主题，然后综合得出有依据的摘要
+
+
+**Topics**：ai-prompts, ai-skill, bluesky, claude, claude-code, clawhub, deep-research, hackernews, instagram, openclaw, polymarket, recency, reddit, research, social-media, tiktok, trends, twitter, web-search, youtube
+
+---
+
+### 29. pengchujin/aerial-tv
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv) |
+| ⭐ Stars | 5507 |
+| 🍴 Forks | 457 |
+| 👀 Watchers | 5507 |
+| 📝 Open Issues | 267 |
+| 💻 主语言 | Kotlin |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-10-20 |
+| 🔄 最后更新 | 2026-10-26 |
+| 📜 License | MIT |
+
+**简介**：
+给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.
+
 
 
 **Topics**：-
+
+---
+
+### 30. MadsLorentzen/ai-job-search
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search) |
+| ⭐ Stars | 20949 |
+| 🍴 Forks | 6102 |
+| 👀 Watchers | 20949 |
+| 📝 Open Issues | 4 |
+| 💻 主语言 | TypeScript |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-03-18 |
+| 🔄 最后更新 | 2026-07-11 |
+| 📜 License | MIT |
+
+**简介**：
+The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.
+
+**中文简介**：
+在您的计算机上运行的职位搜索。基于 Claude Code 构建的人工智能职位申请框架：评估职位、定制简历、撰写求职信、准备面试。分叉并拥有它。
+
+
+**Topics**：ai, ai-agents, career, claude-code, cover-letter, cv, interview-preparation, job-application, job-hunting, job-search, latex, resume
 
 ---
 

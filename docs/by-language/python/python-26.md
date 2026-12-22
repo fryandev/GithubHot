@@ -1,9 +1,9 @@
 # 💻 Python 热门项目 - 第 26 页
 
 > 使用 Python 开发的热门开源项目
-> 最后更新：2026-11-27 11:04
+> 最后更新：2026-12-22 19:22
 
-共收录 **2508** 个项目
+共收录 **2512** 个项目
 （第 26/26 页）
 
 ## 项目列表
@@ -198,6 +198,102 @@ OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn
 
 
 **Topics**：agents, api-keys, cli, credentials, developer-tools, dsh-plugin, mcp, proxy, python, registry, secrets
+
+---
+
+### 2509. walidboulanouar/freefall
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) |
+| ⭐ Stars | 39357 |
+| 🍴 Forks | 6605 |
+| 👀 Watchers | 39357 |
+| 📝 Open Issues | 2414 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-15 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | MIT |
+
+**简介**：
+The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+
+
+
+**Topics**：ai-agent, claude, computer-use, desktop-agent, gemini, linux, llm, macos, mcp, open-source, openai, screen-agent, skydive-alternative, swift, swiftui, voice-assistant, voice-control, windows
+
+---
+
+### 2510. gary23w/f-ck_data_brokers
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) |
+| ⭐ Stars | 11278 |
+| 🍴 Forks | 820 |
+| 👀 Watchers | 11278 |
+| 📝 Open Issues | 8 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-11-26 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | MIT |
+
+**简介**：
+f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+
+
+
+**Topics**：ccpa, cli, data-brokers, data-deletion, gdpr, lgpd, mcp, mcp-server, model-context-protocol, opt-out, personal-data, pipeda, privacy, privacy-tools, python
+
+---
+
+### 2511. 51bodila/all-uncensored-ai
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) |
+| ⭐ Stars | 8380 |
+| 🍴 Forks | 920 |
+| 👀 Watchers | 8380 |
+| 📝 Open Issues | 73 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-10 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | MIT |
+
+**简介**：
+Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
+
+
+
+**Topics**：abliterated, cli, gguf, llm, local-ai, local-llm, offline-ai, ollama, privacy, python, self-hosted, uncensored, uncensored-ai
+
+---
+
+### 2512. ACE-Music/ACE-Music-V1-Flash
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) |
+| ⭐ Stars | 7593 |
+| 🍴 Forks | 365 |
+| 👀 Watchers | 7593 |
+| 📝 Open Issues | 44 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-11 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.
+
+
+
+**Topics**：llama-cpp, local-ai, looped-transformer, mlx, music-generation, song-generation, text-to-audio, text-to-music, vllm
 
 ---
 

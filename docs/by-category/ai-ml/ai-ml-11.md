@@ -1,9 +1,9 @@
 # AI / 机器学习 - 第 11 页
 
 > AI / 机器学习 相关的热门开源项目
-> 最后更新：2026-11-27 11:04
+> 最后更新：2026-12-22 19:22
 
-共收录 **1050** 个项目
+共收录 **1055** 个项目
 （第 11/11 页）
 
 ## 项目列表
@@ -1296,6 +1296,126 @@ A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skil
 
 
 **Topics**：agent, agent-security, ai-infra, ai-red-teaming, ai-security, llm, llm-evaluation, llm-jailbreak, llm-security, mcp-scan, openclaw-security, prompt-injection, prompt-security, scanner, security, security-tools, skill-scanner, skills-security, vulnerability
+
+---
+
+### 1051. walidboulanouar/freefall
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) |
+| ⭐ Stars | 39357 |
+| 🍴 Forks | 6605 |
+| 👀 Watchers | 39357 |
+| 📝 Open Issues | 2414 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-15 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | MIT |
+
+**简介**：
+The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+
+
+
+**Topics**：ai-agent, claude, computer-use, desktop-agent, gemini, linux, llm, macos, mcp, open-source, openai, screen-agent, skydive-alternative, swift, swiftui, voice-assistant, voice-control, windows
+
+---
+
+### 1052. alesha-pro/llm.asm
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) |
+| ⭐ Stars | 9369 |
+| 🍴 Forks | 1395 |
+| 👀 Watchers | 9369 |
+| 📝 Open Issues | 63 |
+| 💻 主语言 | Assembly |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-11-25 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).
+
+
+
+**Topics**：assembly, avx2, bare-metal, gpu, llm, machine-learning, nasm, nvidia, osdev, qwen, rtx3090, sass, transformer, x86-64
+
+---
+
+### 1053. saadkamal/opensky
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/saadkamal/opensky](https://github.com/saadkamal/opensky) |
+| ⭐ Stars | 7246 |
+| 🍴 Forks | 1044 |
+| 👀 Watchers | 7246 |
+| 📝 Open Issues | 22 |
+| 💻 主语言 | JavaScript |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-14 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | MIT |
+
+**简介**：
+The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
+
+
+
+**Topics**：ai-agent, chatgpt, codex, computer-use, desktop-agent, desktop-automation, electron, gemini-live, hyprland, linux, macos, ollama, omarchy, openai-skydive, openrouter, skydive, skydive-alternative, voice-assistant, voice-control, windows
+
+---
+
+### 1054. ACE-Music/ACE-Music-V1-Flash
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) |
+| ⭐ Stars | 7593 |
+| 🍴 Forks | 365 |
+| 👀 Watchers | 7593 |
+| 📝 Open Issues | 44 |
+| 💻 主语言 | Python |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-11 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.
+
+
+
+**Topics**：llama-cpp, local-ai, looped-transformer, mlx, music-generation, song-generation, text-to-audio, text-to-music, vllm
+
+---
+
+### 1055. lymvista/DeskDive
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/lymvista/DeskDive](https://github.com/lymvista/DeskDive) |
+| ⭐ Stars | 5111 |
+| 🍴 Forks | 569 |
+| 👀 Watchers | 5111 |
+| 📝 Open Issues | 52 |
+| 💻 主语言 | Rust |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-15 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+
+
+
+**Topics**：codex, computer-use, computer-use-agent, deepseek, desktop-agent, desktop-automation, gemini-live, gui-agent, linux, macos, mcp, ollama, openai-skydive, rust, skydive, skydive-alternative, voice-control, windows
 
 ---
 

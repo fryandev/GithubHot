@@ -1,13 +1,13 @@
 # 🔥 GitHub 热门项目精选
 
-> 最后更新：2026-11-27 11:04
+> 最后更新：2026-12-22 19:22
 
 ## 📊 数据概览
 
 | 指标 | 数值 |
 |---|---|
-| 收录项目总数 | 14538 |
-| 热门项目数 | 14538 |
+| 收录项目总数 | 14552 |
+| 热门项目数 | 14552 |
 | 涵盖语言 | 151 种 |
 | 涵盖领域 | 12 个 |
 
@@ -15,14 +15,14 @@
 
 ### 按语言
 
-- [Python](by-language/python.md) (2508)
-- [JavaScript](by-language/javascript.md) (1824)
+- [Python](by-language/python.md) (2512)
+- [JavaScript](by-language/javascript.md) (1827)
 - [TypeScript](by-language/typescript.md) (1752)
 - [Go](by-language/go.md) (1109)
 - [Java](by-language/java.md) (798)
-- [C++](by-language/cplusplus.md) (722)
-- [Rust](by-language/rust.md) (548)
-- [C](by-language/c.md) (519)
+- [C++](by-language/cplusplus.md) (723)
+- [Rust](by-language/rust.md) (552)
+- [C](by-language/c.md) (520)
 - [C#](by-language/csharp.md) (367)
 - [Jupyter Notebook](by-language/jupyter-notebook.md) (342)
 - [Shell](by-language/shell.md) (338)
@@ -36,18 +36,18 @@
 
 ### 按领域
 
-- [🛠️ 工具](by-category/tools.md) (2162)
+- [🛠️ 工具](by-category/tools.md) (2165)
 - [🌐 Web 开发](by-category/web-dev.md) (1229)
-- [📱 移动端](by-category/mobile.md) (1144)
-- [🏗️ 基础设施](by-category/infrastructure.md) (1110)
-- [🤖 AI / 机器学习](by-category/ai-ml.md) (1059)
+- [📱 移动端](by-category/mobile.md) (1145)
+- [🏗️ 基础设施](by-category/infrastructure.md) (1111)
+- [🤖 AI / 机器学习](by-category/ai-ml.md) (1064)
 - [🔧 DevOps](by-category/devops.md) (517)
 - [🗄️ 数据库](by-category/database.md) (488)
 - [🔒 安全](by-category/security.md) (341)
 - [🎮 游戏开发](by-category/game-dev.md) (227)
 - [📊 数据科学](by-category/data-science.md) (187)
-- [⛓️ 区块链](by-category/blockchain.md) (139)
-- [🔌 嵌入式 / IoT](by-category/embedded.md) (126)
+- [⛓️ 区块链](by-category/blockchain.md) (140)
+- [🔌 嵌入式 / IoT](by-category/embedded.md) (127)
 
 
 ### 按热度
@@ -60,9 +60,9 @@
 
 ### 按活跃
 
-- [🔥 最近7天活跃](by-activity/daily.md) (11)
-- [📅 最近30天活跃](by-activity/weekly.md) (18)
-- [📆 最近90天活跃](by-activity/monthly.md) (50)
+- [🔥 最近7天活跃](by-activity/daily.md) (14)
+- [📅 最近30天活跃](by-activity/weekly.md) (11)
+- [📆 最近90天活跃](by-activity/monthly.md) (57)
 
 
 ### 按趋势

@@ -1,9 +1,9 @@
 # 💻 Rust 热门项目 - 第 6 页
 
 > 使用 Rust 开发的热门开源项目
-> 最后更新：2026-11-27 11:04
+> 最后更新：2026-12-22 19:22
 
-共收录 **548** 个项目
+共收录 **552** 个项目
 （第 6/6 页）
 
 ## 项目列表
@@ -1230,6 +1230,102 @@ Xbox Series compatibility layer for Windows - runs console game code natively, r
 
 
 **Topics**：d3d12, gdk, rdna2, xbox
+
+---
+
+### 549. wrong-nebula/sculta
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) |
+| ⭐ Stars | 35663 |
+| 🍴 Forks | 2736 |
+| 👀 Watchers | 35663 |
+| 📝 Open Issues | 276 |
+| 💻 主语言 | Rust |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-02 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | GPL-3.0 |
+
+**简介**：
+A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+
+
+
+**Topics**：3d, 3mf, ai-agents, cad, gltf, mcp, rust, step
+
+---
+
+### 550. anthropics/rattle
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/anthropics/rattle](https://github.com/anthropics/rattle) |
+| ⭐ Stars | 30764 |
+| 🍴 Forks | 2518 |
+| 👀 Watchers | 30764 |
+| 📝 Open Issues | 644 |
+| 💻 主语言 | Rust |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-17 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+暂无描述
+
+
+
+**Topics**：-
+
+---
+
+### 551. nvdriver/nvdriver
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) |
+| ⭐ Stars | 9917 |
+| 🍴 Forks | 1257 |
+| 👀 Watchers | 9917 |
+| 📝 Open Issues | 472 |
+| 💻 主语言 | Rust |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-11-27 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | MIT |
+
+**简介**：
+Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility
+
+
+
+**Topics**：cuda, drm, gpu-driver, linux-kernel, nvidia, open-source-driver, rust, vulkan
+
+---
+
+### 552. lymvista/DeskDive
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/lymvista/DeskDive](https://github.com/lymvista/DeskDive) |
+| ⭐ Stars | 5111 |
+| 🍴 Forks | 569 |
+| 👀 Watchers | 5111 |
+| 📝 Open Issues | 52 |
+| 💻 主语言 | Rust |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-15 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | Apache-2.0 |
+
+**简介**：
+Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+
+
+
+**Topics**：codex, computer-use, computer-use-agent, deepseek, desktop-agent, desktop-automation, gemini-live, gui-agent, linux, macos, mcp, ollama, openai-skydive, rust, skydive, skydive-alternative, voice-control, windows
 
 ---
 

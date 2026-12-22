@@ -1,9 +1,9 @@
 # 💻 Assembly 热门项目
 
 > 使用 Assembly 开发的热门开源项目
-> 最后更新：2026-11-27 11:04
+> 最后更新：2026-12-22 19:22
 
-共收录 **14** 个项目
+共收录 **15** 个项目
 
 
 ## 项目列表
@@ -368,6 +368,30 @@ Microsoft BASIC for 6502 Microprocessor - Version 1.1
 
 
 **Topics**：6502-assembly
+
+---
+
+### 15. alesha-pro/llm.asm
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) |
+| ⭐ Stars | 9369 |
+| 🍴 Forks | 1395 |
+| 👀 Watchers | 9369 |
+| 📝 Open Issues | 63 |
+| 💻 主语言 | Assembly |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-11-25 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | NOASSERTION |
+
+**简介**：
+Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).
+
+
+
+**Topics**：assembly, avx2, bare-metal, gpu, llm, machine-learning, nasm, nvidia, osdev, qwen, rtx3090, sass, transformer, x86-64
 
 ---
 

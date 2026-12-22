@@ -1,9 +1,9 @@
 # 区块链 - 第 2 页
 
 > 区块链 相关的热门开源项目
-> 最后更新：2026-11-27 11:04
+> 最后更新：2026-12-22 19:22
 
-共收录 **136** 个项目
+共收录 **137** 个项目
 （第 2/2 页）
 
 ## 项目列表
@@ -940,6 +940,30 @@ blingful 字符图形/TUI 库。绝对不是咒骂。
 
 
 **Topics**：c, cli, ncurses, terminal, terminal-emulators
+
+---
+
+### 137. jonathanmuller/NoModem
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) |
+| ⭐ Stars | 10152 |
+| 🍴 Forks | 1294 |
+| 👀 Watchers | 10152 |
+| 📝 Open Issues | 12 |
+| 💻 主语言 | C |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-17 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | AGPL-3.0 |
+
+**简介**：
+LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
+
+
+
+**Topics**：-
 
 ---
 

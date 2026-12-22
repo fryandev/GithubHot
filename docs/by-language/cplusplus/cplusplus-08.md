@@ -1,9 +1,9 @@
 # 💻 C++ 热门项目 - 第 8 页
 
 > 使用 C++ 开发的热门开源项目
-> 最后更新：2026-11-27 11:04
+> 最后更新：2026-12-22 19:22
 
-共收录 **722** 个项目
+共收录 **723** 个项目
 （第 8/8 页）
 
 ## 项目列表
@@ -572,6 +572,30 @@ A lightweight, cross-platform remote desktop software with support for Web Clien
 
 
 **Topics**：cli, cplusplus, dsh-plugin, libdatachannel, mcp, remote-control, remote-desktop, rtc, rtp, slint, video-streaming, web-client, webrtc, xmake
+
+---
+
+### 723. tiann/iDroid
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/tiann/iDroid](https://github.com/tiann/iDroid) |
+| ⭐ Stars | 18500 |
+| 🍴 Forks | 2100 |
+| 👀 Watchers | 18500 |
+| 📝 Open Issues | 493 |
+| 💻 主语言 | C++ |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-09 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | GPL-3.0 |
+
+**简介**：
+Open an app. You're in iOS.
+
+
+
+**Topics**：android, ios, ios-on-android
 
 ---
 

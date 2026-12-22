@@ -1,9 +1,9 @@
 # 💻 JavaScript 热门项目 - 第 19 页
 
 > 使用 JavaScript 开发的热门开源项目
-> 最后更新：2026-11-27 11:04
+> 最后更新：2026-12-22 19:22
 
-共收录 **1824** 个项目
+共收录 **1827** 个项目
 （第 19/19 页）
 
 ## 项目列表
@@ -602,6 +602,78 @@ A Claude skill that turns vibecoded, AI-looking UI into a designed interface
 
 **简介**：
 Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
+
+
+
+**Topics**：-
+
+---
+
+### 1825. HKUDS/Game-Anything
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) |
+| ⭐ Stars | 8976 |
+| 🍴 Forks | 860 |
+| 👀 Watchers | 8976 |
+| 📝 Open Issues | 12 |
+| 💻 主语言 | JavaScript |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-06 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | MIT |
+
+**简介**：
+Game-Anything: Play Games. Learn Anything
+
+
+
+**Topics**：agentic-ai, ai-agents, browser-games, edtech, game-based-learning, game-development, game-generation, llm, reinforcement-learning, rl-environment
+
+---
+
+### 1826. saadkamal/opensky
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/saadkamal/opensky](https://github.com/saadkamal/opensky) |
+| ⭐ Stars | 7246 |
+| 🍴 Forks | 1044 |
+| 👀 Watchers | 7246 |
+| 📝 Open Issues | 22 |
+| 💻 主语言 | JavaScript |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-14 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | MIT |
+
+**简介**：
+The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
+
+
+
+**Topics**：ai-agent, chatgpt, codex, computer-use, desktop-agent, desktop-automation, electron, gemini-live, hyprland, linux, macos, ollama, omarchy, openai-skydive, openrouter, skydive, skydive-alternative, voice-assistant, voice-control, windows
+
+---
+
+### 1827. azakhary/humanoit
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/azakhary/humanoit](https://github.com/azakhary/humanoit) |
+| ⭐ Stars | 6538 |
+| 🍴 Forks | 942 |
+| 👀 Watchers | 6538 |
+| 📝 Open Issues | 14 |
+| 💻 主语言 | JavaScript |
+| 🔥 热度等级 | - |
+| 📅 创建时间 | 2026-12-15 |
+| 🔄 最后更新 | 2026-12-22 |
+| 📜 License | MIT |
+
+**简介**：
+Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
 
 
 
