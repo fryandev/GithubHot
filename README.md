@@ -22,7 +22,9 @@
 │   ├── by-category/    # 按领域分类
 │   ├── by-hotness/     # 按热度分类
 │   ├── by-activity/    # 按活跃分类
-│   └── by-trend/       # 按趋势分类
+│   ├── by-trend/       # 按趋势分类
+│   ├── by-license/     # 按许可证分类
+│   └── METHODOLOGY.md  # 目录口径与评分说明
 ├── src/                # 源代码
 │   └── github_hot/
 ├── config.yaml         # 配置文件
@@ -82,6 +84,9 @@ PYTHONPATH=src python -m github_hot.cli list-projects --tag ai-ml
 # 按最低 Stars 筛选
 PYTHONPATH=src python -m github_hot.cli list-projects --min-stars 10000
 
+# 按许可证、最近活跃天数筛选，并排除已归档
+PYTHONPATH=src python -m github_hot.cli list-projects --license MIT --active-days 30 --exclude-archived
+
 # 查看单个项目详情
 PYTHONPATH=src python -m github_hot.cli info owner/repo
 
@@ -98,11 +103,9 @@ PYTHONPATH=src python -m github_hot.cli stats
 | ⭐ 热门 | Stars >= 5,000 |
 | 🚀 新兴 | 7日增速 >= 100 或 30日增速 >= 500 |
 
-综合评分公式：
-```
-score = stars * 1 + forks * 2 + watchers * 0.5 + open_issues * 0.1
-        + 7日日均增速 * 10 + 30日日均增速 * 5
-```
+综合评分公式与增速口径见 [docs/METHODOLOGY.md](docs/METHODOLOGY.md)，
+该页由 config.yaml 生成。注意增速基线是首次收录时的 Stars，
+不是滚动的 7 日前快照；热度只表达关注度，不等于质量或安全推荐。
 
 ## 📄 文档分类
 
@@ -111,6 +114,8 @@ score = stars * 1 + forks * 2 + watchers * 0.5 + open_issues * 0.1
 - [按热度分类](docs/by-hotness/)
 - [按活跃分类](docs/by-activity/)
 - [按趋势分类](docs/by-trend/)
+- [按许可证分类](docs/by-license/)
+- [目录口径与评分说明](docs/METHODOLOGY.md)
 
 ## 📝 License
 
