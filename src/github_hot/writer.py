@@ -10,7 +10,8 @@ from jinja2 import Template
 
 INDEX_TEMPLATE = """# 🔥 GitHub 热门项目精选
 
-> 最后更新：{{ update_time }}
+> 文档生成：{{ update_time }}
+> 数据口径：[目录口径与评分说明](METHODOLOGY.md)。热度只表达关注度，不等于质量或安全推荐；已归档项目在各列表中置底并标注。
 
 ## 📊 数据概览
 
@@ -50,11 +51,16 @@ INDEX_TEMPLATE = """# 🔥 GitHub 热门项目精选
 {% for trend in stats.trends %}- [{{ trend.description }}](by-trend/{{ trend.link }}) ({{ trend.count }})
 {% endfor %}
 
+### 按许可证
+
+{% for license in stats.licenses %}- [{{ license.name }}](by-license/{{ license.link }}) ({{ license.count }})
+{% endfor %}
+
 ## 📈 热门项目 Top 30
 
-| 排名 | 项目 | ⭐ Stars | 🍴 Forks | 语言 | 热度 |
-|---|---|---|---|---|---|
-{% for p in top_projects %}{{ loop.index }} | [{{ p.full_name }}](https://github.com/{{ p.full_name }}) | {{ p.stars }} | {{ p.forks }} | {{ p.language or '-' }} | {{ p.hotness_level or '-' }} |
+| 排名 | 项目 | ⭐ Stars | 🍴 Forks | 语言 | 许可证 | 最近推送 | 热度 |
+|---|---|---|---|---|---|---|---|
+{% for p in top_projects %}{{ loop.index }} | [{{ p.full_name }}](https://github.com/{{ p.full_name }}){% if p.archived %}（已归档）{% endif %} | {{ p.stars }} | {{ p.forks }} | {{ p.language or '-' }} | {{ p.license_display }} | {{ p.pushed_at[:10] if p.pushed_at else '-' }} | {{ p.hotness_level or '-' }} |
 {% endfor %}
 
 ---
@@ -65,7 +71,8 @@ INDEX_TEMPLATE = """# 🔥 GitHub 热门项目精选
 CATEGORY_TEMPLATE = """# {{ title }}
 
 > {{ description }}
-> 最后更新：{{ update_time }}
+> 文档生成：{{ update_time }}{% if data_time %}；本页项目最近抓取日期至 {{ data_time }}{% endif %}
+> 排序口径：按综合热度分降序，已归档项目置底。热度只表达关注度，不等于质量或安全推荐。详见[目录口径与评分说明]({{ methodology_link }})。
 
 {% if total_count %}共收录 **{{ total_count }}** 个项目{% endif %}
 {% if page_info %}（{{ page_info }}）{% endif %}
@@ -73,7 +80,7 @@ CATEGORY_TEMPLATE = """# {{ title }}
 ## 项目列表
 
 {% for p in projects %}
-### {{ global_index + loop.index }}. {{ p.full_name }}
+### {{ global_index + loop.index }}. {{ p.full_name }}{% if p.archived %}（已归档）{% endif %}
 
 | 属性 | 信息 |
 |---|---|
@@ -86,7 +93,10 @@ CATEGORY_TEMPLATE = """# {{ title }}
 | 🔥 热度等级 | {{ p.hotness_level or '-' }} |
 | 📅 创建时间 | {{ p.created_at[:10] if p.created_at else '-' }} |
 | 🔄 最后更新 | {{ p.updated_at[:10] if p.updated_at else '-' }} |
-| 📜 License | {{ p.license or '未知' }} |
+| 🚀 最近推送 | {{ p.pushed_at[:10] if p.pushed_at else '-' }} |
+| 📈 Stars 新增（自首次收录） | {{ p.growth_display }} |
+| 📜 License | {{ p.license_display }} |
+| 🗄️ 状态 | {{ '已归档' if p.archived else '未归档' }} |
 
 **简介**：
 {{ p.description or '暂无描述' }}
@@ -114,7 +124,8 @@ CATEGORY_TEMPLATE = """# {{ title }}
 PARENT_INDEX_TEMPLATE = """# {{ title }}
 
 > {{ description }}
-> 最后更新：{{ update_time }}
+> 文档生成：{{ update_time }}{% if data_time %}；本页项目最近抓取日期至 {{ data_time }}{% endif %}
+> 排序口径：按综合热度分降序，已归档项目置底。详见[目录口径与评分说明](../METHODOLOGY.md)。
 
 共收录 **{{ total_count }}** 个项目，分成 **{{ page_count }}** 页
 
@@ -126,6 +137,53 @@ PARENT_INDEX_TEMPLATE = """# {{ title }}
 ---
 
 *本仓库使用 [GithubHot](https://github.com/) 自动生成与维护*
+"""
+
+METHODOLOGY_TEMPLATE = """# 目录口径与评分说明
+
+> 文档生成：{{ update_time }}。本页由 config.yaml 的 hotness 配置生成，权重与等级以配置为准。
+
+## 数据来源与日期
+
+- 项目元数据来自 GitHub API，趋势榜来自 OpenGithubs 社区飙升榜。
+- 每个分类页标注文档生成时间与本页项目最近抓取日期；不同项目抓取日期不同，指标不是同一时刻的快照。
+- 新项目靠 refresh 抓飙升榜自动补录、update 按星数抓取，不人工维护项目清单。
+
+## 排序与热度分
+
+- 分类列表默认按综合热度分降序，已归档项目置底并标注「已归档」。
+- 热度只表达关注度，不等于质量、维护状态或安全推荐；选用前请核对许可证、最近推送与仓库现状。
+
+综合评分公式（权重来自 config.yaml）：
+
+```
+score = stars * {{ weights.stars }} + forks * {{ weights.forks }}
+        + watchers * {{ weights.watchers }} + open_issues * {{ weights.open_issues }}
+        + 日均增速基线 * {{ weights.recent_growth_7d }}（7 日口径）
+        + 日均增速基线 * {{ weights.recent_growth_30d }}（30 日口径）
+```
+
+热门等级门槛：传奇级 Stars >= {{ levels.legendary }}，非常热门 >= {{ levels.very_hot }}，
+热门 >= {{ levels.hot }}；新兴与基础热门还参考增速与 fork 数，见 config.yaml。
+
+## 增速口径（重要）
+
+- 数据库中的 stars_7d_ago / stars_30d_ago 保存的是项目首次收录时的 Stars 基线，
+  不是滚动的 7 日前或 30 日前快照。因此列表中的「Stars 新增（自首次收录）」
+  是当前 Stars 与首次收录基线的差值，时间跨度因项目而异，不能当作近 7 日新增比较。
+- 只抓取过一次、没有可比基线的项目显示「无数据」，不填零、不推算。
+- 真实零增长与基线未更新在现有数据中无法完全区分，增速只作参考。
+
+## 许可证口径
+
+- 许可证取 GitHub API 的 license 字段；为空或 NOASSERTION 的项目显示「未声明（待核实）」，
+  并归入 by-license/unknown.md，不推断其授权状态。
+- 许可证分组只按字段值归类，不构成法律意见；商用前请查仓库原文。
+
+## 已归档项目
+
+- archived 字段来自 GitHub API。已归档项目保留收录、置底展示并标注，
+  CLI 查询可用 --exclude-archived 排除。
 """
 
 README_TEMPLATE = """# {{ title }}
@@ -152,7 +210,9 @@ README_TEMPLATE = """# {{ title }}
 │   ├── by-category/    # 按领域分类
 │   ├── by-hotness/     # 按热度分类
 │   ├── by-activity/    # 按活跃分类
-│   └── by-trend/       # 按趋势分类
+│   ├── by-trend/       # 按趋势分类
+│   ├── by-license/     # 按许可证分类
+│   └── METHODOLOGY.md  # 目录口径与评分说明
 ├── src/                # 源代码
 │   └── github_hot/
 ├── config.yaml         # 配置文件
@@ -212,6 +272,9 @@ PYTHONPATH=src python -m github_hot.cli list-projects --tag ai-ml
 # 按最低 Stars 筛选
 PYTHONPATH=src python -m github_hot.cli list-projects --min-stars 10000
 
+# 按许可证、最近活跃天数筛选，并排除已归档
+PYTHONPATH=src python -m github_hot.cli list-projects --license MIT --active-days 30 --exclude-archived
+
 # 查看单个项目详情
 PYTHONPATH=src python -m github_hot.cli info owner/repo
 
@@ -228,11 +291,9 @@ PYTHONPATH=src python -m github_hot.cli stats
 | ⭐ 热门 | Stars >= 5,000 |
 | 🚀 新兴 | 7日增速 >= 100 或 30日增速 >= 500 |
 
-综合评分公式：
-```
-score = stars * 1 + forks * 2 + watchers * 0.5 + open_issues * 0.1
-        + 7日日均增速 * 10 + 30日日均增速 * 5
-```
+综合评分公式与增速口径见 [docs/METHODOLOGY.md](docs/METHODOLOGY.md)，
+该页由 config.yaml 生成。注意增速基线是首次收录时的 Stars，
+不是滚动的 7 日前快照；热度只表达关注度，不等于质量或安全推荐。
 
 ## 📄 文档分类
 
@@ -241,6 +302,8 @@ score = stars * 1 + forks * 2 + watchers * 0.5 + open_issues * 0.1
 - [按热度分类](docs/by-hotness/)
 - [按活跃分类](docs/by-activity/)
 - [按趋势分类](docs/by-trend/)
+- [按许可证分类](docs/by-license/)
+- [目录口径与评分说明](docs/METHODOLOGY.md)
 
 ## 📝 License
 
@@ -269,6 +332,24 @@ class DocumentWriter:
                 p["topics"] = []
         elif topics is None:
             p["topics"] = []
+
+        p["archived"] = bool(p.get("archived"))
+        license_name = (p.get("license") or "").strip()
+        p["license_display"] = (
+            license_name if license_name and license_name != "NOASSERTION"
+            else "未声明（待核实）"
+        )
+
+        # stars_7d_ago 是首次收录时的基线，不是滚动 7 日前快照；
+        # 只抓取过一次的项目没有可比基线，显示无数据而不是零增长。
+        stars = p.get("stars") or 0
+        baseline = p.get("stars_7d_ago") or 0
+        fetch_count = p.get("fetch_count") or 1
+        if fetch_count <= 1 or baseline <= 0:
+            p["growth_display"] = "无数据"
+        else:
+            growth = stars - baseline
+            p["growth_display"] = f"+{growth}" if growth > 0 else str(growth)
         return p
 
     def _write_paginated(self, out_dir: Path, base_filename: str, title: str,
@@ -276,7 +357,14 @@ class DocumentWriter:
         """写入分页文档，超过PAGE_SIZE则拆分"""
         total = len(projects)
         normalized = [self._normalize_project(p) for p in projects]
+        # 已归档置底；稳定排序保留组内原有顺序（热度或趋势名次）
+        normalized.sort(key=lambda p: p["archived"])
         update_time = datetime.now().strftime("%Y-%m-%d %H:%M")
+        fetch_dates = [
+            str(p["last_fetched_at"])[:10]
+            for p in normalized if p.get("last_fetched_at")
+        ]
+        data_time = max(fetch_dates) if fetch_dates else ""
 
         if total <= self.PAGE_SIZE:
             # 不超页，直接写入单文件
@@ -285,6 +373,8 @@ class DocumentWriter:
                 title=title,
                 description=description,
                 update_time=update_time,
+                data_time=data_time,
+                methodology_link="../METHODOLOGY.md",
                 total_count=total,
                 page_info="",
                 projects=normalized,
@@ -319,6 +409,8 @@ class DocumentWriter:
                 title=f"{title} - 第 {page_num} 页",
                 description=description,
                 update_time=update_time,
+                data_time=data_time,
+                methodology_link="../../METHODOLOGY.md",
                 total_count=total,
                 page_info=f"第 {page_num}/{page_count} 页",
                 projects=page_projects,
@@ -341,6 +433,7 @@ class DocumentWriter:
             title=title,
             description=description,
             update_time=update_time,
+            data_time=data_time,
             total_count=total,
             page_count=page_count,
             pages=pages_info,
@@ -444,6 +537,19 @@ class DocumentWriter:
             for name, desc in domain_map.items():
                 domains.append({"name": name, "description": desc, "link": f"{name}.md", "count": 0})
 
+        licenses = []
+        for item in stats.get("license_distribution", []):
+            name = item.get("license") or ""
+            display = name if name and name != "NOASSERTION" else "未声明（待核实）"
+            licenses.append({
+                "name": display,
+                "count": item.get("count", 0),
+                "link": f"{self._license_slug(name)}.md",
+            })
+
+        top_projects = [self._normalize_project(p) for p in projects]
+        top_projects.sort(key=lambda p: p["archived"])
+
         template = Template(INDEX_TEMPLATE)
         content = template.render(
             update_time=datetime.now().strftime("%Y-%m-%d %H:%M"),
@@ -455,8 +561,9 @@ class DocumentWriter:
                 "levels": levels,
                 "activities": activities,
                 "trends": trends,
+                "licenses": licenses,
             },
-            top_projects=[self._normalize_project(p) for p in projects[:30]],
+            top_projects=top_projects[:30],
         )
 
         (self.output_dir / "README.md").write_text(content, encoding="utf-8")
@@ -523,12 +630,49 @@ class DocumentWriter:
             "活跃",
         )
 
+    def write_by_license(self, license_name: str, projects: List[Dict]):
+        """按许可证写入文档；未声明与 NOASSERTION 归入 unknown"""
+        out_dir = self.output_dir / "by-license"
+        out_dir.mkdir(exist_ok=True)
+        display = (
+            license_name
+            if license_name and license_name != "NOASSERTION"
+            else "未声明（待核实）"
+        )
+        self._write_paginated(
+            out_dir, self._license_slug(license_name),
+            f"📜 {display} 许可证项目",
+            f"许可证字段为 {display} 的热门开源项目",
+            projects,
+            "许可证",
+        )
+
+    def write_methodology(self, config: Dict[str, Any]):
+        """按 config.yaml 生成目录口径与评分说明"""
+        hotness = config.get("hotness", {})
+        template = Template(METHODOLOGY_TEMPLATE)
+        content = template.render(
+            update_time=datetime.now().strftime("%Y-%m-%d %H:%M"),
+            weights=hotness.get("weights", {}),
+            levels=hotness.get("levels", {}),
+        )
+        (self.output_dir / "METHODOLOGY.md").write_text(content, encoding="utf-8")
+        print("  ✅ 口径说明: docs/METHODOLOGY.md")
+
     def write_project_readme(self, title: str = "GithubHot"):
         """写入项目根目录 README"""
         template = Template(README_TEMPLATE)
         content = template.render(title=title)
         Path("README.md").write_text(content, encoding="utf-8")
         print(f"  ✅ 项目 README: README.md")
+
+    @staticmethod
+    def _license_slug(license_name: str) -> str:
+        """许可证文件名；未声明统一为 unknown"""
+        name = (license_name or "").strip()
+        if not name or name == "NOASSERTION":
+            return "unknown"
+        return name.lower().replace(" ", "-").replace("+", "plus").replace("/", "-")
 
     @staticmethod
     def _slugify(text: str) -> str:

@@ -351,18 +351,54 @@ class Database:
         cursor = self.conn.execute(sql, params)
         return [dict(row) for row in cursor.fetchall()]
 
-    def get_projects_by_tag(self, tag_name: str, limit: Optional[int] = None) -> List[Dict]:
-        """根据标签获取项目"""
+    def get_projects_by_tag(
+        self,
+        tag_name: str,
+        limit: Optional[int] = None,
+        license_name: Optional[str] = None,
+        active_days: Optional[int] = None,
+        exclude_archived: bool = False,
+        min_stars: int = 0,
+    ) -> List[Dict]:
+        """根据标签获取项目，可叠加许可证、活跃与归档筛选"""
         sql = """
             SELECT p.* FROM projects p
             JOIN project_tags pt ON p.id = pt.project_id
             JOIN tags t ON pt.tag_id = t.id
             WHERE t.name = ?
-            ORDER BY p.hotness_score DESC
         """
+        params: list = [tag_name]
+        if license_name:
+            sql += " AND p.license = ?"
+            params.append(license_name)
+        if active_days:
+            sql += " AND p.pushed_at >= datetime('now', ?)"
+            params.append(f"-{int(active_days)} days")
+        if exclude_archived:
+            sql += " AND p.archived = 0"
+        if min_stars:
+            sql += " AND p.stars >= ?"
+            params.append(min_stars)
+        sql += " ORDER BY p.archived ASC, p.hotness_score DESC"
         if limit:
-            sql += f" LIMIT {limit}"
-        cursor = self.conn.execute(sql, (tag_name,))
+            sql += f" LIMIT {int(limit)}"
+        cursor = self.conn.execute(sql, tuple(params))
+        return [dict(row) for row in cursor.fetchall()]
+
+    def get_projects_by_license(self, license_name: str) -> List[Dict]:
+        """根据许可证获取项目；空字符串表示未声明或 NOASSERTION"""
+        if license_name:
+            cursor = self.conn.execute(
+                """SELECT * FROM projects WHERE license = ?
+                   ORDER BY archived ASC, hotness_score DESC""",
+                (license_name,),
+            )
+        else:
+            cursor = self.conn.execute(
+                """SELECT * FROM projects
+                   WHERE license IS NULL OR license = '' OR license = 'NOASSERTION'
+                   ORDER BY archived ASC, hotness_score DESC"""
+            )
         return [dict(row) for row in cursor.fetchall()]
 
     def get_project_count(self, where: str = "", params: tuple = ()) -> int:
@@ -494,9 +530,18 @@ class Database:
             "SELECT COUNT(*) FROM projects WHERE pushed_at >= ? AND pushed_at < ?",
             (monthly_cutoff, weekly_cutoff)
         ).fetchone()[0]
+        license_rows = self.conn.execute(
+            """SELECT CASE WHEN license IS NULL OR license = ''
+                        OR license = 'NOASSERTION' THEN '' ELSE license END AS lic,
+                      COUNT(*) as cnt
+               FROM projects GROUP BY lic ORDER BY cnt DESC"""
+        ).fetchall()
         return {
             "total_projects": total,
             "hot_projects": hot,
+            "license_distribution": [
+                {"license": r["lic"], "count": r["cnt"]} for r in license_rows
+            ],
             "language_distribution": [{"language": r["language"], "count": r["cnt"]} for r in languages],
             "level_distribution": [{"level": r["hotness_level"], "count": r["cnt"]} for r in levels],
             "domain_distribution": [{"name": r["name"], "count": r["cnt"]} for r in domains],

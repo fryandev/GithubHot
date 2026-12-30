@@ -231,7 +231,20 @@ def generate(ctx):
             if projects:
                 writer.write_by_trend(period, desc, projects)
 
-        # 7. 项目 README
+        # 7. 按许可证分类
+        for item in stats.get("license_distribution", []):
+            license_name = item.get("license") or ""
+            projects = db.get_projects_by_license(license_name)
+            if projects:
+                writer.write_by_license(license_name, projects)
+
+        # 8. 目录口径与评分说明（由 config.yaml 生成）
+        import yaml
+        with open("config.yaml", "r", encoding="utf-8") as f:
+            config = yaml.safe_load(f) or {}
+        writer.write_methodology(config)
+
+        # 9. 项目 README
         writer.write_project_readme()
 
         print(f"\n✅ 文档生成完成！")
@@ -275,40 +288,63 @@ def update(ctx):
 @click.option("--language", "-l", default=None, help="按语言筛选")
 @click.option("--tag", "-t", default=None, help="按标签筛选")
 @click.option("--min-stars", default=0, help="最低 stars")
+@click.option("--license", "license_name", default=None, help="按许可证筛选，如 MIT")
+@click.option("--active-days", default=None, type=int, help="最近 N 天内有推送")
+@click.option("--exclude-archived", is_flag=True, help="排除已归档项目")
 @click.pass_context
-def list_projects(ctx, limit, language, tag, min_stars):
+def list_projects(ctx, limit, language, tag, min_stars, license_name,
+                  active_days, exclude_archived):
     """列出项目"""
     db = Database(ctx.obj["db_path"])
 
     try:
         if tag:
-            projects = db.get_projects_by_tag(tag, limit=limit)
-        elif language:
-            projects = db.get_all_projects(
-                where="language = ? AND stars >= ?",
-                params=(language, min_stars),
+            projects = db.get_projects_by_tag(
+                tag,
                 limit=limit,
-                order_by="hotness_score DESC",
+                license_name=license_name,
+                active_days=active_days,
+                exclude_archived=exclude_archived,
+                min_stars=min_stars,
             )
         else:
-            where = f"stars >= {min_stars}"
+            conditions = ["stars >= ?"]
+            params: list = [min_stars]
+            if language:
+                conditions.append("language = ?")
+                params.append(language)
+            if license_name:
+                conditions.append("license = ?")
+                params.append(license_name)
+            if active_days:
+                conditions.append("pushed_at >= datetime('now', ?)")
+                params.append(f"-{int(active_days)} days")
+            if exclude_archived:
+                conditions.append("archived = 0")
             projects = db.get_all_projects(
-                where=where,
+                where=" AND ".join(conditions),
+                params=tuple(params),
                 limit=limit,
-                order_by="hotness_score DESC",
+                order_by="archived ASC, hotness_score DESC",
             )
 
         if not projects:
             print("未找到项目")
             return
 
-        print(f"\n{'排名':<4} {'项目':<40} {'⭐':<8} {'🍴':<8} {'语言':<12} {'热度'}")
-        print("-" * 90)
+        print(f"\n{'排名':<4} {'项目':<40} {'⭐':<8} {'🍴':<8} {'语言':<12} {'许可证':<14} {'最近推送':<12} {'热度'}")
+        print("-" * 118)
         for i, p in enumerate(projects, 1):
             name = p["full_name"][:38]
+            if p.get("archived"):
+                name = f"{name}（已归档）"[:38]
             lang = (p["language"] or "-")[:10]
+            license_name = (p.get("license") or "").strip()
+            if not license_name or license_name == "NOASSERTION":
+                license_name = "未声明"
+            pushed = (p.get("pushed_at") or "-")[:10]
             level = p.get("hotness_level", "") or "-"
-            print(f"{i:<4} {name:<40} {p['stars']:<8} {p['forks']:<8} {lang:<12} {level}")
+            print(f"{i:<4} {name:<40} {p['stars']:<8} {p['forks']:<8} {lang:<12} {license_name[:12]:<14} {pushed:<12} {level}")
     finally:
         db.close()
 

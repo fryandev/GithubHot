@@ -74,6 +74,8 @@ schedule>=1.2.0
 │   ├── by-hotness/          # 按热度等级分类
 │   ├── by-activity/         # 按最近活跃时间分类
 │   ├── by-trend/            # 按 OpenGithubs 趋势榜分类
+│   ├── by-license/          # 按许可证分类（未声明归 unknown）
+│   ├── METHODOLOGY.md       # 目录口径与评分说明（由 config.yaml 生成）
 │   ├── TRANSLATION.md       # 翻译工作流详细说明
 │   ├── FETCH_STRATEGY.md    # 抓取策略详细说明（REST vs GraphQL、穷尽方案）
 │   └── TRANSLATION-legacy.md
@@ -232,7 +234,9 @@ ranking_date, fetched_at
 - `DocumentWriter`：Markdown 文档生成器
 - 使用内嵌的 Jinja2 字符串模板（`INDEX_TEMPLATE`、`CATEGORY_TEMPLATE`、`PARENT_INDEX_TEMPLATE`、`README_TEMPLATE`）
 - `_write_paginated`：单类项目超过 `PAGE_SIZE=100` 时自动拆分为多页，并生成上下页链接和父索引页
-- 输出目录结构：`docs/by-language/`、`docs/by-category/`、`docs/by-hotness/`、`docs/by-activity/`、`docs/by-trend/`
+- 输出目录结构：`docs/by-language/`、`docs/by-category/`、`docs/by-hotness/`、`docs/by-activity/`、`docs/by-trend/`、`docs/by-license/`，另有 `docs/METHODOLOGY.md` 口径页
+- 分类列表按热度分降序、已归档置底并标注；页眉标注文档生成时间、本页最近抓取日期与排序口径
+- `stars_7d_ago` 是首次收录基线而非滚动 7 日快照，列表显示「Stars 新增（自首次收录）」，无基线显示无数据
 
 ---
 
@@ -317,9 +321,13 @@ docs:
 
 ## 测试策略
 
-**当前项目没有自动化测试套件**（无 `tests/` 目录、无 pytest 配置）。
+`tests/` 下有 unittest 测试（目录口径、归档置底、许可证与活跃筛选），运行：
 
-验证方式以手动 CLI 命令和数据库查询为主：
+```bash
+.venv/bin/python -m unittest discover -s tests -v
+```
+
+其余验证以手动 CLI 命令和数据库查询为主：
 
 ```bash
 # 验证抓取
