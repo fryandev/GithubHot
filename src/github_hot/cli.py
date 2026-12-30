@@ -150,7 +150,13 @@ def classify(ctx):
 def generate(ctx):
     """生成 Markdown 文档"""
     db = Database(ctx.obj["db_path"])
-    writer = DocumentWriter()
+    import yaml
+    with open("config.yaml", "r", encoding="utf-8") as f:
+        config = yaml.safe_load(f) or {}
+    docs_config = config.get("docs", {})
+    writer = DocumentWriter(
+        project_page_min_stars=docs_config.get("project_page_min_stars", 20000)
+    )
 
     try:
         print("\n📝 开始生成文档...")
@@ -238,13 +244,34 @@ def generate(ctx):
             if projects:
                 writer.write_by_license(license_name, projects)
 
-        # 8. 目录口径与评分说明（由 config.yaml 生成）
-        import yaml
-        with open("config.yaml", "r", encoding="utf-8") as f:
-            config = yaml.safe_load(f) or {}
+        # 8. 实体页：项目详情与作者页
+        owner_stats = db.get_owner_stats(
+            docs_config.get("owner_page_min_projects", 3))
+        owner_page_names = {item["owner"] for item in owner_stats}
+        for item in owner_stats:
+            writer.write_owner_page(
+                item["owner"], db.get_projects_by_owner(item["owner"]), item)
+        print(f"  ✅ 作者页: docs/owners/ ({len(owner_stats)} 个)")
+
+        page_projects = db.get_all_projects(
+            where="stars >= ?",
+            params=(writer.project_page_min_stars,),
+            order_by="hotness_score DESC",
+        )
+        for project in page_projects:
+            writer.write_project_page(
+                project,
+                db.get_project_tags(project["id"]),
+                db.get_related_projects(project["id"]),
+                db.get_project_history(project["full_name"]),
+                project["owner"] in owner_page_names,
+            )
+        print(f"  ✅ 项目详情页: docs/projects/ ({len(page_projects)} 个)")
+
+        # 9. 目录口径与评分说明（由 config.yaml 生成）
         writer.write_methodology(config)
 
-        # 9. 项目 README
+        # 10. 项目 README
         writer.write_project_readme()
 
         print(f"\n✅ 文档生成完成！")

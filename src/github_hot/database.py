@@ -401,6 +401,65 @@ class Database:
             )
         return [dict(row) for row in cursor.fetchall()]
 
+    def get_owner_stats(self, min_projects: int = 3) -> List[Dict]:
+        """收录项目数达到门槛的作者与组织统计"""
+        cursor = self.conn.execute(
+            """SELECT owner, COUNT(*) AS project_count,
+                      SUM(stars) AS total_stars,
+                      SUM(archived) AS archived_count,
+                      MAX(pushed_at) AS latest_pushed
+               FROM projects GROUP BY owner
+               HAVING COUNT(*) >= ?
+               ORDER BY total_stars DESC""",
+            (int(min_projects),),
+        )
+        owners = []
+        for row in cursor.fetchall():
+            item = dict(row)
+            lang_cursor = self.conn.execute(
+                """SELECT language, COUNT(*) AS count FROM projects
+                   WHERE owner = ? AND language != ''
+                   GROUP BY language ORDER BY count DESC""",
+                (item["owner"],),
+            )
+            item["languages"] = [dict(r) for r in lang_cursor.fetchall()]
+            owners.append(item)
+        return owners
+
+    def get_projects_by_owner(self, owner: str) -> List[Dict]:
+        """某作者或组织的全部收录项目，已归档置底"""
+        cursor = self.conn.execute(
+            """SELECT * FROM projects WHERE owner = ?
+               ORDER BY archived ASC, hotness_score DESC""",
+            (owner,),
+        )
+        return [dict(row) for row in cursor.fetchall()]
+
+    def get_related_projects(self, project_id: int, limit: int = 10) -> List[Dict]:
+        """同领域标签的相关项目，已归档置底"""
+        cursor = self.conn.execute(
+            """SELECT DISTINCT p.* FROM projects p
+               JOIN project_tags pt ON p.id = pt.project_id
+               JOIN tags t ON pt.tag_id = t.id AND t.category = 'domain'
+               WHERE p.id != ?
+                 AND pt.tag_id IN (
+                     SELECT tag_id FROM project_tags WHERE project_id = ?
+                 )
+               ORDER BY p.archived ASC, p.hotness_score DESC
+               LIMIT ?""",
+            (project_id, project_id, int(limit)),
+        )
+        return [dict(row) for row in cursor.fetchall()]
+
+    def get_project_history(self, full_name: str, limit: int = 10) -> List[Dict]:
+        """项目最近的抓取历史"""
+        cursor = self.conn.execute(
+            """SELECT stars, forks, open_issues, fetched_at FROM fetch_history
+               WHERE full_name = ? ORDER BY fetched_at DESC LIMIT ?""",
+            (full_name, int(limit)),
+        )
+        return [dict(row) for row in cursor.fetchall()]
+
     def get_project_count(self, where: str = "", params: tuple = ()) -> int:
         """获取项目数量"""
         sql = "SELECT COUNT(*) FROM projects"

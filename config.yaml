@@ -197,3 +197,7 @@ docs:
   projects_per_page: 50
   # 是否生成趋势图数据
   generate_trends: true
+  # 项目详情页门槛：Stars 达到该值才生成 docs/projects/{owner}/{name}.md
+  project_page_min_stars: 20000
+  # 作者页门槛：收录项目数达到该值才生成 docs/owners/{owner}.md
+  owner_page_min_projects: 3

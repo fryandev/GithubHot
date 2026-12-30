@@ -80,7 +80,7 @@ CATEGORY_TEMPLATE = """# {{ title }}
 ## 项目列表
 
 {% for p in projects %}
-### {{ global_index + loop.index }}. {{ p.full_name }}{% if p.archived %}（已归档）{% endif %}
+### {{ global_index + loop.index }}. {% if p.has_page %}[{{ p.full_name }}]({{ project_link_prefix }}{{ p.owner }}/{{ p.name }}.md){% else %}{{ p.full_name }}{% endif %}{% if p.archived %}（已归档）{% endif %}
 
 | 属性 | 信息 |
 |---|---|
@@ -212,6 +212,8 @@ README_TEMPLATE = """# {{ title }}
 │   ├── by-activity/    # 按活跃分类
 │   ├── by-trend/       # 按趋势分类
 │   ├── by-license/     # 按许可证分类
+│   ├── projects/       # 项目详情页（Stars 达门槛）
+│   ├── owners/         # 作者与组织页
 │   └── METHODOLOGY.md  # 目录口径与评分说明
 ├── src/                # 源代码
 │   └── github_hot/
@@ -311,17 +313,92 @@ MIT
 """
 
 
+PROJECT_TEMPLATE = """# {{ p.full_name }}{% if p.archived %}（已归档）{% endif %}
+
+> 文档生成：{{ update_time }}{% if p.last_fetched_at %}；最近抓取：{{ p.last_fetched_at[:10] }}{% endif %}
+> 口径见[目录口径与评分说明](../../METHODOLOGY.md)。热度只表达关注度，不等于质量或安全推荐。
+
+| 属性 | 信息 |
+|---|---|
+| 链接 | [https://github.com/{{ p.full_name }}](https://github.com/{{ p.full_name }}) |
+{% if owner_has_page %}| 作者 / 组织 | [{{ p.owner }}](../../owners/{{ p.owner }}.md) |
+{% else %}| 作者 / 组织 | {{ p.owner }} |
+{% endif %}| ⭐ Stars | {{ p.stars }} |
+| 📈 Stars 新增（自首次收录） | {{ p.growth_display }} |
+| 🍴 Forks | {{ p.forks }} |
+| 👀 Watchers | {{ p.watchers }} |
+| 📝 Open Issues | {{ p.open_issues }} |
+| 💻 主语言 | {{ p.language or '未知' }} |
+| 🔥 热度等级 | {{ p.hotness_level or '-' }}（分 {{ p.hotness_score }}） |
+| 📅 创建时间 | {{ p.created_at[:10] if p.created_at else '-' }} |
+| 🚀 最近推送 | {{ p.pushed_at[:10] if p.pushed_at else '-' }} |
+| 📜 License | {{ p.license_display }} |
+| 🗄️ 状态 | {{ '已归档' if p.archived else '未归档' }} |
+
+**简介**：
+{{ p.description or '暂无描述' }}
+
+{% if p.description_zh and p.description_zh != p.description %}**中文简介**：
+{{ p.description_zh }}
+{% endif %}
+
+**Topics**：{% if p.topics %}{{ p.topics | join(', ') }}{% else %}-{% endif %}
+
+{% if tags %}## 分类标签
+
+| 标签 | 类别 | 置信度 |
+|---|---|---|
+{% for t in tags %}| {{ t.name }} | {{ t.category }} | {{ t.confidence }} |
+{% endfor %}{% endif %}
+{% if history %}## 抓取历史（最近 {{ history|length }} 次）
+
+| 抓取时间 | Stars | Forks | Open Issues |
+|---|---|---|---|
+{% for h in history %}| {{ h.fetched_at[:10] }} | {{ h.stars }} | {{ h.forks }} | {{ h.open_issues }} |
+{% endfor %}{% endif %}
+{% if related %}## 同领域相关项目
+
+{% for r in related %}- [{{ r.full_name }}](https://github.com/{{ r.full_name }}){% if r.archived %}（已归档）{% endif %} ⭐ {{ r.stars }} · {{ r.language or '-' }} · {{ r.license_display }}
+{% endfor %}{% endif %}
+"""
+
+OWNER_TEMPLATE = """# {{ owner }}
+
+> 文档生成：{{ update_time }}
+> 口径见[目录口径与评分说明](../METHODOLOGY.md)。只统计已收录项目，不代表作者全部仓库。
+
+| 指标 | 数值 |
+|---|---|
+| 收录项目数 | {{ stats.project_count }} |
+| 总 Stars | {{ stats.total_stars }} |
+| 已归档项目 | {{ stats.archived_count }} |
+| 最近推送 | {{ stats.latest_pushed[:10] if stats.latest_pushed else '-' }} |
+
+{% if stats.languages %}## 语言分布
+
+{% for lang in stats.languages %}- {{ lang.language or '未知' }}：{{ lang.count }}
+{% endfor %}{% endif %}
+## 项目列表
+
+| 项目 | ⭐ Stars | 语言 | 许可证 | 最近推送 | 状态 |
+|---|---|---|---|---|---|
+{% for p in projects %}| {% if p.has_page %}[{{ p.full_name }}](../projects/{{ p.owner }}/{{ p.name }}.md){% else %}[{{ p.full_name }}](https://github.com/{{ p.full_name }}){% endif %} | {{ p.stars }} | {{ p.language or '-' }} | {{ p.license_display }} | {{ p.pushed_at[:10] if p.pushed_at else '-' }} | {{ '已归档' if p.archived else '未归档' }} |
+{% endfor %}
+"""
+
+
 class DocumentWriter:
     """Markdown 文档生成器"""
 
     PAGE_SIZE = 100  # 每页最多项目数
 
-    def __init__(self, output_dir: str = "docs"):
+    def __init__(self, output_dir: str = "docs",
+                 project_page_min_stars: int = 20000):
         self.output_dir = Path(output_dir)
         self.output_dir.mkdir(parents=True, exist_ok=True)
+        self.project_page_min_stars = project_page_min_stars
 
-    @staticmethod
-    def _normalize_project(project: Dict[str, Any]) -> Dict[str, Any]:
+    def _normalize_project(self, project: Dict[str, Any]) -> Dict[str, Any]:
         """规范化项目数据，确保 topics 等字段格式正确"""
         p = dict(project)
         topics = p.get("topics")
@@ -350,6 +427,8 @@ class DocumentWriter:
         else:
             growth = stars - baseline
             p["growth_display"] = f"+{growth}" if growth > 0 else str(growth)
+
+        p["has_page"] = stars >= self.project_page_min_stars
         return p
 
     def _write_paginated(self, out_dir: Path, base_filename: str, title: str,
@@ -375,6 +454,7 @@ class DocumentWriter:
                 update_time=update_time,
                 data_time=data_time,
                 methodology_link="../METHODOLOGY.md",
+                project_link_prefix="../projects/",
                 total_count=total,
                 page_info="",
                 projects=normalized,
@@ -411,6 +491,7 @@ class DocumentWriter:
                 update_time=update_time,
                 data_time=data_time,
                 methodology_link="../../METHODOLOGY.md",
+                project_link_prefix="../../projects/",
                 total_count=total,
                 page_info=f"第 {page_num}/{page_count} 页",
                 projects=page_projects,
@@ -658,6 +739,40 @@ class DocumentWriter:
         )
         (self.output_dir / "METHODOLOGY.md").write_text(content, encoding="utf-8")
         print("  ✅ 口径说明: docs/METHODOLOGY.md")
+
+    def write_project_page(self, project: Dict[str, Any],
+                           tags: List[Dict], related: List[Dict],
+                           history: List[Dict], owner_has_page: bool):
+        """写入单个项目详情页 docs/projects/{owner}/{name}.md"""
+        p = self._normalize_project(project)
+        out_dir = self.output_dir / "projects" / p["owner"]
+        out_dir.mkdir(parents=True, exist_ok=True)
+        template = Template(PROJECT_TEMPLATE)
+        content = template.render(
+            p=p,
+            tags=tags,
+            related=[self._normalize_project(r) for r in related],
+            history=history,
+            owner_has_page=owner_has_page,
+            update_time=datetime.now().strftime("%Y-%m-%d %H:%M"),
+        )
+        (out_dir / f"{p['name']}.md").write_text(content, encoding="utf-8")
+
+    def write_owner_page(self, owner: str, projects: List[Dict],
+                         stats: Dict[str, Any]):
+        """写入作者与组织页 docs/owners/{owner}.md"""
+        out_dir = self.output_dir / "owners"
+        out_dir.mkdir(exist_ok=True)
+        normalized = [self._normalize_project(p) for p in projects]
+        normalized.sort(key=lambda p: p["archived"])
+        template = Template(OWNER_TEMPLATE)
+        content = template.render(
+            owner=owner,
+            projects=normalized,
+            stats=stats,
+            update_time=datetime.now().strftime("%Y-%m-%d %H:%M"),
+        )
+        (out_dir / f"{owner}.md").write_text(content, encoding="utf-8")
 
     def write_project_readme(self, title: str = "GithubHot"):
         """写入项目根目录 README"""
