@@ -158,7 +158,8 @@ def generate(ctx):
         config = yaml.safe_load(f) or {}
     docs_config = config.get("docs", {})
     writer = DocumentWriter(
-        project_page_min_stars=docs_config.get("project_page_min_stars", 20000)
+        project_page_min_stars=docs_config.get("project_page_min_stars", 20000),
+        blocked_reasons=db.get_blocked_reasons(),
     )
 
     try:
@@ -685,6 +686,50 @@ def events_cmd(ctx, status, limit, mark, event_id):
             print(f"#{row['id']} [{row['status']}] "
                   f"{str(row['occurred_at'])[:10]} {row['title']}")
             print(f"    {row['source_url']}")
+    finally:
+        db.close()
+
+
+@cli.command(name="safety")
+@click.argument("action", type=click.Choice(
+    ["block", "unblock", "list", "alias", "aliases"]))
+@click.argument("full_name", required=False)
+@click.argument("extra", required=False)
+@click.option("--reason", default="", help="拦截或解除原因")
+@click.option("--evidence", default="", help="证据链接")
+@click.pass_context
+def safety_cmd(ctx, action, full_name, extra, reason, evidence):
+    """安全拦截与别名：block/unblock/list/alias/aliases"""
+    db = Database(ctx.obj["db_path"])
+    try:
+        if action == "list":
+            rows = db.list_safety_blocks(include_lifted=True)
+            if not rows:
+                print("安全拦截名单为空")
+            for row in rows:
+                state = "已解除" if row["lifted_at"] else "拦截中"
+                print(f"[{state}] {row['full_name']}：{row['reason']}"
+                      f" {row['evidence_url'] or ''}")
+        elif action == "aliases":
+            rows = db.list_aliases()
+            if not rows:
+                print("暂无项目别名")
+            for row in rows:
+                print(f"{row['old_full_name']} -> {row['new_full_name']}")
+        elif action == "alias":
+            if not full_name or not extra:
+                print("用法：safety alias 旧名 新名")
+                return
+            db.add_alias(full_name, extra)
+            print(f"✅ 已记录别名 {full_name} -> {extra}")
+        elif not full_name or not reason:
+            print("请提供 owner/repo 与 --reason")
+        elif action == "block":
+            db.block_project(full_name, reason, evidence)
+            print(f"⚠️ 已拦截 {full_name}：{reason}")
+        else:
+            ok = db.unblock_project(full_name, reason)
+            print(f"{'✅ 已解除拦截' if ok else '不在拦截名单中'} {full_name}")
     finally:
         db.close()
 
