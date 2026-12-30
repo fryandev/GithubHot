@@ -121,6 +121,23 @@ CREATE TABLE IF NOT EXISTS project_state (
     observed_at TEXT DEFAULT CURRENT_TIMESTAMP
 );
 
+-- 安全拦截名单（解除保留记录与依据）
+CREATE TABLE IF NOT EXISTS safety_blocks (
+    full_name TEXT PRIMARY KEY,
+    reason TEXT NOT NULL,
+    evidence_url TEXT,
+    blocked_at TEXT DEFAULT CURRENT_TIMESTAMP,
+    lifted_at TEXT,
+    lift_reason TEXT
+);
+
+-- 项目迁移别名（旧名指向新名）
+CREATE TABLE IF NOT EXISTS project_aliases (
+    old_full_name TEXT PRIMARY KEY,
+    new_full_name TEXT NOT NULL,
+    noted_at TEXT DEFAULT CURRENT_TIMESTAMP
+);
+
 -- 创建索引
 CREATE INDEX IF NOT EXISTS idx_projects_stars ON projects(stars DESC);
 CREATE INDEX IF NOT EXISTS idx_projects_hotness ON projects(hotness_score DESC);
@@ -578,6 +595,66 @@ class Database:
             ),
         )
         self.conn.commit()
+
+    # ------------------------------------------------------------------
+    # 安全拦截与项目别名
+    # ------------------------------------------------------------------
+
+    def block_project(self, full_name: str, reason: str,
+                      evidence_url: str = ""):
+        self.conn.execute(
+            """INSERT OR REPLACE INTO safety_blocks
+               (full_name, reason, evidence_url, blocked_at, lifted_at,
+                lift_reason)
+               VALUES (?, ?, ?, CURRENT_TIMESTAMP, NULL, NULL)""",
+            (full_name, reason, evidence_url),
+        )
+        self.conn.commit()
+
+    def unblock_project(self, full_name: str, lift_reason: str) -> bool:
+        cursor = self.conn.execute(
+            """UPDATE safety_blocks
+               SET lifted_at = CURRENT_TIMESTAMP, lift_reason = ?
+               WHERE full_name = ? AND lifted_at IS NULL""",
+            (lift_reason, full_name),
+        )
+        self.conn.commit()
+        return cursor.rowcount > 0
+
+    def list_safety_blocks(self, include_lifted: bool = False) -> List[Dict]:
+        sql = "SELECT * FROM safety_blocks"
+        if not include_lifted:
+            sql += " WHERE lifted_at IS NULL"
+        sql += " ORDER BY blocked_at DESC"
+        cursor = self.conn.execute(sql)
+        return [dict(row) for row in cursor.fetchall()]
+
+    def get_blocked_reasons(self) -> Dict[str, str]:
+        return {
+            row["full_name"]: row["reason"]
+            for row in self.list_safety_blocks()
+        }
+
+    def add_alias(self, old_full_name: str, new_full_name: str):
+        self.conn.execute(
+            """INSERT OR REPLACE INTO project_aliases
+               (old_full_name, new_full_name) VALUES (?, ?)""",
+            (old_full_name, new_full_name),
+        )
+        self.conn.commit()
+
+    def resolve_alias(self, full_name: str) -> str:
+        cursor = self.conn.execute(
+            "SELECT new_full_name FROM project_aliases WHERE old_full_name = ?",
+            (full_name,),
+        )
+        row = cursor.fetchone()
+        return row[0] if row else full_name
+
+    def list_aliases(self) -> List[Dict]:
+        cursor = self.conn.execute(
+            "SELECT * FROM project_aliases ORDER BY old_full_name")
+        return [dict(row) for row in cursor.fetchall()]
 
     def get_project_count(self, where: str = "", params: tuple = ()) -> int:
         """获取项目数量"""

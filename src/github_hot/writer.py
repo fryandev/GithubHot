@@ -60,7 +60,7 @@ INDEX_TEMPLATE = """# 🔥 GitHub 热门项目精选
 
 | 排名 | 项目 | ⭐ Stars | 🍴 Forks | 语言 | 许可证 | 最近推送 | 热度 |
 |---|---|---|---|---|---|---|---|
-{% for p in top_projects %}{{ loop.index }} | [{{ p.full_name }}](https://github.com/{{ p.full_name }}){% if p.archived %}（已归档）{% endif %} | {{ p.stars }} | {{ p.forks }} | {{ p.language or '-' }} | {{ p.license_display }} | {{ p.pushed_at[:10] if p.pushed_at else '-' }} | {{ p.hotness_level or '-' }} |
+{% for p in top_projects %}{{ loop.index }} | [{{ p.full_name }}](https://github.com/{{ p.full_name }}){% if p.archived %}（已归档）{% endif %}{% if p.blocked %}（⚠️ 安全拦截）{% endif %} | {{ p.stars }} | {{ p.forks }} | {{ p.language or '-' }} | {{ p.license_display }} | {{ p.pushed_at[:10] if p.pushed_at else '-' }} | {{ p.hotness_level or '-' }} |
 {% endfor %}
 
 ---
@@ -80,7 +80,10 @@ CATEGORY_TEMPLATE = """# {{ title }}
 ## 项目列表
 
 {% for p in projects %}
-### {{ global_index + loop.index }}. {% if p.has_page %}[{{ p.full_name }}]({{ project_link_prefix }}{{ p.owner }}/{{ p.name }}.md){% else %}{{ p.full_name }}{% endif %}{% if p.archived %}（已归档）{% endif %}
+### {{ global_index + loop.index }}. {% if p.has_page %}[{{ p.full_name }}]({{ project_link_prefix }}{{ p.owner }}/{{ p.name }}.md){% else %}{{ p.full_name }}{% endif %}{% if p.archived %}（已归档）{% endif %}{% if p.blocked %}（⚠️ 安全拦截）{% endif %}
+{% if p.blocked %}
+> ⚠️ 安全拦截：{{ p.block_reason }}。请勿下载或运行，详情见来源证据。
+{% endif %}
 
 | 属性 | 信息 |
 |---|---|
@@ -314,7 +317,10 @@ MIT
 """
 
 
-PROJECT_TEMPLATE = """# {{ p.full_name }}{% if p.archived %}（已归档）{% endif %}
+PROJECT_TEMPLATE = """# {{ p.full_name }}{% if p.archived %}（已归档）{% endif %}{% if p.blocked %}（⚠️ 安全拦截）{% endif %}
+{% if p.blocked %}
+> ⚠️ 安全拦截：{{ p.block_reason }}。请勿下载或运行，详情见来源证据。
+{% endif %}
 
 > 文档生成：{{ update_time }}{% if p.last_fetched_at %}；最近抓取：{{ p.last_fetched_at[:10] }}{% endif %}
 > 口径见[目录口径与评分说明](../../METHODOLOGY.md)。热度只表达关注度，不等于质量或安全推荐。
@@ -359,7 +365,7 @@ PROJECT_TEMPLATE = """# {{ p.full_name }}{% if p.archived %}（已归档）{% en
 {% endfor %}{% endif %}
 {% if related %}## 同领域相关项目
 
-{% for r in related %}- [{{ r.full_name }}](https://github.com/{{ r.full_name }}){% if r.archived %}（已归档）{% endif %} ⭐ {{ r.stars }} · {{ r.language or '-' }} · {{ r.license_display }}
+{% for r in related %}- [{{ r.full_name }}](https://github.com/{{ r.full_name }}){% if r.archived %}（已归档）{% endif %}{% if r.blocked %}（⚠️ 安全拦截）{% endif %} ⭐ {{ r.stars }} · {{ r.language or '-' }} · {{ r.license_display }}
 {% endfor %}{% endif %}
 """
 
@@ -383,7 +389,7 @@ OWNER_TEMPLATE = """# {{ owner }}
 
 | 项目 | ⭐ Stars | 语言 | 许可证 | 最近推送 | 状态 |
 |---|---|---|---|---|---|
-{% for p in projects %}| {% if p.has_page %}[{{ p.full_name }}](../projects/{{ p.owner }}/{{ p.name }}.md){% else %}[{{ p.full_name }}](https://github.com/{{ p.full_name }}){% endif %} | {{ p.stars }} | {{ p.language or '-' }} | {{ p.license_display }} | {{ p.pushed_at[:10] if p.pushed_at else '-' }} | {{ '已归档' if p.archived else '未归档' }} |
+{% for p in projects %}| {% if p.has_page %}[{{ p.full_name }}](../projects/{{ p.owner }}/{{ p.name }}.md){% else %}[{{ p.full_name }}](https://github.com/{{ p.full_name }}){% endif %} | {{ p.stars }} | {{ p.language or '-' }} | {{ p.license_display }} | {{ p.pushed_at[:10] if p.pushed_at else '-' }} | {{ '⚠️ 安全拦截' if p.blocked else ('已归档' if p.archived else '未归档') }} |
 {% endfor %}
 """
 
@@ -394,10 +400,12 @@ class DocumentWriter:
     PAGE_SIZE = 100  # 每页最多项目数
 
     def __init__(self, output_dir: str = "docs",
-                 project_page_min_stars: int = 20000):
+                 project_page_min_stars: int = 20000,
+                 blocked_reasons: Dict[str, str] = None):
         self.output_dir = Path(output_dir)
         self.output_dir.mkdir(parents=True, exist_ok=True)
         self.project_page_min_stars = project_page_min_stars
+        self.blocked_reasons = blocked_reasons or {}
 
     def _normalize_project(self, project: Dict[str, Any]) -> Dict[str, Any]:
         """规范化项目数据，确保 topics 等字段格式正确"""
@@ -430,6 +438,8 @@ class DocumentWriter:
             p["growth_display"] = f"+{growth}" if growth > 0 else str(growth)
 
         p["has_page"] = stars >= self.project_page_min_stars
+        p["block_reason"] = self.blocked_reasons.get(p.get("full_name", ""))
+        p["blocked"] = bool(p["block_reason"])
         return p
 
     def _write_paginated(self, out_dir: Path, base_filename: str, title: str,
@@ -438,7 +448,7 @@ class DocumentWriter:
         total = len(projects)
         normalized = [self._normalize_project(p) for p in projects]
         # 已归档置底；稳定排序保留组内原有顺序（热度或趋势名次）
-        normalized.sort(key=lambda p: p["archived"])
+        normalized.sort(key=lambda p: (p["blocked"], p["archived"]))
         update_time = datetime.now().strftime("%Y-%m-%d %H:%M")
         fetch_dates = [
             str(p["last_fetched_at"])[:10]
@@ -630,7 +640,7 @@ class DocumentWriter:
             })
 
         top_projects = [self._normalize_project(p) for p in projects]
-        top_projects.sort(key=lambda p: p["archived"])
+        top_projects.sort(key=lambda p: (p["blocked"], p["archived"]))
 
         template = Template(INDEX_TEMPLATE)
         content = template.render(
@@ -765,7 +775,7 @@ class DocumentWriter:
         out_dir = self.output_dir / "owners"
         out_dir.mkdir(exist_ok=True)
         normalized = [self._normalize_project(p) for p in projects]
-        normalized.sort(key=lambda p: p["archived"])
+        normalized.sort(key=lambda p: (p["blocked"], p["archived"]))
         template = Template(OWNER_TEMPLATE)
         content = template.render(
             owner=owner,

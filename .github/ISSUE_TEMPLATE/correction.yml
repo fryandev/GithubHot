@@ -1,0 +1,42 @@
+name: 目录纠错
+description: 报告项目信息错误、迁移或安全风险
+title: "[纠错] "
+labels: ["correction"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 纠错类型
+      options:
+        - 项目信息错误（分类、许可证、语言等）
+        - 项目已迁移或改名
+        - 安全风险（恶意代码、供应链问题等）
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: project
+    attributes:
+      label: 项目（owner/repo）
+      placeholder: owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: 当前信息
+      description: 目录里现在写的是什么
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 建议内容
+      description: 应该改成什么；迁移请写新名称，安全风险请写风险说明
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: 证据链接
+      description: 官方仓库、Release、调查报告等可核查来源
+    validations:
+      required: true

@@ -391,6 +391,14 @@ PYTHONPATH=src python -m github_hot.cli refresh --schedule --time 08:30
 ```
 该命令会阻塞当前终端，适合用 `screen`/`tmux` 或 systemd 托管。
 
+### 5. 安全拦截与别名
+```bash
+PYTHONPATH=src python -m github_hot.cli safety block owner/repo --reason 原因 --evidence 链接
+PYTHONPATH=src python -m github_hot.cli safety unblock owner/repo --reason 解除依据
+PYTHONPATH=src python -m github_hot.cli safety alias 旧名 新名
+```
+拦截项目在全部文档置底并显示警告，解除保留记录。纠错入口为 `.github/ISSUE_TEMPLATE/correction.yml`。
+
 ---
 
 ## 关键参考文档
