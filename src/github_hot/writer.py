@@ -214,6 +214,7 @@ README_TEMPLATE = """# {{ title }}
 │   ├── by-license/     # 按许可证分类
 │   ├── projects/       # 项目详情页（Stars 达门槛）
 │   ├── owners/         # 作者与组织页
+│   ├── feed/           # 动态流
 │   └── METHODOLOGY.md  # 目录口径与评分说明
 ├── src/                # 源代码
 │   └── github_hot/
@@ -773,6 +774,62 @@ class DocumentWriter:
             update_time=datetime.now().strftime("%Y-%m-%d %H:%M"),
         )
         (out_dir / f"{owner}.md").write_text(content, encoding="utf-8")
+
+    def write_feed(self, events: List[Dict]):
+        """写入动态流 docs/feed/README.md 与 feed.json"""
+        out_dir = self.output_dir / "feed"
+        out_dir.mkdir(exist_ok=True)
+        kind_labels = {
+            "release": "新版本",
+            "star_milestone": "星数里程碑",
+            "archived_change": "归档状态",
+            "license_change": "许可证变更",
+            "trend_entry": "飙升榜",
+        }
+        lines = [
+            "# 动态流",
+            "",
+            f"> 文档生成：{datetime.now().strftime('%Y-%m-%d %H:%M')}",
+            "> 候选动态未经人工核实，结论以来源链接原文为准；"
+            "已核实与已忽略状态在条目中标注。",
+            "",
+        ]
+        for event in events:
+            status = {"candidate": "候选", "verified": "已核实",
+                      "ignored": "已忽略"}.get(event["status"], event["status"])
+            lines.append(
+                f"- {str(event['occurred_at'])[:10]} "
+                f"[{kind_labels.get(event['kind'], event['kind'])}] "
+                f"[{event['title']}]({event['source_url']})（{status}）"
+            )
+            if event.get("summary_zh"):
+                lines.append(f"  - {event['summary_zh']}")
+        if not events:
+            lines.append("暂无动态。")
+        (out_dir / "README.md").write_text(
+            "\n".join(lines) + "\n", encoding="utf-8")
+
+        payload = {
+            "generated_at": datetime.now().isoformat(timespec="seconds"),
+            "events": [
+                {
+                    "id": e["id"],
+                    "full_name": e["full_name"],
+                    "owner": e["owner"],
+                    "kind": e["kind"],
+                    "title": e["title"],
+                    "summary_zh": e.get("summary_zh", ""),
+                    "source_url": e["source_url"],
+                    "occurred_at": e["occurred_at"],
+                    "status": e["status"],
+                }
+                for e in events
+            ],
+        }
+        (out_dir / "feed.json").write_text(
+            json.dumps(payload, ensure_ascii=False, indent=2),
+            encoding="utf-8")
+        print(f"  ✅ 动态流: docs/feed/ ({len(events)} 条)")
 
     def write_project_readme(self, title: str = "GithubHot"):
         """写入项目根目录 README"""

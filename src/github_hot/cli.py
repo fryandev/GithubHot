@@ -18,6 +18,9 @@ from github_hot.translator import MultiBackendTranslator
 from github_hot.scorer import HotnessScorer
 from github_hot.classifier import ProjectClassifier
 from github_hot.writer import DocumentWriter
+from github_hot.events import (
+    detect_state_events, detect_trend_events, fetch_release_events,
+)
 
 
 @click.group()
@@ -268,10 +271,13 @@ def generate(ctx):
             )
         print(f"  ✅ 项目详情页: docs/projects/ ({len(page_projects)} 个)")
 
-        # 9. 目录口径与评分说明（由 config.yaml 生成）
+        # 9. 动态流
+        writer.write_feed(db.list_events(limit=200))
+
+        # 10. 目录口径与评分说明（由 config.yaml 生成）
         writer.write_methodology(config)
 
-        # 10. 项目 README
+        # 11. 项目 README
         writer.write_project_readme()
 
         print(f"\n✅ 文档生成完成！")
@@ -598,6 +604,91 @@ def fix_translations_cmd(ctx):
         db.close()
 
 
+@cli.command(name="watch")
+@click.argument("action", type=click.Choice(["add", "remove", "list"]))
+@click.argument("full_name", required=False)
+@click.option("--reason", default="", help="关注原因")
+@click.pass_context
+def watch_cmd(ctx, action, full_name, reason):
+    """管理动态流关注名单：watch add/remove/list [owner/repo]"""
+    db = Database(ctx.obj["db_path"])
+    try:
+        if action == "list":
+            rows = db.list_watchlist()
+            if not rows:
+                print("关注名单为空")
+            for row in rows:
+                print(f"{row['full_name']}  {row['reason'] or ''}")
+        elif not full_name:
+            print("请提供 owner/repo")
+        elif action == "add":
+            db.add_watch(full_name, reason)
+            print(f"✅ 已关注 {full_name}")
+        else:
+            removed = db.remove_watch(full_name)
+            print(f"{'✅ 已取消关注' if removed else '名单中没有'} {full_name}")
+    finally:
+        db.close()
+
+
+@cli.command(name="fetch-events")
+@click.option("--top-n", default=None, type=int, help="额外检查的热度前列项目数")
+@click.option("--no-releases", is_flag=True, help="跳过 Release 检查")
+@click.pass_context
+def fetch_events_cmd(ctx, top_n, no_releases):
+    """采集动态流候选事件：状态变化、飙升榜与新 Release"""
+    import yaml
+    with open("config.yaml", "r", encoding="utf-8") as f:
+        feed_config = (yaml.safe_load(f) or {}).get("feed", {})
+    db = Database(ctx.obj["db_path"])
+    try:
+        projects = db.get_watch_projects(
+            top_n if top_n is not None else feed_config.get("top_n", 50))
+        created = detect_state_events(db, projects)
+        print(f"📈 状态变化事件新增 {created} 条")
+        created = detect_trend_events(db)
+        print(f"🏆 飙升榜事件新增 {created} 条")
+        if not no_releases:
+            created = fetch_release_events(
+                db, GitHubFetcher(), projects,
+                within_days=feed_config.get("release_within_days", 14))
+            print(f"🚀 Release 事件新增 {created} 条")
+    finally:
+        db.close()
+
+
+@cli.command(name="events")
+@click.option("--status", default=None,
+              type=click.Choice(["candidate", "verified", "ignored"]),
+              help="按状态筛选")
+@click.option("--limit", "-n", default=20, help="显示数量")
+@click.option("--mark", default=None,
+              type=click.Choice(["verified", "ignored", "candidate"]),
+              help="把 --id 指定事件标为该状态")
+@click.option("--id", "event_id", default=None, type=int, help="事件 ID")
+@click.pass_context
+def events_cmd(ctx, status, limit, mark, event_id):
+    """查看与核实动态流事件"""
+    db = Database(ctx.obj["db_path"])
+    try:
+        if mark:
+            if event_id is None:
+                print("请同时提供 --id")
+                return
+            ok = db.set_event_status(event_id, mark)
+            print(f"{'✅' if ok else '未找到事件'} #{event_id} -> {mark}")
+            return
+        rows = db.list_events(status=status, limit=limit)
+        if not rows:
+            print("暂无动态")
+        for row in rows:
+            print(f"#{row['id']} [{row['status']}] "
+                  f"{str(row['occurred_at'])[:10]} {row['title']}")
+            print(f"    {row['source_url']}")
+    finally:
+        db.close()
+
+
 @cli.command(name="refresh")
 @click.option("--schedule", "-s", is_flag=True, help="启动定时调度模式")
 @click.option("--time", "-t", default="08:30", help="每日定时运行时间 (HH:MM)")
@@ -606,7 +697,7 @@ def refresh(ctx, schedule, time):
     """刷新时间相关分类（活跃度 + 趋势）
 
     活跃度基于 pushed_at 随时间自然变化，趋势基于外部榜单每日更新。
-    该命令自动完成：fetch-trends → backfill → classify → translate → generate。
+    该命令自动完成：fetch-trends → backfill → classify → translate → fetch-events → generate。
 
     示例：
         # 立即刷新一次
@@ -625,17 +716,22 @@ def refresh(ctx, schedule, time):
         _do_refresh(ctx.obj["db_path"])
 
         # 3. classify
-        print("\n🏷️ [3/5] 重新分类...")
+        print("\n🏷️ [3/6] 重新分类...")
         ctx.invoke(classify)
         print("   ✅ 分类完成")
 
         # 4. translate
-        print("\n🔤 [4/5] 翻译未翻译项目...")
+        print("\n🔤 [4/6] 翻译未翻译项目...")
         ctx.invoke(translate_cmd)
         print("   ✅ 翻译完成")
 
-        # 5. generate
-        print("\n📝 [5/5] 生成文档...")
+        # 5. fetch-events
+        print("\n📰 [5/6] 采集动态流事件...")
+        ctx.invoke(fetch_events_cmd)
+        print("   ✅ 动态采集完成")
+
+        # 6. generate
+        print("\n📝 [6/6] 生成文档...")
         ctx.invoke(generate)
         print("   ✅ 文档生成完成")
 
