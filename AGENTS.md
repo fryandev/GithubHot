@@ -77,6 +77,7 @@ schedule>=1.2.0
 │   ├── by-license/          # 按许可证分类（未声明归 unknown）
 │   ├── projects/            # 项目详情页（Stars >= docs.project_page_min_stars）
 │   ├── owners/              # 作者与组织页（项目数 >= docs.owner_page_min_projects）
+│   ├── feed/                # 动态流（README.md + feed.json，候选与已核实分开）
 │   ├── METHODOLOGY.md       # 目录口径与评分说明（由 config.yaml 生成）
 │   ├── TRANSLATION.md       # 翻译工作流详细说明
 │   ├── FETCH_STRATEGY.md    # 抓取策略详细说明（REST vs GraphQL、穷尽方案）

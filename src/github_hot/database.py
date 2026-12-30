@@ -90,6 +90,37 @@ CREATE TABLE IF NOT EXISTS trend_rankings (
     UNIQUE(full_name, period, ranking_date)
 );
 
+-- 动态流事件表（候选与已核实分开）
+CREATE TABLE IF NOT EXISTS events (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    full_name TEXT NOT NULL,
+    owner TEXT NOT NULL,
+    kind TEXT NOT NULL,
+    title TEXT NOT NULL,
+    summary_zh TEXT,
+    source_url TEXT NOT NULL,
+    occurred_at TEXT NOT NULL,
+    fetched_at TEXT DEFAULT CURRENT_TIMESTAMP,
+    status TEXT DEFAULT 'candidate',
+    UNIQUE(full_name, kind, source_url)
+);
+
+-- 关注名单
+CREATE TABLE IF NOT EXISTS watchlist (
+    full_name TEXT PRIMARY KEY,
+    reason TEXT,
+    added_at TEXT DEFAULT CURRENT_TIMESTAMP
+);
+
+-- 上次观测状态（用于判定里程碑、归档与许可证变化）
+CREATE TABLE IF NOT EXISTS project_state (
+    full_name TEXT PRIMARY KEY,
+    stars INTEGER DEFAULT 0,
+    archived INTEGER DEFAULT 0,
+    license TEXT,
+    observed_at TEXT DEFAULT CURRENT_TIMESTAMP
+);
+
 -- 创建索引
 CREATE INDEX IF NOT EXISTS idx_projects_stars ON projects(stars DESC);
 CREATE INDEX IF NOT EXISTS idx_projects_hotness ON projects(hotness_score DESC);
@@ -99,6 +130,8 @@ CREATE INDEX IF NOT EXISTS idx_fetch_history_name ON fetch_history(full_name, fe
 CREATE INDEX IF NOT EXISTS idx_tags_category ON tags(category);
 CREATE INDEX IF NOT EXISTS idx_project_tags_project ON project_tags(project_id);
 CREATE INDEX IF NOT EXISTS idx_project_tags_tag ON project_tags(tag_id);
+CREATE INDEX IF NOT EXISTS idx_events_occurred ON events(occurred_at DESC);
+CREATE INDEX IF NOT EXISTS idx_events_status ON events(status);
 """
 
 DEFAULT_TAGS = [
@@ -459,6 +492,92 @@ class Database:
             (full_name, int(limit)),
         )
         return [dict(row) for row in cursor.fetchall()]
+
+    # ------------------------------------------------------------------
+    # 动态流与关注名单
+    # ------------------------------------------------------------------
+
+    def add_watch(self, full_name: str, reason: str = ""):
+        self.conn.execute(
+            "INSERT OR REPLACE INTO watchlist (full_name, reason) VALUES (?, ?)",
+            (full_name, reason),
+        )
+        self.conn.commit()
+
+    def remove_watch(self, full_name: str) -> bool:
+        cursor = self.conn.execute(
+            "DELETE FROM watchlist WHERE full_name = ?", (full_name,))
+        self.conn.commit()
+        return cursor.rowcount > 0
+
+    def list_watchlist(self) -> List[Dict]:
+        cursor = self.conn.execute(
+            "SELECT * FROM watchlist ORDER BY added_at, full_name")
+        return [dict(row) for row in cursor.fetchall()]
+
+    def get_watch_projects(self, top_n: int = 50) -> List[Dict]:
+        """关注名单项目加热度前列，去重"""
+        cursor = self.conn.execute(
+            """SELECT p.* FROM projects p
+               WHERE p.full_name IN (SELECT full_name FROM watchlist)
+                  OR p.id IN (SELECT id FROM projects
+                              ORDER BY hotness_score DESC LIMIT ?)
+               ORDER BY p.hotness_score DESC""",
+            (int(top_n),),
+        )
+        return [dict(row) for row in cursor.fetchall()]
+
+    def upsert_event(self, event: Dict[str, Any]) -> bool:
+        """写入候选事件；已存在返回 False，不覆盖核实状态"""
+        cursor = self.conn.execute(
+            """INSERT OR IGNORE INTO events
+               (full_name, owner, kind, title, summary_zh, source_url,
+                occurred_at, status)
+               VALUES (?, ?, ?, ?, ?, ?, ?, 'candidate')""",
+            (
+                event["full_name"], event["owner"], event["kind"],
+                event["title"], event.get("summary_zh", ""),
+                event["source_url"], event["occurred_at"],
+            ),
+        )
+        self.conn.commit()
+        return cursor.rowcount > 0
+
+    def list_events(self, status: Optional[str] = None,
+                    limit: int = 100) -> List[Dict]:
+        sql = "SELECT * FROM events"
+        params: tuple = ()
+        if status:
+            sql += " WHERE status = ?"
+            params = (status,)
+        sql += " ORDER BY occurred_at DESC, id DESC LIMIT ?"
+        cursor = self.conn.execute(sql, params + (int(limit),))
+        return [dict(row) for row in cursor.fetchall()]
+
+    def set_event_status(self, event_id: int, status: str) -> bool:
+        cursor = self.conn.execute(
+            "UPDATE events SET status = ? WHERE id = ?", (status, event_id))
+        self.conn.commit()
+        return cursor.rowcount > 0
+
+    def get_project_state(self, full_name: str) -> Optional[Dict]:
+        cursor = self.conn.execute(
+            "SELECT * FROM project_state WHERE full_name = ?", (full_name,))
+        row = cursor.fetchone()
+        return dict(row) if row else None
+
+    def save_project_state(self, project: Dict[str, Any]):
+        self.conn.execute(
+            """INSERT OR REPLACE INTO project_state
+               (full_name, stars, archived, license, observed_at)
+               VALUES (?, ?, ?, ?, CURRENT_TIMESTAMP)""",
+            (
+                project["full_name"], project.get("stars", 0),
+                1 if project.get("archived") else 0,
+                project.get("license", ""),
+            ),
+        )
+        self.conn.commit()
 
     def get_project_count(self, where: str = "", params: tuple = ()) -> int:
         """获取项目数量"""

@@ -26,6 +26,7 @@
 │   ├── by-license/     # 按许可证分类
 │   ├── projects/       # 项目详情页（Stars 达门槛）
 │   ├── owners/         # 作者与组织页
+│   ├── feed/           # 动态流
 │   └── METHODOLOGY.md  # 目录口径与评分说明
 ├── src/                # 源代码
 │   └── github_hot/

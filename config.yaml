@@ -201,3 +201,10 @@ docs:
   project_page_min_stars: 20000
   # 作者页门槛：收录项目数达到该值才生成 docs/owners/{owner}.md
   owner_page_min_projects: 3
+
+# 动态流配置
+feed:
+  # 除关注名单外，额外检查 Release 的热度前列项目数
+  top_n: 50
+  # 只收该天数内发布的 Release
+  release_within_days: 14
